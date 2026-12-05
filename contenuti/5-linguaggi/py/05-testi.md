@@ -1,7 +1,7 @@
 ---
 argomento: testi
 titolo: Testi (stringhe)
-intro: Creare, formattare, cercare e trasformare i testi con le f-string e i metodi di str.
+intro: Creare, formattare, cercare e trasformare i testi con le f-string e i metodi di str, più html.escape per l’HTML.
 ---
 
 ## Capire che le stringhe non si modificano {#str-immutabile}
@@ -30,9 +30,10 @@ Enna
 ## Inserire valori in un testo con le f-string {#str-fstring}
 sintassi: f'testo {espressione}'
 cosa: Una stringa che inizia con `f` calcola le espressioni tra graffe e le inserisce nel testo.
-cerca: f-string interpolazione template formattare variabili dentro stringa format literal
+cerca: f-string interpolazione template formattare variabili stringa format literal stampare variabile
 concetto: testo.interpola
 livello: base
+vedi: py.fstring-debug
 
 Dentro le graffe va qualunque espressione: calcoli, chiamate di funzione, accesso a dizionari.
 
@@ -50,7 +51,7 @@ Tra un anno: 35
 ## Formattare i decimali con {:.2f} {#fstring-decimali}
 sintassi: f'{valore:.Nf}'
 cosa: Dopo i due punti si scrive il formato: `.2f` mostra due cifre decimali, arrotondando.
-cerca: decimali arrotondare virgola mobile precisione float formato 2 cifre prezzo
+cerca: decimali arrotondare virgola mobile precisione float formato 2 cifre prezzo due cifre
 livello: base
 
 ```python
@@ -102,23 +103,28 @@ print(f'{0.256:.1%}')
 25.6%
 ```
 
-## Vedere nome e valore di una variabile {#fstring-debug}
+## Usare il segno = in una f-string {#fstring-debug}
 sintassi: f'{espressione=}'
-cosa: Con `=` dopo l’espressione la f-string stampa il testo dell’espressione, un uguale e il suo valore.
+cosa: Con `=` dopo l’espressione la f-string stampa il testo dell’espressione, un uguale e il suo valore; dopo l’`=` si può aggiungere un formato come `:.1f`.
 cerca: f-string uguale espressione nome valore stampa formato = spazi specificatore
 livello: medio
 da: Python 3.8
 vedi: py.str-fstring, py.debug-fstring-uguale
 
+Per usarlo come tecnica di debug guarda la voce collegata; qui conta la sintassi: gli spazi attorno all’`=` si conservano.
+
 ```python
 x = 42
+prezzo = 9.456
 print(f'{x=}')
 print(f'{x * 2 = }')
+print(f'{prezzo=:.1f}')
 ```
 
 ```uscita
 x=42
 x * 2 = 84
+prezzo=9.5
 ```
 
 ## Formattare con str.format {#str-format}
@@ -418,6 +424,7 @@ cosa: Spezza il testo a ogni separatore e restituisce una lista; senza argomento
 cerca: split dividere separare spezzare token virgola parole csv lista
 concetto: testo.dividi
 livello: base
+vedi: py.str-partition
 
 ```python
 print('Anna,Marco,Giulia'.split(','))
@@ -686,4 +693,51 @@ print('3.5'.isdigit(), ''.isalpha())
 ```uscita
 True True True True
 False False
+```
+
+## Dividere un testo alla prima occorrenza {#str-partition}
+sintassi: testo.partition(separatore)  ·  testo.rpartition(separatore)
+cosa: Divide il testo in tre parti: prima del separatore, il separatore, dopo; se manca, la prima parte è tutto il testo e le altre sono vuote. Comodo per «chiave=valore».
+cerca: partition rpartition prima occorrenza chiave valore uguale separatore tupla
+livello: medio
+vedi: py.str-split
+
+A differenza di `split` restituisce sempre tre elementi, quindi si scompatta senza controlli.
+
+```python
+riga = 'citta=Roma=centro'
+chiave, _, valore = riga.partition('=')
+print(chiave, valore)
+print('senza uguale'.partition('='))
+print('file.tar.gz'.rpartition('.'))
+```
+
+```uscita
+citta Roma=centro
+('senza uguale', '', '')
+('file.tar', '.', 'gz')
+```
+
+## Mostrare un testo nell’HTML in sicurezza {#html-escape}
+sintassi: html.escape(testo)  ·  html.unescape(testo)
+cosa: Sostituisce `<`, `>`, `&` e le virgolette con le entità HTML: il testo scritto da un utente viene mostrato come testo e non eseguito come codice (XSS).
+cerca: html escape xss entità sanificare input utente caratteri speciali unescape
+concetto: sicurezza.escape-html
+livello: medio
+vedi: py.str-replace
+
+Con `quote=False` le virgolette restano com’erano; il valore predefinito serve quando scrivi dentro un attributo HTML.
+
+```python
+import html
+
+commento = '<script>alert("ciao")</script> & altro'
+sicuro = html.escape(commento)
+print(sicuro)
+print(html.unescape(sicuro) == commento)
+```
+
+```uscita
+&lt;script&gt;alert(&quot;ciao&quot;)&lt;/script&gt; &amp; altro
+True
 ```

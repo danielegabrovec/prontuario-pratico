@@ -97,7 +97,7 @@ uguali
 diversi
 ```
 
-## Verificare che una condizione sia vera {#assert-ok}
+## Verificare una condizione con assert.ok {#assert-ok}
 sintassi: assert.ok(condizione, messaggio)
 cosa: Fallisce se il valore è falso (`false`, `0`, `''`, `null`, `undefined`). Il secondo argomento è il messaggio dell’errore: scrivilo quando la condizione da sola non spiega il problema.
 cerca: assert ok vero truthy condizione messaggio verificare booleano
@@ -229,12 +229,13 @@ for (const [a, b, atteso] of casi) {
 }
 ```
 
-## Sottotest dentro un test {#test-sottotest}
+## Creare sottotest dentro un test {#test-sottotest}
 sintassi: await t.test('nome', () => { … })
 cosa: Il contesto `t` passato al test permette di creare sottotest, utili per più verifiche sullo stesso oggetto. Ricorda `await` davanti a `t.test`.
 cerca: sottotest subtest t.test contesto annidati verifiche gruppo match
+concetto: test.sottotest
 livello: medio
-vedi: js.test-describe
+vedi: js.test-describe, node.test-sottotest
 uscita: varia
 
 ```js
@@ -248,10 +249,11 @@ test('contatto', async (t) => {
 })
 ```
 
-## Saltare un test o segnarlo da fare {#test-skip}
+## Saltare un test con skip, todo e only {#test-skip}
 sintassi: test('…', { skip: 'motivo' }, fn) · { todo: true } · { only: true }
 cosa: `skip` salta il test, `todo` lo esegue senza far fallire la suite, `only` (con `node --test-only`) esegue solo quelli marcati. Il motivo compare nel resoconto.
 cerca: skip todo only saltare ignorare test disabilitare node --test-only
+concetto: test.salta
 livello: medio
 vedi: js.node-test-filtro, node.skip-todo
 uscita: varia
@@ -265,7 +267,7 @@ test('da scrivere', { todo: true }, () => {})
 test('veloce', () => assert.ok(true))
 ```
 
-## Registrare le chiamate con mock.fn {#mock-fn}
+## Creare una funzione finta con mock.fn {#mock-fn}
 sintassi: const finta = mock.fn(implementazione)
 cosa: Crea una funzione finta che ricorda come è stata chiamata: `mock.callCount()`, `mock.calls[i].arguments` e `.result`. Se non passi l’implementazione restituisce `undefined`.
 cerca: mock fn spy finta funzione chiamate callCount arguments registrare simulare
@@ -315,7 +317,7 @@ cosa: Sostituisci `fetch` con una funzione che restituisce una `Response` costru
 cerca: mock fetch rete simulare http risposta finta Response.json test api
 concetto: test.finto
 livello: avanzato
-vedi: js.mock-method
+vedi: js.mock-method, node.test-fetch-finto
 
 ```js
 import { mock } from 'node:test'
@@ -334,6 +336,7 @@ mock.restoreAll()
 sintassi: mock.timers.enable({ apis: ['setTimeout'] }) · mock.timers.tick(ms)
 cosa: I timer finti non aspettano davvero: `tick(ms)` fa avanzare l’orologio e fa scattare le funzioni pianificate. Chiudi sempre con `mock.timers.reset()`.
 cerca: mock timers setTimeout tick tempo finto orologio fake timers avanzare attesa
+concetto: test.simula-tempo
 livello: avanzato
 vedi: js.mock-fn, node.mock-timers
 
@@ -373,7 +376,7 @@ false
 uguale con tolleranza
 ```
 
-## Che cosa succede quando un test fallisce {#test-fallito}
+## Capire l’esito di un test fallito {#test-fallito}
 sintassi: assert.equal(ottenuto, atteso)
 cosa: Il runner stampa il test fallito con i valori attesi e ottenuti, e il processo esce con codice diverso da 0: così la riga di comando e la CI capiscono che qualcosa non va.
 cerca: test fallito errore codice uscita exit code ci differenza atteso ottenuto fail
@@ -406,7 +409,7 @@ node --test rubrica.test.mjs
 node --test --watch
 ```
 
-## Eseguire un solo test {#node-test-filtro}
+## Eseguire solo i test con un certo nome {#node-test-filtro}
 sintassi: node --test --test-name-pattern="testo"
 cosa: Esegue solo i test il cui nome contiene il testo (o corrisponde alla regex). Con `--test-only` e `{ only: true }` scegli i test direttamente nel codice.
 cerca: test-name-pattern filtro un solo test nome pattern only singolo eseguire selezionare
@@ -420,7 +423,7 @@ node --test --test-name-pattern="somma"
 node --test --test-only
 ```
 
-## Misurare la copertura dei test {#node-test-copertura}
+## Misurare la copertura con node --test {#node-test-copertura}
 sintassi: node --test --experimental-test-coverage
 cosa: Dopo i test stampa per ogni file la percentuale di righe, rami e funzioni eseguite. Una copertura alta non garantisce test buoni, ma una bassa mostra i buchi.
 cerca: copertura coverage test percentuale righe rami funzioni experimental-test-coverage
@@ -433,7 +436,7 @@ prova: fermo
 node --test --experimental-test-coverage
 ```
 
-## Vitest: la stessa forma con expect {#vitest-nota}
+## Scrivere test con Vitest e expect {#vitest-nota}
 sintassi: import { describe, it, expect } from 'vitest'
 cosa: Vitest è un test runner esterno molto usato nei progetti con Vite o TypeScript. Ha `describe`, `it` e `expect(valore).toBe(atteso)`; si installa con npm e si lancia con `npx vitest`.
 cerca: vitest expect toBe toEqual jest alternativa runner vite npm installare

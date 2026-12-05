@@ -140,7 +140,7 @@ cosa: `raise` interrompe la funzione e segnala il problema a chi l’ha chiamata
 cerca: throw lanciare sollevare errore raise ValueError validare argomenti
 concetto: errore.lancia
 livello: base
-vedi: py.eccezione-personalizzata
+vedi: py.eccezione-personalizzata, py.errore-riprova
 
 Scegli il tipo che descrive il problema: `ValueError` per un valore sbagliato, `TypeError` per un tipo sbagliato.
 
@@ -303,6 +303,7 @@ cerca: exceptiongroup except* aggregate più errori insieme asyncio taskgroup
 concetto: errore.aggrega
 livello: avanzato
 da: Python 3.11
+vedi: py.asyncio-taskgroup-errori
 
 Lo producono soprattutto `asyncio.TaskGroup` e le validazioni che raccolgono tutti i problemi prima di fallire.
 
@@ -417,4 +418,45 @@ print(buffer.closed)
 ```uscita
 ciao
 True
+```
+
+## Riprovare un’operazione che fallisce {#errore-riprova}
+sintassi: for tentativo in range(n): try: … except Errore: time.sleep(attesa)
+cosa: Un ciclo ripete l’operazione fino a un massimo di tentativi, con una pausa che cresce a ogni errore; all’ultimo tentativo l’errore viene rilanciato.
+cerca: retry riprovare tentativi backoff errore temporaneo rete timeout ripetere
+concetto: asincrono.riprova
+livello: medio
+vedi: py.eccezione-rilancia, py.data-pausa
+
+Riprova solo gli errori temporanei (rete, timeout): ripetere un errore di logica non lo risolve.
+
+```python prepara
+errori = [ConnectionError('rete assente')] * 2
+
+def scarica():
+    if errori:
+        raise errori.pop()
+    return 'scaricato'
+```
+
+```python
+import time
+
+def riprova(funzione, tentativi=3):
+    for numero in range(1, tentativi + 1):
+        try:
+            return funzione()
+        except ConnectionError as errore:
+            if numero == tentativi:
+                raise
+            print(f'tentativo {numero}: {errore}')
+            time.sleep(0.01 * numero)
+
+print(riprova(scarica))
+```
+
+```uscita
+tentativo 1: rete assente
+tentativo 2: rete assente
+scaricato
 ```

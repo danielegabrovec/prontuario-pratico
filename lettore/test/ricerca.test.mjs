@@ -169,3 +169,87 @@ test('corrisponde: per la tavolozza (titoli di argomenti e cataloghi)', () => {
   assert.ok(corrisponde(normale('Collezioni: liste, tuple e insiemi Python'), analizza('liste python')))
   assert.ok(!corrisponde(normale('Testi Python'), analizza('liste python')))
 })
+
+// ---------- ondata 7: cataloghi per tema (PDF, Excel, XML…), strumenti, nomi di catalogo ----------
+test('cataloghi per tema: «leggere file» preferisce i linguaggi, «pdf leggere file» il tema', () => {
+  const ix = indiceDi([
+    voce('go.leggi', 'Leggere un file intero'),
+    voce('pdf.go-leggi', 'Leggere un file PDF', { k: { l: 'go', t: 'pdf.Open()' } }),
+    voce('xml.go-leggi', 'Leggere un file XML in una struct', { k: { l: 'go', t: 'xml.Unmarshal()' } }),
+  ])
+  assert.equal(ids(cerca(ix, 'leggere un file'))[0], 'go.leggi')
+  assert.equal(ids(cerca(ix, 'go leggere file'))[0], 'go.leggi', 'il linguaggio nominato non basta a far passare avanti il tema')
+  assert.equal(ids(cerca(ix, 'leggere un file pdf'))[0], 'pdf.go-leggi')
+  assert.equal(ids(cerca(ix, 'leggere file xml'))[0], 'xml.go-leggi')
+  assert.equal(ids(cerca(ix, 'pdf: leggere'))[0], 'pdf.go-leggi', 'anche con il prefisso')
+})
+
+test('un titolo scritto per intero vince anche nei cataloghi per tema', () => {
+  const ix = indiceDi([voce('py.aggiungi', 'Aggiungere righe in fondo a un file'), voce('excel.py-append', 'Aggiungere righe in fondo')])
+  assert.equal(ids(cerca(ix, 'Aggiungere righe in fondo'))[0], 'excel.py-append')
+})
+
+test('gli strumenti nominati portano alle loro voci, non a quelle dei «sinonimi»', () => {
+  const ix = creaIndice({
+    cataloghi: [{ id: 'dbcodice', titolo: 'Database dal codice', sigla: 'DB' }, { id: 'py', titolo: 'Python', sigla: 'Py' }],
+    argomenti: [
+      { id: 'dbcodice.sa', cat: 'dbcodice', titolo: 'SQLAlchemy 2 Core', voci: ['dbcodice.sa-core-inserisci'] },
+      { id: 'dbcodice.orm', cat: 'dbcodice', titolo: 'ORM per JavaScript e TypeScript', voci: ['dbcodice.orm-prisma-inserisci'] },
+      { id: 'py.db', cat: 'py', titolo: 'Database', voci: ['py.inserisci-riga'] },
+    ],
+    voci: [voce('dbcodice.sa-core-inserisci', 'Inserire una riga', { cat: 'dbcodice', arg: 'dbcodice.sa' }),
+      voce('dbcodice.orm-prisma-inserisci', 'Inserire una riga con Prisma', { cat: 'dbcodice', arg: 'dbcodice.orm' }),
+      voce('py.inserisci-riga', 'Inserire una riga in una tabella', { cat: 'py', arg: 'py.db' })],
+    sinonimi: [['orm', 'prisma', 'sqlalchemy']],
+  }).tutto()
+  assert.deepEqual(ids(cerca(ix, 'sqlalchemy inserire')), ['dbcodice.sa-core-inserisci'])
+  assert.equal(ids(cerca(ix, 'inserire una riga python'))[0], 'py.inserisci-riga', 'senza nominare il tema vincono i linguaggi')
+})
+
+test('«dom», «pdf»: la domanda è solo il nome di un catalogo, le sue voci vengono per prime', () => {
+  const ix = indiceDi([
+    voce('ts.lib-dom', 'Attivare i tipi del DOM'), voce('xml.java-dom', 'Leggere un file XML con DOM'),
+    voce('dom.query', 'Trovare il primo elemento'), voce('dom.crea', 'Creare un elemento'),
+  ])
+  const primi = ids(cerca(ix, 'dom')).slice(0, 2).sort()
+  assert.deepEqual(primi, ['dom.crea', 'dom.query'])
+  assert.equal(cerca(ix, 'dom: elemento').cat, 'dom')
+})
+
+test('un titolo identico alla domanda non diventa un prefisso («Node: validare…»)', () => {
+  const ix = indiceDi([
+    voce('node.sec', 'Controllare i dati ricevuti prima di usarli', { q: 'validare input api' }),
+    voce('ricette.valida', 'Node: validare l’input di un’API'),
+  ])
+  assert.equal(ids(cerca(ix, 'Node: validare l’input di un’API'))[0], 'ricette.valida')
+  assert.equal(cerca(ix, 'node: validare').cat, 'node', 'un prefisso vero resta un prefisso')
+})
+
+test('«differenza» non esclude le voci che spiegano i due termini', () => {
+  const ix = indiceDi([voce('http.put', 'PUT: sostituire una risorsa', { n: 'per cambiare un solo campo usa patch' }), voce('http.altro', 'Altro')])
+  assert.deepEqual(ids(cerca(ix, 'differenza put patch')), ['http.put'])
+  assert.equal(cerca(ix, 'differenza put patch').vicine, false)
+  assert.deepEqual(analizza('differenza').gruppi.map((g) => !!g.facoltativo), [false], 'da sola resta una parola cercata')
+})
+
+test('la voce «-base» di un argomento viene prima delle sue varianti', () => {
+  const ix = creaIndice({
+    cataloghi: [{ id: 'cpp', titolo: 'C++', sigla: 'C++' }],
+    argomenti: [{ id: 'cpp.lambda', cat: 'cpp', titolo: 'Argomento', voci: ['cpp.lambda-generica', 'cpp.lambda-iife', 'cpp.lambda-base'] }],
+    voci: [
+      voce('cpp.lambda-generica', 'Scrivere una lambda generica con auto', { arg: 'cpp.lambda' }),
+      voce('cpp.lambda-iife', 'Chiamare una lambda subito dopo averla scritta', { arg: 'cpp.lambda' }),
+      voce('cpp.lambda-base', 'Scrivere una lambda, cioè una funzione senza nome', { arg: 'cpp.lambda' }),
+    ],
+  }).tutto()
+  assert.equal(ids(cerca(ix, 'lambda c++'))[0], 'cpp.lambda-base')
+  // «metadataBase» è il nome di una funzione, non la voce di partenza: «base» nel titolo conta come parola
+  const iy = indiceDi([voce('next.metadata-base', 'Impostare il dominio con metadataBase'), voce('next.metadata-statico', 'Descrivere la pagina con metadata')])
+  assert.equal(ids(cerca(iy, 'next metadata'))[0], 'next.metadata-statico')
+})
+
+test('nomi di più parole: «foglio di calcolo» è excel, «data frame» è dataframe', () => {
+  assert.ok(analizza('leggere un foglio di calcolo').gruppi.some((g) => g.orig === 'excel'))
+  assert.ok(analizza('creare una data frame vuota').gruppi.some((g) => g.orig === 'dataframe'))
+  assert.ok(analizza('creare un codice qr').gruppi.some((g) => g.orig === 'qr'))
+})

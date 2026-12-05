@@ -15,7 +15,7 @@
   --oro: #8d5a06;
   --rosso: #a04438;
   --b-E: #2f7358; --b-C: #2c6285; --b-S: #8d5a06; --b-D: #52636f;
-  --t1: #2c6285; --t2: #2f7358; --t3: #8d5a06; --t4: #a04438; --t5: #6b4a8f; --t6: #0f6f78; --t7: #37474f; --t8: #7a3e62; --t9: #5d6b16;
+  --t1: #2c6285; --t2: #2f7358; --t3: #8d5a06; --t4: #a04438; --t5: #6b4a8f; --t6: #0f6f78; --t7: #37474f; --t8: #7a3e62; --t9: #5d6b16; --t10: #3949a3; --t11: #a8501a;
   --k-key: #9a2f63; --k-str: #2c6b3f; --k-num: #8a4b08; --k-com: #5d6e79; --k-tag: #20608c; --k-comp: #6b3fa0; --k-fun: #20608c; --k-att: #7a3e62;
   --testo: 'Literata Variable', Georgia, 'Times New Roman', serif;
   --voce: 'Familjen Grotesk Variable', 'Segoe UI', system-ui, sans-serif;
@@ -342,6 +342,16 @@ table.passi { width: 100%; overflow: hidden; border: 1px solid var(--riga); bord
 .testa-cat .t { display: block; font: 700 1.15rem/1.2 var(--voce); }
 .testa-cat small { color: var(--tenue); font-size: 0.82rem; }
 .testa-cat:hover .t { text-decoration: underline; }
+.anche-in { margin: 12px 0 0; color: var(--tenue); font: 500 0.88rem/1.4 var(--voce); }
+.anche-in a { color: inherit; font-weight: 650; }
+section.collegato { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--riga); }
+.testa-collegato { margin: 0; font: inherit; }
+section.collegato > .desc { max-width: 72ch; margin: 8px 0 0; color: var(--tenue); font: 400 0.9rem/1.45 var(--voce); }
+section.collegato .lista-argomenti a { box-shadow: inset 3px 0 0 var(--tinta); }
+.albero li.collegato a { font-weight: 650; }
+.albero li.collegato .t { display: inline-flex; align-items: center; gap: 4px; }
+.albero li.collegato .ic { width: 13px; height: 13px; color: var(--tinta); }
+:root[data-tema='scuro'] .albero li.collegato .ic { color: inherit; }
 .carta-cat .desc { margin: 10px 0 8px; color: var(--tenue); font-size: 0.9rem; }
 .argomenti-mini { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 0; padding: 0; list-style: none; }
 .argomenti-mini a { display: inline-block; padding: 2px 9px; border-radius: 99px; background: var(--velo); color: var(--inchiostro); font: 500 0.82rem var(--voce); text-decoration: none; }

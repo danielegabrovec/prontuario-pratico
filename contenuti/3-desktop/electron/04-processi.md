@@ -91,7 +91,7 @@ app.whenReady().then(() => {
 })
 ```
 
-## Cosa può fare lo script preload {#preload-contenuto}
+## Sapere cosa può fare lo script preload {#preload-contenuto}
 sintassi: require('electron').contextBridge
 cosa: Il preload gira nel renderer ma con una parte delle API di Node e di Electron: è il ponte tra pagina e processo principale.
 cerca: preload contextBridge ipcRenderer DOMContentLoaded sandbox moduli permessi ponte

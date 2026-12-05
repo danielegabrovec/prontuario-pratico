@@ -112,6 +112,7 @@ b133a0c0e9bee3be20163d2ad31d6248db292aa6dcb1ee087a2aa50e0fc75ae2
 sintassi: for await (const pezzo of createReadStream(file)) hash.update(pezzo)
 cosa: L’hash si alimenta a pezzi con `update`: il file viene letto a flusso, senza caricarlo tutto in memoria.
 cerca: hash file checksum stream sha256 integrità download createReadStream update digest
+concetto: file.hash
 livello: medio
 vedi: node.hash-sha256, node.stream-file-lettura
 
@@ -187,6 +188,7 @@ console.log((await creaHash('segreta123')).length)
 sintassi: timingSafeEqual(hashCalcolato, hashSalvato)
 cosa: Ricalcoli l’hash della password proposta con lo stesso sale e lo confronti con quello salvato, a tempo costante.
 cerca: verifica password login confronto hash scrypt timingSafeEqual autenticazione corretta
+concetto: sicurezza.verifica-password
 livello: medio
 vedi: node.scrypt-password, node.timing-safe-equal
 
@@ -336,7 +338,7 @@ sintassi: crypto.getRandomValues(new Uint8Array(n))
 cosa: Riempie un array tipizzato con byte casuali sicuri e lo restituisce: è la versione di Web Crypto di `randomBytes`.
 cerca: getRandomValues Uint8Array casuale browser globale crypto byte array tipizzato
 livello: medio
-vedi: node.random-bytes
+vedi: node.random-bytes, js.bin-random-bytes
 
 ```js
 const byte = crypto.getRandomValues(new Uint8Array(8))

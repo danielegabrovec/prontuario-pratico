@@ -29,7 +29,7 @@ cosa: Restituisce `HTMLElement | null`: se l’elemento può mancare, controlla 
 cerca: getElementById id elemento null HTMLElement trovare nodo controllare document
 livello: base
 prova: compila
-vedi: ts.queryselector-tag, ts.instanceof-elemento
+vedi: ts.queryselector-tag, ts.instanceof-elemento, dom.get-element-by-id
 
 Il tipo è generico `HTMLElement`: per `value` o `checked` serve un tipo più preciso.
 
@@ -45,9 +45,10 @@ console.log(titolo?.id)
 sintassi: document.querySelector('input')
 cosa: Con il nome di un tag HTML puro, `querySelector` restituisce già il tipo giusto: `input` dà `HTMLInputElement | null`.
 cerca: querySelector tag nome input button form tipo elemento automatico selettore HTMLInputElement
+concetto: web.seleziona-elemento
 livello: base
 prova: compila
-vedi: ts.queryselector-generico, ts.getelementbyid
+vedi: ts.queryselector-generico, ts.getelementbyid, dom.query-selector
 
 Con un selettore più complesso, come `#nome` o `.campo`, il tipo è solo `Element | null`.
 
@@ -80,7 +81,7 @@ if (campo !== null) {
 sintassi: elemento as HTMLInputElement
 cosa: L’asserzione toglie `null` e sceglie il tipo senza controlli: se l’elemento manca o non è un input, l’errore arriva a runtime.
 cerca: as HTMLInputElement cast asserzione tipo dom rischio null value errore runtime
-livello: medio
+livello: base
 prova: compila
 vedi: ts.instanceof-elemento, ts.asserzione-as
 
@@ -117,7 +118,7 @@ cerca: addEventListener click MouseEvent evento mouse clientX listener callback 
 concetto: web.evento-click
 livello: base
 prova: compila
-vedi: ts.evento-input, ts.keyboard-event
+vedi: ts.evento-input, ts.keyboard-event, dom.evento-click
 
 ```ts
 const pulsante = document.querySelector('button')
@@ -134,7 +135,7 @@ concetto: web.evento-input
 ex: pl:typescript/ts-rif-dom-input-e-dati#3
 livello: base
 prova: compila
-vedi: ts.instanceof-elemento, ts.evento-submit
+vedi: ts.instanceof-elemento, ts.evento-submit, dom.evento-input
 
 In alternativa leggi `value` direttamente dalla variabile dell’elemento, già tipata.
 
@@ -155,7 +156,7 @@ concetto: web.invio-form
 ex: pl:typescript/ts-rif-dom-input-e-dati#4
 livello: base
 prova: compila
-vedi: ts.formdata-get, ts.evento-input
+vedi: ts.formdata-get, ts.evento-input, dom.form-submit
 
 ```ts
 const modulo = document.querySelector('form')
@@ -173,7 +174,7 @@ cerca: FormData get FormDataEntryValue string File null campo form leggere typeo
 ex: pl:typescript/ts-rif-dom-input-e-dati#5
 livello: medio
 prova: compila
-vedi: ts.evento-submit, ts.restringi-typeof
+vedi: ts.evento-submit, ts.restringi-typeof, dom.form-form-data
 
 ```ts
 const modulo = document.querySelector('form')
@@ -189,9 +190,10 @@ if (modulo) {
 sintassi: addEventListener('keydown', (evento) => evento.key)
 cosa: Per gli eventi della tastiera il parametro è un `KeyboardEvent`: `key` dà il carattere o il nome del tasto, come `Escape`.
 cerca: keydown keyup KeyboardEvent key tasto tastiera evento Escape Enter code scorciatoia
+concetto: web.evento-tastiera
 livello: base
 prova: compila
-vedi: ts.evento-click
+vedi: ts.evento-click, dom.tastiera-keydown
 
 ```ts
 document.addEventListener('keydown', (evento) => {
@@ -205,9 +207,10 @@ document.addEventListener('keydown', (evento) => {
 sintassi: document.createElement('button')
 cosa: Con un nome di tag noto restituisce il tipo specifico, come `HTMLButtonElement`: le sue proprietà sono già disponibili.
 cerca: createElement creare elemento nodo button tag HTMLButtonElement append aggiungere dom
+concetto: web.crea-elemento
 livello: base
 prova: compila
-vedi: ts.queryselector-tag
+vedi: ts.queryselector-tag, dom.crea-elemento
 
 Con un nome di tag che non è nell’elenco di quelli noti, il tipo è un generico `HTMLElement`.
 
@@ -224,7 +227,7 @@ cosa: Restituisce una `NodeListOf` tipizzata e mai `null`: convertila con `Array
 cerca: querySelectorAll NodeList elenco elementi Array.from map filter forEach selezionare tutti
 livello: base
 prova: compila
-vedi: ts.queryselector-tag
+vedi: ts.queryselector-tag, dom.query-selector-all
 
 ```ts
 const righe = document.querySelectorAll('li')
@@ -238,7 +241,7 @@ cosa: `dataset` espone gli attributi `data-*`: ogni valore è `string | undefine
 cerca: dataset data- attributo personalizzato data attribute DOMStringMap valore stringa numero
 livello: medio
 prova: compila
-vedi: ts.ricetta-numero-sicuro
+vedi: ts.ricetta-numero-sicuro, dom.dataset-leggi
 
 Per ottenere un numero usa `Number(riga.dataset.id)` dopo aver controllato che il valore ci sia.
 
@@ -270,7 +273,7 @@ cosa: Aggiungendo l’evento alla mappa degli eventi, `addEventListener` conosce
 cerca: CustomEvent evento personalizzato detail DocumentEventMap dispatchEvent tipizzato declare global
 livello: avanzato
 prova: compila
-vedi: ts.declare-global, ts.evento-click
+vedi: ts.declare-global, ts.evento-click, dom.custom-event
 
 ```ts
 interface Contatto {

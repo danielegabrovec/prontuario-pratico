@@ -7,7 +7,7 @@ intro: unittest e doctest della libreria standard (il resoconto va sull’errore
 ## Scrivere un test con unittest {#unittest-base}
 sintassi: class TestNome(unittest.TestCase): def test_cosa(self): …
 cosa: Ogni metodo che inizia con `test` di una classe `TestCase` è un test; `unittest.main` li trova, li esegue e conta i risultati.
-cerca: unittest TestCase test unitario main runner classe test_ asserzioni
+cerca: unittest TestCase test unitario main runner classe test_ asserzioni testare codice
 concetto: test.crea
 livello: base
 vedi: py.unittest-assert-uguale, py.unittest-esegui

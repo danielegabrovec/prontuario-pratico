@@ -157,7 +157,7 @@ cosa: Chiude tutte le finestre e termina l’app; prima di uscire arrivano `befo
 cerca: uscire chiudere terminare exit before-quit will-quit salvare
 concetto: processo.esci
 livello: base
-vedi: electron.window-all-closed
+vedi: electron.window-all-closed, electron.app-relaunch
 
 `app.exit(codice)` esce subito, senza chiudere le finestre né lanciare gli eventi di uscita.
 
@@ -275,4 +275,25 @@ Forge è lo strumento ufficiale: aggiunge gli script `start`, `package` e `make`
 npm init electron-app@latest rubrica-forge
 cd rubrica-forge
 npm start
+```
+
+## Riavviare l’app {#app-relaunch}
+sintassi: app.relaunch() poi app.exit(0)
+cosa: `relaunch` prepara una nuova copia dell’app, che parte quando quella attuale esce; da solo non chiude niente, quindi va seguito da `exit` o `quit`.
+cerca: restart riavvio riavviare relaunch rilanciare reset dopo impostazioni lingua aggiornamento argomenti execPath
+livello: medio
+vedi: electron.app-quit, electron.auto-update
+
+Con `app.exit(0)` si esce subito; con `app.quit()` passano gli eventi di chiusura, che un `close` annullato con `preventDefault` può fermare. Con `args` puoi dare alla nuova copia argomenti diversi.
+
+```js
+// main.js
+const { app, ipcMain } = require('electron')
+
+app.whenReady().then(() => {
+  ipcMain.on('app:riavvia', () => {
+    app.relaunch({ args: process.argv.slice(1).concat(['--riavviata']) })
+    app.exit(0)
+  })
+})
 ```

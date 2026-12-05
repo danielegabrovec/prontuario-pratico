@@ -171,7 +171,7 @@ figlio.stdin.end('ciao')
 risposta: ciao
 ```
 
-## Far parlare il figlio sul terminale del padre {#stdio-inherit}
+## Mostrare l’output del figlio sul terminale {#stdio-inherit}
 sintassi: spawn(programma, argomenti, { stdio: 'inherit' })
 cosa: Con `stdio: 'inherit'` il figlio usa direttamente stdin, stdout e stderr del padre: l’output compare subito, senza passare da Node.
 cerca: stdio inherit ereditare output diretto terminale interattivo pipe ignore
@@ -262,6 +262,7 @@ lavoro
 sintassi: execFile(programma, argomenti, { timeout: millisecondi })
 cosa: Con `timeout` Node termina il figlio dopo il tempo indicato e rifiuta la promessa; `errore.killed` vale `true`.
 cerca: timeout kill uccidere figlio bloccato signal SIGTERM AbortSignal tempo massimo
+concetto: processo.timeout-comando
 livello: medio
 vedi: node.annulla-abort
 

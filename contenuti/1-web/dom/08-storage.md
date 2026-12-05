@@ -95,7 +95,7 @@ console.log(Object.keys(localStorage).sort().join(','))
 lingua,tema
 ```
 
-## Dati che durano quanto la scheda {#session-storage}
+## Salvare dati solo per la scheda aperta {#session-storage}
 sintassi: sessionStorage.setItem(chiave, valore)
 cosa: Ha le stesse funzioni di `localStorage`, ma i dati sono legati alla singola scheda e spariscono quando la chiudi.
 cerca: sessionStorage sessione scheda temporaneo tab dati passo form bozza

@@ -8,7 +8,7 @@ intro: Componenti tipizzati completi: pulsante, elenco generico, tema con contes
 tipo: ricetta
 cosa: Un pulsante che accetta tutte le props di `<button>`, più una variante limitata a tre valori e un formato grande.
 cerca: bottone button componente varianti ComponentProps props tipi riusabile classi
-livello: medio
+livello: base
 prova: esegui
 vedi: tsx.props-componentprops, tsx.props-unione, jsx.classi-unire
 

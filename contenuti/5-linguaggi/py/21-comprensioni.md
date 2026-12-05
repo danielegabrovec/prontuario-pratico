@@ -1,7 +1,7 @@
 ---
 argomento: comprensioni
 titolo: Comprensioni, generatori e itertools
-intro: Comprensioni di liste, dizionari e insiemi, generatori con yield e le funzioni di itertools.
+intro: Comprensioni di liste, dizionari e insiemi, generatori con yield e le funzioni di itertools più usate (le altre sono in «itertools, functools, operator e contextlib»).
 ---
 
 ## Costruire una lista con una comprensione {#comprensione-lista}
@@ -127,7 +127,7 @@ cosa: Una funzione con `yield` è un generatore: restituisce un valore, si ferma
 cerca: yield generator generatore pigro lazy iteratore funzione memoria
 concetto: ciclo.generatore
 livello: medio
-vedi: py.generatore-espressione, py.generatore-yield-from, py.classe-iter
+vedi: py.generatore-espressione, py.generatore-yield-from, py.classe-iter, py.tipi-generatore
 
 Un generatore si consuma una volta: dopo l’ultimo valore è vuoto.
 
@@ -254,8 +254,8 @@ Roma ['Anna']
 
 ## Calcolare totali progressivi con accumulate {#itertools-accumulate}
 sintassi: itertools.accumulate(iterabile, funzione)
-cosa: Restituisce i risultati parziali: per impostazione la somma cumulata, oppure quello che calcola la funzione che passi (`max`, `min`, `operator.mul`).
-cerca: accumulate somma cumulata progressiva running total prefisso itertools
+cosa: Restituisce i risultati parziali: per impostazione la somma cumulata, oppure quello che calcola la funzione che passi (`max`, `min`, `operator.mul`); `initial` aggiunge un valore di partenza.
+cerca: accumulate somma cumulata progressiva running total prefisso itertools massimo progressivo initial saldo
 livello: medio
 
 ```python
@@ -264,11 +264,13 @@ from itertools import accumulate
 minuti = [12, 4, 7, 25]
 print(list(accumulate(minuti)))
 print(list(accumulate(minuti, max)))
+print(list(accumulate([100, -20, 35], initial=0)))
 ```
 
 ```uscita
 [12, 16, 23, 48]
 [12, 12, 12, 25]
+[0, 100, 80, 115]
 ```
 
 ## Scorrere gli elementi a coppie consecutive {#itertools-pairwise}

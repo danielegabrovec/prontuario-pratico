@@ -153,7 +153,7 @@ export default function App() {
 sintassi: type Props = ComponentProps<'button'> & { … }
 cosa: `ComponentProps<'button'>` dà tutte le props di un `<button>` (`type`, `disabled`, `onClick`…): le aggiungi alle tue e giri il resto al tag.
 cerca: ComponentProps tag html button input resto spread attributi tutte le props wrapper
-livello: medio
+livello: base
 prova: esegui
 vedi: react.props-resto
 
@@ -256,7 +256,7 @@ sintassi: gruppi: readonly string[]
 cosa: Con `readonly` il componente promette di non modificare l’array e accetta anche quelli dichiarati `as const`. Un `push` sull’array darebbe errore.
 cerca: readonly array sola lettura as const immutabile props tupla costante elenco fisso
 concetto: lista.sola-lettura
-livello: medio
+livello: base
 prova: esegui
 vedi: react.props-sola-lettura
 
@@ -276,11 +276,11 @@ export default function App() {
 }
 ```
 
-## Passare un componente come prop {#props-componente}
+## Prop che contiene un componente {#props-componente}
 sintassi: icona: ComponentType
 cosa: `ComponentType` descrive un componente funzione o classe. Destrutturalo con l’iniziale maiuscola (`icona: Icona`) per usarlo come tag.
 cerca: ComponentType componente come prop icona tag maiuscola funzione render dinamico
-livello: medio
+livello: base
 prova: esegui
 vedi: react.props-componente
 

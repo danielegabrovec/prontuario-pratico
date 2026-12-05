@@ -32,7 +32,7 @@ Con `--no-tailwind` o `--src-dir` cambi le singole scelte; `--yes` riusa le pref
 npx create-next-app@latest rubrica --ts --app --eslint --no-tailwind --use-npm --import-alias "@/*"
 ```
 
-## Struttura delle cartelle {#struttura-cartelle}
+## Capire le cartelle di un progetto Next.js {#struttura-cartelle}
 cosa: Le cartelle principali di un progetto App Router: `app` per le rotte, `public` per i file statici, `next.config.ts` per la configurazione.
 cerca: albero file cartelle layout page public package.json tsconfig
 livello: base
@@ -70,7 +70,7 @@ rubrica/
 └─ next.config.ts
 ```
 
-## Il layout radice {#layout-radice}
+## Creare il layout radice {#layout-radice}
 sintassi: app/layout.tsx
 cosa: Il file obbligatorio che avvolge tutte le pagine: contiene i tag `html` e `body` e mostra `children`.
 cerca: root layout html body children shell struttura comune
@@ -89,7 +89,7 @@ export default function LayoutRadice({ children }: { children: ReactNode }) {
 }
 ```
 
-## La prima pagina {#prima-pagina}
+## Scrivere la home page {#prima-pagina}
 sintassi: app/page.tsx
 cosa: Il file `page.tsx` di una cartella è la pagina di quell’indirizzo; quello in `app/` è la home `/`.
 cerca: home index pagina iniziale export default componente
@@ -147,7 +147,7 @@ npm run build
 npm run start
 ```
 
-## Gli script di package.json {#script-package}
+## Usare gli script di package.json {#script-package}
 cosa: I quattro script di un progetto Next.js: sviluppo, build, produzione e controllo del codice con ESLint.
 cerca: scripts npm run dev build start lint eslint
 concetto: build.script
@@ -196,7 +196,7 @@ npx next dev --webpack
 npx next build --webpack
 ```
 
-## Il file next.config.ts {#config-ts}
+## Configurare Next.js con next.config.ts {#config-ts}
 sintassi: export default nextConfig
 cosa: La configurazione del progetto in TypeScript: il tipo `NextConfig` suggerisce tutte le opzioni disponibili.
 cerca: configurazione opzioni nextconfig reactStrictMode impostazioni
@@ -215,7 +215,7 @@ const nextConfig: NextConfig = {
 export default nextConfig
 ```
 
-## Rotte tipizzate {#rotte-tipizzate}
+## Controllare i link con le rotte tipizzate {#rotte-tipizzate}
 sintassi: typedRoutes: true
 cosa: Con `typedRoutes` il compilatore controlla gli indirizzi di `Link` e `router.push`: un percorso inesistente diventa un errore di tipo.
 cerca: typed routes link type-safe percorsi errori href
@@ -253,7 +253,7 @@ const nextConfig: NextConfig = {
 export default nextConfig
 ```
 
-## Alias di importazione con @ {#alias-import}
+## Importare con l’alias @/ {#alias-import}
 sintassi: "paths": { "@/*": ["./*"] }
 cosa: L’alias `@/` parte dalla radice del progetto: eviti i percorsi relativi lunghi come `../../../lib/db`.
 cerca: alias paths tsconfig import percorso assoluto baseUrl
@@ -270,7 +270,7 @@ Con la cartella `src/` l’alias punta a `./src/*`.
 }
 ```
 
-## I file statici nella cartella public {#cartella-public}
+## Servire file statici dalla cartella public {#cartella-public}
 cosa: Tutto quello che metti in `public/` è servito dalla radice del sito: `public/logo.svg` diventa `/logo.svg`.
 cerca: static asset immagini favicon robots.txt file pubblici
 livello: base
@@ -284,4 +284,74 @@ import Image from 'next/image'
 export default function Logo() {
   return <Image src='/logo.svg' alt='Logo della rubrica' width={120} height={40} />
 }
+```
+
+## Sviluppare con HTTPS in locale {#dev-https}
+sintassi: next dev --experimental-https
+cosa: Avvia il server di sviluppo su `https://localhost:3000` con un certificato autofirmato: serve per cookie `Secure`, webhook e API del browser che richiedono HTTPS.
+cerca: https ssl certificato localhost secure cookie locale sviluppo tls
+livello: medio
+prova: fermo
+
+Con `--experimental-https-key` e `--experimental-https-cert` usi un certificato tuo. La prima volta può chiedere di installare l’autorità locale.
+
+```bash
+npx next dev --experimental-https
+```
+
+## Lanciare la build con next dev acceso {#cartella-next-dev}
+cosa: Dalla 16 `next dev` scrive in `.next/dev` e `next build` in `.next`: puoi avere il server di sviluppo acceso e lanciare la build senza che si disturbino.
+cerca: .next dev build cartella concorrenti lock distDir output sviluppo produzione insieme
+livello: medio
+prova: fermo
+da: Next.js 16
+
+Aggiungi `.next` al `.gitignore`: la cartella non va mai nel repository.
+
+```text
+.next/
+├─ dev/      <- next dev
+└─ …         <- next build e next start
+```
+
+## Raccogliere i dati per una segnalazione {#next-info}
+sintassi: next info
+cosa: Stampa sistema operativo, versioni di Node, gestore dei pacchetti, Next.js, React e TypeScript: sono le informazioni che servono per aprire una segnalazione.
+cerca: next info versione diagnostica bug report issue ambiente sistema
+livello: base
+prova: fermo
+
+Con `--verbose` raccoglie più dettagli. Incolla l’uscita nella segnalazione su GitHub.
+
+```bash
+npx next info
+```
+
+## Disattivare la telemetria {#telemetria}
+sintassi: next telemetry disable
+cosa: Next.js raccoglie dati anonimi sull’uso; il comando li spegne per l’utente corrente. Per CI e server esiste anche la variabile `NEXT_TELEMETRY_DISABLED=1`.
+cerca: telemetry telemetria privacy anonimo opt-out disabilitare NEXT_TELEMETRY_DISABLED
+livello: base
+prova: fermo
+
+`next telemetry` senza argomenti mostra lo stato attuale e `enable` lo riaccende (esistono anche le opzioni `--enable` e `--disable`).
+
+```bash
+npx next telemetry disable
+```
+
+## Leggere la documentazione dentro node_modules {#docs-locali}
+sintassi: node_modules/next/dist/docs/
+cosa: Il pacchetto `next` include la documentazione della versione installata, in Markdown: funziona offline ed è sempre quella giusta per le API che stai usando.
+cerca: documentazione offline docs locali agents.md versione guide api reference markdown
+livello: medio
+prova: fermo
+
+Utile per gli assistenti di codice: il file `AGENTS.md` dei nuovi progetti li indirizza proprio a questa cartella.
+
+```text
+node_modules/next/dist/docs/
+├─ app/api-reference/    <- funzioni, componenti, configurazione
+├─ app/guides/           <- guide (autenticazione, i18n, test…)
+└─ llms.txt
 ```

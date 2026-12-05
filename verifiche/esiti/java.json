@@ -1,3113 +1,3369 @@
 {
   "java.ordina-contatti": {
-    "impronta": "6d4a7efa9f3a27e185cadc4d29c8eee2e8f90cd542b2d760ab72a84518d0809c",
+    "impronta": "08d53a8396c0c9e5883e71db4b18b9c90e3d86be0ab957cf781a2004e81496af",
     "stato": "eseguito",
     "uscita": "Amato Giulia\nBianchi Anna\nBianchi Luca\nConti Marco",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.conta-parole": {
-    "impronta": "de6bcb815fd8c5e48012587452cd2061baf6acc2e8356c6adceadaa308bbde80",
+    "impronta": "a1c7d25f1b1030e929c607b084ab91022ca62ccb145500a8be6e935343076693",
     "stato": "eseguito",
     "uscita": "cane: 2\ncorre: 1\ndorme: 1\ne: 2\ngatto: 2\nil: 4",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.togli-doppioni": {
-    "impronta": "487e42beb0e84a51a2afee67f0f205b78fc3d7b991a9de2c3bad6e7bbd14298b",
+    "impronta": "ba7106b14a1e830bb75992e350d60dc22404c0664c49c2197c9253a0509bce4f",
     "stato": "eseguito",
     "uscita": "[anna@example.com, marco@example.com, luca@example.com]\nScartate: 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.intero-sicuro": {
-    "impronta": "64a7e6991df190195d2f81dc4c267a8ad8461194ecddb757ade64b572159dece",
+    "impronta": "d3449dc8494bceb29aea37e310a2ec9b61cdd45610d0f9f83de0afee7c03816c",
     "stato": "eseguito",
     "uscita": "[42] -> 42\n[ 7 ] -> 7\n[abc] -> non valido\n[] -> non valido\n[99999999999] -> non valido",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.ricetta-euro": {
-    "impronta": "59b607c04da6d2ce78645959f18bed52814ba63b8b1306cb782fd218460b0333",
+    "impronta": "092186a193d2feab68e0188a70de0b1682075f900ebc77838b3409d32f07bb43",
     "stato": "eseguito",
     "uscita": "Totale: 1.225,49 €\nCon IVA: 1.495,10 €",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.dividi-unisci": {
-    "impronta": "606119f98b810a75c1ea90d1f5d872f2fad7212f7bdf3e70fe7280cabab09692",
+    "impronta": "7133345925f4e69456753e5614aadac0f2b521f1fd7f28c33ea6ccf26fa5d0d6",
     "stato": "eseguito",
     "uscita": "5 campi\n[Anna, Bianchi, anna@example.com, Roma, ]\nAnna;Bianchi;anna@example.com;Roma;\nAnna Bianchi (Roma)",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.raggruppa-citta": {
-    "impronta": "b7a9b6c3ec7fa07c08dd82f3669ca1a134ca5e7c6c4b56582c576bf6e65f35bd",
+    "impronta": "baf9964917c6825bc9530d59122ad2811474e3fe91f3967f648dd29e343371e0",
     "stato": "eseguito",
     "uscita": "Milano: Marco, Luca\nNessuna città: Sara\nRoma: Anna, Davide\nTorino: Giulia",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eta-da-nascita": {
-    "impronta": "f5fe2b4d50793ae972a71e331e026a2cfb34acc43ac67959cd9a538ecbf0f2ef",
+    "impronta": "48a3c67a30c20e0b5311824d5511539a44226b3eaef48b8f53b8e9e9feb410fe",
     "stato": "eseguito",
     "uscita": "Anna: 36\nGiulia: 29\nPaolo: 61",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.leggi-file-righe": {
-    "impronta": "5475814fa7ca85f1d02ccd65e6380f76f2c18137e20119acbabecbb52d6466fd",
+    "impronta": "4caa5aec0044733eb5e52db6bd5b1f2627f1b98c0b3f898f4c04eb3ceabd45b3",
     "stato": "eseguito",
     "uscita": "1. Anna Bianchi\n2. Marco Conti\n3. Giulia Amato",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.min-max-media": {
-    "impronta": "463aabaec618d099466b82879ae21079f5bf8db51d83d52b6b3b4819afe06904",
+    "impronta": "29c4681b15fbc8cbf8ba047d4a570be5426fabda99349ccf488457e0902851df",
     "stato": "eseguito",
     "uscita": "Minimo: 3\nMassimo: 25\nMedia: 11,14",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.palindromo": {
-    "impronta": "33d3d66c3d548d4526fda7c3dae3aa3e070ebacc1df360f464c491ea945117ad",
+    "impronta": "0c91d1cfe914f20a5bbe7041c6577b486685391b56a9d6c6e6dc44ea11bd5587",
     "stato": "eseguito",
     "uscita": "true\ntrue\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.cerca-contatto": {
-    "impronta": "f295da39767397464d492029e9a31bbfaaf4921980bc8ccc76670357f642d58c",
+    "impronta": "e87ce76f1285eeda9995c028cfdfe9614843dc1ae6267c0dabbc07c0781de751",
     "stato": "eseguito",
     "uscita": "Giulia Amato: 333 000 0103\nSara: non trovato",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.slug-titolo": {
-    "impronta": "cec4638da23ecc3c9b63d37317db40e2f45cb564d4b75ac12718688dd028ca67",
+    "impronta": "5d7faec9f9d184fec48204baa2e879d632ddec1be276b0be6150d3ceb2b3bf1a",
     "stato": "eseguito",
     "uscita": "perche-java-e-cosi-diffuso\nguida-rapida-liste-mappe",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.tabella-rubrica": {
-    "impronta": "caf8c436dde35362942e8af6b05439e6a5f8c878f635e0607acfa0fdf526ebd4",
+    "impronta": "5295db6f8bb120a3074722878544d2ec1592dfe8b931d87dcd27e1e64683b400",
     "stato": "eseguito",
     "uscita": "Nome     Cognome  Telefono\n-------------------------------\nAnna     Bianchi  333 000 0101\nMarco    Conti    333 000 0102\nGiulia   Amato    333 000 0103",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.crivello-primi": {
-    "impronta": "03cd8cd3738d6cadfb8897b49deecd437d887729cece6c6acf661f65efb5277d",
+    "impronta": "cbaa9d1d3e9e64b0fe4089bd7e1a8e5dafecd7c3eb4d81312df24f4ee881496b",
     "stato": "eseguito",
     "uscita": "[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-di-oggi": {
-    "impronta": "efdb5b447a5af04de10e61538968d028ba0863ff351dc01dd725a1acd670188a",
+    "impronta": "56b52e8636acf7d87245ebbd5babe99e18077e186c0d67bafe7d6436b1d1b71b",
     "stato": "eseguito",
-    "uscita": "Oggi è sabato 5 dicembre 2026, 18:41",
+    "uscita": "Oggi è sabato 5 dicembre 2026, 22:24",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.programma-minimo": {
-    "impronta": "3ae10d768f1da2350fc2f76ea105d928955350bc4883d05d356e90edcaafa21d",
+    "impronta": "f779f2c3cd18b1540e50528809678def29df57157b2bd603c67929f47f35c0ea",
     "stato": "eseguito",
     "uscita": "Programma avviato",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.main-semplificato": {
-    "impronta": "bcb6bdc2fd398cb64b9a9a2b8c1753fc205c7d1fbe243da6b4189a01ed0c414d",
+    "impronta": "f48f5018773656e1c2db95b8f18c912fb0356110c3c79074cdec73341c8ba8c8",
     "stato": "eseguito",
     "uscita": "Ciao, Anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stampa-println": {
-    "impronta": "5a909592e37b1e7964223a38069dfc81d3bd56375f1beb7c3107d8b2f9817c92",
+    "impronta": "fbbcd1d305cdb90d30e4b6c96ca282c30382d0ae7ab0a3227830513e7efeba5b",
     "stato": "eseguito",
     "uscita": "Anna ha 34 anni\n\n35",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stampa-print": {
-    "impronta": "5903f13e5ffd8b60aaeb1843775428a1981df9e228ed68d1c0327dbb540c8bf7",
+    "impronta": "11acf704a2ad3a4aa7589e8b287f303f10733067157d625ca4e389b1a4ae816c",
     "stato": "eseguito",
     "uscita": "Caricamento... fatto",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stampa-printf": {
-    "impronta": "e79244471820b1e7c1996f70fc9805d98a4fc4fab19e11f557d9e227d8bf57de",
+    "impronta": "eb5b3e14bab9a344666015298b8b12cb127aad50c2c28c07f051864f6d53a847",
     "stato": "eseguito",
     "uscita": "Anna: 3 chiamate, 12,50 minuti",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stampa-io": {
-    "impronta": "f33e92b9a78b9a3f54ccc390b35e3839f795b51524644852e1bf48b1d1a7f2a3",
+    "impronta": "71b6289299bf525995ef7ac8263310703831f91d8ae002531d96324e561ce04b",
     "stato": "eseguito",
     "uscita": "Ciao dalla classe IO\nSenza a capo",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.leggi-riga": {
-    "impronta": "660f51fcd9289eb0aae369261de3a49efc3e63801788b6a722b4ec0087554a65",
+    "impronta": "08e3f029174086316268e79c3b595bc0e3a47871d9b2792876d01f5de4dfbbd4",
     "stato": "eseguito",
     "uscita": "Nessun input",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.argomenti-args": {
-    "impronta": "4b8a67fe709a1375e9b94d1a834bc10483383a37806691228bfc9edfb18b8f8e",
+    "impronta": "a689a02869b67b5391b79f428810918c599062e7b92f161f20ab80b3261c25aa",
     "stato": "eseguito",
     "uscita": "Ricevuti 0 argomenti",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stampa-errore": {
-    "impronta": "8c453ff84d7b758f515af018373bc5d4b6ced949d85f4b49e99d642dd08f54c1",
+    "impronta": "0e69e2821580d6ff244a5f06ba10024eb7f86976c1a4e9176ea72ed40b16ba72",
     "stato": "eseguito",
     "uscita": "Fine",
     "avvisi": "Attenzione: file non trovato",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.esci-programma": {
-    "impronta": "022697a670d3b268cca73abeb12088fcff9e63317aaab2a04f9b83ba3d760fa5",
+    "impronta": "896280d313d9b738458454a3ca7c6804a5efd1165a66a21e23472b7b631f0365",
     "stato": "eseguito",
     "uscita": "Controllo i dati\nNessun dato da elaborare",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.commenti": {
-    "impronta": "63b76b2f633d216cec88eeb8559dc5b74d812ee34a9b60e09af8ed6ab429cd71",
+    "impronta": "18685e8e27722565d916d910e98726276706da7f3ae91289d68165736f649773",
     "stato": "eseguito",
     "uscita": "7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.javadoc": {
-    "impronta": "01c4b1b54531ac249259cfae7935f36a9ce73b81a7686f16fdf7c74ce03c5b01",
+    "impronta": "89d585f6c9e8474b05dd52a5a92443ddd49bdc0485bacb1100351ce26929e547",
     "stato": "eseguito",
     "uscita": "12.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.versione-java": {
-    "impronta": "686b3e1331325186c4e5aa17898015059e581f2f1f2e5670e305dc49e68dea96",
+    "impronta": "2015110ceea542b59434b72613bd57adb65a71ef3310305f8d424dd7582fe4f0",
     "stato": "eseguito",
     "uscita": "25",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.variabile-dichiara": {
-    "impronta": "84a600c1e3a57f774871235e704c083df5d9efc3376ab83061cbac226448f18b",
+    "impronta": "9d56817b4916fd7783730dbac67ad1038690b284ab386b4b8e58ff90589f7e96",
     "stato": "eseguito",
     "uscita": "Anna 25 19.5 true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.tipi-primitivi": {
-    "impronta": "5b168711d9e075810364c939303b400d1f9c9271484285e9ba33e731bdb6eecb",
+    "impronta": "9e82201bdf590940a62fc70c6a86362232d6db78f943b29156f3c9249564aa8b",
     "stato": "eseguito",
     "uscita": "127\n32767\n2147483647\n9223372036854775807\n1.7976931348623157E308",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.variabile-var": {
-    "impronta": "ada44af8e275fa384200a658a6674dcf781095b68de568e01a414a550281ba04",
+    "impronta": "8cf14ae091d71562529602f57e2571e04fccfecad9da1b0c4d916dcaa6df73a4",
     "stato": "eseguito",
     "uscita": "4 [3]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.costante-final": {
-    "impronta": "d07f1af52394c5ffe6601d3fb4fe06fa8745ff84e9cb2e9de228eb0b0aa7e68f",
+    "impronta": "8b89e9ada7b731967a3bcd9512f8cee6e321fde0bef6f9247310ac9d9bd0f778",
     "stato": "eseguito",
     "uscita": "100 [Anna]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.costante-static-final": {
-    "impronta": "60c2eb21889ed36db189e6adb02389dac97dd4003c8a50319096707cfe63fde2",
+    "impronta": "8c6dd432736472e1aed8d5bbb899128bbe8ad639061714c8fc2fe0f78cac8937",
     "stato": "eseguito",
     "uscita": "122.0 EUR",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.cast-numerici": {
-    "impronta": "cf310e8430e25d18fdc674c86ed10f74ae8770adb24294fcdb1698b5efcf6c50",
+    "impronta": "0eec9a36e54c6e744843806c6ab919bf46941768c7fd82c431273af70bbfec82",
     "stato": "eseguito",
     "uscita": "7.0 9 -56",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.autoboxing": {
-    "impronta": "0219fc11e585ab4d2c111c88a4ac4a0ccb6de04353e11b680a542b72e421600c",
+    "impronta": "cda9cd514833a460d362d2fe5cf59dba664436d3f2e80b387f4b441e2163744b",
     "stato": "eseguito",
     "uscita": "13",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.valore-nullo": {
-    "impronta": "d640ef2a7dd6473de2a0601de5cb5040595a8010b40493aecabf61fbc995d4f7",
+    "impronta": "85f700fabdf1c8daffbebe8088630f9eace69d378fa8a402ae599ec0ad20d3c2",
     "stato": "eseguito",
     "uscita": "null\nnull non diventa int",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.controlla-nullo": {
-    "impronta": "77d60d414b86feef540bd716668a768770dd59c5203298df74eb16be8341ed9d",
+    "impronta": "a9984bb52c21e1f4567c9a8117f44c0c5b3d41881ea77cb671f9c615a129bdfc",
     "stato": "eseguito",
     "uscita": "true\ntrue\nla città è obbligatoria",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.valore-di-riserva": {
-    "impronta": "df772636317a01771b3c91b46507d5b68c5ddad635ea76ce73c8e44366c46028",
+    "impronta": "3f6fab2e51a8134f7a010adaa7bf9cc462166cca43bfa63faec953790c196af6",
     "stato": "eseguito",
     "uscita": "sconosciuta",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.tipo-char": {
-    "impronta": "2fabce16350275015e66f9e3599177696f6d40a3a0393eb3ef71a73157819f6f",
+    "impronta": "b2632cddfc18252801d528aa50f59fe00e0919ceb8f0456a9e11043cb3438d78",
     "stato": "eseguito",
     "uscita": "65 B\ntrue false",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.letterali-numerici": {
-    "impronta": "053933e0970feca48e6c76c8ab94aea914dd76895ffe4ad09b3ee06c46cf37a4",
+    "impronta": "0a6557ccebbcbf06a51fc1c6fc3deb049471ffcb1ef36cabd7d1abd935db7457",
     "stato": "eseguito",
     "uscita": "3000000000 3.14 255 10",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.tipo-di": {
-    "impronta": "b5296d82dc78cdc2279f9f1f062c4301253dfd3dcf704301b8c957c713236cd7",
+    "impronta": "bd276c568855f98947198eb7728a1479153b9c75786aabc394699eb01701ce6d",
     "stato": "eseguito",
     "uscita": "Integer\nDouble\nString\nCharacter\nBoolean",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-in-numero": {
-    "impronta": "00adc02880ff93642b2a0c0a2ca6273590f7a3b293d3e2802b95f5a4a77bcd8e",
+    "impronta": "0c21d7aead32bb269149e2636ec510081722a82d1729b63c68869886bfddb13b",
     "stato": "eseguito",
     "uscita": "43\n7.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-in-testo": {
-    "impronta": "caf41e5d5b6322b4db344266590d481cd491dd4e3dc5b40ae186439dd15361c7",
+    "impronta": "d184fa6c84e3dc5490c22a1e4aac3512427c9d907bbfff31fbeb06c577ea84b8",
     "stato": "eseguito",
     "uscita": "2\nff",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.valori-iniziali": {
-    "impronta": "c7d810b926d80415ac44dd48be030ab3636974ea7b7ec57231cdf8ce2eaa16b1",
+    "impronta": "9b6731f17a020e7816a2e0cf8698202ba6408b6522b73dadaee7816031f91c74",
     "stato": "eseguito",
     "uscita": "[0, 0, 0]\n[false, false]\n[null, null]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-aritmetici": {
-    "impronta": "c24f838a287c9d0382e2f37d20eedc850a74c443ca543e54cdcba1b222ef77c5",
+    "impronta": "f3f73c6596b1fb3427e4ab985071426db0285675485dc9b6e5fd4ea6a9bf96ef",
     "stato": "eseguito",
     "uscita": "9\n14\n3.5\n1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-divisione-intera": {
-    "impronta": "9d47b76e04cf1b4b261781fbb9e27db87371203324a92fa30448890864a39037",
+    "impronta": "0b72c60b9fb23328ca3e017bf9365ce78b0588021a2d8b6eb1e49f9042996042",
     "stato": "eseguito",
     "uscita": "3\n3.5\n3.5",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-divisione-zero": {
-    "impronta": "bb1e14db51ffcaf2aff7f134e2c5efcb94cf10ace34d7e0f03e92368ff007d1a",
+    "impronta": "e7a6ccd3b8397a748fd2e9d7292c7f85c3c36117b05ff723f5e0e89b04e30729",
     "stato": "eseguito",
     "uscita": "Infinity\nNaN\n/ by zero",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-resto": {
-    "impronta": "bb2f1685602cc396a8acb4f7448d7ed38851713b324d93a128552351d4c154da",
+    "impronta": "a9e44737d807df5852ec4ee9b6636558653cc9ce4fbf1285929218c353ee9ac2",
     "stato": "eseguito",
     "uscita": "2\n-1\n2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-pari": {
-    "impronta": "f28c36d35762b0061bb5350b3e1517537abbd56e33b427d750363140a996dbd9",
+    "impronta": "6a9db33a1c309dfb39a2404191c8fdc29418e164af375a3a79763d96c84c757f",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-incrementa": {
-    "impronta": "930f94e73de9317e1925809a86251e299a9b73245513c17e0454722b8cd6b9a5",
+    "impronta": "e59ae495d2bd6f3e6fbf8a94f49ca4b5e1a121e7ccd7ba954fb8d89b4f5f4d9a",
     "stato": "eseguito",
     "uscita": "16 17",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-confronto": {
-    "impronta": "2db72f9ed20800b1e352dc62d2b8e9c9b9ea71f2f1bb5fa0011b58551c4c7215",
+    "impronta": "f489999c2c382ffd73dd8bfb30a902abdf07cfa3ee357bc1a48a29ea54d3d781",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-equals": {
-    "impronta": "865b65e2b8a45683dd1ac23e6bd2292cae521e860fc1ee810f826f4a7f7caf8c",
+    "impronta": "4ed7087ab6964a3cb173e6ce83cc1ec879704cf1cd54e5db03bfa045f7549834",
     "stato": "eseguito",
     "uscita": "false\ntrue\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-logici": {
-    "impronta": "44130234b704564cc92f3ba0ea2f84fb5d9c116e6fe2b8bb0a8d9dff8958f192",
+    "impronta": "1882c8c223c9f2bdfe40fe49b155e789a9739e8bacc1f5f4643bb4904f6e9ac1",
     "stato": "eseguito",
     "uscita": "false\ntrue\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-bit": {
-    "impronta": "dcf766ed9e4dc1cfb3dd4338fa4e2bdc68d8fe742869c477680e861fb864498d",
+    "impronta": "7065d94a84e93092869031decb7dd54f7316f157c2d84501baee0c543c5761ce",
     "stato": "eseguito",
     "uscita": "8\n14\n6\n8\n11",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-ternario": {
-    "impronta": "bbc29162be72407aeb6700520c5f6dba5f76759042111a6405f4c7a6620d2f58",
+    "impronta": "8781594c374232fcc987899a6df1a3de2fdc3d8cde21a9d81ed0834630a551c9",
     "stato": "eseguito",
     "uscita": "minorenne",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.op-instanceof": {
-    "impronta": "fd2ba28efc01e97ed0da86e0d895734da6f05c843c3ec7ec64426b75206db611",
+    "impronta": "0d313febd00fd8f94c7524fee8974b078563e73318d497ee9c511c51d7326811",
     "stato": "eseguito",
     "uscita": "ANNA\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-immutabile": {
-    "impronta": "264f1cb4850232989993332c25e76b608b564cf20393fedd60503bb2d6aa8d80",
+    "impronta": "250c3eb4f9fe7a81e55c627199daa4554cd83bc399e40e688e13a578f720aeaa",
     "stato": "eseguito",
     "uscita": "anna\nANNA",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-concatena": {
-    "impronta": "685b2062a014fc4c726de390ebd613721d5f69524f7d7b0d30c4f6349d19b6dd",
+    "impronta": "9449ed7fd71ccbd851ca54bdb0c6677914a6376cb3b234e092b4f117ce31e18b",
     "stato": "eseguito",
     "uscita": "Anna Bianchi\nAnna Bianchi\nTotale: 34\nTotale: 7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-stringbuilder": {
-    "impronta": "6ae2849929054989caa79792a03510dadb377b187710b29cc68b0039cee258e8",
+    "impronta": "ad61a1d5446cbf87bf393583c641d5db0a02077545c324c16c7bb5294199167d",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-lunghezza": {
-    "impronta": "32cd9e4871afc0fa91e69ae8e43180cb7991d8cccfd9e52e2ebb6f8d7eb70135",
+    "impronta": "6a307aa7069a8bab59d26a1f8a7f603a3a623edbf1fc4758b33f2de4734dff67",
     "stato": "eseguito",
     "uscita": "6\n2 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-charat": {
-    "impronta": "a5587abd192fe84840b638fbec00c1ee2073b41b98dd1cb556cdcf59c2b92a34",
+    "impronta": "449356019c55a12f130a4d2496de53d27088bfe9ffd4f2dd2601b574c1adfdb2",
     "stato": "eseguito",
     "uscita": "A\na",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-substring": {
-    "impronta": "4c43d7cccc99515ac6bdbe4abc9276c88bc43682b8c520dd1116d7ae2d9b99b1",
+    "impronta": "8a9ff2521cc2007c582ce02de1e7d4d0fdfaa99a8e31c22dfb015afa13ec035c",
     "stato": "eseguito",
     "uscita": "Anna\nBianchi",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-indexof": {
-    "impronta": "5341b7f49b81c0a3ad6456bf7321049e7afa6a9ba058a3f93ec27589fbdfedfd",
+    "impronta": "17fe60b63f7300ace3c5c48ae3162fddcfaff185223987af161d72f6242330ce",
     "stato": "eseguito",
     "uscita": "1\n3\n3\n-1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-contains": {
-    "impronta": "6ceeb25e0a5fff6d5bad86e0942bc7e3cdd871ec9c60ec62827d32b2fd0de8a4",
+    "impronta": "73f612e7d477a96c8883d788c157a9382dd9891e1e64b8f2e5108ea6ad9d48e2",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-startswith": {
-    "impronta": "86361e99bc2518242f144651adc6a1649a3d133ab8fb5b1ae4b100771eef601e",
+    "impronta": "e1e1317d44180b35d2f5393e258f63e8287b0ae81a3e1b851d18f4a476f13c9f",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-endswith": {
-    "impronta": "c4019fd27371d7b07b74bc1e2ede848666db417165f38155ff628af4a48cfad9",
+    "impronta": "73aab264c6957e8f6c8679f4524a8da3107b89db08f96807518411e540c22c80",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-replace": {
-    "impronta": "9c614cb98c6baaa456ad1e86cae292aab9195c8263155f6e2dca30ccdad4a4b3",
+    "impronta": "e4b9283c0c05476f8846a64692197066e18502067a231573d58d99c2c13a7eb2",
     "stato": "eseguito",
     "uscita": "333-000-0101\n### ### ####\n333 900 0101",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-split": {
-    "impronta": "bedc5ca746cfd87f5df874af971e60b5dee02d37a61d58f0841bff0ac04e8bf1",
+    "impronta": "18145489c9044ae5f6a9ddc4a0dd92415e7195820f26d81cbc71291499d53190",
     "stato": "eseguito",
     "uscita": "[Anna, Marco, , Luca]\n[Anna, Marco, , Luca, ]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-join": {
-    "impronta": "f0a611bcc9a14a638fa595c4f79379456edd80c89f591069856bbae1b3791cc9",
+    "impronta": "138c5992cea693eccc0f43e4a7f01d7e1c05f5a1e7c9dff49be3e602c959b2dc",
     "stato": "eseguito",
     "uscita": "Anna, Marco, Giulia\na-b-c",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-maiuscolo": {
-    "impronta": "d95464d001df70977018c9767b0a843f203d625d7664bf8c57098769476992b3",
+    "impronta": "d41762ce06c8369b6e64612511d722fa6ff86aa7e1006615e8bd875413f1aa53",
     "stato": "eseguito",
     "uscita": "GIULIA AMATO",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-minuscolo": {
-    "impronta": "9accd1308172eb2a6fd688538fe80f555ad6fb5887c1c0a419ddff9daf0d3231",
+    "impronta": "ac8e70b4e9318912052836259957169c49bdabd91eca5388874329b72ca89b8c",
     "stato": "eseguito",
     "uscita": "anna.bianchi@example.com",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-strip": {
-    "impronta": "473cfe890f93f8a2bc452bba8cbc450a916ee89f4956dc95447365edcd5278b6",
+    "impronta": "27e8d190b3cea6f2e2449f9c39375baa57ddd320219c2def24f30766415735fd",
     "stato": "eseguito",
     "uscita": "[ciao]\n[ciao  ]\n[  ciao]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-vuoto": {
-    "impronta": "d9c0a37de6bbdc359030dbe60fb157e6b7b734c560dcac84b6591a28fccf0fe1",
+    "impronta": "edb8e0afd3c6b1890b8f92c1f2b7a483a1ff8b43982140b33d3d87da0a359cae",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-repeat": {
-    "impronta": "4ce45ab05a710a504137029c460a3d45807142cc71bb74d26db0b7aba793c47a",
+    "impronta": "dbaf3d8523530cce77a895404624e346feb1c49da123a37966acad04d04d8562",
     "stato": "eseguito",
     "uscita": "ababab\n------------",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-ignora-maiuscole": {
-    "impronta": "08b76584ca28c3c69fcf1f596f0fe60514c30ee85763075eaae82b564fa2dd8f",
+    "impronta": "0e2697cb675d83bd63eba259d5bfc26012d74d886aa0bb5b5879dc5709273d6c",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-compareto": {
-    "impronta": "bda982068ad8af59ac8359f0082435a604eabe73f8b648da2b24e5c9768efb63",
+    "impronta": "643fc562905f7f5138abca52f38576d43055601f3544e926b4a89453e8095024",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-format": {
-    "impronta": "ebb507fcdc78a1975458fe78af8d2d8bfb90197df9fa6f77aa8ef4387459b8f7",
+    "impronta": "12c60b0e9982e62402e360636ab83076a62a1c48a74e530fbd237e291942a7a4",
     "stato": "eseguito",
     "uscita": "Anna: 3 chiamate, 12,5 minuti\n1.234.567,89",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-formatted": {
-    "impronta": "c988aebf1e8071d21f95aae18b1da744461f42d1d4a3dcc425782130e2584025",
+    "impronta": "80e2990ece96f890d1208f708cab677bb2ea8b7c8f4e9e84621ae2233b4f2102",
     "stato": "eseguito",
     "uscita": "Marco ha 41 anni",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-text-block": {
-    "impronta": "2d587f0d63f0ce5967d002ee6668c6526d12c2e4dc89e5e65de80b8fa4e22004",
+    "impronta": "f93fb3e850ad655cf3aa2362db8b212e04697b2d67fa7a72935dcf0511cd98f4",
     "stato": "eseguito",
     "uscita": "{\n  \"nome\": \"Anna\"\n}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-lines": {
-    "impronta": "688baa9ff5cdace5e56832b9c5efebfca3d457111374c97d13280179109492ae",
+    "impronta": "2c9c6015ac2da70081576c1c3556b2077e736c112225a7b92f7cbec81d7fe0df",
     "stato": "eseguito",
     "uscita": "3\n[uno, due, tre]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-scorri": {
-    "impronta": "579ebc6a078647c36dba407272be30fc9957e6c5b1cdf140566ef84b81e2d0c5",
+    "impronta": "2b3bdd30198d3bd77d95ee7be66823251033af327965d5218d962a31f2b846c3",
     "stato": "eseguito",
     "uscita": "c-i-a-o-",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-conta-carattere": {
-    "impronta": "d44e7d7acfe97f0af2f1f0f5615021edce473940c3394af07c029baf0a2b1556",
+    "impronta": "8d2425125a90bc3bb72041e95f41236583b2b7e539ec791ca3e213095e322630",
     "stato": "eseguito",
     "uscita": "2 4",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-inverti": {
-    "impronta": "bae104676f18d29b6d5707ea533d110ee3f2f16c1b00b5e5fd807441db8b64eb",
+    "impronta": "a04b18ff22500330a848ea037e57a78665e078c5c00e2569d3196835137e3e5f",
     "stato": "eseguito",
     "uscita": "ihcnaiB annA",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-riempi": {
-    "impronta": "74bcd00d1f37dd4ce116f843615933971f22de9b494f3b4423346f03efc3a1dc",
+    "impronta": "0538dd72a41161e5fb040e71c1e53e3f331c8c3e7c4297ad85ffe2f5588b81b9",
     "stato": "eseguito",
     "uscita": "Anna    |   Marco|00042\nLuca    |    Sara|00007",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-iniziale-maiuscola": {
-    "impronta": "bc0c9e40f6661ecdb99bf2dfc8a5c8b7a2ba4e8640557ec5ecc3d894f3dfa979",
+    "impronta": "80a1e2dc3043a58446618ffced94c82ef93184a04cb0342b0665e3a023203f43",
     "stato": "eseguito",
     "uscita": "Elena",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-byte": {
-    "impronta": "b102adbf59f2463ecd642f2d6e4eac4378915406b3b15347db6dbf606e45cd91",
+    "impronta": "21647677cd090f99e0fde7f1da24cb9d20e8ca4f2c8b5829701e3319a96876b5",
     "stato": "eseguito",
     "uscita": "6 7\nperché",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-escape": {
-    "impronta": "971d7e8b8ef582b16fd8d17e54b1d9fbaf91782691fabf4b12353d51c88c84cb",
+    "impronta": "475b2229a2e42d58abea9f6dd23affb4cc9687e2525bd1a7f6dd6ccf034bd248",
     "stato": "eseguito",
     "uscita": "Riga 1\nRiga 2\nNome:\tAnna\nDisse \"ciao\" in C:\\dati\ncaffè",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.testo-senza-accenti": {
-    "impronta": "8fd27e31532df6b46d99b6f0f29d09978349537560a92839905d2f4d0d2fe556",
+    "impronta": "b53d4756bd0a6e913dfdd676f8d9add3494e31a0800f22ff85e7035fa7207f47",
     "stato": "eseguito",
     "uscita": "perche e gia cosi",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-arrotonda": {
-    "impronta": "17da7b941fad98dc5f1ec9cbda62a5c7640ce624fcdf6fd2b50432c5c80cf966",
+    "impronta": "be57b6e2bc9ee2263b6717850f8feb7572d54ba9895424cce4a2ef5580e7eaea",
     "stato": "eseguito",
     "uscita": "2\n3\n-2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-floor": {
-    "impronta": "fcde4f1ad6292f8215d4a6b25baaef6dfc794b0020889f165bf15c6f4a9394c6",
+    "impronta": "5950fedd754ff40c25b901d705e7d27007fe829523291c7b8e65c685646b8f77",
     "stato": "eseguito",
     "uscita": "2.0\n-3.0\n9",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-ceil": {
-    "impronta": "5ee74675d40ca873b101cab69f1239c2fcf723d2783277c641da1dcbc784012e",
+    "impronta": "7c0537bbb081bc554eddd46b9138a296dc849acd19a45955f3d554a1bddcfad6",
     "stato": "eseguito",
     "uscita": "3.0\n-2.0\n3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-decimali": {
-    "impronta": "ab16a17490bd1b636a0100596cdf89e45bdbf389a04407c22dd419a4f1d9d767",
+    "impronta": "9349ffecc5a5c32f01b24ad4a716a215c506ddc13095fb7f109f7f70f0880462",
     "stato": "eseguito",
     "uscita": "3,14\n3.14",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-abs": {
-    "impronta": "813a923638c72ac9ffc3cd0b9adb73c4500f6838ba52a5c7065569d14037b957",
+    "impronta": "2b06337cd94092cd77cc49a375a03af62eda7dca8aaaf4c61f8782d5ef58796a",
     "stato": "eseguito",
     "uscita": "7\n3.5",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-max-min": {
-    "impronta": "c6fc83274ba502abe2f8ce3fe0c65f19d1fed2965eff595be24dc1d28e52926a",
+    "impronta": "1d0997ceda9610ba7bc86c7febd60d4a7be91a6a9d04a65f597cf082970a9ff2",
     "stato": "eseguito",
     "uscita": "9\n3\n8",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-sqrt": {
-    "impronta": "d7958cb1c3aba23aa1a414bea7fe2ee15e71f19a3be68da7a502fd5355c054d2",
+    "impronta": "766ee6d235fccc490c53432a9eee2bdcebef5f91f91d81bf794582b7a7b33447",
     "stato": "eseguito",
     "uscita": "4.0\n1.4142135623730951\n3.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-pow": {
-    "impronta": "cbfec206c9bb69a98552e9b8c59ea38f4dd2494f5381d6484d26fa2a81fe2c5b",
+    "impronta": "d1641996e0363ebfff7721adce833ace80e1595e5d269e6bab1e8b1d132de64e",
     "stato": "eseguito",
     "uscita": "1024.0\n125\n0.01",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-clamp": {
-    "impronta": "338bfa9430a3a9246b6832a81d36033b786b94e1e2d025edd1087b6dc2e72972",
+    "impronta": "f617a0f8be198194b917e24a2b4427be77d0ad4f8e3b2855cd88d8d4a1813ad7",
     "stato": "eseguito",
     "uscita": "10\n0\n7.5",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-media": {
-    "impronta": "ad2b5101e068ad3f860fdd6d7d955685b9f51e6f563daa0d0c12be3fe9d9a46d",
+    "impronta": "e1c39754f2a1c6f50e5fd509e08f7095a04a59d6dc07f43ad213e12d02c16378",
     "stato": "eseguito",
     "uscita": "7.5\n7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-casuale": {
-    "impronta": "388a9fa80f274811da3e910ad8c04daeee8834eb477793856dbcc651be235ec6",
+    "impronta": "016ce2eb332791b30576c26d84da5d7cc00d11d352a971a652e5d7db310a9854",
     "stato": "eseguito",
-    "uscita": "0.9484346065306916\n30",
+    "uscita": "0.7341337495488438\n30",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-casuale-intervallo": {
-    "impronta": "37e3d680ea1b8114629a1045a844d0f218d154d8d7c54943058525c3524800b9",
+    "impronta": "16accb96719250257c404194654a254d7d4163ac4c4bf407a577d38ab15a0e20",
     "stato": "eseguito",
-    "uscita": "Dado: 5",
+    "uscita": "Dado: 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-valido": {
-    "impronta": "fd93147731eecc7ec5846145e5ded97b072c86cc3d7ea19f7711d9fbc18de211",
+    "impronta": "830300f157f8d3d422d4306457888af32a78744b895f76b2cd25e019f01affcd",
     "stato": "eseguito",
     "uscita": "true false false",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-basi": {
-    "impronta": "39b3cde8bd638c83fe313fa57073b7a7f7ec614f82a9322af5dee8de39d7be98",
+    "impronta": "1cf80d0a0e29f78cb4655cdeccd39bed1f52e9c1461949fbeab706681d05bb18",
     "stato": "eseguito",
     "uscita": "1010\nff\n255\n10",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-overflow": {
-    "impronta": "dca1038f59abc02bfce45de1b0e1eeef0f7badf49502797cf4b103b90be32bcf",
+    "impronta": "3867c8877a54a647942594c15cd8b30a0f6027fb06055848a5cb91783556ea22",
     "stato": "eseguito",
     "uscita": "-2147483648\ninteger overflow",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-precisione": {
-    "impronta": "842d8e222f917b921efa1ef6d364e9d63e7b316671ee65160672d113c1d4335d",
+    "impronta": "7fa6713b8341ee8fcf992e8678c566962908101a5d83387afb7af42b9589c3ce",
     "stato": "eseguito",
     "uscita": "0.30000000000000004\ntrue\n0.3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-bigdecimal": {
-    "impronta": "673b3585267644f08dd470a72ff0115f42444bab1f2fa9891164833d98253466",
+    "impronta": "9a0aa6e50195c84e5e7961c53ddacbedd84cbe4789a26535a6bedc5ad1a22068",
     "stato": "eseguito",
     "uscita": "73.1634\n73.16",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-bigdecimal-dividi": {
-    "impronta": "1e23960b83a7670bd7f1c76c3886cfaffbe7a07824dec4024fc991af25b914c8",
+    "impronta": "3f8653e1a0df7306521b058c1c2b131b090483f7f3b652389b6fba7a5c3465a1",
     "stato": "eseguito",
     "uscita": "3.33\nfalse true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-formatta": {
-    "impronta": "eecf33e368996736988e759099ce6bcb6c7f0f7992c60df00e9dfbeb35b15d25",
+    "impronta": "14ded2991d2aeda8cf4639704e5b2e86ba655fb023dd7ec98f65028d0282ee81",
     "stato": "eseguito",
     "uscita": "1.234.567,891\n25%",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.numero-valuta": {
-    "impronta": "d8e1ebb375f513fb2585d6f3b4ef199abdba5542f2ae1e9542fcbd2bcbea6511",
+    "impronta": "aca407cc7c5b8c605c5adf6916605f1c4188fefdd73293b93c9234478f972b73",
     "stato": "eseguito",
     "uscita": "1.234,50 €\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-oggi": {
-    "impronta": "f03225a00dee2fccec12d3e24409d834c4c3c1544e245313032f439267877d99",
+    "impronta": "1e206c50c7a92b27e4c8223ce0a00413e6d1c885a37166a6a7f33f4589b8458d",
     "stato": "eseguito",
     "uscita": "2026-12-05",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-adesso": {
-    "impronta": "ecb847555cbf81cfa20097669821ea6e155c3283ffef57b6a9fbe655ba214291",
+    "impronta": "55a59fc9ba6448bdb6d87f7e44a7df6bef0a52ee59cff981aeb07709100dfcbb",
     "stato": "eseguito",
-    "uscita": "2026-12-05T18:42:00.964139300",
+    "uscita": "2026-12-05T22:24:37.977090500",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-crea": {
-    "impronta": "fd6f0bbbb7e10ace64a1844c0ffa0e4cf31a8a2b780c3022a6ecfb36d6d04ef9",
+    "impronta": "2e4cfcf6efc75f4a18077aa10f86eb884f26830e858c80308f7a3092cc5d3ad6",
     "stato": "eseguito",
     "uscita": "2027-05-03\n2027-05-03T14:30",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-leggi": {
-    "impronta": "c328a083bdd8b5659721ef0437a6426d43f15801048d289b86b703c89d8387f7",
+    "impronta": "1e03ddcc3552771b901b307fb2646f04e6d2a856f5129890162d8d18ba6817cd",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-formatta": {
-    "impronta": "12aac446a021076bd98a71d2c6cf0c5a829b32a0ed83ecb1588d945560a7150b",
+    "impronta": "baf94d57476dd8b15f45de0cd62769d3e70baf24d1f0bc4491e35af909eb6fd3",
     "stato": "eseguito",
     "uscita": "03/05/2027\nlunedì 3 maggio 2027",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-aggiungi": {
-    "impronta": "3561519905e534f09c6aa33c022468020b18d8faa9f8be6f3d99ea9fdd59ad1d",
+    "impronta": "9f75f155609b18d587d2c8b3c8f55635c391ba109ccd222651bea2cf8f519819",
     "stato": "eseguito",
     "uscita": "2027-06-02\n2027-06-03\n2027-02-28",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-differenza": {
-    "impronta": "a903ed382013f196d70e5419c11f5bd7428728fab07318a6a9f6f46e240a3700",
+    "impronta": "645bfdf5fcd549cfa1c8ba8eb7070d70ff389c3ff466e81f49df6f8d13775703",
     "stato": "eseguito",
     "uscita": "60\n1 mese e 29 giorni",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-confronta": {
-    "impronta": "8544c0a43fd27560e7ef35220a9c37a226cc97017ead023418bfb4556c70751d",
+    "impronta": "ca7de30cb964c5884b2bb4363be3b45de62b7b2d09fee9d424407c6502984b26",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-giorno-settimana": {
-    "impronta": "ffa14a98154a9b73176f0c294358b3b597da0a38af0d4ac36a153c6b6b91b3c6",
+    "impronta": "a8e0f8e63415294cbced3b6d2db1530c762190437c55b9a7b4206d1678758672",
     "stato": "eseguito",
     "uscita": "MONDAY\nlunedì",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-eta": {
-    "impronta": "36713f08fcbbabecadbd27429a1ecdc52ae7807fbf46f0238466a4b708816ff4",
+    "impronta": "cbdf537b140993d55f08dfacd6987d8650993beaefa21874f3f829abfdca5925",
     "stato": "eseguito",
     "uscita": "36",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-giorni-mese": {
-    "impronta": "17f4614ad3eee3c4d5547ea8f48aea83400257f958b560a2937ec185ab48aa35",
+    "impronta": "5c2dbaba657f2f9b73b2b1e2eda1a3f97f4a0e81dfe50cf20dc8089c467ae839",
     "stato": "eseguito",
     "uscita": "29\ntrue\n2028-02-29",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-durata": {
-    "impronta": "032572da9eef1d959d612db88ebaa2b87a4d28c80704d0b04bed883ea55102d1",
+    "impronta": "b68244e458f94fdafab18230e66deba424890166dc4b2f52b4e560512d5fe127",
     "stato": "eseguito",
     "uscita": "2 ore e 15 minuti\n12:15",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-timestamp": {
-    "impronta": "634908d0e3d9cd900b44a6ad90e5666426c2b761a5275fd930e307f55bd057cb",
+    "impronta": "5713b8a3c2ac5bc94e6690fc900a0d6181ddbbed0bcebf02248f6d35fbb9d273",
     "stato": "eseguito",
     "uscita": "1970-01-01T00:00:00Z\n1809338400",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-fuso-orario": {
-    "impronta": "b382c8df2851715e45d134b63f5d18ddc08fd63d2f3b9733bc54cc8d46037e15",
+    "impronta": "0525006acf55aab48e47542a67da70469efb3df1bc24897c28f782f486116045",
     "stato": "eseguito",
     "uscita": "06:00",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.data-misura-tempo": {
-    "impronta": "19e40f3cd28d0765a58adb1cfea44778e6b688aefe60259abfc13f28b37479af",
+    "impronta": "6a214eb4300c2f95027399ed9a3d38fb5930b8ee60cdb4f94b37915c7fd30d21",
     "stato": "eseguito",
     "uscita": "499999500000 in 1 ms",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.if-semplice": {
-    "impronta": "2fe786e095241c9906ccb6e96cdeaf989ad5d6b1f00c4e551701cf4e711107f8",
+    "impronta": "cd177119a42bdeec43bbb30cefe03da080ac543f3ef5530b30ab8010151bd5b3",
     "stato": "eseguito",
     "uscita": "Chiamata lunga",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.if-else": {
-    "impronta": "d8cafdc0ef8845fbcdfe16dbde3215ed859f6e9a22be01c7348795d1a69b1887",
+    "impronta": "e154521ce35c0d2469a0ae9567703c6ce9d41da551bbb874bb84b0e26e211c84",
     "stato": "eseguito",
     "uscita": "Minorenne",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.else-if": {
-    "impronta": "66b3ac7a62e8400b15c849adcdcd8c1d455842e9fc127ffaa9b04fa10d96e8a8",
+    "impronta": "793db6ffaa2ab1e6be6287a8451265a25086ff9bb6f75791553c878d275461e8",
     "stato": "eseguito",
     "uscita": "Sufficiente",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.switch-classico": {
-    "impronta": "97eb96079caedb57a6432a6ab851ce49f928b2a4f16280a94e739cd892860e9d",
+    "impronta": "8c3bdf50db478787494862c5df0bf1f3a1c3e9a547164855882fce7929c50763",
     "stato": "eseguito",
     "uscita": "Metà settimana",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.switch-espressione": {
-    "impronta": "429652af04a3aba3cc5259659e17df6e0c7e7bed311fbd2a8d76ae3a1c3e18b7",
+    "impronta": "3f4e0e1ad22d738e3f280bf7d80dab476211fa16b273d2f05192bffe87e31ec8",
     "stato": "eseguito",
     "uscita": "fine settimana",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.switch-yield": {
-    "impronta": "b90e2fc7930ddc07233a7b2cd904a4a0f231c534c5a6793e23fec8d4bf9f61ba",
+    "impronta": "116e2eaa8e080b11b0ce51a929e3a8b5a972bcd1fb2711013640476312959864",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.switch-enum": {
-    "impronta": "61cc92cffc52ad68d75b2b9edc67b1df5bbc5bcaf685f1bc76e1295bd41666f8",
+    "impronta": "51c6e4588227a3034b177c788029fbf679ad207b20521cfbe433afdc3fa6d1ed",
     "stato": "eseguito",
     "uscita": "Ehi!",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.switch-pattern": {
-    "impronta": "ce923c0b38c527324c16e028753f09d7173351adfe02a3e8e5f499cc3d20c70d",
+    "impronta": "357f9d03cf6c7433fff99b0144a00bb56a0a650dcc02ca95487c1d8691466539",
     "stato": "eseguito",
     "uscita": "intero grande: 42",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.condizione-intervallo": {
-    "impronta": "4bf90bc8bc8ba9fc456a5023e822a398646f783f82d882b4413e4f8e5e04d63f",
+    "impronta": "4c74161814dfcf757eceb8d051bf693aa608985ca037736173777c26c2c46cb2",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.condizione-in-elenco": {
-    "impronta": "a26ce331e59826a18a8b903d5e31ca98c6f66804dae4180dc6e7550d1cb92c56",
+    "impronta": "0135b612cb164fe622a84115884dd16b439f83f6f5eefd21e20799cc5eacb898",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.for-classico": {
-    "impronta": "6b3c9e7e5f7beb5c6208fcd78c74c8c368c088cd5058119c81be2371feba2f8f",
+    "impronta": "4e42002c7ec8e30f0813c35e36ae25d05a730b1443c62cd430b0942013d08227",
     "stato": "eseguito",
     "uscita": "Giro 1\nGiro 2\nGiro 3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.for-each": {
-    "impronta": "2272cc83e2046df4bef4a5d634e3d72dc5dfb279eea85fe60b1727abcdafa682",
+    "impronta": "ff4511de8d41d1af6dac32602e70bfabcb1db2c43c1f442362bfd0ddf6fa8ee4",
     "stato": "eseguito",
     "uscita": "Anna\nMarco\nGiulia",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.for-indice": {
-    "impronta": "1a8066e75a24036176460abe3a29ecdc2d0236c918b920dbfa6baec130146a8c",
+    "impronta": "8795ad8056017e3ed3c585585c4641c37a8946157c55fcf79e33fa970948f395",
     "stato": "eseguito",
     "uscita": "1. Anna\n2. Marco\n3. Giulia",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.while": {
-    "impronta": "0455b02974c7d3e6c4946e4ed9c17906ae2a85977c5b71ead9f2bef1318e0dc6",
+    "impronta": "f6246cf00643fafc39639e6e2ec11d5c165a0c02a2faab90d8a104bc7d797a6a",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.do-while": {
-    "impronta": "422d67f0b15b8c6459aaf8dab8952bef888cc887652ededbe5ad588b45838fcd",
+    "impronta": "185be0c8e1a53d856095e311ed81c6c14e1cfcb5ef0363466e1fb01a6e56eafd",
     "stato": "eseguito",
     "uscita": "Tentativo 1\nTentativo 2\nTentativo 3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.break-ciclo": {
-    "impronta": "043c2fe2db37a1b76f0b50eea0116f90025028a3c545562df144e872bd437d39",
+    "impronta": "40db5813d74342f447c8416a342a9dbfd0ae4ded11dff6f1588cc441bfd8bccb",
     "stato": "eseguito",
     "uscita": "Primo multiplo di 7: 21",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.continue-ciclo": {
-    "impronta": "1993ddd1593b80845470a12002844e65ddd17375f75c2c2083db1b4456b9d091",
+    "impronta": "22cc97f73a165661e8939496249bd6f847498021dd28a9239e0754afedf460a5",
     "stato": "eseguito",
     "uscita": "1\n3\n5\n7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.break-etichetta": {
-    "impronta": "15f2da0277a5fb45831c5a9fd8e99251c7fe658b479a8c97045fd53913aec3db",
+    "impronta": "491c285da7303f113ef9932fe5ddb3893fc13a9cc01c0f0616783dfb1eb13c37",
     "stato": "eseguito",
     "uscita": "Trovato 2 per 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.cicli-annidati": {
-    "impronta": "3da6b637bc5647a4820a21d13cdbad487e586c63d3c6f87f54a216bc5c1e2fde",
+    "impronta": "63ff5150d60ce365d8307e56fcc57488356f19ba26f1b5ccc3349d3190cbbac2",
     "stato": "eseguito",
     "uscita": "  1  2  3\n  2  4  6\n  3  6  9",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.for-indietro": {
-    "impronta": "cd97c038a752bbca2b9e8edf8f0053bbe41d6d30ffdc7fcc26d05d07855965bf",
+    "impronta": "d6dd98201b2295b0c46763e1982af9d87d0860e6dd9c917f3f35f427f90a8494",
     "stato": "eseguito",
     "uscita": "10\n7\n4\n1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.intstream-range": {
-    "impronta": "71dae94f0c3e7883f77966b37a93768b7d9a76c7c263df11ef600325ffc42a0f",
+    "impronta": "b87a4ea32c368b30f6ca709a6945282ae765e71448c65ae5a12ae4358e8935ba",
     "stato": "eseguito",
     "uscita": "1 2 3 4 5\n10",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.cicli-coppie": {
-    "impronta": "cf8e23199a48be2843ecb0e449267c728679b8e3e757c356b7254d09c4aeb905",
+    "impronta": "7fe4ca48896486690d06040523cb4e41310f6e1f6bfbae65592b903fa70bf392",
     "stato": "eseguito",
     "uscita": "Anna: 333 000 0101\nMarco: 333 000 0102",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.ciclo-iterator-remove": {
-    "impronta": "3cd961665ec93c7d6081c45adfd9c334f07456b3ddc8c21869d5e774acd66dc4",
+    "impronta": "235cae4512c7515a56d3df829ce5da2910e5e1d2f89b2c5cb3f6f86c88941b4a",
     "stato": "eseguito",
     "uscita": "[1, 3, 5]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-statico": {
-    "impronta": "3510525a529a5e77b487229732e9d7a8322e634f4d338a11b550a0e5ed9d5ae8",
+    "impronta": "f986369c49e06c3464b5df8ce784ca8fb2e454e3316dd792f7acaa87b9362e8f",
     "stato": "eseguito",
     "uscita": "Ciao, Anna\n5",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-overload": {
-    "impronta": "9614e15c9c73ac332e0f84bf406b9950bd4c9814038325aa029aa1cb7110fa64",
+    "impronta": "6fd949a96c8f14e39027ab5f5c38d3de5585fbb4e998fc151e5ae7affefa04f0",
     "stato": "eseguito",
     "uscita": "intero 5\ndecimale 2.5\ntesto Anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-predefiniti": {
-    "impronta": "ead621d3711b37c2b9598fed6902e9774a1e96b4c9d23c6e21e941a460ea0826",
+    "impronta": "ed8d0524c279469dd17e30292a2deba252a448670fcb9244bc32c1be1a9f8f29",
     "stato": "eseguito",
     "uscita": "Ciao, Marco\nBuongiorno, Marco",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-varargs": {
-    "impronta": "8d7c8d8b5ed1902db34ecdceaaed9766280f6f1c04461b0730f64ea03482f154",
+    "impronta": "ee9dac05837a2d96dba8f9a54a584f403091db2038b4e03bf5b6fab18b425ca0",
     "stato": "eseguito",
     "uscita": "0 6 9",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-per-valore": {
-    "impronta": "e38ce4ea14bac1f6dbd1d30f86628a669de91aa4cc49a6a8302a062238eacbf4",
+    "impronta": "704a99a3dc2da628d8eea104f8dfa7c02210b9216d0bb01da78feb857642b588",
     "stato": "eseguito",
     "uscita": "Ciao! 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-restituisce-record": {
-    "impronta": "c36c79f0db3363e0596c2d50c221fe50c0efb28a6df43e5ba4013f439a3042da",
+    "impronta": "1fbae6b85c81fa272269091e72840fffdb35d27faf18abbb6389b177e0c34b37",
     "stato": "eseguito",
     "uscita": "2 9",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-ricorsione": {
-    "impronta": "f569133af29a9186ccd04d27140d7f4188799c7d08d14d55de962179c0dca406",
+    "impronta": "b61de94ed487c76b2231bf8621663e1086b3ad130ed0385086c574de1793b526",
     "stato": "eseguito",
     "uscita": "120\n1307674368000",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.metodo-memoizza": {
-    "impronta": "fba391486eb37832b3dd3c9baf1b7826d7af4387a7adf36098c09f84e41405a8",
+    "impronta": "3fa600bbb917ff4a850d11ab17320139002b01bf04ccb4f6f3ea12c6a4684bdf",
     "stato": "eseguito",
     "uscita": "12586269025",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-base": {
-    "impronta": "4d4a8bfcee5bbcaf6af09cf9d2724bac36b4486aceb28b324c0b3c888cd81d90",
+    "impronta": "b5373eef265b6e4682c227c11036c3813efc5f4037611ef115782965db700289",
     "stato": "eseguito",
     "uscita": "8\n5\nCiao",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-parametro": {
-    "impronta": "5a8abe5b2cc302d2255ca99c4446b8963e1662476c0b26936279ad6124d92851",
+    "impronta": "f2618256a098d84bcc9a1b48b4bf573b277f6b1117f02223c28b5b06ab581566",
     "stato": "eseguito",
     "uscita": "25\n105",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.riferimento-metodo": {
-    "impronta": "5f78ecc7feef4359b5e7fd77d02e39515e7c2240b6fba082275c9c7419d55c73",
+    "impronta": "c1ef1d4ea2b84a90239924d563f782ac6e876653a4ef8d68b08dc890bc95a725",
     "stato": "eseguito",
     "uscita": "43\nAnna\nMarco",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.funzioni-composizione": {
-    "impronta": "5d941e7a3a4927f8d7f57d0cbc5d2c7ad53087e9821f18b304bd4438c670157d",
+    "impronta": "dadbea3945278dd61b01f9e0d9aaf6171b157e561ad48ba6e52a18353a7bcc56",
     "stato": "eseguito",
     "uscita": "11\n12",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.array-crea": {
-    "impronta": "6f17e7838dcd611e9f00e11673537c11d10ca5c414d698622ffc7c2de785cf76",
+    "impronta": "59718034a345b7e4f09c65e3988f28a94c4cd28e5194470651a37ae3184c648a",
     "stato": "eseguito",
     "uscita": "3 8\nAnna null",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.array-stampa": {
-    "impronta": "7da862e9d65b53c91c603dc27e5da605210ace4de031f4190575ec0970de743a",
+    "impronta": "e077f8dd6fe542ff3ee340c6abb64dbc86ef6b296d92893fe0a17dcf89a667ac",
     "stato": "eseguito",
     "uscita": "[4, 8, 15]\n[[1, 2], [3, 4]]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.array-ordina": {
-    "impronta": "59377102938eedc7e3b15f368edd1ad6c70a93b3216b326b78f595464ed07a04",
+    "impronta": "0eb8ab4aef47d3fd02d7885c57e2d56105d53e5b0f288d5a4852995528a1bdb7",
     "stato": "eseguito",
     "uscita": "[1, 3, 5, 9]\n[Anna, Giulia, marco]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.array-copia": {
-    "impronta": "4759fba54cf649992bbf31938e2e83804d99d1a04f0b88e82249f5c45abf6504",
+    "impronta": "f203a982913350804c1d74c779d5adc5db6a862d8dcbe00a91b8ed163f954837",
     "stato": "eseguito",
     "uscita": "[4, 8, 15, 0, 0]\n[8, 15]\n[7, 7, 7]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.array-matrice": {
-    "impronta": "9ac06088d8bc77f64cf657767b9db54530407ec72e5171220c4f9c6fea2422d2",
+    "impronta": "c225a533ea7c0b88682c7f8095be6ce486fd53e2361f201ad2dbed75ca477ad7",
     "stato": "eseguito",
     "uscita": "[0, 0, 0]\n[0, 0, 9]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.array-in-lista": {
-    "impronta": "09c4422c655abd5d9c11afcc48ad20ae79402739fa351a351ec8236cb67d3024",
+    "impronta": "5d506362e716cd76b0210fac2bd9abb63fdfff025064dc5e734b24f0b591230a",
     "stato": "eseguito",
     "uscita": "Luca\ndimensione fissa",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-crea": {
-    "impronta": "a7f53db415d8c8110a0429f14d86c31ad804022dad37929cc37787f24b89c237",
+    "impronta": "c190a3e06b07f09cd7d18fe28cebba9d716690c90f2c1cb65b90ff83e524fb90",
     "stato": "eseguito",
     "uscita": "[Anna] [Marco, Giulia] 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-lunghezza": {
-    "impronta": "ed146f030890e91273b89dff13231f67d014205f877176d8e4d3ff86a703383c",
+    "impronta": "c4da93fec188ede824f1a853df88eb4dcf90362b554ebcfae8c944f67660b893",
     "stato": "eseguito",
     "uscita": "2\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-aggiungi": {
-    "impronta": "1f7299e49f02febba5853f4d4d62c25d8d3de36e55c646364c887c91cb9ebddf",
+    "impronta": "2e00aec5f176797eda5b1aed32b302f8db28461263c8dc682b8cc9a99932525b",
     "stato": "eseguito",
     "uscita": "[Anna, Marco]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-inserisci": {
-    "impronta": "81aea42ff7e7d1e814fb3ef8508672d2d48d2c5a9ebec85c787edbef2a3cf211",
+    "impronta": "eb03ac89730e01c79201b136191f2806b6c9bafdabbc8ca7e95863f5a449dbfb",
     "stato": "eseguito",
     "uscita": "[Anna, Marco, Giulia]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-leggi": {
-    "impronta": "08cc69124f408acd8f0afd2bdb3b348fad27d61a85037bc787d37fdc3370b35f",
+    "impronta": "c787832e6a318ba2ef373d74d43efdb0c520c126d32031aa1dca7aee8a623540",
     "stato": "eseguito",
     "uscita": "Anna\nMarco -> Luca",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-rimuovi-posizione": {
-    "impronta": "750962e455199585b4c7606d34ba268e388d90d3b522549ac08d4e129d434d44",
+    "impronta": "c669494c02cb6d0179d3c53f7c79c69867ae77675efaeaf38e1a9cdc158863e3",
     "stato": "eseguito",
     "uscita": "[20, 30]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-rimuovi-valore": {
-    "impronta": "453f2dfd981c5268f702babe4511e3bef00bedb99d9508317a060ee0bd116839",
+    "impronta": "d90d028fe83c640d72f72464f6cbe5843ef90df49a098a626faca01a01d1029a",
     "stato": "eseguito",
     "uscita": "[10, 30, 20]\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-contiene": {
-    "impronta": "087c750336725f244a79fdba89b32952d0f7b83686923a42d44ca04a50df259f",
+    "impronta": "b30f36859e091b897f78e873c853929447572d3d2a93d6f56cf091893f672137",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-indexof": {
-    "impronta": "12b913ee0cc9339f1e4c0ec9f2b18eb65cfd7db7843ba2ff9dc83ef8a7dde03e",
+    "impronta": "03989c43c429d41ce3ef5d8bd7c0211f24f71080a9c526dce5ab0120f1948c53",
     "stato": "eseguito",
     "uscita": "0\n2\n-1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-remove-if": {
-    "impronta": "a16b02f265553231028c569192fca0dde5a088bb4342eeed4bed6454910f9ccf",
+    "impronta": "5986513f78d5ac8d0be1fce7a258133dc25cb10dd8f7f603d02478106f96d256",
     "stato": "eseguito",
     "uscita": "[1, 3, 5]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-ordina": {
-    "impronta": "5d80eca4dc0cf48d5682f0a497290096399c3cbbbc4d0d869af85580b64a2604",
+    "impronta": "9b052ee896728aeacefed56884f149f8bcb4153c4634341f2d8db611aa70c9fe",
     "stato": "eseguito",
     "uscita": "[Anna, Giulia, Marco]\n[Marco, Giulia, Anna]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-ordina-per": {
-    "impronta": "b2863375df475d0d688e0d451e599ddaf72f461cda69ed110277e37ef7b5b567",
+    "impronta": "5d6279d1eb395f41775c397518870c182de76d91efcdd3f67154c1f417793bd2",
     "stato": "eseguito",
     "uscita": "Amato 9\nBianchi 9\nConti 5",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-massimo": {
-    "impronta": "4a0275523506384d9b14740d2e096e522cb3683cb6d3c3c2f561f334cb983911",
+    "impronta": "f886f392aa3f3c19ff4a335a6d5e650a81d9633cb28820b972aa3ec951d8e0bb",
     "stato": "eseguito",
     "uscita": "9 2\nGiulia",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-sublist": {
-    "impronta": "620817b5f6e6a946b8f9a8a3e0f84d8492f94c03a599174ef32a982e5eed9ec1",
+    "impronta": "3980a55cbb5901a924871e95af70b4a25b7d4b96f214d6eefc41e097aa6bdc73",
     "stato": "eseguito",
     "uscita": "[20, 30]\n[40, 50]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-copia": {
-    "impronta": "8a4778208da7337cebd73bbb88606657c39f0bb4d0d38baea6746c8a71386666",
+    "impronta": "95f9caa5f60c67d19aeaa75937085f3613e846821b780f40f895972a8e17c53f",
     "stato": "eseguito",
     "uscita": "[1, 2, 3] [1, 2, 3, 4]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-unisci": {
-    "impronta": "8504764ff41f4e28a7aca91153136968d95677b3d6194b6f2f3a801693411866",
+    "impronta": "e1dc21cb6317f5e2c2b45c091ad845b494ba2d82254e7c1bc27a8139ded0bb6e",
     "stato": "eseguito",
     "uscita": "[Anna, Marco, Giulia]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-sola-lettura": {
-    "impronta": "14b75b7858fc7e370fd88d4fe63ef44df1254e918e0689b399440794cc85aa8f",
+    "impronta": "3b079315233f3e728a79ab665a6913bf6891b235aa3af7c255f7abc9c997213e",
     "stato": "eseguito",
     "uscita": "[Anna, Marco, Giulia]\nnon modificabile",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-unici": {
-    "impronta": "353e1147a0c8ef13f42275e5cde675f91bb3bb82c03c80332f7d5f5050d774c0",
+    "impronta": "572478e7fcb589ef6c975f6aa2417596f42639191306d2e21f6750e001522f2a",
     "stato": "eseguito",
     "uscita": "[3, 1, 2]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-mescola": {
-    "impronta": "b015f8487d60521aa92c4ee51cbb2fdae6d14437abbc8dd0d1f22f3e4d9baa88",
+    "impronta": "ee09b84d5ce0aa5dbcfa141cb5c1e3c7ee19b56c64bddeb19daee7fb508a8820",
     "stato": "eseguito",
-    "uscita": "[B, A, D, C]",
+    "uscita": "[A, C, D, B]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-casuale": {
-    "impronta": "6ea7fe9d857dd916c7f5250025a3063f453f9dbe4ca34d4b593f31e3b43f51ca",
+    "impronta": "ac55733c60046dd26ec699ced8507bbf601123df4d21f7891c2fa9dd0e93eb53",
     "stato": "eseguito",
-    "uscita": "Anna",
+    "uscita": "Marco",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.sequenced-primo-ultimo": {
-    "impronta": "7695fd4f1827592e8be54919462d03bc0051f5649267f3f596e7f7dfdeca1008",
+    "impronta": "cd0b22946de1181b141e2077e6182bf3609de4622b127ff494efc9e2da8287e5",
     "stato": "eseguito",
     "uscita": "Anna\nGiulia",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.sequenced-aggiungi-inizio": {
-    "impronta": "f2192016d78ca9358b3ce523a48365e06208069e6bd93ecbec442b9fea525818",
+    "impronta": "5140ec08800522aca00b47ec5158f7abd4a3d01a72c8a5a9debbdd6b86b1a748",
     "stato": "eseguito",
     "uscita": "[Anna, Marco, Giulia, Luca]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.sequenced-rimuovi-fondo": {
-    "impronta": "37714a00d5c74a8a8050d11742a644bde7773eba73fc5585937ce9618650da34",
+    "impronta": "72cfb4b2c200c4e93a35153e8ed40cb9c041c8aff13f86f0e7297d4b64c1edc1",
     "stato": "eseguito",
     "uscita": "Giulia\nAnna\n[Marco]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lista-inverti": {
-    "impronta": "75708c4b643083d45c84ff46db18e0e19c0c1adf323817dcb3326ad9a13fef90",
+    "impronta": "150d1b008144a92d17af1af35182bba5ed56fc211cd703ae96920820c01c866f",
     "stato": "eseguito",
     "uscita": "[Giulia, Marco, Anna]\n[Giulia, Marco, Anna]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-crea": {
-    "impronta": "ab8282c6d4db246717bdbe4ce75866daf91463ff069d924f20c51476df109a6b",
+    "impronta": "fc95888d06cf8b462e2dcaadc61893c2c57ab3d0fd14bd23fe3eef7d417528fa",
     "stato": "eseguito",
     "uscita": "2 {Luca=46}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-get": {
-    "impronta": "233e88fddfb5799bfd8d658a3078141ae5270a3de19c449f30f3a4b153503ea9",
+    "impronta": "0a36206fe8d3265aec836829234e586e050d243a4505ebfac1d28c15814580ef",
     "stato": "eseguito",
     "uscita": "34\nnull",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-get-or-default": {
-    "impronta": "db296e24faf3a88f9256782cb510ca68dd0458bc693d3ce6a5cf5ebf66b9862c",
+    "impronta": "b57ef29d0dce57ca2ec4c106e4403f888542e36979777d0e7362e8d925c0e94a",
     "stato": "eseguito",
     "uscita": "0 34",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-put": {
-    "impronta": "315155db8041762826d427ab9c4263116fe6e6d748a0e3c7f4919eebf2cfdb0e",
+    "impronta": "43add376d08d73a9554ed35386659a5ead388cd3b652a9b40a3745dba3de6bbb",
     "stato": "eseguito",
     "uscita": "34 35 46",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-remove": {
-    "impronta": "c7c5120c86b99cbf71048238889aa9834529ac19dfd62a25728cb9a7cfe11bf0",
+    "impronta": "9373de31944cd79bd664216890204d321127865c1fb143754ee6fa71b4896acc",
     "stato": "eseguito",
     "uscita": "34\nnull\n0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-contains-key": {
-    "impronta": "848709b527929234bfeda9d2c43dfbef8d5146e3549d33591b054c5bca4bf7d6",
+    "impronta": "4a669bcfbfc7cfacf2c0989cf614f63a83aab06d49f5c7f0993803a5e58d0d07",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-chiavi-valori": {
-    "impronta": "5dd81eba30bf0362115cc0f7e0a1bc27e3f684a0ba72f680fdb753c15b2df28e",
+    "impronta": "38e5b1c04c73e78ac59e794416e79976f38ee1dc697321ad545e9d3875a5c968",
     "stato": "eseguito",
     "uscita": "[Anna, Marco]\n[34, 41]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-scorri": {
-    "impronta": "0fb04ccc1e9812f89cbb717f34bb894142b2adb08f657c194741e87cad278385",
+    "impronta": "c3183ff48b7abf1909c71953e645d56e94822c6c3ab1344c100e714eec5668fd",
     "stato": "eseguito",
     "uscita": "Anna = 34\nMarco = 41\nAnna: 34\nMarco: 41",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-conta": {
-    "impronta": "b8c260cd50546d2e3592e539988bbbbd7c017dd6902eb2e4314bda4ab036a4d9",
+    "impronta": "ae49dced7470674575f592180424366f2a04060f980493c0da33d6f0af76251a",
     "stato": "eseguito",
     "uscita": "{a=3, b=2, c=1}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-compute-if-absent": {
-    "impronta": "877f46984959a5dd07e0846aa575219c6ae08cd97a1608046ddfe4c70c6d7019",
+    "impronta": "f30f0923b5ac9b92f4d24357553b5fee659af48dd9b6631cf307c7ddc1fabbdd",
     "stato": "eseguito",
     "uscita": "{Milano=[Marco], Roma=[Anna, Davide]}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-unisci": {
-    "impronta": "89ad46f9b8d052359d175a08c53799ef920c189d6cbce63df56241ff3a1126b0",
+    "impronta": "f59e20cb3488277f64c626f268346473e8063f40d652aae74e0e23034e342942",
     "stato": "eseguito",
     "uscita": "{Anna=1, Luca=3, Marco=22}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-ordinata": {
-    "impronta": "2d9a8c26061edd3ccced5407971edb482964342b38051232e9bc0be48f396c9f",
+    "impronta": "caa2fda61c76dd5b21a93ebe68c23dae6ad1ca7c58f09d157683059f10718a0f",
     "stato": "eseguito",
     "uscita": "{Anna=4, Giulia=6, Marco=5} Anna\n{Marco=5, Anna=4, Giulia=6}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.mappa-da-coppie": {
-    "impronta": "49c61e8b16a1af19a536df18307fde1c8c712de4680b7babec6e5d80faec57da",
+    "impronta": "8eb048271393898bc14d686d85d3785cd5a23205fb7f6744208a6fc5a6fdd666",
     "stato": "eseguito",
     "uscita": "{Anna=34, Marco=41}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-crea": {
-    "impronta": "a7d6ed953d2a2f4e27a88d3e87baef28744ec7e2f98dba6b22d844b96798ef00",
+    "impronta": "ad22a69c82c9aedef6bd1c137c827b43eab448ad8482059cac820887f3d4f391",
     "stato": "eseguito",
     "uscita": "[Milano, Roma, Torino] 3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-add": {
-    "impronta": "7880815f4a3f882fa5bf9482592fa0e7773d72b045e5eae04d127bbdd4b68e44",
+    "impronta": "d5cbcd7a32781e055c4e0fb40f00bde2f556a2b749efbc86527a505ffdc992af",
     "stato": "eseguito",
     "uscita": "true\nfalse\n1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-contains": {
-    "impronta": "f05d2c88ebc2c71668c0e9836985fb8f4720fd5bb90dd6f328de404e8898b760",
+    "impronta": "6252b86ae758422df22a8f3f4de6dbc8db83dd4bcfa94fcb3ff0e634e23894f7",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-remove": {
-    "impronta": "4be6960aeb91e5a82e07ea53910d6448505390d4867125c6077638983f77d16d",
+    "impronta": "6c94e7b64e7f54615fb95c172aa3c01e8ff8856703e80ddf61e8d8d3bdcc063d",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue\n[1, 5]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-unione": {
-    "impronta": "5a21e5259db42f1534bb46a4ebae38ec3e45c9e6afb92ad13d48c45db9dbcd18",
+    "impronta": "0ee737ff3dd56dd4dbec81764a6ff77d7cf6af043fb76d5c38bfd09fcfd05c2a",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-intersezione": {
-    "impronta": "73ddd8d3f81c39ada229ff8c4835f6acf098e414e054ba62449482a6931ad08f",
+    "impronta": "70cc69c94a67d5b3708f41d6338c24e02e0b5cc68955a9ad31ab22ee407a36cd",
     "stato": "eseguito",
     "uscita": "[2, 3]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.insieme-differenza": {
-    "impronta": "db89a9d2aefc4bb4e0230f2e34d7f791f00b31cf4926f0adee485c65910d8f1c",
+    "impronta": "7e8cb009d10e5c721a743073a9742a80f5b3725a700eb2173e9c93b43654b2df",
     "stato": "eseguito",
     "uscita": "[1]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.coda-pila": {
-    "impronta": "61730c8e3ed5d26061a11f0004c6d6d38f3cae2df079412585c61d24d7e8a6e6",
+    "impronta": "1f561b7a446724f490e66756cf09a94f6722cfef0f68d2b51f7e8f36fb0028f2",
     "stato": "eseguito",
     "uscita": "2\n2 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.coda-fifo": {
-    "impronta": "f6c4c4235614a52374324414b6a115e1273583c6450ff19c38d28fea3dc5ff5b",
+    "impronta": "68bcf5627057a0cfc4e2a99eecce6ce5f587b2b27d8591b1400d197d59ab6b26",
     "stato": "eseguito",
     "uscita": "Anna\nMarco 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.classe-crea": {
-    "impronta": "f8bd8ccfba19ca1d50ba785a269439d1b1b5cd5205eb5defba4137ce8ef116dd",
+    "impronta": "755b362ca96e4481176d7b3b940bcb007bfc2e2319eb7213e5c4fa26f07246a9",
     "stato": "eseguito",
     "uscita": "Anna 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-riferimenti": {
-    "impronta": "13db88fbea0e3710bd1dadd76eaca1e57f03ee29dd3f820702bee0c3232974d4",
+    "impronta": "d8d5b846b8ccdfb57dfc007ea5bfd5a494f112518df8da1e69693e97a815c6ec",
     "stato": "eseguito",
     "uscita": "Marco Anna\ntrue false",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-costruttore": {
-    "impronta": "0e6474bda0b5744be5334e442032133afceebeaabb230ca5a4a75054f53023c2",
+    "impronta": "913a3d9e6fb93ad6fc26c1f64db03daf468fa6160b4170475e5b53fc913e11b3",
     "stato": "eseguito",
     "uscita": "Anna sconosciuta",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-metodo": {
-    "impronta": "d5692b55574106927b6bc1f93ed03c37c0e13c78cbcf02cdc4db26ff863771d5",
+    "impronta": "55db5f3e16e6ed45c2e2aeb7005b1fd66688503e6d81d80c549b801f93db8c26",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-privato": {
-    "impronta": "3785f1da7b09ef18c3047147779bb171fd9e49f64526fa7d0b58ee74cfdda038",
+    "impronta": "def3de1fb2b7db174ef3b3baa2f5acb611d7f3952c07dd50049d9916e1627324",
     "stato": "eseguito",
     "uscita": "50.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-getter-setter": {
-    "impronta": "babef46785632cd354d9e330e13bd02ef7431e50bef2bb688e66e59b2c2d2085",
+    "impronta": "950d72b7e13844e9088d2d53640b278e2343742ad0aaa4d95adbb1fd6595e401",
     "stato": "eseguito",
     "uscita": "[Anna]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-immutabile": {
-    "impronta": "c37f29936fe0ce2fdfd3fbb310d8c98c5d54672160e76533be237ab2c3d2c4aa",
+    "impronta": "e3f79738e0ad8f072d59c2d9e9bd13d2fee4f8402f72bc9f831eaff9176696a4",
     "stato": "eseguito",
     "uscita": "10000 12200",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-to-string": {
-    "impronta": "452d64a2057757bf0b53c64606571009039cde58cd93df5b4dff4700d6aef834",
+    "impronta": "e88a9bffc6ad72e2c0c51bc4ef18db84241b4f121920212246be513962e5ae06",
     "stato": "eseguito",
     "uscita": "Contatto[Anna]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-equals-hashcode": {
-    "impronta": "29805383a2fc1c2d5d8f0e33b8d5d993386c623d68ed74e95a039f784b8a06fc",
+    "impronta": "561ea42d6f7355ccb1932c9b9b294543b1082dfe015b537737a60121505c5e60",
     "stato": "eseguito",
     "uscita": "true true false",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-static": {
-    "impronta": "d2ef62281fe4442c89d9f24bbd4e4e884d1087b4f14b59695c7b7536d4f674dd",
+    "impronta": "3844de14a2a73aa124b48d7504065aa5a507d3fc1ff7eaf9b10db70ee7aa86db",
     "stato": "eseguito",
     "uscita": "2 contatti",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-extends": {
-    "impronta": "f506a2295294455d2bdbb23deea7d233f36982b6e53afd4b5b76bace670fcc1e",
+    "impronta": "87edcb3ba7f66813903a684c9595e52e529d4130f17261b77541369c43722491",
     "stato": "eseguito",
     "uscita": "Sono Anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-override": {
-    "impronta": "d1ff68a896c9962cd5e1f60493ec80baa032bf776ad99428a703e94524f8031d",
+    "impronta": "d314cc1a87ed4b4e448185655eb955d6b2fa9f8d3b7c9a56e0ed48c089f8249e",
     "stato": "eseguito",
     "uscita": "...\nBau",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-astratta": {
-    "impronta": "370d3cef19ec17b4e6cc75a4ae6bfbc8a0f3a54a99d8146d1b51c2b4e242afbe",
+    "impronta": "d38ce5d5c18d35e1233193f407de7dcfd52a84aebd6b5aadec9b0af8964ff6af",
     "stato": "eseguito",
     "uscita": "area 9.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.interfaccia-base": {
-    "impronta": "65495f960ded50bc5a855e6dea6297a1ebb760549b29d1dd57edb85a2bee67d6",
+    "impronta": "27c26a8435bf8d51041c6214affad0e0efe31882071d04d53b980f786b369fe8",
     "stato": "eseguito",
     "uscita": "Ciao, Anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-polimorfismo": {
-    "impronta": "5a4b154ad0463d870ec1ec80faeac73970f675e88561e9ffe7d7b408fa1c25d0",
+    "impronta": "510c4b8e13dcc01750c70207e3f3fcc7630b7073dc2ac9d1820f2d2306339ea7",
     "stato": "eseguito",
     "uscita": "7.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.enum-campi": {
-    "impronta": "76916c6b34586a4a2fde93b3bad9eee0a56e974d4138cec3e4a3f4ee5a42c2cd",
+    "impronta": "ec71e7731893e97c355c607063e466726797829809733245d4751e53a93b5379",
     "stato": "eseguito",
     "uscita": "FAMIGLIA -> Famiglia\nAMICI -> Amici\nLAVORO -> Lavoro\n1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-base": {
-    "impronta": "a8fe92d2103be6a95497f7ce52f11c7ff744805b5d621d0a4aaa11d91044c6d7",
+    "impronta": "a7555b89bfccbdc93c3d2f125b0e5f2264c13678a9e0e94771fde5de4361bd6f",
     "stato": "eseguito",
     "uscita": "Contatto[nome=Anna, citta=Roma]\nAnna true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-costruttore-compatto": {
-    "impronta": "66957b596b4122e5ad50f460c8b4a665cf02fa72afc258c8c27befbc950b1daa",
+    "impronta": "a7df880fa1d6edb81e447a62e0f594da4df9c37ec0207ca827f7940a88af4ffc",
     "stato": "eseguito",
     "uscita": "7\nda maggiore di a",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.oggetto-copia": {
-    "impronta": "a1ae96e3d82470c8f45da1d0e589902e67b750ecfd316f56191884d3f7516ffe",
+    "impronta": "8a200372558c85351ecd0bc460147e7eb35a8b32bbc8bde18b11cbff5c21803f",
     "stato": "eseguito",
     "uscita": "Anna Marco",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-metodo": {
-    "impronta": "23fc3c27ef150f1710422a763ea078b6d998ad310580adf1f0a1b195e7aaa7c5",
+    "impronta": "e252ec728b48030325320ee72b7d3f41357066d362c1cae17d8adabca5aeb20f",
     "stato": "eseguito",
     "uscita": "Anna 7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-classe": {
-    "impronta": "e47e17c85e30e6f8f5cb58c0425677f58b3dc15fe74e1de2f039e4cd46b5d630",
+    "impronta": "182753517b4cac27ac0075240be0aa5fa5238ae68160a5ca3b2de2d38fac4e19",
     "stato": "eseguito",
     "uscita": "Anna 35",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-vincolo": {
-    "impronta": "26f306520604620c21613ee0cfefb6c3b18f15cfda179b0b63d6c854b6d663ff",
+    "impronta": "fa37efa48b7c4691bf05bb424e13603ed476a3dbdf112b944c68c4668ec4cbde",
     "stato": "eseguito",
     "uscita": "9\nMarco",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-vincolo-multiplo": {
-    "impronta": "72d23d3a3234de020b2dca099245fb4426daaea11d1fa674a4a019d772ed233d",
+    "impronta": "a93ae4b06e4b63ab532386cdc585e069d1d0387b6b7b6f219d100f5e6422c638",
     "stato": "eseguito",
     "uscita": "5.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-wildcard-extends": {
-    "impronta": "10d030f4f8c17550be60a169a8cd62312f190d5488403f94c200bca691bc8300",
+    "impronta": "53cdd7785a90ca00da3828dd08d5b129a82399eedac606954731c35cc0dd57ab",
     "stato": "eseguito",
     "uscita": "6.0\n4.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-wildcard-super": {
-    "impronta": "126d40789a232d66311342eede0ea85be11882827ebc2d8de054856e41fb608e",
+    "impronta": "a11bc7689f59c5e459497cb7fd4a1a61f3f27d205194507f1ca23b5db672136d",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-wildcard-libera": {
-    "impronta": "a0ac0c31a496b52ac48caa8b9c7e4a38599d7925a2367206dc10af02a33e6d78",
+    "impronta": "650c1e57a5cf44f131043a0aeba1cd78438a9e75500920dfdd7f5919183c048e",
     "stato": "eseguito",
     "uscita": "Anna Luca (2)\n1 2 3 (3)",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-diamante": {
-    "impronta": "7ac430e572d5cf5a820208dbc61648de19a2bb9ec864d07ed20891e35f89764a",
+    "impronta": "4240d6b237fad6034207232bbec02f8883ca3a29ce3c69595ce1ae5942b906b1",
     "stato": "eseguito",
     "uscita": "[Anna] {Anna=34}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.generico-cancellazione": {
-    "impronta": "ae299f50e86e0a7c701fae8c8d7126b1f19ac20baaeba80e48358895b89c75da",
+    "impronta": "6f73420db4862f709a4038ffb46b852d36179e1b3e56dfe78a94d726fe220035",
     "stato": "eseguito",
     "uscita": "true\nArrayList",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.interfaccia-default": {
-    "impronta": "1c310f5a09f4956bfba3a11c35d92ac9fca180149b754c6268b5adc17508eb78",
+    "impronta": "80df816f70881212307c54cdc41e5768ab6a3dd3afe5fc5e89131f3393f2e26b",
     "stato": "eseguito",
     "uscita": "chiamo e scrivo",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.interfaccia-static": {
-    "impronta": "638b2926a00e430094c8a535f675a39fff87ec1e786873878d9cf10b6324eebd",
+    "impronta": "6a7ce7ccb1a323a0a285160574a018bf9f30218482dd64c646e9596c0530d673",
     "stato": "eseguito",
     "uscita": "333 000 0101",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.interfaccia-generica": {
-    "impronta": "2786733681dd5b9598a1ae6de2e18cb229023b20fd45b0ea8a2ab006129eeb64",
+    "impronta": "1e7426e2fa771eeebd8f2c21615a7589050514df06ab185fe3929a8a4b777d51",
     "stato": "eseguito",
     "uscita": "12",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-try-catch": {
-    "impronta": "ca3df074219c5ff89cb8e275bd8b8eac144e612ecc3abe77c463ba6636f1d3d7",
+    "impronta": "67392497915d7d2d2b08c45bea60a3d09494bea11a65b1b1c071ce12093ec9bf",
     "stato": "eseguito",
     "uscita": "Numero non valido: For input string: \"12a\"",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-finally": {
-    "impronta": "380936e597025bd0940d81a55988e979725c2f76d80fb2b3663d8b184429701c",
+    "impronta": "a170753f2081998e787dc698bb995fc56dad99ade5d2276bb278beb032fb7988",
     "stato": "eseguito",
     "uscita": "apro\nerrore: / by zero\nchiudo",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-multi-catch": {
-    "impronta": "c154126440a66eba9cb760bcebbe19e660f5afe0508a827750e9633cf58c8f72",
+    "impronta": "4992ce453204851a54004f3746807d23fb5a02c781172cf86618fd71ed5c0874",
     "stato": "eseguito",
     "uscita": "14\nNumberFormatException",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-ordine-catch": {
-    "impronta": "2a7a3561dd540e536621761c1a8a397dcaa548598a6a6bd51ab5bf828653f464",
+    "impronta": "5d67e2ca51b38c13d4e4c6346baaae605fa8a010e352d5652e461abf10d5296e",
     "stato": "eseguito",
     "uscita": "valore nullo",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-risorse": {
-    "impronta": "6b945ebd2316390457988d5e02faa777403379523cf9b1a71821a452a837abac",
+    "impronta": "6b5a43029ff3f9de06224eb1cedce8ec317683f5a28a8abb59995bc415cce273",
     "stato": "eseguito",
     "uscita": "apro A\napro B\nlavoro\nchiudo B\nchiudo A",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-lancia": {
-    "impronta": "9b89a04d9687c387649401e2e0efc8a4fd0bf70444904a8e71da43835b3938c4",
+    "impronta": "d99e528d3fc60b4caf9ec8aafb17996d9cc729809389db705a57e76a4008f077",
     "stato": "eseguito",
     "uscita": "Età 30\nEtà negativa: -1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-controllata": {
-    "impronta": "8a8a5045a3d3066f1fd00aba0733d30f64166d4a29ea115af5f874c6dd1b06ba",
+    "impronta": "cd3dccb9cca029baed33776327c253965f97cb4bfe699695a1212852e212f0eb",
     "stato": "eseguito",
     "uscita": "NoSuchFileException: manca.txt",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-throws": {
-    "impronta": "5be6dc5270a55d5aa04bfb565c066e198d6f6bf57fa891d4dc8f9b8fc63c12df",
+    "impronta": "b4f25911670e5515de73d39500d0989eadc8f0e16dd3ebad0f9683e39cd00e6d",
     "stato": "eseguito",
     "uscita": "Chiamare Anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-non-controllata": {
-    "impronta": "d74a27ee966c0ce8e16a9be0934a1651132db75fb6a46a266860f11528e01e6b",
+    "impronta": "a5880f73cbbb04243f655e56a91bee8fd79a1166ab982772ba4e3cc3f5df69ae",
     "stato": "eseguito",
     "uscita": "40\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-messaggio": {
-    "impronta": "5932fef04251affb1a167c2189eb60f45d88bb23891d2da110b3e199ffcf6855",
+    "impronta": "459f92126b97977b0df6911573b32e2c3b12b72d2b49e1df0080ca53016b6351",
     "stato": "eseguito",
     "uscita": "Index 5 out of bounds for length 3\njava.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-personalizzata": {
-    "impronta": "6b441aca2dcc67276e50594ae21ca43281f51d002d9ecf4fa560eed98522f3dd",
+    "impronta": "76501cde06dce98fd621618a32d9b4ba95cbc53963a8cedc6e782420a45d8ddb",
     "stato": "eseguito",
     "uscita": "Mancano 12.5 euro",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-causa": {
-    "impronta": "f1394866e456de7fe99e8672983076fc356a6466d64f0850d7a747f44f51d43b",
+    "impronta": "9f35fd077a88874a0b153ba0db76355cb4b4991d65356950951a374ed42e5d1b",
     "stato": "eseguito",
     "uscita": "Configurazione non valida <- NumberFormatException",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-requirenonnull": {
-    "impronta": "f01d093ceb13c02b145c007318ab5718331e4b5634e4c8b6ad2bd9c9e0da4ca5",
+    "impronta": "c4ae9abd6f9def0fd7abddc653116c8002a5f89c3822ce26e94f9afaad8db083",
     "stato": "eseguito",
     "uscita": "nome obbligatorio",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.eccezione-traccia": {
-    "impronta": "d5e7c573002d6e87ed929f6bec8490cd6ca61a41d77115d6386c029ac872bff9",
+    "impronta": "0090b1dc08020054fc7d08af24bc5172fae5df5a80ac17e4e1f18686fe023403",
     "stato": "eseguito",
     "uscita": "livello2\nlivello1\nmain",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-importa-tutto": {
-    "impronta": "4bb70e67d07ceacd727436a8c165f4316f7ff4bfe0ab560ffe945775b28351cd",
+    "impronta": "e65facba985b86dc0589c94be72d57df318be8790da871fffd7bd7235758202e",
     "stato": "eseguito",
     "uscita": "[Anna, Luca] 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-importa-classe": {
-    "impronta": "fe171a9f9a88c4238f76e690ce4bf193b6d9eed0fcea3814d85c2d7e18f3a4de",
+    "impronta": "0bc2b5498abe056ca35ddff76879e84e48c0d4db394d1951d2a6223aed826971",
     "stato": "eseguito",
     "uscita": "SUNDAY",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-importa-statico": {
-    "impronta": "a08f3664b214775cdc4768fa6d8ac4a55dc56f1d1fbafe830909d872f2e77b3f",
+    "impronta": "d96082732bb5c5f6647807c8dd922ecaa6532f373d62b7631852f5579a41205b",
     "stato": "eseguito",
     "uscita": "8\n9.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-nome-completo": {
-    "impronta": "f1d4964309bf9198981eaf88670ffa5fb40b9e9436628b59cadf0bcf13016f61",
+    "impronta": "f85e25933707c1a423445e34707637a116acbb781e4a060d61a2b1def3be4f67",
     "stato": "eseguito",
     "uscita": "java.util.Date\njava.sql.Date",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-java-lang": {
-    "impronta": "d6d73d2a8649a24cc0290f63fef39b08168e7f36314c0eb985aedf8363c48e77",
+    "impronta": "e69a6ba3ae82327ee2c195e8c2606158309e182340fefeb8018361c873048e41",
     "stato": "eseguito",
     "uscita": "10\n1010",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-package": {
-    "impronta": "edc5d996842b2b7d3bc4789054c14cf224ddf58e6f41e5c72b029208e35082c6",
+    "impronta": "eb263eb8d025cd26b6b93788b383f1bd8ed1de9e86d7625a04abef8363406576",
     "stato": "compilato",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.modulo-carica-classe": {
-    "impronta": "cffe992c5c134d4dc5cfc4ec8bfeaae69090297ffd9018019c73aaa7c29aa929",
+    "impronta": "5ee5d48be81eb4e0e97aa612fc51d733d3c4498815777f2bb2805ae975705022",
     "stato": "eseguito",
     "uscita": "ArrayList []",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-percorso": {
-    "impronta": "58f2c742558ffbcf3b31fe72e8e041ae4230ebcfa26481c416f95f7600a1af54",
+    "impronta": "cb460a9efb690a27fe62c92c9f0b031d6c9a020ec871cbe118dc9725fdd2df46",
     "stato": "eseguito",
-    "uscita": "contatti.txt\nrubrica\n3\nnota.txt",
+    "uscita": "dati/rubrica/contatti.txt\ndati/2027/nota.txt",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-percorso-scomponi": {
+    "impronta": "3f4811fb648a7de0bef5036ba9379ef537c516ce00c0858e47af7f55c4ab63db",
+    "stato": "eseguito",
+    "uscita": "contatti.txt\nrubrica\n3\ndati\nnull",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-leggi": {
-    "impronta": "e17d5820890705fe485709e881df01be1743ae1e8a2df2524325efcc87d39342",
+    "impronta": "65f6311928a5eb09aa755ae2df0dc0f87b0eb92c9855809ad665ffbd9039e32a",
     "stato": "eseguito",
     "uscita": "Chiamare Anna\nScrivere a Marco\n31",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-leggi-righe": {
-    "impronta": "1bea8a2456ac20e3aef6f379a4bb4e28067ee8589a750dc9515c36002478fad0",
+    "impronta": "b79f2f3bd5a14f519d262cb4261f11446f8b2a95bf041e1f5ca92c0779de4e8d",
     "stato": "eseguito",
     "uscita": "3 righe, la seconda: Marco Conti",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-lines": {
-    "impronta": "ee7b8f6e395e7a6289b32231b9a6816984f93a06654a745e758e7a322762fa2a",
+    "impronta": "f178532ea2b572ce1d235a656f97fdfd01d3eec13bab42fb5b8d65f70bae991a",
     "stato": "eseguito",
     "uscita": "MARCO\nGIULIA",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-buffered-reader": {
-    "impronta": "bdfea4df0d9a57b71a1d678e6e97d65f8c61ae6281e3e539827770423af8bed6",
+    "impronta": "d73bc796447261a795ca492d7a586f19941f57582d62702a01a70f7a2c177bb0",
     "stato": "eseguito",
     "uscita": "1: uno\n2: due\n3: tre",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-scrivi": {
-    "impronta": "a6fdc6c88fd0973a7b07a893bf54582dc0c950aa16c1ac1241f7bda92a19ec33",
+    "impronta": "e5b6732971e9ef6f2f96110f59f941497670f747f62de93dc43f7e2175c52cbf",
     "stato": "eseguito",
     "uscita": "Buongiorno",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-aggiungi": {
-    "impronta": "59567a85d3317dcca58bb0c18318053398fd3b9f963011f90b111767912287e2",
+    "impronta": "e366b430b7eb608a167c8122a0c90fc29f5494b6308344f9c62e3b797ab9bec9",
     "stato": "eseguito",
     "uscita": "lunedì\nmartedì",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-esiste": {
-    "impronta": "38008c1b19a43558a135198869d08969fd8853fdceb097eb0436e170b5b0d594",
+    "impronta": "4dbfe5018508179c738a4267c69d95de7442517ba01b54cf6daedabf8398f04f",
     "stato": "eseguito",
     "uscita": "false\ntrue true false",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-cartella-esiste": {
+    "impronta": "7e89ccf0914b77ec01f76ebc7b0e059710acd13e75b830b4d38c30d2b424d565",
+    "stato": "eseguito",
+    "uscita": "dati true\nnota.txt false\nmanca false",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-dimensione": {
-    "impronta": "6d86f0c3b055905c3466ce63d78bccc965ed4da5941da0404b56be0eb85a4541",
+    "impronta": "9b660d2824bec44153adefb0005c3754438be5eeb1a3eae11bea3869ad26881e",
     "stato": "eseguito",
     "uscita": "12 byte",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-crea-cartella": {
-    "impronta": "68650e321daa12229a1c2f575a360484eaf46c5aca7c486fe322f743e0409186",
+    "impronta": "9cb8dbda6f61b7072cb05bd71bc3cc29fe38fac9aaa84bae5d97925074631f78",
     "stato": "eseguito",
     "uscita": "esiste già: archivio",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-crea-annidata": {
-    "impronta": "830afe3730abed2b8b7cae7b12773ade14f6460d966cc5f42d17c0d2a4cc3835",
+    "impronta": "d489087c681b4342cbabd01e09b44b44164e6d4ce510eac1fcab9ef95274f893",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-elenca": {
-    "impronta": "181fbecdf1dce4b59a8a4462f66c2f16962969554812abe8e85f6a39a11c16e9",
+    "impronta": "5ed3013169907850cd24b670ce70183cc321655d39406618a13c37f850029e6c",
     "stato": "eseguito",
     "uscita": "a.jpg\nb.png",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-visita": {
-    "impronta": "53f28ab00c706af43e3b8bc257871cc424043da45783e7e905bd8479d0e97d4c",
+    "impronta": "2bff7b15f93cc2864cba512c1fdeb30eb4f6d8e154e4a661eb1cf8af31f25393",
     "stato": "eseguito",
     "uscita": "leggimi.txt\nmain.txt",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-glob": {
-    "impronta": "118c401ebae464617565ea3979298a016020561170e97f951828e6047c7b20e6",
+    "impronta": "e2f263130e18d51b8655a189ed575685264dd1cd99c0bbcfba7f56f63f06a778",
     "stato": "eseguito",
     "uscita": "[a.txt, c.txt]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-copia": {
-    "impronta": "8a5e1aae8d8824e9c384c21c13e2590bf00baaf87919e275d694cb08fdb3fb02",
+    "impronta": "b314faf9d3d1ab7bc15f608f64173e8861ec52f7be168d0981db38d71c1e399f",
     "stato": "eseguito",
     "uscita": "dati true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-sposta": {
-    "impronta": "8bdb08c1329fe86c16a0431d8fe3118c05c06ee9dcd070d2cbdfcd88cef642c2",
+    "impronta": "03f3bd712fcbd4222ac2ee5b0385db833519e4ccd4b9a90a187fdcec590c0567",
     "stato": "eseguito",
     "uscita": "false true",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-elimina": {
-    "impronta": "8c2d47b80dc8c226d4c4cae3d23fd91716c0ad02532a12bda2ce6a66e5629517",
+    "impronta": "8575cd80762547436e05e6eedcdec2b566aad99a91aa90894541403df1bad6c6",
     "stato": "eseguito",
     "uscita": "false\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-elimina-cartella": {
-    "impronta": "e951e6feeb464d71e6250a6517baca234780bf610a244a3d5a8196ba6f611f0b",
+    "impronta": "6b2d157ed89f6f4907e005d6529e293a080992c65bfd81b3708783bb3a30cb45",
     "stato": "eseguito",
     "uscita": "false",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-temporaneo": {
-    "impronta": "865e84d312c43edd848959157fdfb433c1d7d987d67ea5a79de0c7b35de00a8a",
+    "impronta": "adbd2b9e747280eb3def0128331f1c816fe08ba26d155b63549999e970078f13",
     "stato": "eseguito",
     "uscita": "provvisorio\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.nio-binario": {
-    "impronta": "3a5c2d33102f39dfc06033e20cdcf698bbac9ac2bb0fd666558fdf8f4104728c",
+    "impronta": "4c8d2a7a98570400be79267818599c335c3cf75715c6b8ad429c276be846be8e",
     "stato": "eseguito",
     "uscita": "3 Hi!",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.thread-avvia": {
-    "impronta": "6bf802afd4a4a9c1a65c15da02f1dd85e58a6737d8ae6af687b3c02cd967171d",
+  "java.nio-crea-nuovo": {
+    "impronta": "0012db7de9cec39041ac3ea4f16a703798f4d16381cd53b9fe4804e9b6e271b0",
     "stato": "eseguito",
-    "uscita": "dentro il thread\nfine",
+    "uscita": "esiste già: unico.txt",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.thread-attendi": {
-    "impronta": "54525f4d9c918e5f52aacb8074ed57fd3d049ed4d70badfe166158006a49f591",
+  "java.nio-data-modifica": {
+    "impronta": "090dd7c47cb5a421f05217496ff385507079d0b5a047df1067160c38d8ef23c6",
     "stato": "eseguito",
-    "uscita": "21",
+    "uscita": "2027-01-15T10:30:00Z",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.thread-pausa": {
-    "impronta": "a81952d6c157606ee7669640049af667c45122218aa265cdd6a1a006393e8acb",
+  "java.nio-sola-lettura": {
+    "impronta": "92754793a399138772bfb14ba7d6b294d47373d91bdeeab86cb80cc9a0099fe5",
     "stato": "eseguito",
-    "uscita": "true",
+    "uscita": "false\nsola lettura\noriginale",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.thread-interrompi": {
-    "impronta": "654adb55d54eb38b03e323faa50d655a90d198b136c1d3ed3aee675d7ea5e2d1",
+  "java.nio-scrittura-atomica": {
+    "impronta": "91b873e44cb515335a90139941dd7d9cad5fd7e1a6bb58810d8d59d549ab5af1",
     "stato": "eseguito",
-    "uscita": "interrotto",
+    "uscita": "versione 2\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.thread-virtuale": {
-    "impronta": "65c61826c7b8932123e06588e41afcfc074fb2ce76591349558650935fc44e26",
+  "java.nio-assoluto": {
+    "impronta": "ef78a5a1fdff66901989304f2e2040ac89f8421951ce183d6054bf0e5f3be8d3",
     "stato": "eseguito",
-    "uscita": "virtuale: true\nprincipale: false",
+    "uscita": "a/c.txt\ntrue false\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.thread-virtuale-executor": {
-    "impronta": "2c857f146ec9cbcee1eec0a8916e617e7209f7c93aca020f5e9969d9f67e8c05",
+  "java.nio-relativo": {
+    "impronta": "df34d4f7f252f674a7d89a7b986fe336219f181e78651976974331b1c5b2f6f0",
     "stato": "eseguito",
-    "uscita": "55",
+    "uscita": "src/App.java\n../docs",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.executor-pool": {
-    "impronta": "47ac1f5d9400e3d195e1cc611311ca9695415f225b2434175695e8b7dce162f5",
+  "java.nio-estensione": {
+    "impronta": "ae66b806b589c442e4eca70a196284653f65ad85e68cdfa66b29c16785cf62c5",
     "stato": "eseguito",
-    "uscita": "Risultato di 42",
+    "uscita": "report | csv\nreport.txt",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.executor-invoke-all": {
-    "impronta": "e0d8be2937c4242df67cb64678cd29d9fc50ec02d6600e07a74cd00bf8c704ea",
+  "java.nio-corrente": {
+    "impronta": "710e532f6afaa5ae0192d5db8cdd8529bcd72908271e14dfa136461d6eba20dc",
     "stato": "eseguito",
-    "uscita": "6",
+    "uscita": "true\nsotto",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
-  "java.completable-supply": {
-    "impronta": "99ae838569e6faac485b02fd249716f7f7aba8927d35b878d9ccdcfa7f4d59e5",
-    "stato": "eseguito",
-    "uscita": "ANNA BIANCHI!",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.completable-all-of": {
-    "impronta": "7fcfa25f1ed34d60f82a591731f8ce8e4873419f83bf425e04ae06fcd81e7466",
-    "stato": "eseguito",
-    "uscita": "[10, 20, 30]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.completable-errore": {
-    "impronta": "cefa8c4f8b979ce081dff92060391cf4cac76c3d4039ac7b74ca151aae3399c5",
-    "stato": "eseguito",
-    "uscita": "-1",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.completable-timeout": {
-    "impronta": "cfc485b66688518d113968d40e5d03ef85313e858293e900bd311bb5581838f4",
-    "stato": "eseguito",
-    "uscita": "riserva",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.sync-synchronized": {
-    "impronta": "0e6e336fc3e0563a896d8f15c93577fd7568bc4163fe0952e70a44bbd63273ad",
-    "stato": "eseguito",
-    "uscita": "20000",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.sync-lock": {
-    "impronta": "8db3539b1cfcc0b043feffa6ce57c14661310fff626c623d86e4f3844f6bdf35",
-    "stato": "eseguito",
-    "uscita": "2000",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.sync-atomic": {
-    "impronta": "c29f42f18f507527b63ca9440bc40ac2ff3c02b54aefc1e17cdd880cf376432a",
-    "stato": "eseguito",
-    "uscita": "20000",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.sync-concurrent-map": {
-    "impronta": "47941c115607553480806592fc8bd0be235ab9918af7d3c505e6f3f3b2f98af2",
-    "stato": "eseguito",
-    "uscita": "4 2",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.scheduled-ritardo": {
-    "impronta": "72e6a3f20bb12b74b6a6994199b81c8626b531ea81b3ebdb55c4c90137bf92cd",
-    "stato": "eseguito",
-    "uscita": "fatto dopo 100 ms",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.scheduled-ripeti": {
-    "impronta": "1f6188e54dd45264aff67073db8022edab40154658e75b0b4779dce67afdac0d",
-    "stato": "eseguito",
-    "uscita": "giro 1\ngiro 2\ngiro 3",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.coda-bloccante": {
-    "impronta": "79e6c0e93578cee2d8f143e0cafcff09633feb5428fa8ca9f98d85a359a475d6",
-    "stato": "eseguito",
-    "uscita": "letto Anna\nletto Marco\nletto Giulia",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-post-json": {
-    "impronta": "487110fd00996d12fe7bd7f85644476cd56311ef746690d38a82703e0da05d08",
-    "stato": "eseguito",
-    "uscita": "201 {\"nome\":\"Anna Bianchi\"}",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-stato": {
-    "impronta": "03ec27528eea2c887676877fe21dfecc9912c4b7d3e0b3e96a499f92ed348833",
-    "stato": "eseguito",
-    "uscita": "404\nfalse",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-intestazioni": {
-    "impronta": "1730e22c5bb747abbb42b55e759810c2d296453ae938988ceeaae72099097a61",
-    "stato": "eseguito",
-    "uscita": "200",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-server": {
-    "impronta": "31cc114704cdac9595cd568a60bebf4e2b46f25f7cd9be0bf2b40ac3b27642ba",
-    "stato": "eseguito",
-    "uscita": "200 Ciao dal server",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-risposta-json": {
-    "impronta": "9862fb8f0928758ec48c8291f7d0c3e91200ac34b7fa3d79bc407804b0cfdd9a",
-    "stato": "eseguito",
-    "uscita": "application/json; charset=utf-8\n{\"nome\":\"Anna Bianchi\"}",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-parametri-query": {
-    "impronta": "79bca1ed56db759c57177e177c626c061bbd5d8455a039158c467dd98c350867",
-    "stato": "eseguito",
-    "uscita": "https://example.com/cerca?q=San+Don%C3%A0&max=5",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.rete-url": {
-    "impronta": "cd1134bbc7e0b5517210645d33b9f596bdd0c1bf7dca2b55445b30fbfda9ed9b",
-    "stato": "eseguito",
-    "uscita": "https example.com 8443\n/rubrica/anna\nlingua=it\ncontatti",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-connessione": {
-    "impronta": "ebc65b38cbbb0ad931c54240f474362337c715da61194ae2cd7e7d5755767564",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-crea-tabella": {
-    "impronta": "2328981942eab2c013c1d15e1090e0e302a2e1a4a835317e5515de7d341df875",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-query": {
-    "impronta": "134556751959d115bab62c2b249ea843d4b9390c38db0cb402524e334335f71c",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-prepared": {
-    "impronta": "927f6eaa76180e33c0bcf6ffd563d6c0906e981e2674d22fb211793ee0c17a00",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-inserisci": {
-    "impronta": "921dbd8af01612b6322fc7cf83463ac032a73521073c1e3194e4ab2356fa0e6f",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-aggiorna": {
-    "impronta": "20c7a4d27d8b69c38e479c85013cb1c0a474820eee6e40f3435c990ea29b852f",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-elimina": {
-    "impronta": "1d6848be635c754502183a29c0ef535db180d10123efe6a9992b7485014db299",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-transazione": {
-    "impronta": "c927d1ee409db5941c6a52bf6e8392c8b5f0a50487a1d094eebb8977bbc74c05",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-batch": {
-    "impronta": "a35b846c38096b9c9213613e0b33a326fa83107730cb26bddf636a2a6073bb4b",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.jdbc-null": {
-    "impronta": "645ef0ea2d2c62d6f8d889bc83f0fc0ea90d89699a7d75239f62e7ae70e4188e",
-    "stato": "compilato",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.test-assert-linguaggio": {
-    "impronta": "167ab201b417affec958a913d8276e205ce301c91a1ec879e1ef63e2f8f67a10",
-    "stato": "eseguito",
-    "uscita": "passato: le asserzioni sono spente",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-ispeziona": {
-    "impronta": "c4a71641b3b93bf557d7d45f98e0459e30b98dd86b7a1c9f96ee07ca5b6f1abe",
-    "stato": "eseguito",
-    "uscita": "Contatto[nome=Anna, citta=Roma]\n[1, 2, 3]\n{x=1}\ntrue",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-log-jul": {
-    "impronta": "601dd5b5ffe7cab994757889a02163d723c035311b8172e832e772e2499b0ac1",
-    "stato": "eseguito",
-    "uscita": "INFO: avvio\nWARNING: disco quasi pieno",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-system-logger": {
-    "impronta": "cc135bc5ca17343a055be05afde3efd844df33536c0e49a2a32d412209109bdc",
-    "stato": "eseguito",
-    "uscita": "fatto",
-    "avvisi": "dic 05, 2026 6:42:17 PM Voce main\nAVVERTENZA: Disco pieno al 91%\ndic 05, 2026 6:42:17 PM Voce main\nINFORMAZIONI: Contatti letti: 8",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-log-file": {
-    "impronta": "0e603a40c8fda3d788f0312314181a0934275ee27c468bae1b718a1aa57dabe5",
-    "stato": "eseguito",
-    "uscita": "2 righe nel file",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-stack-trace": {
-    "impronta": "9a111895902e34e8a7c79089670d2d5f0b1ff175ff2624a725336b992be4be45",
-    "stato": "eseguito",
-    "avvisi": "java.lang.ArithmeticException: / by zero\n\tat Traccia.dividi(riga 2)\n\tat Traccia.main(riga 6)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\n\tat jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)\n\tat jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)\n\tat jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-stackwalker": {
-    "impronta": "ee04f38059b34a641bbb299eaa45780b57b3843f0791e107e052e544dd09f01e",
-    "stato": "eseguito",
-    "uscita": "[chiSono, main]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.debug-eccezioni-non-gestite": {
-    "impronta": "487485b114808053cc668af5d822e37e623d267cec183f79363bbfd4f55d24ec",
-    "stato": "eseguito",
-    "uscita": "non gestita: guasto",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-crea": {
-    "impronta": "30adae571080b78f8b90a9560e3c3b8f563622e6593c5d78b030eafa310bfe95",
-    "stato": "eseguito",
-    "uscita": "3\n3\n9",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-filter": {
-    "impronta": "db35b3765094592265563846968aed378e39b8d7ec83d59b2754b185ba7b4518",
-    "stato": "eseguito",
-    "uscita": "[Marco, Giulia]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-map": {
-    "impronta": "f4a74be17bd05421d3d8897f8a0f8389d47bca1e582bd0c19d0f48823d2ee966",
-    "stato": "eseguito",
-    "uscita": "[ANNA, MARCO]\n[4, 5]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-sorted": {
-    "impronta": "bcb073904e5da4568151455283d79ec9ebe0b7f72387b77568e3ff4b91cfc782",
-    "stato": "eseguito",
-    "uscita": "[Anna, Giulia, Luca, Marco]\n[Anna, Luca, Marco, Giulia]\n[Marco, Luca, Giulia, Anna]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-distinct": {
-    "impronta": "0e3e61e12cb21a8550f9377f6be2852299d86bd85c4b49787a4beb8b08f5e05e",
-    "stato": "eseguito",
-    "uscita": "[7, 8, 9]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-limit-skip": {
-    "impronta": "3ed5c7a23a08a2e3d26c131a0b2ee364ebda292e110ff38f43774caf94461e0f",
-    "stato": "eseguito",
-    "uscita": "[Marco, Giulia, Luca]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-to-list": {
-    "impronta": "bc705a2c2f1fdda9e3c1024cd91f742b3beb6a3d2119b27081046115974471e9",
-    "stato": "eseguito",
-    "uscita": "[Anna, Marco, Anna, Luca] 2",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-grouping": {
-    "impronta": "5e7337daa87bd2349545c7c2726ae9222f69fb0770e7e36df7ae623081c4cfd7",
-    "stato": "eseguito",
-    "uscita": "{Milano=[Marco, Luca], Roma=[Anna, Davide]}",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-counting": {
-    "impronta": "d09268d0528514c4b69fcc88cd8b1411f0f8d08b9a2db85211d84244d4a42574",
-    "stato": "eseguito",
-    "uscita": "{Milano=2, Roma=3, Torino=1}",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-joining": {
-    "impronta": "7f7b2340781205ff5dd082806dcbde473d35cddc868fe337b882ffe2df91f4b3",
-    "stato": "eseguito",
-    "uscita": "[Anna, Marco, Giulia]",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-to-map": {
-    "impronta": "802bc801a9bc99cfa1d40751cd8985a7db5fb2dcda878efe4282653bb53274e1",
-    "stato": "eseguito",
-    "uscita": "{Anna=4, Giulia=6, Marco=5}",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-partitioning": {
-    "impronta": "207a620936b2bd7736470b88b46bf210a0406ed0bef27f395a4ee06e46302ef8",
-    "stato": "eseguito",
-    "uscita": "{false=[1, 3, 5], true=[2, 4, 6]}",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-reduce": {
-    "impronta": "bd8cdbf860c112001f00bc8a25a69a25b702eac872e65ae506354eda687e5fdd",
-    "stato": "eseguito",
-    "uscita": "10 24",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-sum": {
-    "impronta": "15efb4f31405f138b2f8ffe8c0d9a61e302f4416ee8e1fe6028dbf5eb8bbc1e7",
-    "stato": "eseguito",
-    "uscita": "15",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-average": {
-    "impronta": "b200147a956fa157f7129b5213f67c55f337ee498245d970181873ca2e7c70fd",
-    "stato": "eseguito",
-    "uscita": "7.5",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-statistiche": {
-    "impronta": "77b1019f98d60573da43950074a51ab83606f6f18a0b9a73629faf9b24a5835c",
-    "stato": "eseguito",
-    "uscita": "6 9 30 4",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-count": {
-    "impronta": "4e7e3d9577048c0f3e88dd58479c5484eed7b4a7ed1c896022e1cc7c4d7f50ae",
-    "stato": "eseguito",
-    "uscita": "2",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-max": {
-    "impronta": "68881d8a77b599faac66e47cbb433dbf93d6c4434d2c207271db89f215e27d38",
-    "stato": "eseguito",
-    "uscita": "Giulia",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-find-first": {
-    "impronta": "85d664c25d87fc4ea467ecd0f7dd4a1c6ba8cf712c766df8d8748ac78c933b8e",
-    "stato": "eseguito",
-    "uscita": "Giulia",
-    "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
-    "quando": "2026-12-05"
-  },
-  "java.stream-match": {
-    "impronta": "f51dddf3fb753caa0215f855b5eaf3c9c7108cdd8c65afc19ff104a70b3e1d71",
+  "java.nio-cartella-utente": {
+    "impronta": "c41bfcb8ec74022a9e267236e3a83b0fdf035c38cf562e06ddc32b185636134b",
     "stato": "eseguito",
     "uscita": "true\ntrue\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-temp-sistema": {
+    "impronta": "efafba4207c0d3d2ba7dbb3b19af5ad97ae676eeec48308bb9a6df04172a7d6e",
+    "stato": "eseguito",
+    "uscita": "true\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-dimensione-cartella": {
+    "impronta": "3a34f4a30a2c4207b74e4770ce56f32970b1d1f4de556c2e6e178f68add52afe",
+    "stato": "eseguito",
+    "uscita": "150 byte",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-copia-cartella": {
+    "impronta": "db837412832ec24e137fa507fd406171f683b4f9f542f97a35e0da893450f590",
+    "stato": "eseguito",
+    "uscita": "a.txt\nsotto/b.txt",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-find": {
+    "impronta": "fa7665c5770dfc10e0d72fd164744b5c71b643a64d81bc7758b5418feff3ab47",
+    "stato": "eseguito",
+    "uscita": "grande.bin",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.nio-walk-file-tree": {
+    "impronta": "6a169012bc9c4f096fdbb7e99c5377eeac8f08c61f9626185ce03eb817aafca2",
+    "stato": "eseguito",
+    "uscita": "b.txt",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.thread-avvia": {
+    "impronta": "54f426956827c0ecee0f36ec69cf5ac14ccdf01c8dbcef97dc1f7e583eada7b4",
+    "stato": "eseguito",
+    "uscita": "dentro il thread\nfine",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.thread-attendi": {
+    "impronta": "1486e02979b182a4a641efcb47808da69a44df8299f27b128675d0e9aed23514",
+    "stato": "eseguito",
+    "uscita": "21",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.thread-pausa": {
+    "impronta": "952817d8d711e36086e667751861fee17525e6e8745e4758cb2874d788696eb0",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.thread-interrompi": {
+    "impronta": "d3457e79f11662de2fa474bce3ae5afe0f68193af89a00c1521804a235c079b7",
+    "stato": "eseguito",
+    "uscita": "interrotto",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.thread-virtuale": {
+    "impronta": "e81b26d6d310bffddcab7a158aa340cafa41a84af79b6e1f5dd42aa08d707d91",
+    "stato": "eseguito",
+    "uscita": "virtuale: true\nprincipale: false",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.thread-virtuale-executor": {
+    "impronta": "a7b204f11c0ad453924817cd303c721f973f5e64673ace869dc4e20f38d7a932",
+    "stato": "eseguito",
+    "uscita": "55",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.executor-pool": {
+    "impronta": "50c87fe277eda1fde52aa04d381533e4f74c0148c124ca58c2cf4b67f3479bf2",
+    "stato": "eseguito",
+    "uscita": "Risultato di 42",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.executor-invoke-all": {
+    "impronta": "323b5d0384ae6948c1982988feea8c4c20a5f967563f03daa2a2c137d80058bc",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.completable-supply": {
+    "impronta": "75989fe1ab00e732917e806f2d08e9918be8d100bdea3ddfb6bb3d59c5b93dd0",
+    "stato": "eseguito",
+    "uscita": "ANNA BIANCHI!",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.completable-all-of": {
+    "impronta": "65dd0cfb9ce04240ce083703bab183eb6503b74f2ed003fd94203da14a134363",
+    "stato": "eseguito",
+    "uscita": "[10, 20, 30]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.completable-errore": {
+    "impronta": "a7913c6fc940aaec8e9a2a7d746807f2d3753e85a1bd755e97abf4810cbe2c25",
+    "stato": "eseguito",
+    "uscita": "-1",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.completable-timeout": {
+    "impronta": "c374d557b5f633ed4ec47600a6cde7ca0b3a08ae878424817aecf85370fb2e27",
+    "stato": "eseguito",
+    "uscita": "riserva",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.sync-synchronized": {
+    "impronta": "3084ce28abf6d18423bc36af5344e5603063d063cd6d73a0823f17c39d41c1b6",
+    "stato": "eseguito",
+    "uscita": "20000",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.sync-lock": {
+    "impronta": "f7e27e32be6df44f005991eb77d55938791df5d549f8905cebb8dbc4983dfd41",
+    "stato": "eseguito",
+    "uscita": "2000",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.sync-atomic": {
+    "impronta": "d52bf04d3fbaa131661c04c5922a605ded3c34c1812c67b0a6cd5ec84cbdbbd2",
+    "stato": "eseguito",
+    "uscita": "20000",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.sync-concurrent-map": {
+    "impronta": "2cdb1493e2f86d3852d49dfc0ed8bbb4c6264188deaa4827db5e44a3ccef8155",
+    "stato": "eseguito",
+    "uscita": "4 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.scheduled-ritardo": {
+    "impronta": "e8ab974df36b0b17f06dd42b934ffc86e887d7a9e80aa4cc6ad7d1a32f20ed18",
+    "stato": "eseguito",
+    "uscita": "fatto dopo 100 ms",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.scheduled-ripeti": {
+    "impronta": "8f84664ef0c697eba6fc9e8c3243273c32529af922981644a89b03d27918ed68",
+    "stato": "eseguito",
+    "uscita": "giro 1\ngiro 2\ngiro 3",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.coda-bloccante": {
+    "impronta": "b16b5eff3ac73b62c663319b5fcda2870293888e71f96e98ed380936b8dbaff6",
+    "stato": "eseguito",
+    "uscita": "letto Anna\nletto Marco\nletto Giulia",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-post-json": {
+    "impronta": "919cebffee76e459ea49fdf6264cc78a8b944a82b99b8a6ad318ba166d8835df",
+    "stato": "eseguito",
+    "uscita": "201 {\"nome\":\"Anna Bianchi\"}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-stato": {
+    "impronta": "b4f6ce05ab4434378f20ee4a3704ab8097f2475c0d5d462ece280f2d76ab5674",
+    "stato": "eseguito",
+    "uscita": "404\nfalse",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-intestazioni": {
+    "impronta": "f5af0132c8d2afb1ddad733f33346d90616a77680ec5fb8ba83b486032673a11",
+    "stato": "eseguito",
+    "uscita": "200",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-server": {
+    "impronta": "1f74ae5599bf118e1f06d9c58436acffe04b25bdf63d118ec35abd34db669cf8",
+    "stato": "eseguito",
+    "uscita": "200 Ciao dal server",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-risposta-json": {
+    "impronta": "bc9e553bc44c8954d5e6ff07f17a5768188a40cc64e65c2a6b52dd9571c38852",
+    "stato": "eseguito",
+    "uscita": "application/json; charset=utf-8\n{\"nome\":\"Anna Bianchi\"}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-parametri-query": {
+    "impronta": "2483578163e170ba382adcd3ebc138a889924969bc68332c831446a108d415ad",
+    "stato": "eseguito",
+    "uscita": "https://example.com/cerca?q=San+Don%C3%A0&max=5",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.rete-url": {
+    "impronta": "9d3bb62918a97cb74ea55737e6c88bfffe0a3945335fd44697471026d7bac518",
+    "stato": "eseguito",
+    "uscita": "https example.com 8443\n/rubrica/anna\nlingua=it\ncontatti",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-connessione": {
+    "impronta": "701672499f3c51372627975ec295243cae965def463199297f4e21fa3857248a",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-crea-tabella": {
+    "impronta": "a18580b3b36a4a92ee558aa9956fd17ce06ec3229bd40f2a622a9456e0dc64b8",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-query": {
+    "impronta": "f03875559feeeb0b3518d9bd6506fdebddaae96f2a878e62385a634fdd6339f0",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-prepared": {
+    "impronta": "90a7c50a98ea334abba07cc7d835a645c2dac46f6cf28b6581079fd702b16789",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-inserisci": {
+    "impronta": "b30cad45bd38abc7eeb05e045ec7d01a554b4899fc3f269f4d7478169453c056",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-aggiorna": {
+    "impronta": "6ceec47ef21dd19dc3583812d49e4ba97ab344ec81983d2dc51b29d4ff8a2145",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-elimina": {
+    "impronta": "87764efff78b0288f45fd2af3cba331d2c75681aa8e80fa97b85848f369828cd",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-transazione": {
+    "impronta": "887947c1eb3ed305852a133c42edaee927d1a26c261d3f1c90f18ef536bea28d",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-batch": {
+    "impronta": "a066021542af0a8d60ae253754b67733074378f31ccb90daac520e4594cee35b",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.jdbc-null": {
+    "impronta": "5614c791caa216104400387faba79277057d11bc14b82d50709b46d0285159b8",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.test-assert-linguaggio": {
+    "impronta": "41131cf720d09dabfcd2829c5a5584e011fe3ef6e03c4031035846c5b76e0337",
+    "stato": "eseguito",
+    "uscita": "passato: le asserzioni sono spente",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-ispeziona": {
+    "impronta": "80a50531dd27e0d5ee62be9ab67c7961d19989406d802bb8c41b2c15d84f235a",
+    "stato": "eseguito",
+    "uscita": "Contatto[nome=Anna, citta=Roma]\n[1, 2, 3]\n{x=1}\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-log-jul": {
+    "impronta": "d668b6926483ab2a61bf68b5f253c69ba6b8d4e06ff093ce5dc08eac1ceb204e",
+    "stato": "eseguito",
+    "uscita": "INFO: avvio\nWARNING: disco quasi pieno",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-system-logger": {
+    "impronta": "b186f64568bbad2fa98a793e167e2008fea5c6e03e69e4803c013e906915ca66",
+    "stato": "eseguito",
+    "uscita": "fatto",
+    "avvisi": "dic 05, 2026 10:24:55 PM Voce main\nAVVERTENZA: Disco pieno al 91%\ndic 05, 2026 10:24:55 PM Voce main\nINFORMAZIONI: Contatti letti: 8",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-log-file": {
+    "impronta": "1517fa65fed3422d835ed5507afbc55a654e47101af9b5eeb85008b68fae07df",
+    "stato": "eseguito",
+    "uscita": "2 righe nel file",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-stack-trace": {
+    "impronta": "e3907dd5cf25dab0f80aca2983a1c4a3588c4ee2429ba670db1c6f2a0dfff7fc",
+    "stato": "eseguito",
+    "avvisi": "java.lang.ArithmeticException: / by zero\n\tat Traccia.dividi(riga 2)\n\tat Traccia.main(riga 6)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\n\tat jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)\n\tat jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)\n\tat jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-stackwalker": {
+    "impronta": "2bb055d2a3eb0d60dff7602435e7b9b9f90e2b4b9afd44d8d6e7f3dd57e0e40d",
+    "stato": "eseguito",
+    "uscita": "[chiSono, main]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.debug-eccezioni-non-gestite": {
+    "impronta": "d9e2479d8984682a17f03f447b9f654ba14cbb6876e1b5aba9d7f65cde0a8cbc",
+    "stato": "eseguito",
+    "uscita": "non gestita: guasto",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-crea": {
+    "impronta": "01ee1a33d4a23cef59bccfb87d5fca7d856630abbd9843bb3d2547a8e18a3e76",
+    "stato": "eseguito",
+    "uscita": "3\n3\n9",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-filter": {
+    "impronta": "c051478882d2ddb104ae93dfbf2807cc2fad6efef77f6b111b5f4c20bafdfe3b",
+    "stato": "eseguito",
+    "uscita": "[Marco, Giulia]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-map": {
+    "impronta": "ee26782634f776293069bee629b2bd534f0a1dd9b69d805aeff6eb33ea7d1a10",
+    "stato": "eseguito",
+    "uscita": "[ANNA, MARCO]\n[4, 5]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-sorted": {
+    "impronta": "bd8c19f69f33ea23cfd0a79ab4f859675acdb4e38218358c7a9be2cf045c570e",
+    "stato": "eseguito",
+    "uscita": "[Anna, Giulia, Luca, Marco]\n[Anna, Luca, Marco, Giulia]\n[Marco, Luca, Giulia, Anna]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-distinct": {
+    "impronta": "21b1d5c1c0ba00c43090ec3bde5b456645454eb9d2bb50b3bd51d796a27f79f1",
+    "stato": "eseguito",
+    "uscita": "[7, 8, 9]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-limit-skip": {
+    "impronta": "cae2ad19aa83427b73a9221e7dbb34c99c4d4efcf93bf72ae9049fd5bd2d5631",
+    "stato": "eseguito",
+    "uscita": "[Marco, Giulia, Luca]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-to-list": {
+    "impronta": "d710bf3fb87cffad261b9614b49a389b06627520432f4db527ce09d9d746d13e",
+    "stato": "eseguito",
+    "uscita": "[Anna, Marco, Anna, Luca] 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-grouping": {
+    "impronta": "bee11bb07ddab902bded4fd3fbee8aad705fe33ac7b9a78100547b3f1e3601b2",
+    "stato": "eseguito",
+    "uscita": "{Milano=[Marco, Luca], Roma=[Anna, Davide]}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-counting": {
+    "impronta": "4549b583138cb1ad223327cb99f88c838e72084308546a383c8306618d6f77b0",
+    "stato": "eseguito",
+    "uscita": "{Milano=2, Roma=3, Torino=1}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-joining": {
+    "impronta": "078d75ce03092a70425d89fe3bd6be8bb96f2c05aba00404c071bdbc02f77efb",
+    "stato": "eseguito",
+    "uscita": "[Anna, Marco, Giulia]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-to-map": {
+    "impronta": "3fc69b9cdbf634549a42cb55d1dfeb3a3523aef287561df26cfdf16fd588d1a4",
+    "stato": "eseguito",
+    "uscita": "{Anna=4, Giulia=6, Marco=5}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-partitioning": {
+    "impronta": "ce44e045e25f82621b4653ffa72fea7a830cf3edd35afb6e4099bcacfc61f1a6",
+    "stato": "eseguito",
+    "uscita": "{false=[1, 3, 5], true=[2, 4, 6]}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-reduce": {
+    "impronta": "65d6f71be6ee9916b5de8247ac7e0ccaf241965dedc23b7b879b1077c36af18f",
+    "stato": "eseguito",
+    "uscita": "10 24",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-sum": {
+    "impronta": "7f58b7a9f442ed3b9fbf262356af7a17ad0397563d33ccaf19fc9fb1215c57a9",
+    "stato": "eseguito",
+    "uscita": "15",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-average": {
+    "impronta": "971f85c226624765c8983e7c18379b27a96df4f1d4004ffe0d448683c250ad1a",
+    "stato": "eseguito",
+    "uscita": "7.5",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-statistiche": {
+    "impronta": "8fe09d7d6e8d0149bb262ad2a9d57c147e527409f53108f7f14c13ee7f582d11",
+    "stato": "eseguito",
+    "uscita": "6 9 30 4",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-count": {
+    "impronta": "cc54a2aecd5fca26b131cccfca321ab50835559606322966d427d913bd228471",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-max": {
+    "impronta": "d4f01429df9c986da97a7eb01f9a1daec9da9cc6a73adfeefa1e313db9fb0d3f",
+    "stato": "eseguito",
+    "uscita": "Giulia",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-find-first": {
+    "impronta": "7327a2a818ae8506b7370f5743a96a444a7386541e9c519e5d68584f84ba2ee4",
+    "stato": "eseguito",
+    "uscita": "Giulia",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.stream-match": {
+    "impronta": "bd208db7f6ec66fdf94c33af014f42df24bc4cbe8f5c017cce14305d378e7eee",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stream-flatmap": {
-    "impronta": "5e45f283098be51a281ede01b44243f2812c38c704d75872d88eae015cf8fb54",
+    "impronta": "02ffdc979382e4c2838cf1e5fe1fcc31ec69bae9c2675c4aac04ea4229d587a0",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4, 5]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stream-iterate": {
-    "impronta": "4f6781a2f1040ee99740481ed31f922e097361dd4f93b40daa2eb2f59252d91d",
+    "impronta": "7cee31fe02cc38fcd7edd8e6f0735c29abf3918829da115ab7bf20a1da731779",
     "stato": "eseguito",
     "uscita": "[1, 2, 4, 8, 16, 32]\n[1, 3, 9, 27]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stream-takewhile": {
-    "impronta": "ab81a58bd05b234b750a1254326d4f45c2162331aa82b143e07807c435855f27",
+    "impronta": "e33ddbcb088dc68f6b4c5b9d23a9c6a3e33703262e9e8b9c704a9ab8cb6787a1",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]\n[10, 4]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stream-gatherer": {
-    "impronta": "ed0afe32f97f2c4bbb0586a309874580b9a7b9074c72ec74178a80ea86351105",
+    "impronta": "ff44fc3d51b15d2647170406a2bf35ce152adb3f5d8b3ce9fbd76a9f2f6ef607",
     "stato": "eseguito",
     "uscita": "[[1, 2], [3, 4], [5]]\n[[1, 2, 3], [2, 3, 4], [3, 4, 5]]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.stream-riuso": {
-    "impronta": "4e28093cab8482fed36d38d8529d23ed025c8c39b42f95b3e34e52c71c1db98d",
+    "impronta": "3ab2ffc53ece17642628578d564a217c676d70ea8a11c66aa9795dcc61845c3f",
     "stato": "eseguito",
     "uscita": "2\nstream has already been operated upon or closed",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-compatto": {
-    "impronta": "40adfbc098341473d6ec671ae795ab8422598cf6c0e799345fa13fe6bf596573",
+    "impronta": "ce01feb0fa88da2b2e94299bc3fecc721902fa2a6bb42e8b0e65acedc5767453",
     "stato": "eseguito",
     "uscita": "Utente[email=anna@example.com]\nemail non valida: anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-uguaglianza": {
-    "impronta": "c14f3fab432386c0515ccbccc5583bb8aeb4f2033253dd663c0654c2b68a1603",
+    "impronta": "619862ce82a318cb1f7618451d3b12e983734554db96f7e0ca360b94d84e5322",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-metodi": {
-    "impronta": "ac5be2aaa6f7d970fa97c0da3d1047831cd8d70242c47c90db5153eff3da94f1",
+    "impronta": "c017749d22885f3a798a322957f00eec2a7f1cc792f478fc545b006d5d08a750",
     "stato": "eseguito",
     "uscita": "10\nIntervallo[inizio=0, fine=8]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-lista": {
-    "impronta": "bfcd15703363c0a7357d5cfeaa2fd3fd6ba8adb3eb4f54b62662a23b7427c4cb",
+    "impronta": "fd18ce2749b786264c04274a6a2a8becd56da79128ced4b62c7407272741136f",
     "stato": "eseguito",
     "uscita": "[Anna, Marco]\nnon modificabile",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-interfaccia": {
-    "impronta": "3018893a36981d6aed49bb661927d2e91e975d8b85799574b72b9ba474629361",
+    "impronta": "668d7082b6bdde9ad9f89e88649de6c0140b9f713e35224c82a6d1aab0e6395d",
     "stato": "eseguito",
     "uscita": "Il prontuario (120 pagine)",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-generico": {
-    "impronta": "03527f78bf918a43644ba1919704a6d6af8951fb2071800f4aed34bc8330ea37",
+    "impronta": "ada00a91ce0410b63c7a1e0765373e01c1c62ace8725709753588d3fa2db5d0b",
     "stato": "eseguito",
     "uscita": "Anna 35\nCoppia[primo=Anna, secondo=34]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.sealed-interfaccia": {
-    "impronta": "3582a3267a24f0842a1b0998308af5002138664c105415a39f7f7ffa9e48334c",
+    "impronta": "a09f68e817969971ae3764f4ba70ef1cf830ea89cb8c69105de71649307db020",
     "stato": "eseguito",
     "uscita": "true\ntrue\n2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.sealed-classe": {
-    "impronta": "11ecf3468f09aa1de7bfa061d86acc8b311097a341d29e32902d5bba5a2ef9b3",
+    "impronta": "77dfa9dd3f8273441b98416c6a010de9c01e5a33daf39f9b33c4fd8e5bfb2378",
     "stato": "eseguito",
     "uscita": "[Auto, Bici]\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.sealed-switch-pattern": {
-    "impronta": "997de1512744889182d6e3b36f4c4ba6116a1a6a467b73329c7cd74dd9582bb8",
+    "impronta": "29a769248ad99a8346117c90b21f550802150b3dbda4db43b9d8379b561bc15c",
     "stato": "eseguito",
     "uscita": "13",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-pattern": {
-    "impronta": "1ce0c76d99ba2d93f0349a694ac3c945734f5204b3a45a1659b359b8bd736019",
+    "impronta": "d0fe3d97cd2c701da55bacb647e098fbf2a9d4d055dc28f95d6b79e69721f067",
     "stato": "eseguito",
     "uscita": "somma: 7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-pattern-annidato": {
-    "impronta": "b1d438de2b61c9b8dbe8915da38423baf30ed185941a7504fb03e1d68290698c",
+    "impronta": "ffecaafbda279fcd4e1295d9480c0fb253b90e462e8b46dc7b89fade26cd83ff",
     "stato": "eseguito",
     "uscita": "da 0,0 a 3,4",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.record-guardia-when": {
-    "impronta": "14834837e500b18de9dad4acc68ade55a91331a0e53f6231f889c51fc89acd3f",
+    "impronta": "a2e227d25cefca3a76453e55f16d33c1e87037d746a0a92aaa9cafd37e8d5c0b",
     "stato": "eseguito",
     "uscita": "cerchio\ncerchio grande\nquadrato di lato 3.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-sintassi": {
-    "impronta": "049284454fb534f526ca3ecdc7c0d5fc0772954862ee439772bcacf9470f97c0",
+    "impronta": "b485b833d568e4fda91236fae7b0c042d5b31c5b91bcc78d654fa39bf66d0743",
     "stato": "eseguito",
     "uscita": "Ciao\n-1 5",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-interfaccia-funzionale": {
-    "impronta": "bf1824e7ac960431888878fd7eba16b0481d03b2a8cb2ace2fbf54be31ef8dae",
+    "impronta": "218de82518a5bb742ec9a544113531b7feda647d6a072119956f5117cff29cc8",
     "stato": "eseguito",
     "uscita": "45.0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-function": {
-    "impronta": "9b5ba68da3defe516dc16c1c31b1b81274c8d3080c43eb40b76e4164220ac3e2",
+    "impronta": "6358458eb3d87720c4c4a96cd8a3f0ae2357f2c1cc6fc4ccdc4a553e50ee47e3",
     "stato": "eseguito",
     "uscita": "5\n***",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-predicate": {
-    "impronta": "36f81d515d0975eb61ca50a69c9204a83c419f7f01a6b9c5fe1fa8b40906a5b8",
+    "impronta": "c7c2a0039eff6b95443e039e1812407c5ed8e49ea530efaf8a372c1d8ebd3820",
     "stato": "eseguito",
     "uscita": "true\nfalse\n[Marco, Giulia]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-predicate-combina": {
-    "impronta": "8a747485a4ca2a99f345200214ad9f3a2330aea0466e9519d833ca8d4e953aae",
+    "impronta": "e43eb27c850ccae6f7717ca73ac962370051799fb9b6ea38be0ac1bd6c4e3025",
     "stato": "eseguito",
     "uscita": "true\ntrue\ntrue\nfalse",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-supplier": {
-    "impronta": "8bd541b495cf9da039089b48a9c3971036e21d71cb786c7da735c4b6c9985f0b",
+    "impronta": "a5e2abb534e5fa92ef0ed423f5c292c251f9a69f098b6f74bc8180d295169f8f",
     "stato": "eseguito",
     "uscita": "3.14 [Anna]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-consumer": {
-    "impronta": "a0d200e1b59faf73c327119093a6a5b72614d8da2a5b74c36625d959f73b78ea",
+    "impronta": "c3dbcbcd815eecf4395fee613cf80c7a108b9f559438831774a695c5c415d143",
     "stato": "eseguito",
     "uscita": "Ciao Anna\nCiao Marco\nCiao Giulia\nCiao Luca\n(4)",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-bifunction": {
-    "impronta": "cc910ef5ba29454020a7590dbe5038a56856a72ceced6fe27c79faf2d453bede",
+    "impronta": "5ee325722f3eb3768cb7d5ff2ff05a35569b3bae32baac543ab2f937f9d56f09",
     "stato": "eseguito",
     "uscita": "1024\n9\nANNA",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-riferimento-forme": {
-    "impronta": "42029df4a603c2f3e238ec43826202170f5592af72b154d35eb389ce7a61946b",
+    "impronta": "261822c6d8de652ddf2ba4c20e65f339426323dfec00e80592fb467ad04db5fc",
     "stato": "eseguito",
     "uscita": "ANNA 42\n0",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-restituisce": {
-    "impronta": "15bbd36da11c6a6f178ece3fe50675adedae7eb840c3c9f9ab4f902d603ea6c8",
+    "impronta": "352846de1a44451b24b9a9b7562732a1b0c5284be17f11a1aca78730d5a1758f",
     "stato": "eseguito",
     "uscita": "14 21",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-chiusura": {
-    "impronta": "d4f93f6191775ffb66a8725149b2b5b47f7fdd7b319dfda5ba5750f3c7e1afc1",
+    "impronta": "bf3179c576b8a28298d6eecc9622572cfc250f07aed2c9af1ef7d53f3f57731b",
     "stato": "eseguito",
     "uscita": "15\n2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.lambda-memoizza": {
-    "impronta": "cfcdbcd70340d57c9c4c6e270edf09798a26b35f86c42d81a979b6cdbd21cbaa",
+    "impronta": "5be4e98525a664e1ec52a976ab42d2dad9742da0474c2bf67992e705e3453503",
     "stato": "eseguito",
     "uscita": "calcolo 4\n16\n16",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-of": {
-    "impronta": "ed647040d01a871969ede1940baa48bcd99dc675c8efdb0135b653e6aefd10c2",
+    "impronta": "c54e85af40fba5d1a17e68635fd8151a9f6c1de5f09b4a11ee9c7c990b207863",
     "stato": "eseguito",
     "uscita": "Optional[Anna]\nAnna\nof non accetta null",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-ofnullable": {
-    "impronta": "3a33806c8c11bc5f8fcb443c58295a1c587eab49d22fc6b7491071601af46298",
+    "impronta": "e2e62fb968fc8adffce52c6a724ec82992417315a3830a3cc559a80cb335492e",
     "stato": "eseguito",
     "uscita": "false\nOptional[Roma]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-empty": {
-    "impronta": "b7449e070563a6b9566e71830981cb4bee5660b56f152a05dd7ef85bb4f085b3",
+    "impronta": "0b605c029541663008237c3ff3efa9afa50a55c88f4d6450a55fbdf5afd1024f",
     "stato": "eseguito",
     "uscita": "Optional.empty\ntrue\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-or-else": {
-    "impronta": "91f7374b333e0568f643ffbc98f5fa2c159bc471408eab9a144abd220769f114",
+    "impronta": "a632d0e4aee47a4c7200e1e7905a16e23309dd71371c6308516f9d221d93df3d",
     "stato": "eseguito",
     "uscita": "non disponibile\n333 000 0101",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-or-else-get": {
-    "impronta": "be0ee0dfe7e9970f0b5ca1c848b2917c3a1cad5ce813970ffd1bc9c6e029f9c7",
+    "impronta": "4a984652d0fafe9e31b7d04a29214fa51e090890b4aa9e407fdab03cd996066b",
     "stato": "eseguito",
     "uscita": "valore\ncalcolo la riserva\nriserva",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-or-else-throw": {
-    "impronta": "148c4f1a71a7c643f1c50e65408de24c2c06fd4e52867ea0f34fafb14f7b578c",
+    "impronta": "68be6029d87b6aef4f4ef193711fa5fda677c63b2d7213228803edfba8fb8521",
     "stato": "eseguito",
     "uscita": "email mancante\nanna@example.com",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-map": {
-    "impronta": "bf3fcf97b88a711f498bf63702a25415bb1e671cfe70271415576257d5886fb9",
+    "impronta": "ba343724f3e80a2c0d55334cedc5a75fe03044f086ee2aea5823a36e2eab1561",
     "stato": "eseguito",
     "uscita": "ANNA\n?",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-filter": {
-    "impronta": "89092572132e641712c88c98c9909ea2539f716ae1ed7c57213d44f759138d09",
+    "impronta": "52ed0ed0572fcaf82b744e36c747cb4f36dc2f4dfb8150b27b381fca9c99897a",
     "stato": "eseguito",
     "uscita": "false\n17",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-flatmap": {
-    "impronta": "7aefbb117571645047fd743113953484ebafbeb424f5f54ac0f48d118cebc3a3",
+    "impronta": "ab4bc5782f4658b6fcc7cc403f77cfdd31f8734ff11bbdf06f24e1996817c677",
     "stato": "eseguito",
     "uscita": "nessuna email",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-if-present": {
-    "impronta": "f89740e303990458cd726be8b71464fac8070fc7eb6b64c80b8bc955a71fd578",
+    "impronta": "9ec148af1ef33565771f9a13a3a61d85f87bb4a3f712b126a607782a8e1d881e",
     "stato": "eseguito",
     "uscita": "Città: Roma\nfine",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-if-present-or-else": {
-    "impronta": "880700a9aeced091114288056f6fa7f67a3b68b84c3ba57f980dd93efbfd563c",
+    "impronta": "27ddaf8996c0ce929a7e58b54da51873043848ae47d5385d6701f96db5738ecf",
     "stato": "eseguito",
     "uscita": "nessun telefono",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-stream": {
-    "impronta": "40b2bf6ae6b581194f020d00e8cf1cac99ec020b34ca48cb29ba392b65e24f2d",
+    "impronta": "42ff3bfb3aaeeffe37bb8c86a60546813f6a18cc8cd8372b0808cd11a7b64ed4",
     "stato": "eseguito",
     "uscita": "[Anna, Luca]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-get-vuoto": {
-    "impronta": "0d3227c88bc605440c7a9a9801e14d42a9f01519417563af225fd41cdf429eee",
+    "impronta": "5ea369fb27b09f9bafb11fd42a635c944bdc336b650a09ab40841bdebb197ebf",
     "stato": "eseguito",
     "uscita": "No value present",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "java.optional-quando-evitarlo": {
-    "impronta": "63a7337671f7ae531fa010ca0163edc5c6e582bfab205ec5554c7e53f88f4005",
+    "impronta": "658f9a56ce9aa921b5d913fabf250cf510bb4f40afe92f0aa86f0d25135c579d",
     "stato": "eseguito",
     "uscita": "true\n[]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-scanner-righe": {
+    "impronta": "4b5b336ecc13ed6f906cf17b17314dee26cb36d82efe91571eb785f89947b5cd",
+    "stato": "eseguito",
+    "uscita": "ciao Anna\nciao Marco\nciao Giulia",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-scanner-numeri": {
+    "impronta": "a959ada562f7f08cf61b03c4b86ef60e4133b9402027399e18457a2969a8be9a",
+    "stato": "eseguito",
+    "uscita": "7\n60",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-reader-tutto": {
+    "impronta": "f984bdeba1183888e9c84e7c1cba5d390ce5e1ecc0404d387a43c6cbf481c7ac",
+    "stato": "eseguito",
+    "uscita": "2 righe, 3 parole",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-codifica": {
+    "impronta": "a283aeb8d2c392039a9168eb3a672accd327fd32d9de18e0cd8d961d1df0d9be",
+    "stato": "eseguito",
+    "uscita": "città di Roma\nnon è UTF-8",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-bom": {
+    "impronta": "b6b66cd606c08fd4040b98b4483e99ea1cbe15c3149810e29a0f68851109d532",
+    "stato": "eseguito",
+    "uscita": "true\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-hash": {
+    "impronta": "8d48f28f6fb90cfe5875523a9ca6c50d9818045a2a0d91014f0711185a6a8827",
+    "stato": "eseguito",
+    "uscita": "64\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-buffered-writer": {
+    "impronta": "73b8f1ace27093151b5344f02f45759d194ea6affe32cf6eb9c2d6d719578978",
+    "stato": "eseguito",
+    "uscita": "[Anna, Marco, Giulia]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-random-access": {
+    "impronta": "b0223df3bb59beff408a505f88ebdd28020e2dcbe14ee3aef22f2e6cd0322970",
+    "stato": "eseguito",
+    "uscita": "E\nI\n9 10",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-blocchi": {
+    "impronta": "47fd1e5fd4832d54e62d894372c0b1232d2825c6e3d9487e244f74a387383b8c",
+    "stato": "eseguito",
+    "uscita": "abcd\nefgh\nij",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-data-stream": {
+    "impronta": "15023eaf83cb052069b3d9878148cb20c13d0e9952a163a2b461da56da6b4560",
+    "stato": "eseguito",
+    "uscita": "7 true Roma\n11",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-byte-array": {
+    "impronta": "b1c447b573d7e568fb34241dce1e6c6587dd447318f659739519c0fb377c3c83",
+    "stato": "eseguito",
+    "uscita": "4 [0, 1, 2, 3]\n2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-string-writer": {
+    "impronta": "5cd6fd5293ec086336542d4916db4287bc8b0f3f16e404452d6bb4f828b8d852",
+    "stato": "eseguito",
+    "uscita": "[ANNA HA 34 ANNI, MARCO HA 41 ANNI]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-canale": {
+    "impronta": "471aa62095c2f65e6ce8b3d236b1a48cee888b5c893a21f217a15f10acfbe29d",
+    "stato": "eseguito",
+    "uscita": "2000 8",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-errori": {
+    "impronta": "f9bc6bdb9bb8a3ffac3aa27e9ddd69a8290e3b9e4dbcc140eeea0de0861c2fd1",
+    "stato": "eseguito",
+    "uscita": "non esiste: manca.txt\ncartella non vuota",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-ultime-righe": {
+    "impronta": "6304a01739a5e144ac5489693d4f132cf67c55d42e11a1b7666783616efcc78d",
+    "stato": "eseguito",
+    "uscita": "riga 8\nriga 9\nriga 10",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "java.io-watch-service": {
+    "impronta": "ef333e758a7bf6959cff5a4064954f6a9bd6818eb0873adfef61aa471d36662a",
+    "stato": "eseguito",
+    "uscita": "ENTRY_CREATE: nuovo.txt",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   }
 }

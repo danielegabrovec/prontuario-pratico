@@ -1,0 +1,150 @@
+{
+  "gruppi": [
+    {
+      "id": 1,
+      "nome": "Famiglia"
+    },
+    {
+      "id": 2,
+      "nome": "Amici"
+    },
+    {
+      "id": 3,
+      "nome": "Lavoro"
+    }
+  ],
+  "contatti": [
+    {
+      "id": 1,
+      "nome": "Anna",
+      "cognome": "Bianchi",
+      "telefono": "333 000 0101",
+      "email": "anna@example.com",
+      "citta": "Roma",
+      "gruppo_id": 1,
+      "preferito": true,
+      "nato": "1990-05-12"
+    },
+    {
+      "id": 2,
+      "nome": "Marco",
+      "cognome": "Conti",
+      "telefono": "333 000 0102",
+      "email": "marco@example.com",
+      "citta": "Milano",
+      "gruppo_id": 3,
+      "preferito": false,
+      "nato": "1985-11-03"
+    },
+    {
+      "id": 3,
+      "nome": "Giulia",
+      "cognome": "Amato",
+      "telefono": "333 000 0103",
+      "email": "giulia@example.com",
+      "citta": "Torino",
+      "gruppo_id": 2,
+      "preferito": true,
+      "nato": "1998-02-21"
+    },
+    {
+      "id": 4,
+      "nome": "Luca",
+      "cognome": "Ferri",
+      "telefono": "333 000 0104",
+      "email": "luca@example.com",
+      "citta": "Milano",
+      "gruppo_id": 3,
+      "preferito": false,
+      "nato": "1979-07-30"
+    },
+    {
+      "id": 5,
+      "nome": "Sara",
+      "cognome": "Bruni",
+      "telefono": "333 000 0105",
+      "email": "sara@example.com",
+      "citta": null,
+      "gruppo_id": 2,
+      "preferito": false,
+      "nato": null
+    },
+    {
+      "id": 6,
+      "nome": "Paolo",
+      "cognome": "Galli",
+      "telefono": "333 000 0106",
+      "email": "paolo@example.com",
+      "citta": "Napoli",
+      "gruppo_id": 1,
+      "preferito": true,
+      "nato": "1965-12-01"
+    },
+    {
+      "id": 7,
+      "nome": "Elena",
+      "cognome": "Costa",
+      "telefono": "333 000 0107",
+      "email": "elena@example.com",
+      "citta": "Bologna",
+      "gruppo_id": 2,
+      "preferito": false,
+      "nato": "2001-09-15"
+    },
+    {
+      "id": 8,
+      "nome": "Davide",
+      "cognome": "Marini",
+      "telefono": "333 000 0108",
+      "email": null,
+      "citta": "Roma",
+      "gruppo_id": null,
+      "preferito": false,
+      "nato": "1993-04-08"
+    }
+  ],
+  "chiamate": [
+    {
+      "id": 1,
+      "contatto_id": 1,
+      "giorno": "2027-05-03",
+      "minuti": 12
+    },
+    {
+      "id": 2,
+      "contatto_id": 2,
+      "giorno": "2027-05-04",
+      "minuti": 4
+    },
+    {
+      "id": 3,
+      "contatto_id": 1,
+      "giorno": "2027-06-10",
+      "minuti": 7
+    },
+    {
+      "id": 4,
+      "contatto_id": 3,
+      "giorno": "2027-06-11",
+      "minuti": 25
+    },
+    {
+      "id": 5,
+      "contatto_id": 6,
+      "giorno": "2027-06-12",
+      "minuti": 3
+    },
+    {
+      "id": 6,
+      "contatto_id": 2,
+      "giorno": "2027-07-01",
+      "minuti": 18
+    },
+    {
+      "id": 7,
+      "contatto_id": 4,
+      "giorno": "2027-07-02",
+      "minuti": 9
+    }
+  ]
+}

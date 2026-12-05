@@ -1041,7 +1041,7 @@ tipo: ricetta
 cosa: Un endpoint che riceve eventi da un servizio esterno e li accetta solo se la firma HMAC del corpo è corretta.
 cerca: webhook firma hmac sha256 verifica sicurezza evento timingsafeequal endpoint pagamenti
 livello: avanzato
-vedi: next.route-corpo-grezzo
+vedi: next.route-corpo-grezzo, node.crypto-webhook
 
 ### 1. Leggere il corpo grezzo
 cosa: La firma si calcola sui byte esatti inviati: leggi il testo con `request.text()` prima di analizzarlo come JSON.

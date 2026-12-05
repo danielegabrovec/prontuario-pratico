@@ -6,7 +6,7 @@
 //   Lo script sta fuori da lavoro/, così `ls` non lo vede.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { GIT_BASH, ambienteBash, breve, chiedi, coda, esegui, inParallelo, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
+import { GIT_BASH, ambienteBash, breve, chiedi, coda, copiaCampioni, esegui, inParallelo, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
 
 let versione
 
@@ -38,6 +38,7 @@ export function adattatoreBash({ nome, versione: v = '1', ambienteExtra = () => 
               : { ok: false, livello: 'sintassi', errore: breve(err || `bash -n: codice ${r.codice}`), ms: r.ms }
           }
           // prepara bash = stessa lingua: va eseguito prima, qui
+          copiaCampioni(el, lavoro)
           const prep = await preparaCartella(lavoro, el.prepara, 'bash', { env })
           if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
           for (const [k, p] of prep.stessi.entries()) {

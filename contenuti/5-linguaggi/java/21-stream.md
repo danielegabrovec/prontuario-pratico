@@ -511,6 +511,7 @@ System.out.println(numeri.stream().dropWhile(n -> n < 5).toList());
 sintassi: stream.gather(Gatherers.windowFixed(n))
 cosa: I gatherer, definitivi da Java 24, aggiungono passaggi intermedi allo stream: `windowFixed` crea gruppi di `n` elementi, `windowSliding` finestre che scorrono.
 cerca: gather Gatherers windowFixed windowSliding scan finestre mobili Java 24 operazioni intermedie
+concetto: lista.finestre
 da: Java 24
 livello: avanzato
 vedi: java.stream-limit-skip

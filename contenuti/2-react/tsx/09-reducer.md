@@ -8,7 +8,8 @@ intro: Tipizzare azioni e stato di useReducer, passare dispatch ai figli e contr
 sintassi: type Azione = { tipo: 'aggiungi'; n: number } | { tipo: 'azzera' }
 cosa: Descrivi ogni azione come un oggetto con un campo `tipo` fisso: dentro lo `switch` TypeScript sa quali altri campi esistono. `useReducer` deduce stato e azione dal reducer.
 cerca: useReducer azioni unione discriminata tipo switch azione reducer tipi payload
-livello: medio
+concetto: web.reducer
+livello: base
 prova: esegui
 vedi: react.reducer-base
 
@@ -36,7 +37,7 @@ export default function Conto() {
 sintassi: function riduci(stato: Stato, azione: Azione): Stato
 cosa: Dai un nome al tipo dello stato e fallo restituire dal reducer: TypeScript controlla che ogni ramo produca un oggetto completo.
 cerca: reducer stato oggetto tipo Stato iniziale riduci campi più valori useReducer
-livello: medio
+livello: base
 prova: esegui
 
 Annotare il valore di ritorno fa segnalare un campo dimenticato nel punto in cui lo dimentichi.
@@ -134,5 +135,30 @@ function riduci(n: number, a: Azione) {
 export function ContoProvider({ children }: { children: ReactNode }) {
   const [n, invia] = useReducer(riduci, 0)
   return <Totale value={n}><Invia value={invia}>{children}</Invia></Totale>
+}
+```
+
+## Dare un tipo al reducer con Reducer {#reducer-tipo-reducer}
+sintassi: const riduci: Reducer<Stato, Azione> = (stato, azione) => …
+cosa: `Reducer<S, A>` descrive una funzione che riceve stato e azione e restituisce il nuovo stato: annotando la costante, i parametri sono dedotti e il risultato è controllato.
+cerca: Reducer tipo useReducer generico stato azione annotare funzione riduci freccia
+livello: medio
+prova: compila
+vedi: tsx.reducer-azioni, tsx.reducer-stato
+
+Con una funzione dichiarata (`function riduci(stato: Stato, azione: Azione): Stato`) il risultato è identico: scegli la forma che preferisci.
+
+```tsx
+import { useReducer, type Reducer } from 'react'
+
+type Stato = { n: number }
+type Azione = { tipo: 'su' } | { tipo: 'giu' }
+
+const riduci: Reducer<Stato, Azione> = (stato, azione) =>
+  azione.tipo === 'su' ? { n: stato.n + 1 } : { n: stato.n - 1 }
+
+export default function Contatore() {
+  const [stato, invia] = useReducer(riduci, { n: 0 })
+  return <button onClick={() => invia({ tipo: 'su' })}>{stato.n}</button>
 }
 ```

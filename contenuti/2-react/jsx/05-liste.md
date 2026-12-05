@@ -79,7 +79,7 @@ export default function Tabella() {
 sintassi: gruppi.map((g) => … g.membri.map((m) => …))
 cosa: Un `map` dentro un altro disegna gruppi con i loro elementi. Ogni livello ha la sua `key`, unica tra i fratelli di quel livello.
 cerca: annidato nested map gruppi sezioni sottoelenco due livelli albero
-livello: medio
+livello: base
 prova: esegui
 
 Le key di due elenchi diversi possono ripetersi: contano solo dentro lo stesso elenco.
@@ -372,5 +372,29 @@ export default function PerGruppo() {
       <p>{membri.map((m) => m.nome).join(', ')}</p>
     </section>
   ))
+}
+```
+
+## Generare le opzioni di un menu da un array {#opzioni-map}
+sintassi: <select>{elenco.map((x) => <option key={x} value={x}>{x}</option>)}</select>
+cosa: Le `option` di una `select` si ricavano da un array con `map`: la `key` sta sull’`option` e il valore preselezionato si indica con `defaultValue` sulla `select`.
+cerca: select option menu a tendina map array opzioni generare dropdown datalist elenco
+livello: base
+prova: esegui
+vedi: react.form-select
+
+Aggiungere una voce all’array aggiunge anche l’opzione.
+
+```jsx
+const gruppi = ['Famiglia', 'Amici', 'Lavoro']
+
+export default function ScegliGruppo() {
+  return (
+    <select name="gruppo" defaultValue="Amici" aria-label="Gruppo">
+      {gruppi.map((g) => (
+        <option key={g} value={g}>{g}</option>
+      ))}
+    </select>
+  )
 }
 ```

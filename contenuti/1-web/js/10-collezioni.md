@@ -284,6 +284,7 @@ cosa: Restituisce il primo elemento per cui la funzione è vera, oppure `undefin
 cerca: find trovare cercare primo elemento condizione oggetto findLast
 concetto: lista.trova
 livello: base
+vedi: js.array-find-last
 ex: rp:js/5#3
 
 ```js
@@ -520,6 +521,7 @@ console.log(superficiale[0].id, profonda[0].id)
 sintassi: elenco.flat(profondità)
 cosa: Porta in un solo livello gli array annidati. Il valore predefinito è 1; con `Infinity` si appiattisce tutto.
 cerca: flat appiattire annidato nested flatten matrice unire sotto array
+concetto: lista.appiattisci
 livello: medio
 da: ES2019
 ex: pl:javascript/js-cap3-array2d-oggetti#6
@@ -1031,4 +1033,41 @@ utente = null
 
 ```uscita
 sessione privata false
+```
+
+## Togliere i valori vuoti da un array {#array-togli-vuoti}
+sintassi: elenco.filter(Boolean)
+cosa: `filter(Boolean)` scarta tutti i valori falsy: `''`, `null`, `undefined`, `0`, `false` e `NaN`. Se `0` e `false` sono valori validi, scrivi la condizione a mano.
+cerca: rimuovere vuoti null undefined stringhe vuote falsy filter Boolean pulire elenco
+livello: base
+vedi: js.array-filter, js.truthy-falsy
+
+```js
+const valori = ['Anna', '', null, 'Marco', undefined, 0, 'Luca']
+console.log(valori.filter(Boolean))
+console.log(valori.filter((valore) => valore != null && valore !== ''))
+```
+
+```uscita
+[ 'Anna', 'Marco', 'Luca' ]
+[ 'Anna', 'Marco', 0, 'Luca' ]
+```
+
+## Dividere un array in blocchi di N elementi {#array-blocchi}
+sintassi: Array.from({ length: Math.ceil(n / dimensione) }, (_, i) => elenco.slice(i * dimensione, (i + 1) * dimensione))
+cosa: Crea un array di array lunghi al massimo `dimensione`. L’ultimo blocco può essere più corto. Serve per elaborare a lotti, per inviare dati a gruppi o per disporre elementi in righe.
+cerca: chunk blocchi lotti batch gruppi dividere array in parti slice righe
+concetto: lista.blocchi
+livello: medio
+vedi: js.generatore-blocchi, js.dividi-pagine, js.array-slice
+
+```js
+const aBlocchi = (elenco, dimensione) =>
+  Array.from({ length: Math.ceil(elenco.length / dimensione) }, (_, i) =>
+    elenco.slice(i * dimensione, (i + 1) * dimensione))
+console.log(aBlocchi([1, 2, 3, 4, 5, 6, 7], 3))
+```
+
+```uscita
+[ [ 1, 2, 3 ], [ 4, 5, 6 ], [ 7 ] ]
 ```

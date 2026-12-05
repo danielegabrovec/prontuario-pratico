@@ -1,7 +1,7 @@
 ---
 argomento: moduli
 titolo: Moduli, pacchetti e ambienti
-intro: import, pacchetti con __init__.py, venv, pip, requirements.txt, pyproject.toml e una nota su uv.
+intro: import, pacchetti con __init__.py, venv, pip, requirements.txt, pyproject.toml, uv e ruff per formattare e controllare il codice.
 ---
 
 ## Importare un modulo {#import-modulo}
@@ -64,7 +64,7 @@ print(Conta('banana').most_common(1))
 [('a', 3)]
 ```
 
-## Importare un file tuo {#import-file-proprio}
+## Importare un file scritto da te {#import-file-proprio}
 sintassi: import nome_file
 cosa: Ogni file `.py` è un modulo: se sta nella stessa cartella dello script lo importi col nome del file, senza l’estensione.
 cerca: modulo proprio file locale stessa cartella importare script
@@ -388,4 +388,21 @@ Non fa parte di Python: si installa a parte e sostituisce `venv` e `pip` negli u
 uv init rubrica
 uv add requests
 uv run python app.py
+```
+
+## Formattare e controllare il codice con ruff {#ruff-base}
+sintassi: ruff format file.py  ·  ruff check --fix file.py
+cosa: `ruff` è uno strumento esterno molto veloce: `format` riscrive il codice con uno stile uniforme (come `black`), `check` segnala errori e problemi di stile e con `--fix` corregge quelli sicuri.
+cerca: ruff black flake8 formattare lint formatter stile controllo codice pylint
+concetto: build.formatta
+livello: medio
+prova: sintassi
+vedi: py.avvio-pep8, py.pyproject-base
+
+Non fa parte di Python: si installa con `python -m pip install ruff`. Le regole si scelgono in `pyproject.toml`, alla voce `[tool.ruff]`.
+
+```bash
+python -m pip install ruff
+ruff format .
+ruff check --fix .
 ```

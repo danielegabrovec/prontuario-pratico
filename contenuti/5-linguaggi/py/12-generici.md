@@ -34,7 +34,7 @@ cosa: Dalla 3.9 i tipi nativi accettano le parentesi quadre per dire che cosa co
 cerca: list[int] dict[str, int] tuple set generic alias elementi contenuto List Dict
 livello: base
 da: Python 3.9
-vedi: py.typing-annotazioni
+vedi: py.typing-annotazioni, py.tipi-abstract-collezioni, py.tipi-tupla
 
 Una tupla di lunghezza fissa elenca un tipo per posizione; per lunghezza libera usa `tuple[int, ...]`.
 
@@ -138,7 +138,7 @@ cosa: Un Protocol descrive i metodi richiesti; qualunque classe che li ha lo sod
 cerca: protocol interfaccia duck typing strutturale structural subtyping typing
 concetto: interfaccia.definisci
 livello: medio
-vedi: py.typing-protocol-runtime
+vedi: py.typing-protocol-runtime, py.tipi-protocol-call
 
 Il corpo dei metodi di un Protocol è `...`: nessuna implementazione.
 
@@ -194,6 +194,7 @@ sintassi: class Nome(TypedDict): chiave: tipo
 cosa: Dà un tipo per chiave a un dizionario con chiavi note, utile per JSON e record; a runtime resta un normale `dict`.
 cerca: typeddict dizionario tipizzato chiavi record json NotRequired total
 livello: medio
+vedi: py.tipi-notrequired, py.tipi-readonly
 
 Le chiavi facoltative si marcano con `NotRequired[tipo]` (da Python 3.11) oppure con `total=False`.
 

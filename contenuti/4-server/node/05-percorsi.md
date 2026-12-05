@@ -12,7 +12,7 @@ concetto: percorso.unisci
 livello: base
 vedi: node.percorso-posix, node.percorso-risolvi
 
-Mai concatenare i percorsi con `+` e `/`: su Windows il separatore è diverso. Qui spezzo il risultato per mostrare le parti.
+Mai concatenare i percorsi con `+` e `/`: su Windows il separatore è diverso. L’esempio spezza il risultato per mostrare le parti.
 
 ```js
 import { join, sep } from 'node:path'
@@ -46,7 +46,7 @@ console.log(isAbsolute(completo), basename(completo))
 true nota.txt
 ```
 
-## Nome del file da un percorso {#percorso-nome-file}
+## Ricavare il nome del file da un percorso {#percorso-nome-file}
 sintassi: path.basename(percorso)
 cosa: Restituisce l’ultima parte del percorso, cioè il nome del file con l’estensione.
 cerca: basename nome file ultima parte percorso estrarre filename
@@ -64,9 +64,9 @@ console.log(basename('/archivio/2026/rubrica.json'))
 rubrica.json
 ```
 
-## Nome del file senza estensione {#percorso-senza-estensione}
+## Togliere l’estensione dal nome del file {#percorso-senza-estensione}
 sintassi: path.basename(percorso, estensione) · path.parse(percorso).name
-cosa: Togli l’estensione passandola come secondo argomento di `basename`, oppure leggi `name` da `parse`.
+cosa: Si toglie l’estensione passandola come secondo argomento di `basename`, oppure si legge `name` da `parse`.
 cerca: basename name senza estensione togliere ext stem nome pulito
 concetto: percorso.senza-estensione
 livello: base
@@ -86,7 +86,7 @@ rubrica
 foto.vacanza
 ```
 
-## Estensione di un file {#percorso-estensione}
+## Ricavare l’estensione di un file {#percorso-estensione}
 sintassi: path.extname(percorso)
 cosa: Restituisce l’estensione con il punto, o una stringa vuota se non c’è.
 cerca: extname estensione ext suffisso tipo file punto
@@ -105,7 +105,7 @@ console.log(extname('rubrica.json'), extname('archivio.tar.gz'), extname('LEGGIM
 .json .gz true
 ```
 
-## Cartella che contiene un file {#percorso-cartella-padre}
+## Ricavare la cartella che contiene un file {#percorso-cartella-padre}
 sintassi: path.dirname(percorso)
 cosa: Restituisce il percorso senza l’ultima parte, cioè la cartella che contiene il file.
 cerca: dirname cartella padre parent directory contenitore percorso livello superiore
@@ -181,7 +181,7 @@ console.log(posix.normalize('dati//2026/../2025/./rubrica.json'))
 dati/2025/rubrica.json
 ```
 
-## Percorso relativo tra due posizioni {#percorso-relativo}
+## Calcolare il percorso relativo tra due cartelle {#percorso-relativo}
 sintassi: path.relative(da, a)
 cosa: Calcola come si arriva dalla prima cartella alla seconda, con una serie di `..` se serve.
 cerca: relative relativo da a differenza percorsi cartelle navigare
@@ -263,7 +263,7 @@ console.log(dentro.startsWith(radice + sep), fuori.startsWith(radice + sep))
 true false
 ```
 
-## Cartella personale dell’utente {#os-homedir}
+## Trovare la cartella personale dell’utente {#os-homedir}
 sintassi: os.homedir()
 cosa: Restituisce il percorso della cartella personale, come `C:\Users\anna` o `/home/anna`.
 cerca: homedir home utente cartella personale os documenti profilo
@@ -279,7 +279,7 @@ import { join } from 'node:path'
 console.log(join(homedir(), '.config', 'rubrica'))
 ```
 
-## Cartella temporanea del sistema {#os-tmpdir}
+## Trovare la cartella temporanea del sistema {#os-tmpdir}
 sintassi: os.tmpdir()
 cosa: Restituisce la cartella dove mettere file provvisori; il sistema la svuota ogni tanto.
 cerca: tmpdir temp tmp temporanea provvisori os cartella file temporanei

@@ -40,7 +40,7 @@ $ python
 >>> exit()
 ```
 
-## Il punto di ingresso del programma {#avvio-main}
+## Scrivere il punto di ingresso del programma {#avvio-main}
 sintassi: if __name__ == '__main__':
 cosa: Il blocco gira solo quando il file è eseguito direttamente, non quando un altro file lo importa.
 cerca: main entry point name dunder modulo import funzione principale script
@@ -116,7 +116,7 @@ Questo va su stdout
 ## Leggere una riga dalla tastiera {#avvio-input}
 sintassi: input('domanda')
 cosa: Mostra la domanda, aspetta che l’utente scriva e prema Invio, poi restituisce quello che ha scritto come testo.
-cerca: input tastiera utente leggere riga stdin console chiedere dato
+cerca: input tastiera utente leggere riga stdin console chiedere dato raw_input scanf
 concetto: avvio.leggi-input
 livello: base
 prova: fermo

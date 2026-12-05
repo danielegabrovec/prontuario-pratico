@@ -151,7 +151,7 @@ export default function Avviso({ messaggi = [] }) {
 sintassi: {n > 0 && <Elemento />}
 cosa: Il numero `0` è falso, ma React lo scrive nella pagina: confronta sempre con `> 0` o usa un booleano.
 cerca: zero 0 appare errore && numero falso trappola conteggio
-livello: medio
+livello: base
 
 `{n && <p>…</p>}` con `n = 0` stampa uno `0` a schermo.
 
@@ -237,7 +237,7 @@ export default function Elenco() {
 sintassi: <li key={contatto.id}>
 cosa: React usa la `key` per riconoscere quale elemento è quale: usa un identificatore proprio dei dati, non l’indice.
 cerca: key indice id univoco warning riconciliazione Each child list unique key
-livello: medio
+livello: base
 vedi: react.key-stabili, react.props-key-no
 
 Con l’indice come chiave, se l’ordine cambia, lo stato (testo digitato, spunte) resta attaccato alla posizione e non al contatto.
@@ -257,7 +257,7 @@ export default function Elenco() {
 ## Scrivere componenti puri {#componente-puro}
 cosa: Con gli stessi props e lo stesso stato un componente deve dare sempre lo stesso risultato, senza cambiare cose fuori da sé.
 cerca: puro pure render effetti collaterali mutare variabili globali strict
-livello: medio
+livello: base
 vedi: react.effetto-quando-no
 
 Cambiare una variabile esterna durante il disegno dà numeri sbagliati in `StrictMode`, che disegna due volte.
@@ -321,5 +321,29 @@ const stati = {
 
 export default function Messaggio({ stato = 'ok' }) {
   return <p>{stati[stato]}</p>
+}
+```
+
+## Scrivere un componente con una classe {#classe-componente}
+sintassi: class Nome extends Component { state = {…}; render() {…} }
+cosa: Un componente a classe estende `Component`, tiene lo stato in `this.state`, lo cambia con `this.setState` e disegna in `render`. Lo trovi nel codice vecchio: in quello nuovo si scrive una funzione.
+cerca: class component extends Component this.state setState render classe legacy vecchio constructor
+livello: medio
+prova: esegui
+vedi: react.componente-crea, react.errori-boundary-classe
+
+`setState` unisce l’oggetto indicato allo stato esistente; il setter di `useState` invece lo sostituisce. L’unico caso che richiede ancora una classe è l’error boundary.
+
+```jsx
+import { Component } from 'react'
+
+export default class Contatore extends Component {
+  state = { n: 0 }
+
+  su = () => this.setState((prima) => ({ n: prima.n + 1 }))
+
+  render() {
+    return <button onClick={this.su}>Clic: {this.state.n}</button>
+  }
 }
 ```

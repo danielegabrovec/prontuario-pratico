@@ -7,7 +7,7 @@ intro: sqlite3 della libreria standard (gli esempi usano una connessione db con 
 ## Aprire un database SQLite {#sqlite3-connetti}
 sintassi: sqlite3.connect(percorso | ':memory:')
 cosa: `connect` apre (o crea) un file di database e restituisce la connessione; con `':memory:'` il database vive solo in memoria.
-cerca: sqlite3 connect connessione database aprire memory file db
+cerca: sqlite3 connect connessione database aprire memory file db sqlite file .db
 concetto: dbcodice.connetti
 livello: base
 vedi: py.sqlite3-chiudi, py.sqlite3-script

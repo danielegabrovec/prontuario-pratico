@@ -39,7 +39,7 @@ export default function Anna() {
 }
 ```
 
-## Immagine che riempie il contenitore {#image-fill}
+## Far riempire il contenitore a un’immagine {#image-fill}
 sintassi: <Image fill style={{ objectFit: 'cover' }} />
 cosa: Con `fill` non servono dimensioni: l’immagine occupa il genitore, che deve avere `position: relative` e una misura.
 cerca: fill contenitore cover sfondo responsive position relative object-fit
@@ -58,7 +58,7 @@ export default function Copertina() {
 }
 ```
 
-## Dimensioni diverse per ogni schermo {#image-sizes}
+## Scegliere la dimensione con sizes {#image-sizes}
 sintassi: sizes='(max-width: 768px) 100vw, 50vw'
 cosa: `sizes` dice al browser quanto spazio occupa l’immagine, così Next.js sceglie il file della larghezza giusta e non scarica byte inutili.
 cerca: sizes responsive srcset larghezza viewport vw prestazioni immagine fill
@@ -142,7 +142,7 @@ export default function Avatar() {
 }
 ```
 
-## Segnaposto sfocato {#image-blur}
+## Mostrare un segnaposto sfocato {#image-blur}
 sintassi: placeholder='blur' blurDataURL='data:…'
 cosa: Mostra una miniatura sfocata mentre l’immagine si carica; per le immagini remote devi fornire tu `blurDataURL`.
 cerca: blur placeholder sfocato miniatura caricamento base64 effetto
@@ -217,7 +217,7 @@ export default function Layout({ children }: { children: ReactNode }) {
 }
 ```
 
-## Font come variabile CSS {#font-variabile}
+## Usare un font come variabile CSS {#font-variabile}
 sintassi: Inter({ variable: '--font-inter' })
 cosa: Con `variable` il font diventa una variabile CSS: la usi nei fogli di stile o in Tailwind, anche per più font nello stesso progetto.
 cerca: variable css custom property font tailwind var --font più font
@@ -237,7 +237,7 @@ export default function Layout({ children }: { children: ReactNode }) {
 }
 ```
 
-## Peso, stile e visualizzazione del font {#font-opzioni}
+## Scegliere peso, stile e display del font {#font-opzioni}
 sintassi: Roboto({ weight, style, display, subsets })
 cosa: Per i font non variabili indica i pesi con `weight`; `display: 'swap'` mostra subito il testo con un font di riserva.
 cerca: weight style display swap roboto pesi corsivo opzioni font
@@ -269,6 +269,180 @@ import localFont from 'next/font/local'
 import type { ReactNode } from 'react'
 
 const marchio = localFont({ src: './fonts/Marchio.woff2', display: 'swap' })
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <html lang='it' className={marchio.className}><body>{children}</body></html>
+}
+```
+
+## Servire le immagini in AVIF e WebP {#image-formats}
+sintassi: images: { formats: ['image/avif', 'image/webp'] }
+cosa: Per impostazione predefinita Next.js serve WebP; aggiungendo AVIF i browser che lo capiscono ricevono file più piccoli, ma il primo ridimensionamento è più lento.
+cerca: formats avif webp formato immagini compressione ottimizzatore config peso file
+livello: base
+
+L’ordine conta: il primo formato accettato dal browser vince.
+
+```ts
+// next.config.ts
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  images: { formats: ['image/avif', 'image/webp'] },
+}
+
+export default nextConfig
+```
+
+## Permettere query string sulle immagini locali {#image-local-patterns}
+sintassi: images: { localPatterns: [{ pathname, search }] }
+cosa: Dalla 16 un’immagine locale con query string, come `/foto.jpg?v=2`, è accettata solo se `localPatterns` la dichiara: `search` indica la query consentita.
+cerca: localPatterns query string immagine locale versione cache busting search pathname errore
+livello: medio
+da: Next.js 16
+
+Senza il modello l’ottimizzatore risponde con un errore 400 per quell’immagine.
+
+```ts
+// next.config.ts
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  images: {
+    localPatterns: [{ pathname: '/immagini/**', search: '?v=2' }],
+  },
+}
+
+export default nextConfig
+```
+
+## Scegliere quanto restano in cache le immagini {#image-min-ttl}
+sintassi: images: { minimumCacheTTL: secondi }
+cosa: Tempo minimo, in secondi, in cui l’immagine ottimizzata resta in cache. Dalla 16 il valore predefinito è 14400 (4 ore) e non più 60.
+cerca: minimumCacheTTL cache immagini ttl revalidate ottimizzatore secondi durata aggiornare
+livello: medio
+da: Next.js 16
+
+Se cambi spesso un’immagine mantenendo lo stesso nome, abbassa il valore o cambia nome al file.
+
+```ts
+// next.config.ts
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  images: { minimumCacheTTL: 60 * 60 * 24 },
+}
+
+export default nextConfig
+```
+
+## Servire immagini da un CDN con un loader {#image-loader}
+sintassi: <Image loader={funzione} />
+cosa: Un `loader` costruisce l’indirizzo di ogni dimensione per un servizio di immagini esterno (Cloudinary, Imgix…): Next.js non ottimizza, usa il servizio.
+cerca: loader custom cdn cloudinary imgix imageloaderprops srcset servizio esterno immagini
+livello: medio
+
+La funzione deve stare in un Client Component, perché viene passata come proprietà.
+
+```tsx
+// app/Foto.tsx
+'use client'
+
+import Image, { type ImageLoaderProps } from 'next/image'
+
+const loader = ({ src, width, quality }: ImageLoaderProps) =>
+  `https://cdn.example.com/${src}?w=${width}&q=${quality ?? 75}`
+
+export default function Foto() {
+  return <Image loader={loader} src='anna.jpg' alt='Anna Bianchi' width={400} height={300} />
+}
+```
+
+## Cambiare immagine per tema chiaro o scuro {#image-get-props}
+sintassi: getImageProps({ src, alt, width, height })
+cosa: Restituisce le proprietà che `Image` passerebbe all’`<img>`, senza disegnare il componente: serve per `<picture>` e per scegliere un’immagine in base al tema o allo schermo.
+cerca: getImageProps picture source art direction srcset tema scuro immagine responsive media query
+livello: avanzato
+
+Si usa anche per `background-image` con `image-set`, dove un componente non può arrivare.
+
+```tsx
+// app/Copertina.tsx
+import { getImageProps } from 'next/image'
+
+export default function Copertina() {
+  const comune = { alt: 'Copertina', width: 800, height: 400 }
+  const scuro = getImageProps({ ...comune, src: '/copertina-scuro.jpg' }).props.srcSet
+  const { srcSet: chiaro, ...resto } = getImageProps({ ...comune, src: '/copertina.jpg' }).props
+  return (
+    <picture>
+      <source media='(prefers-color-scheme: dark)' srcSet={scuro} />
+      <img srcSet={chiaro} {...resto} />
+    </picture>
+  )
+}
+```
+
+## Mostrare un’immagine di riserva in caso di errore {#image-on-error}
+sintassi: <Image onError={() => …} />
+cosa: `onError` scatta se l’immagine non si carica: sostituisci l’indirizzo con una figura di riserva, per esempio un avatar vuoto.
+cerca: onError immagine rotta fallback avatar placeholder 404 caricamento fallito src stato
+livello: medio
+
+Serve un Client Component, perché la funzione è un gestore di evento.
+
+```tsx
+// app/Avatar.tsx
+'use client'
+
+import Image from 'next/image'
+import { useState } from 'react'
+
+export default function Avatar({ src }: { src: string }) {
+  const [rotta, setRotta] = useState(false)
+  return (
+    <Image src={rotta ? '/avatar-vuoto.svg' : src} alt='Avatar' width={64} height={64} onError={() => setRotta(true)} />
+  )
+}
+```
+
+## Impostare un font di riserva {#font-fallback}
+sintassi: Inter({ fallback: ['system-ui'], adjustFontFallback: true })
+cosa: `fallback` elenca i font di sistema da usare finché il font non è pronto; `adjustFontFallback` ne regola le misure per ridurre lo spostamento del testo (CLS).
+cerca: fallback adjustFontFallback cls layout shift font sistema swap preload subsets
+livello: medio
+vedi: next.font-opzioni
+
+```tsx
+// app/layout.tsx
+import { Inter } from 'next/font/google'
+import type { ReactNode } from 'react'
+
+const inter = Inter({ subsets: ['latin'], fallback: ['system-ui', 'Arial'], adjustFontFallback: true })
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <html lang='it' className={inter.className}><body>{children}</body></html>
+}
+```
+
+## Caricare più file per lo stesso font locale {#font-locale-multiplo}
+sintassi: localFont({ src: [{ path, weight, style }] })
+cosa: Con un elenco in `src` ogni file ha il suo peso e stile: il browser usa quello giusto per normale e grassetto, come una sola famiglia.
+cerca: localFont src array weight style regular bold più file woff2 famiglia peso
+livello: medio
+vedi: next.font-locale
+
+```tsx
+// app/layout.tsx
+import localFont from 'next/font/local'
+import type { ReactNode } from 'react'
+
+const marchio = localFont({
+  src: [
+    { path: './fonts/Marchio-Regular.woff2', weight: '400', style: 'normal' },
+    { path: './fonts/Marchio-Bold.woff2', weight: '700', style: 'normal' },
+  ],
+})
 
 export default function Layout({ children }: { children: ReactNode }) {
   return <html lang='it' className={marchio.className}><body>{children}</body></html>

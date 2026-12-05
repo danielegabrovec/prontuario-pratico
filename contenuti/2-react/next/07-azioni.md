@@ -4,7 +4,7 @@ titolo: Server Action e form
 intro: Modificare i dati dal server con i form: azioni, stato, rivalidazione e redirect.
 ---
 
-## Form con una Server Action {#azione-form}
+## Inviare un form a una Server Action {#azione-form}
 sintassi: <form action={funzione}> con 'use server'
 cosa: Una funzione `async` con la direttiva `use server` si passa a `action`: all’invio gira sul server e riceve i campi come `FormData`.
 cerca: server action form action submit invio use server modulo
@@ -73,7 +73,7 @@ export default function Elimina({ id }: { id: number }) {
 }
 ```
 
-## Stato e messaggi con useActionState {#use-action-state}
+## Mostrare lo stato dell’azione con useActionState {#use-action-state}
 sintassi: const [stato, azione, inCorso] = useActionState(funzione, iniziale)
 cosa: Collega un form a un’azione che restituisce un valore: ottieni lo stato (messaggi, errori), l’azione da usare e un indicatore di invio in corso.
 cerca: useActionState stato errori messaggio pending form react 19 risultato
@@ -271,7 +271,7 @@ export default function Preferito({ attiva }: { attiva: () => Promise<void> }) {
 }
 ```
 
-## Aggiornamento ottimistico {#use-optimistic}
+## Aggiornare l’interfaccia prima del server {#use-optimistic}
 sintassi: const [valore, aggiungiOttimista] = useOptimistic(stato, riduttore)
 cosa: Mostra subito il risultato atteso, prima che il server risponda; se l’azione fallisce l’interfaccia torna allo stato reale.
 cerca: useOptimistic ottimistico istantaneo ui like lista react 19
@@ -315,6 +315,214 @@ export async function eliminaTutto() {
   const sessione = (await cookies()).get('sessione')?.value
   if (!sessione) throw new Error('Non autorizzato')
   console.log('Elimino i contatti per la sessione', sessione)
+}
+```
+
+## Mostrare un errore per ogni campo {#azione-errori-campo}
+sintassi: return { errori: { campo: 'messaggio' } }
+cosa: L’azione restituisce un oggetto con un messaggio per campo: il form mostra l’errore accanto all’input giusto, al posto di un solo messaggio generico.
+cerca: errori campo validazione fieldErrors messaggi per campo form useActionState oggetto errori
+livello: base
+vedi: next.azione-valida, next.use-action-state
+
+```ts
+// app/azioni.ts
+'use server'
+
+export type Stato = { errori: { nome?: string; email?: string } }
+
+export async function creaContatto(_precedente: Stato, formData: FormData): Promise<Stato> {
+  const nome = String(formData.get('nome') ?? '').trim()
+  const email = String(formData.get('email') ?? '')
+  const errori: Stato['errori'] = {}
+  if (nome.length < 2) errori.nome = 'Almeno due caratteri'
+  if (!email.includes('@')) errori.email = 'Email non valida'
+  return { errori }
+}
+```
+
+## Non perdere i campi dopo un errore {#azione-mantieni-valori}
+sintassi: <input defaultValue={stato.nome} />
+cosa: Dopo ogni azione React 19 svuota i campi non controllati. Se l’azione restituisce i valori inviati, li rimetti nei campi con `defaultValue`.
+cerca: reset form campi svuotati dopo invio defaultValue useActionState mantenere valori errore
+livello: medio
+vedi: next.use-action-state
+
+Il comportamento è voluto per i casi di successo; per gli errori restituisci i dati nello stato.
+
+```tsx
+// app/FormContatto.tsx
+'use client'
+
+import { useActionState } from 'react'
+type Stato = { nome: string; errore: string }
+
+export default function FormContatto({ salva }: { salva: (p: Stato, d: FormData) => Promise<Stato> }) {
+  const [stato, azione] = useActionState(salva, { nome: '', errore: '' })
+  return (
+    <form action={azione}>
+      <input name='nome' defaultValue={stato.nome} />
+      <p>{stato.errore}</p>
+    </form>
+  )
+}
+```
+
+## Aggiornare la pagina dall’azione con refresh {#azione-refresh}
+sintassi: refresh()
+cosa: Dentro una Server Action ricarica la rotta corrente dal server, senza toccare le cache dei dati: serve per valori che non sono in cache, come un contatore o un orologio.
+cerca: refresh next/cache azione ricarica pagina corrente router.refresh server action aggiornare
+livello: medio
+da: Next.js 16
+vedi: next.router-refresh
+
+Per dati in cache usa `updateTag` o `revalidatePath`: `refresh` non li invalida.
+
+```ts
+// app/azioni.ts
+'use server'
+
+import { refresh } from 'next/cache'
+
+export async function aggiornaConteggio() {
+  console.log('Ricalcolo il conteggio')
+  refresh()
+}
+```
+
+## Ricevere un file in un’azione {#azione-upload}
+sintassi: formData.get('campo') instanceof File
+cosa: Un `<input type='file'>` in un form con Server Action arriva come `File` dentro `FormData`: controlla tipo e dimensione e salva con un nome tuo.
+cerca: upload file immagine caricamento azione formdata File arrayBuffer salvataggio foto
+concetto: rete.carica-file
+livello: medio
+vedi: next.route-formdata
+
+Il corpo è limitato a 1 MB: per file più grandi alza `bodySizeLimit` o carica direttamente su uno storage esterno. Non usare `foto.name` come nome del file su disco.
+
+```ts
+// app/azioni.ts
+'use server'
+
+import { randomUUID } from 'node:crypto'
+import { writeFile } from 'node:fs/promises'
+import path from 'node:path'
+
+export async function caricaFoto(formData: FormData) {
+  const foto = formData.get('foto')
+  if (!(foto instanceof File) || foto.size === 0) return
+  const percorso = path.join(process.cwd(), 'caricati', `${randomUUID()}.jpg`)
+  await writeFile(percorso, Buffer.from(await foto.arrayBuffer()))
+}
+```
+
+## Usare più pulsanti con azioni diverse {#azione-form-action-pulsante}
+sintassi: <button formAction={azione}>
+cosa: L’attributo `formAction` su un pulsante sostituisce l’azione del form: un solo form, due comportamenti, per esempio «Salva bozza» e «Pubblica».
+cerca: formAction button più azioni stesso form salva pubblica bozza submit diversi
+livello: medio
+
+Entrambe le azioni ricevono lo stesso `FormData`, con i campi del form.
+
+```tsx
+// app/Bozza.tsx
+type Azione = (dati: FormData) => Promise<void>
+
+export default function Bozza({ salva, pubblica }: { salva: Azione; pubblica: Azione }) {
+  return (
+    <form>
+      <textarea name='testo' />
+      <button formAction={salva}>Salva bozza</button>
+      <button formAction={pubblica}>Pubblica</button>
+    </form>
+  )
+}
+```
+
+## Rivalidare un intero layout {#azione-revalidate-layout}
+sintassi: revalidatePath(percorso, 'layout' | 'page')
+cosa: Il secondo argomento sceglie l’ampiezza: `'page'` invalida solo quella pagina, `'layout'` anche tutte le pagine sotto di essa; `'/'` con `'layout'` svuota il sito.
+cerca: revalidatePath layout page type intero sito pattern dinamico invalidare tutto cache
+livello: medio
+vedi: next.azione-revalidate-path
+
+Con un percorso dinamico scrivi il modello, `'/contatti/[id]'`, e passa `'page'`.
+
+```ts
+// app/azioni.ts
+'use server'
+
+import { revalidatePath } from 'next/cache'
+
+export async function ricaricaTutto() {
+  revalidatePath('/contatti/[id]', 'page')
+  revalidatePath('/', 'layout')
+}
+```
+
+## Leggere più valori con lo stesso nome {#formdata-getall}
+sintassi: formData.getAll('campo')
+cosa: `get` restituisce solo il primo valore; per checkbox con lo stesso `name` o un `select multiple` usa `getAll`, che restituisce un array.
+cerca: getAll formdata checkbox multiple select array valori ripetuti gruppi
+livello: base
+vedi: next.formdata-leggi
+
+I valori sono `FormDataEntryValue`: converti con `String` prima di usarli.
+
+```ts
+// app/azioni.ts
+'use server'
+
+export async function salvaGruppi(formData: FormData) {
+  const gruppi = formData.getAll('gruppo').map(String)
+  console.log('Gruppi scelti:', gruppi.join(', '))
+}
+```
+
+## Esportare solo funzioni async da use server {#use-server-solo-async}
+sintassi: export async function nome() {}
+cosa: In un file con `'use server'` ogni esportazione deve essere una funzione `async`: costanti, funzioni sincrone e oggetti causano un errore di build. Mettili in un altro file.
+cerca: use server only async functions exported errore costante export file azioni
+livello: base
+vedi: next.use-server-file
+
+Le dichiarazioni di tipo si possono esportare, perché spariscono alla compilazione.
+
+```ts
+// app/azioni.ts
+'use server'
+
+export type Esito = { ok: boolean }
+
+export async function salva(): Promise<Esito> {
+  return { ok: true }
+}
+// export const LIMITE = 10   <- errore: non è una funzione async
+```
+
+## Gestire un’azione sconosciuta dopo un deploy {#azione-sconosciuta}
+sintassi: unstable_isUnrecognizedActionError(errore)
+cosa: Un browser con la pagina vecchia chiama un’azione che il nuovo deploy non conosce: il test riconosce l’errore, così puoi chiedere di ricaricare la pagina.
+cerca: unrecognized action failed to find server action deploy skew versione errore ricarica
+livello: medio
+
+Il nome ha il prefisso `unstable_`: l’API può cambiare in una versione futura.
+
+```tsx
+// app/Salva.tsx
+'use client'
+
+import { unstable_isUnrecognizedActionError as eSconosciuta } from 'next/navigation'
+
+export default function Salva({ azione }: { azione: () => Promise<void> }) {
+  async function alClic() {
+    try {
+      await azione()
+    } catch (errore) {
+      if (eSconosciuta(errore)) window.alert('Ricarica la pagina e riprova')
+    }
+  }
+  return <button onClick={alClic}>Salva</button>
 }
 ```
 

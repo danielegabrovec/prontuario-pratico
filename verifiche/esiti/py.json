@@ -106,7 +106,7 @@
   "py.ricetta-misura-tempo": {
     "impronta": "99f46e1fcc0023619ba8118127ff98878eefc0feb841ff85c1b81bd4b19b09f8",
     "stato": "eseguito",
-    "uscita": "0.043 secondi",
+    "uscita": "0.082 secondi",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -511,9 +511,9 @@
     "quando": "2026-12-05"
   },
   "py.fstring-debug": {
-    "impronta": "69be2d5e7df9af6e5b635dfbf33d2cfb7bb5ca3c54fb299815c3b05fbeb56d34",
+    "impronta": "7f98b313700df7628c424107a4d0a1c60074c84cbc3a7ff7f694e5d79f169004",
     "stato": "eseguito",
-    "uscita": "x=42\nx * 2 = 84",
+    "uscita": "x=42\nx * 2 = 84\nprezzo=9.5",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -766,6 +766,22 @@
     "adattatore": "python/3",
     "quando": "2026-12-05"
   },
+  "py.str-partition": {
+    "impronta": "cf12c71c1e2239e484dcecb0a36e204cfc9152ccfa6539eb5262d52b9a542b41",
+    "stato": "eseguito",
+    "uscita": "citta Roma=centro\n('senza uguale', '', '')\n('file.tar', '.', 'gz')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.html-escape": {
+    "impronta": "03985ebbe88e4cc202e87c0682b8e46cf7be4249ac21835500388f1615348119",
+    "stato": "eseguito",
+    "uscita": "&lt;script&gt;alert(&quot;ciao&quot;)&lt;/script&gt; &amp; altro\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
   "py.num-interi-grandi": {
     "impronta": "88940cfcbcf1bd34f2590fdd67738acf19b8d3e71cad2e435fe15dba9b09ed64",
     "stato": "eseguito",
@@ -897,7 +913,7 @@
   "py.random-decimale": {
     "impronta": "a3f703d16d695c3586131525f83d2f4921a7387414f5590080d94927cb8b834e",
     "stato": "eseguito",
-    "uscita": "0.870701673366602\n6.461653148759323",
+    "uscita": "0.24850972843098385\n9.877384245810264",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -905,7 +921,7 @@
   "py.random-intero": {
     "impronta": "3b18f0f659b493d604f292ba4941e617f92a5d03fe868876942f5501b94d5f2f",
     "stato": "eseguito",
-    "uscita": "1\n90",
+    "uscita": "4\n30",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -913,7 +929,7 @@
   "py.random-choice": {
     "impronta": "f3d7e7d87f659c7543f283147be23cb47115b3d8c11a0c63f303302ca89115b9",
     "stato": "eseguito",
-    "uscita": "Luca\n['Marco', 'Luca']",
+    "uscita": "Giulia\n['Luca', 'Anna']",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -921,7 +937,7 @@
   "py.random-shuffle": {
     "impronta": "0edc4b212b2b2720fa9b526a2221c9af0d103558f1d1f3361e924cd506a5d9bd",
     "stato": "eseguito",
-    "uscita": "['Luca', 'Marco', 'Giulia', 'Anna']",
+    "uscita": "['Giulia', 'Anna', 'Luca', 'Marco']",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -937,7 +953,7 @@
   "py.data-adesso": {
     "impronta": "161772e54f240e7693c9bf01eb8fc30ab18ce2f3f273b974bc79b9308d93b9de",
     "stato": "eseguito",
-    "uscita": "2026-12-05 18:38:05.912455\n18 38",
+    "uscita": "2026-12-05 22:18:48.263195\n22 18",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -1050,6 +1066,14 @@
     "impronta": "a93ce822f78af1f37636d2aedf50ac2b2490caa02a2576e8fac19631b8f8a892",
     "stato": "eseguito",
     "uscita": "Attendo...\nFatto",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.data-settimana-iso": {
+    "impronta": "dd31f96afb65a1fdac098a3ad7d16dfaf352cca1c5cb0be2bd5c5a9d39739737",
+    "stato": "eseguito",
+    "uscita": "18 1 2027\ndatetime.IsoCalendarDate(year=2026, week=53, weekday=5)",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -1854,6 +1878,14 @@
     "adattatore": "python/3",
     "quando": "2026-12-05"
   },
+  "py.lista-trasponi": {
+    "impronta": "57350219b7702958ca41e0e9b5f6b2deef86b40d2c9cb7b48c08264f0517e1d1",
+    "stato": "eseguito",
+    "uscita": "[(7, 9), (8, 5), (6, 8)]\n[8.0, 6.5, 7.0]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
   "py.classe-def": {
     "impronta": "c7ae29e8eb95dd86e8a8c9128e1653dd7670d9b2b4d0b7d884fdd05f94113a31",
     "stato": "eseguito",
@@ -2262,6 +2294,14 @@
     "adattatore": "python/3",
     "quando": "2026-12-05"
   },
+  "py.errore-riprova": {
+    "impronta": "bf3ad4d03e1ccbb585083ce925ed549ca9dc69d2c42128d092daa97520bcb809",
+    "stato": "eseguito",
+    "uscita": "tentativo 1: rete assente\ntentativo 2: rete assente\nscaricato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
   "py.import-modulo": {
     "impronta": "105f60ca4154bb94f41bf6530f2856ab5096240300e256cb0576187831947cf6",
     "stato": "eseguito",
@@ -2355,6 +2395,13 @@
     "stato": "sintassi",
     "strumento": "smol-toml 1.9.1",
     "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "py.ruff-base": {
+    "impronta": "4075605b2adf33c9309ea91ed89b7749e7905993c0c25f045ed8f7a80603c3a4",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
     "quando": "2026-12-05"
   },
   "py.file-open-with": {
@@ -2557,6 +2604,38 @@
     "adattatore": "python/3",
     "quando": "2026-12-05"
   },
+  "py.file-scrivi-binario": {
+    "impronta": "569cc04019eac923b6f695ff91559d815c6a5660c4a0ed0aa8328b90c82e58cb",
+    "stato": "eseguito",
+    "uscita": "b'Hi\\x00\\xff\\xc3\\xa8' 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.os-path-classico": {
+    "impronta": "576261a202cdb26e8914addb5a20c8e70b82bd7ca89c2cd33816173b64386c24",
+    "stato": "eseguito",
+    "uscita": "True True True\nrubrica.txt .txt\n['2027', 'rubrica.txt']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-mkdir-una": {
+    "impronta": "2164a4a2dc241d0dd994f1f76527825607b3afeaf2d73ef3ea8c9ddc93101aab",
+    "stato": "eseguito",
+    "uscita": "esiste già\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-is-dir": {
+    "impronta": "c2427924d788ed9941c5b4ee7498ac1e1f63adbb52e6a749501a90e782b2cfc2",
+    "stato": "eseguito",
+    "uscita": "True False False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
   "py.thread-base": {
     "impronta": "2ea2751dd96a7ca2509390a27de67bc485453643ad2ad1ea7cc773a74ad13e98",
     "stato": "eseguito",
@@ -2729,7 +2808,7 @@
     "impronta": "4b6eaaf8d70c43933b688171dfa632a81fa5664fc3d8aa5c37efc221e86172d9",
     "stato": "eseguito",
     "uscita": "Ciao dal server",
-    "avvisi": "127.0.0.1 - - [05/Dec/2026 18:38:09] \"GET / HTTP/1.1\" 200 -",
+    "avvisi": "127.0.0.1 - - [05/Dec/2026 22:18:51] \"GET / HTTP/1.1\" 200 -",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -2738,7 +2817,7 @@
     "impronta": "ea7dd1feef66c73de25bec83c9486ffc14d1276d3222b351ea058e2d1d4d8b23",
     "stato": "eseguito",
     "uscita": "elenco contatti",
-    "avvisi": "127.0.0.1 - - [05/Dec/2026 18:38:09] \"GET /contatti HTTP/1.1\" 200 -",
+    "avvisi": "127.0.0.1 - - [05/Dec/2026 22:18:51] \"GET /contatti HTTP/1.1\" 200 -",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -2747,7 +2826,7 @@
     "impronta": "25b6c826f4b971ed408d74a19a5f7fdc545fd8c2cb9d706f9e0ebf3e8c507aa6",
     "stato": "eseguito",
     "uscita": "cerco Anna",
-    "avvisi": "127.0.0.1 - - [05/Dec/2026 18:38:09] \"GET /cerca?nome=Anna HTTP/1.1\" 200 -",
+    "avvisi": "127.0.0.1 - - [05/Dec/2026 22:18:51] \"GET /cerca?nome=Anna HTTP/1.1\" 200 -",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -2756,7 +2835,7 @@
     "impronta": "20bfd1920f94609fdce5ba8ab0d58ff459b5a0529fd218f40b4a761271290dc1",
     "stato": "eseguito",
     "uscita": "{'nome': 'Anna', 'citta': 'Roma'}",
-    "avvisi": "127.0.0.1 - - [05/Dec/2026 18:38:09] \"GET / HTTP/1.1\" 200 -",
+    "avvisi": "127.0.0.1 - - [05/Dec/2026 22:18:51] \"GET / HTTP/1.1\" 200 -",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -2765,7 +2844,7 @@
     "impronta": "461cb8aca5bd3a170be46ac19ebba67074c72d07ef624b5a17964c0aa8b9c6ad",
     "stato": "eseguito",
     "uscita": "ricevuto Anna",
-    "avvisi": "127.0.0.1 - - [05/Dec/2026 18:38:09] \"POST / HTTP/1.1\" 200 -",
+    "avvisi": "127.0.0.1 - - [05/Dec/2026 22:18:51] \"POST / HTTP/1.1\" 200 -",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -2970,7 +3049,7 @@
     "impronta": "0847a19a4eae0535a5f7d62a6fabaedba4fa8a52ea7276d1d9f2239bc5f7948c",
     "stato": "eseguito",
     "uscita": "True",
-    "avvisi": ".\n----------------------------------------------------------------------\nRan 1 test in 0.134s\n\nOK",
+    "avvisi": ".\n----------------------------------------------------------------------\nRan 1 test in 0.205s\n\nOK",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -3042,7 +3121,7 @@
   "py.timeit-base": {
     "impronta": "9f874b53828eb45abf71469091d39e088e051bd00e4a07dfd0418d59dc6f63db",
     "stato": "eseguito",
-    "uscita": "0.003 secondi per 10000 esecuzioni",
+    "uscita": "0.005 secondi per 10000 esecuzioni",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -3050,7 +3129,7 @@
   "py.cprofile-base": {
     "impronta": "ecbe29c9f5b98f5462b7c9d56c0d5bbee898a152c86a02255c4bd6a307bf68aa",
     "stato": "eseguito",
-    "uscita": "         100004 function calls in 0.014 seconds\n\n   Ordered by: cumulative time\n   List reduced from 4 to 3 due to restriction <3>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.014    0.014 <tmp>\\voce.py:4(lenta)\n        1    0.008    0.008    0.014    0.014 {built-in method builtins.sum}\n   100001    0.006    0.000    0.006    0.000 <tmp>\\voce.py:5(<genexpr>)",
+    "uscita": "         100004 function calls in 0.019 seconds\n\n   Ordered by: cumulative time\n   List reduced from 4 to 3 due to restriction <3>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.019    0.019 <tmp>\\voce.py:4(lenta)\n        1    0.011    0.011    0.019    0.019 {built-in method builtins.sum}\n   100001    0.008    0.000    0.008    0.000 <tmp>\\voce.py:5(<genexpr>)",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -3152,9 +3231,9 @@
     "quando": "2026-12-05"
   },
   "py.itertools-accumulate": {
-    "impronta": "5d96e417cc4f5dd6cde49576c1dca022d69f9198a72c7f48665423c2b5ab0cb3",
+    "impronta": "37942143ca50c158812b29ebb27f2f3cb0ac671d7db66a488a5116dbabcf576c",
     "stato": "eseguito",
-    "uscita": "[12, 16, 23, 48]\n[12, 12, 12, 25]",
+    "uscita": "[12, 16, 23, 48]\n[12, 12, 12, 25]\n[0, 100, 80, 115]",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -3547,6 +3626,2204 @@
     "impronta": "3bdfc3115f1dc0395e66e20c9d2f379c87255431414866723a1a61bb52cfcc0c",
     "stato": "eseguito",
     "uscita": "['cp', 'file con spazi.txt', 'dest']\n'file con spazi.txt'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.secrets-password": {
+    "impronta": "5648defebc8da3fbad036aed2d720ffad568e5258abec11382fe30bc8b4fdf6c",
+    "stato": "eseguito",
+    "uscita": "12 True\n0123456789 abcdefghijklmnopqrstuvwxyz",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-stdin-righe": {
+    "impronta": "a982a225974325c71c4d9181b1b28cb3f3ec3b5eae2a3bc0ae173362f5247e19",
+    "stato": "eseguito",
+    "uscita": "ciao Anna\nciao Marco\nciao Giulia",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-stdin-tutto": {
+    "impronta": "eb127f204b6a827f5d593526fda8b02e3dc618ab4cd691d23b4fe5fc41b2998a",
+    "stato": "eseguito",
+    "uscita": "2 righe\n3 parole",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-input-numeri": {
+    "impronta": "194f247b59883f4e90a4d4ad2485f096d604e6a52b11c68c34d57b60d01e6c4b",
+    "stato": "eseguito",
+    "uscita": "7\n60 30",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-fileinput": {
+    "impronta": "ce51a1ac9d5672ba82ca25639aff59aa386fd88840747f803e81b82bf3578c31",
+    "stato": "eseguito",
+    "uscita": "a.txt 1 uno\na.txt 2 due\nb.txt 1 tre",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-stdout-write": {
+    "impronta": "8bc0abf55bacc0dd4f8c3429b76f7d73a4b094e46654acb0c98a4b5a520ebdb2",
+    "stato": "eseguito",
+    "uscita": "ciao\n4",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-print-flush": {
+    "impronta": "0056ffb7fb3b4d0f667241b438a8ad1f13e1de626299464d935148f86e5d91f6",
+    "stato": "eseguito",
+    "uscita": "Elaboro... fatto",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-modo-x": {
+    "impronta": "09222932a5df80a392a7b2d08f9fc79fbc1bc9bb863b8b6d33c794da5e11d62a",
+    "stato": "eseguito",
+    "uscita": "esiste già: unico.txt",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-modo-r-piu": {
+    "impronta": "d9e151f92a6414cbdf4bfece3eb1da4db058ee379d858f8b77af25a983a48d92",
+    "stato": "eseguito",
+    "uscita": "99",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-seek-tell": {
+    "impronta": "df92ae04398dec07b7bfa03f601eb6c95f477033c8d7c28dca7d8189c44a11b6",
+    "stato": "eseguito",
+    "uscita": "b'EFG' 7\nb'IJ'\nb'AB'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-leggi-blocchi": {
+    "impronta": "8b1218e5578625fdcfa401d83fc8a90c394d67e28ccf4da57e4c7f5cb63f3a78",
+    "stato": "eseguito",
+    "uscita": "'abcd'\n'efgh'\n'ij'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-hash-file": {
+    "impronta": "0c74c85226e43eaa64d24d8e9d60311b2e65588da679029d1613f35a13ca8c27",
+    "stato": "eseguito",
+    "uscita": "64\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-codifica": {
+    "impronta": "b638b68de770f626568ccb264a07d843cad632aa9f23adc95d99011e9f7b1a6c",
+    "stato": "eseguito",
+    "uscita": "città di Roma\ninvalid continuation byte",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-errori-codifica": {
+    "impronta": "191218d190cf30fa62d31d8044f125d15d9f04d0438b8b6d8aadbee6d29c5f53",
+    "stato": "eseguito",
+    "uscita": "ok � ok\nok  ok\nb'caff\\\\xe8'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-prova-codifiche": {
+    "impronta": "a67378a52c3769b7c273bc87600d728552c4feefd1e6912490ee137a6b2871c4",
+    "stato": "eseguito",
+    "uscita": "('perché', 'utf-8') ('perché', 'cp1252')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-utf8-sig": {
+    "impronta": "289537840aff4f76d662b78fcf6d719fdcad67abfb1567a28d98d7c5aa6dd5e6",
+    "stato": "eseguito",
+    "uscita": "'\\ufeffnome'\n'nome'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-newline": {
+    "impronta": "7792147d6a937ab169752da985f2c390f0bf87d003dc8a15a3f676e7353b7c3b",
+    "stato": "eseguito",
+    "uscita": "'uno\\ndue\\n'\n'uno\\r\\ndue\\r\\n'\nb'uno\\ndue\\n'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-utf8-windows": {
+    "impronta": "419abbf755d2e7e5be2a9f6b98d1c3aa69a83a574cb09a5abe59aa555d8856e7",
+    "stato": "eseguito",
+    "uscita": "1\nutf-8",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-bytes-crea": {
+    "impronta": "216f5d860bd32a91347fe26872a72d053a0527acb8aad0e796da86b34689ce9d",
+    "stato": "eseguito",
+    "uscita": "99 b'ci' 4\nb'Hi' b'\\x00\\x00\\x00'\nb'\\xc3\\xa8' è",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-bytearray": {
+    "impronta": "deb1d5ba07fe1dab3136ef3ce52314f36b76187dccdff246a029a5a71b88545e",
+    "stato": "eseguito",
+    "uscita": "bytearray(b'Ciao!!!') b'Ciao!!!'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-struct-pack": {
+    "impronta": "cd79e02b83b1950a14900c6f4ceea06e7f49a13ceb9619730e6eb0e9697e8bd5",
+    "stato": "eseguito",
+    "uscita": "b'\\x07\\x00\\xe8\\x03\\x00\\x00ROMA' 10\n7 1000 b'ROMA'\n10",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-int-bytes": {
+    "impronta": "0d15a5d034a9fe4b575cbf79eb42fd2e41d3ca87bc60a05183e9b2ca81832a58",
+    "stato": "eseguito",
+    "uscita": "b'\\x00\\x00\\x03\\xe8' 1000\n-1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-hex": {
+    "impronta": "167b7629cc47d29bc6653f0f31e2011cb57a0438a51a124ce63119e1e5e656e1",
+    "stato": "eseguito",
+    "uscita": "000fff True\n00 0f ff\nb'Hi'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-stringio": {
+    "impronta": "d0e83c51a8471f16c73e306187aa9fff214de63f0f84dad7ebf18a041ea7cdc7",
+    "stato": "eseguito",
+    "uscita": "'uno\\ndue\\n'\nuno\ndue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-bytesio": {
+    "impronta": "a31cea5d5075a6077a057e87dbe1880e4bf3872afc5bff09131330ce3e9c9352",
+    "stato": "eseguito",
+    "uscita": "b'\\x00\\x01\\x02\\x03' 4\nb'\\x01\\x02'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-csv-stringio": {
+    "impronta": "57e001a500635b8f94bad886e626955bd293aaceeabcbb6317c28d44dbb96dfa",
+    "stato": "eseguito",
+    "uscita": "nome,citta\nAnna,Roma\nMarco,Milano\n['Anna', 'Marco']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-scrittura-atomica": {
+    "impronta": "e1c134572bc50811e676461636a60fdc43f57cf3c768cae697eb4ac8032e70e4",
+    "stato": "eseguito",
+    "uscita": "versione 2\n0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-mmap": {
+    "impronta": "537bcb63d6db6ca2c0497d1b59311d130599030a8ecf0934797eb327931fc195",
+    "stato": "eseguito",
+    "uscita": "15 b'XYZ'\nb'abcxyzabc'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-ultime-righe": {
+    "impronta": "69a4fba7a899a3dfc24530a76672c2ff09c029793b27a7bf190bcec6993cccb7",
+    "stato": "eseguito",
+    "uscita": "riga 8\nriga 9\nriga 10",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-con-due-file": {
+    "impronta": "a8740f823667bc6db785e3ef14ac3d1c4e91ffa8457795c2711eb19e0a8064b0",
+    "stato": "eseguito",
+    "uscita": "ANNA\nMARCO",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-cartella-corrente": {
+    "impronta": "b4b976e6b0fb3eb2c26bc5e8b1532c2273db215028e214ba47150b5aa3502a81",
+    "stato": "eseguito",
+    "uscita": "True\nsotto",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-home": {
+    "impronta": "52c8b7202ce848da3f66da27025dbbb451382bd86fd67f831fad67442ddbc917",
+    "stato": "eseguito",
+    "uscita": "True True\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-resolve": {
+    "impronta": "006122e2a027e8f3c2f5e0593a04dc93a666483a3e2749f5b57e10568f971e95",
+    "stato": "eseguito",
+    "uscita": "a/c.txt\nTrue False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-relative-to": {
+    "impronta": "3e65ba8802b4179c1f90dcbedb560860771831fc1940222a6dece405f4169c95",
+    "stato": "eseguito",
+    "uscita": "src/app.py\nTrue False\n../docs",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-with-name": {
+    "impronta": "8774e50cdb359aaf120d73d87750f586073f15c6aa8dfdd7309f668b244742a5",
+    "stato": "eseguito",
+    "uscita": "dati/finale.txt\ndati/report_2027.csv\ndati/report.txt report\ndati/report",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-suffixes": {
+    "impronta": "c423ba7202d920119281acd2eec59e49412cf8056656f2059f35c0788c6e5c2d",
+    "stato": "eseguito",
+    "uscita": ".gz ['.tar', '.gz']\nbackup.tar\nbackup",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-stat-data": {
+    "impronta": "3c6505ded0426ab3811e20144f8262cf1d32f64276ca91f3f69d21f8aa381c1d",
+    "stato": "eseguito",
+    "uscita": "2027 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-touch": {
+    "impronta": "b0ca77f0588eb32c51749df45b084b1ce46dbcc6cb288aa35201b1e718faa2ba",
+    "stato": "eseguito",
+    "uscita": "True 0\nesiste già",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-rename": {
+    "impronta": "b58b86757760e70e532709433e5c3dd6445edd29d15de21e69b612b4d5bfdea7",
+    "stato": "eseguito",
+    "uscita": "c.txt False\nuno",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-rmdir": {
+    "impronta": "5172e56202f5bda6176ea7a59e785d72899f4a808719f5c4688429e1dc97cc9f",
+    "stato": "eseguito",
+    "uscita": "non vuota\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-walk": {
+    "impronta": "e8060d242c58ccbecb7a01cf4e7ea5aa72830cef5f64b37d095e94fe6abcb46a",
+    "stato": "eseguito",
+    "uscita": "albero ['a'] ['due.txt']\nalbero/a [] ['uno.txt']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.os-walk": {
+    "impronta": "65401773099fcc2e59f7c98b36a1e32b8cbc26a67f2c59a83f4a731c404faedd",
+    "stato": "eseguito",
+    "uscita": "progetto/a.py\nprogetto/src/b.py",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.os-scandir": {
+    "impronta": "9464af62036b4385776025686a1efe24a04602556f822a117bdc5c60cc666e1a",
+    "stato": "eseguito",
+    "uscita": "a.txt False 3\nsotto True -",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-open": {
+    "impronta": "83310fa76a5d3ae24c70332ae5381dedf0b101c4a9af84a419314bbdc9f86264",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Marco']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-sola-lettura": {
+    "impronta": "683aaf0c9753f2fe1085063d466f115aa08d8e11b1ff050edc43d48dae9df80a",
+    "stato": "eseguito",
+    "uscita": "sola lettura\noriginale",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-dimensione-cartella": {
+    "impronta": "eb9a945ebd25c40559dce0b8a26fcbee57bb175f98466ea7f1de4f6b81780408",
+    "stato": "eseguito",
+    "uscita": "150 byte",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pathlib-rinomina-massa": {
+    "impronta": "75cd5847979c2f1b811af05f26d17e08edd7d3e1817f67c869633bf15573bcf3",
+    "stato": "eseguito",
+    "uscita": "['vacanza-1.jpg', 'vacanza-2.jpg', 'vacanza-3.jpg']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.shutil-disk-usage": {
+    "impronta": "53b1be60fb44fe64d7388ed5876d44f03c1aa9fca3adec6591fe877765d501c0",
+    "stato": "eseguito",
+    "uscita": "('total', 'used', 'free')\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.shutil-which": {
+    "impronta": "0e6eaf566672c659f3fc3724ca30900ba4a4d55c9167193bf9199e2a7cb5644d",
+    "stato": "eseguito",
+    "uscita": "True\nNone",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.shutil-ignore": {
+    "impronta": "3052d1926806ddba864c63a45145ec429346895c7b464094ca3a2d975614bc87",
+    "stato": "eseguito",
+    "uscita": "['a.py']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tempfile-named": {
+    "impronta": "39eae51d28f3da7715015108f27bd87408497a87277e967fdb4e99fcb1c9dd1e",
+    "stato": "eseguito",
+    "uscita": "dati\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tempfile-cartella-sistema": {
+    "impronta": "fe4f62b11517e642118bd7d25cbd3882d4c5675629db20c2c0c834a8c4dab28a",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.io-input-valido": {
+    "impronta": "2086ded532fb9d7f1d11c58bf0eb24e3e342a0d646e02e06347a4abfe42695f0",
+    "stato": "eseguito",
+    "uscita": "Età: serve un numero intero\nEtà: l'età non può essere negativa\nEtà: età valida: 42",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-any": {
+    "impronta": "93b8ac6a98c786620dcff7bc89044cc3563293654a1e5323d50686d1ed211325",
+    "stato": "eseguito",
+    "uscita": "CIAO\nCIAO",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-final": {
+    "impronta": "c44e37ec3705df28756c27cceaa3a42d50ba73314d7dea614df7af11b0979c85",
+    "stato": "eseguito",
+    "uscita": "20",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-final-classe": {
+    "impronta": "422be8602c0335358e3d8decd3b9f6b2d1a4efb5a021fedf88e7aa5124fc9ac0",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-classvar": {
+    "impronta": "d1c7092ee0577f7650ad7eb5ffc6aa439f1026e1c2e8d1ec099ca60755895908",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-overload": {
+    "impronta": "5837c3917764b649968d7c074c4c9c1773d453c21920fd08d5c74f553f65428c",
+    "stato": "eseguito",
+    "uscita": "8 abab",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-self": {
+    "impronta": "43a4503529736ffe38648224673e2747f4c75b50afed271b9d8fa3915b97bc2e",
+    "stato": "eseguito",
+    "uscita": "['a', 'b']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-annotated": {
+    "impronta": "bfd3a3aceca64df9c32869ca7a32c3f8a30d545b8cb8e0787f571eecb666908c",
+    "stato": "eseguito",
+    "uscita": "typing.Annotated[int, 'da 0 a 100']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-newtype": {
+    "impronta": "b348f53717a4367109af7cd40c175543f0a500f36d18fadda97be2058b3435e3",
+    "stato": "eseguito",
+    "uscita": "utente 7 <class 'int'>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-cast": {
+    "impronta": "b4130b59188cc8aae09c3674d016f275b2d34d7feee4c15afc4c0086571ae495",
+    "stato": "eseguito",
+    "uscita": "Anna True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-type-checking": {
+    "impronta": "613aff708e1e3acc742e8e76d7bee26427152638b9e6484891a45edd4589bca8",
+    "stato": "eseguito",
+    "uscita": "False Decimal",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-paramspec": {
+    "impronta": "614a93b458fb236a7ba0edcbf2ea6f189baf46653df8d03e9839d2ba8cf6a041",
+    "stato": "eseguito",
+    "uscita": "chiamo somma\n5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-typeis": {
+    "impronta": "cd0a778000ae7db088b163b262bede96d45658796646a7a4e78a76d3cccf19a6",
+    "stato": "eseguito",
+    "uscita": "4 7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-typeguard": {
+    "impronta": "3828bf984b64db1c597b96c66b06043e1c3995f3381e180d2d6ede35b9a4bb48",
+    "stato": "eseguito",
+    "uscita": "a, b",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-never": {
+    "impronta": "f08037b36f4bfc1e5a48e341450924b9a046b3e4ca749ae5d46de618cf0fdaa4",
+    "stato": "eseguito",
+    "uscita": "vietato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-notrequired": {
+    "impronta": "1b0baa08c2281b432d5d1dc54c464a068fe3a295f882c85ae4ac80aa261bfca7",
+    "stato": "eseguito",
+    "uscita": "{'nome': 'Anna'} ['nome'] ['email']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-readonly": {
+    "impronta": "091795137c7bfb02ca94fdafbe119562485e15928a5ca7067942b062eaf51c3f",
+    "stato": "eseguito",
+    "uscita": "{'id': 1, 'nome': 'Anna Maria'} ['id']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-typevar-classico": {
+    "impronta": "06a2d3a9658ddaa1073224f6db477c1610a23d64d710da6a0738da6777e9a9f6",
+    "stato": "eseguito",
+    "uscita": "6 3.0 ciao",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-typevar-default": {
+    "impronta": "b1ff177a64f9ef969fa79a5a3521329e0373e9068911296906905f7fb365969d",
+    "stato": "eseguito",
+    "uscita": "Scatola(3) Scatola('x')\n<class 'int'>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-unpack-kwargs": {
+    "impronta": "2f89aa09735dc456fb805e9e9898ef2eb609e1b66bae65181b3e90fd64ed6d3d",
+    "stato": "eseguito",
+    "uscita": "{'colore': 'rosso', 'spessore': 2}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-future-annotations": {
+    "impronta": "0acef780f5f03bda0318a30976aa17b60689ef903a3701c6eccd0fd19a571752",
+    "stato": "eseguito",
+    "uscita": "Nodo | None",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-riferimento-in-avanti": {
+    "impronta": "ebf3da393bcc09ff62696a9cd0db398df870e2ec6f4db5290911107a3b5def64",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-get-type-hints": {
+    "impronta": "1bb617a692521d8c5478b7071180ec7a65a4d5f5e89787d9b1162648e6990842",
+    "stato": "eseguito",
+    "uscita": "{'x': <class 'int'>, 'y': <class 'int'>}\n{'a': <class 'int'>, 'b': <class 'float'>, 'return': <class 'float'>}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-override": {
+    "impronta": "65054a038cd469627249eea384d7062aa616fe1423846da65ff3388653e2fe92",
+    "stato": "eseguito",
+    "uscita": "bau True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-abstract-collezioni": {
+    "impronta": "ee1d7debfddca1edf83b543691f5ae8fc5bc6e3e78aa77f0a32146b046dacdb0",
+    "stato": "eseguito",
+    "uscita": "6 a 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-generatore": {
+    "impronta": "80e9201c7a928134e2d31364d726a8e7556ef2c300b103c6a3b1aa6cc7bc9570",
+    "stato": "eseguito",
+    "uscita": "[0, 1, 2] [1]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-async": {
+    "impronta": "f2b1bee368a90110d8ff2cfc32ae5ca8c48beafeda0721b877e038cff078304f",
+    "stato": "eseguito",
+    "uscita": "coroutine 5 async_generator",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-tupla": {
+    "impronta": "7d67147497bdffa7a9ca12d0fa5370f0b6f70f6f715ec78ffcbb1047e7f088ac",
+    "stato": "eseguito",
+    "uscita": "45.4 9.2 34",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-classe-come-valore": {
+    "impronta": "3ea59a11a2617a631ab1b16110f93e118693f3778a6ba44fbacacaab1becfb7e",
+    "stato": "eseguito",
+    "uscita": "bau Cane",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-isinstance-unione": {
+    "impronta": "c3782f11822c67da565200caeba148026754a95d8654fefb2d9b6abb3e184f2c",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nisinstance() argument 2 cannot be a parameterized generic",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-protocol-call": {
+    "impronta": "6cdf1d8d72ee34d67adf650e8cff2dc5a3387ec59961346a83c7c024fdc698d5",
+    "stato": "eseguito",
+    "uscita": "Gentile Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-controllo-runtime": {
+    "impronta": "296181b43528408ec61cc8ea42e8becf1a0491d65aa5a6c6cddf39af771c6cd7",
+    "stato": "eseguito",
+    "uscita": "30\nserve un intero, non str",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-generic-classico": {
+    "impronta": "1054b1ebc675e243fcce6c18f4084909b7e151a945c70128ba2742ff4fb9a06c",
+    "stato": "eseguito",
+    "uscita": "3 x",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tipi-type-ignore": {
+    "impronta": "10b28b62075889df81a823a556dad0fe63f539e4aa940bc1f14b9b1bc438c9ec",
+    "stato": "eseguito",
+    "uscita": "testo",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-hash": {
+    "impronta": "f1b55b1c76c9a33b4f26a867ccef7133cfffcf0d672454c767ec8be38bfe3251",
+    "stato": "eseguito",
+    "uscita": "2 True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-eq-notimplemented": {
+    "impronta": "118d403714dbc9f34ec1d5a9260b3bf534b65ce9b66a1677c34fc6fb4dcaf382",
+    "stato": "eseguito",
+    "uscita": "True False True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-total-ordering": {
+    "impronta": "4c18abb6ce7ba272a5e09b9efec7a3c5ba704f7f655e6653127966a203275dae",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-contains": {
+    "impronta": "c8f170e0f715cc0ffa5f55cce84951219fcb29a138a97a4f3837d02982095f7c",
+    "stato": "eseguito",
+    "uscita": "True False True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-call": {
+    "impronta": "d9807c362da4368bdd653e5fc43cbe5d361b59fd83de11dddd6a23d6f0d5396b",
+    "stato": "eseguito",
+    "uscita": "42 True [2, 4, 6]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-bool": {
+    "impronta": "c08621ec02a1f98f63bb7ac83f346998b427e2dfb0383901a9fe3260654336ab",
+    "stato": "eseguito",
+    "uscita": "False\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-radd": {
+    "impronta": "48642e13b05fb79d7417443bab70940229b8ca2d1201b92d424a6d157a23dee7",
+    "stato": "eseguito",
+    "uscita": "Importo(15)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-operatori-unari": {
+    "impronta": "08fc07406bf07d13595382f992f753fb728e19b6f0e4db8c08c61f4d0b956f72",
+    "stato": "eseguito",
+    "uscita": "Vettore(-3, -4) 5.0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-setitem": {
+    "impronta": "099fbcf8de9dae9e8f254422fcd41abdfcb806720f57b4eaf4e58c96bc76b7f9",
+    "stato": "eseguito",
+    "uscita": "['z', 'b'] d",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-format": {
+    "impronta": "113a89e6465b058b1032e6cba45758efd63b0f6fd5100ae6d05ab01f814f90a1",
+    "stato": "eseguito",
+    "uscita": "12.5 euro 12.50 EUR",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-next": {
+    "impronta": "d19ed23eb04e0142f56dfba80c00d3e855838d723a9623fbbf096284cb3420cf",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 3]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-slots": {
+    "impronta": "69e1246bf00aee6b0b9994918d509374c2460c13abd10c070e3ffcfc320d4679",
+    "stato": "eseguito",
+    "uscita": "AttributeError\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-sola-lettura": {
+    "impronta": "4013b67a83b766380b973358c8c32ab1bbd23960f2c2c11ee0e45eb1e8a01cee",
+    "stato": "eseguito",
+    "uscita": "non assegnabile\n2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-descrittore-get": {
+    "impronta": "a827de64c6c953c2c0f2f4baf9001ed5aa6a0af0834b4744493e3bdaf7567bb4",
+    "stato": "eseguito",
+    "uscita": "ANNA",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-descrittore-set": {
+    "impronta": "91dbffa6fe686c1b5868d1db3b2ebb0df2625b7594cbe31accca7142f7ce12eb",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-init-subclass": {
+    "impronta": "2d68f20304010c84ab6d8c3adb15f6348122b5901a6901893b648931a482ca42",
+    "stato": "eseguito",
+    "uscita": "['Esporta', 'Importa']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-metaclasse": {
+    "impronta": "a36a0e8f22eec4a2ba23d9324830a4b71453f9f7af4598cb391c3660b3c11f2a",
+    "stato": "eseguito",
+    "uscita": "['Modello', 'Utente'] Registrata",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-type-dinamico": {
+    "impronta": "8de9c2476f990ed1b25fd080b3d3d8d28b718d8a063ee1ccc08fa73e2e593808",
+    "stato": "eseguito",
+    "uscita": "ciao da Anna Persona",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-abc": {
+    "impronta": "6385632995b50f81ac7e399d55cf79b5b173fb8aec4d475b179d66ecabfbe9f3",
+    "stato": "eseguito",
+    "uscita": "Can't instantiate abstract class Forma without an implementation for abstract method 'area'\n9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-mro": {
+    "impronta": "04b992d1b46eda9f5c36db7b44e8bd45f81b99bc61452e850c23c264c5a5b25e",
+    "stato": "eseguito",
+    "uscita": "['D', 'B', 'C', 'A', 'object'] C",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-super-multiplo": {
+    "impronta": "ece8b658266f4c1fe245baa56a401a7b3e1f70a5f43a493117d1e240d0626e15",
+    "stato": "eseguito",
+    "uscita": "['log', 'cifra']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-mixin": {
+    "impronta": "1e3aae957bb1949ded79483d71c496318f960c4fa01e4c4690a924d4f2a19cd0",
+    "stato": "eseguito",
+    "uscita": "{\"nome\": \"Anna\", \"citta\": \"Roma\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-getattr": {
+    "impronta": "bcd0051b4e88a42ae72934b115abc1b53461a08b91a0749fa13206c654290ab8",
+    "stato": "eseguito",
+    "uscita": "8080 False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-setattr": {
+    "impronta": "7e84ed595ae16a0c8378851bf3c5b76b6ab37408c9084de0b36e587cbffa4fb8",
+    "stato": "eseguito",
+    "uscita": "nome non modificabile",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-vars": {
+    "impronta": "1d7b619c7534b18f48d6f6514defb57968a0a25ff4dbf5f338fe5a040db3bb0e",
+    "stato": "eseguito",
+    "uscita": "{'x': 1, 'y': 2} True\n3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-deepcopy-personalizzato": {
+    "impronta": "4635b8cdfad5b341aa8f7211b5022d63ef6b6fe4cf8f3fe1d2c8a70f477620e9",
+    "stato": "eseguito",
+    "uscita": "False True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-missing": {
+    "impronta": "1ccdf84b36e309d2e3a294107d52d8e30bf592bffeec1e8ad24af5b8805cd2e0",
+    "stato": "eseguito",
+    "uscita": "333 000 0101\nLuca: sconosciuto 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-userdict": {
+    "impronta": "63400099ea39680b837d2830c69ead89a93cac4715f12c9f1bd315bf75897518",
+    "stato": "eseguito",
+    "uscita": "{'ANNA': 1, 'MARCO': 2}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-del": {
+    "impronta": "6923f26e0a974a1d86a0056dfcbf5a14e041b2b39a5090c15717465cc0ef435c",
+    "stato": "eseguito",
+    "uscita": "chiudo db\nfine",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-weakref": {
+    "impronta": "2f744ea733419f0928fa2f0410ad85d80de26cda90f14dcfe3597e96c2af09ee",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-attributo-mutabile": {
+    "impronta": "02809dc3ae89bba30fed83a9f9f547f6f3057bb8797c1ceb7352d6ef4bfae55e",
+    "stato": "eseguito",
+    "uscita": "['Anna']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-new": {
+    "impronta": "64f293c7db9caaa470b4ea3c0017d8d42aeb26c715f85d4a24cc2c2f4e0cca56",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.classe-isinstance-abc": {
+    "impronta": "072a4b594d2859dda17a93e9b6f84aa90354c063c7cbf9da37acd2f09a5a212f",
+    "stato": "eseguito",
+    "uscita": "True True True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-semaphore": {
+    "impronta": "769197266eb81edf20a435288a23dea640766c37196fb1730d9c171d0863485b",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-lock": {
+    "impronta": "692852f82f1b8236882ab341dc76ac548cffd866860ae437195e52e5a4f0a79f",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-event": {
+    "impronta": "732c23429b4dbf28c5dfde803104bdad129d6780cd5c6c7a05af06908f19e02c",
+    "stato": "eseguito",
+    "uscita": "evento pronto\nvia!",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-wait-primo": {
+    "impronta": "ad9fdcc723af9cd1b5d8e9bd157e6190fce018d6a1fe611a2c0eab909a3875b2",
+    "stato": "eseguito",
+    "uscita": "['veloce']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-as-completed": {
+    "impronta": "e43d0c9cf0274e55d35389b615be378c3d7a0aeeef4df6862bcc05c6ed40dd83",
+    "stato": "eseguito",
+    "uscita": "primo\nsecondo\nterzo",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-generatore-async": {
+    "impronta": "796f289f84277ed931ccd4f654f40fca8c755e3e4721c84911924eadcab02254",
+    "stato": "eseguito",
+    "uscita": "1\n2\n3\n[2, 4, 6]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-async-with": {
+    "impronta": "e00f6751661347585936f83cdbe8ea8b5db8ce21a4cf36636ff745dbd9ad043a",
+    "stato": "eseguito",
+    "uscita": "apro db\nuso DB\nchiudo db",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-task-esito": {
+    "impronta": "bd7c32fbe87b0867c6f02835edadd32521cf4310d04aab01bc130aa4de3d316c",
+    "stato": "eseguito",
+    "uscita": "scarico True False\nValueError('troppo presto')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-taskgroup-errori": {
+    "impronta": "0d55eb0d39c47ba294d3bb713ef5768cf8d9955afc20f306eb4a5daa08897fc8",
+    "stato": "eseguito",
+    "uscita": "['guasto 1', 'guasto 2']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-subprocess": {
+    "impronta": "26cb5ccbdf026a54132344ac800c29602214cc64155bf77beee7542d9bcee7bc",
+    "stato": "eseguito",
+    "uscita": "dal figlio 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-server-eco": {
+    "impronta": "bcb66efe9c1fbdff1984fa19cdd4267260484b357fcc765d541592d05b88ade2",
+    "stato": "eseguito",
+    "uscita": "CIAO",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.asyncio-ripeti": {
+    "impronta": "4af59ae0ac8f570a24395b2cfc3b9145f51659b3e573c23a0302a27de54b4071",
+    "stato": "eseguito",
+    "uscita": "battito\nbattito\nbattito\nfermato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.thread-event": {
+    "impronta": "db2b6b864a0ae29db63989012ca88392655a05229b622b5e4c1d5747380a2142",
+    "stato": "eseguito",
+    "uscita": "attendo False\npartito",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.thread-local": {
+    "impronta": "f6a71ab90018a06f6ea32db5b26160fa4b86771a8209a1090a5ec224f953d7cf",
+    "stato": "eseguito",
+    "uscita": "filo-a a\nfilo-b b\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.thread-timer": {
+    "impronta": "2eefe313e1305065993c3205a9122c412fcbfe465436d2115f77d8b35c8dc4d4",
+    "stato": "eseguito",
+    "uscita": "in attesa\nscaduto",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.thread-priorityqueue": {
+    "impronta": "9b7d2a3995d6f1ed683a76b08ce7c7907ae11f2fd8af8c064c4fa2078a34871b",
+    "stato": "eseguito",
+    "uscita": "urgente\nnormale\nbassa",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.thread-eccezione": {
+    "impronta": "be03ef1d26ade458e0c02684d3c40636fcd790a1a4e1e728977e432ced1b3df7",
+    "stato": "eseguito",
+    "uscita": "division by zero\nrilanciata: division by zero",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.processo-process": {
+    "impronta": "1316fac990293840fb5f6d1bd4bcecbf7cfeac4892712154e67b857e511aca38",
+    "stato": "eseguito",
+    "uscita": "ciao da figlio\ncodice 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.processpool-executor": {
+    "impronta": "eae33ed8fe25fd5fcbd242a959193b3f5e154c502f6d38c8ab518bde27413b8e",
+    "stato": "eseguito",
+    "uscita": "[0, 1, 4, 9, 16]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.subprocess-popen": {
+    "impronta": "f4400d40d20d9ece3a35509727c6cea594ae62e3a95b8336176be487e9c4f672",
+    "stato": "eseguito",
+    "uscita": "letto: riga 0\nletto: riga 1\nletto: riga 2\n0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.subprocess-timeout": {
+    "impronta": "befa40bf2ce9285d893cd75bf2f3ef47f278bf571e84b4dbd3163e0bbb78c8e7",
+    "stato": "eseguito",
+    "uscita": "scaduto dopo 0.5 s",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.subprocess-input": {
+    "impronta": "a2ddcbc8897cffb5a2c391b47f778ed6cfe6dc3d01abb8e308e76594f69ec51a",
+    "stato": "eseguito",
+    "uscita": "CIAO ANNA",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.signal-keyboardinterrupt": {
+    "impronta": "8344d278e263dce20594b0f5d8e2301635c2d81f16f7cfe47d46c7bfcf26b0d9",
+    "stato": "eseguito",
+    "uscita": "interrotto\npulizia",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.signal-handler": {
+    "impronta": "d9eb92d05008c4a589e457f3e9750f55f148803aec77fe68dba84f22204111f4",
+    "stato": "eseguito",
+    "uscita": "segnale SIGTERM\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.processo-atexit": {
+    "impronta": "c93135a0b6919cc6b8a84d261ab54a49ec6453370798789c8ee3508fd3fd1e53",
+    "stato": "eseguito",
+    "uscita": "lavoro\npulizia finale",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-help": {
+    "impronta": "45d343787e9fc884d5fa7af35d8cbe9d0df6bda5433f1673155aed8efe68feee",
+    "stato": "eseguito",
+    "uscita": "usage: rubrica [-h] nome\n\nGestisce la rubrica\n\npositional arguments:\n  nome        nome da cercare\n\noptions:\n  -h, --help  show this help message and exit\n\nEsempio: rubrica Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-facoltativo": {
+    "impronta": "22c7aa130e441e2d6b982fe5f163db573912aa9607a9382e9ad8804714bfde73",
+    "stato": "eseguito",
+    "uscita": "Namespace(nome='Anna', citta='Roma')\nNamespace(nome='Anna', citta='Milano')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-booleano": {
+    "impronta": "6c57a42aca8b7774e74998c1cf8aa61a6141df23fde20acf7c54a8740dfd5dea",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-conta": {
+    "impronta": "a9429d2d63ecfddeb415c59eba809c1bcb4911ad6c96f5c570f9f37a569bca0e",
+    "stato": "eseguito",
+    "uscita": "0 WARNING\n1 INFO\n2 DEBUG\n3 DEBUG",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-append": {
+    "impronta": "7cda7ff56e2e91893270bc3b39da7295daf52f590587da40c9a0cc44080c6a79",
+    "stato": "eseguito",
+    "uscita": "['Amici', 'Lavoro']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-obbligatoria": {
+    "impronta": "fea9ee9bfc13e54c3cbdd51a3dd9caf9752720b787286ec8aa8b3bdcb3fb7e76",
+    "stato": "eseguito",
+    "uscita": "codice 2\nrubrica: error: the following arguments are required: --db",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-esclusive": {
+    "impronta": "bb58746847612eaa8dd6c3c15bb6ff9aa5b387b08d563086d89dbd4e05db46e2",
+    "stato": "eseguito",
+    "uscita": "Namespace(json=False, csv=True)\nrubrica: error: argument --csv: not allowed with argument --json",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-sottocomandi": {
+    "impronta": "e1e06699f687c0d30e0357a580eb2340e253b7f045859ee01e88bf5e0dc2025c",
+    "stato": "eseguito",
+    "uscita": "Namespace(comando='aggiungi', nome='Anna')\nNamespace(comando='cerca', testo='Bi', citta='Roma')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-sottocomando-funzione": {
+    "impronta": "90ce6464b707f3412f9de900b8a460b0e6ff23e703c7a7b56da3eed082eb1755",
+    "stato": "eseguito",
+    "uscita": "cerco Bi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-versione": {
+    "impronta": "7bbe9043bad91738c9d8aae7b902799f0ded3f18534e8a8f818535ed8c9f64b4",
+    "stato": "eseguito",
+    "uscita": "rubrica 1.2\ncodice 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-tipo-funzione": {
+    "impronta": "19adbec1d5e3cedb4bb7ff95452e3f84ba8df3e967d307320de5ead077269067",
+    "stato": "eseguito",
+    "uscita": "8080\n70000 non è una porta valida",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-sconosciuti": {
+    "impronta": "106d012489dd221afacc2c5dfb60597bfddabe695c09bb963cdceca9e269cfd2",
+    "stato": "eseguito",
+    "uscita": "Namespace(db='a.db')\n['--extra', 'x', 'file']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.argparse-errore": {
+    "impronta": "c52fa94c31c397b8792f9040c235935bd39deec108ce8411ab34c8dd672a0e79",
+    "stato": "eseguito",
+    "uscita": "usage: chiamate [-h] [--da DA] [--a A]\nchiamate: error: --da deve essere minore di --a",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.cli-codice-uscita": {
+    "impronta": "5f937ed83a65354a51de1d7ba84978aba48f583181b24bc470f520bb02e07ac9",
+    "stato": "eseguito",
+    "uscita": "ciao Anna\n0\n2",
+    "avvisi": "manca il nome",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-formato": {
+    "impronta": "3979091ee34083bbb69389363fcc49a25aeba0a8915b267267582b94df978021",
+    "stato": "eseguito",
+    "uscita": "05/12/2026 22:18:55 INFO     rubrica: contatto salvato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-console-file": {
+    "impronta": "980543215453caa2cd74ed1143fdb886a80c2fc8b34b2915398cdf41e1cddc86",
+    "stato": "eseguito",
+    "uscita": "ovunque\nsolo nel file\novunque",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-rotazione": {
+    "impronta": "201e736f17ba9a511a16be22ac99bb12ec44304eaf0fb7a95ac7a3393fca31ef",
+    "stato": "eseguito",
+    "uscita": "['app.log', 'app.log.1', 'app.log.2']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-argomenti": {
+    "impronta": "3d25094b88ee888111cf5c4f60afeb4ec956d5b63cfed5d512fb181773a41071",
+    "stato": "eseguito",
+    "uscita": "chiamata di Anna per 12 minuti\nformatto…\ndato: valore",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-extra": {
+    "impronta": "4a2129a3de676b1eb22b4245cb7fccae62e1f74b06afcc57bf91021f226fc8e4",
+    "stato": "eseguito",
+    "uscita": "INFO [anna] accesso eseguito",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-filtro": {
+    "impronta": "62ca0da64cbfb133fd1f13c320d069fe7750af28cf52b410aa537131389824ff",
+    "stato": "eseguito",
+    "uscita": "contatto creato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-duplicati": {
+    "impronta": "91b3d517094c559bd362906c0738c22a1487225ed4bd25e127e528180b9d26db",
+    "stato": "eseguito",
+    "uscita": "due righe\nradice: due righe\nuna riga",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-silenzia": {
+    "impronta": "13918476eb405f11f7f0f7e13d38a5227ea885e8a9caee8b4d9620a0c2bdbc03",
+    "stato": "eseguito",
+    "uscita": "rubrica DEBUG",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-dictconfig": {
+    "impronta": "c1db6e16ac0e86df1aadda37ea13c2421fd86596a10e4765f3c7dd8e5c9a6ce5",
+    "stato": "eseguito",
+    "uscita": "INFO rubrica: configurato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-json": {
+    "impronta": "5ecde844c056049fef6cfa53716430cefebe811077b0c6c8d8d2f49030282b96",
+    "stato": "eseguito",
+    "uscita": "{\"livello\": \"WARNING\", \"logger\": \"rubrica\", \"messaggio\": \"città non trovata\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.logging-exc-info": {
+    "impronta": "41c7e08aac4f54def11e9580d9965a7475a19745c8091833b57e2a30bb286cef",
+    "stato": "eseguito",
+    "uscita": "WARNING numero non valido: invalid literal for int() with base 10: 'abc'\nValueError: invalid literal for int() with base 10: 'abc'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.warnings-filtro": {
+    "impronta": "95bde10f3f80fad7fbd5b88c049a194beba435767dbf704a956ddb94b1fc911f",
+    "stato": "eseguito",
+    "uscita": "ignorato\ndiventato errore: attenzione",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.warnings-obsoleto": {
+    "impronta": "77cf89b8d43ed8f671bab15cf561334ad3e10824c2f74fee0c6f11b43b2abd18",
+    "stato": "eseguito",
+    "uscita": "vecchia() è obsoleta, usa nuova() 9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.warnings-deprecated": {
+    "impronta": "839583b2f18c5385a4da70752b47629b49582f766e00f49545dc7bb7493082b3",
+    "stato": "eseguito",
+    "uscita": "DeprecationWarning usa nuova()",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.ansi-colori": {
+    "impronta": "f1a0e8f5a00853ccb703349a858b3a9642f4a6b77258e86ca2fc3c4b088618ff",
+    "stato": "eseguito",
+    "uscita": "'\\x1b[31merrore\\x1b[0m'\n'\\x1b[32mok\\x1b[0m'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.ansi-terminale": {
+    "impronta": "9460d714eb9643543a98e41f4bf739b2b3ed902262d0e15b13898c84b01861f7",
+    "stato": "eseguito",
+    "uscita": "False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.env-tipi": {
+    "impronta": "710fcf8b03357d7a5308230ef05e5a715f93ebe4e7a8d3cefbcfa7549f1a9aa6",
+    "stato": "eseguito",
+    "uscita": "8080 True 2.5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tomllib-testo": {
+    "impronta": "296f90edec40b53b753ede2fd6d7c2eeefd912bbce00d6607f245592af8acbc6",
+    "stato": "eseguito",
+    "uscita": "Rubrica 5432\n{'titolo': 'Rubrica', 'database': {'file': 'rubrica.db', 'porta': 5432}}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tomllib-file": {
+    "impronta": "dab10dbecf590f5a1916b590b0b069786c01371cfc2274f38df1063db1922786",
+    "stato": "eseguito",
+    "uscita": "localhost\n1990-05-12 date",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.configparser-leggi": {
+    "impronta": "d0ba5e1bbfc78fc12230550ece60be12b030808e33fe5f09d0549bfeb26888df",
+    "stato": "eseguito",
+    "uscita": "rubrica.db 5432 True\n30",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.configparser-scrivi": {
+    "impronta": "8665ac38e367a006aaa2ef0e86ced3db0ad76d8fa87cbb82705429c99ab647d2",
+    "stato": "eseguito",
+    "uscita": "[database]\nfile = rubrica.db\nporta = 5432\n\n[log]\nlivello = INFO",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-zip-longest": {
+    "impronta": "fa35284fb7f8a1e6304d465e92daed265cccf44beeebda3a1eff0b88373a942d",
+    "stato": "eseguito",
+    "uscita": "Anna Roma\nMarco Milano\nGiulia ?",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-cycle": {
+    "impronta": "e0b6c944cc494188dc4fbc3e6db3e2bb355dbae5d591ae339738d39ab33d09c3",
+    "stato": "eseguito",
+    "uscita": "1 Anna\n2 Marco\n3 Giulia\n4 Anna\n5 Marco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-repeat": {
+    "impronta": "50211a3d61751729bf9d438a93d8e0c82c37907231ff3719ecb582a346e394b7",
+    "stato": "eseguito",
+    "uscita": "['-', '-', '-']\n[4, 9, 16]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-takewhile": {
+    "impronta": "16f2ab326ca096a99bb5526ac19cfdd837ff67f4e2f9576b2689214ab5d075c5",
+    "stato": "eseguito",
+    "uscita": "[18, 22, 25]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-dropwhile": {
+    "impronta": "831b4264a1ccc088d979dd8e3714e140ac18d3ea971614218ae3f2a48b7402c2",
+    "stato": "eseguito",
+    "uscita": "['Anna', '# fine', 'Marco']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-starmap": {
+    "impronta": "e44615177b47aa0a4cf4c5546addf5d5509a56d2de59c172bec62062748bf781",
+    "stato": "eseguito",
+    "uscita": "[8, 16, 3125]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-filterfalse": {
+    "impronta": "247968ff31cdd7ca808e40a548435a1a8130d1294173c1aea691e3dd3cccf519",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Luca']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-compress": {
+    "impronta": "afa93a9cd038b8c3d6a920f16265ae0c390ff948f67031df6a89b5bfb634e82a",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Giulia']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-combinazioni-ripetute": {
+    "impronta": "5ab29e1676eda551e81237c2c0e70c0a95054536257dfc97eb02a1ee3d7fd8c5",
+    "stato": "eseguito",
+    "uscita": "[('A', 'A'), ('A', 'B'), ('A', 'C'), ('B', 'B'), ('B', 'C'), ('C', 'C')]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.itertools-tee": {
+    "impronta": "5bab1237c3e34ed2ebdedcd341a88c0fff5795182cb0504aa144e4fbbd55815e",
+    "stato": "eseguito",
+    "uscita": "6 [1, 2, 3]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.iter-sentinella": {
+    "impronta": "e3060c984deac9c4abc815c026ae6e42edb54158b6fd1cf50043a77a1c1cc9cd",
+    "stato": "eseguito",
+    "uscita": "abcd\nefgh\nij",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.functools-cached-property": {
+    "impronta": "b2776ecdd639de5af2e3ced422aa0a975be6fd247c169fea41f14aefd7fbc701",
+    "stato": "eseguito",
+    "uscita": "calcolo…\nAN\nAN",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.functools-singledispatch": {
+    "impronta": "f495864cb25e88cc791e32c92f831a781145e200abfb554efd1e8ae2faa55203",
+    "stato": "eseguito",
+    "uscita": "numero 5 lista di 2 oggetto x",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.functools-cmp-to-key": {
+    "impronta": "4ab6f4b97616a95a99bd67772d8c1a0ae4c4bf701e32f64dd6f7ed17b29046b9",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Luca', 'Marco', 'Giulia']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.operator-itemgetter": {
+    "impronta": "83541cb39e1282de326123c4dcb7d9813466cac01bd0da3d7e5f2a94c1108626",
+    "stato": "eseguito",
+    "uscita": "[('Marco', 'Milano'), ('Anna', 'Roma'), ('Giulia', 'Torino')]\n('Anna', 'Roma')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.operator-attrgetter": {
+    "impronta": "afb25fdcd4deb1a46b090726e885623ac54b9de4fc3ea230ee8347d49d747036",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Marco']\n('Marco', 'Milano')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.operator-methodcaller": {
+    "impronta": "7b98dcdbdca1efc4a883053e1587a547495543879b883f45b272f587dfd84489",
+    "stato": "eseguito",
+    "uscita": "['anna', 'MARCO']\n['Anna', 'Marco']\n['a', 'b']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.operator-funzioni": {
+    "impronta": "fbeb2faf4ac29d6107ba817eb81605620b3f5e33361461d9c80c98f606fd61bf",
+    "stato": "eseguito",
+    "uscita": "24\n[12, 23, 34]\nTrue -5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.contextlib-exitstack": {
+    "impronta": "b731226331ad41c7dfd50d2c882a183c39fbeb0fc65b9fba8501d8c9695b6985",
+    "stato": "eseguito",
+    "uscita": "['file 0', 'file 1', 'file 2']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.contextlib-callback": {
+    "impronta": "4b82f35f1f78a3ace6282fe0c96ca761aa1a4e68b948b211d50fb6d1fe92927c",
+    "stato": "eseguito",
+    "uscita": "lavoro\ncancello i temporanei\nchiudo la connessione",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.contextlib-chdir": {
+    "impronta": "f5f2bbf228110ffa273c1bb4f9f35f6c01e9bf19bfe62d93398a3a4d1bed6be2",
+    "stato": "eseguito",
+    "uscita": "dati\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.contextlib-nullcontext": {
+    "impronta": "4a66189b1a8bf2edd90886e508ff16b05a5bc46e22136200c76a6f3fd6331159",
+    "stato": "eseguito",
+    "uscita": "lavoro senza blocco\nlavoro con blocco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.contextlib-decorator": {
+    "impronta": "8665351ab4d073fbc1c3078644f1f699a6a06d5598e1f7d27fffa2858b043ded",
+    "stato": "eseguito",
+    "uscita": "inizio\nlavoro\nfine",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.contextlib-redirect-stderr": {
+    "impronta": "34b9cdae82bd7979ff9651b4048a71d6a65d1309db88028ddd4cdceb5ff01bd3",
+    "stato": "eseguito",
+    "uscita": "'avviso\\n'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-match": {
+    "impronta": "2d330c0d688b10e7660e198a574c5d778fc137794ae3efe88d18683691fa88e5",
+    "stato": "eseguito",
+    "uscita": "123\nNone",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-finditer": {
+    "impronta": "5d8a6dac5555e78b89009e6fc31546a98d3c5c2374e97d08888404eee82232b5",
+    "stato": "eseguito",
+    "uscita": "Anna 12 (0, 8)\nMarco 4 (17, 25)\nGiulia 25 (34, 44)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-sub-nomi": {
+    "impronta": "90e36499dd2fdb3cbdb8584fe3c5af3ad5feac2d62d8d688a1f47ad0e533574f",
+    "stato": "eseguito",
+    "uscita": "03/05/2027",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-subn": {
+    "impronta": "a82c17b6177b797f671ea653ef6ef98d6f958bb96500686e7dcce07bc49ff649",
+    "stato": "eseguito",
+    "uscita": "Anna Marco Luca 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-split": {
+    "impronta": "309f8a2333c94952c87bc454fdd8b28672b92a0557e1d8293fe531b9a0efae54",
+    "stato": "eseguito",
+    "uscita": "['Roma', 'Milano', 'Torino', 'Napoli']\n['a', '1', 'b', '2', 'c']\n['a', 'b', 'c,d']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-ignorecase": {
+    "impronta": "b1a087dc9c7c379e4522633638e6eca4833dfc5021f1848e0b2e01618dcb2b5b",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'ANNA', 'anna']\n['Anna', 'ANNA', 'anna']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-multiline": {
+    "impronta": "ac5a9cdf4ef3582bfd1048fc9859c28092bb5511ac31a1d07f65a8e98a9281be",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Marco', 'Giulia']\n['12', '4', '25']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-dotall": {
+    "impronta": "f0b61bd10f0fc9b1f65bcf218e30545aafdfce8f663f6475dc207ccfd4d3e50b",
+    "stato": "eseguito",
+    "uscita": "None\n'ciao\\nmondo'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-verbose": {
+    "impronta": "a3552167fc43ca5a0cf52bbc954a088617fd2533ae13f892aaacadebc5fadcc9",
+    "stato": "eseguito",
+    "uscita": "('333', '000', '0101')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-ascii": {
+    "impronta": "0c49fa75f1e40c67bdd558824e2f4a49a7dfcc70f4680d673156da200299b02e",
+    "stato": "eseguito",
+    "uscita": "['12', '٣٤']\n['12']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-lookahead": {
+    "impronta": "bfd9df1ffa0e06d1aaf0290cab9c004307a14a57dd4b027369badb3a732d6682",
+    "stato": "eseguito",
+    "uscita": "['12', '30']\nTrue False False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-lookbehind": {
+    "impronta": "152a7fbe7997724ec5389c305751b52be79bc6d3b17afa4d36303a99c3bb4bd8",
+    "stato": "eseguito",
+    "uscita": "['12', '30']\n['7']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-pigro": {
+    "impronta": "3a388c6815f82348d1f322787b073fdeda2c6584b1f23506db14b50569b7e971",
+    "stato": "eseguito",
+    "uscita": "['<b>Anna</b> e <b>Marco</b>']\n['<b>Anna</b>', '<b>Marco</b>']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-escape": {
+    "impronta": "46d30fc83e1d15d5ece3547b177990d8d749d8cf0ea0af59555c11b69a95bab5",
+    "stato": "eseguito",
+    "uscita": "a\\.b\\ \\(1\\+1\\)\n['a.b (1+1)']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-non-cattura": {
+    "impronta": "74ba8bfd8f56d71b73ce313954a57baea1e298f51cb54be9a28f4c6345fa6ee5",
+    "stato": "eseguito",
+    "uscita": "['Anna Bianchi', 'Marco Bianchi']\n['Anna', 'Marco']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-riferimento": {
+    "impronta": "1263e483cb9c9c668559cc83ef24e4bd59ff9c4bee1fa0961176b5bd251c1a4b",
+    "stato": "eseguito",
+    "uscita": "['il', 'è']\n['il', 'è']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-gruppo-assente": {
+    "impronta": "30157f9d9c106fd08b7bfcbd65e02569c20520345cc1a017c21f32072644f0a6",
+    "stato": "eseguito",
+    "uscita": "('Anna', 'Bianchi') Bianchi\n('Anna', '-') None",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-walrus": {
+    "impronta": "33629b7a83690dca0cb44cd1b713a4193e5ad15a1831d34ae5b13dfb7096ef37",
+    "stato": "eseguito",
+    "uscita": "numero 42\nnessuno\nnumero 7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.re-tokenizer": {
+    "impronta": "e25a2b037b7a4d06b78e2265182b7e6d03ca8a46f67b2ecb4353079b85ed726b",
+    "stato": "eseguito",
+    "uscita": "NUM 12\nOP +\nNUM 3\nOP *\nNUM 4",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-dumps": {
+    "impronta": "f9c3d98009af49ada70bb8b63cb67f88e81a004963a756dd6cfc2e20ba4b0d5e",
+    "stato": "eseguito",
+    "uscita": "{\"nome\": \"Anna\", \"preferito\": true, \"telefoni\": [\"333 000 0101\"], \"nato\": null}\nstr",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-loads": {
+    "impronta": "3ca14bc2aa68c95645c6093d94788692f538fefa0929051f4edcfabeb299a340",
+    "stato": "eseguito",
+    "uscita": "Anna True 19\ndict",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-indent": {
+    "impronta": "a2d8c69ba432015c2c2ab38c6d2572642ea250cfdd8d196902a60d0ee993130c",
+    "stato": "eseguito",
+    "uscita": "{\n  \"citta\": \"Roma\",\n  \"gruppi\": [\n    \"Famiglia\",\n    \"Amici\"\n  ],\n  \"nome\": \"Anna\"\n}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-ensure-ascii": {
+    "impronta": "442023639e71e43afe70c74496ba2de751e47e33beab4bdda3285444b4f7cbdf",
+    "stato": "eseguito",
+    "uscita": "{\"citta\": \"Citt\\u00e0 di Castello\"}\n{\"citta\": \"Città di Castello\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-errore": {
+    "impronta": "97a5fcb9cdc5fe70990a64f640bf65bd87d9054f1344a8fe30e6419b4a029927",
+    "stato": "eseguito",
+    "uscita": "Expecting property name enclosed in double quotes 1 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-default": {
+    "impronta": "d80de0e1ce637b3a24b6b91ce6e9249d5aaa1344f0ef69324dad75cdda255ecb",
+    "stato": "eseguito",
+    "uscita": "{\"nome\": \"Anna\", \"nato\": \"1990-05-12\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-object-hook": {
+    "impronta": "f4c63396d3a5474bc5d647764eff6ed0ee22155bf34f1bce739804b580d2fa56",
+    "stato": "eseguito",
+    "uscita": "1990 date",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-tipi": {
+    "impronta": "da83b6746bf5e34de2f211908f48d1a7d47d0bc3ce5d63547789574b82c2786c",
+    "stato": "eseguito",
+    "uscita": "{'x': [1, 2], '3': 'tre', 'v': None, 'vero': True}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-compatto": {
+    "impronta": "815076a910cceab7fa1778d933e26bf66d4a4cfccca80730e303103a1dfa97fc",
+    "stato": "eseguito",
+    "uscita": "{\"a\": 1, \"b\": [1, 2]}\n{\"a\":1,\"b\":[1,2]}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-lines": {
+    "impronta": "7c2ada4f3a828f498146d806958a53c12c0253a59c3706f12d397a98d845574d",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Marco']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.json-tool": {
+    "impronta": "67417ba8083aa91a9fc21174c794bde4fbc1827fc79d3fc7f0f32e10f2f78a39",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "py.json-parse-float": {
+    "impronta": "0e513a3e0330f10aca883b6be30ecd71eec1abd255b57b8f229cf606394d22a4",
+    "stato": "eseguito",
+    "uscita": "19.90 Decimal\n19.9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.pickle-file": {
+    "impronta": "55abd326150a2ec899300d61c202d53d22d3c1c89f042000ae9626e1c6348c18",
+    "stato": "eseguito",
+    "uscita": "True tuple",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.shelve-base": {
+    "impronta": "591244d0dd9990f83a2a253d1fb3a7c67ef81d1bb17e00d05f7479e964ddd60c",
+    "stato": "eseguito",
+    "uscita": "['anna', 'marco'] Roma",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.base64-urlsafe": {
+    "impronta": "d83647b51bda8be3d33a12062c2f7b41c58000d218d54232d3bb408a9dcacdb8",
+    "stato": "eseguito",
+    "uscita": "b'+//+'\nb'-__-'\nb'\\xfb\\xff\\xfe'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.base64-data-uri": {
+    "impronta": "6c737fc6438adf13244a69874a22c6f8de601b7083a8c857346ecf3a7424b8dc",
+    "stato": "eseguito",
+    "uscita": "data:text/plain;base64,Y2lhbw==",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.hmac-compare-digest": {
+    "impronta": "869464bd72c6c1dd817053ad51c9e7e39dcc1361aff2d504f351f46111ff255d",
+    "stato": "eseguito",
+    "uscita": "True False\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.uuid-converti": {
+    "impronta": "3371ca0dbc9be76d8b4383ded8de4bc5a7a2812bc740c3cd373a229264fa0083",
+    "stato": "eseguito",
+    "uscita": "cfbff0d193755685968c48ce8b15ae17\n5 True\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.zoneinfo-utc": {
+    "impronta": "b38ba02bce11b58736a7c93ba23a602306b78cfe68d1ad15479ed480857d7b98",
+    "stato": "eseguito",
+    "uscita": "2027-07-01T12:30:00+00:00\n2027-07-01T14:30:00+02:00",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.decimal-precisione": {
+    "impronta": "7cd4f39d381d382bcd9843e30201e2b56a05badcf3ea634b7e111f40b96bbe4d",
+    "stato": "eseguito",
+    "uscita": "0.3333\n0.3333333333333333333333333333",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.decimal-iva": {
+    "impronta": "96613d1cb30737ee5f67d02a06ea8ad9dd88a1c9ac0703ef008cf2b97000cd61",
+    "stato": "eseguito",
+    "uscita": "2439.99 2,439.99",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-cattura": {
+    "impronta": "0f431b08e4ad756940cc002f182e0b357a50b2fa680849f6775d36a95e6c2340",
+    "stato": "eseguito",
+    "uscita": "zero negativo -4 positivo 9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-costanti": {
+    "impronta": "90e710ef2d1387a8acd05b267c65f007343716f256060c08011651b1e1bd9157",
+    "stato": "eseguito",
+    "uscita": "ciao! buongiorno",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-resto-sequenza": {
+    "impronta": "8ed7369c2bd4987a5ac48113a124591c7e3eb1284dcc5bbc1e13df6fe623fc9b",
+    "stato": "eseguito",
+    "uscita": "vuoto solo Anna da Anna a Luca",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-mappa": {
+    "impronta": "ac9449c9c8c66b9fa09df42cca32d63371952d6a192952430f824c1c1bdf5d90",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma\nMarco con 2 altri campi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-classe": {
+    "impronta": "beeca92b38694030698d736f99acad1da310d99cb91419fde85395f3035be241",
+    "stato": "eseguito",
+    "uscita": "origine asse y in 2,3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-dataclass": {
+    "impronta": "377622014a0649ec4981c5d00f136000bc9af151e1452032e57cc7d2a21acfc9",
+    "stato": "eseguito",
+    "uscita": "Anna vive a Milano Luca è romano",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-match-args": {
+    "impronta": "55454ada78a60734485f1c34824ed2acfc0c5ce779eeb452eba4f990e34f5420",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-as": {
+    "impronta": "9ae097d2bb69fe11330bc3aa045fd6d175930a418d507164b3285fe754161c10",
+    "stato": "eseguito",
+    "uscita": "Marco -> Roma azienda",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-tipi": {
+    "impronta": "bea7b890b0d5717400c17a2d3dde902d5eabe5136f1e6f386a8748c1083ea144",
+    "stato": "eseguito",
+    "uscita": "numero testo di 4 sequenza altro",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-comando": {
+    "impronta": "98046ea13081197d2d79ae07e24755dc755133e3d3236acccdbe24535f53b94c",
+    "stato": "eseguito",
+    "uscita": "aggiungo Anna\ncerco Anna Bianchi\nciao\ncomando sconosciuto",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-json": {
+    "impronta": "3eed763b2b6d1fcfbe893d3876f6c202f7bebdc47e0a54a43959917638bf66c0",
+    "stato": "eseguito",
+    "uscita": "primo contatto: Anna\nerrore: timeout",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-tupla": {
+    "impronta": "90901852c0cee5db7b4334285224016ed460af627b061a74a626b2cb6e75517b",
+    "stato": "eseguito",
+    "uscita": "1\n2\nFizz\n4\nBuzz\nFizz\n7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.match-singoli": {
+    "impronta": "a7fc14bc181293c95a4abb8f3d043f941dac218edf6717da77893f6e715723e3",
+    "stato": "eseguito",
+    "uscita": "niente vero uno",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.timeit-confronta": {
+    "impronta": "50ca59eb9748bb25594fd1df6ba616622ad36f941dcdc9b8df3972fb485b33dd",
+    "stato": "eseguito",
+    "uscita": "ciclo 0.0545 s, sum 0.0178 s\npiù veloce: sum",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.timeit-terminale": {
+    "impronta": "ce463893c51e9063a3d994b45b09c8c2badb890297b43932fa6b689fe47f6714",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "py.cprofile-with": {
+    "impronta": "b75047ddb142c4a1a8c3d33a3cc048794e540e152563220294f9210ed923d7b9",
+    "stato": "eseguito",
+    "uscita": "         100005 function calls in 0.018 seconds\n\n   Ordered by: cumulative time\n   List reduced from 5 to 3 due to restriction <3>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.018    0.018 <tmp>\\voce.py:4(lenta)\n        1    0.010    0.010    0.018    0.018 {built-in method builtins.sum}\n   100001    0.008    0.000    0.008    0.000 <tmp>\\voce.py:5(<genexpr>)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.cprofile-salva": {
+    "impronta": "a2b2db5c5b498f9c08e4c256ecdac1cf11d153e2173a63ceafeda063f5b10d46",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tracemalloc-totale": {
+    "impronta": "43a2f1815052692653119f491212c2a09dccc0a5648079cc2a5b5765688a000b",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.tracemalloc-righe": {
+    "impronta": "a3e4308a46543872ff00756261566145879be9ad16f004712074625c23d9b0e7",
+    "stato": "eseguito",
+    "uscita": "4 True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.memoria-getsizeof": {
+    "impronta": "c105c5f6dbc0555f7d7d204b4fa17f746e74c76b7ed8e916efde85b58808b514",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.memoria-generatore": {
+    "impronta": "6e92bebcb11463a56930772d87743151e42e5cd50159ad83c84a6a656b199ad0",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\n333332833333500000",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.prestazioni-deque": {
+    "impronta": "fa68fefdee6faafda1f6bc85fef66f8cf62421a12ad54c08a95f94cf7867ee1c",
+    "stato": "eseguito",
+    "uscita": "deque almeno 10 volte più veloce: True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.prestazioni-insieme": {
+    "impronta": "6518ffa9373b4300ca83e0bd9b0e1add19c87916e0a8f3b62c1525f714d7714b",
+    "stato": "eseguito",
+    "uscita": "insieme almeno 10 volte più veloce: True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.prestazioni-join": {
+    "impronta": "5d8cb663639698dae1e9bfc82ee16f05e9923ba07ccd425ecc5018280a10d592",
+    "stato": "eseguito",
+    "uscita": "True\n+= 0.056 s, join 0.043 s",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.memoria-array": {
+    "impronta": "14059e97e4d2f5db5ff88bad850665d709d2167c8ffba5c5648db7d3ffa14ce2",
+    "stato": "eseguito",
+    "uscita": "4 99999\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.prestazioni-orologio": {
+    "impronta": "f9aa1f483e3431803871009caf63c67bd71e970ae889db94ca106c2d3ecfebbc",
+    "stato": "eseguito",
+    "uscita": "perf_counter True False\nmonotonic True False\ntime False True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.prestazioni-importtime": {
+    "impronta": "125e9a7d532c76cc444d4b52d5a13750716ccd5c3b647b9ef9b46a6c1753bbca",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "py.zip-crea": {
+    "impronta": "e46934197bcf985d9c54aaba1c8cb29a9da24bedcf7edacc74364a6725285c28",
+    "stato": "eseguito",
+    "uscita": "['a.txt', 'note/b.txt']\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.zip-estrai": {
+    "impronta": "2956a88b736e5a702b20c6d050c5b668ef1c65cc22e6e72440268fe122d6b612",
+    "stato": "eseguito",
+    "uscita": "['a.txt', 'note/b.txt']\ndue\n['a.txt', 'b.txt']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.gzip-file": {
+    "impronta": "36105311a8efbb7af7a40a188ba376511c8e89eb594018d58579fdc6a310b541",
+    "stato": "eseguito",
+    "uscita": "12000\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.xml-etree": {
+    "impronta": "b0efb1373ce314d62ebf3733bfb330097d3204d974261e846b446540e5fad742",
+    "stato": "eseguito",
+    "uscita": "Anna Roma\nMarco Milano",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "py.csv-punto-e-virgola": {
+    "impronta": "dadbe600126e94d3b4b22d3c8043e1b743f5e6e4b99034cfe756d6b89c568195",
+    "stato": "eseguito",
+    "uscita": "Pane 1.5\nLatte 0.99",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"

@@ -4,7 +4,7 @@ titolo: Build e distribuzione
 intro: Standalone, Docker, export statico, percorso base, header di produzione e Vercel.
 ---
 
-## Controlli prima del deploy {#prima-del-deploy}
+## Controllare tutto prima del deploy {#prima-del-deploy}
 sintassi: tsc --noEmit && eslint . && next build
 cosa: Dalla 16 `next build` non esegue più il lint: in CI lancia in sequenza controllo dei tipi, ESLint e build.
 cerca: ci pipeline controlli deploy build lint tipi github actions verifica
@@ -15,7 +15,7 @@ prova: fermo
 npx tsc --noEmit && npx eslint . && npm run build
 ```
 
-## Una build che si porta dietro solo il necessario {#output-standalone}
+## Creare una build con solo il necessario {#output-standalone}
 sintassi: output: 'standalone'
 cosa: Crea in `.next/standalone` una cartella con il server minimo e le sole dipendenze usate: si copia su un server senza installare `node_modules`.
 cerca: standalone output deploy server minimo docker immagine piccola tracing
@@ -48,7 +48,7 @@ cp -r .next/static .next/standalone/.next/
 PORT=8080 node .next/standalone/server.js
 ```
 
-## Immagine Docker dell’app {#dockerfile}
+## Creare l’immagine Docker dell’app {#dockerfile}
 sintassi: build in due fasi con output standalone
 cosa: La prima fase compila il progetto; la seconda copia solo la cartella standalone, i file statici e `public`, per un’immagine leggera.
 cerca: docker dockerfile container immagine multi-stage node alpine produzione
@@ -94,7 +94,7 @@ const nextConfig: NextConfig = {
 export default nextConfig
 ```
 
-## Che cosa non funziona nell’export statico {#export-limiti}
+## Sapere che cosa non funziona nell’export statico {#export-limiti}
 cosa: Senza un server mancano proxy, redirect e rewrite, Server Action, `cookies()`, `headers()`, rivalidazione e l’ottimizzatore di immagini predefinito.
 cerca: export statico limiti non supportato server action proxy cookies immagini ssr
 livello: medio
@@ -111,7 +111,7 @@ Non disponibili con output: 'export'
 - next/image senza images.unoptimized o un loader
 ```
 
-## Slash finale negli indirizzi {#trailing-slash}
+## Aggiungere lo slash finale agli indirizzi {#trailing-slash}
 sintassi: trailingSlash: true
 cosa: Con `true` l’indirizzo `/contatti` viene reindirizzato a `/contatti/`; nell’export statico crea `contatti/index.html` invece di `contatti.html`.
 cerca: trailingSlash slash finale url index.html cartella hosting statico redirect
@@ -147,7 +147,7 @@ const nextConfig: NextConfig = {
 export default nextConfig
 ```
 
-## Header HTTP da configurazione {#config-headers}
+## Impostare header HTTP da configurazione {#config-headers}
 sintassi: async headers() { return [{ source, headers }] }
 cosa: Aggiunge header di sicurezza o di cache a gruppi di indirizzi senza scrivere codice nelle pagine.
 cerca: headers next.config sicurezza cache-control csp x-frame-options percorsi
@@ -238,4 +238,137 @@ Serve un account Vercel. In alternativa collega il repository Git dalla dashboar
 ```bash
 npx vercel
 npx vercel --prod
+```
+
+## Includere i file letti con fs nella build {#tracing-includes}
+sintassi: outputFileTracingIncludes: { '/rotta': ['./cartella/**/*'] }
+cosa: La build copia solo i file che trova importati: quelli letti con `fs` a runtime (Markdown, JSON, modelli) vanno dichiarati qui per ogni rotta che li usa.
+cerca: outputFileTracingIncludes file mancanti fs readFile standalone serverless ENOENT trace includere
+livello: medio
+vedi: next.output-standalone
+
+Senza questa riga un `readFile` che funziona in sviluppo può fallire in produzione con `ENOENT`.
+
+```ts
+// next.config.ts
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  outputFileTracingIncludes: { '/novita': ['./contenuti/**/*'] },
+}
+
+export default nextConfig
+```
+
+## Esporre un endpoint di controllo salute {#healthcheck}
+sintassi: app/api/salute/route.ts
+cosa: Una rotta che risponde sempre 200 con un JSON minimo: serve a bilanciatori, Docker e sistemi di monitoraggio per sapere se il processo è vivo.
+cerca: healthcheck health check salute liveness readiness docker monitoraggio ping stato
+concetto: rete.controllo-salute
+livello: base
+
+Tieni il controllo leggero: niente query al database, a meno che tu non voglia un controllo di prontezza.
+
+```ts
+// app/api/salute/route.ts
+export function GET() {
+  return Response.json({ stato: 'ok' })
+}
+```
+
+## Mettere Nginx davanti a Next.js {#nginx-proxy}
+sintassi: proxy_pass http://127.0.0.1:3000
+cosa: Nginx riceve il traffico e lo inoltra a `next start`. Servono le intestazioni `Host` e `X-Forwarded-*` e `proxy_buffering off`, altrimenti lo streaming arriva tutto insieme.
+cerca: nginx reverse proxy proxy_pass self hosting vps x-forwarded streaming buffering server
+livello: medio
+prova: fermo
+
+Next.js può inviare l’intestazione `X-Accel-Buffering: no` per le risposte in streaming, ma è più sicuro disattivare il buffer nel `location`.
+
+```text
+location / {
+  proxy_pass http://127.0.0.1:3000;
+  proxy_http_version 1.1;
+  proxy_set_header Host $host;
+  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+  proxy_set_header X-Forwarded-Proto $scheme;
+  proxy_buffering off;
+}
+```
+
+## Servire gli asset da un CDN {#asset-prefix}
+sintassi: assetPrefix: 'https://cdn.example.com'
+cosa: JavaScript e CSS di `_next/static` vengono richiesti al dominio del CDN invece che al tuo server: la pagina resta sul sito, i file pesanti vengono dalla rete di distribuzione.
+cerca: assetPrefix cdn cloudflare static asset dominio _next/static prestazioni distribuzione
+livello: medio
+
+I file di `public/` non vengono prefissati: caricali tu sul CDN. In sviluppo lascia l’opzione vuota.
+
+```ts
+// next.config.ts
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  assetPrefix: process.env.NODE_ENV === 'production' ? 'https://cdn.example.com' : undefined,
+}
+
+export default nextConfig
+```
+
+## Identificare la versione con deploymentId {#deployment-id}
+sintassi: deploymentId: stringa
+cosa: Un identificativo per ogni distribuzione: il client lo manda al server, che riconosce le richieste di una versione vecchia (browser rimasti aperti) e può reagire.
+cerca: deploymentId version skew deploy versione identificativo git sha browser vecchio azioni
+livello: avanzato
+vedi: next.azione-sconosciuta
+
+Usa il codice del commit: cambia a ogni build ed è uguale su tutte le istanze.
+
+```ts
+// next.config.ts
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  deploymentId: process.env.GIT_SHA,
+}
+
+export default nextConfig
+```
+
+## Tenere acceso Next.js con pm2 {#pm2}
+sintassi: pm2 start npm --name nome -- start
+cosa: Su un server tuo `pm2` avvia `next start`, lo riavvia se si ferma e lo rilancia all’avvio della macchina.
+cerca: pm2 process manager vps server riavvio automatico self hosting daemon boot
+livello: medio
+prova: fermo
+
+Dopo ogni nuova build esegui `pm2 reload rubrica` per cambiare versione senza fermare il servizio.
+
+```bash
+npm run build
+pm2 start npm --name rubrica -- start
+pm2 save
+```
+
+## Avviare Next.js da un proprio server {#custom-server}
+sintassi: next({ dev }) · app.getRequestHandler() · app.prepare()
+cosa: Un file `server.ts` crea il server HTTP e gli passa le richieste: serve solo se il router integrato non è sufficiente, per esempio per inserire Next.js in un server già esistente.
+cerca: custom server server.ts createServer getRequestHandler prepare porta express
+livello: avanzato
+vedi: next.output-standalone
+
+Con `output: 'standalone'` i file del server personalizzato non vengono inclusi nella build. Si avvia con `node` (o `tsx`), non con `next start`.
+
+```ts
+// server.ts
+import { createServer } from 'node:http'
+import next from 'next'
+
+const porta = Number(process.env.PORT ?? 3000)
+const app = next({ dev: process.env.NODE_ENV !== 'production' })
+const gestisci = app.getRequestHandler()
+
+app.prepare().then(() => {
+  createServer((richiesta, risposta) => gestisci(richiesta, risposta)).listen(porta)
+})
 ```

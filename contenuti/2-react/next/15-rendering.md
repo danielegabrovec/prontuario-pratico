@@ -20,7 +20,7 @@ Route (app)
 └ ◐ /prodotti
 ```
 
-## Che cosa rende dinamica una pagina {#render-dinamico-cause}
+## Capire che cosa rende dinamica una pagina {#render-dinamico-cause}
 cosa: Nel modello classico una pagina diventa dinamica quando usa `cookies()`, `headers()`, `searchParams`, `connection()` o un `fetch` con `cache: 'no-store'`.
 cerca: dinamica statica cause cookies headers searchParams no-store Dynamic server usage ssr
 livello: medio
@@ -111,7 +111,7 @@ export default function Classifica() {
 }
 ```
 
-## Streaming di più parti in parallelo {#streaming-parallelo}
+## Inviare più parti della pagina in parallelo {#streaming-parallelo}
 sintassi: più <Suspense> nella stessa pagina
 cosa: Ogni `Suspense` è un punto di invio separato: le parti pronte arrivano al browser appena finiscono, senza aspettare le più lente.
 cerca: streaming suspense parallelo html progressivo più boundary dashboard lento
@@ -176,7 +176,7 @@ export default async function ChiSiamo() {
 }
 ```
 
-## Valori casuali o orari a ogni richiesta {#connection-casuale}
+## Usare valori casuali o orari a ogni richiesta {#connection-casuale}
 sintassi: await connection()
 cosa: Con Cache Components `Math.random()`, `Date.now()` e `crypto.randomUUID()` non si possono usare nel guscio statico: `connection()` li rimanda alla richiesta.
 cerca: connection random date.now uuid prerender richiesta dinamico valore unico suspense
@@ -215,7 +215,7 @@ export default function Privacy() {
 }
 ```
 
-## Anteprima delle bozze con Draft Mode {#draft-mode}
+## Vedere le bozze con Draft Mode {#draft-mode}
 sintassi: (await draftMode()).enable()
 cosa: Attiva un cookie che fa saltare la cache per quel visitatore: un editor vede i contenuti non pubblicati mentre gli altri vedono la versione online.
 cerca: draftMode bozza anteprima cms cookie editor contenuti non pubblicati preview
@@ -235,7 +235,7 @@ export async function GET() {
 }
 ```
 
-## useSearchParams in una pagina statica {#search-params-suspense}
+## Usare useSearchParams in una pagina statica {#search-params-suspense}
 sintassi: <Suspense><ComponenteConUseSearchParams /></Suspense>
 cosa: Un Client Component che legge `useSearchParams` rende dinamica la pagina che lo contiene: avvolgilo in `Suspense` così il resto resta statico.
 cerca: useSearchParams suspense build errore missing suspense boundary pagina statica
@@ -255,5 +255,137 @@ function Ricerca() {
 }
 export default function Filtro() {
   return <Suspense fallback={<p>…</p>}><Ricerca /></Suspense>
+}
+```
+
+## Generare i percorsi di segmenti annidati {#static-params-annidati}
+sintassi: generateStaticParams({ params: { categoria } })
+cosa: Il segmento figlio riceve i `params` del genitore e restituisce i propri valori: così generi tutte le combinazioni `categoria/id` senza elencarle a mano.
+cerca: generateStaticParams annidato nested parent params più segmenti dinamici combinazioni
+livello: medio
+vedi: next.static-params
+
+In questa funzione `params` si legge direttamente, senza `await`, e contiene solo i parametri dei segmenti superiori.
+
+```tsx
+// app/[categoria]/[id]/page.tsx
+export async function generateStaticParams({ params }: { params: { categoria: string } }) {
+  return [{ id: `${params.categoria}-1` }, { id: `${params.categoria}-2` }]
+}
+
+export default async function Voce({ params }: { params: Promise<{ categoria: string; id: string }> }) {
+  const { categoria, id } = await params
+  return <h1>{categoria}: {id}</h1>
+}
+```
+
+## Errore: dati di richiesta fuori da Suspense {#errore-dati-richiesta}
+sintassi: <Suspense> intorno a cookies(), headers(), params
+cosa: Con Cache Components la build segnala «runtime data during prerendering» se `cookies()`, `headers()`, `params` o `searchParams` vengono letti fuori da un `Suspense`: avvolgi il componente.
+cerca: runtime data prerendering cookies headers suspense errore build cacheComponents blocking route fix
+livello: base
+vedi: next.streaming-parallelo
+
+L’alternativa, per una pagina che deve per forza aspettare il dato, è dichiarare `export const instant = false` nella pagina.
+
+```tsx
+// app/dashboard/page.tsx
+import { cookies } from 'next/headers'
+import { Suspense } from 'react'
+
+async function Benvenuto() {
+  const nome = (await cookies()).get('nome')?.value ?? 'ospite'
+  return <p>Ciao, {nome}</p>
+}
+
+export default function Dashboard() {
+  return <Suspense fallback={<p>Carico…</p>}><Benvenuto /></Suspense>
+}
+```
+
+## Errore: dati non in cache durante il prerendering {#errore-dati-non-cache}
+sintassi: 'use cache' oppure <Suspense>
+cosa: Con Cache Components un `fetch`, una query o un `connection()` fuori da `use cache` e da `Suspense` fermano la build: metti il dato in cache, se è condivisibile, o in `Suspense`.
+cerca: uncached data prerendering fetch database errore build cacheComponents use cache suspense dynamic
+livello: medio
+vedi: next.use-cache
+
+Se il dato cambia a ogni richiesta (un orario, un valore per utente) la strada giusta è `Suspense`, non la cache.
+
+```tsx
+// app/gruppi/page.tsx
+import { cacheLife } from 'next/cache'
+
+async function leggiGruppi() {
+  'use cache'
+  cacheLife('hours')
+  const risposta = await fetch('https://example.com/api/gruppi')
+  return (await risposta.json()) as string[]
+}
+
+export default async function Gruppi() {
+  return <p>{(await leggiGruppi()).join(', ')}</p>
+}
+```
+
+## Verificare che la navigazione sia istantanea {#instant-navigation}
+sintassi: export const instant = true
+cosa: Nel segmento che la esporta, Next.js controlla in sviluppo che l’arrivo sulla pagina non aspetti dati: se qualcosa blocca, l’overlay indica che cosa avvolgere in `Suspense`.
+cerca: instant navigation istantanea prefetch validazione cacheComponents blocking route navigazione lenta
+livello: avanzato
+da: Next.js 16.3
+
+Funziona solo con `cacheComponents` e non in un Client Component. `instant = false` dichiara che quel segmento può bloccare.
+
+```tsx
+// app/prodotti/page.tsx
+export const instant = true
+
+export default function Prodotti() {
+  return <h1>Prodotti</h1>
+}
+```
+
+## Conservare lo stato fra le pagine con Activity {#activity-stato}
+sintassi: cacheComponents: true (Activity automatica)
+cosa: Con Cache Components le pagine lasciate non vengono smontate ma nascoste con `display: none`: stato dei componenti e contenuto dei campi tornano uguali al ritorno, per le ultime 3 rotte.
+cerca: activity preservare stato navigazione back campi form display none bfcache
+livello: avanzato
+da: Next.js 16
+
+Per azzerare un pezzo di stato quando si esce, fallo nella funzione di pulizia di un `useLayoutEffect`.
+
+```tsx
+// app/Opzioni.tsx
+'use client'
+
+import { useLayoutEffect, useState } from 'react'
+
+export default function Opzioni() {
+  const [aperto, setAperto] = useState(false)
+  useLayoutEffect(() => () => setAperto(false), [])
+  return (
+    <div>
+      <button onClick={() => setAperto(!aperto)}>Opzioni</button>
+      {aperto && <p>Modifica profilo</p>}
+    </div>
+  )
+}
+```
+
+## Limitare la durata di una richiesta {#max-duration}
+sintassi: export const maxDuration = secondi
+cosa: Indica il tempo massimo, in secondi, per il codice del server di quella rotta: la piattaforma lo usa come limite per pagine, route handler e Server Action.
+cerca: maxDuration timeout secondi limite esecuzione serverless funzione lunga vercel
+livello: medio
+
+Messo su una pagina vale anche per le Server Action che usa. Per lavori più lunghi usa una coda o un job in background.
+
+```ts
+// app/api/report/route.ts
+export const maxDuration = 30
+
+export async function GET() {
+  return Response.json({ stato: 'pronto' })
 }
 ```

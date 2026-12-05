@@ -76,7 +76,7 @@ fn aggiungi_contatto(nome: String, contatti: State<'_, Mutex<Vec<String>>>) -> u
 }
 ```
 
-## Stato in un comando asincrono {#stato-async}
+## Usare lo stato in un comando asincrono {#stato-async}
 sintassi: async fn comando(stato: State<'_, Mutex<Tipo>>) -> Result<T, E>
 cosa: Un comando `async` con `State` deve restituire `Result`. Non tenere la guardia del `Mutex` standard attraverso un `.await`: il futuro non sarebbe `Send`.
 cerca: async State Mutex await guardia Send tokio Mutex comando asincrono errore
@@ -97,7 +97,7 @@ async fn conta(contatti: State<'_, Mutex<Vec<String>>>) -> Result<usize, String>
 }
 ```
 
-## Contatore condiviso senza Mutex {#stato-atomico}
+## Condividere un contatore senza Mutex {#stato-atomico}
 sintassi: .manage(AtomicU32::new(0))
 cosa: Per un semplice numero è sufficiente un tipo atomico: non serve il `Mutex`, perché si modifica con `&self`.
 cerca: AtomicU32 atomic contatore fetch_add Ordering senza Mutex stato numero
@@ -166,7 +166,7 @@ pub fn run() {
 }
 ```
 
-## Cartella dei dati dell’app {#percorso-dati}
+## Trovare la cartella dei dati dell’app {#percorso-dati}
 sintassi: app.path().app_data_dir()
 cosa: Restituisce la cartella riservata all’app per i suoi dati, calcolata dall’identificatore in `tauri.conf.json`. Su Windows sta in `AppData\Roaming`.
 cerca: app_data_dir PathResolver cartella dati AppData salvare database impostazioni
@@ -187,7 +187,7 @@ fn cartella_dati(app: AppHandle) -> Result<String, String> {
 }
 ```
 
-## Cartelle dell’utente: documenti, download, home {#percorsi-utente}
+## Trovare documenti, download e home dell’utente {#percorsi-utente}
 sintassi: app.path().document_dir()
 cosa: `PathResolver` conosce le cartelle standard del sistema: documenti, download, desktop, home, cache, configurazione.
 cerca: document_dir download_dir home_dir desktop cartelle standard sistema path resolver
@@ -215,7 +215,7 @@ sintassi: app.path().resolve(percorso, BaseDirectory::Resource)
 cosa: I file elencati in `bundle.resources` viaggiano con l’app; `resolve` con `BaseDirectory::Resource` dà il loro percorso reale sul computer dell’utente.
 cerca: resource_dir resolve BaseDirectory Resource risorse bundle resources file incluso
 livello: medio
-vedi: tauri.installatore-windows
+vedi: tauri.risorse-bundle, tauri.fs-risorse-ts
 
 Nel file di configurazione aggiungi `"bundle": { "resources": ["modelli/*"] }`.
 
@@ -245,4 +245,147 @@ import { appDataDir, join } from '@tauri-apps/api/path'
 const cartella = await appDataDir()
 const archivio = await join(cartella, 'rubrica.json')
 console.log(archivio)
+```
+
+## Condividere uno stato di sola lettura {#stato-sola-lettura}
+sintassi: Builder::manage(Configurazione { … }) · State<'_, Configurazione>
+cosa: Se il valore non cambia dopo l’avvio (configurazione, costanti calcolate) non serve nessun `Mutex`: il comando legge i campi direttamente dallo `State`.
+cerca: State manage configurazione immutabile sola lettura senza Mutex costanti stato condiviso
+livello: base
+vedi: tauri.stato-manage, tauri.stato-atomico
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::State;
+
+struct Configurazione {
+    massimo_contatti: usize,
+}
+
+#[tauri::command]
+fn limite(config: State<'_, Configurazione>) -> usize {
+    config.massimo_contatti
+}
+// .manage(Configurazione { massimo_contatti: 500 })
+```
+
+## Dividere lo stato in più campi indipendenti {#stato-campi-separati}
+sintassi: struct Stato { contatti: RwLock<Vec<…>>, ricerche: AtomicU32 }
+cosa: Mettere la lock su ogni campo (invece di un solo `Mutex` su tutto) lascia che comandi diversi lavorino insieme. `RwLock` permette molte letture contemporanee e una scrittura alla volta.
+cerca: RwLock read write AtomicU32 struct stato campi lock separate letture concorrenti prestazioni
+livello: medio
+vedi: tauri.stato-comando, tauri.stato-modifica
+
+```rust
+// src-tauri/src/lib.rs
+use std::sync::{atomic::{AtomicU32, Ordering}, RwLock};
+use tauri::State;
+
+#[derive(Default)]
+struct Stato {
+    contatti: RwLock<Vec<String>>,
+    ricerche: AtomicU32,
+}
+
+#[tauri::command]
+fn cerca(nome: String, stato: State<'_, Stato>) -> bool {
+    stato.ricerche.fetch_add(1, Ordering::Relaxed);
+    stato.contatti.read().unwrap().contains(&nome)
+}
+```
+
+## Avviare un’attività in background all’avvio {#task-setup}
+sintassi: tauri::async_runtime::spawn(async move { … })
+cosa: Nel `setup` non c’è un runtime tokio attivo: `tokio::spawn` va in panico. `tauri::async_runtime::spawn` usa quello di Tauri; passa un clone dell’`AppHandle` per comunicare con la pagina.
+cerca: async_runtime spawn setup tokio panic reactor attività background avvio AppHandle
+livello: medio
+vedi: tauri.setup-hook, tauri.comando-async
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::Emitter;
+
+pub fn run() {
+    tauri::Builder::default()
+        .setup(|app| {
+            let app = app.handle().clone();
+            tauri::async_runtime::spawn(async move {
+                let _ = app.emit("avvio-completato", ());
+            });
+            Ok(())
+        })
+        .run(tauri::generate_context!())
+        .expect("impossibile avviare l'app");
+}
+```
+
+## Eseguire un’operazione a intervalli regolari {#task-periodico}
+sintassi: tokio::time::interval(durata) · ritmo.tick().await
+cosa: Un ciclo con `interval` dentro un task asincrono esegue un lavoro ogni tot secondi (controllo aggiornamenti, sincronizzazione) e manda i risultati alla pagina con un evento.
+cerca: interval tick timer periodico ogni secondi ciclo background sincronizzazione polling async_runtime
+concetto: asincrono.ripeti
+livello: medio
+vedi: tauri.task-setup, tauri.emit-rust
+
+```rust
+// src-tauri/src/lib.rs
+use std::time::Duration;
+use tauri::{AppHandle, Emitter};
+
+fn avvia_orologio(app: AppHandle) {
+    tauri::async_runtime::spawn(async move {
+        let mut ritmo = tokio::time::interval(Duration::from_secs(30));
+        loop {
+            ritmo.tick().await;
+            let _ = app.emit("sincronizza", ());
+        }
+    });
+}
+```
+
+## Fare un lavoro pesante senza bloccare il runtime {#spawn-blocking}
+sintassi: tauri::async_runtime::spawn_blocking(|| …).await
+cosa: Calcoli lunghi o letture di file grandi dentro una `async fn` bloccano gli altri task. `spawn_blocking` li esegue su un thread dedicato e restituisce un `JoinHandle` da attendere.
+cerca: spawn_blocking JoinHandle calcolo pesante cpu bloccante thread dedicato async hash file grande
+concetto: asincrono.thread
+livello: medio
+vedi: tauri.comando-async, tauri.comando-async-attr
+
+```rust
+// src-tauri/src/lib.rs
+use std::fs;
+
+#[tauri::command]
+async fn dimensione_totale(file: Vec<String>) -> Result<u64, String> {
+    tauri::async_runtime::spawn_blocking(move || {
+        file.iter()
+            .map(|f| fs::metadata(f).map(|m| m.len()))
+            .sum::<Result<u64, _>>()
+    })
+    .await
+    .map_err(|e| e.to_string())?
+    .map_err(|e: std::io::Error| e.to_string())
+}
+```
+
+## Trovare cartelle di configurazione, cache e log {#cartelle-app}
+sintassi: app.path().app_config_dir() · app_cache_dir() · app_log_dir() · app_local_data_dir()
+cosa: Ogni cartella ha il suo scopo: la configurazione per le impostazioni, la cache per i dati ricostruibili, i log per i file di registro, i dati locali per ciò che non va sincronizzato tra computer.
+cerca: app_config_dir app_cache_dir app_log_dir app_local_data_dir PathResolver cartelle app AppData Local Roaming
+concetto: web.cartella-dati-app
+livello: medio
+vedi: tauri.percorso-dati, tauri.percorsi-utente
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::{AppHandle, Manager};
+
+fn mostra_cartelle(app: &AppHandle) -> tauri::Result<()> {
+    let percorsi = app.path();
+    println!("{}", percorsi.app_config_dir()?.display());
+    println!("{}", percorsi.app_cache_dir()?.display());
+    println!("{}", percorsi.app_log_dir()?.display());
+    println!("{}", percorsi.app_local_data_dir()?.display());
+    Ok(())
+}
 ```

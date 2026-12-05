@@ -28,15 +28,28 @@ export function catalogo(r) {
   const conConcetti = ctx.D.conConcetti.includes(c.id)
   const scheda = c.scheda?.length ? `<h2>Scheda</h2><table class="scheda-tab"><tbody>${c.scheda.map(([k, v]) => `<tr><th scope="row">${inLinea(k)}</th><td>${inLinea(v)}</td></tr>`).join('')}</tbody></table>` : ''
   const fonti = c.fonti?.length ? `<h2>Fonti</h2><ul class="fonti">${c.fonti.map((f) => `<li><a href="${e(f.u)}" target="_blank" rel="noopener noreferrer">${e(f.t)}${icona('esterno')}</a></li>`).join('')}</ul>` : ''
+  // Cataloghi collegati (es. il DOM e Node.js nella pagina di JavaScript): i loro argomenti, qui sotto.
+  const collegati = (c.cg ?? []).map(cat).filter(Boolean)
+  const altri = collegati.map((k) => {
+    const lista = k.argomenti.map(arg)
+    return `<section class="collegato" style="--tinta:${tinta(k.id)}" aria-label="${e(k.titolo)}">
+    <h2 class="testa-collegato"><a class="testa-cat" href="#c/${e(k.id)}">${sigla(k, true)}<span><span class="t">${e(k.titolo)}</span><small>${conteggio(k.n)} · ${plurale(lista.length, 'argomento', 'argomenti')} · catalogo collegato</small></span></a></h2>
+    ${k.descrizione ? `<p class="desc">${e(k.descrizione)}</p>` : ''}
+    <ol class="lista-argomenti">${lista.map((x, i) => `<li data-titolo="${e(x.titolo.toLowerCase())}"><a href="#a/${e(x.id)}"><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="t">${e(x.titolo)}${x.intro ? `<small>${e(x.intro)}</small>` : ''}</span><span class="quante">${numero(x.voci.length)}</span></a></li>`).join('')}</ol>
+  </section>`
+  }).join('')
+  const ancheIn = collegati.length ? `<p class="anche-in">Qui sotto anche ${collegati.map((k) => `<a href="#c/${e(k.id)}">${e(k.titolo)}</a>`).join(' e ')}.</p>` : ''
   return `<div class="vista-catalogo" style="--tinta:${tinta(c.id)}">
 ${briciole([[a?.titolo ?? '', a ? `#area/${a.id}` : ''], [c.titolo]].filter(([t]) => t))}
 <header class="testata"><div class="titolo-cat">${sigla(c, true)}<h1>${e(c.titolo)}</h1></div>${c.descrizione ? `<p class="intro">${e(c.descrizione)}</p>` : ''}
 <p class="numeri"><span><b>${numero(voci.length)}</b> voci</span><span><b>${numero(argomenti.length)}</b> argomenti</span>${voci.length ? `<span><b>${Math.round((provate / voci.length) * 100)}%</b> eseguite o compilate</span>` : ''}${conConcetti ? `<a class="bottone" href="#confronta">${icona('confronta')}Confronta con altri linguaggi</a>` : ''}</p></header>
 <div class="cat-griglia">
   <section class="argomenti-cat" aria-label="Argomenti">
-    <div class="filtro-rapido">${icona('filtro')}<input type="search" data-fa="filtra-catalogo" data-cat="${e(c.id)}" placeholder="Filtra argomenti e voci di ${e(c.titolo)}…" aria-label="Filtra argomenti e voci di ${e(c.titolo)}" autocomplete="off" spellcheck="false"></div>
+    <div class="filtro-rapido">${icona('filtro')}<input type="search" data-fa="filtra-catalogo" data-cat="${e([c.id, ...collegati.map((k) => k.id)].join(' '))}" placeholder="Filtra argomenti e voci di ${e(c.titolo)}${collegati.length ? ` e collegati` : ''}…" aria-label="Filtra argomenti e voci di ${e(c.titolo)}" autocomplete="off" spellcheck="false"></div>
+    ${ancheIn}
     <ol class="lista-argomenti">${argomenti.map((x, i) => `<li data-titolo="${e(x.titolo.toLowerCase())}"><a href="#a/${e(x.id)}"><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="t">${e(x.titolo)}${x.intro ? `<small>${e(x.intro)}</small>` : ''}</span><span class="quante">${numero(x.voci.length)}</span></a></li>`).join('')}</ol>
     <div class="risultati-rapidi" aria-live="polite"></div>
+    ${altri}
   </section>
   ${scheda || fonti ? `<aside class="scheda">${scheda}${fonti}</aside>` : ''}
 </div>

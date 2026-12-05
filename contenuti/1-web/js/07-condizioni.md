@@ -175,6 +175,7 @@ Hi
 sintassi: if (caso particolare) return valore
 cosa: Gestisci i casi eccezionali all’inizio della funzione ed esci subito: il resto del codice resta senza `else` e senza rientri.
 cerca: guard clause return anticipato early return uscita rapida controlli iniziali
+concetto: condizione.uscita-anticipata
 livello: base
 vedi: js.if-else
 ex: rp:js/8#2
@@ -332,6 +333,7 @@ sintassi: n === 1 ? 'giorno' : 'giorni' · new Intl.PluralRules('it').select(n)
 cosa: Per le due forme dell’italiano è sufficiente un ternario; `PluralRules` dà la categoria grammaticale (`one`, `other`…) per lingue con più forme.
 cerca: plurale singolare giorni giorno pluralizzare PluralRules grammatica
 livello: medio
+vedi: js.intl-plurali
 
 ```js
 const giorni = (n) => `${n} ${n === 1 ? 'giorno' : 'giorni'}`

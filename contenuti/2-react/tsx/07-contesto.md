@@ -35,7 +35,7 @@ export default function App() {
 sintassi: if (!dati) throw new Error('…')
 cosa: Un piccolo hook legge il contesto, lancia un errore chiaro se manca il provider e restituisce il tipo senza `null`: chi lo usa non deve ricontrollare.
 cerca: hook personale useContext throw errore provider mancante narrowing null tipo restituito
-livello: medio
+livello: base
 prova: esegui
 vedi: react.contesto-hook
 
@@ -88,7 +88,7 @@ export default function App() {
 sintassi: function TemaProvider({ children }: { children: ReactNode })
 cosa: Il provider è un componente che tiene lo stato e lo mette nel contesto insieme alla funzione per cambiarlo; il tipo del valore descrive entrambi.
 cerca: provider componente stato contesto tema children ReactNode cambia funzione valore tipo
-livello: medio
+livello: base
 prova: esegui
 vedi: react.contesto-stato
 

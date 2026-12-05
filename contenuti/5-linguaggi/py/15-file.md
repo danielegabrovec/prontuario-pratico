@@ -1,15 +1,15 @@
 ---
 argomento: file
 titolo: File e cartelle
-intro: open con with, pathlib, shutil, csv, json e file temporanei.
+intro: open con with, pathlib, os.path, shutil, csv, json, file binari e temporanei. Codifiche, byte, seek e pathlib avanzato sono in «Input, output, byte e percorsi».
 ---
 
 ## Aprire un file con with e encoding {#file-open-with}
 sintassi: with open(percorso, modo, encoding='utf-8') as file: …
 cosa: `with` chiude il file da solo alla fine del blocco; indica sempre `encoding='utf-8'`, altrimenti vale quello del sistema.
-cerca: open context manager modi encoding utf-8 aprire chiudere
+cerca: open context manager modi encoding utf-8 aprire chiudere leggere file testo txt
 livello: base
-vedi: py.pathlib-leggi, py.file-righe
+vedi: py.pathlib-leggi, py.file-righe, py.io-codifica, py.io-modo-x, py.pathlib-open
 
 I modi sono `'r'` lettura (predefinito), `'w'` scrittura che azzera, `'a'` aggiunta, `'x'` crea e fallisce se esiste, `'b'` binario.
 
@@ -29,7 +29,7 @@ print(repr(testo))
 ## Leggere un file riga per riga {#file-righe}
 sintassi: for riga in file: …
 cosa: Il file è iterabile: il ciclo `for` legge una riga alla volta senza caricare tutto in memoria, adatto anche ai file grandi.
-cerca: iterare righe readline lines for in file grande memoria enumerate rstrip
+cerca: iterare righe readline for in file grande memoria enumerate rstrip leggere txt
 concetto: file.leggi-righe
 livello: base
 vedi: py.file-readlines
@@ -124,7 +124,7 @@ chiamato Marco
 ## Costruire un percorso con Path {#pathlib-unisci}
 sintassi: Path('cartella') / 'sotto' / 'file.txt'
 cosa: L’operatore `/` unisce le parti di un percorso con il separatore giusto per il sistema operativo.
-cerca: pathlib path join unire percorso slash os.path.join separatore
+cerca: pathlib path join unire percorso slash os.path.join separatore os.path.join
 concetto: percorso.unisci
 livello: base
 vedi: py.pathlib-parti
@@ -150,7 +150,7 @@ cosa: Un `Path` espone nome, nome senza estensione, estensione e cartella madre 
 cerca: name stem suffix parent estensione nome file cartella madre basename dirname
 concetto: percorso.scomponi
 livello: base
-vedi: py.pathlib-unisci
+vedi: py.pathlib-unisci, py.pathlib-with-name, py.pathlib-suffixes
 
 ```python
 from pathlib import Path
@@ -170,7 +170,7 @@ dati/rubrica/contatti.json
 ## Leggere e scrivere un file con Path {#pathlib-leggi}
 sintassi: Path(percorso).read_text(encoding='utf-8')   /   .write_text(testo, encoding='utf-8')
 cosa: `read_text` e `write_text` leggono e scrivono un intero file di testo in una riga, aprendo e chiudendo da soli.
-cerca: read_text write_text pathlib leggere file intero scrivere una riga
+cerca: read_text write_text pathlib leggere file intero scrivere una riga testo txt
 concetto: file.leggi-tutto
 livello: base
 vedi: py.file-open-with
@@ -235,10 +235,10 @@ True
 ## Elencare il contenuto di una cartella {#pathlib-iterdir}
 sintassi: Path(cartella).iterdir()
 cosa: `iterdir` produce i percorsi di file e sottocartelle direttamente contenuti, in ordine non garantito: usa `sorted`.
-cerca: iterdir listdir elencare cartella contenuto file directory ls
+cerca: iterdir listdir elencare cartella contenuto file directory ls os.listdir elenco file cartella
 concetto: cartella.elenca
 livello: base
-vedi: py.pathlib-glob
+vedi: py.pathlib-glob, py.os-path-classico
 
 ```python
 from pathlib import Path
@@ -258,7 +258,7 @@ sotto cartella
 ## Cercare file con un modello {#pathlib-glob}
 sintassi: Path(cartella).glob('*.txt')
 cosa: `glob` restituisce i percorsi che corrispondono a un modello con `*` e `?`, solo nella cartella indicata.
-cerca: glob wildcard modello estensione filtrare file pattern asterisco
+cerca: glob wildcard modello estensione filtrare file pattern asterisco trovare file *.txt
 concetto: cartella.cerca-modello
 livello: base
 vedi: py.pathlib-rglob
@@ -436,10 +436,10 @@ False
 ## Leggere un file CSV {#csv-leggi}
 sintassi: csv.DictReader(file)
 cosa: `DictReader` legge un CSV usando la prima riga come nomi delle colonne e restituisce ogni riga come dizionario.
-cerca: csv reader DictReader leggere tabella colonne delimiter virgola separatore punto e virgola
+cerca: csv reader DictReader leggere tabella colonne delimiter virgola separatore punto excel
 concetto: formato.csv-leggi
 livello: base
-vedi: py.csv-scrivi, py.ricetta-csv-dizionari
+vedi: py.csv-scrivi, py.ricetta-csv-dizionari, py.csv-punto-e-virgola, py.io-utf8-sig
 
 Apri il file con `newline=''`, come chiede il modulo `csv`.
 
@@ -461,7 +461,7 @@ Marco Milano
 ## Scrivere un file CSV {#csv-scrivi}
 sintassi: csv.DictWriter(file, fieldnames=[…])
 cosa: `DictWriter` scrive dizionari come righe; `writeheader` aggiunge l’intestazione e `writerows` scrive la lista intera.
-cerca: csv writer DictWriter scrivere tabella writeheader writerows esportare
+cerca: csv writer DictWriter scrivere tabella writeheader writerows esportare excel
 concetto: formato.csv-scrivi
 livello: base
 vedi: py.csv-leggi
@@ -490,7 +490,7 @@ cosa: `json.dump` scrive un dizionario o una lista come JSON direttamente in un 
 cerca: json dump salvare scrivere file serializzare indent ensure_ascii
 concetto: file.scrivi-json
 livello: base
-vedi: py.json-file-leggi
+vedi: py.json-file-leggi, py.json-default, py.json-indent
 
 Con `ensure_ascii=False` gli accenti restano leggibili invece di diventare `\u00E8`.
 
@@ -517,7 +517,7 @@ print(Path('anna.json').read_text(encoding='utf-8'))
 ## Leggere un file JSON {#json-file-leggi}
 sintassi: json.load(file)
 cosa: `json.load` legge un file JSON e lo trasforma in dizionari, liste, numeri, testi, booleani e `None`.
-cerca: json load leggere file parse deserializzare dict
+cerca: json load leggere file parse deserializzare dict leggere json config
 concetto: file.leggi-json
 livello: base
 vedi: py.json-file-scrivi
@@ -542,6 +542,7 @@ cosa: Con il modo `'rb'` ottieni oggetti `bytes` invece di testo: servono per im
 cerca: binario bytes rb wb read_bytes write_bytes immagine byte
 concetto: file.leggi-binario
 livello: medio
+vedi: py.file-scrivi-binario, py.io-bytes-crea, py.io-struct-pack
 
 ```python
 from pathlib import Path
@@ -577,4 +578,101 @@ print(file.exists())
 ```uscita
 dati temporanei True
 False
+```
+
+## Scrivere un file binario {#file-scrivi-binario}
+sintassi: open(percorso, 'wb')   /   Path.write_bytes(dati)
+cosa: Con il modo `'wb'` si scrivono oggetti `bytes`, non testo: servono per immagini, archivi e formati non testuali; `'ab'` aggiunge in fondo.
+cerca: wb scrivere binario bytes write_bytes salvare byte immagine
+concetto: file.scrivi-binario
+livello: base
+vedi: py.file-binario, py.io-bytes-crea
+
+Nel modo binario non esiste `encoding`: un testo va prima convertito con `.encode('utf-8')`.
+
+```python
+from pathlib import Path
+
+with open('dati.bin', 'wb') as file:
+    file.write(bytes([72, 105, 0, 255]))
+    file.write('è'.encode('utf-8'))
+Path('altro.bin').write_bytes(b'\x01\x02')
+print(Path('dati.bin').read_bytes(), Path('altro.bin').stat().st_size)
+```
+
+```uscita
+b'Hi\x00\xff\xc3\xa8' 2
+```
+
+## Usare os.path e os.listdir {#os-path-classico}
+sintassi: os.path.join(a, b)  ·  os.path.exists(percorso)  ·  os.listdir(cartella)
+cosa: Il modo vecchio di lavorare con i percorsi, ancora diffuso nel codice esistente: funzioni che lavorano su testi invece che su oggetti `Path`.
+cerca: os.path.join os.listdir os.makedirs os.remove splitext basename isfile
+livello: base
+vedi: py.pathlib-unisci, py.pathlib-parti, py.pathlib-iterdir
+
+Nel codice nuovo preferisci `pathlib`: `os.path.join(a, b)` diventa `Path(a) / b`.
+
+```python
+import os
+
+os.makedirs('dati/2027', exist_ok=True)
+percorso = os.path.join('dati', 'rubrica.txt')
+with open(percorso, 'w', encoding='utf-8') as file:
+    file.write('Anna')
+print(os.path.exists(percorso), os.path.isfile(percorso), os.path.isdir('dati'))
+print(os.path.basename(percorso), os.path.splitext(percorso)[1])
+print(sorted(os.listdir('dati')))
+os.remove(percorso)
+```
+
+```uscita
+True True True
+rubrica.txt .txt
+['2027', 'rubrica.txt']
+```
+
+## Creare una cartella {#pathlib-mkdir-una}
+sintassi: percorso.mkdir()
+cosa: Crea una sola cartella; dà `FileExistsError` se c’è già e `FileNotFoundError` se manca la cartella che la contiene.
+cerca: mkdir creare cartella directory nuova os.mkdir FileExistsError
+concetto: cartella.crea
+livello: base
+vedi: py.pathlib-mkdir
+
+```python
+from pathlib import Path
+
+archivio = Path('archivio')
+archivio.mkdir()
+try:
+    archivio.mkdir()
+except FileExistsError:
+    print('esiste già')
+print(archivio.is_dir())
+```
+
+```uscita
+esiste già
+True
+```
+
+## Verificare se una cartella esiste {#pathlib-is-dir}
+sintassi: percorso.is_dir()
+cosa: Dice se il percorso esiste ed è una cartella; per un file o un percorso che non c’è restituisce `False`.
+cerca: is_dir isdir esiste cartella directory os.path.isdir controllare
+concetto: cartella.esiste
+livello: base
+vedi: py.pathlib-exists
+
+```python
+from pathlib import Path
+
+Path('dati').mkdir()
+Path('nota.txt').write_text('x')
+print(Path('dati').is_dir(), Path('nota.txt').is_dir(), Path('manca').is_dir())
+```
+
+```uscita
+True False False
 ```

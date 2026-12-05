@@ -404,6 +404,7 @@ false false
 sintassi: testo.padStart(lunghezza, riempimento) · testo.padEnd(…)
 cosa: Aggiunge caratteri a sinistra o a destra finché il testo raggiunge la lunghezza: per gli zeri iniziali e le colonne allineate.
 cerca: zeri iniziali padding riempire allineare ore minuti padEnd
+concetto: testo.riempi
 livello: base
 ex: rp:js/3#10
 
@@ -438,6 +439,7 @@ ababab
 sintassi: a.localeCompare(b, 'it')
 cosa: Restituisce un numero negativo, zero o positivo secondo l’ordine alfabetico della lingua. Usalo con `sort` al posto dell’ordine per codice dei caratteri.
 cerca: ordinare alfabetico accenti localeCompare sort lingua confronto italiano
+concetto: testo.ordina-lingua
 livello: base
 vedi: js.intl-collator, js.ordina-per-campo
 ex: rp:js/3#14
@@ -474,7 +476,7 @@ sintassi: new Intl.Collator('it', { numeric: true }).compare
 cosa: Crea una funzione di confronto riusabile. Con `numeric: true` i numeri nei testi si ordinano per valore: «foto2» viene prima di «foto10».
 cerca: collator ordinamento naturale numeri nei testi sort file numerico
 livello: medio
-vedi: js.locale-compare
+vedi: js.locale-compare, js.intl-collator-lingue, js.intl-collator-opzioni
 ex: pl:javascript/js-ref-segnali-testo#4
 
 ```js
@@ -491,6 +493,7 @@ console.log(file.toSorted(ordine.compare))
 sintassi: testo.normalize('NFD').replace(/\p{M}/gu, '')
 cosa: `normalize('NFD')` separa le lettere dai loro accenti; poi l’espressione `\p{M}` elimina i segni combinanti.
 cerca: accenti diacritici normalize NFD senza accenti ricerca unicode
+concetto: testo.senza-accenti
 livello: medio
 vedi: js.cerca-senza-accenti
 ex: pl:javascript/js-ref-segnali-testo#6
@@ -510,7 +513,7 @@ cosa: Divide il testo in grafemi, cioè i caratteri percepiti. Una lettera con l
 cerca: grafemi segmenter caratteri visibili emoji lunghezza vera unicode
 livello: avanzato
 da: ES2022
-vedi: js.lunghezza-testo
+vedi: js.lunghezza-testo, js.intl-segmenter-parole
 ex: pl:javascript/js-ref-segnali-testo#5
 
 ```js
@@ -548,6 +551,7 @@ cosa: Trasforma un testo nei byte UTF-8 e viceversa. Le lettere accentate occupa
 cerca: utf-8 byte codifica Uint8Array encode decode buffer
 concetto: testo.codifica
 livello: medio
+vedi: node.text-encoder
 
 ```js
 const byte = new TextEncoder().encode('è€')
@@ -599,6 +603,7 @@ disse "ciao" e l'apostrofo barra \ è
 sintassi: testo.split(cercato).length - 1
 cosa: Dividendo il testo per la parola cercata ottieni un elemento in più del numero di occorrenze.
 cerca: occorrenze contare quante volte frequenza parola ripetizioni matchAll
+concetto: testo.conta-occorrenze
 livello: medio
 
 Con le espressioni regolari `[...testo.matchAll(/nota/g)].length` fa lo stesso e gestisce anche i casi complessi.
@@ -648,4 +653,150 @@ console.log(oppure.format(['rosso', 'verde']))
 ```uscita
 Anna, Marco e Giulia
 rosso o verde
+```
+
+## Trattare i valori di un template con una funzione {#testo-template-tag}
+sintassi: funzioneTag`testo ${valore} testo`
+cosa: Una funzione scritta davanti a un template riceve le parti fisse e i valori separati: può trattare ogni valore, per esempio per proteggerlo prima di inserirlo nell’HTML.
+cerca: tagged template tag funzione template literal html escape sicuro interpolazione
+livello: avanzato
+vedi: js.template-literal, js.string-raw
+
+```js
+const escape = (testo) => String(testo).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
+function html(parti, ...valori) {
+  return parti.reduce((risultato, parte, i) => risultato + escape(valori[i - 1]) + parte)
+}
+const nome = '<b>Anna</b>'
+console.log(html`<p>${nome}</p>`)
+```
+
+```uscita
+<p>&#60;b&#62;Anna&#60;/b&#62;</p>
+```
+
+## Sostituire con una funzione {#testo-replace-funzione}
+sintassi: testo.replaceAll(/regex/g, (corrispondenza, gruppo1, …) => nuovo)
+cosa: Se il secondo argomento è una funzione, viene chiamata per ogni corrispondenza con il testo trovato e i gruppi, e restituisce la sostituzione. Con `replaceAll` la regex deve avere il flag `g`.
+cerca: replace replaceAll funzione callback regex sostituzione calcolata gruppi corrispondenza dinamica
+concetto: testo.sostituisci-funzione
+livello: medio
+vedi: js.replace-all, js.replace-testo
+
+```js
+const testo = 'prezzo: 10 euro, sconto: 3 euro'
+console.log(testo.replaceAll(/\d+/g, (numero) => Number(numero) * 2))
+console.log(testo.replace(/(\w+): (\d+)/g, (tutto, chiave, valore) => `${chiave.toUpperCase()}=${valore}`))
+```
+
+```uscita
+prezzo: 20 euro, sconto: 6 euro
+PREZZO=10 euro, SCONTO=3 euro
+```
+
+## Normalizzare un testo prima di confrontarlo {#testo-normalize-forme}
+sintassi: testo.normalize('NFC') · testo.normalize('NFD')
+cosa: Una lettera accentata può essere un solo carattere (NFC) o una lettera più un accento combinato (NFD). Sembrano uguali ma `===` le distingue: normalizza prima di confrontare o cercare.
+cerca: normalize NFC NFD Unicode accenti uguaglianza confronto testo composto scomposto lunghezza
+concetto: testo.normalizza-unicode
+livello: avanzato
+vedi: js.normalizza-accenti, js.locale-compare
+
+```js
+const composto = String.fromCharCode(233)
+const scomposto = String.fromCharCode(101, 769)
+console.log(composto === scomposto, composto.length, scomposto.length)
+console.log(composto === scomposto.normalize('NFC'))
+console.log(composto.normalize('NFD').length)
+```
+
+```uscita
+false 1 2
+true
+2
+```
+
+## Leggere i punti di codice Unicode e le emoji {#testo-code-point}
+sintassi: testo.codePointAt(0) · String.fromCodePoint(codice)
+cosa: Le emoji stanno fuori dal piano base e occupano due unità UTF-16: `length` conta 2, `charCodeAt` restituisce metà del carattere. `codePointAt` e lo spread lavorano sul carattere intero.
+cerca: codePointAt fromCodePoint emoji Unicode surrogate pair charCodeAt lunghezza punto di codice
+concetto: testo.punti-codice
+livello: avanzato
+vedi: js.testo-in-caratteri, js.intl-segmenter
+
+```js
+const emoji = String.fromCodePoint(0x1f600)
+console.log(emoji.length, [...emoji].length, emoji.codePointAt(0))
+console.log(emoji.charCodeAt(0), emoji.charCodeAt(1))
+console.log('A'.codePointAt(0), String.fromCodePoint(65, 66))
+```
+
+```uscita
+2 1 128512
+55357 56832
+65 AB
+```
+
+## Mettere la maiuscola a ogni parola {#testo-titolo-parole}
+sintassi: testo.replace(/\b\p{L}/gu, (lettera) => lettera.toUpperCase())
+cosa: La regex con la proprietà Unicode `\p{L}` trova la prima lettera di ogni parola, anche accentata. Prima porta tutto in minuscolo per sistemare le maiuscole intermedie.
+cerca: maiuscola ogni parola title case capitalizzare nomi cognomi replace regex Unicode iniziali
+concetto: testo.maiuscola-parole
+livello: medio
+vedi: js.iniziale-maiuscola, js.testo-replace-funzione
+
+```js
+const iniziali = (testo) => testo.toLowerCase().replace(/\b\p{L}/gu, (lettera) => lettera.toUpperCase())
+console.log(iniziali('anna MARIA bianchi'))
+console.log(iniziali("l'aquila"))
+```
+
+```uscita
+Anna Maria Bianchi
+L'Aquila
+```
+
+## Dividere un testo con un limite o una regex {#testo-split-limite}
+sintassi: testo.split(separatore, massimo) · testo.split(/(separatore)/)
+cosa: Il secondo argomento limita il numero di pezzi. Con una regex si divide su un modello; le parentesi catturano anche i separatori e li lasciano nel risultato.
+cerca: split limite regex separatore catturare gruppo dividere testo massimo pezzi stringa vuota
+livello: medio
+vedi: js.split, js.split-righe
+
+```js
+const riga = 'Anna,Marco,Giulia,Luca'
+console.log(riga.split(',', 2))
+console.log('a1b22c'.split(/\d+/))
+console.log('a1b22c'.split(/(\d+)/))
+console.log('ciao'.split(''), ''.split(','))
+```
+
+```uscita
+[ 'Anna', 'Marco' ]
+[ 'a', 'b', 'c' ]
+[ 'a', '1', 'b', '22', 'c' ]
+[ 'c', 'i', 'a', 'o' ] [ '' ]
+```
+
+## Convertire tra camelCase, snake_case e kebab-case {#testo-case-conversione}
+sintassi: testo.replace(/([a-z0-9])([A-Z])/g, '$1_$2').toLowerCase()
+cosa: Non esiste un metodo già pronto: con `replace` e una regex si passa da `nomeUtente` a `nome_utente` o `nome-utente`, e si torna indietro. Serve per chiavi di API, colonne di database e nomi di file.
+cerca: camelCase snake_case kebab-case convertire nomi maiuscole trattini underscore stile naming
+concetto: testo.cambia-caso
+livello: medio
+vedi: js.testo-titolo-parole, js.testo-in-slug, js.testo-replace-funzione
+
+`inCamel` porta tutto in minuscolo prima di maiuscolizzare: una sigla come `ID` diventa `Id`.
+
+```js
+const inCamel = (testo) => testo.toLowerCase().replace(/[-_ ]+(.)/g, (_, lettera) => lettera.toUpperCase())
+const inSnake = (testo) => testo.replace(/([a-z0-9])([A-Z])/g, '$1_$2').replace(/[-\s]+/g, '_').toLowerCase()
+const inKebab = (testo) => inSnake(testo).replaceAll('_', '-')
+console.log(inCamel('nome_completo_utente'), inCamel('data-di-nascita'))
+console.log(inSnake('nomeCompletoUtente'), inKebab('dataDiNascita'))
+```
+
+```uscita
+nomeCompletoUtente dataDiNascita
+nome_completo_utente data-di-nascita
 ```

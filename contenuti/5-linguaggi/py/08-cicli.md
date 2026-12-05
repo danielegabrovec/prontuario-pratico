@@ -239,9 +239,12 @@ print(list(islice(count(10, 5), 4)))
 
 ## Scorrere più sequenze una dopo l’altra {#itertools-chain}
 sintassi: itertools.chain(seq1, seq2, …)
-cosa: Presenta più sequenze come una sola, senza copiarle in una lista nuova.
-cerca: chain concatenare iterabili unire sequenze itertools scorrere in fila
+cosa: Presenta più sequenze come una sola, senza copiarle in una lista nuova; `chain.from_iterable(lista_di_liste)` fa lo stesso partendo da una lista di liste.
+cerca: chain from_iterable concatenare iterabili unire sequenze itertools appiattire
 livello: medio
+vedi: py.ricetta-appiattisci
+
+Per appiattire una lista di liste scrivi `list(chain.from_iterable(gruppi))`.
 
 ```python
 from itertools import chain

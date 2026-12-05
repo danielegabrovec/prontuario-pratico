@@ -126,7 +126,7 @@ sintassi: const [valore, setValore] = useLocalStorage(chiave, iniziale)
 cosa: Un hook che si usa come `useState` ma legge il valore da `localStorage` all’avvio e lo riscrive a ogni cambiamento.
 cerca: useLocalStorage localStorage salvare persistente browser JSON chiave hook
 concetto: web.salva-locale
-livello: medio
+livello: base
 vedi: react.stato-iniziale-pigro
 
 Il valore passa da `JSON.stringify`, quindi puoi salvare anche oggetti e array.
@@ -151,7 +151,7 @@ sintassi: const { dati, errore } = useFetch(url)
 cosa: Un hook che scarica un indirizzo, ricarica se cambia `url` e annulla la richiesta in corso nella pulizia dell’effetto.
 cerca: useFetch fetch AbortController hook richiesta dati url annullare
 concetto: web.richiesta-dati
-livello: medio
+livello: base
 vedi: react.effetto-abort, react.dati-fetch-stati
 
 Se `dati` e `errore` sono entrambi `null`, la richiesta è ancora in corso.
@@ -177,7 +177,7 @@ export function useFetch(url) {
 sintassi: const ritardato = useDebounce(valore, ritardo)
 cosa: Restituisce il valore solo dopo che è rimasto fermo per `ritardo` millisecondi: utile per non cercare a ogni tasto premuto.
 cerca: debounce useDebounce ritardo ricerca digitazione timeout attesa
-livello: medio
+livello: base
 
 Usa il valore ritardato per la richiesta e quello normale per la casella di testo.
 
@@ -198,7 +198,8 @@ export function useDebounce(valore, ritardo = 300) {
 sintassi: const stretto = useMediaQuery('(max-width: 600px)')
 cosa: Un hook che segue `window.matchMedia` e ridisegna il componente quando la media query diventa vera o falsa.
 cerca: media query matchMedia responsive schermo largo stretto dark mode hook
-livello: avanzato
+concetto: web.media-query
+livello: medio
 vedi: react.effetto-store-esterno
 
 Il terzo argomento è il valore usato nel disegno sul server, dove `window` non esiste.
@@ -246,7 +247,7 @@ export default function Variazione() {
 sintassi: useIntervallo(funzione, ms)
 cosa: Il timer parte una volta sola per ogni `ms`, ma chiama sempre la versione più recente di `funzione`, che il ref tiene aggiornata.
 cerca: useInterval setInterval hook timer callback recente stale closure
-livello: avanzato
+livello: medio
 vedi: react.effetto-timer, react.effetto-evento
 
 Con React 19.2 puoi ottenere lo stesso risultato con `useEffectEvent`.
@@ -296,7 +297,7 @@ export const store = {
 sintassi: useSyncExternalStore(iscrivi, leggi, leggiServer)
 cosa: Passa a `useSyncExternalStore` le funzioni dello store: il componente si ridisegna a ogni cambio, in tutti i componenti che lo usano.
 cerca: useSyncExternalStore store globale condiviso snapshot subscribe leggere
-livello: avanzato
+livello: medio
 prova: esegui
 vedi: react.hook-store-crea
 
@@ -373,5 +374,29 @@ export default function Iscrizione() {
       <p id={`${id}-aiuto`}>Il nome e il cognome, come sul documento.</p>
     </form>
   )
+}
+```
+
+## Etichettare un hook negli strumenti di sviluppo {#hook-debug-value}
+sintassi: useDebugValue(valore, formatta?)
+cosa: `useDebugValue` mostra un valore accanto al tuo hook personale nel pannello Components di React Developer Tools: non cambia il comportamento del codice.
+cerca: useDebugValue devtools etichetta hook personale debug react developer tools ispezionare valore
+livello: avanzato
+prova: esegui
+vedi: react.hook-estrai, react.contesto-nome-devtools
+
+Serve solo per hook condivisi tra molti progetti: in un’app normale non vale la pena.
+
+```jsx
+import { useDebugValue, useState } from 'react'
+
+function useConnesso() {
+  const [connesso] = useState(true)
+  useDebugValue(connesso ? 'Connesso' : 'Offline')
+  return connesso
+}
+
+export default function Stato() {
+  return <p>{useConnesso() ? 'Online' : 'Offline'}</p>
 }
 ```

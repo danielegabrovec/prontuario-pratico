@@ -165,7 +165,7 @@ export default function Evento() {
 sintassi: e.target  ·  e.currentTarget
 cosa: `target` è l’elemento colpito davvero dal clic, `currentTarget` è quello a cui hai attaccato il gestore.
 cerca: target currentTarget bersaglio figlio propagazione elemento cliccato
-livello: medio
+livello: base
 
 Dopo un `await` `currentTarget` vale `null`: leggilo prima.
 
@@ -187,7 +187,7 @@ export default function Riquadro() {
 sintassi: e.stopPropagation()
 cosa: Un clic sul pulsante sale anche ai genitori: `stopPropagation` lo ferma, così il gestore del genitore non parte.
 cerca: stopPropagation bubbling propagazione bolla genitore pulsante riga annidato
-livello: medio
+livello: base
 
 ```jsx
 import { useState } from 'react'
@@ -208,7 +208,7 @@ export default function Riga() {
 sintassi: onClickCapture={gestore}
 cosa: Con il suffisso `Capture` il gestore parte in discesa, prima di quelli dell’elemento colpito: ordine cattura, bersaglio, bolla.
 cerca: capture cattura fase discesa onClickCapture ordine eventi bubbling
-livello: avanzato
+livello: medio
 
 ```jsx
 export default function Ordine() {

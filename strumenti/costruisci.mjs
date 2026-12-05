@@ -118,6 +118,7 @@ export function creaBlob(dati, perVoce) {
   const cataloghi = dati.cataloghi.filter((c) => quante.get(c.id)).map((c) => ({
     id: c.id, titolo: c.titolo, sigla: c.sigla, area: c.area, lingua: c.lingua, descrizione: c.descrizione ?? undefined,
     scheda: c.scheda, fonti: c.fonti.map((f) => ({ t: f.titolo, u: f.url })), argomenti: c.argomenti, n: quante.get(c.id),
+    cg: (c.collegati ?? []).filter((id) => quante.get(id)).length ? c.collegati.filter((id) => quante.get(id)) : undefined,
   }))
   const inclusi = new Set(cataloghi.map((c) => c.id))
   const aree = dati.aree

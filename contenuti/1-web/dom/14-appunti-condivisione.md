@@ -8,6 +8,7 @@ intro: Copiare e incollare con la Clipboard API e condividere con il menu del si
 sintassi: await navigator.clipboard.writeText(testo)
 cosa: Scrive un testo negli appunti del sistema; serve una pagina sicura (HTTPS) e va chiamata dopo un’azione dell’utente, come un click.
 cerca: clipboard writeText copiare appunti copy incolla navigator permesso click
+concetto: web.copia-appunti
 livello: base
 prova: fermo
 vedi: dom.appunti-leggi, dom.ricetta-copia-appunti

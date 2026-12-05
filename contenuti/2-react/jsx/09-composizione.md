@@ -157,7 +157,7 @@ export default function App() {
 sintassi: const Specifico = (props) => <Generico variante="…" {...props} />
 cosa: Per le varianti ricorrenti crea un componente piccolo che richiama quello generico con alcune props già fissate e gira le altre con lo spread.
 cerca: variante specializzare wrapper pulsante primario pericolo props fisse riuso composizione
-livello: medio
+livello: base
 prova: esegui
 
 È meglio di un componente con dieci flag: ogni variante ha il suo nome.

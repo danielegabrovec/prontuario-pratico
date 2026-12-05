@@ -1,0 +1,1030 @@
+{
+  "md.r-nota-in-pagina": {
+    "impronta": "b6abe4f5735539c0ae6f1cb032e54b3733bacf05da5d472fcd9e7db819cbd87f",
+    "stato": "eseguito",
+    "uscita": "Nota di prova | Anna Bianchi\n3 True True",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.r-rubrica-vcard": {
+    "impronta": "08b16b1d8366b16babac13136f767d3920e0b2d128adf394c9eb3dee882d0206",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi Davide Marini False",
+    "strumento": "Python 3.13.17 + vobject 0.9.10",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.r-qr-contatto": {
+    "impronta": "176dc7658f793c407e6a747b6ae2e8dfe876adfbad1c4aabc6e8cc70cf1e3ad1",
+    "stato": "eseguito",
+    "uscita": "BEGIN:VCARD 8 True",
+    "strumento": "Python 3.13.17 + vobject 0.9.10 + qrcode 8.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdown-base": {
+    "impronta": "46e14ab905be2584a55a7b156cc901782e1c93ca0faf59a31918035136645c9d",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdown-estensioni": {
+    "impronta": "31bd4728247bd2700646f72207d2bf88e767bc9022c1de749931e712d1250844",
+    "stato": "eseguito",
+    "uscita": "<table> 2",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdown-file": {
+    "impronta": "9dd50194e827a8749973682cc6ce11e2f04e010a03a6c4e30c4d0f7322e428a9",
+    "stato": "eseguito",
+    "uscita": "<h1>Nota di prova</h1> True",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-marked-base": {
+    "impronta": "8ef7b86dd356f2ccbc23e4490b01f25f93fd9e36b14eae728d8757526b01ea37",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>\nun <em>termine</em> e <code>codice</code>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-marked-opzioni": {
+    "impronta": "c74a7871a0c8b0f6aed8192814fde0d4cefc904a533a28d236fa1c4c6ede9e80",
+    "stato": "eseguito",
+    "uscita": "<table>\n<p>| Nome | Città |\n<p>riga uno<br>riga due</p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-marked-renderer": {
+    "impronta": "a4090c3c3ac0c844ac4b194b6b45caabe5804b452fba647f0540c2aba4842f34",
+    "stato": "eseguito",
+    "uscita": "Vai su <a href=\"https://example.com\" target=\"_blank\" rel=\"noopener\">Esempio</a>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-mdit-base": {
+    "impronta": "6e3614d1af31a64a6d0e7fa70b9d23605701f46419390bc1d22b979cbf50ab6a",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-mdit-opzioni": {
+    "impronta": "fc3ee0d52c893704565ea326030b7bce173ab361922a839695f79e9193582fe5",
+    "stato": "eseguito",
+    "uscita": "<p>Scrivi a <a href=\"https://example.com\">https://example.com</a><br>\nriga due</p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.cs-markdig-base": {
+    "impronta": "97c7f505debf0f9214fb346c5b57af2dfc5c2964b2972ae5c7686a8a2763c1a3",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-markdig-avanzato": {
+    "impronta": "041ffe14e7ee46bd2c4b7fd703f097a60344b45affc10930b42a96488cd3e622",
+    "stato": "eseguito",
+    "uscita": "<table>\n<h2 id=\"titolo\">Titolo</h2>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-commonmark-base": {
+    "impronta": "d5a798678d37091171ceb7d94b8d030890fd773fc24d9937df275a5d300b4027",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-commonmark-tabelle": {
+    "impronta": "c182cfc72d132718c8aa1906a27abfcbcb8af81639f6c02cb6fd3950c61dd24f",
+    "stato": "eseguito",
+    "uscita": "<table>",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-pulldown-base": {
+    "impronta": "c7fd9406d1af58a376c8c74bc75e8c4ece436707834d63c2cc5c9930e64e80be",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.rust-pulldown-tabelle": {
+    "impronta": "7f0b350461e583de9e20b75ff1b2581df77d9deafeeea5bf9bd668edc6914033",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-goldmark-base": {
+    "impronta": "3bdc8fe25f173163c84e271e77b01d6c4d5bfff3c5bfee374a2e5a5bf8ce13ea",
+    "stato": "eseguito",
+    "uscita": "<h1>Ciao</h1>\n<p>Un testo <strong>in grassetto</strong>.</p>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.go-goldmark-gfm": {
+    "impronta": "044c0e7ac9e99d7b8734efb8857a3b5aec5043ddc201096196e3dc8f8ecdde0f",
+    "stato": "eseguito",
+    "uscita": "<table>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdown-toc": {
+    "impronta": "2c1278fb0d8f80c18b7186c2361fb5250b8d5c8ad1b3b9dea67ab0be758240e2",
+    "stato": "eseguito",
+    "uscita": "Rubrica [(2, 'Contatti', 'contatti'), (2, 'Gruppi', 'gruppi')]",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-mdit-titoli": {
+    "impronta": "057942e42d75fbe074644e0d4fb0cabcaee445094ce8150f62151ffe5a6dacc8",
+    "stato": "eseguito",
+    "uscita": "[\n  { livello: 1, testo: 'Rubrica' },\n  { livello: 2, testo: 'Contatti' },\n  { livello: 2, testo: 'Gruppi' }\n]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-marked-link": {
+    "impronta": "e07c2dcee1fb395e68a6d8c7b36709e908cf6924f7ef44d735bb92452c7bf9d7",
+    "stato": "eseguito",
+    "uscita": "[\n  [ 'Giulia', 'mailto:giulia@example.com' ],\n  [ 'il sito', 'https://example.com' ]\n]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdown-link": {
+    "impronta": "1b64cf83e7469205febafdba7169b3a5d52709156d559dd2cfa0a89cbc2e5449",
+    "stato": "eseguito",
+    "uscita": "Giulia Amato -> mailto:giulia@example.com\nil sito di esempio -> https://example.com/rubrica",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-markdig-titoli": {
+    "impronta": "cc55dfe4fcf1d2505938d294751d9c842fac2527f620e5b74f056a4748c24b64",
+    "stato": "eseguito",
+    "uscita": "1 Rubrica\n2 Contatti\n2 Gruppi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.rust-pulldown-titoli": {
+    "impronta": "b87f064a2c11382f90085d5f20a1952a01f595c9a4662fbd33a888f97702e1e2",
+    "stato": "eseguito",
+    "uscita": "1 Rubrica\n2 Contatti\n2 Gruppi",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-goldmark-titoli": {
+    "impronta": "17cfe557fc9e06f922e6fd211b4f113bd6530dfb60b25e47a549dbb5d58bd021",
+    "stato": "eseguito",
+    "uscita": "1 Rubrica\n2 Contatti\n2 Gruppi",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.js-mdit-sicuro": {
+    "impronta": "cc7d5b112f9e5ac9aa50b0e7d4c1fc238d8786241dd8a8b63745948caa870fe5",
+    "stato": "eseguito",
+    "uscita": "ciao &lt;iframe src=&quot;https://example.com&quot;&gt;&lt;/iframe&gt;",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.cs-markdig-sicuro": {
+    "impronta": "a4055031b56764ecf2f44f92097ef53da39d851f5212c70b60ca603362afd16a",
+    "stato": "eseguito",
+    "uscita": "<p>ciao &lt;b&gt;mondo&lt;/b&gt;</p>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-commonmark-sicuro": {
+    "impronta": "c2e5f2c0f7435d0b6cca72ac6f0cb00f6c1f5c40a698775a061908935289d66b",
+    "stato": "eseguito",
+    "uscita": "<p>ciao &lt;b&gt;mondo&lt;/b&gt;</p>\n<p><a rel=\"nofollow\" href=\"\">clic</a></p>",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.go-goldmark-html-grezzo": {
+    "impronta": "5dd423a76d24bc35ae2baadd88b0372375dedb73d12393c0bcb1f888cec34e7a",
+    "stato": "eseguito",
+    "uscita": "<p><!-- raw HTML omitted -->ciao<!-- raw HTML omitted --></p>\n<p><b>ciao</b></p>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-pulldown-sicuro": {
+    "impronta": "571660209eb1552ba659b10e73b4bf77ee84c3e1960e7719a704f0fecbf765ea",
+    "stato": "eseguito",
+    "uscita": "<p>ciao &lt;b&gt;mondo&lt;/b&gt;</p>",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdown-sicuro": {
+    "impronta": "df294369c043945396202aaccd8f8d8eb959312c12446d653e37f402b7fb23d2",
+    "stato": "eseguito",
+    "uscita": "<p>ciao &lt;b&gt;mondo&lt;/b&gt;</p>",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-matter-leggi": {
+    "impronta": "894514a7fce166d96f603a14fe063d8d8a98b47b6e50471c0bd837e09b22964e",
+    "stato": "eseguito",
+    "uscita": "Nota di prova [ 'rubrica', 'prova', 'markdown' ] false\n# Nota di prova",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-matter-scrivi": {
+    "impronta": "523429389db3f4507af329a19cd274729ff9e3479deed27c96fa75d47ec74faa",
+    "stato": "eseguito",
+    "uscita": "---\ntitolo: Nuova nota\ntag:\n  - idee\n  - rubrica\nbozza: true\n---\n# Idee",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-matter-modifica": {
+    "impronta": "99488efbe7e008f9fed594e61846724253d4bf71cf27c1ea4ad84824b9ce5648",
+    "stato": "eseguito",
+    "uscita": "---\ntitolo: Nota di prova\nautore: Marco Conti\ndata: 2027-05-03T00:00:00.000Z\ntag:\n  - rubrica\n  - prova\n  - markdown",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.py-front-matter-meta": {
+    "impronta": "26ad92028c1c793c09f5ad0b39665bcc3fabeff5381ea950e7c3ab07a862ad7c",
+    "stato": "eseguito",
+    "uscita": "['Nota di prova'] ['false']\n<h1>Nota di prova</h1>",
+    "strumento": "Python 3.13.17 + markdown 3.11.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-front-matter-separa": {
+    "impronta": "29700a5592b9544feef4676dd4c770b877a5d3986d99834fd58e32172f636d61",
+    "stato": "eseguito",
+    "uscita": "Nota di prova | Anna Bianchi\n# Nota di prova",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-front-matter-leggi": {
+    "impronta": "43c578c1410bb9d9a19eb81e927412e60a8d596b7bd357753cce5c744131f97f",
+    "stato": "eseguito",
+    "uscita": "Nota di prova | Anna Bianchi",
+    "avvisi": "voce.cs(12,12): warning IL3050: Using member 'YamlDotNet.Serialization.DeserializerBuilder.DeserializerBuilder()' which has 'RequiresDynamicCodeAttribute' can break functionality when AOT compiling. This builder configures the deserializer to use reflection which is not compatible with ahead-of-time compilation or assembly trimming. You need to use the code generator/analyzer to generate static code and use the 'StaticDeserializerBuilder' object instead of this one.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-front-matter-leggi": {
+    "impronta": "f294843e8833a0211dfb278e9b9f1e3ef283c89814e8cd106d703b0cf7da95ed",
+    "stato": "eseguito",
+    "uscita": "[Nota di prova] [Anna Bianchi]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-front-matter-toml": {
+    "impronta": "a8733b66450d7706aeddf8a6a233115b6f9251ac363b3dbf8b31c7710c731cf6",
+    "stato": "eseguito",
+    "uscita": "Nuova nota [\"a\", \"b\"]\n# Corpo",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-front-matter-leggi": {
+    "impronta": "0ee338cfa6abfed631c9519e62343a0c854ed8afab11a958389d22531eacf4a8",
+    "stato": "eseguito",
+    "uscita": "Nota di prova [rubrica prova markdown]",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.js-turndown-base": {
+    "impronta": "b1d1b254b282b59f7eb0bcfd7917473b2d847b1783fea18f82e6f4065c177f7c",
+    "stato": "eseguito",
+    "uscita": "Rubrica\n=======\n\nUn **testo** con [un link](https://example.com).",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-turndown-opzioni": {
+    "impronta": "93d8c46bdcba350f57b37d8f507799ca7059b7bca9faff427f9fb43604100188",
+    "stato": "eseguito",
+    "uscita": "## Gruppi\n\n-   Famiglia\n-   Amici",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-turndown-regola": {
+    "impronta": "d6c9a9fd562c05071f806d24c1889b04e28b60e2192fd848959403471a6e99b6",
+    "stato": "eseguito",
+    "uscita": "Chiama ==Anna==",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdownify-base": {
+    "impronta": "42cdb2c9af37a16ffd14552d06c36311ba03d98721474d054b6259d69f19709d",
+    "stato": "eseguito",
+    "uscita": "Rubrica\n=======\n\nUn **testo** con [un link](https://example.com).",
+    "strumento": "Python 3.13.17 + markdownify 1.2.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdownify-opzioni": {
+    "impronta": "b7fd225ead496ea1a1fbe974efba1c73195b7ea09a380fe07059325940cac71e",
+    "stato": "eseguito",
+    "uscita": "## Gruppi\n\n- Famiglia\n- Amici\n\nAiuto",
+    "strumento": "Python 3.13.17 + markdownify 1.2.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-markdownify-tabella": {
+    "impronta": "7259842151a2fb25c6e5755f30b1e2d36f8352cdf8a5cb2bea60eceb00d7d8d9",
+    "stato": "eseguito",
+    "uscita": "| Nome | Cognome | Telefono | Email | Città |\n| --- | --- | --- | --- | --- |\n| Anna | Bianchi | 333 000 0101 | [anna@example.com](mailto:anna@example.com) | Roma |\n| Marco | Conti | 333 000 0102 | [marco@example.com](mailto:marco@example.com) | Milano |",
+    "strumento": "Python 3.13.17 + bs4 4.15.0 + markdownify 1.2.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-apri": {
+    "impronta": "f193da9b8d43377ec97c5f5596873c65d13b11af94893abc321764227f3a20e3",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova it\nPagina HTML di prova con la rubrica",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-seleziona": {
+    "impronta": "80e27736e3a62c9e1bdfb747551b4c81124ed4f5bee071070f0c35e3376b09e1",
+    "stato": "eseguito",
+    "uscita": "8 1\n['Famiglia', 'Amici', 'Lavoro']",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-find": {
+    "impronta": "a625ffc8a33f71ef44723a8e5a2afc6d2ef4c64c0c87a10f18999ba343efa226",
+    "stato": "eseguito",
+    "uscita": "Conti /gruppi 10",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-testo": {
+    "impronta": "42f409afd698723e65dfe3e4cadba4d9bf2606c0ae4ffc6c3998105e6722a507",
+    "stato": "eseguito",
+    "uscita": "Elenco dei contatti con telefono ed email. | contatti | None\nAnna Bianchi 333 000 0101 anna@example.com Roma",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-attributi": {
+    "impronta": "ad200fa932355f3514c2c3b195738b827172d6ec5159a40cc0de0715a51b1ce6",
+    "stato": "eseguito",
+    "uscita": "Contatti /contatti None None\nGruppi /gruppi ['attivo'] None\nAiuto https://example.com/aiuto None ['noopener']\n{'src': 'logo.png', 'alt': 'Logo della rubrica', 'width': '64', 'height': '64'}",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-tabella": {
+    "impronta": "71eb2020505252f484ac31aa99cb0c361e5e5c2dc686558108310fefa953b4d5",
+    "stato": "eseguito",
+    "uscita": "8 {'Nome': 'Anna', 'Cognome': 'Bianchi', 'Telefono': '333 000 0101', 'Email': 'anna@example.com', 'Città': 'Roma'}",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-modifica": {
+    "impronta": "5cad57e4d4205bd75d4e290c6f3d7e9b8ba28f77076c23ac3f157469cbf75a4f",
+    "stato": "eseguito",
+    "uscita": "<h1 id=\"titolo\">Contatti</h1> <footer><p>Aggiornata il 15 gennaio 2027</p><p class=\"nota\">Aggiornato</p></footer>",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-link": {
+    "impronta": "5bf7aa72836f5876880468aeb4c9d9769da7a34272c3a50bf66574ee03c2e093",
+    "stato": "eseguito",
+    "uscita": "10\n['https://example.com/contatti', 'https://example.com/gruppi', 'https://example.com/aiuto']",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-bs4-testo-pagina": {
+    "impronta": "cf8b0c30a8fe2d8636f08a44522aec3331bb58a0482bacc189f71697f37b5a85",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova Elenco dei contatti con telefono ed email.",
+    "strumento": "Python 3.13.17 + bs4 4.15.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-apri": {
+    "impronta": "ddea800ba0b9f1c234e5ceafe53320ddd1159cc35c778d640ca244776f2d3395",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova it\nPagina HTML di prova con la rubrica",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-seleziona": {
+    "impronta": "ae66a6afcc1d7ef5acde444362fc8e61d7bc769b6a3b5f7b77738b756be29b79",
+    "stato": "eseguito",
+    "uscita": "8 1\n[ 'Famiglia', 'Amici', 'Lavoro' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-testo": {
+    "impronta": "44251b0cf8b34dca9069d8405bfdb2f99e8afc2582e83ab2b667e2da4f2592a2",
+    "stato": "eseguito",
+    "uscita": "Elenco dei contatti con telefono ed email.\nElenco dei <strong>contatti</strong> con telefono ed email.\nAnna Bianchi 333 000 0101 anna@example.com Roma",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-attributi": {
+    "impronta": "ffa1443adc4ea226205127a7a815531eec432948505a1feb04e1cc94f7065997",
+    "stato": "eseguito",
+    "uscita": "Contatti /contatti false\nGruppi /gruppi true\nAiuto https://example.com/aiuto false\n[ 'src', 'alt', 'width', 'height' ]\n4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-tabella": {
+    "impronta": "fb10a57ada03fb8e4fb2ca12cec359d9a27019826ac498f3b5c845e540813fd4",
+    "stato": "eseguito",
+    "uscita": "8 {\n  Nome: 'Davide',\n  Cognome: 'Marini',\n  Telefono: '333 000 0108',\n  Email: '',\n  'Città': 'Roma'\n}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-modifica": {
+    "impronta": "697be6b005cf58f0c12a2514aad9a0f8021d3e520a32a530d1909ae27844d1d4",
+    "stato": "eseguito",
+    "uscita": "<h1 id=\"titolo\">Contatti</h1>\n<p>Aggiornata il 15 gennaio 2027</p><p class=\"nota\">Aggiornato</p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-cheerio-link": {
+    "impronta": "529c6c037d7af923d2d68be6c0faf43c33217a0a52d555005c9b9a4d0cd20e7f",
+    "stato": "eseguito",
+    "uscita": "10\n[\n  'https://example.com/contatti',\n  'https://example.com/gruppi',\n  'https://example.com/aiuto'\n]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.cs-anglesharp-seleziona": {
+    "impronta": "3b0f04fd88abf51395a3aa5c5e56a497f9450db9d7b39d6914eb1704e339e411",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova 8 1\nFamiglia, Amici, Lavoro",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-anglesharp-attributi": {
+    "impronta": "3cc331760d649c63b521ed4638e4fb11d9e802f330f0255c1b61c74390a263ec",
+    "stato": "eseguito",
+    "uscita": "Contatti /contatti False\nGruppi /gruppi True\nAiuto https://example.com/aiuto False\nLogo della rubrica",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-anglesharp-tabella": {
+    "impronta": "bb9706b78f132f47bfbb4d8d0f9ed18e73af7760981394180de22378014c1b4a",
+    "stato": "eseguito",
+    "uscita": "8 Anna Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-anglesharp-modifica": {
+    "impronta": "ba5982639192e19a44f20e623ca80088062190bb8af0be67c5c1343f6db2d767",
+    "stato": "eseguito",
+    "uscita": "<p>Aggiornata il 15 gennaio 2027</p><p class=\"nota\">Aggiornato</p>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-hap-xpath": {
+    "impronta": "c873c65985bb2ade5758cc7cad6f33d48a95aea433c04ec8b91852fffbf1f955",
+    "stato": "eseguito",
+    "uscita": "8 1\n/gruppi\nMarco|Conti|333 000 0102|marco@example.com|Milano",
+    "avvisi": "voce.cs(8,22): warning CS8602: Dereference of a possibly null reference.\nvoce.cs(9,19): warning CS8602: Dereference of a possibly null reference.\nvoce.cs(10,36): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<string> Enumerable.Select<HtmlNode, string>(IEnumerable<HtmlNode> source, Func<HtmlNode, string> selector)'.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-jsoup-seleziona": {
+    "impronta": "90eebee204c221abfde433678a99a8e6d144a1977912ea9a2cd8c72efde5acf1",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova 8 1\n[Famiglia, Amici, Lavoro]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-jsoup-testo": {
+    "impronta": "ae6a25125b4700e1a5ab58aea2ac85765f95534b7b42349bfa1059a9f8b00710",
+    "stato": "eseguito",
+    "uscita": "Elenco dei contatti con telefono ed email.\nElenco dei <strong>contatti</strong> con telefono ed email.\n[Anna, Bianchi, 333 000 0101, anna@example.com, Roma]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-jsoup-attributi": {
+    "impronta": "27efdb012b2f527b6d7202cc0dd79c9fb0e91bceb2ebfb8d239ff73e0a6909c5",
+    "stato": "eseguito",
+    "uscita": "Contatti /contatti https://example.com/contatti false\nGruppi /gruppi https://example.com/gruppi true\nAiuto https://example.com/aiuto https://example.com/aiuto false",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-jsoup-tabella": {
+    "impronta": "d2f9f43db181f689919fb014076f0dcbbe2a3f73edee0d66da9ffc4cb9ae14f4",
+    "stato": "eseguito",
+    "uscita": "{Nome=Anna, Cognome=Bianchi, Telefono=333 000 0101, Email=anna@example.com, Città=Roma}\n{Nome=Marco, Cognome=Conti, Telefono=333 000 0102, Email=marco@example.com, Città=Milano}",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-jsoup-modifica": {
+    "impronta": "1b2461766c2b31526d2f6c745ec94f70fce7a60eb3c6628a5d04bc06f840a2b7",
+    "stato": "eseguito",
+    "uscita": "<h1 id=\"titolo\">Contatti</h1>\n2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-jsoup-pulisci": {
+    "impronta": "a1f5cdb0a3d75c0d69b5b2d0b75507686a37b270e543290af736279c0f328adb",
+    "stato": "eseguito",
+    "uscita": "<p>Ciao <b>mondo</b> <a rel=\"nofollow\">clic</a></p>\nCiao mondo clic",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-scraper-seleziona": {
+    "impronta": "4db33356118fc5a64df6a48bd41f14ca1d9c1a420c84b6015f429e576b696fb6",
+    "stato": "eseguito",
+    "uscita": "8 1\n[\"Famiglia\", \"Amici\", \"Lavoro\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.rust-scraper-attributi": {
+    "impronta": "276ec3270a8433630f1f469c64c31bea3da05defccb388931fb9f9a8f7e54983",
+    "stato": "eseguito",
+    "uscita": "Contatti /contatti false\nGruppi /gruppi true\nAiuto https://example.com/aiuto false",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.rust-scraper-tabella": {
+    "impronta": "c5d10a61b53c85ee13f2041930e27f829d7ae954bf34824ca92c59c566caa2ed",
+    "stato": "eseguito",
+    "uscita": "8 [\"Anna\", \"Bianchi\", \"333 000 0101\", \"anna@example.com\", \"Roma\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-goquery-seleziona": {
+    "impronta": "3638e7a7ddbe7923c6d00ec6e189431977bf499cb72ff73ad9d0c82ee670f694",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova 8 1\n0 Famiglia\n1 Amici\n2 Lavoro",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.go-goquery-attributi": {
+    "impronta": "7372637934a89a53e998e77c36b8ca0d055128002352da1f3bb4429b58b980d3",
+    "stato": "eseguito",
+    "uscita": "Contatti /contatti false\nGruppi /gruppi true\nAiuto https://example.com/aiuto false\nlogo.png true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.go-goquery-tabella": {
+    "impronta": "7c3f18363928ce9021d8bf10f0b55e5e32cf701519f0973f5c6793e0dbbf04b0",
+    "stato": "eseguito",
+    "uscita": "8 [Anna Bianchi 333 000 0101 anna@example.com Roma]",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.py-ics-leggi": {
+    "impronta": "0749bff13fdaed14b8d8ee325cded5b72e7ef76888096e82d1ecc1c2b7972436",
+    "stato": "eseguito",
+    "uscita": "Compleanno di Anna Bianchi | 2027-05-12\nRiunione con Marco Conti | 2027-06-15 10:00:00+02:00\nChiamata con Giulia Amato | 2027-06-11 15:00:00+02:00",
+    "strumento": "Python 3.13.17 + icalendar 7.3.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-ics-crea": {
+    "impronta": "58bf49d8763533e1e545fbd82a24752f5112a2672ecf35ba62ef7a1572d26ad5",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + icalendar 7.3.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-ics-ricorrenza": {
+    "impronta": "461a426327f45b2022be4e9f1903e9768e53a559de7618b462e0c812603c6e25",
+    "stato": "eseguito",
+    "uscita": "['DTSTART;VALUE=DATE:20270512', 'RRULE:FREQ=YEARLY']",
+    "strumento": "Python 3.13.17 + icalendar 7.3.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-ics-allarme": {
+    "impronta": "e9d252678d9bd4b46509f9da710ba658d5c1ba564c1ad721b65b19591e94eed0",
+    "stato": "eseguito",
+    "uscita": "['ACTION:DISPLAY', 'TRIGGER:-PT15M']",
+    "strumento": "Python 3.13.17 + icalendar 7.3.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-ics-leggi": {
+    "impronta": "db796d2b17569d01a5230612e8d3bd8edf00186f22a2a998d0cfc5027cabe4c4",
+    "stato": "eseguito",
+    "uscita": "Compleanno di Anna Bianchi | 2027-05-12 | true\nRiunione con Marco Conti | 2027-06-15T10:00:00 | false\nChiamata con Giulia Amato | 2027-06-11T15:00:00 | false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.js-ics-crea": {
+    "impronta": "34e85ecc18703f76ad395541b7d99a22f3ac65c46fb65f31c1d1c4f342f30163",
+    "stato": "eseguito",
+    "uscita": "[ 'SUMMARY:Riunione con Marco Conti', 'DTSTART:20270615T080000Z' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.cs-ics-leggi": {
+    "impronta": "b95f34581d55896eff76a8a83aad855a756b787b60c5a26b0f9dee5b749daf88",
+    "stato": "eseguito",
+    "uscita": "Compleanno di Anna Bianchi | 2027-05-12 00:00\nRiunione con Marco Conti | 2027-06-15 10:00\nChiamata con Giulia Amato | 2027-06-11 15:00",
+    "avvisi": "voce.cs(6,24): warning CS8602: Dereference of a possibly null reference.\nvoce.cs(8,45): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-ics-crea": {
+    "impronta": "a58349c4738d3a7659890b349106de79bba538e1c961b8fd754681de88bf8988",
+    "stato": "eseguito",
+    "uscita": "2",
+    "avvisi": "voce.cs(13,19): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.rust-ics-crea": {
+    "impronta": "3dc993a0331820a86326ff272f42e517db7b326846407eae818ce8a1d897ec97",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-ics-invito": {
+    "impronta": "ff589e6ad088b3714efe11967744bb808c30da693a4d4a80694e087feb4dd3b6",
+    "stato": "eseguito",
+    "uscita": "['ATTENDEE;CN=\"Marco Conti\";ROLE=REQ-PARTICIPANT:mailto:marco@example.com', 'ORGANIZER;CN=\"Anna Bianchi\":mailto:anna@example.com']",
+    "strumento": "Python 3.13.17 + icalendar 7.3.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-ics-in-csv": {
+    "impronta": "340a5531dbb5bf4a345a9c19899b877cbe1bf2870619c7281126d060883b6721",
+    "stato": "eseguito",
+    "uscita": "3\nCompleanno di Anna Bianchi,2027-05-12,",
+    "strumento": "Python 3.13.17 + icalendar 7.3.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-vcf-leggi": {
+    "impronta": "65f28485f886f25507be3eeee7f79b391f27e3b3607528fe21b6004db302b0dd",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi 333 000 0101 anna@example.com\nBianchi Anna Roma 1990-05-12",
+    "strumento": "Python 3.13.17 + vobject 0.9.10",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-vcf-crea": {
+    "impronta": "4fc5a84368d4352852b063ef9d4609285e3ed3506047ea9d677b3bd13c775d3a",
+    "stato": "eseguito",
+    "uscita": "BEGIN:VCARD\nVERSION:3.0\nEMAIL:anna@example.com\nFN:Anna Bianchi\nN:Bianchi;Anna;;;\nTEL;TYPE=CELL:333 000 0101\nEND:VCARD",
+    "strumento": "Python 3.13.17 + vobject 0.9.10",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-vcf-leggi": {
+    "impronta": "fa123f96263259b6f73b7b7bc75860e450a92261d72d3124233ba963f356e8bc",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi 333 000 0101 anna@example.com",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.cs-vcf-leggi": {
+    "impronta": "597d4741e74122187155f3f1bf039bc87912e8aa755fccb3781bc874785a3272",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi 333 000 0101 anna@example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-vcf-leggi": {
+    "impronta": "89c922a8a080d803941badceb6a1bd9d9bd1b4bafe747e29db99b24c3ed9959a",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi 333 000 0101",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-vcf-leggi": {
+    "impronta": "2c4e4eff42e45576225c7a2914093261c22d8998965274545427f6a8cf7ce554",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi 333 000 0101",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-vcf-leggi": {
+    "impronta": "08490d7f3d7554c2a5e4a6b78a215316eeaf4b844405c65d3df05bd70c3cea96",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi 333 000 0101",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.py-vcf-in-csv": {
+    "impronta": "cfd4454f18a2b6b487c0fa0d7c88ef5e58c5eb924b79e872175cc61a597f045e",
+    "stato": "eseguito",
+    "uscita": "8 | Anna,Bianchi,333 000 0101,anna@example.com | Davide,Marini,333 000 0108,",
+    "strumento": "Python 3.13.17 + vobject 0.9.10",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-qr-png": {
+    "impronta": "008d42d11fb71bbef6f4add8a69aca5a4ba0b38a149bf25f940a1096f6281528",
+    "stato": "eseguito",
+    "uscita": "PNG True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0 + qrcode 8.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-qr-opzioni": {
+    "impronta": "4a5b24ee67777a3516518e892f78dd4830ac738f88854354c786641569a7801c",
+    "stato": "eseguito",
+    "uscita": "4 33 (246, 246)",
+    "strumento": "Python 3.13.17 + qrcode 8.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-qr-svg": {
+    "impronta": "73805df1dc1f222948e4f9b926acd1352ea163e9979d095361df5926df87bf67",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + qrcode 8.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-qr-png": {
+    "impronta": "4dae779c1692393ea3a2c28ce24e3b981ae6b3bdd39321d8a29f4c92e85ac01a",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.cs-qr-png": {
+    "impronta": "33127c070e5be3c842fdcaddeb2eb01b9502886762868b0cc3d3a12d0298c646",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-qr-png": {
+    "impronta": "48ccc163d37c69b40dd8419d125722e0c96dfdb33e66940cb686868c559ce887",
+    "stato": "eseguito",
+    "uscita": "200x200",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-qr-leggi": {
+    "impronta": "c4e9ad4ff21273f8367b0284f106b9fea2facbfbe884557cc8c2dd8bb60e38fd",
+    "stato": "eseguito",
+    "uscita": "https://example.com/rubrica",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-qr-svg": {
+    "impronta": "a95a10628ae10322bab2cb15a7590ae48dd6618b56b647381c651d09ff806ce5",
+    "stato": "eseguito",
+    "uscita": "true 29",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-qr-png": {
+    "impronta": "5b726e84dacc1067e6af7f92522bfd17022ef3b18cdfe62ebc89a553f914f620",
+    "stato": "eseguito",
+    "uscita": "<nil> true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.js-qr-svg": {
+    "impronta": "09645596325e92d0086c6f7df4bd5daa27c060ff60ce2afcfeaf7d10a105a38f",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.py-qr-wifi": {
+    "impronta": "dfd8dbdb6242b6e249e324a60fc8fdaca36ae8428d46a94dab5f969b56154126",
+    "stato": "eseguito",
+    "uscita": "WIFI:T:WPA;S:Rete-Casa;P:password-di-prova;; True",
+    "strumento": "Python 3.13.17 + qrcode 8.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-msgpack-codifica": {
+    "impronta": "307045923c56a3e2ec44dc5d03f712d7c21fa21c6fc217c435d54ab03a0827e6",
+    "stato": "eseguito",
+    "uscita": "54 79\nTrue",
+    "strumento": "Python 3.13.17 + msgpack 1.2.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-msgpack-file": {
+    "impronta": "fe0d2e9edb167e09c371fc7e0c4b4556ebfa080d68311716333c4daec6871c40",
+    "stato": "eseguito",
+    "uscita": "8 ['Anna', 'Marco', 'Giulia']",
+    "strumento": "Python 3.13.17 + msgpack 1.2.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-msgpack-tipi": {
+    "impronta": "e7531c8a344c7e105b7399cdd3a9b4eb0a390d734ba3e1b4e1b5c31359654c0f",
+    "stato": "eseguito",
+    "uscita": "1990-05-12 00:00:00+00:00\nb'\\x92\\x01\\x02'",
+    "strumento": "Python 3.13.17 + msgpack 1.2.4",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.js-msgpack-codifica": {
+    "impronta": "ae73e6212dc0272878d8b6b6de1db9c82a122314e140ec0de274ea96a982bc11",
+    "stato": "eseguito",
+    "uscita": "54 79 Anna [ 2, 3 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "md.rust-msgpack-codifica": {
+    "impronta": "4c3e70484a49535510f729c424c83a5cf6f5a1fe83b71f680bf65e072f97dc2b",
+    "stato": "eseguito",
+    "uscita": "22 true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-base64": {
+    "impronta": "fd9378b687244568947734a3588023042a524fdd421120526d9af8d1735bc21c",
+    "stato": "eseguito",
+    "uscita": "Q2lhbywgcnVicmljYSE=\nCiao, rubrica!\n+//+ -__-",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.cs-hex": {
+    "impronta": "6ac22c3af7a0f92545f8bee41aeaa6537de86576849f4b906e73464e9843cec8",
+    "stato": "eseguito",
+    "uscita": "43697474c3a0\nCittà",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "md.java-base64": {
+    "impronta": "1312fe2802fb94bd79c4a6b42ee164f02c4f2668f303d22554dd22c1be1ae2fe",
+    "stato": "eseguito",
+    "uscita": "Q2lhbywgcnVicmljYSE=\nCiao, rubrica!\n+//+ -__-",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.java-hex": {
+    "impronta": "003f3e086db3a353f5b3ef6e6e285da1fca6e20065f92cc6de0d90cf2060dd11",
+    "stato": "eseguito",
+    "uscita": "43697474c3a0\nCittà\n0A:FF:10",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "md.rust-base64": {
+    "impronta": "7d6f55bb9cbbbbf823657dff7da4e0d7760b756d58378f4734b7b25a77a1f560",
+    "stato": "eseguito",
+    "uscita": "Q2lhbywgcnVicmljYSE=\nCiao, rubrica!\n+//+ -__-",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.rust-hex": {
+    "impronta": "a3a18dd990b3e7d32fbbd17ad3375c4755f525561fdfbf1bc2be6b895e3efcbb",
+    "stato": "eseguito",
+    "uscita": "43697474c3a0\nCittà\n0AFF10",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "md.go-base64": {
+    "impronta": "9dc3d94396b3d9170a85493734679e00101998ce5bffecedbbe1a3ed41fa7458",
+    "stato": "eseguito",
+    "uscita": "Q2lhbywgcnVicmljYSE= Ciao, rubrica! <nil>\n+//+ -__-",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.go-hex": {
+    "impronta": "8bb5235e6e098bc96ef227430a1f4633a5212e13126269d7aa96fd9ee56d4d21",
+    "stato": "eseguito",
+    "uscita": "43697474c3a0 Città <nil>\n00000000  43 69 61 6f 2c 20 72 75  62 72 69 63 61 21        |Ciao, rubrica!|",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "md.py-eml-crea": {
+    "impronta": "4251c89ee6e6b01ca3ce1742e5acc2ba8d438cf664c98b0f6bda69aa40e6174f",
+    "stato": "eseguito",
+    "uscita": "Riunione di giovedì | Fri, 15 Jan 2027 09:00:00 +0000",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-eml-leggi": {
+    "impronta": "d608800c4bb69a2d814e7e0fd59a0ee647873c99954d2c70a7086000ce7dadf3",
+    "stato": "eseguito",
+    "uscita": "Riunione di giovedì | anna@example.com\n['Marco Conti', 'giulia@example.com']\nCiao Marco,",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-eml-html": {
+    "impronta": "c489c11129c9834f4777585f4df80a555a7b117cebc1465b8060d3bf9400f864",
+    "stato": "eseguito",
+    "uscita": "multipart/alternative\n['text/plain', 'text/html']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-eml-allegato": {
+    "impronta": "f0f6d8b5bd492defd457edea92793718d033c982d475b24eb842de5eca93ce07",
+    "stato": "eseguito",
+    "uscita": "multipart/mixed 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "md.py-eml-allegati-estrai": {
+    "impronta": "d1de00b41ea95b07f6170ae180d936166b90bec80243dc0eb02ee360f10e46fd",
+    "stato": "eseguito",
+    "uscita": "logo.png image/png True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

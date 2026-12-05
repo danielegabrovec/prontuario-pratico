@@ -70,7 +70,7 @@ export default function App() {
 sintassi: createBrowserRouter([{ path, element }])
 cosa: Il router «a dati» descrive le rotte con un array di oggetti e si passa a `RouterProvider`: è la forma che supporta loader e azioni.
 cerca: createBrowserRouter RouterProvider data router oggetti rotte react-router dom loader
-livello: medio
+livello: base
 vedi: react.router-loader
 
 In React Router 7 `RouterProvider` per il browser si importa da `react-router/dom`.
@@ -213,7 +213,7 @@ sintassi: const [parametri, setParametri] = useSearchParams()
 cosa: `useSearchParams` legge e cambia la parte dopo il punto interrogativo (`?gruppo=Amici`): filtri e ordinamenti restano nell’indirizzo.
 cerca: useSearchParams query string filtro ricerca parametri indirizzo ? get set
 concetto: rete.parametri-query
-livello: medio
+livello: base
 
 Un filtro nell’indirizzo si può condividere e sopravvive al ricaricamento.
 
@@ -235,7 +235,7 @@ export default function Filtro() {
 sintassi: <Route element={<Cornice />}>…</Route>  +  <Outlet />
 cosa: Una rotta senza `path` fa da cornice per le rotte che contiene: `Outlet` è il punto dove compare la pagina scelta.
 cerca: Outlet layout rotte annidate cornice nested routes intestazione comune
-livello: medio
+livello: base
 
 ```jsx
 import { Outlet, Route, Routes } from 'react-router'
@@ -258,7 +258,7 @@ export default function App() {
 sintassi: <Route index element={…} />
 cosa: La rotta `index` si disegna dentro `Outlet` quando l’indirizzo è quello del genitore: per esempio «Scegli un contatto» su `/contatti`.
 cerca: index route rotta predefinita Outlet genitore annidata pagina iniziale
-livello: medio
+livello: base
 
 ```jsx
 import { Outlet, Route, Routes } from 'react-router'
@@ -302,7 +302,7 @@ export default function App() {
 sintassi: { path, loader: funzione, element }  ·  useLoaderData()
 cosa: Un `loader` è una funzione asincrona che il router esegue prima di mostrare la rotta: il componente legge il risultato con `useLoaderData`.
 cerca: loader useLoaderData data router caricamento dati rotta params fetch createBrowserRouter
-livello: avanzato
+livello: medio
 
 Serve il router «a dati» (`createBrowserRouter`): con `BrowserRouter` i loader non funzionano.
 

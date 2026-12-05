@@ -4,7 +4,7 @@ titolo: Unioni e restringimento del tipo
 intro: Valori di più tipi possibili e i controlli che permettono di usarli in sicurezza.
 ---
 
-## Valore di uno tra più tipi {#unione}
+## Dichiarare un valore di uno tra più tipi {#unione}
 sintassi: TipoA | TipoB
 cosa: Un’unione accetta un valore di uno qualsiasi dei tipi elencati; usa solo ciò che hanno in comune, finché non restringi.
 cerca: union unione | oppure più tipi alternativa o variabile multipla
@@ -24,7 +24,7 @@ console.log(descrivi('ciao'), descrivi(42))
 valore: ciao valore: 42
 ```
 
-## Unione di testi fissi {#unione-letterali}
+## Limitare un valore a testi fissi {#unione-letterali}
 sintassi: type Nome = 'a' | 'b' | 'c'
 cosa: Elenca i soli valori ammessi: è l’alternativa leggera a `enum` e dà il completamento automatico.
 cerca: literal union unione letterali valori ammessi stringhe fisse enum alternativa direzione
@@ -180,11 +180,11 @@ console.log(elenco('Anna'), elenco(['Anna', 'Marco']))
 [ 'Anna' ] [ 'Anna', 'Marco' ]
 ```
 
-## Unione discriminata {#unione-discriminata}
+## Descrivere varianti con un’unione discriminata {#unione-discriminata}
 sintassi: type T = { tipo: 'a'; … } | { tipo: 'b'; … }
 cosa: Oggetti diversi con un campo comune a valore letterale: controllando quel campo il compilatore sa quali altri campi esistono.
 cerca: discriminated union tagged union campo tipo kind variante algebraic
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.switch-discriminata, ts.esaustivita-never
 
@@ -210,7 +210,7 @@ sintassi: switch (valore.tipo) { case 'a': … }
 cosa: Ogni `case` restringe l’unione a una variante: dentro puoi leggere i campi di quella sola variante.
 cerca: switch case unione discriminata narrowing gestire varianti evento
 concetto: condizione.switch
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.unione-discriminata, ts.esaustivita-never
 
@@ -267,7 +267,7 @@ console.log(esadecimale('blu'))
 sintassi: function eTipo(valore: unknown): valore is Tipo
 cosa: Una funzione che restituisce un booleano e dichiara `valore is Tipo`: se è vero, il chiamante può usare il tipo.
 cerca: type guard type predicate is guardia predicato tipo personalizzata validare
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.guardia-filtro, ts.ricetta-risposta-json
 
@@ -294,7 +294,7 @@ cerca: filter guardia null togliere nullable array predicato non null compact
 concetto: lista.filtra
 livello: medio
 prova: esegui
-vedi: ts.guardia-tipo, ts.filtra-nonnullable
+vedi: ts.guardia-tipo, ts.filtra-nonnullable, ts.guardia-dedotta
 
 Dalla versione 5.5 TypeScript riconosce da solo molti predicati semplici, ma scriverlo rende chiaro l’intento.
 
@@ -308,13 +308,13 @@ console.log(nomi)
 [ 'Anna', 'Marco' ]
 ```
 
-## Funzioni di asserzione {#funzione-asserzione}
+## Scrivere una funzione di asserzione (asserts) {#funzione-asserzione}
 sintassi: function assicura(condizione: unknown): asserts condizione
 cosa: Una funzione che lancia un errore se la condizione è falsa: dopo la chiamata il tipo resta ristretto.
 cerca: asserts assertion function asserzione lancia errore condizione restringere assert
-livello: avanzato
+livello: medio
 prova: esegui
-vedi: ts.guardia-tipo, ts.uscita-anticipata
+vedi: ts.guardia-tipo, ts.uscita-anticipata, ts.asserzione-tipo-preciso, ts.asserzione-esiste
 
 La funzione va dichiarata con `function` e con il tipo scritto: una freccia senza annotazione non funziona.
 
@@ -333,7 +333,7 @@ console.log(lunghezza('Roma'))
 4
 ```
 
-## Asserzione di tipo con as {#asserzione-as}
+## Dire al compilatore il tipo con as {#asserzione-as}
 sintassi: valore as Tipo
 cosa: Dici al compilatore di trattare un valore come un altro tipo; non converte niente e non controlla niente a runtime.
 cerca: as type assertion cast asserzione tipo forzare conversione tipizzare
@@ -353,12 +353,12 @@ console.log(testo.length)
 2
 ```
 
-## Operatore ! per escludere null {#non-null}
+## Escludere null con l’operatore ! {#non-null}
 sintassi: espressione!
 cosa: Il punto esclamativo finale toglie `null` e `undefined` dal tipo, senza nessun controllo a runtime.
 cerca: non-null assertion punto esclamativo ! bang togliere null undefined forzare
 concetto: variabile.forza-non-nullo
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.asserzione-as, ts.restringi-uguaglianza
 
@@ -394,7 +394,7 @@ console.log(typeof testo)
 number
 ```
 
-## Errore: usare un membro non comune {#membri-comuni}
+## Capire l’errore sui membri non comuni {#membri-comuni}
 sintassi: (string | number).proprieta
 cosa: Su un’unione puoi usare solo i membri presenti in tutti i tipi: per gli altri devi prima restringere.
 cerca: unione proprietà non esiste errore TS2339 membro comune restringere property
@@ -410,7 +410,7 @@ function lunghezza(valore: string | number): number {
 }
 ```
 
-## Il tipo cambia dopo l’assegnazione {#restringi-assegnazione}
+## Capire come cambia il tipo dopo un’assegnazione {#restringi-assegnazione}
 sintassi: let x: A | B = valoreA
 cosa: Dopo un’assegnazione il compilatore considera il tipo del valore assegnato, fino alla prossima assegnazione.
 cerca: assegnazione narrowing flusso controllo control flow analysis let tipo cambia
@@ -434,6 +434,7 @@ CIAO
 sintassi: if (!valore) throw …
 cosa: Un `return` o un `throw` all’inizio elimina il caso indesiderato: il resto della funzione lavora con il tipo ristretto.
 cerca: early return guard clause uscita anticipata throw narrowing controllo iniziale
+concetto: condizione.uscita-anticipata
 livello: base
 prova: esegui
 vedi: ts.funzione-asserzione, ts.restringi-verita

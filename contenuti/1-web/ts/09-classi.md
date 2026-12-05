@@ -111,7 +111,7 @@ console.log(conto.saldo)
 sintassi: protected proprieta: tipo
 cosa: Un membro `protected` si vede nella classe e nelle classi che la estendono, ma non da fuori.
 cerca: protected protetto sottoclasse ereditarietà visibilità accesso estendere modificatore
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.private-ts, ts.extends-classe
 
@@ -136,7 +136,7 @@ console.log(new Cliente('Anna').saluta())
 Ciao, sono Anna
 ```
 
-## Campi privati con # {#campo-privato-js}
+## Nascondere un campo davvero con # {#campo-privato-js}
 sintassi: #proprieta: tipo
 cosa: Un campo che inizia con `#` è privato anche a runtime: nessun codice esterno può leggerlo, nemmeno ignorando i tipi.
 cerca: hash campo privato #nome ECMAScript private fields runtime vero privato incapsulamento
@@ -166,7 +166,7 @@ console.log(conto.saldo)
 80
 ```
 
-## Differenza tra private e # {#private-vs-hash}
+## Scegliere tra private e # {#private-vs-hash}
 sintassi: private nome · #nome
 cosa: `private` è solo un controllo del compilatore e a runtime il campo c’è; `#` nasconde davvero il campo.
 cerca: private hash differenza runtime Object.keys visibile nascosto JavaScript confronto privacy
@@ -196,6 +196,7 @@ console.log(Object.keys(e), e.somma())
 sintassi: readonly proprieta: tipo
 cosa: Una proprietà `readonly` si assegna alla dichiarazione o nel costruttore e poi non cambia più.
 cerca: readonly sola lettura classe costante proprietà costruttore TS2540 immutabile id
+concetto: oggetto.sola-lettura
 livello: base
 atteso: errore
 vedi: ts.readonly-proprieta
@@ -273,7 +274,7 @@ console.log(new Quadrato().descrivi())
 area 9
 ```
 
-## Errore: creare un’istanza di una classe astratta {#abstract-errore}
+## Capire l’errore su una classe astratta {#abstract-errore}
 sintassi: new ClasseAstratta()
 cosa: Una classe `abstract` non si istanzia: serve una sottoclasse concreta che implementi tutti i metodi astratti.
 cerca: abstract new istanza errore TS2511 cannot create instance classe astratta
@@ -347,12 +348,12 @@ console.log(Tabella.quadrati)
 [ 1, 4, 9, 16 ]
 ```
 
-## Getter e setter {#getter-setter}
+## Scrivere getter e setter {#getter-setter}
 sintassi: get nome(): tipo { … } · set nome(valore: tipo) { … }
 cosa: Si leggono e si assegnano come proprietà normali ma eseguono codice: calcolano valori o controllano quello che arriva.
 cerca: get set getter setter proprietà calcolata accessor accessori valore derivato
 concetto: oggetto.getter-setter
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.campo-privato-js
 
@@ -380,7 +381,7 @@ console.log(cerchio.raggio, cerchio.area.toFixed(2))
 ## Sovrascrivere un metodo con override {#override}
 sintassi: override metodo(): tipo { … }
 cosa: La parola `override` dichiara che il metodo ridefinisce quello della classe base: se il metodo base sparisce, il compilatore avvisa.
-cerca: override sovrascrivere ridefinire metodo sottoclasse noImplicitOverride ereditarietà
+cerca: override sovrascrivere ridefinire metodo sottoclasse noImplicitOverride ereditarietà TS4114
 concetto: oggetto.sovrascrivi
 livello: medio
 prova: esegui
@@ -534,7 +535,7 @@ console.log(gestore.elemento)
 pronto
 ```
 
-## Errore: proprietà senza valore iniziale {#non-inizializzata}
+## Capire l’errore sulla proprietà senza valore {#non-inizializzata}
 sintassi: nome: tipo
 cosa: Con `strict` ogni proprietà deve avere un valore dopo il costruttore: altrimenti il compilatore segnala la dimenticanza.
 cerca: strictPropertyInitialization TS2564 has no initializer proprietà non inizializzata costruttore errore

@@ -164,6 +164,7 @@ public class Chiamante {
 sintassi: Thread.setDefaultUncaughtExceptionHandler((thread, errore) -> …)
 cosa: Questo gestore riceve ogni eccezione che esce da un thread senza essere catturata: utile per scriverla nel log invece di perderla.
 cerca: UncaughtExceptionHandler setDefaultUncaughtExceptionHandler eccezione non gestita thread crash log
+concetto: debug.errori-non-gestiti
 livello: medio
 vedi: java.debug-stack-trace
 

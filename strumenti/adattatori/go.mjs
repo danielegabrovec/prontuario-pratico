@@ -5,9 +5,22 @@
 //   prepara go → dichiarazioni in più in fondo al file; altri blocchi → file o comandi.
 //   compila → go build; sintassi → gofmt -e.
 //   Cache di compilazione in %TEMP%\prontuario-prove\.go-cache (resta fra un giro e l’altro).
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { TIMEOUT_PRIMA, ambienteFigli, chiedi, esegui, esitoProcesso, inParallelo, nuovaCartella, preparaCartella, radiceTemp, rimuovi, separaDichiarazioni } from './comune.mjs'
+import { TIMEOUT_PRIMA, ambiente, ambienteFigli, chiedi, copiaCampioni, esegui, esitoProcesso, inParallelo, nuovaCartella, preparaCartella, radiceTemp, rimuovi, separaDichiarazioni } from './comune.mjs'
+import { chiudiDatabase, prendiDatabase, rubricaSeServe } from './database.mjs'
+
+// Pacchetti di terzi (excelize, fpdf, pdfcpu, goldmark, goquery, imaging, modernc.org/sqlite, pgx, GORM,
+// mongo-driver, go-redis…): un solo modulo in prova-ambiente/go (go.mod e go.sum, elenco in
+// dipendenze.go), con cache LOCALE in prova-ambiente/go-cache (moduli, compilazioni). Un esempio che
+// importa un percorso con il dominio (github.com/…, gorm.io/…, modernc.org/…) viene compilato in una
+// cartella che contiene una COPIA di quel go.mod e go.sum, senza rete (GOPROXY=off): un pacchetto che
+// non c’è dà «no required module provides package». Gli esempi con la sola libreria standard restano
+// come prima (niente modulo, cache in %TEMP%).
+const MODULO = join(ambiente, 'go')
+const CACHE_LOCALE = join(ambiente, 'go-cache')
+const IMPORT_ESTERNO = /^\s*(?:import\s+)?(?:[\w.]+\s+)?"([a-z0-9-]+(?:\.[a-z0-9-]+)+\/[^"\s]*)"\s*$/im
+export const usaModulo = (testo) => IMPORT_ESTERNO.test(testo) && existsSync(join(MODULO, 'go.mod'))
 
 const MAIN = /\bfunc\s+main\s*\(\s*\)/
 const DICHIARAZIONE = /^(func|type)\s/
@@ -56,7 +69,7 @@ let versione
 
 export default {
   nome: 'go',
-  versione: '1',
+  versione: '2', // 2: pacchetti di terzi dal modulo prova-ambiente/go, file campione e database
   async strumento() {
     versione ??= `Go ${/go(\d+\.\d+(?:\.\d+)?)/.exec(chiedi('go', ['version']))?.[1] ?? '?'}`
     return versione
@@ -71,14 +84,26 @@ export default {
     const r0 = await una(prima, TIMEOUT_PRIMA)
     return [r0, ...(await inParallelo(altre, ctx.paralleli, (el) => una(el, 30_000)))]
   },
+  async chiudi() {
+    await chiudiDatabase()
+  },
 }
 
 async function provaUna(el, ctx, cache, timeout) {
   const dir = nuovaCartella(el.chiave)
+  let db = null
   try {
-    const env = ambienteFigli({ GOCACHE: cache, GOTMPDIR: dir, GOTELEMETRY: 'off', GOFLAGS: '', GO111MODULE: 'on', GOTOOLCHAIN: 'local' })
+    const sorgenti = [el.testo, ...el.prepara.filter((p) => p.lingua === 'go').map((p) => p.testo)].join('\n')
+    const modulo = usaModulo(sorgenti)
+    if (modulo) timeout = Math.max(timeout, 60_000) // moduli grandi (modernc.org/sqlite, mongo-driver): il collegamento è lento
+    if (el.prova === 'esegui') db = await prendiDatabase(sorgenti)
+    const env = ambienteFigli({ GOCACHE: modulo ? join(CACHE_LOCALE, 'build') : cache, GOTMPDIR: dir, GOTELEMETRY: 'off', GOFLAGS: '', GO111MODULE: 'on', GOTOOLCHAIN: 'local',
+      ...(modulo ? { GOMODCACHE: join(CACHE_LOCALE, 'mod'), GOPATH: join(CACHE_LOCALE, 'gopath'), GOPROXY: 'off', GOSUMDB: 'off' } : {}), ...(db?.env ?? {}) })
+    if (modulo) for (const f of ['go.mod', 'go.sum']) copyFileSync(join(MODULO, f), join(dir, f))
+    copiaCampioni(el, dir)
     const prep = await preparaCartella(dir, el.prepara, 'go', { env })
     if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
+    await rubricaSeServe(dir, sorgenti)
     writeFileSync(join(dir, 'voce.go'), `${avvolgiGo(el.testo, prep.stessi)}\n`)
     const pulisci = (e) => e.split('\n').filter((r) => !/^# command-line-arguments/.test(r)).join('\n').trim()
     if (el.prova === 'sintassi') {
@@ -94,6 +119,7 @@ async function provaUna(el, ctx, cache, timeout) {
     const e = esitoProcesso(r, { percorsi: [dir], errore: (x) => pulisci(x).replace(/\nexit status \d+$/, '') })
     return { ...e, ms: r.ms }
   } finally {
+    db?.rilascia()
     if (!ctx.tieni) rimuovi(dir)
   }
 }

@@ -1,0 +1,36 @@
+[workspace]
+resolver = "3"
+members = ["prove-formati", "prove-db", "prove-diesel"]
+
+[workspace.package]
+edition = "2024"
+publish = false
+
+# Spazio di lavoro per i cataloghi «File e documenti» e «Database dal codice» (Rust).
+# Separato da ../rust (tokio, axum, tauri, slint, rusqlite 0.32) per non toccare quel Cargo.lock.
+# Un solo crate può collegare sqlite3 (`links`): qui sqlx 0.8, SeaORM e Diesel condividono
+# libsqlite3-sys 0.30; rusqlite (0.32, bundled) resta in ../rust/prove-axum.
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "2"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+regex = "1"
+tempfile = "3"
+walkdir = "2"
+base64 = "0.22"
+hex = "0.4"
+
+[workspace.lints.cargo]
+unused_dependencies = "allow"
+
+[profile.dev]
+debug = false
+incremental = false
+
+[profile.dev.package."*"]
+opt-level = 0

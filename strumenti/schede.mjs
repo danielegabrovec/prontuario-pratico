@@ -488,7 +488,7 @@ export async function leggiContenuti({ radice = join(libro, 'contenuti'), catalo
     const dir = join(radice, ...cartella.split('/'))
     const cat = {
       id: c.id, titolo: c.titolo, sigla: c.sigla, area: a.id, lingua: c.lingua, obiettivo: c.obiettivo,
-      prova: c.prova, avvolgi: c.avvolgi ?? 'nessuno', descrizione: null, scheda: [], fonti: [],
+      prova: c.prova, avvolgi: c.avvolgi ?? 'nessuno', collegati: c.collegati ?? [], descrizione: null, scheda: [], fonti: [],
       argomenti: [], cartella, presente: existsSync(dir), fileCatalogo: null,
     }
     cataloghi.push(cat)

@@ -406,3 +406,131 @@ console.log(dati.has('codice'), dati.has('note'))
 ```uscita
 true false
 ```
+
+## Fare una casella «seleziona tutto» {#checkbox-seleziona-tutti}
+sintassi: caselle.indeterminate = true
+cosa: Una casella principale segue le altre: spuntata se lo sono tutte, vuota se nessuna, in stato `indeterminate` (con il trattino) se solo alcune.
+cerca: seleziona tutti select all checkbox indeterminate trattino casella principale gruppo spuntare
+livello: base
+vedi: dom.form-checkbox-radio, dom.checked-proprieta
+
+`indeterminate` esiste solo come proprietà JavaScript: non è un attributo HTML e non cambia ciò che il form invia.
+
+```html prepara
+<input type="checkbox" id="tutte"> Tutte
+<input type="checkbox" name="g" value="Famiglia"> Famiglia
+<input type="checkbox" name="g" value="Amici"> Amici
+<input type="checkbox" name="g" value="Lavoro"> Lavoro
+```
+
+```js
+const tutte = document.querySelector('#tutte')
+const gruppi = [...document.querySelectorAll('input[name="g"]')]
+const aggiorna = () => {
+  const spuntate = gruppi.filter((c) => c.checked).length
+  tutte.checked = spuntate === gruppi.length
+  tutte.indeterminate = spuntate > 0 && spuntate < gruppi.length
+}
+tutte.addEventListener('change', () => { gruppi.forEach((c) => { c.checked = tutte.checked }); aggiorna() })
+gruppi.forEach((c) => c.addEventListener('change', aggiorna))
+gruppi[0].click()
+console.log(tutte.checked, tutte.indeterminate)
+tutte.click()
+console.log(tutte.checked, tutte.indeterminate)
+```
+
+```uscita
+false true
+true false
+```
+
+## Leggere e scrivere la data di un campo date {#form-data-valore}
+sintassi: campo.value / campo.valueAsDate / campo.min
+cosa: Un `<input type="date">` dà il valore come testo `AAAA-MM-GG`; `valueAsDate` lo dà come `Date` (a mezzanotte UTC) e `min` e `max` limitano le date accettate.
+cerca: input date data campo valueAsDate valueAsNumber min max calendario selettore data formato
+livello: base
+vedi: dom.form-valore, dom.form-validity
+
+Con una `Date` usa i metodi `getUTC…`: a mezzanotte UTC, a ovest di Greenwich `getDate()` darebbe il giorno prima.
+
+```html prepara
+<input type="date" id="nascita" value="1990-05-17">
+```
+
+```js
+const campo = document.querySelector('#nascita')
+console.log(campo.value)
+console.log(campo.valueAsDate.getUTCFullYear())
+campo.valueAsDate = new Date(Date.UTC(2026, 11, 25))
+console.log(campo.value)
+campo.min = '2026-12-26'
+console.log(campo.validity.rangeUnderflow)
+```
+
+```uscita
+1990-05-17
+1990
+2026-12-25
+true
+```
+
+## Sapere quale pulsante ha inviato il form {#form-submitter}
+sintassi: form.addEventListener('submit', (evento) => evento.submitter)
+cosa: `evento.submitter` è il pulsante che ha causato l’invio, oppure `null` se è partito da codice: serve a un form con più azioni, come «Salva» ed «Elimina».
+cerca: submitter pulsante invio submit più pulsanti azione salva elimina requestSubmit name
+livello: medio
+vedi: dom.form-submit, dom.form-request-submit
+
+`new FormData(form, evento.submitter)` include anche `name` e `value` del pulsante premuto.
+
+```html prepara
+<form id="scheda"><input name="nome" value="Anna Bianchi">
+<button name="azione" value="salva">Salva</button>
+<button name="azione" value="elimina">Elimina</button></form>
+```
+
+```js
+const form = document.querySelector('#scheda')
+form.addEventListener('submit', (evento) => {
+  evento.preventDefault()
+  console.log(evento.submitter?.value ?? 'nessun pulsante')
+})
+form.requestSubmit(form.querySelectorAll('button')[1])
+form.requestSubmit()
+```
+
+```uscita
+elimina
+nessun pulsante
+```
+
+## Mostrare o nascondere una password {#password-mostra}
+sintassi: campo.type = campo.type === 'password' ? 'text' : 'password'
+cosa: Cambiare il `type` di un campo password in `text` ne mostra il contenuto: il valore e il cursore restano dove sono. Un pulsante con `aria-pressed` dice agli screen reader com’è.
+cerca: mostra password occhio nascondi password type text toggle visibilità campo password mostrare
+livello: base
+vedi: dom.form-valore, dom.aria-espandi
+
+Tieni il campo di tipo `password` finché l’utente non preme il pulsante: i gestori di password lo riconoscono da quel tipo.
+
+```html prepara
+<input type="password" id="chiave" value="segreto">
+<button id="occhio" type="button" aria-pressed="false">Mostra</button>
+```
+
+```js
+const campo = document.querySelector('#chiave')
+const pulsante = document.querySelector('#occhio')
+pulsante.addEventListener('click', () => {
+  const visibile = campo.type === 'password'
+  campo.type = visibile ? 'text' : 'password'
+  pulsante.setAttribute('aria-pressed', visibile)
+  pulsante.textContent = visibile ? 'Nascondi' : 'Mostra'
+})
+pulsante.click()
+console.log(campo.type, pulsante.textContent)
+```
+
+```uscita
+text Nascondi
+```

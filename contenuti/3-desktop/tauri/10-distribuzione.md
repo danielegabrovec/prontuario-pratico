@@ -195,7 +195,7 @@ cosa: `check()` interroga l’indirizzo configurato e restituisce l’aggiorname
 cerca: plugin-updater check downloadAndInstall relaunch plugin-process aggiornare app nuova versione
 concetto: web.aggiornamento-app
 livello: avanzato
-vedi: tauri.updater-config
+vedi: tauri.updater-config, electron.auto-update
 
 Serve il permesso `updater:default`, e `process:default` per `relaunch`.
 
@@ -231,9 +231,10 @@ npm run tauri build
 sintassi: bundle.windows.certificateThumbprint
 cosa: La firma con un certificato di code signing evita gli avvisi di SmartScreen. Tauri firma `.exe` e installer con l’impronta del certificato installato nel sistema.
 cerca: code signing certificato certificateThumbprint SmartScreen firma exe windows timestampUrl digestAlgorithm
+concetto: web.firma-app
 livello: avanzato
 prova: sintassi
-vedi: tauri.firma-aggiornamenti, tauri.installatore-windows
+vedi: tauri.firma-aggiornamenti, tauri.installatore-windows, electron.firma-codice
 
 È una firma diversa da quella degli aggiornamenti: servono entrambe, se usi il plugin `updater`.
 
@@ -244,6 +245,177 @@ vedi: tauri.firma-aggiornamenti, tauri.installatore-windows
       "certificateThumbprint": "0123456789ABCDEF0123456789ABCDEF01234567",
       "digestAlgorithm": "sha256",
       "timestampUrl": "http://timestamp.digicert.com"
+    }
+  }
+}
+```
+
+## Includere un programma esterno (sidecar) {#sidecar-config}
+sintassi: bundle.externalBin: ["binaries/nome"]
+cosa: `externalBin` elenca i programmi da distribuire con l’app. Ogni file ha il suffisso del sistema (`nome-x86_64-pc-windows-msvc.exe`): Tauri sceglie quello giusto e lo copia accanto all’eseguibile.
+cerca: externalBin sidecar binaries target triple rustc -vV host eseguibile incluso nome-x86_64-pc-windows-msvc
+concetto: web.programma-incluso
+livello: medio
+prova: sintassi
+vedi: tauri.shell-sidecar-ts, tauri.permessi-shell-comando
+
+Il suffisso si legge da `rustc -vV` (riga `host`). La capability deve elencare lo stesso nome con `"sidecar": true`.
+
+```json
+{
+  "bundle": {
+    "externalBin": ["binaries/convertitore"]
+  }
+}
+```
+
+## Includere file e cartelle nell’app {#risorse-bundle}
+sintassi: bundle.resources: ["modelli/**/*"] · { "origine": "destinazione" }
+cosa: `resources` copia file accanto all’eseguibile: un elenco di modelli (glob) oppure una mappa «origine → destinazione» per cambiare il percorso. In Rust si trovano con `BaseDirectory::Resource`.
+cerca: resources bundle risorse file inclusi glob modelli template json font resource_dir installer
+concetto: web.risorse-incluse
+livello: base
+prova: sintassi
+vedi: tauri.percorso-risorse, tauri.fs-risorse-ts
+
+```json
+{
+  "bundle": {
+    "resources": {
+      "modelli/**/*": "modelli/",
+      "licenze/LICENZA.txt": "LICENZA.txt"
+    }
+  }
+}
+```
+
+## Associare un tipo di file all’app {#associazioni-file}
+sintassi: bundle.fileAssociations: [{ ext, name, role }]
+cosa: L’installer registra un’estensione (`.rubrica`) nel sistema: un doppio clic sul file apre la tua app, che riceve il percorso tra gli argomenti di avvio (o, su macOS, con `RunEvent::Opened`).
+cerca: fileAssociations ext estensione associazione file doppio clic mimeType role Editor argomenti avvio
+livello: medio
+prova: sintassi
+vedi: tauri.ricetta-istanza-singola, tauri.deeplink-config
+
+Con l’istanza singola il secondo avvio ti consegna il percorso nella closure del plugin.
+
+```json
+{
+  "bundle": {
+    "fileAssociations": [
+      { "ext": ["rubrica"], "name": "File rubrica", "description": "Rubrica di contatti", "role": "Editor" }
+    ]
+  }
+}
+```
+
+## Descrivere l’app nell’installer {#metadati-bundle}
+sintassi: bundle.publisher · copyright · category · shortDescription · longDescription
+cosa: Questi campi riempiono le proprietà del programma installato (editore, copyright, descrizione) e le schede dei pacchetti Linux e macOS. Il nome e la versione vengono da `productName` e `version`.
+cerca: publisher copyright category shortDescription longDescription homepage license metadati installer proprietà programma
+livello: base
+prova: sintassi
+vedi: tauri.versione, tauri.bundle-targets
+
+```json
+{
+  "bundle": {
+    "publisher": "Studio Esempio",
+    "copyright": "© 2026 Studio Esempio",
+    "category": "Productivity",
+    "shortDescription": "Rubrica dei contatti",
+    "longDescription": "Gestisce contatti, gruppi e note dal desktop."
+  }
+}
+```
+
+## Usare le opzioni del comando build {#build-opzioni}
+sintassi: tauri build --bundles nsis --no-bundle --target tripla --config file.json
+cosa: `--bundles` sceglie i formati, `--no-bundle` crea solo l’eseguibile, `--target` compila per un’altra architettura (prima `rustup target add`), `--config` unisce un file in più, `--ci` evita domande.
+cerca: tauri build --bundles --no-bundle --target --config --ci --features opzioni installer
+livello: base
+prova: fermo
+vedi: tauri.build-app, tauri.conf-piattaforma
+
+```bash
+npm run tauri build -- --bundles nsis
+npm run tauri build -- --no-bundle
+npm run tauri build -- --target aarch64-pc-windows-msvc
+npm run tauri build -- --config src-tauri/tauri.prova.conf.json
+```
+
+## Leggere le variabili d’ambiente del build {#variabili-build}
+sintassi: TAURI_ENV_PLATFORM · TAURI_ENV_DEBUG · TAURI_ENV_TARGET_TRIPLE
+cosa: Per `beforeDevCommand` e `beforeBuildCommand` Tauri imposta `TAURI_ENV_PLATFORM` (`windows`, `darwin`…), `TAURI_ENV_ARCH` e `TAURI_ENV_DEBUG`: il bundler del frontend le legge per adattare il build.
+cerca: TAURI_ENV_PLATFORM TAURI_ENV_DEBUG TAURI_ENV_ARCH TAURI_ENV_FAMILY vite.config minify sourcemap beforeBuildCommand
+livello: avanzato
+vedi: tauri.frontend-vite, tauri.build-debug
+
+```ts
+// vite.config.ts
+declare const process: { env: Record<string, string | undefined> }
+
+const debug = Boolean(process.env.TAURI_ENV_DEBUG)
+export default {
+  build: {
+    target: process.env.TAURI_ENV_PLATFORM === 'windows' ? 'chrome105' : 'safari13',
+    minify: debug ? false : 'esbuild',
+    sourcemap: debug,
+  },
+}
+```
+
+## Creare l’app per Android e iOS {#mobile-init}
+sintassi: npm run tauri android init · ios init · android dev · android build
+cosa: Il comando `init` genera il progetto nativo (`src-tauri/gen/android`, `gen/apple`) e `dev` o `build` lo usa. Servono Android Studio e l’NDK per Android; per iOS un Mac con Xcode.
+cerca: tauri android init ios init android dev android build apk aab Xcode
+livello: avanzato
+prova: fermo
+vedi: tauri.cfg-desktop-rust, tauri.lib-run
+
+La logica sta in `lib.rs` con `#[cfg_attr(mobile, tauri::mobile_entry_point)]`: `main.rs` non serve su mobile.
+
+```bash
+npm run tauri android init
+npm run tauri android dev
+npm run tauri android build -- --apk
+```
+
+## Preparare il file latest.json degli aggiornamenti {#updater-json}
+sintassi: latest.json: { version, notes, pub_date, platforms }
+cosa: L’indirizzo in `endpoints` deve restituire un JSON con la versione disponibile e, per ogni piattaforma, l’URL del pacchetto e la sua firma (il contenuto del file `.sig` generato dal build).
+cerca: updater latest.json static json version notes pub_date platforms windows-x86_64 signature url
+livello: avanzato
+prova: sintassi
+vedi: tauri.updater-config, tauri.firma-aggiornamenti
+
+```json
+{
+  "version": "1.5.0",
+  "notes": "Importazione da CSV",
+  "pub_date": "2026-12-01T10:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "contenuto del file .sig",
+      "url": "https://example.com/rubrica_1.5.0_x64-setup.exe"
+    }
+  }
+}
+```
+
+## Usare i segnaposto negli indirizzi dell’updater {#updater-segnaposto}
+sintassi: "endpoints": ["https://…/{{target}}/{{arch}}/{{current_version}}"]
+cosa: Nell’indirizzo puoi usare `{{current_version}}`, `{{target}}` (`windows`, `linux`, `darwin`) e `{{arch}}`: il tuo server risponde con un `204` se non ci sono novità o con il JSON dell’aggiornamento.
+cerca: updater endpoints segnaposto current_version target arch 204 no content server dinamico aggiornamenti
+livello: avanzato
+prova: sintassi
+vedi: tauri.updater-json, tauri.updater-config
+
+```json
+{
+  "plugins": {
+    "updater": {
+      "endpoints": ["https://aggiornamenti.example.com/{{target}}/{{arch}}/{{current_version}}"]
     }
   }
 }

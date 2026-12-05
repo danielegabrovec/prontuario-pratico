@@ -7,17 +7,19 @@
 //   obiettivo → numero di voci da raggiungere (circa)
 //   prova     → come si verificano per default gli esempi: esegui | compila | sintassi | doc
 //   avvolgi   → per i frammenti: main | nessuno (vedi CONTRATTO §5)
+//   collegati → cataloghi i cui argomenti compaiono anche nella pagina di questo catalogo
+//               (es. il DOM e Node.js nella pagina di JavaScript)
 
 export const aree = [
   {
     id: 'web', n: 1, titolo: 'Web', colore: 1,
-    descrizione: 'HTML, CSS, JavaScript, TypeScript, le API del browser, Tailwind CSS, HTMX e Three.js.',
+    descrizione: 'HTML, CSS, JavaScript, il DOM e le API del browser, TypeScript, Tailwind CSS, HTMX e Three.js.',
     cataloghi: [
       { id: 'html', titolo: 'HTML', sigla: 'HT', lingua: 'html', obiettivo: 350, prova: 'esegui' },
       { id: 'css', titolo: 'CSS', sigla: 'CS', lingua: 'css', obiettivo: 380, prova: 'esegui' },
-      { id: 'js', titolo: 'JavaScript', sigla: 'JS', lingua: 'js', obiettivo: 420, prova: 'esegui' },
-      { id: 'ts', titolo: 'TypeScript', sigla: 'TS', lingua: 'ts', obiettivo: 250, prova: 'compila' },
-      { id: 'dom', titolo: 'API del browser', sigla: 'API', lingua: 'js', obiettivo: 200, prova: 'esegui' },
+      { id: 'js', titolo: 'JavaScript', sigla: 'JS', lingua: 'js', obiettivo: 720, prova: 'esegui', collegati: ['dom', 'node'] },
+      { id: 'dom', titolo: 'DOM e API del browser', sigla: 'DOM', lingua: 'js', obiettivo: 620, prova: 'esegui', collegati: ['js'] },
+      { id: 'ts', titolo: 'TypeScript', sigla: 'TS', lingua: 'ts', obiettivo: 480, prova: 'compila', collegati: ['dom', 'tsx'] },
       { id: 'tailwind', titolo: 'Tailwind CSS', sigla: 'Tw', lingua: 'html', obiettivo: 100, prova: 'esegui' },
       { id: 'htmx', titolo: 'HTMX', sigla: 'hx', lingua: 'html', obiettivo: 80, prova: 'esegui' },
       { id: 'threejs', titolo: 'Three.js', sigla: '3D', lingua: 'js', obiettivo: 80, prova: 'compila' },
@@ -27,10 +29,10 @@ export const aree = [
     id: 'react', n: 2, titolo: 'Interfacce con React', colore: 2,
     descrizione: 'JSX, TSX, React, Next.js e React Native.',
     cataloghi: [
-      { id: 'jsx', titolo: 'JSX', sigla: 'JSX', lingua: 'jsx', obiettivo: 100, prova: 'compila' },
-      { id: 'tsx', titolo: 'TSX', sigla: 'TSX', lingua: 'tsx', obiettivo: 80, prova: 'compila' },
-      { id: 'react', titolo: 'React', sigla: 'Re', lingua: 'jsx', obiettivo: 300, prova: 'compila' },
-      { id: 'next', titolo: 'Next.js', sigla: 'Nx', lingua: 'tsx', obiettivo: 200, prova: 'compila' },
+      { id: 'jsx', titolo: 'JSX', sigla: 'JSX', lingua: 'jsx', obiettivo: 200, prova: 'compila' },
+      { id: 'tsx', titolo: 'TSX', sigla: 'TSX', lingua: 'tsx', obiettivo: 200, prova: 'compila', collegati: ['ts', 'react'] },
+      { id: 'react', titolo: 'React', sigla: 'Re', lingua: 'jsx', obiettivo: 480, prova: 'compila', collegati: ['jsx', 'tsx'] },
+      { id: 'next', titolo: 'Next.js', sigla: 'Nx', lingua: 'tsx', obiettivo: 380, prova: 'compila' },
       { id: 'rn', titolo: 'React Native', sigla: 'RN', lingua: 'tsx', obiettivo: 150, prova: 'compila' },
     ],
   },
@@ -38,8 +40,8 @@ export const aree = [
     id: 'desktop', n: 3, titolo: 'App desktop e interfacce', colore: 3,
     descrizione: 'Applicazioni con finestre: Electron e Tauri con il web, Qt, PySide6, Tkinter, Slint e le interfacce da terminale con FTXUI.',
     cataloghi: [
-      { id: 'electron', titolo: 'Electron', sigla: 'El', lingua: 'js', obiettivo: 120, prova: 'compila' },
-      { id: 'tauri', titolo: 'Tauri', sigla: 'Ta', lingua: 'rust', obiettivo: 120, prova: 'compila' },
+      { id: 'electron', titolo: 'Electron', sigla: 'El', lingua: 'js', obiettivo: 260, prova: 'compila' },
+      { id: 'tauri', titolo: 'Tauri', sigla: 'Ta', lingua: 'rust', obiettivo: 260, prova: 'compila' },
       { id: 'qt', titolo: 'Qt 6 in C++', sigla: 'Qt', lingua: 'cpp', obiettivo: 120, prova: 'esegui' },
       { id: 'pyside', titolo: 'PySide6', sigla: 'PyS', lingua: 'python', obiettivo: 110, prova: 'esegui' },
       { id: 'tkinter', titolo: 'Tkinter', sigla: 'Tki', lingua: 'python', obiettivo: 100, prova: 'esegui' },
@@ -51,7 +53,7 @@ export const aree = [
     id: 'server', n: 4, titolo: 'Server, servizi e IA', colore: 4,
     descrizione: 'Node.js, Tokio, Axum, ASP.NET Core, HTTP e REST, i servizi Supabase, Stripe e Resend, l’API di Claude.',
     cataloghi: [
-      { id: 'node', titolo: 'Node.js', sigla: 'No', lingua: 'js', obiettivo: 250, prova: 'esegui' },
+      { id: 'node', titolo: 'Node.js', sigla: 'No', lingua: 'js', obiettivo: 480, prova: 'esegui', collegati: ['js'] },
       { id: 'tokio', titolo: 'Tokio', sigla: 'Tk', lingua: 'rust', obiettivo: 110, prova: 'compila' },
       { id: 'axum', titolo: 'Axum', sigla: 'Ax', lingua: 'rust', obiettivo: 110, prova: 'compila' },
       { id: 'http', titolo: 'HTTP e REST', sigla: 'HTTP', lingua: 'http', obiettivo: 80, prova: 'doc' },
@@ -71,7 +73,7 @@ export const aree = [
       { id: 'cs', titolo: 'C#', sigla: 'C#', lingua: 'csharp', obiettivo: 280, prova: 'esegui', avvolgi: 'nessuno' },
       { id: 'java', titolo: 'Java', sigla: 'Jv', lingua: 'java', obiettivo: 280, prova: 'esegui', avvolgi: 'main' },
       { id: 'rust', titolo: 'Rust', sigla: 'Rs', lingua: 'rust', obiettivo: 330, prova: 'esegui', avvolgi: 'main' },
-      { id: 'py', titolo: 'Python', sigla: 'Py', lingua: 'python', obiettivo: 280, prova: 'esegui' },
+      { id: 'py', titolo: 'Python', sigla: 'Py', lingua: 'python', obiettivo: 750, prova: 'esegui', collegati: ['numpy', 'pandas'] },
       { id: 'go', titolo: 'Go', sigla: 'Go', lingua: 'go', obiettivo: 150, prova: 'esegui', avvolgi: 'main' },
       { id: 'kotlin', titolo: 'Kotlin', sigla: 'Kt', lingua: 'kotlin', obiettivo: 45, prova: 'doc' },
       { id: 'swift', titolo: 'Swift', sigla: 'Sw', lingua: 'swift', obiettivo: 45, prova: 'doc' },
@@ -90,7 +92,7 @@ export const aree = [
       { id: 'redis', titolo: 'Redis', sigla: 'Rd', lingua: 'redis', obiettivo: 120, prova: 'doc' },
       { id: 'mongo', titolo: 'MongoDB', sigla: 'Mg', lingua: 'mongo', obiettivo: 160, prova: 'sintassi' },
       { id: 'nosql', titolo: 'Altri NoSQL', sigla: 'NoS', lingua: 'js', obiettivo: 90, prova: 'doc' },
-      { id: 'dbcodice', titolo: 'Database dal codice', sigla: 'DB', lingua: 'js', obiettivo: 120, prova: 'esegui' },
+      { id: 'dbcodice', titolo: 'Database dal codice', sigla: 'DB', lingua: 'js', obiettivo: 450, prova: 'esegui' },
     ],
   },
   {
@@ -115,7 +117,7 @@ export const aree = [
       { id: 'dotnet', titolo: 'dotnet', sigla: '.N', lingua: 'bash', obiettivo: 60, prova: 'doc' },
       { id: 'maven', titolo: 'Maven e Gradle', sigla: 'Mv', lingua: 'bash', obiettivo: 60, prova: 'doc' },
       { id: 'json', titolo: 'JSON', sigla: '{}', lingua: 'json', obiettivo: 80, prova: 'sintassi' },
-      { id: 'formati', titolo: 'YAML, TOML e XML', sigla: 'YML', lingua: 'yaml', obiettivo: 60, prova: 'sintassi' },
+      { id: 'formati', titolo: 'YAML, TOML, XML e INI', sigla: 'YML', lingua: 'yaml', obiettivo: 60, prova: 'sintassi' },
       { id: 'regex', titolo: 'Espressioni regolari', sigla: '.*', lingua: 'js', obiettivo: 90, prova: 'esegui' },
       { id: 'docker', titolo: 'Docker', sigla: 'Dk', lingua: 'bash', obiettivo: 40, prova: 'doc' },
     ],
@@ -127,6 +129,28 @@ export const aree = [
       { id: 'strutture', titolo: 'Strutture dati', sigla: 'SD', lingua: 'js', obiettivo: 120, prova: 'esegui' },
       { id: 'algoritmi', titolo: 'Algoritmi', sigla: 'Alg', lingua: 'js', obiettivo: 150, prova: 'esegui' },
       { id: 'ricette', titolo: 'Ricette pratiche', sigla: 'Ric', lingua: 'js', obiettivo: 120, prova: 'esegui' },
+    ],
+  },
+  {
+    id: 'documenti', n: 10, titolo: 'File e documenti', colore: 10,
+    descrizione: 'Aprire, creare e modificare PDF, fogli Excel e CSV, documenti Word e PowerPoint, XML, immagini, archivi ZIP, Markdown e altri formati, da JavaScript, Python, C#, Java, Rust e Go.',
+    cataloghi: [
+      { id: 'pdf', titolo: 'PDF', sigla: 'PDF', lingua: 'python', obiettivo: 160, prova: 'esegui' },
+      { id: 'excel', titolo: 'Excel, CSV e fogli di calcolo', sigla: 'XLS', lingua: 'python', obiettivo: 200, prova: 'esegui' },
+      { id: 'office', titolo: 'Word e PowerPoint', sigla: 'DOC', lingua: 'python', obiettivo: 130, prova: 'esegui' },
+      { id: 'xml', titolo: 'XML dal codice', sigla: 'XML', lingua: 'python', obiettivo: 150, prova: 'esegui' },
+      { id: 'immagini', titolo: 'Immagini', sigla: 'IMG', lingua: 'python', obiettivo: 100, prova: 'esegui' },
+      { id: 'archivi', titolo: 'Archivi e compressione', sigla: 'ZIP', lingua: 'python', obiettivo: 80, prova: 'esegui' },
+      { id: 'md', titolo: 'Markdown, HTML e altri formati', sigla: 'MD', lingua: 'python', obiettivo: 110, prova: 'esegui' },
+    ],
+  },
+  {
+    id: 'ia', n: 11, titolo: 'Dati e IA', colore: 11,
+    descrizione: 'Calcolo numerico con NumPy, tabelle di dati con pandas e reti neurali con PyTorch.',
+    cataloghi: [
+      { id: 'numpy', titolo: 'NumPy', sigla: 'NP', lingua: 'python', obiettivo: 170, prova: 'esegui' },
+      { id: 'pandas', titolo: 'pandas', sigla: 'pd', lingua: 'python', obiettivo: 190, prova: 'esegui' },
+      { id: 'pytorch', titolo: 'PyTorch', sigla: 'PT', lingua: 'python', obiettivo: 260, prova: 'esegui', collegati: ['numpy'] },
     ],
   },
 ]

@@ -648,43 +648,43 @@
     "quando": "2026-12-05"
   },
   "regex.cs-match": {
-    "impronta": "1aa3f03e7ffc7589594748cb87e0cc491a6fc7842329103071e4edd41d9f73c0",
+    "impronta": "33ea6dd045ab59a4d6fc3d0818399280ee1f57f9b46d3bcf9ec25c78e7803cf6",
     "stato": "eseguito",
     "uscita": "True\n4521\nTrue",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "regex.cs-replace": {
-    "impronta": "bee8207919cc65facd239e9fc5ac01bb1fb7842577e3808671fd92c63f223b89",
+    "impronta": "0adca743777678fdd67daf873b5aeb5a93231eca84e09b00637846ab56e361f4",
     "stato": "eseguito",
     "uscita": "12/05/2027\na2 b40",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "regex.java-pattern": {
-    "impronta": "a2fab3ef34650d9ef8c517741acf9777e221bd400792c8df10eae9642f93867d",
+    "impronta": "ed9ec90c22e8e8119b2afb3f958360e482880ec0126813d3821d35b82a4e08ac",
     "stato": "eseguito",
     "uscita": "anna 0\nmarco 18\ntrue",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "regex.go-regexp": {
-    "impronta": "a4d4521752870d780e70d3d5b205a844fce76f520b602ead9210e7c333577b3b",
+    "impronta": "3e3b750cfd07f0a80c014769c6104d35af7b049ff5de6edaccd09b982e7616c5",
     "stato": "eseguito",
     "uscita": "anna@example.com\nanna\n[anna@example.com marco@example.com]\nanna chiocciola",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "regex.rust-regex": {
-    "impronta": "36fc0a4f3bc5fe54765e5383ec34a26604ce4d610930884e820bc46bd5eae718",
+    "impronta": "8e1b36046ea9553fabb29ec209a768b284a2e40b746e2c42ee95d74abbcc1f11",
     "stato": "eseguito",
     "uscita": "2027 05\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "regex.sed-e": {

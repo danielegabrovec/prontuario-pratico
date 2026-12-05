@@ -10,14 +10,14 @@ export const NOMI = {
   csharp: 'C#', java: 'Java', go: 'Go', rust: 'Rust', kotlin: 'Kotlin', swift: 'Swift', php: 'PHP', dart: 'Dart', sql: 'SQL',
   bash: 'Bash', powershell: 'PowerShell', cmd: 'Prompt dei comandi', json: 'JSON', yaml: 'YAML', toml: 'TOML', xml: 'XML',
   ini: 'INI', cmake: 'CMake', make: 'Make', dockerfile: 'Dockerfile', http: 'HTTP', redis: 'Redis', mongo: 'MongoDB',
-  cypher: 'Cypher', text: 'Testo',
+  cypher: 'Cypher', cuda: 'CUDA', markdown: 'Markdown', text: 'Testo',
 }
 const ALIAS = {
   py: 'python', mjs: 'js', cjs: 'js', node: 'js', javascript: 'js', typescript: 'ts', 'c++': 'cpp', cs: 'csharp', 'c#': 'csharp',
   rs: 'rust', golang: 'go', kt: 'kotlin', sh: 'bash', shell: 'bash', zsh: 'bash', console: 'bash', terminale: 'bash',
   ps: 'powershell', ps1: 'powershell', pwsh: 'powershell', bat: 'cmd', batch: 'cmd', yml: 'yaml', svg: 'xml',
   docker: 'dockerfile', sqlite: 'sql', pg: 'sql', postgres: 'sql', postgresql: 'sql', mysql: 'sql', mongodb: 'mongo',
-  makefile: 'make', ninja: 'make', neo4j: 'cypher', txt: 'text', testo: 'text', uscita: 'text', plaintext: 'text',
+  makefile: 'make', ninja: 'make', cu: 'cuda', md: 'markdown', neo4j: 'cypher', txt: 'text', testo: 'text', uscita: 'text', plaintext: 'text',
 }
 export const linguaDi = (l) => { const x = String(l ?? 'text').toLowerCase(); return ALIAS[x] ?? x }
 export const nomeLingua = (l) => NOMI[linguaDi(l)] ?? String(l ?? '')
@@ -326,6 +326,17 @@ const LINGUE = {
       ['tag', /<\/?[\w:.-]+|\/?>/y], ['att', /[\w:.-]+(?==)/y], ['str', /"[^"]*"?|'[^']*'?/y]],
     id: /[^<>"'=\s]+/y,
   },
+  markdown: {
+    regole: [['tag', /^#{1,6} [^\n]*/my], ['str', /```[\s\S]*?(?:```|$)/y], ['str', /`[^`\n]*`?/y], ['att', /\[[^\]\n]*\]\([^)\n]*\)?/y],
+      ['key', /\*\*[^*\n]+\*\*|__[^_\n]+__/y], ['key', /^\s*(?:[-*+]|\d+\.) /my], ['com', /^> [^\n]*/my]],
+    id: /[^\s`*_[#>]+/y,
+  },
+}
+// CUDA: le regole del C++ più le parole chiave e le variabili predefinite dei kernel.
+LINGUE.cuda = {
+  ...LINGUE.cpp,
+  key: new Set([...LINGUE.cpp.key, ...insieme('__global__ __device__ __host__ __shared__ __constant__ __managed__ __restrict__ __syncthreads __forceinline__ __launch_bounds__')]),
+  tipo: new Set([...LINGUE.cpp.tipo, ...insieme('dim3 cudaError_t cudaStream_t cudaEvent_t float2 float3 float4 int2 int3 int4 half threadIdx blockIdx blockDim gridDim warpSize')]),
 }
 
 const COMANDO_DOPO = /[|;&(`]$/

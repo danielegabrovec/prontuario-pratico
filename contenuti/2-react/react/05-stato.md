@@ -70,7 +70,7 @@ export default function Contatore() {
 ## Più aggiornamenti nello stesso gestore {#stato-batch}
 cosa: React raggruppa gli aggiornamenti di un gestore. Con `setA(a + 1)` ripetuto sale di uno solo; con la funzione sale di tanti quanti sono.
 cerca: batching raggruppare tre volte incremento doppio setState stesso evento
-livello: medio
+livello: base
 vedi: react.stato-funzionale
 
 ```jsx
@@ -92,7 +92,7 @@ export default function Doppio() {
 ## Lo stato è una fotografia del disegno {#stato-fotografia}
 cosa: Dopo `setN` la variabile `n` non cambia nel gestore in corso: il nuovo valore arriva al disegno successivo.
 cerca: stato vecchio console.log valore prima asincrono snapshot non aggiornato
-livello: medio
+livello: base
 
 Se ti serve il valore nuovo subito, calcolalo in una variabile e usalo due volte.
 
@@ -176,7 +176,7 @@ export default function Scheda() {
 ## Aggiornare un oggetto annidato {#stato-oggetto-annidato}
 cosa: Ogni livello attraversato va copiato: lo spread copia solo il primo, quindi serve uno spread per ogni livello.
 cerca: nested annidato profondo copia spread livelli oggetto dentro oggetto
-livello: medio
+livello: base
 
 Se l’annidamento si complica, appiattisci lo stato in più variabili.
 
@@ -330,7 +330,7 @@ export default function Totale() {
 ## Non copiare una prop nello stato {#stato-no-copia-prop}
 cosa: `useState(prop)` salva solo il valore del primo disegno: se la prop cambia, la copia resta vecchia. Leggi la prop direttamente.
 cerca: prop copia stato duplicato sincronizzazione valore iniziale obsoleto
-livello: medio
+livello: base
 vedi: react.stato-key-azzera
 
 La copia ha senso solo se la prop è un valore iniziale: chiamala `nomeIniziale`.
@@ -490,7 +490,7 @@ export default function Elenco() {
 sintassi: setScelti(new Set(scelti).add(valore))
 cosa: Anche `Set` e `Map` vanno copiati prima di modificarli: crea un nuovo insieme dal vecchio e passalo a React.
 cerca: Set Map insieme mappa stato copia new Set collezione unici
-livello: avanzato
+livello: medio
 
 ```jsx
 import { useState } from 'react'
@@ -510,7 +510,7 @@ export default function Scelta() {
 ## Adeguare lo stato quando cambia una prop {#stato-adegua-prop}
 cosa: Per azzerare una parte dello stato al cambio di una prop, ricorda la prop precedente e aggiorna lo stato durante il disegno, senza effetto.
 cerca: adjust state prop cambia precedente reset render derivare getDerivedStateFromProps
-livello: avanzato
+livello: medio
 vedi: react.stato-key-azzera
 
 Spesso la `key` è più semplice: usa questa tecnica solo se serve conservare il resto dello stato.

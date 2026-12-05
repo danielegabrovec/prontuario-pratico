@@ -4,7 +4,7 @@ titolo: Timer e animazioni
 intro: Eseguire codice dopo un’attesa, ripetere, animare con i fotogrammi e con la Web Animations API.
 ---
 
-## Eseguire dopo un ritardo {#timeout-imposta}
+## Eseguire dopo un ritardo nella pagina {#timeout-imposta}
 sintassi: setTimeout(funzione, millisecondi)
 cosa: Chiama la funzione una volta sola dopo il tempo indicato; il codice che segue continua subito, senza aspettare.
 cerca: setTimeout ritardo attesa timer dopo delay millisecondi differito
@@ -24,7 +24,7 @@ prima
 dopo
 ```
 
-## Annullare un timer {#timeout-cancella}
+## Annullare un timer della pagina {#timeout-cancella}
 sintassi: clearTimeout(idTimer)
 cosa: `setTimeout` restituisce un numero: passalo a `clearTimeout` per impedire che la funzione parta.
 cerca: clearTimeout annullare cancellare fermare timer id debounce

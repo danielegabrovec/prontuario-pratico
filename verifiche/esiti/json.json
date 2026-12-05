@@ -301,51 +301,51 @@
     "quando": "2026-12-05"
   },
   "json.csharp-serialize": {
-    "impronta": "b429f34f0412cc15882d609077e89dab5533cc6a67fedfade71127231eba2bda",
+    "impronta": "a325c17addb327ae0b399a6faffbc46029b8e03ef24ff61d0f27d7aa32829226",
     "stato": "eseguito",
     "uscita": "{\n  \"nome\": \"Anna\",\n  \"email\": \"anna@example.com\"\n}",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "json.csharp-deserialize": {
-    "impronta": "d77552bce4b1cd5f642ac63ba64b362f476cbd405e5958c7d20e14901d77513a",
+    "impronta": "c07d45c7a10663dcc8d5ab8d619029d900c5eca285499029c9c390557c6c9ba2",
     "stato": "eseguito",
     "uscita": "Anna",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "json.csharp-jsondocument": {
-    "impronta": "ee8c58998816db9f6d6843c7a5038b426611010ad0b5ba21b43985f9ae8bd3b7",
+    "impronta": "eb0cf609e9c7ecee3821d21bf66e572d0d9a8d758f4f6705c6fd75947a0bd177",
     "stato": "eseguito",
     "uscita": "Anna\n2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "json.go-any": {
-    "impronta": "17117aee4cb368c9b2bcfb59bab951fc069671e6b7cc9f6aa6ca0d78debd6151",
+    "impronta": "2d1dbf408918a23c123c47346303ddf12ccad97be227bfeb854195f2b83a861e",
     "stato": "eseguito",
     "uscita": "Anna 31 [Famiglia] <nil>\nfloat64",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "json.go-sconosciuti": {
-    "impronta": "c9bbd8841f2f3c12b7ffd558bc4acf90ffb741d5ea449ef7e33753e9ac99db95",
+    "impronta": "c73f2a9ba5a13ef13e4758d498c7e9d9990e7d4b401286314e6d2220b68207f6",
     "stato": "eseguito",
     "uscita": "json: unknown field \"eta\"",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "json.rust-serde-json": {
-    "impronta": "bb8598757b36b5fd01300735cd8f8e1502466125894392e9a3857d4b47a3961f",
+    "impronta": "1436b0355804c872be4d9d484dc58447ffc6e642c19bf2044c045a641075cdce",
     "stato": "eseguito",
     "uscita": "Anna\n{\"gruppi\":[\"Lavoro\"],\"nome\":\"Marco\"}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "json.ps-hashtable": {

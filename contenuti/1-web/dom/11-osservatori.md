@@ -7,7 +7,7 @@ intro: IntersectionObserver, MutationObserver, ResizeObserver e PerformanceObser
 ## Sapere quando un elemento compare {#intersection-observer}
 sintassi: new IntersectionObserver((voci) => { … }).observe(elemento)
 cosa: Ti avvisa quando un elemento entra o esce dall’area visibile; `isIntersecting` dice se è visibile.
-cerca: IntersectionObserver visibile viewport scroll lazy loading scorrimento infinito compare
+cerca: IntersectionObserver visibile entra schermo viewport scroll lazy loading scorrimento infinito
 livello: medio
 vedi: dom.intersection-soglia, dom.ricetta-compare
 ex: rp:js/15#10
@@ -202,4 +202,65 @@ performance.mark('inizio-caricamento')
 
 ```uscita
 inizio-caricamento mark
+```
+
+## Aspettare che un elemento compaia nella pagina {#attendi-elemento}
+sintassi: new MutationObserver(controlla).observe(document.documentElement, { childList: true, subtree: true })
+cosa: Una funzione che restituisce una promessa e la risolve appena `querySelector` trova l’elemento: utile quando una parte di pagina arriva da uno script o da un fetch che non controlli.
+cerca: attendere elemento comparire waitFor querySelector MutationObserver promessa asincrono inserito dopo
+livello: medio
+vedi: dom.mutation-observer, dom.osservatore-ferma
+
+Aggiungi un tempo massimo (per esempio con `setTimeout` o `AbortSignal.timeout`): senza, se l’elemento non arriva mai la promessa resta in attesa per sempre.
+
+```js
+function attendi(selettore) {
+  return new Promise((risolvi) => {
+    const trovato = document.querySelector(selettore)
+    if (trovato) return risolvi(trovato)
+    const osservatore = new MutationObserver(() => {
+      const el = document.querySelector(selettore)
+      if (el) { osservatore.disconnect(); risolvi(el) }
+    })
+    osservatore.observe(document.documentElement, { childList: true, subtree: true })
+  })
+}
+setTimeout(() => document.body.append(Object.assign(document.createElement('p'), { id: 'saluto', textContent: 'Ciao' })), 100)
+const el = await attendi('#saluto')
+console.log(el.textContent)
+```
+
+```uscita
+Ciao
+```
+
+## Evidenziare la sezione che si sta leggendo {#scroll-spy}
+sintassi: new IntersectionObserver(funzione, { rootMargin: '-40% 0px -55% 0px' })
+cosa: Una fascia stretta a metà finestra fa da «linea di lettura»: la sezione che la attraversa è quella attiva e il suo link nel menu prende `aria-current`.
+cerca: scrollspy scroll spy menu indice laterale sezione attiva link evidenziato IntersectionObserver rootMargin
+livello: medio
+vedi: dom.intersection-soglia, dom.app-link-attivo
+
+Il `rootMargin` negativo restringe l’area osservata: così una sola sezione alla volta la attraversa.
+
+```html prepara
+<nav><a href="#uno">Uno</a> <a href="#due">Due</a></nav>
+<section id="uno" style="height: 600px">Prima sezione</section>
+<section id="due" style="height: 600px">Seconda sezione</section>
+```
+
+```js
+const link = document.querySelectorAll('nav a')
+const osservatore = new IntersectionObserver((voci) => {
+  for (const voce of voci) {
+    if (!voce.isIntersecting) continue
+    link.forEach((a) => { a.ariaCurrent = a.hash === `#${voce.target.id}` ? 'true' : null })
+    console.log('attiva:', voce.target.id)
+  }
+}, { rootMargin: '-40% 0px -55% 0px' })
+document.querySelectorAll('section[id]').forEach((sezione) => osservatore.observe(sezione))
+```
+
+```uscita
+attiva: uno
 ```

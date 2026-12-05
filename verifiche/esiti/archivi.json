@@ -1,0 +1,746 @@
+{
+  "archivi.py-zip-crea": {
+    "impronta": "1103c25858343ec4146bca3d367e5b91167e03c49916678db8351de34da550ad",
+    "stato": "eseguito",
+    "uscita": "['dati/rubrica.csv', 'leggimi.txt']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-elenca": {
+    "impronta": "df596d7d096dde0891f7aa6773be865af1a19c06e88e1968b5c083120676b02e",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 0\nimmagini/ 0 0\nleggimi.txt 90 79\ndati/rubrica.csv 623 315\ndati/nota.txt 43 43\nimmagini/logo.png 3582 3496",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-leggi": {
+    "impronta": "76ca89107cb06a9fa834e3d26f9a8f24c7005f6923223ed87a50e92978734966",
+    "stato": "eseguito",
+    "uscita": "Archivio di prova del Prontuario Pratico.\nassente: \"There is no item named 'manca.txt' in the archive\"",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-righe": {
+    "impronta": "ff4c7f3d40ec669befe744cd949b091284c2d3e59c68748d3df6c6bc41e5c800",
+    "stato": "eseguito",
+    "uscita": "8 ['Anna', 'Marco', 'Giulia']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-estrai-uno": {
+    "impronta": "e0cb8e5356835301851db66621e3286433f4d55eaf76ea690f3c48e9469fb0a9",
+    "stato": "eseguito",
+    "uscita": "fuori/dati/rubrica.csv",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-estrai": {
+    "impronta": "afe5d16fefa5675dcafa097641361f89b59d74828d4b50dff1f9b74c00b55f46",
+    "stato": "eseguito",
+    "uscita": "['dati/nota.txt', 'dati/rubrica.csv', 'immagini/logo.png', 'leggimi.txt']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-cartella": {
+    "impronta": "f8f2471afcd07226be0a60a7d66722cbe5400f4fc561cd85d92132782ae7eecc",
+    "stato": "eseguito",
+    "uscita": "['leggimi.txt', 'src/main.py']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-shutil-archivio": {
+    "impronta": "522c4204760edc963e26c2f4b2eb7bde800dbd4f1f18e5541179191052bbedbc",
+    "stato": "eseguito",
+    "uscita": "copia.tar.gz\nprint(1)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-aggiungi": {
+    "impronta": "8fee249a46cd21cd7cfc5547ac11eec8ff8c69ecc161b93f0c2c17384bd71232",
+    "stato": "eseguito",
+    "uscita": "7 dati/nuovo.txt",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-livello": {
+    "impronta": "a3c36ff507c0ef9df06d589a826ffdcb673e9bf8aea3a31dc7385cb482ca467f",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-memoria": {
+    "impronta": "facfc230390dd7f551e021f8aba6ffdb5dc72a781c66be090c43dd4dfbebe2cb",
+    "stato": "eseguito",
+    "uscita": "b'PK' True\nTre gruppi, otto contatti.",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-verifica": {
+    "impronta": "e690eee4a7a16e0308b7151fc1a028854e79bbed071158f69348d5c55a576d52",
+    "stato": "eseguito",
+    "uscita": "None\na.txt",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-password": {
+    "impronta": "f5c7059af7b16923641b33730da7fbb0c80349da56c45371fbf6c8216abbb848",
+    "stato": "eseguito",
+    "uscita": "1\nFile 'segreto.txt' is encrypted, password required for extraction\nCodice 1234",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-tar-crea": {
+    "impronta": "29aea60055a8eee459e645bf11df83b4e0269949ca2e191d07782ffbd66e2dcd",
+    "stato": "eseguito",
+    "uscita": "['progetto', 'progetto/leggimi.txt', 'progetto/src', 'progetto/src/main.py']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-tar-elenca": {
+    "impronta": "02fcdfd5ae38ddd29bb61a41e1ac84be050b400cb46e1c28bb8933165de216e8",
+    "stato": "eseguito",
+    "uscita": "dati 0 cartella\nimmagini 0 cartella\nleggimi.txt 90 file\ndati/rubrica.csv 623 file\ndati/nota.txt 43 file\nimmagini/logo.png 3582 file",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-tar-estrai": {
+    "impronta": "a4a32e9fde268e716446a333e83e0f66ef68ea3b1c770ccec843c34a324cec16",
+    "stato": "eseguito",
+    "uscita": "['dati/nota.txt', 'dati/rubrica.csv', 'immagini/logo.png', 'leggimi.txt']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-tar-leggi": {
+    "impronta": "dba3c1b8336497bb2e90a5abd4997d0d65d8f2c103ac17d3cbd65f4a7a5c28d0",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\nNone",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-tar-filtro": {
+    "impronta": "65a07da8a2466bc5e082882f0e2b95ce3e62f687f46252e9f953816f0c6879b4",
+    "stato": "eseguito",
+    "uscita": "['progetto', 'progetto/cache', 'progetto/main.py']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-gzip-memoria": {
+    "impronta": "db6264cf307e92a3875e95532dbe253694e2232b4f03251d285e3c4cebd02044",
+    "stato": "eseguito",
+    "uscita": "b'\\x1f\\x8b' True\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-gzip-flusso": {
+    "impronta": "51047e56a787887371e0703ab1ee673d4cf9f4e917166806532713a33f0cfb9b",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-bz2-xz": {
+    "impronta": "e17b6f947f7133ab5a32598780349ac2114a975c3467fcf83360029b0a077068",
+    "stato": "eseguito",
+    "uscita": "gzip True True\nbz2 True True\nxz True True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zlib": {
+    "impronta": "412c39364860a61cd341be198409d9cc5311a3ec35d70088c2a6c75814a1339c",
+    "stato": "eseguito",
+    "uscita": "b'x' True\nTrue 3996799345",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-crea": {
+    "impronta": "b791692de3c1d8bfa090898446afbe5a76c372e3d806495075e5a3363c168933",
+    "stato": "eseguito",
+    "uscita": "PK [ 'dati/', 'dati/rubrica.csv', 'leggimi.txt' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-elenca": {
+    "impronta": "46201bc9a9bd04d90b38683bc106633d9ef34bfeaf70a1c95941e851110b598a",
+    "stato": "eseguito",
+    "uscita": "dati/ cartella\nimmagini/ cartella\nleggimi.txt file\ndati/rubrica.csv file\ndati/nota.txt file\nimmagini/logo.png file",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-leggi": {
+    "impronta": "bb83dc1fa6256b08a9186028e767861682b32c04d1b4224f1b9a51072a402d49",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\nnull [ 'leggimi.txt', 'dati/nota.txt' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-estrai": {
+    "impronta": "aa0ae290acff8b5f023e256c794ff0b12fc9f36c0c43117ef2e3f4f4a5d0fbcb",
+    "stato": "eseguito",
+    "uscita": "Archivio di prova del Prontuario Pratico.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-cartella": {
+    "impronta": "127a0139bcfe35eb08268f7e64cb168ef15d9ec2178c32a8978eb77edb57c294",
+    "stato": "eseguito",
+    "uscita": "[ 'leggimi.txt', 'src/', 'src/main.js' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-aggiungi": {
+    "impronta": "98eec54d647651ab316fc5c90a11e997a9e119a8247df61eff67cb3db14c38b0",
+    "stato": "eseguito",
+    "uscita": "5 testo sostituito",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-livello": {
+    "impronta": "5ed109028b3f921dddbbfab6cbdb993e66f84399368cd44290121d1ba12202d5",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-memoria": {
+    "impronta": "5149d23bbd66ef5ab7fdb57fa56130d457206700b180981256d54f4a237a2d13",
+    "stato": "eseguito",
+    "uscita": "UEsD\nTre gruppi, otto contatti.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-verifica": {
+    "impronta": "5c4be34a3ba2c30b58b8c4522873f0faa6d7ec032c40d0217dfd522be37ec663",
+    "stato": "eseguito",
+    "uscita": "Corrupted zip : CRC32 mismatch",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-fflate-zip": {
+    "impronta": "28d0050885dacad5bc446a8ffceffa6b2a1799c05f7a3e92d2abb35f7674cd97",
+    "stato": "eseguito",
+    "uscita": "[ 'dati/', 'immagini/', 'dati/nota.txt' ] Tre gruppi, otto contatti, sette chiamate.\n[ 'a.txt', 'dati/b.txt' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-fflate-gzip": {
+    "impronta": "1ab02bd979f4dff35834897c795f782c9d8e5e0bd6a6aa15496d04f366b3c54d",
+    "stato": "eseguito",
+    "uscita": "31 139 true\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-gzip-flusso": {
+    "impronta": "f9fda461df9d9651fd639660971c4fad2856ab9db339d67785a7199712c3fb2f",
+    "stato": "eseguito",
+    "uscita": "70000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-crea": {
+    "impronta": "64e179b24b95576449c69646007f2801ed90debdf5fd464a4a77857cd1776a3a",
+    "stato": "eseguito",
+    "uscita": "dati/rubrica.csv, leggimi.txt",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-cartella": {
+    "impronta": "90020e2b1754c733fbdaffcb212858b471edddd582e46392e8ee7b5244a85a3d",
+    "stato": "eseguito",
+    "uscita": "leggimi.txt, src/main.cs",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-elenca": {
+    "impronta": "a7d564aa4815f0361017ce8c25ff3f4c19db9a167d3fc5803254b97682f5112c",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 0 cartella\nimmagini/ 0 0 cartella\nleggimi.txt 90 79 file\ndati/rubrica.csv 623 315 file\ndati/nota.txt 43 43 file\nimmagini/logo.png 3582 3496 file",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-leggi": {
+    "impronta": "0cd178dc1cf3b7a5390ef845d20a72d418e1809a7333132a534b239e307ea9ca",
+    "stato": "eseguito",
+    "uscita": "Archivio di prova del Prontuario Pratico.\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-estrai": {
+    "impronta": "ad006068695f67afe1c03631bf814b842dbe4a0af487a9834dec6f2b0365a04c",
+    "stato": "eseguito",
+    "uscita": "dati/nota.txt, dati/rubrica.csv, immagini/logo.png, leggimi.txt",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-aggiungi": {
+    "impronta": "dbcfc1436e444c95a7ab3a5a502d1d732c5b4cf13c168a3553af1e4aea703258",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-livello": {
+    "impronta": "2d38128bb6de8e4fb44f9e23af7360303ee4abe0917cb172c4652d1587366a66",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-memoria": {
+    "impronta": "c1e01287019ea45551eac009fbd61efdc9fcf00f566d9b6ade7f52c456f79c0f",
+    "stato": "eseguito",
+    "uscita": "PK\nTre gruppi, otto contatti.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-gzip": {
+    "impronta": "c7b22ce813a886e449b4997209c859d9b35dd0fd949a920e3e3896d8e73ac158",
+    "stato": "eseguito",
+    "uscita": "70000 True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-tar-crea": {
+    "impronta": "46f8dd621b2c53b1ba4943291acd9f46a115ff3b2728a470920bfacbbc28525c",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-tar-elenca": {
+    "impronta": "8c5709e693b5b26c7df77b9ad9b9837bc2a2138ddeda29cf3c1bdcfc142f1e5d",
+    "stato": "eseguito",
+    "uscita": "dati/ Directory 0\nimmagini/ Directory 0\nleggimi.txt RegularFile 90\ndati/rubrica.csv RegularFile 623\ndati/nota.txt RegularFile 43\nimmagini/logo.png RegularFile 3582",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-tar-estrai": {
+    "impronta": "33496f10bf4732d151bdf5932d2f956feaa1388e294873f0ed27ce5f513e1d1e",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-crea": {
+    "impronta": "30c78911530c6dd910309b52a1d8979fcaed2a9783f66054e33a27f230ba0ac3",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-cartella": {
+    "impronta": "f94e878573f507ea277b8fabc31c55a2799a3f8233ed8217e0ddee497e436f03",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-elenca": {
+    "impronta": "2757583d4df6a72bfa87969a82f3d0b2666d4d93bd649f8cdaa94ed65885f56f",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 0\nimmagini/ 0 0\nleggimi.txt 90 79\ndati/rubrica.csv 623 315\ndati/nota.txt 43 43\nimmagini/logo.png 3582 3496",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-leggi": {
+    "impronta": "d96644105c8cda2c8d1046af567430e3ed833e216c6dfc16bae1c0e302a74342",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\nnull",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-estrai": {
+    "impronta": "cfe34999fad6628486f9b1b259062d1dffc61c6e720bd30bf5dc08e91d75db35",
+    "stato": "eseguito",
+    "uscita": "Archivio di prova del Prontuario Pratico.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-memoria": {
+    "impronta": "920d5a43baabfacdf35304e5546e959e65dbd20b7b824d1c13ba9af0123f2545",
+    "stato": "eseguito",
+    "uscita": "nota.txt Tre gruppi.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-zip-fs": {
+    "impronta": "eff4b969fa933163560a523cd5e73d512b01ded8f0c58e01b802bf6d7b60ef54",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-gzip": {
+    "impronta": "3d934703384f262bb76357109e107a4eae823253cc6e56a98f5e54b996b26aef",
+    "stato": "eseguito",
+    "uscita": "70000",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-tar-crea": {
+    "impronta": "a1052c50cd980e05120b6530b21afc4e4559054d6e2cc582835ffd48dad86a3b",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.java-tar-elenca": {
+    "impronta": "6065ac1bd7463a76b43253eed47ccb2e4cf89296e22bbd0fc6812be882deb0ec",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 true\nimmagini/ 0 true\nleggimi.txt 90 false\ndati/rubrica.csv 623 false\ndati/nota.txt 43 false\nimmagini/logo.png 3582 false",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-crea": {
+    "impronta": "7f1e43271a61f120fa611ec42c081ee549fcafa07af72e2109c5c93b2df78bdb",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-elenca": {
+    "impronta": "f725ad6b95103ef982a94e4847e37d73d9964c3c3d8767061128a8ea1c091d0d",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 0\nimmagini/ 0 0\nleggimi.txt 90 79\ndati/rubrica.csv 623 315\ndati/nota.txt 43 43\nimmagini/logo.png 3582 3496",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-leggi": {
+    "impronta": "f5c5e96cd922beed1816865fd69e46bc61edf7f6075b7868fd12e09ac1162197",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\ntrue",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-estrai": {
+    "impronta": "61fcc30d650b8459962f61d5400b9e1e29ce8556435860e593390102d8ba2266",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\nSome(\"leggimi.txt\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-gzip": {
+    "impronta": "9c8ab5085824464b075d89a056b1b85e08066eed3796e94be04a1a84e78c7dc2",
+    "stato": "eseguito",
+    "uscita": "70000",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-gzip-memoria": {
+    "impronta": "9c8eb9fcfe9b10c0b5c0334cec169a06c5300e291f81d54c91db46bf401838ab",
+    "stato": "eseguito",
+    "uscita": "[1f, 8b] true true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-tar-crea": {
+    "impronta": "3c910a97e2e866c399dd27e82724a4069c4acbe15fcf8fab5a1ae0f44ddbdb80",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-tar-elenca": {
+    "impronta": "3b5a65750d6270dda336ce8eb76c15e91c59ef763a49b1c9f4607fbe86cc6e7e",
+    "stato": "eseguito",
+    "uscita": "dati/ 0\nimmagini/ 0\nleggimi.txt 90\ndati/rubrica.csv 623\ndati/nota.txt 43\nimmagini/logo.png 3582",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-tar-estrai": {
+    "impronta": "a865dfae840550f55da3a25d41562359100bde9078df906ae98e76d36e8220c1",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-bzip2": {
+    "impronta": "9255e7a893c22af97d03963fe9aee534b1c7778d21f52dbba48649b2f53b6d7f",
+    "stato": "eseguito",
+    "uscita": "[66, 90, 104] true true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-cartella": {
+    "impronta": "8ac2bad1768cd4fcbd22f383f54cb5d422e7e8ccbf83dd4f200de095948803ef",
+    "stato": "eseguito",
+    "uscita": "[\"src/lib.rs\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-aggiungi": {
+    "impronta": "00fd91edeb95ce0c67d5382a9ced4a0b1c52e5c39e12269feb7040f98da1c0b2",
+    "stato": "eseguito",
+    "uscita": "7 Some(\"dati/nuovo.txt\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-password": {
+    "impronta": "8baf900339700a1be49ca804874079e6cc548a1969e27e7bf134473a223755ec",
+    "stato": "eseguito",
+    "uscita": "true\nCodice 1234",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-crea": {
+    "impronta": "6e29207ffc083055978fc2e472fedb247a646f8e8253d4e7ef6c45c2f01699e8",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-cartella": {
+    "impronta": "14b26419cc004aaf901de771add34144a735f292d9b16eccfe51880d3824c72d",
+    "stato": "eseguito",
+    "uscita": "<nil> <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-elenca": {
+    "impronta": "fdce011a4fdb675db6ef4a3f35baa64e8a07fbc88292a0db162962a609a91f5c",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 0\nimmagini/ 0 0\nleggimi.txt 90 79\ndati/rubrica.csv 623 315\ndati/nota.txt 43 43\nimmagini/logo.png 3582 3496",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-leggi": {
+    "impronta": "ec3560b0e67e12c2e0c96466db406ef5ef234dcb575c36f145369991964a9bee",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-estrai": {
+    "impronta": "fe5d4dc6964c4bcb3ea04e5b589f7a7881bb90e23c57d236d85623b66f0eb353",
+    "stato": "eseguito",
+    "uscita": "90 true false",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-memoria": {
+    "impronta": "dac43b6852d6635a9264f3c181ae3250b7289489eed19d5f08f99550a41901b1",
+    "stato": "eseguito",
+    "uscita": "PK Tre gruppi.",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-gzip": {
+    "impronta": "497e8e2b9dea20fc96639998bf01d6248ea5a1a8ebba5d506109a444a45f8384",
+    "stato": "eseguito",
+    "uscita": "26",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-tar-crea": {
+    "impronta": "e0ca83a98fc27974690011276b1793a3ec6a3e624050a6fb8b893f1bc9890739",
+    "stato": "eseguito",
+    "uscita": "<nil> <nil> <nil> <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-tar-elenca": {
+    "impronta": "c31c5d48905efd21e895a69599dbb3e82ab3104644ae870b4a93a93b2aa9c36c",
+    "stato": "eseguito",
+    "uscita": "dati/ 0 true\nimmagini/ 0 true\nleggimi.txt 90 false\ndati/rubrica.csv 623 false\ndati/nota.txt 43 false\nimmagini/logo.png 3582 false",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-tar-leggi": {
+    "impronta": "f953a70ab42f44024e0dc3f3f787220d2d069a220c41e7c5dedaae90890508ab",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-aggiungi": {
+    "impronta": "bb070147f939eb17f38f859811189df8d826b79e8bae9b51759be746b87feef3",
+    "stato": "eseguito",
+    "uscita": "<nil> 7",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.bash-tar-escludi": {
+    "impronta": "ab4fd82236a57a2c6692c539b48613e526ea238b9fbaf42fe50be500f843a4b5",
+    "stato": "eseguito",
+    "uscita": "progetto/\nprogetto/leggimi.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.bash-tar-leggi": {
+    "impronta": "11109c146c9536aa990e237c39744e4cb216c5a31558c9c23ba0cdeb52541020",
+    "stato": "eseguito",
+    "uscita": "Tre gruppi, otto contatti, sette chiamate.\n9",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.bash-tar-formati": {
+    "impronta": "1c7a1a6b43d425e8b717ecb9d9bb367b23e902f8efb628f0abd5953a68f57695",
+    "stato": "eseguito",
+    "uscita": "progetto/\nprogetto/\nprogetto/",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.ps-zip-net": {
+    "impronta": "d34ee4bb6306995157d47acb70c80bdb7f798d6ce093acb6da6f83c7574144b5",
+    "stato": "eseguito",
+    "uscita": "dati/ 0\nimmagini/ 0\nleggimi.txt 90\ndati/rubrica.csv 623\ndati/nota.txt 43\nimmagini/logo.png 3582",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-zip-slip": {
+    "impronta": "e1f5b5cb860a42002b04bddf0927a85a4994dd4f337828b7a80b0fc6d28f9d82",
+    "stato": "eseguito",
+    "uscita": "['assoluto.txt', 'dati/ok.txt', 'fuori.txt']\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-zip-slip": {
+    "impronta": "3d94eeef971363309097f305f72d9ae1c7d5342fcdcae54cce7a56ecaae3abaf",
+    "stato": "eseguito",
+    "uscita": "dati/ok.txt ok\n../fuori.txt rifiutata",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.cs-zip-slip": {
+    "impronta": "7e157f1f54f2e3e96923733df2340d0a358d8f47ff412222360f9d7ef8033f44",
+    "stato": "eseguito",
+    "uscita": "voce rifiutata\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.rust-zip-slip": {
+    "impronta": "baa9a3f961e7dcad1bae3fd24a7cbd6552afdf64d849757a1404034764b4460e",
+    "stato": "eseguito",
+    "uscita": "dati/ok.txt true\n../fuori.txt false",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-zip-slip": {
+    "impronta": "e859c1e33b63026c9ac089b31e8833bfed5e343bdb59fbfe1987e058958b86fb",
+    "stato": "eseguito",
+    "uscita": "dati/ok.txt true\n../fuori.txt false\n/assoluto.txt false\na/../../b.txt false",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-bomba-zip": {
+    "impronta": "d67763f9242c9994e006f393ff20a3c02026c138808646ff4bf118f220b318b5",
+    "stato": "eseguito",
+    "uscita": "True True\ntroppo grande",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "archivi.js-bomba": {
+    "impronta": "14e542f220322d8075614b368b0c94d7bd4cf23111862335f433cf7bec707544",
+    "stato": "eseguito",
+    "uscita": "true [ 'nota.txt' ] 10000004",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "archivi.go-bomba": {
+    "impronta": "cfbcc373ee6d1996cc9153636d8b147beeeb37b59d770b195d0a9926c02a5f41",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "archivi.py-tar-filtro-sicurezza": {
+    "impronta": "c15579d30c7048227b2cc9064902fb3d4a255124e12169fa24e41a578180ac0b",
+    "stato": "eseguito",
+    "uscita": "../fuori.txt OutsideDestinationError\nponte LinkOutsideDestinationError",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

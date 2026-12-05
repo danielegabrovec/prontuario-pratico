@@ -1,0 +1,2294 @@
+{
+  "pytorch.ricetta-prevedi": {
+    "impronta": "5b34650b00e00ada0ba85b9d34ad99fef3a42be03ae901b2397a61801b62f5d4",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3]) [1.0, 1.0]\ntorch.Size([2])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-dispositivo": {
+    "impronta": "6b8d2e0874139e4d1f1e6e2535fb2df20980566df3870a7d0247b5902a29990c",
+    "stato": "eseguito",
+    "uscita": "True torch.Size([4, 1])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-conversioni": {
+    "impronta": "b944f451f2206569aad420d8c58cbf791545203f4311a1422efdf9f32b9a36e9",
+    "stato": "eseguito",
+    "uscita": "[2. 4.] float32\n[3.0, 5.0] list\n(2, 2) torch.float64",
+    "strumento": "Python 3.13.17 + numpy 2.5.5 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-valuta-lotti": {
+    "impronta": "2522fe9c5f9b67fb66b26cbcbe7ed58485351bc250b6a1388f9b343801d8fd9a",
+    "stato": "eseguito",
+    "uscita": "1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-minimi-quadrati": {
+    "impronta": "c3ec3b069dd05591d8724cea9ae8080675ade3f534ac40af1b2fc6eb026a6961",
+    "stato": "eseguito",
+    "uscita": "[3.0, 1.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-distanze": {
+    "impronta": "9e36f445fc12b1320e8e39f245c524e6b5c9ba27241f35d3684db7e051dd9e65",
+    "stato": "eseguito",
+    "uscita": "[0.0, 5.0]\n[1.0, -1.0]\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-storico-perdita": {
+    "impronta": "ab8a10c2981ac006d44244d8417d80322c720fcd390c3fad080a164f43029ff6",
+    "stato": "eseguito",
+    "uscita": "30 True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-grafico-perdita": {
+    "impronta": "9d81afd13864d80d8d53b363e5e288b26ef5d6dc5ea09942c84eeb448a3709ea",
+    "stato": "eseguito",
+    "uscita": "30 True",
+    "strumento": "Python 3.13.17 + matplotlib 3.11.2 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-classificatore": {
+    "impronta": "3737879f61d9642ad432276a90096177468e32d1e145b62451cf65262453d045",
+    "stato": "eseguito",
+    "uscita": "1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-import": {
+    "impronta": "024684097ac48241ebcc209175046345eab60d8bac7640c7c1c9781176e0bfb6",
+    "stato": "eseguito",
+    "uscita": "Tensor Linear DataLoader",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-versione": {
+    "impronta": "6b3ffd32e4445e6219d0a2e39df99129c19266dd3221dab4a96ff57da3bee92c",
+    "stato": "eseguito",
+    "uscita": "2.15.0+cpu\n0.29.2+cpu",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-dispositivo": {
+    "impronta": "a99e36f1404b27f4439630bbb9b40f2d3ca01d7d0eda998d07b1ba0fc64030aa",
+    "stato": "eseguito",
+    "uscita": "cpu cpu",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-to-device": {
+    "impronta": "49a4fa3c1d48132ce764aec9695943c364c36fa516751b6658211df705c92fa7",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-seme": {
+    "impronta": "489a4bf3385fabad8d6805bbf0c543d03ad839d591a0eeb5fe779ca540e527ed",
+    "stato": "eseguito",
+    "uscita": "True\n[0.4963, 0.7682, 0.0885]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-generatore": {
+    "impronta": "95eed53aa3c43183bc52326573ef713e22da3f0878423c2a9db93e23a4060a8d",
+    "stato": "eseguito",
+    "uscita": "[2, 4, 3, 0, 1]\n[2, 4, 3, 0, 1]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-thread": {
+    "impronta": "3610942ed7f1852fafec6404d73cbaabb3c5bdcab1405c74d6d5e16a9e6a519a",
+    "stato": "eseguito",
+    "uscita": "2\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-tipo-predefinito": {
+    "impronta": "ba2579e199f24bfb7932f71cfcee0d409a965fa9e60c70338f787c47131bab23",
+    "stato": "eseguito",
+    "uscita": "torch.float32\ntorch.float32 torch.int64",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-set-dtype": {
+    "impronta": "2fc240a187e284deaa6ec8c56a221005f5db995a8ccf49df63a240fbb1335748",
+    "stato": "eseguito",
+    "uscita": "torch.float64 torch.float64\ntorch.float32",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-printoptions": {
+    "impronta": "f341d567e56edcbc69d648301ff63c853a58dcf441ef55a039b977e136ef7128",
+    "stato": "eseguito",
+    "uscita": "tensor([0.3333, 0.6667])\ntensor([0.33, 0.67])\ntensor([0.3333, 0.6667])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-is-tensor": {
+    "impronta": "a0c2da1292fea0dbeb0c3f460740673b4b5e809dccef1b35c52bbcb05128c346",
+    "stato": "eseguito",
+    "uscita": "True False\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avvio-deterministico": {
+    "impronta": "7bdd191a9a54b401e47d5f5299b28b623e9791299f559cf919532d8fcff7a3e6",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-lista": {
+    "impronta": "7dc1a24dc23e749e937d4a63525890ae0a5eb677b8de05c0584acbdd83080b74",
+    "stato": "eseguito",
+    "uscita": "tensor([[28, 30],\n        [25, 27]])\ntorch.Size([2, 2]) torch.int64",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-zeri-uni": {
+    "impronta": "47c178dcfff333c81624fc4b4eb7b1dfa5d2ce546358565f0243f3b495414c0e",
+    "stato": "eseguito",
+    "uscita": "tensor([[0., 0., 0.],\n        [0., 0., 0.]])\ntensor([1, 1, 1], dtype=torch.int32) torch.int32",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-full": {
+    "impronta": "016fd6190f6984b07d01dda353cefd94e322e6133533a3610c4dcc93483ddd0e",
+    "stato": "eseguito",
+    "uscita": "[[7, 7], [7, 7]] torch.int64\n[0.5, 0.5] torch.float32",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-arange": {
+    "impronta": "3cb37582c46292ab6ebd136d51363a9997ff30f4f70e3b1517611fbf36d7b07e",
+    "stato": "eseguito",
+    "uscita": "tensor([0, 1, 2, 3, 4])\ntensor([2, 5, 8])\ntensor([0.0000, 0.2500, 0.5000, 0.7500])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-linspace": {
+    "impronta": "828283d25e9daae2b418b1eacee08425c1adab2408e284759a9376d57849a70f",
+    "stato": "eseguito",
+    "uscita": "tensor([0.0000, 0.2500, 0.5000, 0.7500, 1.0000])\ntensor([  1.,  10., 100.])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-eye": {
+    "impronta": "ffa2479fc44d83c95c10ba6b4663f282eb9c0966310a9c0f206224b8a787bfcf",
+    "stato": "eseguito",
+    "uscita": "tensor([[1., 0., 0.],\n        [0., 1., 0.],\n        [0., 0., 1.]])\ntensor([[1, 0, 0],\n        [0, 2, 0],\n        [0, 0, 3]])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-rand": {
+    "impronta": "12b76b49b214cf9dae155a0f020e268e798702eb83e41a8061c47701d76315c6",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3]) True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-randn": {
+    "impronta": "1e95cf6651989f27598d14e5409d81a34cca01437bee54081ac9059664f99db5",
+    "stato": "eseguito",
+    "uscita": "0.0 1.0\ntorch.Size([3])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-randint": {
+    "impronta": "dd15a508ecee472443d770fa99eb92ec456c39380e3b96fffd1177eec724a8ab",
+    "stato": "eseguito",
+    "uscita": "torch.Size([5]) True True\n[0, 1, 2, 3]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-like": {
+    "impronta": "27878276a5bcd412ae30464dc7f4dea252b22affd312ed77daf06e2689422958",
+    "stato": "eseguito",
+    "uscita": "tensor([[0., 0.],\n        [0., 0.]])\n[[9.0, 9.0], [9.0, 9.0]]\ntorch.int64",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-empty": {
+    "impronta": "f4efac2691adff80b220f482b20da4c933ff741eb48ca2ea158cd2305f31a324",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3]) 6.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-scalare": {
+    "impronta": "1e03b1f13b159cfbb986acbbd93f54c826ee141c70e4d0851608f17cd8842743",
+    "stato": "eseguito",
+    "uscita": "torch.Size([]) 0 3.5",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-forma-info": {
+    "impronta": "711b4615c8f02caa9990eae0ca269537297dd05e8d4d92109a487021f79d9599",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3, 4]) 3 4\n3 24",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-dtype": {
+    "impronta": "d95b9be029c5bcb56472d1677bef0080b96ca766965711e80002d51baae1fc98",
+    "stato": "eseguito",
+    "uscita": "torch.float64 torch.bool\n1 8",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-converti-dtype": {
+    "impronta": "00697bcbd63101f4f0a6f9d786019811324d86a42650734a380d5bda07819314",
+    "stato": "eseguito",
+    "uscita": "[1, -1, 3]\ntorch.float64 [True, True, True]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-item-tolist": {
+    "impronta": "2f14bc119ddde73f63e5cf56fc5e3a52f4bba6707016e7788cfc4171bd829424",
+    "stato": "eseguito",
+    "uscita": "10 [[1, 2], [3, 4]]\nerrore",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-numpy": {
+    "impronta": "76d5b52d048031f694a400a4fb1ee4f91bf1d7354ee992f585e2016498bd9e6a",
+    "stato": "eseguito",
+    "uscita": "[99.0, 2.0, 3.0]\n[99.0, 2.0, 3.0] float64",
+    "strumento": "Python 3.13.17 + numpy 2.5.5 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-clone": {
+    "impronta": "81a1c5aec856e5b2cebde5d9767243458bd1ae3fe67a3bb754d47690f74a921f",
+    "stato": "eseguito",
+    "uscita": "[100, 2, 3] [1, 2, 3]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-triangolare": {
+    "impronta": "442cc2bca8aab237a2a6e0b7ce9764ca43ae1a7c430ffd27ae2e5112e5a5ad23",
+    "stato": "eseguito",
+    "uscita": "tensor([[1., 0., 0.],\n        [1., 1., 0.],\n        [1., 1., 1.]])\n3.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-meshgrid": {
+    "impronta": "ac0449c036d42569b27c42f9962030cc5c126a319bcd4150b5544d049a1d7a22",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 2]) [[0, 0], [1, 1], [2, 2]]\n[[10, 20], [10, 20], [10, 20]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tensore-as-tensor": {
+    "impronta": "093ea83724936cbac08633a492f71066191133262c704c08e2c8859267147d59",
+    "stato": "eseguito",
+    "uscita": "[9.0, 2.0] [1.0, 2.0]\ntorch.float32",
+    "strumento": "Python 3.13.17 + numpy 2.5.5 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-reshape": {
+    "impronta": "7219df5b46163e3f83832475c9b80b82f446645e37aa8496b0150214e9ea770c",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 4])\ntorch.Size([2, 6])\ntorch.Size([2, 6])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-view": {
+    "impronta": "34abb6491327992971c6062aaef87ab0f6595e40be312e500cb83d8d96b54a50",
+    "stato": "eseguito",
+    "uscita": "[99, 1, 2, 3, 4, 5]\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-contiguous": {
+    "impronta": "4dd95b7605748a620d92f94848665c95304bc7a0481c2ef0bdee87e1f5eddab6",
+    "stato": "eseguito",
+    "uscita": "False\nview fallisce\n[0, 3, 1, 4, 2, 5]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-flatten": {
+    "impronta": "daaa421bb4e357ea0a77231bdff4da77328e324201d041e8b5c4e9f55eef84da",
+    "stato": "eseguito",
+    "uscita": "torch.Size([384])\ntorch.Size([8, 48])\ntorch.Size([8, 48])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-transpose": {
+    "impronta": "49dd89078592dde2cf10452647704e6c0fee6806c217b44de8817a3ccc1cd3d7",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 2]) torch.Size([3, 2])\ntorch.Size([5, 3, 2])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-permute": {
+    "impronta": "c187ca90db8bbfcaf666e593f43e61a7215909a6a6e6be3da1b148521bef68ff",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3, 32, 48])\ntorch.Size([2, 3, 32, 48])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-unsqueeze": {
+    "impronta": "6d895869ed15107d3ae13e5fbe15acf0db4ba58c6f8e9422127611a0995badce",
+    "stato": "eseguito",
+    "uscita": "torch.Size([1, 3]) torch.Size([3, 1])\ntorch.Size([3, 1]) torch.Size([1, 3])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-squeeze": {
+    "impronta": "44f28d72d720af564a70af0aeea933809cd78348bc861dacc94f8e7d388707a8",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 2])\ntorch.Size([3, 1, 2])\ntorch.Size([1, 3, 1, 2])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-expand": {
+    "impronta": "1777fe07a58f5c1198ada62661d4fb6ab591ae85b24386749943cbd3eab5f664",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 4])\n[3, 3, 3, 3]\n[[1, 1], [2, 2], [3, 3]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-repeat": {
+    "impronta": "e920f776a8f640e9128b56d9ff41c3e05493a9d871e236fce3e591090ffb4d67",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 1, 2, 1, 2]\ntorch.Size([2, 4])\n[1, 1, 2, 2]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-cat": {
+    "impronta": "122a2accb4dea627e05b4fa8c684c9b8f0cb0a3af8aba9a52b96c58ef21ce655",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 3])\ntorch.Size([2, 6])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-stack": {
+    "impronta": "28c2c9872539c1d350117eeaa39efb7abe45396f549bf5a35fd64994d9eb295a",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3])\n[[1, 4], [2, 5], [3, 6]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-chunk": {
+    "impronta": "e80246cc683135e1872342e8572e9009de9c37f207514eae220d8394675b5c5e",
+    "stato": "eseguito",
+    "uscita": "[[0, 1, 2, 3], [4, 5, 6, 7], [8, 9]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-split": {
+    "impronta": "4bfd783f8efffcba4d31fa2eff97c5d6722b25bc5678f4db7b7fdff4dfc6abf8",
+    "stato": "eseguito",
+    "uscita": "[[0, 1, 2, 3], [4, 5, 6, 7], [8, 9]]\ntorch.Size([3]) torch.Size([7])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-unbind": {
+    "impronta": "0ee1c326c348a1a989bda1599ef560fd918f64b6764402cda470f17d5d38898d",
+    "stato": "eseguito",
+    "uscita": "2 [3, 4, 5] 3",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-flip-roll": {
+    "impronta": "24ada6614dc9b779baffe70412b1a893a7e620e7565e98c8f717bf05d64a05c2",
+    "stato": "eseguito",
+    "uscita": "[4, 3, 2, 1]\n[4, 1, 2, 3]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.forma-rot90": {
+    "impronta": "5bcd39a0338e841a0c152aa726c50af544e819e60729ddb1b8959d1af9b633eb",
+    "stato": "eseguito",
+    "uscita": "[[2, 4], [1, 3]]\n[[4, 3], [2, 1]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-leggi": {
+    "impronta": "2c49af4dc2f0f943a77a7cee94c4c4826a77b9157db5ee75d5645ed054a970f2",
+    "stato": "eseguito",
+    "uscita": "[10, 11, 12] 22 22",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-slice": {
+    "impronta": "6372dee49dbd2b44e20212ec6242c9ff7b2f5ff03e68007e6ef4b418c21459cf",
+    "stato": "eseguito",
+    "uscita": "[[1, 2], [5, 6]]\n[0, 4, 8] [[0, 2], [8, 10]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-ellissi": {
+    "impronta": "86c78f922b1dc0464dba1baf3fbe3efee61d5f2cd75cb3318187fda3c3affb28",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3])\n[3, 7, 11]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-scrivi": {
+    "impronta": "6437b8eb1abe121575658907e9a57295cec525ce777c8ee21d300e2b9aa45cda",
+    "stato": "eseguito",
+    "uscita": "[[1.0, 1.0, 5.0], [0.0, -1.0, 6.0], [0.0, 0.0, 7.0]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-lista": {
+    "impronta": "43499487bc09ca25fe94218f341ad1007ff0eac61f6c758f69873bd39be5da68",
+    "stato": "eseguito",
+    "uscita": "[40, 10, 10]\n[20, 30]\n[30, 20]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-maschera": {
+    "impronta": "1fc53aef7a2acec7ba8ac91f2f3d8c27baa78c11304cb85d326b805a27ae46fb",
+    "stato": "eseguito",
+    "uscita": "[30, 22, 27]\n[False, True, True, True, False]\n[18, 22, 27]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-masked-fill": {
+    "impronta": "b07c386b09a9c747bbc33f2f06c25c307e01aff044a266c9801398935e34c010",
+    "stato": "eseguito",
+    "uscita": "[1.0, 2.0, 0.0, 0.0] [1.0, 2.0, 3.0, 4.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-where": {
+    "impronta": "e474d5b783d9f1d31a0fb10119cecfdf68afc16e8501b1c796fed2a9b70e81b6",
+    "stato": "eseguito",
+    "uscita": "[0.0, 0.5, 3.0]\n[-1, 1, 1]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-nonzero": {
+    "impronta": "9f1d293e781a7f2821df203e30109330ef93126d255d65af6e64db0c35c9605f",
+    "stato": "eseguito",
+    "uscita": "[[0, 1], [1, 0]]\n[0, 1] [1, 0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-gather": {
+    "impronta": "e7a2542c29ffedcbccbd742b58edaead369e1a7354fa30f5fdc4a24919aa1e0f",
+    "stato": "eseguito",
+    "uscita": "[[0.75], [0.5]]\n[0.75, 0.5]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-scatter": {
+    "impronta": "da81659d8f985903db915b4b7e77283e8d9dd3d6ad67f9825a3e795ed5ec7bf9",
+    "stato": "eseguito",
+    "uscita": "[[0.0, 0.0, 1.0], [1.0, 0.0, 0.0], [0.0, 1.0, 0.0]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-one-hot": {
+    "impronta": "85fdd805f07d03fec1f7cb55abd3bc668cf61812293364032b6589c9eef7431a",
+    "stato": "eseguito",
+    "uscita": "[[1, 0, 0], [0, 0, 1], [0, 1, 0]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-sort": {
+    "impronta": "d96dcc8f0c73a12c2e4596d80c4fad99552ecf563d27b5ed4d1f53bb6cd5c529",
+    "stato": "eseguito",
+    "uscita": "[30, 20, 10] [0, 2, 1]\n[1, 2, 0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-topk": {
+    "impronta": "df354ba0ecbd10fef00f15bdd8d9e5246292175f8d91c250a8ff6bb201350adf",
+    "stato": "eseguito",
+    "uscita": "[0.75, 0.5] [3, 1]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-unique": {
+    "impronta": "e0015b327253502485cbf9653ac3c4a14d6470eaf8f5281d95e35ef45cfa57eb",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 3] [2, 1, 3]\n[0, 2, 1, 3]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.indice-searchsorted": {
+    "impronta": "792ffaa7ae685b5221aee94de6eda13fb28d9a4ba999d6a5e9d9306c23dd461a",
+    "stato": "eseguito",
+    "uscita": "[0, 1, 2, 3]\n[0, 1, 2, 3]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-aritmetica": {
+    "impronta": "db26009834269b40cf1f8feb55baded84c01dbcd4b2f48319560a192cc7f86eb",
+    "stato": "eseguito",
+    "uscita": "[5.0, 7.0, 9.0] [4.0, 10.0, 18.0]\n[1.0, 4.0, 9.0] [4.0, 2.0, 2.0] [0.0, 1.0, 2.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-funzioni": {
+    "impronta": "7567983f42c32393a2086d3cf411a67330fb501bc839e1701ab24e2cbfb7d5e6",
+    "stato": "eseguito",
+    "uscita": "[1.0, 2.0, 3.0]\n[1.0]\n[1.0, 3.0, -0.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-clamp": {
+    "impronta": "56ee39a426bdd7375eaf39719721b00c7e750005fc846da0c81893f4ddbd5af6",
+    "stato": "eseguito",
+    "uscita": "[0, 0, 5, 10]\n[1, 1, 5, 12]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-broadcasting": {
+    "impronta": "538f7a45da0682285b97d084ec5ab6cf7e766732bde295190e427953f066a91a",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 4]) torch.Size([3, 4])\ntorch.Size([3, 4])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-errore-forme": {
+    "impronta": "91c90352715b7541b58a21d6e09744018a5781576a410870c53eb9733f19b210",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3]) torch.Size([4])\nTraceback (most recent call last):\n  File \"<tmp>\\voce.py\", line 6, in <module>\n    print(a + b)\n          ~~^~~\nRuntimeError: The size of tensor a (3) must match the size of tensor b (4) at non-singleton dimension 0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-matmul": {
+    "impronta": "a7bfbf884d964baac3f1ba98629050b5da37a555bb2c34194ab328506e83b9bf",
+    "stato": "eseguito",
+    "uscita": "[[2.0, 1.0], [4.0, 3.0]]\n[3.0, 7.0] 2.0\ntorch.Size([5, 2, 4])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-einsum": {
+    "impronta": "488345d44d019c8901b71a69069ec67e8c94e1c310305102bd588f51865903b4",
+    "stato": "eseguito",
+    "uscita": "[[7.0, 10.0], [15.0, 22.0]]\n5.0\n[4.0, 6.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-somma-media": {
+    "impronta": "5b8a814276f757914953d06815ec7ba76e75232b664b3c188f732cf582bbe895",
+    "stato": "eseguito",
+    "uscita": "21.0 [5.0, 7.0, 9.0] [2.0, 5.0]\ntorch.Size([2, 1])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-max-argmax": {
+    "impronta": "13e443d394b120aeb12a26f0ab6b9ad0296a7e4b71ac42c18cf82a094a7114bb",
+    "stato": "eseguito",
+    "uscita": "[0.75, 0.5] [1, 0]\n[1, 0] 0.75",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-std-var": {
+    "impronta": "4bf5cbb109e36f0ef3f9766477605280369e105999cf182a11d80a022f1cc63d",
+    "stato": "eseguito",
+    "uscita": "2.1381\n2.0 4.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-cumsum": {
+    "impronta": "56fce0e7f734cccf5531189ad8cba3a8862c658b3031202f407b0e7102f8f261",
+    "stato": "eseguito",
+    "uscita": "[1, 3, 6, 10]\n[1, 2, 6, 24]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-confronto": {
+    "impronta": "58a9bbd1a4ba5d5fef0258ee26dc9a82092d9423410c3a0004f179bb0f34ce8f",
+    "stato": "eseguito",
+    "uscita": "[False] True\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-in-place": {
+    "impronta": "2cce42ad66fc9b00d361039b97575ade9daf579cbbd6527fb05837c15d0f72cf",
+    "stato": "eseguito",
+    "uscita": "[4.0, 6.0] [11.0, 12.0]\n[0.0, 0.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-softmax": {
+    "impronta": "599d858c979137a5ee265201d72affc6212f017eee69312aaf7be246d6fb06f4",
+    "stato": "eseguito",
+    "uscita": "[0.333, 0.333, 0.333]\n[1.0, 1.0] 2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-norma": {
+    "impronta": "ceeaae88f9865434f00b038f98b3b4feaffed2082b76bd40c2727918c35aa40a",
+    "stato": "eseguito",
+    "uscita": "5.0 7.0\n[5.0, 10.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-promozione-tipi": {
+    "impronta": "a6102b4f0d1116987227699e4a825f22fa42a1c717ea983da5d1ae62b07d3f71",
+    "stato": "eseguito",
+    "uscita": "torch.float32 torch.float32 torch.float32\ntorch.int64 torch.bool\ntorch.float32 torch.float32",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.op-risolvi-sistema": {
+    "impronta": "4f478e2be2c55f8725f945938a195b8294fece8036aa8e40b212c46635b27f23",
+    "stato": "eseguito",
+    "uscita": "[0.8, 1.4]\nTrue 5.0\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-requires-grad": {
+    "impronta": "6164482ddb9bbd826598e5ad835eb79b73a24ac0d135bf4a1f05a20d711ca3ef",
+    "stato": "eseguito",
+    "uscita": "True True True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-backward": {
+    "impronta": "bdda7880f96ae3fbbcd8cd2335629f05d0e8d3cd1847cd6a32d1a83639e866be",
+    "stato": "eseguito",
+    "uscita": "8.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-piu-variabili": {
+    "impronta": "e3657c031b3d681a02e5ee534d46b22ffa23faaa045d20a03a3819e70143bae6",
+    "stato": "eseguito",
+    "uscita": "-18.0 -6.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-accumulo": {
+    "impronta": "630b23c482b78dc24c6595d1b5b7f2f8a2e629538ccf651ebfee1415b5b05151",
+    "stato": "eseguito",
+    "uscita": "6.0\n2.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-non-scalare": {
+    "impronta": "afabdced36714f0b5a635d27669d2eb5d39c39ea4a9acf8eceac53a81e6ba3f0",
+    "stato": "eseguito",
+    "uscita": "[2.0, 4.0, 6.0]\n[2.0, 0.0, 6.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-autograd-grad": {
+    "impronta": "a29803fae7a041cac22c36d2d5c00d4cc50a8347414d3e4550e8149814c06751",
+    "stato": "eseguito",
+    "uscita": "12.0 12.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-no-grad": {
+    "impronta": "8b139c9fd21b134fb5a2b4eefea4caac5633079c9eb7174f18f3ac2af61cf337",
+    "stato": "eseguito",
+    "uscita": "False True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-inference-mode": {
+    "impronta": "bda2a0176af3bad502e73e40f606a105c7b5f9fabb6ebcb37633f6138ad4f5dc",
+    "stato": "eseguito",
+    "uscita": "[2.0, 2.0, 2.0] True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-detach": {
+    "impronta": "f5937b339a265dd9ec14c55fe763a9b990bba675dbd74876f0276ee99a03b532",
+    "stato": "eseguito",
+    "uscita": "False [2.0, 4.0]\n[2.0, 4.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-foglie": {
+    "impronta": "c7c63d30dd0578ed65912b7027f2c59c9d6c01cd46359df6e7300c5bfb080a37",
+    "stato": "eseguito",
+    "uscita": "True False 12.0 36.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-retain-graph": {
+    "impronta": "21ec20c6770e4e65bf8658260c2a8fe62d659b48891da57f7d1e9779ea445204",
+    "stato": "eseguito",
+    "uscita": "6.0\ngrafo già liberato",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.grad-errore-richiede": {
+    "impronta": "2a2db5f94d628ddcae1d850dc56d4994b503cb8eea2352c7979e64e0bcf2a611",
+    "stato": "eseguito",
+    "uscita": "manca requires_grad",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-classe": {
+    "impronta": "32a02fffe2f55af0bea921223fd82f038630c854272ec7f6de63fed876aa3e5c",
+    "stato": "eseguito",
+    "uscita": "torch.Size([5, 3])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-linear": {
+    "impronta": "9d1bd590122ffc13b19ca5555a62910630b2de1bc1893167fbb3cc2f2142c814",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3]) torch.Size([2])\ntorch.Size([10, 2])\ntorch.Size([4, 7, 2])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-attivazioni": {
+    "impronta": "b337c6234f163598967e1ad34d1fa5d83d91165f22e48f327aac3856ecd14d7f",
+    "stato": "eseguito",
+    "uscita": "[0.0, 0.0, 2.0]\n[0.12, 0.5, 0.88]\n[-0.96, 0.0, 0.96]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-sequential": {
+    "impronta": "9c5417edd321b105c67cb58efb42d9856b19124ff2e673169c6e5bd88042104f",
+    "stato": "eseguito",
+    "uscita": "torch.Size([8, 1])\nLinear(in_features=4, out_features=16, bias=True) 3",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-conta-parametri": {
+    "impronta": "2d795a23ada1be7f23c11522610206c34e4339eea128ddf01006377f4347da90",
+    "stato": "eseguito",
+    "uscita": "97 97",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-named-parameters": {
+    "impronta": "a6002de5c4cce8768f71f9df0f3de3b80a15919a781c04d7932facc0c58e2773",
+    "stato": "eseguito",
+    "uscita": "0.weight (3, 2)\n0.bias (3,)\n2.weight (1, 3)\n2.bias (1,)",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-children-modules": {
+    "impronta": "15d2643b3e5290b2c0fd59e42beb4cca5662101c225322e1d15b09fc9567729d",
+    "stato": "eseguito",
+    "uscita": "3 5\n2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-modulelist": {
+    "impronta": "40ab5c311f411b2a813f75a414fb059fb806ce961056b326fecfd990c7f0011f",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-parameter": {
+    "impronta": "3d3450004e0d0908d8de2f1fc0486d6f66fe4d42a6f14407dc3406fd081ca576",
+    "stato": "eseguito",
+    "uscita": "['fattore'] [3.0, 5.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-dropout": {
+    "impronta": "0997cb5f4fc3f23d90b0b44378dbdf6fe6087752b79c6f2b7f883ad4423dd34b",
+    "stato": "eseguito",
+    "uscita": "True\n[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-init": {
+    "impronta": "5b8bf8669ffa2f695b056552e53b0422d4edd3793b973c8ad8e7db9e238e7d97",
+    "stato": "eseguito",
+    "uscita": "[[0.5, 0.5], [0.5, 0.5]] [0.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-normalizzazione": {
+    "impronta": "ecced6c3cd794847121930a4d3e8c7cd1fe51562bca02ecc8abae098abbdcc7b",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 4]) True\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.modulo-stampa": {
+    "impronta": "45c1903007d0104300c739bc9103fab6eb3e720f1247b4053c3ea467b8e041aa",
+    "stato": "eseguito",
+    "uscita": "Sequential(\n  (0): Linear(in_features=4, out_features=8, bias=True)\n  (1): ReLU()\n  (2): Linear(in_features=8, out_features=2, bias=True)\n)\n4 2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.perdita-mse": {
+    "impronta": "8dfaadd5e1ed7856fb7dfcaeda6d1229641a9d925164ac3004210a6093f416c0",
+    "stato": "eseguito",
+    "uscita": "1.6667\n1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.perdita-cross-entropy": {
+    "impronta": "eef885de69497c1bdf31261f4f99edf9066cf7f60daed8ae5f760444ec533000",
+    "stato": "eseguito",
+    "uscita": "0.1672",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.perdita-bce": {
+    "impronta": "e446e3dd75ba15a52173f28ff3bff035564b936b23a453ae62fc421a9766e28e",
+    "stato": "eseguito",
+    "uscita": "0.3778\n[1, 0, 0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.perdita-pesi-classi": {
+    "impronta": "3ff5312fba02e751700841f21b645f5ed17099b82d745acc57dd24002d82d724",
+    "stato": "eseguito",
+    "uscita": "[0.1269, 0.3133]\n0.2201 0.2822",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.perdita-huber": {
+    "impronta": "64174420ab7bc344eca97076aae0d9f07734e25ae2f292422dde66f17eb89e3c",
+    "stato": "eseguito",
+    "uscita": "25.0625\n2.40625\n2.40625",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ottim-sgd": {
+    "impronta": "11872a7c6ddffe8165b32b50548214ef04ef92cbab0bbdea1e84376a8f884fb5",
+    "stato": "eseguito",
+    "uscita": "2.56",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ottim-adam": {
+    "impronta": "035e3dcdd9b136510f72a888497c8d04b357b7b4ff3874d3e8f57d29e8c3162d",
+    "stato": "eseguito",
+    "uscita": "AdamW 0.01\n2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ottim-gruppi": {
+    "impronta": "ffcad43aa951f01252f52bc23e38788744ed3146a519937df71ff8f4777d80c8",
+    "stato": "eseguito",
+    "uscita": "[1e-05, 0.01]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ottim-scheduler": {
+    "impronta": "b1de8c6f85d5de263a0a7d64b210a1d5136584b85490759186fae9fdd834be17",
+    "stato": "eseguito",
+    "uscita": "0 [0.1]\n1 [0.05]\n2 [0.05]\n3 [0.025]\n4 [0.025]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ottim-clip-grad": {
+    "impronta": "5067d6279e8d276277a43fd70ee9df307dab58e3ae6bc0a34ea44b16835ee3cf",
+    "stato": "eseguito",
+    "uscita": "True 1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-ciclo": {
+    "impronta": "9adec0291d3bbefcad19f2f45a33767dcdbe7f6ff0da110c3bea10c4bc54e38c",
+    "stato": "eseguito",
+    "uscita": "3.0 1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-lotti": {
+    "impronta": "dbb019398c93e10167b9db0a28b50ad3b5b922aeef7cd51685b9f8eb8c31fa25",
+    "stato": "eseguito",
+    "uscita": "2.0 -1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-train-eval": {
+    "impronta": "b434ef8502918420f66cb8beabe101bd5df707719cf4d992cf30ff414181d30c",
+    "stato": "eseguito",
+    "uscita": "True True\nFalse False\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-valuta": {
+    "impronta": "36c64ff4de1ddbaf25033140981125185ad8cc37a334f18bb50c10b3f53823b4",
+    "stato": "eseguito",
+    "uscita": "False True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-accuratezza": {
+    "impronta": "73c3878ebc0ce1fdac74dfe08d737a1073979c59e0c397896d383862e3c5f73c",
+    "stato": "eseguito",
+    "uscita": "[0, 1, 0, 2]\n0.75",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-precisione-richiamo": {
+    "impronta": "6cc02c771a2c70819082fba2035a125c97652b6dc8a8d53d308fe6ccc2360c2e",
+    "stato": "eseguito",
+    "uscita": "2 1 1 0.667 0.667",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.addestra-early-stopping": {
+    "impronta": "43460f0733028f77cb0110d2c26f7217e5f8c4a2c46d7d1d78ccddc0b5f745cd",
+    "stato": "eseguito",
+    "uscita": "stop all’epoca 4 migliore 0.6",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-tensor-dataset": {
+    "impronta": "4565c9e802a6e34c503fe0c12ecfbc9e92d2aaf618a7500704f7cb938838c2fc",
+    "stato": "eseguito",
+    "uscita": "5\n(tensor([4., 5.]), tensor(0))",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-dataset-proprio": {
+    "impronta": "1435ebd0e9a100a0d1c14968e02b4b817ceec02b70da751ea952efc639992f03",
+    "stato": "eseguito",
+    "uscita": "6 (tensor([3.]), tensor([9.]))",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-dataloader": {
+    "impronta": "47500be15d341e2061b5c4de5fc70958f0b41baf2f5867061e8a69c28f57f888",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 1]) [0, 1, 2, 3]\ntorch.Size([4, 1]) [4, 5, 6, 7]\ntorch.Size([2, 1]) [8, 9]\n3 2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-shuffle-seme": {
+    "impronta": "9d17ea602f6d1252f7c9984775ad9f21346b672cc4d7376841178d375f984980",
+    "stato": "eseguito",
+    "uscita": "True [0, 1, 2, 3, 4, 5]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-random-split": {
+    "impronta": "97a9fa2afed460ab42dd8b9d3db99fce623ed19c369323c9389a868c721f451e",
+    "stato": "eseguito",
+    "uscita": "8 2\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-subset-concat": {
+    "impronta": "7c0d82f21f21436b7e62abc11a023fab763fff943fdced5a708d9443fce6c9ce",
+    "stato": "eseguito",
+    "uscita": "2 8 101",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-collate": {
+    "impronta": "d9360c2b3822fece87a4afff844266f0e112dd8ea47d78895f073f32b28ec6aa",
+    "stato": "eseguito",
+    "uscita": "[[1, 2, 3], [4, 0, 0], [5, 6, 0]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-sampler-pesato": {
+    "impronta": "d055f55c8fd8f0298733eb162a0221ca8a090c3af4d7cf039fbf1c1976fe2ec0",
+    "stato": "eseguito",
+    "uscita": "100 True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.dati-iterable": {
+    "impronta": "c378bff43d52c9f1aaba0769ad858a000cec7f81920c5f5abdbb17d99ab493b3",
+    "stato": "eseguito",
+    "uscita": "[0.0, 1.0, 2.0]\n[3.0, 4.0, 5.0]\n[6.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.trasf-dtype": {
+    "impronta": "416915eb5af6ac4c6358166fef3d8463380639e7991fd9290b50d9fcdd19bdd3",
+    "stato": "eseguito",
+    "uscita": "torch.float32 1.0 torch.Size([3, 2, 2])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.trasf-normalize": {
+    "impronta": "f08114f17f427561ed2252a9403f4a0145928bd8faf43c13595ceb923cbc3b06",
+    "stato": "eseguito",
+    "uscita": "2.0 torch.Size([3, 4, 4])\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.trasf-resize-crop": {
+    "impronta": "6913fc7eeb6d9996bc997d0191c354b370a1ef29251066dd95c1583e9cb7dce9",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 16, 16])\ntorch.Size([3, 20, 20])\ntorch.Size([3, 10, 10])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.trasf-aumenta": {
+    "impronta": "614c62ffc16ca510d5299807f155c1fcfffff31e0d8254818fb882cab5163d74",
+    "stato": "eseguito",
+    "uscita": "[3.0, 2.0, 1.0, 0.0] True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.trasf-nel-dataset": {
+    "impronta": "e873bff1827abd84e6f1ee723beef09e1080881188b4fe455d731e5f3fc804e6",
+    "stato": "eseguito",
+    "uscita": "torch.float32 torch.Size([3, 4, 4]) 2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.trasf-standardizza": {
+    "impronta": "584c7378fac763c780a486f8b352cc942c26b1b0194e97088ac20f99cf9fde8f",
+    "stato": "eseguito",
+    "uscita": "[-1.0, 0.0, 1.0] True\n[[0.0, 0.5]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-state-dict": {
+    "impronta": "c4ebd14e44548c77034900ad524b7563b8606efa759d7ff025514645ceea1dd6",
+    "stato": "eseguito",
+    "uscita": "0.weight (4, 3)\n0.bias (4,)\n2.weight (1, 4)\n2.bias (1,)",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-pesi": {
+    "impronta": "a9011da1a02e84a0c9fcab258cddf5702da42d41c13d7f5d3ef3e6838c00ed59",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-carica-pesi": {
+    "impronta": "10e4955f163fa6ebc88d44709f782c8b247bc412ce287b1a178f1f8a8b5d9929",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-weights-only": {
+    "impronta": "4a1a3a441119aa92d11cf1cc2b8e5ddb4d3941ba727e1fbbd21274b61a4618dd",
+    "stato": "eseguito",
+    "uscita": "rifiutato: contiene una classe\n{'lr': 0.1, 'pesi': tensor([1., 1.])}",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-checkpoint": {
+    "impronta": "d25c63339860aa1934762fb6b16e41f37243c98540b3ff5852282b8b88f26e19",
+    "stato": "eseguito",
+    "uscita": "['epoca', 'modello', 'ottimizzatore']\n3 ['param_groups', 'state']",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-riprendi": {
+    "impronta": "82ba9c3f6983a8aea71356c3d4c0e0ddd5e97c9150eec787f5dfdaa265dc1a3c",
+    "stato": "eseguito",
+    "uscita": "epoca 10\nepoca 11\nepoca 12",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-map-location": {
+    "impronta": "573945614d37f0cb3dd139ac8b9bf46c367dfb33a0bab89f86b6e8d6ef32e9ff",
+    "stato": "eseguito",
+    "uscita": "{'weight': 'cpu', 'bias': 'cpu'}",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-strict": {
+    "impronta": "2181d3737404a3996b2486d571c12116aeaee95caef156d59d3962d92f6a92a1",
+    "stato": "eseguito",
+    "uscita": "['2.weight', '2.bias']\n[]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-buffer": {
+    "impronta": "0ed5bd4ef5002077a23d47c42b056afd8de79a289e80e78d685bd4f86b137e3d",
+    "stato": "eseguito",
+    "uscita": "['peso', 'fattore']",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-modello-intero": {
+    "impronta": "28b8274b0684d67b76b9d37e1384ea27350177d7082d78bfac40c6b3843f5115",
+    "stato": "eseguito",
+    "uscita": "Sequential True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-tensori": {
+    "impronta": "017e523f674f2e9d67f8eed4e7e1d6316b18a5521b478a2b0eb897f954cd9289",
+    "stato": "eseguito",
+    "uscita": "[0.0, 1.0, 2.0] [0, 1, 1]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.salva-copia-pesi": {
+    "impronta": "c7ab929a6f9faddde5a022b37a6ce86aa69b30c77daa6fdcea5b4b3c0013a973",
+    "stato": "eseguito",
+    "uscita": "5.0 True\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-conv2d": {
+    "impronta": "ab86e3821f2c7e3fbfa660a2cbbf980dfd758d8f01313f68912aa33f7b6810b1",
+    "stato": "eseguito",
+    "uscita": "torch.Size([8, 16, 30, 30])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-forma-uscita": {
+    "impronta": "29bb8d04906b0466ac1071d5f5cdbba0c7491a3e8a0d9c4731f7349c29ee12be",
+    "stato": "eseguito",
+    "uscita": "13 13",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-padding-stride": {
+    "impronta": "2ad4c3579d43c9c9f2855de055c345fa6f462040990fbe409e5a2efcfac51b1b",
+    "stato": "eseguito",
+    "uscita": "8\n10\n10\n5",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-pooling": {
+    "impronta": "c38efc603706fbd29ee099c05add527e0dc661abc5e23b761954effe6fc45516",
+    "stato": "eseguito",
+    "uscita": "[[4.0, 5.0], [1.0, 8.0]]\n[[2.5, 1.75], [0.25, 3.5]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-adaptive-pool": {
+    "impronta": "f7d4c640e3babfe9eab8f872d07b00d6298e54d830ae612f8d78c034da641a1d",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 8])\ntorch.Size([2, 8])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-batchnorm2d": {
+    "impronta": "64e20599116c1f9f789a42e17a6d3c666761746b8c3f11e6c89bbfddfe98115d",
+    "stato": "eseguito",
+    "uscita": "True 1.0\ntorch.Size([3]) 1",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-flatten": {
+    "impronta": "15f3385ebfeca2683b8deadd9987d68ab2526f9bab741d2b0d2ddc56c03b1b47",
+    "stato": "eseguito",
+    "uscita": "torch.Size([5, 36])\ntorch.Size([5, 10])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-forma-rete": {
+    "impronta": "0455688ef8e64ccde0af8c0ee779f90f455f1b3120350c6675fa6012e1910e4e",
+    "stato": "eseguito",
+    "uscita": "Conv2d (1, 8, 28, 28)\nReLU (1, 8, 28, 28)\nMaxPool2d (1, 8, 14, 14)\nConv2d (1, 16, 14, 14)\nReLU (1, 16, 14, 14)\nMaxPool2d (1, 16, 7, 7)\nFlatten (1, 784)",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-addestra-sintetiche": {
+    "impronta": "90ed6942e0a0efa6625031dd27339560b073a6ad76ef90968ea40fa718d1ffd3",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-filtro-manuale": {
+    "impronta": "58e1158538111ce1cf32370dfeb35cace46e96970a8c84cabeb18fe123fef49b",
+    "stato": "eseguito",
+    "uscita": "[[3.0, 3.0], [3.0, 3.0]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-conv-trasposta": {
+    "impronta": "85ca85948d9a4077901238c7915efd9f4035c052b09c319f59335f734574cead",
+    "stato": "eseguito",
+    "uscita": "torch.Size([1, 4, 14, 14])\ntorch.Size([1, 8, 14, 14])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-parametri": {
+    "impronta": "0f618685c1dcdb0579b88c01c53a461e4576d414cdb4c8de318780080639c06e",
+    "stato": "eseguito",
+    "uscita": "448 448\n49168",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-1x1-gruppi": {
+    "impronta": "1278232d43f9f7a76491fc6c4a07056a35bc592e803b7f4448cc6272d206171c",
+    "stato": "eseguito",
+    "uscita": "9248 320 2112",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-conv1d": {
+    "impronta": "23cf3a0834107d2be75e49e90fb1b2b9d847284fb95fc583dc8e3e442a86f979",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 8, 100])\ntorch.Size([4, 8, 25])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.cnn-blocco-residuo": {
+    "impronta": "86bea6b854e0e2b3de17190a7b6fcebd577399fcd3aafb72de9b282c22f594d3",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 8, 16, 16])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-embedding": {
+    "impronta": "d27e5ddfb2305f4978901dcc6f12f3b4488427303b3b5ad87c17ce5b3699a718",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3, 4])\n[0.0, 0.0, 0.0, 0.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-vocabolario": {
+    "impronta": "eaa126a5dd3bb44342459500130e248064489389a2e51866a8dc5cc060278287",
+    "stato": "eseguito",
+    "uscita": "8\n[2, 3, 6, 7, 1]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-embedding-pronti": {
+    "impronta": "6fffeeb091b8efe96e3d16b4f1004b5926b1a421b1d5ea7e96413d4c0d7982df",
+    "stato": "eseguito",
+    "uscita": "[[3.0, 4.0], [1.0, 2.0]]\nFalse",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-padding": {
+    "impronta": "b6c7d492e034025d737f08217bdcdf2f78a757bdb552b0ba55cb353dabe467f5",
+    "stato": "eseguito",
+    "uscita": "[[4, 7, 2], [5, 0, 0], [6, 1, 0]]\n[3, 1, 2]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-maschera-padding": {
+    "impronta": "e2165fa68c196df5466480dff9b4e878c1ca9b6e1cfb50c2427407592e9aa277",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3]) [3, 1]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-rnn": {
+    "impronta": "a565200cfad28e15313fd31c6e1e19537547c96d61777fe3bf716d6a888a726b",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 10, 8]) torch.Size([1, 4, 8])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-lstm": {
+    "impronta": "bd8d924dd6f2dd925e0b0782c5ae11b14d547485dbb34fb836f9939b15d00b15",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 10, 8]) torch.Size([2, 4, 8]) torch.Size([2, 4, 8])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-gru": {
+    "impronta": "e73126b7d7114ec919bfc428d3ae65a6fddb5033ff8839df1e85768e71674c94",
+    "stato": "eseguito",
+    "uscita": "RNN 120\nGRU 360\nLSTM 480",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-bidirezionale": {
+    "impronta": "f88039208f2171c24a695597ecc3903e1bca8117737c48db0c2fde111d046335",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 10, 16]) torch.Size([2, 4, 8]) torch.Size([4, 16])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-pack-padded": {
+    "impronta": "8a4759cd9d4f67dcbaba6442d84dfa4690fef89308a0a1f3387f0b5b53e340df",
+    "stato": "eseguito",
+    "uscita": "torch.Size([3, 5, 4]) [5, 2, 3]\nTrue 0.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-classifica-testi": {
+    "impronta": "5ebd546028ba4e685449740b122bb48e47d03eafee764039a43962cb2cb9cd01",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-embedding-bag": {
+    "impronta": "3f5b5a9853f97050ec2a8100c8813289fff390f87fee89c4569cc901dcade73b",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 4])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.seq-stato-blocchi": {
+    "impronta": "6d285d20dc0447e8037d9f08806a5d2b6950881624ad7b6a90d87c9ebd6df58c",
+    "stato": "eseguito",
+    "uscita": "False torch.Size([2, 6, 5])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-manuale": {
+    "impronta": "340afda659d1d1430304ebcaa048cb8dcc258341d41aa22b29cadbcbad8f05dd",
+    "stato": "eseguito",
+    "uscita": "torch.Size([1, 4, 4]) torch.Size([1, 4, 8])\n[1.0, 1.0, 1.0, 1.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-sdpa": {
+    "impronta": "af23bfb594baa0cc461d421ba92b4651be19e67dc78f5f44180d0322667a8738",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-multihead": {
+    "impronta": "bf17de1173c1c7e3ba8642bca7a6f23db1fde4390d6831b0d2d842ff3d79d359",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 5, 16]) torch.Size([2, 5, 5])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-pesi-teste": {
+    "impronta": "f598fefbde40187a9fc51591c636f524ab29dbad3f27d6af18a62c2f58b40cd1",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 4, 5, 5])\n[1.0, 1.0, 1.0, 1.0, 1.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-incrociata": {
+    "impronta": "2236b033512017b22d4f3e62509983e8e63816ec0b85f3b05525233b45e91ab5",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3, 16]) torch.Size([2, 3, 7])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-maschera-padding": {
+    "impronta": "a2a4b3fd6c4c621967e1d4730f440ee98c4f93b2aefb3dcf754cb301fb193fc0",
+    "stato": "eseguito",
+    "uscita": "0.0 [1.0, 1.0, 1.0, 1.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-maschera-causale": {
+    "impronta": "b68a37509fec29e05413b7fe97bb85a24569c7a99478568b7c319d7f34277916",
+    "stato": "eseguito",
+    "uscita": "[[0, 1, 1, 1], [0, 0, 1, 1], [0, 0, 0, 1], [0, 0, 0, 0]]\n0.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-posizioni-sinusoidali": {
+    "impronta": "cef71679008f3134313f76843af597133495bbf8311a5697d58e240e14175479",
+    "stato": "eseguito",
+    "uscita": "torch.Size([50, 16]) [0.0, 1.0, 0.0, 1.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-posizioni-apprese": {
+    "impronta": "29b88a8755200a946a837dfdab21d3b1ef50367ddedac33da042520570433105",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 7, 16])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-encoder-layer": {
+    "impronta": "cf2f33c1282fb156da02f6c0ab01ed6c6b458ebfef70ee8814ed382466f4d1c7",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 5, 16])\n2224",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-encoder": {
+    "impronta": "de882bf9a5343d6542152addda4fed0bf531b4fddea79e5b5f85378cd5bffb1b",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 6, 16]) 3",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-pre-norm": {
+    "impronta": "29766945a3130518445cc3bc97dd374775ce113238eeac24754a477eaf2c9cfb",
+    "stato": "eseguito",
+    "uscita": "True torch.Size([1, 3, 16])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-decoder": {
+    "impronta": "81a25d7957832846c8d8f0d00e95e15c6432c4b67c859116c1db0bfd7017ff56",
+    "stato": "eseguito",
+    "uscita": "torch.Size([2, 3, 16])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.att-classifica": {
+    "impronta": "a4a3bf0fd148b5fe0e65dfb1deb272d9fe52c6d61edc90cdaf45a793a120ddd9",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-modello": {
+    "impronta": "bd1e7f9cdd8b9d3df7b6cac1eeb61243e9b8030ec987ad237d49f366187cb449",
+    "stato": "eseguito",
+    "uscita": "11689512\nLinear(in_features=512, out_features=1000, bias=True)",
+    "strumento": "Python 3.13.17 + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-congela": {
+    "impronta": "7898b908b613009fbbc07c3f5e66253f3ad690af84947a2f3753e1498a50383c",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python 3.13.17 + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-sostituisci-testa": {
+    "impronta": "72d278a0208b92c9aee340ff1d86b7a51719130adc81ec81ff23da347e26c857",
+    "stato": "eseguito",
+    "uscita": "['fc.weight', 'fc.bias']\ntorch.Size([2, 5])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-addestra-testa": {
+    "impronta": "0813092743cc2183e88f66cd2fc70b8a98647419d93d85d2eb9fc16c73ff02ad",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-batchnorm-congelata": {
+    "impronta": "b6e1606d089e51f35d27835dc67b0720a01816382c685c3fc41d85cd811568c8",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-estrai-feature": {
+    "impronta": "176511d0dd3562127dab2312d17362f6f93cfffbe2ebca3b5b442ef58301db1f",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 512])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-gruppi-lr": {
+    "impronta": "9d4f19e15eec295346f0aef5f9b2147cade7034396f3f907e1168e4e601d2b16",
+    "stato": "eseguito",
+    "uscita": "[1e-05, 0.001]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-sblocca": {
+    "impronta": "e057b1c1246c8bea4ace59c021eaf88e67e1fc5d83caa9f1335944d4f918510d",
+    "stato": "eseguito",
+    "uscita": "['fc', 'layer4']",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-trasformazioni-pesi": {
+    "impronta": "0a5508c9cf67a005ecbdf41acb5ae0c87cfc69a7fb98cf117a61e5f2872e33c2",
+    "stato": "eseguito",
+    "uscita": "[256] [224]\n[0.485, 0.456, 0.406] [0.229, 0.224, 0.225]",
+    "strumento": "Python 3.13.17 + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.tl-altri-modelli": {
+    "impronta": "42b2e1509c2ba0b55b9402b6972d5a9153ffbaf59faf20b3bdd9e0090ef9e4d9",
+    "stato": "eseguito",
+    "uscita": "True\nMobileNetV3 5\nEfficientNet 5",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu + torchvision 0.29.2+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-modello-dati": {
+    "impronta": "17c9362a55321ebbc1140499530697f416a873e22597858af536f6d20e80d24d",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-gpu-info": {
+    "impronta": "7811cae6a2706a18763625ac79d92373baa8c49c01d6416537c93058e26ead3e",
+    "stato": "eseguito",
+    "uscita": "cpu False 0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-ciclo-portabile": {
+    "impronta": "5b87a1934d2f4859200f02602ffe19251605d29dcdec468d6390ca182f00c135",
+    "stato": "eseguito",
+    "uscita": "True torch.Size([4])\nTrue torch.Size([4])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-torna-cpu": {
+    "impronta": "e398cd56a5e2cc7abf38527ae780b33c4234cb280d65bf0fea038b3654da2502",
+    "stato": "eseguito",
+    "uscita": "(3, 1)",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-pin-memory": {
+    "impronta": "d8a593031d9b814affa1570b966cd8ebb76c54375e0c791542a018d63a166bb3",
+    "stato": "eseguito",
+    "uscita": "torch.Size([4, 3])\ntorch.Size([4, 3])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-num-workers": {
+    "impronta": "b70322c4625dbf9c97df9df89a73eafd521ca15262a5c49e0ec957a6504dbee3",
+    "stato": "eseguito",
+    "uscita": "[4, 4]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-autocast-cpu": {
+    "impronta": "d785042797b7a7abef2cdfd7e4bbf64d47fcd026955166010eab2337a27200b9",
+    "stato": "eseguito",
+    "uscita": "torch.bfloat16 torch.float32",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-precisione-mista": {
+    "impronta": "d1798c26dcb6b2f59437cb1f73084c43ca9406c539811d3ba6f568a9467c2f25",
+    "stato": "eseguito",
+    "uscita": "False torch.float32",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-compile-eager": {
+    "impronta": "628e81870bd83cb6d913773b4b141801fbc94006adde70443b7bb355258f9d27",
+    "stato": "eseguito",
+    "uscita": "[1.0, 1.0, 1.0]\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-tempo": {
+    "impronta": "a015d7758d14fcf998a4438b3de845c1a2da16f81ee2f44dfa8b3bf3f25cac69",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-benchmark-timer": {
+    "impronta": "61b4b3074a8ae8123e1d7a6c1b41d4b177f69287cf308a370b8f9dfae12eb879",
+    "stato": "eseguito",
+    "uscita": "True 20",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-profiler": {
+    "impronta": "9efc223253c5248a5b98306bc9049094ed846dbeaed643978f02e5093e2628e2",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "avvisi": "USDT:2026-12-05 22:30:43 37560:13780 C:\\actions-runner\\_work\\pytorch\\pytorch\\third_party\\kineto\\libkineto\\src\\SyncActivityProfilerHandler.cpp:39] profiler_start\nUSDT:2026-12-05 22:30:43 37560:13780 C:\\actions-runner\\_work\\pytorch\\pytorch\\third_party\\kineto\\libkineto\\src\\SyncActivityProfilerHandler.cpp:46] profiler_stop",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-memoria-dtype": {
+    "impronta": "94c5f55d1bb040aef12cc568cd96364c6cd58ee1a0c37553f9944a6fe9cee7c5",
+    "stato": "eseguito",
+    "uscita": "4.0\n2.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.prest-vettorizza": {
+    "impronta": "a3d585cd6de7294bcce2563a1c7a1aa96252b63269365ce46bc42a415b563690",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-forme-linear": {
+    "impronta": "8f13dea6dd1ed438afdbb75c2cc5a179c2d4cffd5d0309c79d4f56db5f77c180",
+    "stato": "eseguito",
+    "uscita": "mat1 and mat2 shapes cannot be multiplied (2x3 and 4x1)",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-hook-forward": {
+    "impronta": "142551cb59425962f7695b0f4b246facdc1e81c0956f03532630e99374a96a25",
+    "stato": "eseguito",
+    "uscita": "Linear (5, 8)\nReLU (5, 8)\nLinear (5, 2)",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-hook-gradiente": {
+    "impronta": "d140d17a3e0c2fbfb7d54a04e30ba6aa101a41268e65b3c8950937f6c9c6f68d",
+    "stato": "eseguito",
+    "uscita": "gradiente di y: [6.0, 12.0]\n[18.0, 36.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-norme-gradienti": {
+    "impronta": "6892a60b0899ef411787143b8e562393235d7beb210c8df2857db772f36ec75d",
+    "stato": "eseguito",
+    "uscita": "0.weight 0.32\n0.bias 0.172\n2.weight 0.364\n2.bias 0.342",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-grad-none": {
+    "impronta": "77ca79a87ceae09cb91bb81178cea0cab086b8abd293aef933c21b789adb39fd",
+    "stato": "eseguito",
+    "uscita": "['inutile.weight', 'inutile.bias']",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-detect-anomaly": {
+    "impronta": "2e36c404e7f31328bb368d878208452a98c49843d0cf94d838c6c262d8b74428",
+    "stato": "eseguito",
+    "uscita": "Function 'SqrtBackward0' returned nan values",
+    "avvisi": "<libro>\\strumenti\\prova-ambiente\\python\\.venv\\Lib\\site-packages\\torch\\autograd\\graph.py:1113: UserWarning: Error detected in SqrtBackward0. Traceback of forward call that caused the error:\n  File \"<tmp>\\voce.py\", line 6, in <module>\n    (torch.sqrt(x) * 0).backward()\n (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\torch\\csrc\\autograd\\python_anomaly_mode.cpp:113.)\n  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-nan-controllo": {
+    "impronta": "d2b083846e1e52cfde52ac20d6c36d0b475633905d754884053f15f0501958a0",
+    "stato": "eseguito",
+    "uscita": "[False, True, False] [False, False, True]\n[1.0, 0.0, 9.0]\nFalse",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-log-stabile": {
+    "impronta": "ac20ffb3c764e1a85b41e51bb2fd4e494e0d4c40e9f34af19c9a1fe3fb63508d",
+    "stato": "eseguito",
+    "uscita": "[0.0, -inf]\n[0.0, -1000.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-lr-alto": {
+    "impronta": "d36d7cf548aacc42f88fbea138b9eb85e4f2cb61e9af594a007fe6f139f4c7cf",
+    "stato": "eseguito",
+    "uscita": "0.1 True\n3.0 False",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-overfit-lotto": {
+    "impronta": "1a7fdc9b5ec20e28be7983b79247289953047752c0b7e2d21b4b1cfb3eabea39",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-dtype-etichette": {
+    "impronta": "48aad4921728952853c112e198f23424f2c86a994e6fd7a60c83f1c99e88cdfb",
+    "stato": "eseguito",
+    "uscita": "RuntimeError True\n0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-accumula-perdita": {
+    "impronta": "ab2a4ac88e831eb1e2c52346b357e7ad2c45fe6d509b26d8eeff404e60a3b991",
+    "stato": "eseguito",
+    "uscita": "True 6.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.debug-gradcheck": {
+    "impronta": "5479b415660d738a044f297542be27e9209783b820f2314d1fb1416e45422d61",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-weight-decay": {
+    "impronta": "da2424b5e3be99318a5ebaccd50584fa6184bf04a619d23c923a4d1d290d32f5",
+    "stato": "eseguito",
+    "uscita": "0.95",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-adamw": {
+    "impronta": "e454e5ae3486fcff00551a46c85df89e453dd0efee097d903feb31bf27a0621f",
+    "stato": "eseguito",
+    "uscita": "Adam 0.9\nAdamW 0.95",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-escludi-bias": {
+    "impronta": "a5ef4566be865de1514dfc0a810452ea60089d545b3b3d358789cd4746a688a6",
+    "stato": "eseguito",
+    "uscita": "2 4 [0.01, 0.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-l1": {
+    "impronta": "9cf53f0d9ab9c941c9dc06e1655067ab2718811266199ba1440f92e8b40cdc74",
+    "stato": "eseguito",
+    "uscita": "0.25 1.5 0.4",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-early-stopping-pesi": {
+    "impronta": "355d44502662837e47b5278942782720e49cd468a42a524eba328509791f2cf5",
+    "stato": "eseguito",
+    "uscita": "4 1.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-scheduler-coseno": {
+    "impronta": "5944c6cdbc4b56532a50d444cb3bb12853dda2d7413ed16119ef24b938dc62b2",
+    "stato": "eseguito",
+    "uscita": "[0.1, 0.0854, 0.05, 0.0146, 0.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-scheduler-onecycle": {
+    "impronta": "2c2cfc5cfee85bc1ff7581c14102c2c5efa2fd682729dbaa5ee0aae5add5f64c",
+    "stato": "eseguito",
+    "uscita": "0.02 0.5 2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-scheduler-plateau": {
+    "impronta": "664b8b524df976a984fc218f211f3be767fb6e18eaa6d57032be311f940df0fa",
+    "stato": "eseguito",
+    "uscita": "1.0 0.1\n0.9 0.1\n0.9 0.1\n0.9 0.05\n0.9 0.05",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-warmup": {
+    "impronta": "2c8cadf8c0a2b507c35aef4f8dcd96454b7bcb126964bc0eee61fb2ea1f5033c",
+    "stato": "eseguito",
+    "uscita": "[0.025, 0.05, 0.075, 0.1, 0.1, 0.1]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-init-kaiming": {
+    "impronta": "0a3bcbb870f7120243c3dd706ecbe752fcc9492af98691b57653c7b681746118",
+    "stato": "eseguito",
+    "uscita": "0.06 0.06",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-init-xavier": {
+    "impronta": "3156d0b3ad028b57ee496f23126fc28f74eef9f86aec31bb3f3d5e1ff1fc17da",
+    "stato": "eseguito",
+    "uscita": "True\n1.667",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-label-smoothing": {
+    "impronta": "b0c546c75dd805249612c7efec78cd4203220187a7d7d44786c1afbb40ee486f",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.reg-rumore": {
+    "impronta": "a1e59f4ea20774d4336ca60adcbcf0f5b8c73bd71d06bcb29c8076147f962581",
+    "stato": "eseguito",
+    "uscita": "True 0.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-export": {
+    "impronta": "5250944e06cd218f090dd98e149afd852e1b2404dbbd55fb5e1f2aad883feb15",
+    "stato": "eseguito",
+    "uscita": "ExportedProgram\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-grafo": {
+    "impronta": "3eaddeadf4a4df62ec54932aa71010416e392883a30f1de793dbd75403812559",
+    "stato": "eseguito",
+    "uscita": "aten.linear.default\naten.relu.default\naten.linear.default\n['0.weight', '0.bias', '2.weight', '2.bias']",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-forme-dinamiche": {
+    "impronta": "29e96f8ca9405c25c6a25197751d6b73939d587f36eb99782088e533dca670de",
+    "stato": "eseguito",
+    "uscita": "lotto fisso a 3\ntorch.Size([10, 2])",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-salva-carica": {
+    "impronta": "dc67f2c76e597236b5dcca59f733ad27e69c250d523989911d1dacd19142e92e",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-torchscript-trace": {
+    "impronta": "532b92f2997bde67d4d7155b914abba6121a341aced082d4e4d7ffee09607720",
+    "stato": "eseguito",
+    "uscita": "True",
+    "avvisi": "<libro>\\strumenti\\prova-ambiente\\python\\.venv\\Lib\\site-packages\\torch\\jit\\_trace.py:1006: FutureWarning: `torch.jit.trace` is deprecated. Please switch to `torch.compile` or `torch.export`.\n  warnings.warn(\n<libro>\\strumenti\\prova-ambiente\\python\\.venv\\Lib\\site-packages\\torch\\jit\\_trace.py:1145: FutureWarning: `torch.jit.trace_method` is deprecated. Please switch to `torch.compile` or `torch.export`.\n  warnings.warn(",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-torchscript-script": {
+    "impronta": "0267620845bc9bf80a2871ac98b260330bf720dc9c6a3dc3e3e41acae46eac74",
+    "stato": "eseguito",
+    "uscita": "[1.0, 2.0] [1.0, 2.0]",
+    "avvisi": "<libro>\\strumenti\\prova-ambiente\\python\\.venv\\Lib\\site-packages\\torch\\jit\\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.\n  warnings.warn(\n<libro>\\strumenti\\prova-ambiente\\python\\.venv\\Lib\\site-packages\\torch\\jit\\_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.\n  warnings.warn(",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-pesi-numpy": {
+    "impronta": "9e8c5b7b12297dd2ddd06b0435731773c26d5abfb8f27fe19780e9a0074f9755",
+    "stato": "eseguito",
+    "uscita": "['0.bias', '0.weight', '1.bias', '1.weight']\n(8, 4)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.espo-mezza-precisione": {
+    "impronta": "e960c74c2a4a5c902314a88b9a33150e54c1965c6dc23af8515b62dbe3a621bb",
+    "stato": "eseguito",
+    "uscita": "0.5",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-semi-tutti": {
+    "impronta": "4e66120eb48df516faab70393e24a7361eb8218ed6335308584d0373959c5403",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + numpy 2.5.5 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-seme-prima-modello": {
+    "impronta": "867e023326881928c7a6bed4641b11148dda9112e3e4606992e031ec14b0371b",
+    "stato": "eseguito",
+    "uscita": "True False",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-stato-rng": {
+    "impronta": "d28620da5b434734e24ec5909f351fcd359fb7000820c8e1d9d5340896a92309",
+    "stato": "eseguito",
+    "uscita": "True torch.uint8",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-fork-rng": {
+    "impronta": "8a2172ae6bb2d86bf70999f624d309d3d85bcc77e1219c79d001ffcf217896fe",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-due-addestramenti": {
+    "impronta": "2beadac3e2ce1e9a85468c7bf210c90be82e3bed9a97f044754193cea0d3d1ae",
+    "stato": "eseguito",
+    "uscita": "True False",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-worker": {
+    "impronta": "13b83237791a861be18052b07dc8425ab04e7841758e2241709c528370fad135",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-cudnn": {
+    "impronta": "901803168321f857d53ccf930c14ba01599957f5e9f5b56c30301e077bf5c72f",
+    "stato": "eseguito",
+    "uscita": "True False",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-warn-only": {
+    "impronta": "0657f843d724ba3c420d5e862319dcdbccc6a3d134f49564d6ade1e6af989010",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ripr-versioni": {
+    "impronta": "94146b8fab45fcfa7588ca92857e1c270bfd675c152bc021492785960dbfe9cb",
+    "stato": "eseguito",
+    "uscita": "['cuda', 'python', 'sistema', 'torch']",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-regressione-multipla": {
+    "impronta": "796055d4fbe84372811cfe1cb23208af5cddcbccfd008f407e7a51843c5974fb",
+    "stato": "eseguito",
+    "uscita": "R2 1.0\ncoefficienti [2.0, -3.0, 0.5] bias 4.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-validazione-early-stopping": {
+    "impronta": "035c6abc982feae50efbf37c3013b133bda03780619d00af462a35838197ec34",
+    "stato": "eseguito",
+    "uscita": "fermato prima della fine: True | migliore prima dello stop: True\naccuratezza sul test: 0.71",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-inferenza-nuovi-dati": {
+    "impronta": "d63abcb2a05f931d163a43b4c4627abf5aae254ee13a9ead751ca71856d6b48b",
+    "stato": "eseguito",
+    "uscita": "[10.5, 98.0] bassa True\n[19.0, 103.0] media True\n[15.5, 138.0] alta True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-multiclasse-confusione": {
+    "impronta": "417ace45cb7833895900c812cfb6a86b8b28cd6a16dee5fb4b816adeaa3d19ec",
+    "stato": "eseguito",
+    "uscita": "150 True\nrichiamo [0.88, 0.93, 0.96]\nprecisione [0.94, 0.91, 0.91]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.ricetta-sequenze-gru": {
+    "impronta": "dbd3433fadd85371ad1045135c7e295bfaf0d5e508be93561a926c187d0d6864",
+    "stato": "eseguito",
+    "uscita": "accuratezza sul test: True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-accumulo": {
+    "impronta": "11b8f4c5d45bcb50762ca8194468cf5acac87c845f875ff0519b5fca152c916b",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-checkpoint-attivazioni": {
+    "impronta": "d813c4e56eae44784e66f2a040608adc2660eaee9379ee3529e7653dd1d25691",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-autograd-function": {
+    "impronta": "1d20893582aa4a46c6f40c91b28cbb4b51ed0abeb62396355b457660d62a6e3c",
+    "stato": "eseguito",
+    "uscita": "[2.0, 6.0]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-ema": {
+    "impronta": "f944c69b6301e0c4a2b23213655e45b00671ef69338e2539c03509296d2ee3d0",
+    "stato": "eseguito",
+    "uscita": "1.2 2",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-gradienti-per-esempio": {
+    "impronta": "9b8023289e9c73354f173e7b665f518fabf1a18b99cf1a2cf9af12808ca71e3d",
+    "stato": "eseguito",
+    "uscita": "{'weight': (5, 1, 3), 'bias': (5, 1)}",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-jacobiano": {
+    "impronta": "236c75f2b2619d5b3f663a0e86fffb66fdc494064e0c7c1df2ed6958caad1e46",
+    "stato": "eseguito",
+    "uscita": "[[2.0, 0.0], [0.0, 4.0]]",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-lbfgs": {
+    "impronta": "d7cd0c35a7c2c06fdbc4904cbd67e71ca3e8a75e51905f47360c4b0aeb121fad",
+    "stato": "eseguito",
+    "uscita": "2.0",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-pesi-condivisi": {
+    "impronta": "a4d561ac1ab4c05b111452891d465e94db8f1b6ea398b8068d52bde0176dc45f",
+    "stato": "eseguito",
+    "uscita": "True 1600",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-perdita-propria": {
+    "impronta": "809e71f1ee1aa675993058b8f8af8208efb7661d7c687b0ddf16365efd0e0666",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-temperatura": {
+    "impronta": "224860a044328f6fe334984bc0fd3db7518b54aa2c982ac16bc6cc415602421a",
+    "stato": "eseguito",
+    "uscita": "0.5 [0.86, 0.12, 0.02]\n1.0 [0.66, 0.24, 0.1]\n2.0 [0.5, 0.3, 0.19]\n5",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pytorch.avanz-autoencoder": {
+    "impronta": "4917fa7d82fd6a996fae132c168f70231c245cf800e08cb06813182b3fd6b839",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + torch 2.15.0+cpu",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

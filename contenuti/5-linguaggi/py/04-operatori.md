@@ -135,7 +135,7 @@ True
 False
 ```
 
-## Differenza tra == e is {#op-is-uguale}
+## Distinguere == da is {#op-is-uguale}
 sintassi: a == b · a is b
 cosa: `==` chiede se due valori hanno lo stesso contenuto; `is` chiede se sono proprio lo stesso oggetto in memoria.
 cerca: identità uguaglianza contenuto riferimento id is not stesso oggetto

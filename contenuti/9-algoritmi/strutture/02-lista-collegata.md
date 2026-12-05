@@ -207,7 +207,7 @@ tipo: algoritmo
 cosa: Nodi con un valore e un puntatore al successivo: inserimento in testa, in coda, ricerca e rimozione per valore.
 tempo: in testa O(1), in coda O(n), cerca O(n), rimuovi O(n)
 spazio: O(n)
-cerca: linked list nodi puntatore testa successivo inserisci rimuovi singly
+cerca: linked list lista concatenata collegata nodi puntatore testa successivo inserisci rimuovi
 livello: base
 vedi: strutture.sd-lista-java, strutture.sd-lista-cpp
 

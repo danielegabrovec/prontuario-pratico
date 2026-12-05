@@ -197,7 +197,7 @@ export default defineConfig({
 sintassi: import.meta.env.VITE_NOME
 cosa: Le variabili del file `.env` il cui nome comincia con `VITE_` sono lette dal codice con `import.meta.env`.
 cerca: env dotenv configurazione chiavi VITE_ import.meta.env indirizzo api
-livello: medio
+livello: base
 
 Tutto ciò che è in `VITE_` finisce nel codice che il browser scarica: niente segreti.
 

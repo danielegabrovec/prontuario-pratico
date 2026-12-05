@@ -140,7 +140,7 @@ export default function Contatore() {
 sintassi: Partial<Contatto>   setContatto({ ...contatto, ...modifiche })
 cosa: Descrivi l’oggetto con un `type`; per aggiornarne solo alcuni campi accetta `Partial<Contatto>` e uniscilo all’oggetto corrente con lo spread.
 cerca: Partial oggetto stato spread aggiornare campi parziali modifiche tipo contatto immutabile
-livello: medio
+livello: base
 prova: esegui
 vedi: react.stato-oggetto
 
@@ -166,7 +166,7 @@ export default function Scheda() {
 sintassi: { stato: 'attesa' } | { stato: 'errore'; messaggio: string } | …
 cosa: Descrivi i casi (attesa, errore, pronta) come unione con un campo `stato` che li distingue: dopo il controllo TypeScript sa quali campi esistono.
 cerca: unione discriminata stato richiesta attesa errore pronta discriminated union caricamento narrowing
-livello: medio
+livello: base
 prova: esegui
 vedi: tsx.hook-dati
 
@@ -188,7 +188,7 @@ export default function Elenco() {
 }
 ```
 
-## Tenere un Set o una Map nello stato {#stato-lazy}
+## Tipizzare uno stato Set o Map {#stato-lazy}
 sintassi: useState<Set<number>>(() => new Set())
 cosa: Per un valore costruito con `new`, passa una funzione: viene eseguita una volta sola. Con `Set` e `Map` copia sempre prima di cambiare, come per gli array.
 cerca: useState Set Map insieme funzione iniziale pigra lazy initializer copia immutabile selezione
@@ -218,7 +218,7 @@ export default function Selezione() {
 sintassi: Dispatch<SetStateAction<string>>
 cosa: Il tipo del setter di `useState<string>` è `Dispatch<SetStateAction<string>>`. Per un figlio che deve solo scrivere un valore è più semplice `(valore: string) => void`.
 cerca: Dispatch SetStateAction setter prop figlio tipo funzione stato passare setNome
-livello: medio
+livello: base
 prova: esegui
 vedi: react.stato-solleva
 

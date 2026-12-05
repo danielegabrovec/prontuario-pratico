@@ -6,7 +6,8 @@
 //   finiscono in `avvisi`.
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { TIMEOUT_PRIMA, ambienteFigli, chiedi, esegui, esitoProcesso, inParallelo, nuovaCartella, preparaCartella, rimuovi, righeUtili } from './comune.mjs'
+import { rubricaSeServe } from './database.mjs'
+import { TIMEOUT_PRIMA, ambienteFigli, chiedi, copiaCampioni, esegui, esitoProcesso, inParallelo, nuovaCartella, preparaCartella, rimuovi, righeUtili } from './comune.mjs'
 
 const INCLUDE = /^\s*#\s*(include|import)\b/
 
@@ -56,8 +57,10 @@ export function adattatoreC({ nome, compilatore, standard, estensione, cpp, libr
         const dir = nuovaCartella(el.chiave)
         try {
           const env = ambienteFigli()
+          copiaCampioni(el, dir)
           const prep = await preparaCartella(dir, el.prepara, el.lingua, { env })
           if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
+          await rubricaSeServe(dir, [el.testo, ...prep.stessi].join(String.fromCharCode(10)))
           const file = `voce.${estensione}`
           writeFileSync(join(dir, file), `${el.testo}\n`)
           const programma = `programma.${estensione}`

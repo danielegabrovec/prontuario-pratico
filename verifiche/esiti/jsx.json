@@ -303,6 +303,14 @@
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
   },
+  "jsx.autofocus-campo": {
+    "impronta": "da32c90476b3c43e0edc7f5a7ff2558625e82df99cc0c09f9713a9a21adbbed1",
+    "stato": "eseguito",
+    "uscita": "<input autofocus=\"\" placeholder=\"Cerca un contatto\" aria-label=\"Cerca\"/>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
   "jsx.fallback-or": {
     "impronta": "517e4f687291219b3ebadd8108c17ae0da02613fe613b6a5263804bed26cf3dd",
     "stato": "eseguito",
@@ -506,6 +514,14 @@
     "impronta": "de6af74af1cc2387ddf5b3c9a8d2f6c2cd07510211eef02e487cfe04c40d04dd",
     "stato": "eseguito",
     "uscita": "<section><h3>Famiglia</h3><p>Anna Bianchi, Giulia Amato</p></section><section><h3>Lavoro</h3><p>Marco Conti</p></section>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.opzioni-map": {
+    "impronta": "92964d42287402e1e155d76bf6a6206192871c86224096b11950f4739700dc0b",
+    "stato": "eseguito",
+    "uscita": "<select name=\"gruppo\" aria-label=\"Gruppo\"><option value=\"Famiglia\">Famiglia</option><option value=\"Amici\" selected=\"\">Amici</option><option value=\"Lavoro\">Lavoro</option></select>",
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
@@ -888,6 +904,647 @@
     "impronta": "af21b44a8eed80544d1b311052b0614edc5d7d6f9e797fbbb3cef35aa35e4d29",
     "stato": "eseguito",
     "uscita": "<form><input aria-label=\"Nome\" value=\"Anna\"/><button type=\"button\">Annulla</button><button type=\"submit\">Invia</button></form>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.evento-camelcase": {
+    "impronta": "036258b5513e7f84c47e1a1c78b9fefe5fdb16cbce29bbab85ef62480ee9ed72",
+    "stato": "eseguito",
+    "uscita": "<button>Salva</button>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.textarea-value": {
+    "impronta": "3a4bd702025e5db1334e4dc7448bec597442d09958e07e92ffa08c780ce9e0da",
+    "stato": "eseguito",
+    "uscita": "<textarea name=\"appunti\" rows=\"3\">Chiamare Anna</textarea>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.select-value": {
+    "impronta": "b179e198477742f8f132b8e0227668b0c1eb83412dd897e928d5417d5f3d953c",
+    "stato": "eseguito",
+    "uscita": "<select name=\"gruppo\"><option value=\"famiglia\">Famiglia</option><option value=\"amici\" selected=\"\">Amici</option><option value=\"lavoro\">Lavoro</option></select>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.checkbox-default": {
+    "impronta": "f10858c7a55013e71b444209f01f7b1a0bebecb5b46205d3c4413dec8c496c95",
+    "stato": "eseguito",
+    "uscita": "<label><input type=\"checkbox\" name=\"newsletter\" checked=\"\"/> Newsletter</label>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.colspan": {
+    "impronta": "0e64f4dedf264f4060b1ef83ccb98ca2dcd9cd73f1fd0da9f6c171ee575f140b",
+    "stato": "eseguito",
+    "uscita": "<table><tbody><tr><th colSpan=\"2\">Famiglia</th></tr><tr><td>Anna Bianchi</td><td>333 000 0101</td></tr></tbody></table>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.attributi-rinominati": {
+    "impronta": "5402d72c3ef7c97ec44441e708e7ac1ec310c6ba3bb3e9435daa2cfb1f68dfc5",
+    "stato": "eseguito",
+    "uscita": "<link rel=\"preload\" as=\"image\" imageSrcSet=\"a.jpg 1x, a2.jpg 2x\" crossorigin=\"\"/><img src=\"a.jpg\" srcSet=\"a.jpg 1x, a2.jpg 2x\" alt=\"Anna\" crossorigin=\"anonymous\"/><video src=\"v.mp4\" autoPlay=\"\" muted=\"\" playsInline=\"\"></video><form encType=\"multipart/form-data\"></form>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.popover": {
+    "impronta": "092811d7c8aad457aea18c14cbfb07649d4c9999a28f7d87198122748313bd3a",
+    "stato": "eseguito",
+    "uscita": "<button popoverTarget=\"aiuto\">Aiuto</button><div id=\"aiuto\" popover=\"auto\">Premi Esc per chiudere</div>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.inert": {
+    "impronta": "a93885a763ebc5369543aad225e76b5b5596b589c674411e2b7379cbb9aa8bd8",
+    "stato": "eseguito",
+    "uscita": "<main inert=\"\">Contenuto di sfondo</main><dialog open=\"\">Conferma</dialog>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.input-mode": {
+    "impronta": "11d98b24edf1f601a1981bbcfa30b77e7219d68a73d9a39c4e7fb2e38953ff41",
+    "stato": "eseguito",
+    "uscita": "<input inputMode=\"tel\" enterKeyHint=\"next\" autoComplete=\"tel\" name=\"telefono\"/>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.fetch-priority": {
+    "impronta": "e84d21b79f37d5fbb56999372b9d710506f4e8e62b26d2f692c7adec66bf4bda",
+    "stato": "eseguito",
+    "uscita": "<link rel=\"preload\" as=\"image\" href=\"/anna.jpg\" fetchPriority=\"high\"/><img src=\"/anna.jpg\" alt=\"Anna Bianchi\" width=\"400\" height=\"300\" fetchPriority=\"high\"/>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.onchange-ogni-tasto": {
+    "impronta": "752be9500a27bdc0fa7ec3ac1b9af473ed30bff00f5cfc0e4850352e62dbab18",
+    "stato": "eseguito",
+    "uscita": "<input/>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.label-avvolge": {
+    "impronta": "209c9e637e79a2164e00acd04566b36ce973fbb3d7193ed5550ff35ee7138726",
+    "stato": "eseguito",
+    "uscita": "<label><input name=\"campo\"/></label>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.attributo-sconosciuto": {
+    "impronta": "d7c269ea990ebcbbfdd18f349d64db3e0c86fa8e5fe0a4154dc4d48aeb422989",
+    "stato": "eseguito",
+    "uscita": "<li data-ruolo=\"admin\" data-id=\"7\">Anna Bianchi</li>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.eventi-nomi": {
+    "impronta": "0e2e490d0c2b5cb73bb035dbf7aa334c864f0c50ca264d775205a9a8d8062980",
+    "stato": "eseguito",
+    "uscita": "<li tabindex=\"0\">Anna Bianchi</li>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.tag-style": {
+    "impronta": "2b7d7bb7b82b1258462caf45b8446675ab150ce0a822cfb5256833799fcb5fd6",
+    "stato": "eseguito",
+    "uscita": "<style>.nota { color: crimson; font-weight: bold; }</style><p class=\"nota\">Scadenza domani</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.attributo-senza-valore": {
+    "impronta": "97fed7445235837382f2ffa5ed26c4bca47644b3f17cb359e1597b33c3c34cd8",
+    "stato": "eseguito",
+    "uscita": "<p class=\"piccola\">Anna Bianchi</p><p class=\"\">Marco Conti</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.doppie-graffe": {
+    "impronta": "b02d3d35686108772e80158b70eb67db851994dfc0ed6375a026076d8dc04610",
+    "stato": "eseguito",
+    "uscita": "<p style=\"color:crimson\">Diretto</p><p style=\"color:crimson;font-weight:bold\">Con una variabile</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.template-testo": {
+    "impronta": "110c0305059ac76b87e105e400aa67a2edcd0008adfdb22a0034ea735dd2b09b",
+    "stato": "eseguito",
+    "uscita": "<p>Anna ha 8 contatti</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.funzione-disegna": {
+    "impronta": "17fd176f5f760941e755236722abefbc9895d688436c51363fd24ec489aef6bb",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Anna Bianchi</li><li>Marco Conti</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.booleano-testo": {
+    "impronta": "b237854306d387cad03414d5464dc45c4afd466c1e8ad5c0cf27f16718f7d3cb",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Grezzo: []</li><li>String: true</li><li>In italiano: sì</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.numero-formato": {
+    "impronta": "2622afd94fc51e6ae05be43b57b140bdef06d39c23cff7aa027e41f5033ba101",
+    "stato": "eseguito",
+    "uscita": "<ul><li>1234,5</li><li>1234,50 €</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.join-testo": {
+    "impronta": "d8618fb7e25b8956b653d883085e03ab935b85915003c99d69b7fb78820afb68",
+    "stato": "eseguito",
+    "uscita": "<p>Gruppi: Famiglia, Amici, Lavoro</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.a-capo-stringa": {
+    "impronta": "8bdad238f30ccca1b155c5647579cbe105c463ae2d1310888603f29ff4264e12",
+    "stato": "eseguito",
+    "uscita": "<p style=\"white-space:pre-line\">Anna Bianchi\nVia Roma 1\n00100 Roma</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.testo-escape": {
+    "impronta": "58e93911722ade77806b89cb09b4f33e4006704f32827a30792369c9034ed415",
+    "stato": "eseguito",
+    "uscita": "<p>&lt;img src=x onerror=alert(1)&gt;</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.stringa-vuota-and": {
+    "impronta": "72d8c72c2c9e59836282195d7896063484c0f5edf8b97a32cdf586da34915421",
+    "stato": "eseguito",
+    "uscita": "<div></div>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.classe-undefined": {
+    "impronta": "919bd973c1e1a98e23bba6b4ffb770f0420689f28f1c817e7593cf37849d5686",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Contatti</li><li class=\"voce \">Gruppi</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.espressione-calcolo": {
+    "impronta": "c9a334f2e5b02c6fda5d3f2a73817de69804a282e9d3a0c04c95301d3305abf4",
+    "stato": "eseguito",
+    "uscita": "<p>Totale: 50 euro</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.figlio-espressione": {
+    "impronta": "81268be1d7473b6b81550726e4fe26e9d64dfbcf30fcbf0cc12744dde1d33fd0",
+    "stato": "eseguito",
+    "uscita": "<section>Anna Bianchi · Roma</section>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.oggetto-lookup": {
+    "impronta": "7ae94a819ec04b704b1d42f6c49c82bba48d212bfe845f495af34b532c53d3e5",
+    "stato": "eseguito",
+    "uscita": "<p>Stato: Sospeso</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.pre-json": {
+    "impronta": "5b90cc7ba62a4b8cbd584c069a34dfe22ebcb6ce25994bbb2feef4db626ec2b1",
+    "stato": "eseguito",
+    "uscita": "<pre>{\n  &quot;nome&quot;: &quot;Anna Bianchi&quot;,\n  &quot;gruppo&quot;: &quot;Famiglia&quot;,\n  &quot;preferito&quot;: true\n}</pre>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.key-mancante": {
+    "impronta": "e31fba518442fdcf3b6796b6d00cf93da4e6ad41c17469ac59b1356d444a7862",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Anna</li><li>Marco</li></ul>\nIl componente si disegna con errori in console:\nEach child in a list should have a unique \"key\" prop.\n\nCheck the render method of `Elenco`. See https://react.dev/link/warning-keys for more information.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.key-fratelli": {
+    "impronta": "3ba7b83bebe0ea96310866c0322ed805fe7b1a94f5939924b5cea22560ff9176",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Anna</li><li>Marco</li></ul><ul><li>Giulia</li><li>Luca</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.fragment-key": {
+    "impronta": "db9e7ecc89c0e6bd224bd1a252542491ff29db5a4c360f1ade94a9e29d2f6352",
+    "stato": "eseguito",
+    "uscita": "<dl><dt>Anna</dt><dd>333 000 0101</dd><dt>Marco</dt><dd>333 000 0102</dd></dl>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.elenco-set": {
+    "impronta": "8c35248e0220632f7a8864838fafd0fd63dd9cd0b5d2057dfffe6b4197dee837",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Famiglia</li><li>Amici</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.elenco-map": {
+    "impronta": "c14236fa289b27a8aeec878ee9a8fd1a1e1a186df1c2515e9c07a610ef4eaaff",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Famiglia: 3</li><li>Amici: 4</li><li>Lavoro: 1</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.flatmap-righe": {
+    "impronta": "542039fc5478bac17e4f29a2e2d8a1cdd1c97cd1e5add27d31c0c082887a1c8e",
+    "stato": "eseguito",
+    "uscita": "<ul><li><strong>Famiglia</strong></li><li>Anna</li><li>Giulia</li><li><strong>Lavoro</strong></li><li>Marco</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.filtra-vuoti": {
+    "impronta": "6a0506bb4ca3ba08891542af41f6c3093acafa34c219a7951032d61afcf8ea69",
+    "stato": "eseguito",
+    "uscita": "<ul><li>333 000 0101</li><li>333 000 0103</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.ordina-senza-mutare": {
+    "impronta": "085431acbec98a9edf28db669a417703aab77870a60e39466707fa16b365e8e2",
+    "stato": "eseguito",
+    "uscita": "<ol><li>Giulia</li><li>Marco</li><li>Anna</li></ol>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.map-senza-return": {
+    "impronta": "e3e9be654f031f4c4c6c8547a5e0e16e790832c8663d2b3d4a2c09c2e9f44e5f",
+    "stato": "eseguito",
+    "uscita": "voce.jsx(5,14): error TS2322: Type 'void[]' is not assignable to type 'ReactNode'.\n  Type 'void[]' is not assignable to type 'Iterable<ReactNode>'.\n    The types returned by '[Symbol.iterator]().next(...)' are incompatible between these types.\n      Type 'IteratorResult<void, any>' is not assignable to type 'IteratorResult<ReactNode, any>'.\n        Type 'IteratorYieldResult<void>' is not assignable to type 'IteratorResult<ReactNode, any>'.\n          Type 'IteratorYieldResult<void>' is not assignable to type 'IteratorYieldResult<ReactNode>'.\n            Type 'void' is not assignable to type 'R…",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.indice-key-ok": {
+    "impronta": "9aa08250d995eecb1b6d104fb5eb0e5468c1acdbd2e0f94fee20f76195c8700c",
+    "stato": "eseguito",
+    "uscita": "<tr><th>Lun</th><th>Mar</th><th>Mer</th><th>Gio</th><th>Ven</th></tr>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.righe-matrice": {
+    "impronta": "5aa3cebc93e718ddd1d19e3f89034ba758dedfdec5f0f54814bf26fd0f248104",
+    "stato": "eseguito",
+    "uscita": "<table><tbody><tr><td>Anna</td><td>Roma</td></tr><tr><td>Marco</td><td>Milano</td></tr></tbody></table>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.righe-pari-dispari": {
+    "impronta": "9dab9d79636b79579c2fa56c54dc4923ca16e9222f8d550389518f86d8989bce",
+    "stato": "eseguito",
+    "uscita": "<ul><li class=\"pari\">Anna</li><li class=\"dispari\">Marco</li><li class=\"pari\">Giulia</li><li class=\"dispari\">Luca</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.primo-ultimo": {
+    "impronta": "acf6942870eab113dcd1fd94d3436231be03acd861f5f25677dae6a0d7ed5531",
+    "stato": "eseguito",
+    "uscita": "<p><span>Famiglia</span><span> › Amici</span><span> › <strong>Lavoro</strong></span></p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.map-null": {
+    "impronta": "d03a447d79382a88ea67a47017bb008316d4d7ff70d6faea5928b8d515df0d30",
+    "stato": "eseguito",
+    "uscita": "<ul><li>Anna Bianchi</li></ul>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-barre": {
+    "impronta": "775ad16304894c5699efc006d076c89b574e637b7477d1f3a1a6924b6cb662c4",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 100 60\" width=\"200\"><rect x=\"3\" y=\"30\" width=\"19\" height=\"30\" fill=\"steelblue\"></rect><rect x=\"28\" y=\"5\" width=\"19\" height=\"55\" fill=\"steelblue\"></rect><rect x=\"53\" y=\"40\" width=\"19\" height=\"20\" fill=\"steelblue\"></rect><rect x=\"78\" y=\"20\" width=\"19\" height=\"40\" fill=\"steelblue\"></rect></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-gruppo": {
+    "impronta": "6997f3c93606993ae79f81baabebb61b975e3b0694bf287fe3052a8ac1e8db8e",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 100 100\" width=\"100\"><g transform=\"translate(50 50) rotate(45)\" fill=\"none\" stroke=\"black\" stroke-width=\"4\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\"></rect><circle r=\"8\"></circle></g></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-tratteggio": {
+    "impronta": "248e0d0d2ce97bd108be9ed056404c2a79c9a2136006fbe45eedc6d7b233ca88",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 100 10\" width=\"200\"><line x1=\"5\" y1=\"5\" x2=\"95\" y2=\"5\" stroke=\"gray\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"></line></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-sfumatura": {
+    "impronta": "e5c30eda2a14658817486661c782df31f8d4acdfbe2df05397f0664ee73b4937",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 100 40\" width=\"200\"><linearGradient id=\"_R_0_\"><stop offset=\"0\" stop-color=\"gold\"></stop><stop offset=\"1\" stop-color=\"crimson\"></stop></linearGradient><rect width=\"100\" height=\"40\" fill=\"url(#_R_0_)\"></rect></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-use": {
+    "impronta": "d9fd34aa2268198f8d52b3ceaa10810fafa64a95aa4911202bd4be7fe8d57ed5",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 60 20\" width=\"120\"><symbol id=\"punto\" viewBox=\"0 0 10 10\"><circle cx=\"5\" cy=\"5\" r=\"4\"></circle></symbol><use href=\"#punto\" x=\"0\" width=\"20\" height=\"20\"></use><use href=\"#punto\" x=\"20\" width=\"20\" height=\"20\"></use><use href=\"#punto\" x=\"40\" width=\"20\" height=\"20\"></use></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-testo": {
+    "impronta": "36225b2fa069b2cf5f256fab48d32f4aca8d2184d1f4a5bf4ea27dbe7b77feb1",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 100 40\" width=\"200\"><rect width=\"100\" height=\"40\" fill=\"lightgray\"></rect><text x=\"50\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"black\">Anna</text></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-progresso": {
+    "impronta": "c1f2562927e8c43a1ec2d065792072aaba67292e2b7f825865a2970bb5357f86",
+    "stato": "eseguito",
+    "uscita": "<svg viewBox=\"0 0 100 100\" width=\"100\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"steelblue\" stroke-width=\"8\" stroke-dasharray=\"251.32741228718345\" stroke-dashoffset=\"62.83185307179586\"></circle></svg>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.svg-accessibile": {
+    "impronta": "e4e7f465483a5e478a6affe098a4e52abc215f50a060a330a0fac13ae816bf09",
+    "stato": "eseguito",
+    "uscita": "<p><svg role=\"img\" aria-label=\"Attenzione\" viewBox=\"0 0 10 10\" width=\"16\"><path d=\"M5 1 L9 9 H1 Z\" fill=\"orange\"></path></svg><svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 10 10\" width=\"16\"><circle cx=\"5\" cy=\"5\" r=\"4\"></circle></svg></p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.custom-element": {
+    "impronta": "baa44f6139da2442c36a6d750dcb89befcba1afbff871832c9ab29067a8dc9cb",
+    "stato": "eseguito",
+    "uscita": "<mia-scheda nome=\"Anna Bianchi\" citta=\"Roma\"><span slot=\"nota\">Cliente dal 2024</span></mia-scheda>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.tsconfig-react-jsx": {
+    "impronta": "eda73b8e012d9e3babcc89fbc7c5d30e97781508c92b3d03723241f637054a41",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.tsconfig-opzioni": {
+    "impronta": "dbfd61359bb7d8d671b4bd338449adf9883b1fbcb331a3f6a35c3e452e986170",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.jsx-import-source": {
+    "impronta": "a601fb23a9f055a985a04e58b96512608e7c8c5a3d9ab7ff1c1919c0c0a4a69a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.pragma-classic": {
+    "impronta": "6199bf532e0a542dbecc9bdbcf871f01793e4d59a6fb1c44c28f61c9acaaaa52",
+    "stato": "eseguito",
+    "uscita": "{ tipo: 'p', figli: [ 'Ciao' ] }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.jsx-jsxs": {
+    "impronta": "5adae24df80292350bda79e19226f60651353be59535c11183ef66a9354e5cd7",
+    "stato": "eseguito",
+    "uscita": "{ children: 'Ciao' }\n{ children: [ 'Ciao ', 'Anna' ] }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.compilato-componente": {
+    "impronta": "6ea179f8d2f0846210dc2f54c0ab8c7b3452cf25c3f110588fb37ca067f5f742",
+    "stato": "eseguito",
+    "uscita": "true { nome: 'Anna' }\np",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.compilato-frammento": {
+    "impronta": "1bf88a4c9b31efee67c86ca66000b4db01a5006f21e4d42c6335ac3f2fbd8137",
+    "stato": "eseguito",
+    "uscita": "true\n2",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.key-spread": {
+    "impronta": "8be02ba09f9e620cf1d81a761147e12d2f5fe546bdd6b8c77af5876cf3f8e290",
+    "stato": "eseguito",
+    "uscita": "<li class=\"voce\">Anna</li>\nIl componente si disegna con errori in console:\nA props object containing a \"key\" prop is being spread into JSX:\n  let props = {key: someKey, className: ..., children: ...};\n  <li {...props} />\nReact keys must be passed directly to JSX without using spread:\n  let props = {className: ..., children: ...};\n  <li key={someKey} {...props} />",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.react-non-definito": {
+    "impronta": "5c82fd1008a0e5ffd7935f5a25c1c63792c05785373a90ec92c68ea0ea29dc54",
+    "stato": "eseguito",
+    "uscita": "Il componente si disegna con errori in console:\n<tmp>/pacchetto.mjs:29196\n  return /* @__PURE__ */ React.createElement(\"p\", null, \"Ciao\");\n  ^\n\nReferenceError: React is not defined\n    at Saluto (<tmp>/pacchetto.mjs:29196:3)\n    at Object.react_stack_bottom_frame (<tmp>/pacchetto.mjs:20827:18)\n    at renderWithHooks (<tmp>/pacchetto.mjs:17312:24)\n    at renderElement (<tmp>/pacchetto.mjs:17572:25)\n    at retryNode (<tmp>/pacchetto.mjs:18321:43)\n    at performWork (<tmp>/pacchetto.mjs:19120:21)\n    at startWork (<tmp>/pacchetto.mjs:19712:9)\n …",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.vite-js-jsx": {
+    "impronta": "352fba7d5d017266c77bffc47f37473a2c5e19ae0144d6ef0f3c293a132b65b5",
+    "stato": "eseguito",
+    "uscita": "jsx",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.babel-preset": {
+    "impronta": "e04418a39111327c51ae1cbe7c97fa5473fd46294f1b0629cc04672af804d9a2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.esbuild-jsx": {
+    "impronta": "0db9891058dfcc47f4400a252b348b037b00d9046840cd5071edd5076a848d91",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.vite-plugin-react": {
+    "impronta": "b2ebbc4d2c47afef35d6a7f23f94b182da5f4bf904684966061c4f5378dc4411",
+    "stato": "sintassi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.jsx-dev": {
+    "impronta": "aae6a5d2c155b22b73f17c96e926616114cf857b4db64cb3aeaec879146ea0de",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-adiacenti": {
+    "impronta": "e593904bc4bd7682e8ecc5cb756829dad3f4dbb9ee5e42f22536acca9c907614",
+    "stato": "eseguito",
+    "uscita": "<h1>Rubrica</h1><p>Otto contatti</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-tag-aperto": {
+    "impronta": "1eb5c288db8a8eaae1e229b1bbee7c017ba8202e6dd3fdfab56e1ad3300f7813",
+    "stato": "eseguito",
+    "uscita": "<p>Anna<br/>Bianchi</p>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-chiusura-diversa": {
+    "impronta": "9f47607618b2c0860c575d0da327ee5e457b0f16ddd3df4b7cb7f520f1abd03b",
+    "stato": "eseguito",
+    "uscita": "<div><p>Anna Bianchi</p></div>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-commento-html": {
+    "impronta": "5b04c3fdbb2f8bfb3c4fe25953eefd58ba4018de45f472dbb3efaf7c94500df2",
+    "stato": "eseguito",
+    "uscita": "<div><p>Visibile</p></div>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-zero": {
+    "impronta": "f1d8c46d7632f9452ccf6a68348a001272c8355e9cb803f710893aa66c662429",
+    "stato": "eseguito",
+    "uscita": "<div>0</div>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-class": {
+    "impronta": "e2ea52dca952605814f2499807c6e64df0e9e86388b8828b68942bf3f82f0267",
+    "stato": "eseguito",
+    "uscita": "voce.jsx(2,13): error TS2322: Type '{ class: string; children: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLParagraphElement>, HTMLParagraphElement>'.\n  Property 'class' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLParagraphElement>, HTMLParagraphElement>'. Did you mean 'className'?",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-prop-sconosciuta": {
+    "impronta": "1925fd24aa566889a4890c8763c3eccf2775da28ce49e433bfc3e9db97190fca",
+    "stato": "eseguito",
+    "uscita": "voce.jsx(2,14): error TS2322: Type '{ coloreTitolo: string; children: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLHeadingElement>, HTMLHeadingElement>'.\n  Property 'coloreTitolo' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLHeadingElement>, HTMLHeadingElement>'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-style-stringa": {
+    "impronta": "cc45e29b084b9852f04d18d19673effa9f17bbcdccbe34ac76303a0e41ed216e",
+    "stato": "eseguito",
+    "uscita": "voce.jsx(2,13): error TS2559: Type 'string' has no properties in common with type 'Properties<string | number, string & {}>'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-html-e-figli": {
+    "impronta": "dc808e0c30d39b1e67b71e682bca3975c74db847f469bfe1ffb90ec53f6ae653",
+    "stato": "eseguito",
+    "uscita": "Il componente si disegna con errori in console:\n<tmp>/pacchetto.mjs:14676\n            throw Error(\n                  ^\n\nError: Can only set one of `children` or `props.dangerouslySetInnerHTML`.\n    at pushInnerHTML (<tmp>/pacchetto.mjs:14676:19)\n    at pushStartGenericElement (<tmp>/pacchetto.mjs:14861:9)\n    at pushStartInstance (<tmp>/pacchetto.mjs:15832:16)\n    at renderElement (<tmp>/pacchetto.mjs:17940:29)\n    at retryNode (<tmp>/pacchetto.mjs:18634:43)\n    at renderNodeDestructive (<tmp>/pacchetto.mjs:18594:270)\n    at finishFunctionCo…",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-void-figli": {
+    "impronta": "37d14eb31211121e6f4c06517d7583023bae67b73fcb5c8fc6e6f5641db19436",
+    "stato": "eseguito",
+    "uscita": "Il componente si disegna con errori in console:\n<tmp>/pacchetto.mjs:15099\n                      throw Error(\n                            ^\n\nError: input is a self-closing tag and must neither have `children` nor use `dangerouslySetInnerHTML`.\n    at pushStartInstance (<tmp>/pacchetto.mjs:15099:29)\n    at renderElement (<tmp>/pacchetto.mjs:17940:29)\n    at retryNode (<tmp>/pacchetto.mjs:18634:43)\n    at renderNodeDestructive (<tmp>/pacchetto.mjs:18594:270)\n    at finishFunctionComponent (<tmp>/pacchetto.mjs:17643:238)\n    at renderElement (<t…",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-nan": {
+    "impronta": "626d85c8e841f014f76d675613cbbc58e1c099f795bd17d17f72b7a2deddc977",
+    "stato": "eseguito",
+    "uscita": "<link rel=\"preload\" as=\"image\" href=\"/anna.jpg\"/><img src=\"/anna.jpg\" alt=\"Anna\" width=\"NaN\"/>\nIl componente si disegna con errori in console:\nReceived NaN for the `width` attribute. If this is expected, cast the value to a string.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-componente-async": {
+    "impronta": "5cc137fd96f5c08330ae9ac2c2233edf2e0220643726486f5ab8e2a51bb8ed64",
+    "stato": "eseguito",
+    "uscita": "Il componente si disegna con errori in console:\n<tmp>/pacchetto.mjs:20125\n          throw Error(\n                ^\n\nError: A component suspended while responding to synchronous input. This will cause the UI to be replaced with a loading indicator. To fix, updates that suspend should be wrapped with startTransition.\n    at renderToStringImpl (<tmp>/pacchetto.mjs:20125:17)\n    at process.env.NODE_ENV.exports.renderToStaticMarkup (<tmp>/pacchetto.mjs:21165:16)\n    at <tmp>/pacchetto.mjs:29523:51\n    at ModuleJob.run (node:internal/modules/esm/m…",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-evento-stringa": {
+    "impronta": "337b6eb9d484a78eccc7b10efd864b6661eae94f2be85d30ac8def9f68f7b616",
+    "stato": "eseguito",
+    "uscita": "voce.jsx(2,18): error TS2322: Type 'string' is not assignable to type 'MouseEventHandler<HTMLButtonElement>'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "jsx.err-value-default": {
+    "impronta": "c9ef0d8aeaa5976d2f6488176e2bf484e132fe8bb046c03a53e9f3f4e48c7b4c",
+    "stato": "eseguito",
+    "uscita": "<input value=\"Anna\"/>\nIl componente si disegna con errori in console:\nA component contains an input of type undefined with both value and defaultValue props. Input elements must be either controlled or uncontrolled (specify either the value prop, or the defaultValue prop, but not both). Decide between using a controlled or uncontrolled input element and remove one of these props. More info: https://react.dev/link/controlled-components",
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"

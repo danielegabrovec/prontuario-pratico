@@ -35,7 +35,7 @@ export default function Scheda() {
 sintassi: {true} {false} {null} {undefined} {''}
 cosa: `true`, `false`, `null`, `undefined` e il testo vuoto non producono niente nella pagina. Il numero `0` e `NaN` invece vengono scritti.
 cerca: false null undefined vuoto render niente ignorati booleano figlio zero nan
-livello: medio
+livello: base
 prova: esegui
 vedi: react.cond-zero
 
@@ -77,7 +77,7 @@ sintassi: etichette[chiave] ?? riserva
 cosa: Metti i casi in un oggetto fuori dal componente e leggi quello giusto con la chiave. Il JSX resta una riga, e aggiungere un caso significa aggiungere una riga all’oggetto.
 cerca: switch mappa oggetto lookup stato etichetta casi dizionario
 concetto: condizione.switch
-livello: medio
+livello: base
 prova: esegui
 
 Con `?? 'Sconosciuto'` copri le chiavi che non esistono.
@@ -165,6 +165,7 @@ export default function Voto({ punti = 72 }) {
 sintassi: <elemento hidden={!visibile} />
 cosa: Con `hidden` l’elemento resta nella pagina ma invisibile: conserva testo digitato e stato interno, che `&&` invece distruggerebbe.
 cerca: hidden nascondere display none mantenere stato smontare css visibilità
+concetto: web.nascondi
 livello: medio
 prova: esegui
 

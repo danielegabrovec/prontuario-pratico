@@ -116,6 +116,7 @@ module.exports = {
 sintassi: packagerConfig: { osxSign, osxNotarize }
 cosa: La firma del codice prova chi ha creato l’app: senza, Windows e macOS mostrano avvisi di sicurezza o bloccano l’installazione.
 cerca: firma codice code signing notarizzazione notarize osxSign certificato Developer ID smartscreen
+concetto: web.firma-app
 livello: avanzato
 vedi: electron.forge-config
 
@@ -135,13 +136,13 @@ module.exports = {
 }
 ```
 
-## Aggiornare l’app automaticamente {#auto-update}
+## Aggiornare l’app con il modulo autoUpdater {#auto-update}
 sintassi: autoUpdater.setFeedURL({ url })
 cosa: Il modulo `autoUpdater` controlla un indirizzo, scarica la nuova versione e la installa al riavvio.
 cerca: autoUpdater aggiornamenti automatici update setFeedURL checkForUpdates quitAndInstall electron-updater squirrel
 concetto: web.aggiornamento-app
 livello: avanzato
-vedi: electron.firma-codice
+vedi: electron.firma-codice, tauri.updater-ts
 
 Il modulo integrato funziona solo su Windows e macOS, con l’app installata (e firmata su macOS). Per iniziare in fretta ci sono `update-electron-app` ed `electron-updater`.
 
@@ -161,6 +162,7 @@ app.whenReady().then(() => {
 sintassi: process.resourcesPath
 cosa: I file elencati in `extraResource` finiscono accanto all’app; `process.resourcesPath` ne dà la cartella a runtime.
 cerca: extraResource resourcesPath asar file extra risorse impacchettata assets percorso runtime unpack
+concetto: web.risorse-incluse
 livello: avanzato
 
 Dentro l’archivio `asar` i file sono di sola lettura e alcuni programmi esterni non li vedono: i file da dare ad altri processi vanno fuori dall’archivio.

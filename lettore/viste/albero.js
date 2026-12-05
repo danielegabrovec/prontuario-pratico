@@ -21,7 +21,8 @@ export function albero(r) {
     const cataloghi = a.cataloghi.map((id) => {
       const c = cat(id)
       const qui = id === p.cat
-      const argomenti = qui ? `<ul class="rami">${c.argomenti.map(arg).map((x) => `<li><a href="#a/${e(x.id)}"${x.id === p.arg ? ' aria-current="page"' : ''}><span class="t">${e(x.titolo)}</span><small>${numero(x.voci.length)}</small></a></li>`).join('')}</ul>` : ''
+      const collegati = qui ? (c.cg ?? []).map(cat).filter(Boolean).map((k) => `<li class="collegato"><a href="#c/${e(k.id)}"><span class="t">${icona('destra')}${e(k.titolo)}</span><small>${numero(k.n)}</small></a></li>`).join('') : ''
+      const argomenti = qui ? `<ul class="rami">${c.argomenti.map(arg).map((x) => `<li><a href="#a/${e(x.id)}"${x.id === p.arg ? ' aria-current="page"' : ''}><span class="t">${e(x.titolo)}</span><small>${numero(x.voci.length)}</small></a></li>`).join('')}${collegati}</ul>` : ''
       return `<li${qui ? ' class="qui"' : ''}><a href="#c/${e(id)}"${qui && r.vista === 'catalogo' ? ' aria-current="page"' : ''}><span class="t">${e(c.titolo)}</span><small>${numero(c.n)}</small></a>${argomenti}</li>`
     }).join('')
     return `<li class="ramo-area" style="--tinta:${tintaArea(a)}"><details${a.id === areaAperta ? ' open' : ''}><summary><span class="punto" aria-hidden="true"></span><span class="t">${e(a.titolo)}</span><small>${numero(totale)}</small></summary><ul>${cataloghi}</ul></details></li>`

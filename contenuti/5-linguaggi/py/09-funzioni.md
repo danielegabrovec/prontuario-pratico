@@ -130,6 +130,7 @@ sintassi: def f(**opzioni):
 cosa: Un parametro con `**` raccoglie in un dizionario tutti gli argomenti con nome non previsti.
 cerca: kwargs keyword arguments dizionario opzioni doppio asterisco argomenti nominati variabili
 livello: medio
+vedi: py.tipi-unpack-kwargs
 
 ```python
 def scheda(**campi):

@@ -379,8 +379,9 @@ app.whenReady().then(() => {
 tipo: ricetta
 cosa: La seconda copia dell’app esce subito; la prima porta in primo piano la sua finestra.
 cerca: istanza unica single instance lock second-instance doppia copia già aperta focus
+concetto: web.istanza-unica
 livello: medio
-vedi: electron.app-quit
+vedi: electron.app-quit, tauri.ricetta-istanza-singola
 
 ### 1. Chiedere il blocco
 cosa: `requestSingleInstanceLock` restituisce `true` solo alla prima copia; alle altre `false`.
@@ -428,8 +429,9 @@ if (!app.requestSingleInstanceLock()) {
 tipo: ricetta
 cosa: Alla chiusura salva posizione, dimensioni e stato di ingrandimento; all’avvio la finestra riappare dov’era.
 cerca: ricordare dimensione posizione finestra bounds getNormalBounds maximize stato salvare riaprire
+concetto: web.stato-finestra
 livello: medio
-vedi: electron.finestra-posizione, electron.get-path-userdata
+vedi: electron.finestra-posizione, electron.get-path-userdata, tauri.window-state-rust
 
 ### 1. Leggere lo stato salvato
 cosa: Se il file non c’è, si parte con una dimensione di base e la posizione sceglie il sistema.
@@ -562,6 +564,7 @@ app.whenReady().then(() => {
 tipo: ricetta
 cosa: Un’opzione permette di far partire l’app quando l’utente accede al computer; il processo principale la legge e la imposta.
 cerca: avvio automatico login startup openAtLogin setLoginItemSettings computer boot
+concetto: web.avvio-automatico
 livello: medio
 vedi: electron.app-ispackaged
 
@@ -603,6 +606,7 @@ app.whenReady().then(() => {
 tipo: ricetta
 cosa: L’app usa il tema del sistema; l’utente può forzare chiaro o scuro e la pagina si adatta con la media query CSS.
 cerca: tema scuro chiaro dark mode nativeTheme themeSource prefers-color-scheme sistema impostazione
+concetto: web.tema-scuro
 livello: medio
 vedi: electron.native-theme
 

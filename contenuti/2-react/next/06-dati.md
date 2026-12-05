@@ -88,7 +88,7 @@ export default async function Contatto({ params }: Props) {
 sintassi: const { q } = await searchParams
 cosa: Nella pagina la query string arriva come Promise in `searchParams`: ogni valore è una stringa, un array di stringhe o `undefined`.
 cerca: searchparams query string filtro ricerca promise pagina q
-concetto: rete.parametri-query
+concetto: rete.query-richiesta
 livello: base
 
 Leggere `searchParams` rende la pagina dinamica: viene calcolata a ogni richiesta.
@@ -103,7 +103,7 @@ export default async function Contatti({ searchParams }: Props) {
 }
 ```
 
-## Dati sempre aggiornati senza cache {#fetch-no-store}
+## Leggere dati sempre aggiornati senza cache {#fetch-no-store}
 sintassi: fetch(url, { cache: 'no-store' })
 cosa: Chiede il dato fresco a ogni richiesta; dalla 15 è anche il comportamento predefinito, ma scriverlo rende chiara l’intenzione.
 cerca: no-store cache fetch dinamico sempre fresco disabilitare
@@ -290,4 +290,289 @@ export default async function Contatti() {
   const contatti: unknown[] = await risposta.json()
   return <p>{contatti.length} contatti</p>
 }
+```
+
+## Chiamare un’API con un token {#fetch-intestazioni}
+sintassi: fetch(url, { headers: { Authorization: … } })
+cosa: Nel server il token sta in una variabile d’ambiente senza prefisso `NEXT_PUBLIC_`: non arriva mai al browser e puoi metterlo nelle intestazioni della richiesta.
+cerca: fetch headers authorization bearer token api key segreto env intestazioni
+concetto: rete.autenticazione
+livello: base
+vedi: next.process-env
+
+```tsx
+// app/contatti/page.tsx
+export default async function Contatti() {
+  const risposta = await fetch('https://example.com/api/contatti', {
+    headers: { Authorization: `Bearer ${process.env.API_TOKEN}` },
+  })
+  const contatti: unknown[] = await risposta.json()
+  return <p>{contatti.length} contatti</p>
+}
+```
+
+## Limitare il tempo di una richiesta {#fetch-timeout}
+sintassi: fetch(url, { signal: AbortSignal.timeout(ms) })
+cosa: Annulla la richiesta dopo il tempo indicato e lancia un errore: la pagina può mostrare un contenuto alternativo invece di restare appesa.
+cerca: timeout abortsignal annullare richiesta lenta fetch attesa massima try catch
+concetto: rete.timeout
+livello: medio
+
+```tsx
+// app/Meteo.tsx
+export default async function Meteo() {
+  try {
+    const risposta = await fetch('https://example.com/api/meteo', { signal: AbortSignal.timeout(3000) })
+    const { gradi } = (await risposta.json()) as { gradi: number }
+    return <p>{gradi} °C</p>
+  } catch {
+    return <p>Meteo non disponibile</p>
+  }
+}
+```
+
+## Riusare la stessa fetch in più componenti {#fetch-dedup}
+sintassi: stessa URL e stesse opzioni
+cosa: In un rendering le richieste `fetch` GET identiche partono una volta sola: puoi chiamare la stessa funzione in più componenti senza passare i dati come proprietà.
+cerca: dedup memoization request deduplicare fetch duplicate più componenti stessa richiesta
+livello: medio
+vedi: next.react-cache
+
+Per un database o un `fetch` POST la deduplicazione non c’è: usa `cache` di React.
+
+```tsx
+// app/gruppi/page.tsx
+async function leggiGruppi() {
+  const risposta = await fetch('https://example.com/api/gruppi')
+  return (await risposta.json()) as string[]
+}
+async function Titolo() {
+  return <h1>{(await leggiGruppi()).length} gruppi</h1>
+}
+async function Elenco() {
+  return <ul>{(await leggiGruppi()).map((n) => <li key={n}>{n}</li>)}</ul>
+}
+export default function Gruppi() {
+  return <><Titolo /><Elenco /></>
+}
+```
+
+## Avviare una lettura in anticipo {#dati-preload}
+sintassi: void funzione() prima di un await
+cosa: Chiamando la funzione senza attenderla la richiesta parte subito; la ritrovi pronta quando la attendi dopo altro lavoro, grazie a `cache` di React.
+cerca: preload anticipare richiesta waterfall cascata parallelo void cache avvio anticipato
+livello: avanzato
+vedi: next.dati-parallelo
+
+La funzione deve essere avvolta in `cache`, altrimenti la seconda chiamata ripete la lettura.
+
+```tsx
+// app/contatti/[id]/page.tsx
+import { cache } from 'react'
+import { cookies } from 'next/headers'
+
+const leggiContatto = cache(async (id: string) => ({ id, nome: 'Anna Bianchi' }))
+
+export default async function Pagina({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  void leggiContatto(id)
+  const tema = (await cookies()).get('tema')?.value ?? 'chiaro'
+  const contatto = await leggiContatto(id)
+  return <p className={tema}>{contatto.nome}</p>
+}
+```
+
+## Gestire richieste che possono fallire {#dati-allsettled}
+sintassi: await Promise.allSettled([…])
+cosa: Con `allSettled` ogni richiesta ha il suo esito: se una fallisce, la pagina mostra comunque le altre invece di finire in `error.tsx`.
+cerca: allsettled promise parziale fallimento parallelo richieste esito fulfilled rejected
+livello: medio
+
+```tsx
+// app/riepilogo/page.tsx
+const leggi = (url: string) => fetch(url).then((r) => r.json() as Promise<unknown[]>)
+
+export default async function Riepilogo() {
+  const [contatti, gruppi] = await Promise.allSettled([
+    leggi('https://example.com/api/contatti'),
+    leggi('https://example.com/api/gruppi'),
+  ])
+  return (
+    <ul>
+      <li>Contatti: {contatti.status === 'fulfilled' ? contatti.value.length : 'non disponibili'}</li>
+      <li>Gruppi: {gruppi.status === 'fulfilled' ? gruppi.value.length : 'non disponibili'}</li>
+    </ul>
+  )
+}
+```
+
+## Leggere un file del progetto nel server {#dati-file-locale}
+sintassi: readFile(path.join(process.cwd(), …))
+cosa: Un Server Component può leggere file con `node:fs`: parti da `process.cwd()`, che è la radice del progetto e non la cartella del file.
+cerca: fs readFile json markdown file locale contenuti cwd path leggere file server
+concetto: file.leggi-tutto
+livello: base
+
+In produzione su server senza tutto il progetto (standalone, serverless) il file va incluso con `outputFileTracingIncludes`.
+
+```tsx
+// app/novita/page.tsx
+import { readFile } from 'node:fs/promises'
+import path from 'node:path'
+
+export default async function Novita() {
+  const file = path.join(process.cwd(), 'contenuti', 'novita.json')
+  const novita = JSON.parse(await readFile(file, 'utf8')) as { titolo: string }[]
+  return <ul>{novita.map((n) => <li key={n.titolo}>{n.titolo}</li>)}</ul>
+}
+```
+
+## Leggere le intestazioni nel server {#headers-server}
+sintassi: const intestazioni = await headers()
+cosa: Dà le intestazioni della richiesta in sola lettura; dalla 16 va attesa con `await` e rende dinamica la pagina.
+cerca: headers next/headers user-agent accept-language host referer intestazioni richiesta pagina
+concetto: rete.intestazioni
+livello: base
+vedi: next.cookies-lettura
+
+I nomi sono in minuscolo. Con Cache Components il componente che le legge deve stare dentro `Suspense`.
+
+```tsx
+// app/Agente.tsx
+import { headers } from 'next/headers'
+
+export default async function Agente() {
+  const intestazioni = await headers()
+  return <p>Browser: {intestazioni.get('user-agent') ?? 'sconosciuto'}</p>
+}
+```
+
+## Capire le chiavi della cache e gli argomenti {#use-cache-argomenti}
+sintassi: funzione 'use cache' con argomenti serializzabili
+cosa: Ogni combinazione di argomenti ha la sua voce nella cache: `leggiPagina('Amici', 1)` e `leggiPagina('Amici', 2)` sono calcolate e conservate separatamente.
+cerca: use cache chiave argomenti key serializzabili parametri cache hit miss
+livello: medio
+vedi: next.use-cache
+
+Gli argomenti devono essere serializzabili: stringhe, numeri, oggetti semplici; non funzioni né istanze di classe.
+
+```ts
+// app/lib/dati.ts
+import { cacheLife } from 'next/cache'
+
+export async function leggiPagina(gruppo: string, pagina: number) {
+  'use cache'
+  cacheLife('minutes')
+  console.log('calcolo', gruppo, pagina)
+  return { gruppo, pagina, nomi: ['Anna', 'Marco'] }
+}
+```
+
+## Mettere in cache un intero file con use cache {#use-cache-file}
+sintassi: 'use cache' in cima al file
+cosa: La direttiva in prima riga applica la cache a tutte le funzioni esportate del file: comodo per un modulo di accesso ai dati.
+cerca: use cache file modulo intero tutte le funzioni esportate direttiva prima riga
+livello: medio
+vedi: next.use-cache
+
+Ogni funzione esportata deve essere `async`. Senza `cacheLife` vale il profilo `default`: 5 minuti lato client, 15 prima di rivalidare.
+
+```ts
+// app/lib/gruppi.ts
+'use cache'
+
+export async function leggiGruppi() {
+  return ['Famiglia', 'Amici', 'Lavoro']
+}
+
+export async function contaGruppi() {
+  return (await leggiGruppi()).length
+}
+```
+
+## Leggere i cookie fuori dalla cache {#cache-runtime-api}
+sintassi: await cookies() fuori, valore come argomento
+cosa: Dentro `use cache` non si leggono `cookies()`, `headers()` e `searchParams`: leggili nel componente e passa il valore alla funzione, che lo usa come parte della chiave.
+cerca: use cache cookies headers errore runtime api argomento dynamic data inside
+livello: medio
+vedi: next.use-cache-private
+
+Se non puoi riorganizzare il codice esiste `'use cache: private'`.
+
+```tsx
+// app/Saluto.tsx
+import { cookies } from 'next/headers'
+
+async function costruisciSaluto(nome: string) {
+  'use cache'
+  return `Ciao, ${nome}`
+}
+
+export default async function Saluto() {
+  const nome = (await cookies()).get('nome')?.value ?? 'ospite'
+  return <p>{await costruisciSaluto(nome)}</p>
+}
+```
+
+## Mettere in cache per un solo visitatore {#use-cache-private}
+sintassi: 'use cache: private'
+cosa: Permette di leggere `cookies()` e `headers()` dentro la funzione in cache; il risultato resta nella memoria del browser di quel visitatore, non in una cache condivisa.
+cerca: use cache private cookies headers per utente cache browser stale personale
+livello: avanzato
+da: Next.js 16
+
+Richiede `cacheComponents: true`. Serve a dati personali già letti in un punto solo e non a contenuti uguali per tutti.
+
+```tsx
+// app/lib/consigliati.ts
+import { cacheLife } from 'next/cache'
+import { cookies } from 'next/headers'
+
+export async function leggiConsigliati() {
+  'use cache: private'
+  cacheLife({ stale: 60 })
+  const tema = (await cookies()).get('tema')?.value ?? 'chiaro'
+  return [`Consigliati (${tema})`]
+}
+```
+
+## Condividere la cache con use cache remote {#use-cache-remote}
+sintassi: 'use cache: remote'
+cosa: Salva il risultato in un gestore di cache remoto, comune a tutte le istanze: utile contro API con limiti di richieste, dove la cache in memoria si perde a ogni istanza.
+cerca: use cache remote cache handler serverless istanze condivisa redis rate limit
+livello: avanzato
+da: Next.js 16
+
+Ha un costo di infrastruttura e non sopravvive a un nuovo deploy. Il gestore si configura con `cacheHandlers` in `next.config.ts`.
+
+```ts
+// app/lib/prezzi.ts
+import { cacheLife } from 'next/cache'
+
+export async function leggiPrezzo(codice: string) {
+  'use cache: remote'
+  cacheLife('hours')
+  const risposta = await fetch(`https://example.com/api/prezzi/${codice}`)
+  return (await risposta.json()) as { prezzo: number }
+}
+```
+
+## Cache di una funzione con unstable_cache {#unstable-cache}
+sintassi: unstable_cache(funzione, [chiave], { revalidate, tags })
+cosa: L’API precedente a `use cache`: memorizza il risultato di una funzione `async` per un tempo e con dei tag. Resta valida senza Cache Components.
+cerca: unstable_cache cache funzione database orm tags revalidate vecchia api chiave
+livello: avanzato
+vedi: next.use-cache
+
+Non funziona dentro `use cache` e non legge `cookies()`. Per i nuovi progetti scegli `use cache`.
+
+```ts
+// app/lib/contatti.ts
+import { unstable_cache } from 'next/cache'
+
+export const leggiContatti = unstable_cache(
+  async () => ['Anna Bianchi', 'Marco Conti'],
+  ['contatti'],
+  { revalidate: 3600, tags: ['contatti'] },
+)
 ```

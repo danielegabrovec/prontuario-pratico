@@ -98,7 +98,7 @@ export default function Rubrica() {
 tipo: ricetta
 cosa: Un modulo con testo, email, select e casella: un solo stato per tutti i campi, controllo e invio.
 cerca: form controlled input select checkbox validazione submit più campi
-livello: medio
+livello: base
 vedi: react.form-un-solo-stato, react.form-invio-validato
 
 ### 1. Un oggetto per tutti i campi
@@ -180,7 +180,7 @@ tipo: ricetta
 cosa: Scarica un elenco al montaggio, mostra «Carico…» e un messaggio se la richiesta fallisce.
 cerca: fetch useEffect loading errore API caricamento json async
 concetto: web.richiesta-dati
-livello: medio
+livello: base
 vedi: react.effetto-richiesta, react.effetto-race
 
 ### 1. Tre stati: carico, pronto, errore
@@ -441,7 +441,7 @@ export default function Elenco() {
 tipo: ricetta
 cosa: Una stella per segnare i preferiti e una casella che mostra solo quelli.
 cerca: favorites stella toggle filtro map aggiornare elemento
-livello: medio
+livello: base
 vedi: react.stato-array-modifica
 
 ### 1. Cambiare un solo elemento
@@ -722,7 +722,7 @@ export default function Conferma() {
 tipo: ricetta
 cosa: Un clic sul titolo di una colonna ordina le righe in base a quel campo.
 cerca: sort table tabella ordinare colonna localeCompare intestazione
-livello: medio
+livello: base
 vedi: react.stato-array-ordina
 
 ### 1. Ricordare il campo di ordinamento
@@ -933,7 +933,7 @@ export default function Avviso() {
 tipo: ricetta
 cosa: Mostra cinque contatti per pagina con i pulsanti Precedente e Successiva.
 cerca: pagination pagine slice paginare precedente successiva
-livello: medio
+livello: base
 
 ### 1. Ricavare la pagina con slice
 cosa: Stato: solo il numero di pagina. Gli elementi visibili si calcolano con `slice`.

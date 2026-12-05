@@ -40,7 +40,7 @@ console.log('il programma continua')
 il programma continua
 ```
 
-## I livelli dei messaggi della console {#console-livelli}
+## Scegliere il livello dei messaggi della console {#console-livelli}
 sintassi: console.debug · console.info · console.warn · console.error
 cosa: `debug` e `info` vanno su `stdout` come `log`; `warn` e `error` su `stderr`. Separare i canali permette di reindirizzare gli errori in un file con `2> errori.txt`.
 cerca: livelli log debug info warn error stdout stderr canale messaggi reindirizzare
@@ -104,7 +104,7 @@ cosa: `node inspect` apre un debugger da terminale (comandi `n`, `s`, `c`, `repl
 cerca: node inspect inspect-brk debugger devtools chrome vscode breakpoint passo passo terminale
 concetto: debug.breakpoint
 livello: medio
-vedi: js.debugger-istruzione
+vedi: js.debugger-istruzione, node.inspect, node.inspect-brk
 prova: fermo
 
 ```bash
@@ -137,7 +137,6 @@ console.log(inspect(dati, { depth: null, breakLength: Infinity }))
 sintassi: [inspect.custom]() { return 'testo' }
 cosa: Un metodo con chiave `util.inspect.custom` decide come l’oggetto compare in `console.log`. Serve a nascondere dati sensibili o a semplificare un log.
 cerca: inspect custom console.log personalizzare stampa classe segreto nascondere nodejs.util.inspect.custom
-concetto: debug.ispeziona
 livello: avanzato
 vedi: js.util-inspect
 
@@ -199,17 +198,18 @@ cosa: Alla fine dell’esecuzione scrive un file `.cpuprofile` con il tempo spes
 cerca: cpu-prof profilo profilatore lento prestazioni cpuprofile flamegraph ottimizzare node
 concetto: debug.profila
 livello: avanzato
-vedi: js.performance-measure
+vedi: js.performance-measure, node.perf-cpu-prof
 prova: fermo
 
 ```bash
 node --cpu-prof app.mjs
 ```
 
-## Riavviare il programma a ogni modifica {#node-watch}
+## Riavviare il programma con node --watch {#node-watch}
 sintassi: node --watch file.mjs
 cosa: Node osserva il file e le sue dipendenze e rilancia il programma quando le salvi. Evita di fermare e riavviare a mano durante lo sviluppo.
 cerca: watch riavvio automatico modifica salvataggio sviluppo nodemon ricarica live
+concetto: build.osserva
 livello: base
 vedi: js.node-inspect
 prova: fermo
@@ -228,4 +228,27 @@ prova: fermo
 
 ```bash
 node --enable-source-maps dist/app.js
+```
+
+## Fare il debug in VS Code {#debug-vscode}
+sintassi: .vscode/launch.json → { "type": "node", "request": "launch", "program": "${file}" }
+cosa: Con questa configurazione F5 avvia il file aperto sotto il debugger di VS Code: clicchi a sinistra del numero di riga per mettere un breakpoint e poi guardi variabili, stack e passi del programma.
+cerca: vscode launch.json breakpoint F5 debugger configurazione node passo passo variabili watch
+livello: base
+prova: sintassi
+vedi: js.debugger-istruzione, js.node-inspect
+
+```json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Esegui il file aperto",
+      "program": "${file}",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
 ```

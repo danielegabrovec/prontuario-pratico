@@ -53,7 +53,7 @@ console.log(completa.porta.toFixed(0), completa.host.toUpperCase())
 3000 LOCALHOST
 ```
 
-## Errore: manca una proprietà con Required {#required-errore}
+## Capire l’errore sulle proprietà con Required {#required-errore}
 sintassi: const x: Required<Tipo> = { … }
 cosa: Con `Required` ogni proprietà è obbligatoria: se ne dimentichi una, il compilatore non accetta l’oggetto.
 cerca: Required errore proprietà mancante missing TS2741 obbligatoria property is missing
@@ -218,7 +218,7 @@ anna@example.com
 sintassi: ReturnType<typeof funzione>
 cosa: Dà il tipo del valore che la funzione restituisce: eviti di riscriverlo e resta sempre allineato.
 cerca: ReturnType tipo ritorno restituito funzione typeof utility dedurre risultato
-livello: medio
+livello: base
 prova: esegui
 ex: pl:typescript/ts-rif-generici-e-trasformazioni#15
 vedi: ts.parameters, ts.awaited-returntype, ts.tipo-da-valore
@@ -261,7 +261,7 @@ console.log(invia(...argomenti))
 Ciao -> anna@example.com (urgente)
 ```
 
-## Il tipo dentro una Promise {#awaited}
+## Ricavare il tipo dentro una Promise {#awaited}
 sintassi: Awaited<Tipo>
 cosa: Toglie le Promise dal tipo, anche annidate, e dà il valore che ottieni con `await`.
 cerca: Awaited promise await risolto valore annidata utility asincrono unwrap
@@ -281,7 +281,7 @@ console.log(totale + 1)
 6
 ```
 
-## Tipo del risultato di una funzione async {#awaited-returntype}
+## Ricavare il tipo del risultato di una async {#awaited-returntype}
 sintassi: Awaited<ReturnType<typeof funzione>>
 cosa: Una funzione `async` restituisce una Promise: con `Awaited` ricavi il tipo dei dati che arrivano dopo l’attesa.
 cerca: Awaited ReturnType async funzione risultato promessa dati fetch tipo ricavato
@@ -301,7 +301,7 @@ caricaContatti().then((contatti: Contatti) => console.log(contatti[0].nome))
 Anna
 ```
 
-## Tipo dell’istanza di una classe {#instancetype}
+## Ricavare il tipo dell’istanza di una classe {#instancetype}
 sintassi: InstanceType<typeof Classe>
 cosa: Ricava il tipo degli oggetti creati con `new` da una classe o da un tipo costruttore.
 cerca: InstanceType istanza classe costruttore new typeof utility oggetto creato
@@ -326,7 +326,7 @@ console.log(c.nome)
 Anna
 ```
 
-## Tipi degli argomenti di un costruttore {#constructorparameters}
+## Ricavare i tipi degli argomenti di un costruttore {#constructorparameters}
 sintassi: ConstructorParameters<typeof Classe>
 cosa: Dà la tupla dei parametri del costruttore: serve a scrivere funzioni che creano oggetti inoltrando gli argomenti.
 cerca: ConstructorParameters costruttore parametri argomenti classe tupla utility factory
@@ -394,7 +394,7 @@ console.log(a, b)
 ANNA Marco
 ```
 
-## Una funzione che applica modifiche parziali {#aggiorna-partial}
+## Scrivere una funzione di modifiche parziali {#aggiorna-partial}
 sintassi: function aggiorna(x: T, modifiche: Partial<T>): T
 cosa: Con `Partial` il secondo parametro accetta solo alcune proprietà del primo, ma non quelle sbagliate.
 cerca: aggiornare patch update modifiche parziali Partial funzione copia oggetto merge
@@ -472,9 +472,9 @@ cosa: Filtra i valori mancanti e dice a TypeScript che nel risultato non ci sono
 cerca: filter NonNullable null undefined array guardia predicato rimuovere vuoti
 livello: medio
 prova: esegui
-vedi: ts.nonnullable, ts.guardia-filtro
+vedi: ts.nonnullable, ts.guardia-filtro, ts.guardia-dedotta
 
-Dal 5.5 TypeScript deduce il predicato da solo con `v => v != null`; con versioni più vecchie scrivilo a mano.
+Con TypeScript 5.5 o successivo l’annotazione non serve più per `v => v != null` (vedi i predicati dedotti); resta utile quando il controllo è più complesso.
 
 ```ts
 const valori = ['Anna', null, 'Marco', undefined]
@@ -486,7 +486,7 @@ console.log(presenti.map((nome) => nome.toUpperCase()))
 [ 'ANNA', 'MARCO' ]
 ```
 
-## Omit su un’unione {#omit-unione}
+## Applicare Omit a un’unione {#omit-unione}
 sintassi: type OmitUnione<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never
 cosa: `Omit` non si distribuisce sulle unioni e le appiattisce; un tipo condizionale lo applica a ogni membro.
 cerca: Omit unione distributivo appiattisce perde proprietà tipo condizionale distribuire

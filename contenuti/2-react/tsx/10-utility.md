@@ -8,7 +8,7 @@ intro: I tipi che React e TypeScript mettono a disposizione per i componenti: Re
 sintassi: ReactNode ⊃ ReactElement = JSX.Element
 cosa: `ReactNode` è tutto ciò che si può disegnare (testi, numeri, `null`, elementi). `ReactElement` e `JSX.Element` sono solo gli elementi creati con il JSX: usa `ReactNode` per props e ritorni.
 cerca: ReactNode ReactElement JSX.Element differenza tipo elemento nodo quale usare children
-livello: medio
+livello: base
 prova: esegui
 
 Con React 19 `JSX` si importa da `react`: il namespace globale è stato tolto.
@@ -46,9 +46,9 @@ export default function Casella() {
 
 ## Oggetti di stile con CSSProperties {#utility-cssproperties}
 sintassi: const stile: CSSProperties = { … }
-cosa: `CSSProperties` descrive l’oggetto di `style`: dà il completamento dei nomi e controlla i valori. Per le variabili CSS (`--nome`) serve un cast con `as CSSProperties`.
-cerca: CSSProperties style oggetto variabile css custom property cast as stile tipizzato
-livello: medio
+cosa: `CSSProperties` descrive l’oggetto di `style`: dà il completamento dei nomi e controlla i valori. Annota con questo tipo gli stili dichiarati fuori dal componente.
+cerca: CSSProperties style oggetto stile tipizzato proprietà css annotare completamento
+livello: base
 prova: esegui
 vedi: jsx.variabili-css
 

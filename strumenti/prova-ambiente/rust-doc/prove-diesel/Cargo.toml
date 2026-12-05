@@ -1,0 +1,20 @@
+[package]
+name = "prove-diesel"
+version = "0.0.0"
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+# Diesel con SQLite «bundled» e PostgreSQL (libpq non serve per SQLite; per PostgreSQL le
+# prove usano solo la compilazione se manca libpq).
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+chrono.workspace = true
+tempfile.workspace = true
+diesel = { version = "2", features = ["sqlite", "returning_clauses_for_sqlite_3_35", "r2d2", "chrono", "serde_json"] }
+libsqlite3-sys = { version = "0.30", features = ["bundled"] }
+diesel_migrations = { version = "2", features = ["sqlite"] }

@@ -27,7 +27,7 @@ console.log(a, b, c)
 testo numero altro
 ```
 
-## Condizionali che si applicano a ogni membro {#condizionale-distributivo}
+## Capire i tipi condizionali distributivi {#condizionale-distributivo}
 sintassi: T extends U ? X : Y · [T] extends [U] ? X : Y
 cosa: Con un `T` nudo a sinistra di `extends`, il tipo si applica a ogni membro di un’unione; racchiuso tra `[ ]` si valuta una volta sola.
 cerca: distributivo distributive conditional unione membri never [T] extends distribuzione
@@ -51,7 +51,7 @@ console.log(distribuito, unico)
 sintassi: T extends (…) => infer R ? R : never
 cosa: `infer` dà un nome a una parte del tipo che il compilatore scopre confrontandolo: qui il tipo restituito da una funzione.
 cerca: infer inferire estrarre tipo condizionale ricavare ritorno ReturnType parte nome
-livello: avanzato
+livello: medio
 prova: esegui
 ex: pl:typescript/ts-rif-generici-e-trasformazioni#9
 vedi: ts.returntype, ts.infer-array-elemento
@@ -209,7 +209,7 @@ console.log(t)
 { nome: 'Anna', email: 'anna@example.com' }
 ```
 
-## Tipi testo con un modello {#template-literal}
+## Descrivere testi con un template literal type {#template-literal}
 sintassi: type Nome = `prefisso-${string}`
 cosa: Un template literal type descrive i testi che seguono un modello: una parte fissa e una variabile.
 cerca: template literal type stringa modello pattern prefisso ${string} testo vincolato
@@ -278,7 +278,7 @@ cosa: `infer` dentro un template literal divide un tipo testo in parti, come una
 cerca: infer template literal dividere split parsing tipo testo email separatore parti
 livello: avanzato
 prova: esegui
-vedi: ts.template-literal, ts.infer
+vedi: ts.template-literal, ts.infer, ts.infer-divisione-testo
 
 ```ts
 type Parti<T> = T extends `${infer Nome}@${infer Dominio}` ? [Nome, Dominio] : never
@@ -290,7 +290,7 @@ console.log(parti)
 [ 'anna', 'example.com' ]
 ```
 
-## Un tipo che contiene se stesso {#tipo-ricorsivo}
+## Scrivere un tipo ricorsivo {#tipo-ricorsivo}
 sintassi: type Nome = … | Nome[] | { [k: string]: Nome }
 cosa: Un alias può richiamare se stesso: è il modo di descrivere strutture annidate di profondità qualsiasi, come il JSON.
 cerca: ricorsivo recursive type ricorsione json albero annidato alias riferimento se stesso
@@ -337,29 +337,28 @@ console.log(c.server.porta, c.tag)
 ```
 
 ## Distinguere tipi con la stessa forma: branded type {#branded}
-sintassi: type Marcato = string & { readonly __marca: 'Nome' }
-cosa: Aggiungi al tipo una «marca» finta: un testo qualsiasi non è più assegnabile, e passa solo quello che hai verificato.
-cerca: branded type nominal opaque marca tipo nominale email id distinguere validato
+sintassi: type Marcato = number & { readonly __marca: 'Nome' }
+cosa: Aggiungi al tipo una «marca» finta: due identificatori con la stessa forma, come `IdUtente` e `IdOrdine`, diventano tipi diversi e non si scambiano per errore.
+cerca: branded type nominal opaque marca tipo nominale id distinguere identificatori
 livello: avanzato
 prova: esegui
-vedi: ts.asserzione-as, ts.intersezione
+vedi: ts.branded-costruttore, ts.unique-symbol, ts.intersezione
 
-La marca non esiste a runtime: è solo un’etichetta per il compilatore. Creare il valore in una sola funzione ti garantisce che sia stato controllato.
+La marca non esiste a runtime: è solo un’etichetta per il compilatore. `cercaUtente(ordine)` è un errore di compilazione; per creare il valore solo dopo un controllo usa un costruttore con validazione.
 
 ```ts
-type Email = string & { readonly __marca: 'Email' }
-function creaEmail(testo: string): Email {
-  if (!testo.includes('@')) throw new Error('email non valida')
-  return testo as Email
+type IdUtente = number & { readonly __marca: 'IdUtente' }
+type IdOrdine = number & { readonly __marca: 'IdOrdine' }
+const utente = 7 as IdUtente
+const ordine = 7 as IdOrdine
+function cercaUtente(id: IdUtente): string {
+  return `utente ${id}`
 }
-function invia(a: Email): void {
-  console.log('invio a', a)
-}
-invia(creaEmail('anna@example.com'))
+console.log(cercaUtente(utente), ordine + 1)
 ```
 
 ```uscita
-invio a anna@example.com
+utente 7 8
 ```
 
 ## Trasformare un’unione in intersezione {#unione-in-intersezione}
@@ -424,7 +423,7 @@ console.log(stato, codice)
 aperto A
 ```
 
-## Metodi concatenabili con il tipo this {#this-polimorfico}
+## Concatenare i metodi con il tipo this {#this-polimorfico}
 sintassi: metodo(): this
 cosa: Un metodo che restituisce `this` ha il tipo della sottoclasse su cui è chiamato: la catena non perde i metodi aggiunti dopo.
 cerca: this polimorfico fluent interface builder concatenare metodi catena sottoclasse return this

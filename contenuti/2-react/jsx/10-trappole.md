@@ -67,7 +67,7 @@ export default function Pagina() {
 sintassi: elenco.map((x) => <li key={x.id}>…</li>)
 cosa: La `key` va sull’elemento più esterno restituito dal `map`: se la metti su un figlio, React continua a lamentare «Each child in a list should have a unique key».
 cerca: unique key warning each child list sul figlio elemento esterno map avviso
-livello: medio
+livello: base
 prova: esegui
 vedi: react.lista-key
 
@@ -106,7 +106,7 @@ export default function Elenco({ voci }) {
 sintassi: <div><p>…</p></div>   non   <p><div>…</div></p>
 cosa: Alcuni tag non possono stare dentro altri: un `div` in un `p`, un `a` in un `a`, un `tr` fuori da `tbody`. React avvisa con «validateDOMNesting» o con un errore di idratazione.
 cerca: validateDOMNesting hydration error div dentro p nesting html non valido tag annidati
-livello: medio
+livello: base
 prova: esegui
 
 Se il contenuto è solo in linea, `span` è ammesso dentro `p`.

@@ -125,7 +125,7 @@ cosa: Apre un indirizzo web (o `mailto:`) nel programma predefinito dell’utent
 cerca: openExternal link browser sistema aprire url mailto http https esterno sito
 concetto: web.apri-esterno
 livello: base
-vedi: electron.apri-link-esterni
+vedi: electron.apri-link-esterni, tauri.opener-url-ts
 
 Non passare indirizzi arrivati dalla pagina senza controllarli: accetta solo `https:` (e `mailto:` se serve).
 
@@ -188,8 +188,9 @@ app.whenReady().then(async () => {
 sintassi: webUtils.getPathForFile(file)
 cosa: Il preload trasforma un oggetto `File` trascinato nella pagina nel suo percorso sul disco.
 cerca: drag drop trascinare file webUtils getPathForFile percorso drop evento file.path trascinamento
+concetto: web.trascina-file
 livello: medio
-vedi: electron.context-bridge
+vedi: electron.context-bridge, tauri.drag-drop-ts
 
 Dalla versione 32 di Electron la proprietà `file.path` non esiste più: serve `webUtils.getPathForFile`, che funziona solo nel preload.
 
@@ -233,8 +234,9 @@ app.whenReady().then(() => {
 sintassi: await clipboard.writeText(testo)
 cosa: Mette un testo negli appunti del sistema, pronto da incollare in qualsiasi programma; restituisce una Promise.
 cerca: clipboard writeText copiare appunti copia testo incolla ClipboardItem write
+concetto: web.copia-appunti
 livello: base
-vedi: electron.clipboard-leggi
+vedi: electron.clipboard-leggi, tauri.appunti-scrivi-ts
 
 In Electron 45 il modulo `clipboard` è asincrono, sul modello di `navigator.clipboard`: ricorda `await`. Per più formati insieme usa `clipboard.write` con un `ClipboardItem`.
 
@@ -252,6 +254,7 @@ app.whenReady().then(async () => {
 sintassi: await clipboard.readText()
 cosa: Restituisce in una Promise il testo negli appunti, oppure una stringa vuota se contengono altro.
 cerca: clipboard readText leggere appunti incolla paste testo copiato has mimetype
+concetto: web.copia-appunti
 livello: base
 vedi: electron.clipboard-scrivi
 
@@ -283,5 +286,29 @@ const path = require('node:path')
 
 app.whenReady().then(() => {
   app.addRecentDocument(path.join(app.getPath('documents'), 'rubrica.json'))
+})
+```
+
+## Caricare e ridimensionare un’immagine {#native-image}
+sintassi: nativeImage.createFromPath(percorso) · immagine.resize({ width }) · immagine.toPNG()
+cosa: `nativeImage` carica un’immagine da file, testo `data:` o byte; `resize` la ridimensiona, `toPNG` e `toDataURL` la convertono per salvarla o mostrarla.
+cerca: nativeImage createFromPath createFromDataURL createFromBuffer resize toPNG toJPEG toDataURL isEmpty getSize immagine icona
+livello: medio
+vedi: electron.tray-icona, electron.wc-cattura
+
+Se il file non esiste non c’è un errore: l’immagine risulta vuota, quindi controlla `isEmpty()`. Con solo `width` o solo `height` le proporzioni restano quelle originali.
+
+```js
+// main.js
+const { app, nativeImage } = require('electron')
+const fs = require('node:fs/promises')
+const path = require('node:path')
+
+app.whenReady().then(async () => {
+  const immagine = nativeImage.createFromPath(path.join(__dirname, 'logo.png'))
+  if (immagine.isEmpty()) return console.error('Immagine non trovata')
+  const piccola = immagine.resize({ width: 64, quality: 'good' })
+  console.log(piccola.getSize(), piccola.toDataURL().slice(0, 22))
+  await fs.writeFile(path.join(app.getPath('temp'), 'logo-64.png'), piccola.toPNG())
 })
 ```

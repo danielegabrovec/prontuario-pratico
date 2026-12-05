@@ -50,7 +50,7 @@ console.log(generatore.next(), generatore.next(), generatore.next())
 { value: 1, done: false } { value: 2, done: false } { value: undefined, done: true }
 ```
 
-## Una sequenza infinita {#generatore-infinito}
+## Creare una sequenza infinita {#generatore-infinito}
 sintassi: function* nome() { while (true) { yield … } }
 cosa: Il generatore calcola un valore solo quando serve, quindi può descrivere una sequenza senza fine. Prendi quanti valori vuoi con `take`, `break` o la destrutturazione.
 cerca: infinito sequenza fibonacci lazy pigro take while true generatore senza fine
@@ -122,7 +122,7 @@ console.log(somma.next(5).value, somma.next(10).value)
 5 15
 ```
 
-## Pulizia quando un generatore viene interrotto {#generatore-return}
+## Fare pulizia quando un generatore si interrompe {#generatore-return}
 sintassi: try { yield … } finally { … }
 cosa: Con `break` o un errore nel `for…of`, JavaScript chiama `return()` sul generatore: i blocchi `finally` girano comunque. Ci chiudi file e connessioni.
 cerca: return finally break generatore interrotto pulizia chiusura risorse for of uscita anticipata
@@ -192,7 +192,7 @@ console.log([...intervallo(1, 10, 3)])
 [ 1, 4, 7, 10 ]
 ```
 
-## Iteratori di un array: keys, values, entries {#iteratori-array}
+## Scorrere un array con keys, values ed entries {#iteratori-array}
 sintassi: elenco.keys() · elenco.values() · elenco.entries()
 cosa: Restituiscono iteratori, non array: li scorri con `for…of`, li converti con lo spread o li usi con i metodi degli iteratori. `entries` dà coppie `[posizione, valore]`.
 cerca: entries keys values iteratore array posizione indice coppie for of
@@ -213,7 +213,7 @@ console.log([...nomi.keys()], nomi.values().next())
 [ 0, 1 ] { value: 'Anna', done: false }
 ```
 
-## Un iteratore si consuma una volta sola {#iteratore-consumato}
+## Evitare di scorrere due volte un iteratore {#iteratore-consumato}
 sintassi: const it = elenco.values()
 cosa: Dopo averlo scorso, un iteratore è esaurito: una seconda lettura dà niente. Per scorrere più volte chiedi un iteratore nuovo oppure salva i valori in un array.
 cerca: iteratore esaurito consumato riutilizzare una sola volta gotcha generatore vuoto secondo giro
@@ -367,7 +367,7 @@ a
 b
 ```
 
-## Generatori asincroni {#generatore-async}
+## Scrivere un generatore asincrono {#generatore-async}
 sintassi: async function* nome() { yield valore }
 cosa: Un generatore dove puoi usare `await` e che si scorre con `for await…of`. Adatto a flussi di dati che arrivano nel tempo: pagine di un’API, righe di un file, eventi.
 cerca: async function* generatore asincrono yield await stream pagine api paginazione flusso

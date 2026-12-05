@@ -52,7 +52,7 @@ pulizia
 dati
 ```
 
-## Un return nel finally vince su tutto {#finally-return}
+## Evitare il return dentro finally {#finally-return}
 sintassi: finally { return valore }
 cosa: Se il `finally` contiene un `return`, sostituisce il `return` del `try` e cancella anche gli errori lanciati. Evita il `return` dentro il `finally`.
 cerca: finally return sovrascrive trappola errore ingoiato gotcha risultato
@@ -162,7 +162,7 @@ console.log(eJsonValido('{"a":1}'), eJsonValido('{a:1}'))
 true false
 ```
 
-## I tipi di errore integrati {#error-tipi}
+## Riconoscere i tipi di errore integrati {#error-tipi}
 sintassi: TypeError · RangeError · SyntaxError · ReferenceError · URIError
 cosa: Ogni sottoclasse di `Error` indica una causa: tipo sbagliato, valore fuori intervallo, sintassi non valida, nome inesistente, indirizzo malformato.
 cerca: TypeError RangeError SyntaxError ReferenceError URIError EvalError tipi errore elenco
@@ -248,6 +248,7 @@ ContattoNonTrovato Contatto 7 non trovato 7 true
 sintassi: new Error('messaggio', { cause: errore })
 cosa: L’opzione `cause` collega al nuovo errore quello che l’ha provocato, senza perdere l’originale. Si legge con `errore.cause`.
 cerca: cause causa errore annidato wrapping concatenare originale contesto
+concetto: errore.causa
 livello: medio
 da: ES2022
 vedi: js.errore-classe, js.errore-rilancia
@@ -297,7 +298,7 @@ registro: dati mancanti
 gestito più su: TypeError
 ```
 
-## Errori nelle funzioni async {#errore-async}
+## Gestire gli errori nelle funzioni async {#errore-async}
 sintassi: try { await funzioneAsync() } catch (errore) { … }
 cosa: Una funzione `async` trasforma un `throw` in una Promise rifiutata. Con `await` dentro un `try` il rifiuto torna a essere un errore normale; senza `await` il `catch` non lo vede.
 cerca: async await errore catch promise rifiutata rejection try asincrono
@@ -323,6 +324,7 @@ catturato: rete assente
 sintassi: new AggregateError([errore1, errore2], 'messaggio')
 cosa: Un solo oggetto che contiene molti errori nell’array `errors`. `Promise.any` lo lancia quando tutte le promesse falliscono.
 cerca: AggregateError errors più errori raccolta Promise.any tutti falliti
+concetto: errore.aggrega
 livello: avanzato
 da: ES2021
 vedi: js.promise-any
@@ -363,7 +365,7 @@ console.log(leggiNumero('abc'))
 { ok: false, errore: '«abc» non è un numero' }
 ```
 
-## Perché lanciare sempre un Error {#throw-non-error}
+## Lanciare sempre un oggetto Error {#throw-non-error}
 sintassi: throw new Error(…) invece di throw 'testo'
 cosa: Si può lanciare qualunque valore, ma testi e numeri non hanno `stack` né `message`: il debug diventa difficile. Lancia sempre un oggetto `Error`.
 cerca: throw stringa numero valore non Error stack mancante cattiva pratica
@@ -386,6 +388,7 @@ string undefined
 sintassi: process.on('unhandledRejection', fn) · process.on('uncaughtException', fn)
 cosa: In Node questi eventi scattano per promesse rifiutate e per errori che nessun `catch` ha preso. Usali per registrare il problema e uscire, non per far finta di niente.
 cerca: unhandledRejection uncaughtException process.on errori globali node ultima difesa log
+concetto: debug.errori-non-gestiti
 livello: avanzato
 vedi: js.promise-catch, js.errore-async, node.errori-non-gestiti
 
@@ -398,4 +401,140 @@ Promise.reject(new Error('dimenticata'))
 
 ```uscita
 rifiuto non gestito: dimenticata
+```
+
+## Leggere il codice di un errore di sistema {#errore-codice}
+sintassi: errore.code · errore.syscall
+cosa: Gli errori di Node portano una proprietà `code` stabile (`ENOENT`, `EACCES`, `EADDRINUSE`): è il modo giusto per distinguerli, non il testo del messaggio.
+cerca: error code ENOENT EACCES EADDRINUSE errore sistema Node syscall file non trovato
+concetto: errore.codice-sistema
+livello: medio
+vedi: js.catch-per-tipo, js.errore-rilancia
+
+```js
+import { readFile } from 'node:fs/promises'
+try {
+  await readFile('non-esiste.txt', 'utf8')
+} catch (errore) {
+  console.log(errore.code, errore.syscall, errore.name)
+}
+```
+
+```uscita
+ENOENT open Error
+```
+
+## Definire una famiglia di errori propri {#errore-gerarchia}
+sintassi: class ErroreApp extends Error { … } · class NonTrovato extends ErroreApp {}
+cosa: Una classe base che imposta `name` con `new.target.name` permette di creare sottoclassi in una riga. Nel `catch` un solo `instanceof ErroreApp` riconosce tutti gli errori dell’applicazione.
+cerca: errori propri gerarchia classe base sottoclasse new.target name instanceof errore applicazione custom
+concetto: errore.gerarchia
+livello: medio
+vedi: js.errore-classe, js.classe-new-target
+
+```js
+class ErroreApp extends Error {
+  constructor(messaggio, opzioni) {
+    super(messaggio, opzioni)
+    this.name = new.target.name
+  }
+}
+class NonTrovato extends ErroreApp {}
+class NonAutorizzato extends ErroreApp {}
+for (const Classe of [NonTrovato, NonAutorizzato]) {
+  try { throw new Classe('no') } catch (errore) {
+    console.log(errore.name, errore instanceof ErroreApp, errore instanceof NonTrovato)
+  }
+}
+```
+
+```uscita
+NonTrovato true true
+NonAutorizzato true false
+```
+
+## Scrivere un errore in JSON {#errore-in-json}
+sintassi: JSON.stringify(errore, Object.getOwnPropertyNames(errore))
+cosa: `message`, `stack` e `cause` non sono enumerabili: `JSON.stringify(new Error('x'))` dà `{}`. Elencali con `getOwnPropertyNames` oppure aggiungi un metodo `toJSON` alla classe.
+cerca: errore JSON stringify Error vuoto {} serializzare message stack log getOwnPropertyNames toJSON
+livello: medio
+vedi: js.json-tojson, js.error-proprieta
+
+```js
+const errore = new Error('non trovato', { cause: 'id 5' })
+console.log(JSON.stringify(errore))
+const nomi = Object.getOwnPropertyNames(errore).filter((nome) => nome !== 'stack')
+console.log(JSON.stringify(errore, nomi))
+```
+
+```uscita
+{}
+{"message":"non trovato","cause":"id 5"}
+```
+
+## Risalire la catena delle cause {#errore-catena-cause}
+sintassi: for (let e = errore; e; e = e.cause) { … }
+cosa: Ogni errore può avere una `cause`, che a sua volta ne ha un’altra. Un ciclo la percorre dal più esterno al più interno, fino all’errore originale.
+cerca: error cause catena risalire cause annidate errore originale radice log loop
+livello: avanzato
+da: ES2022
+vedi: js.error-cause
+
+```js
+const origine = new Error('disco pieno')
+const medio = new Error('salvataggio fallito', { cause: origine })
+const alto = new Error('operazione fallita', { cause: medio })
+for (let e = alto; e; e = e.cause) console.log(e.message)
+```
+
+```uscita
+operazione fallita
+salvataggio fallito
+disco pieno
+```
+
+## Catturare gli errori di una callback asincrona {#errore-callback-asincrona}
+sintassi: setTimeout(() => { throw … })
+cosa: Il `try` protegge solo il codice che gira mentre è aperto. Un errore lanciato in un timer o in una callback arriva dopo: va gestito dentro la callback, o con `async/await`.
+cerca: try catch callback asincrona setTimeout errore non catturato uncaughtException timer evento perso
+livello: medio
+vedi: js.errore-async, js.set-timeout
+
+```js
+process.on('uncaughtException', (errore) => console.log('catturato dopo:', errore.message))
+try {
+  setTimeout(() => { throw new Error('in ritardo') }, 0)
+  console.log('try finito')
+} catch {
+  console.log('non arriva')
+}
+```
+
+```uscita
+try finito
+catturato dopo: in ritardo
+```
+
+## Validare gli argomenti con TypeError e RangeError {#errore-validazione-argomenti}
+sintassi: throw new TypeError('…') · throw new RangeError('…')
+cosa: `TypeError` per un valore del tipo sbagliato e `RangeError` per un valore fuori intervallo: il nome dell’errore dice subito che cosa non va nella chiamata.
+cerca: validare argomenti TypeError RangeError controllo parametri funzione errore tipo fuori intervallo guardia
+livello: base
+vedi: js.error-tipi, js.throw-errore
+
+```js
+function ripeti(testo, volte) {
+  if (typeof testo !== 'string') throw new TypeError('testo deve essere una stringa')
+  if (!Number.isInteger(volte) || volte < 0) throw new RangeError('volte deve essere un intero >= 0')
+  return testo.repeat(volte)
+}
+for (const argomenti of [['ab', 2], [5, 2], ['ab', -1]]) {
+  try { console.log(ripeti(...argomenti)) } catch (errore) { console.log(errore.name) }
+}
+```
+
+```uscita
+abab
+TypeError
+RangeError
 ```

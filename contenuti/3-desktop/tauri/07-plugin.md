@@ -130,7 +130,7 @@ cosa: `open` mostra la finestra di sistema per scegliere un file o una cartella.
 cerca: plugin-dialog open scegliere file selezionare filtri estensioni cartella picker
 concetto: web.dialogo-file
 livello: base
-vedi: tauri.dialog-salva-ts, tauri.dialog-rust
+vedi: tauri.dialog-salva-ts, tauri.dialog-rust, electron.dialog-apri
 
 ```ts
 // src/main.ts
@@ -150,7 +150,7 @@ cosa: `save` apre la finestra «Salva con nome» e restituisce il percorso scelt
 cerca: plugin-dialog save salva con nome percorso defaultPath esportare file
 concetto: web.dialogo-salva
 livello: base
-vedi: tauri.dialog-apri-ts, tauri.fs-scrivi-ts
+vedi: tauri.dialog-apri-ts, tauri.fs-scrivi-ts, electron.dialog-salva
 
 ```ts
 // src/main.ts
@@ -169,7 +169,7 @@ cosa: `ask` mostra una finestra di sistema con due pulsanti e restituisce `true`
 cerca: plugin-dialog ask message confirm conferma avviso sì no finestra messaggio
 concetto: web.messaggio-dialogo
 livello: base
-vedi: tauri.dialog-apri-ts
+vedi: tauri.dialog-apri-ts, electron.dialog-message-box
 
 Il `confirm` del browser ha l’aspetto della pagina e non si integra con il sistema: nelle app Tauri meglio il plugin.
 
@@ -255,7 +255,7 @@ cosa: Il plugin `opener` apre un link nel browser predefinito, senza caricarlo d
 cerca: plugin-opener openUrl link browser esterno apri indirizzo web shell open
 concetto: web.apri-esterno
 livello: base
-vedi: tauri.opener-percorso-ts
+vedi: tauri.opener-percorso-ts, electron.shell-open-external
 
 Gli indirizzi consentiti sono limitati dallo scope del permesso `opener:allow-open-url`.
 
@@ -379,7 +379,7 @@ cosa: Prima si controlla il permesso con `isPermissionGranted`, e se manca lo si
 cerca: plugin-notification sendNotification isPermissionGranted requestPermission avviso toast sistema
 concetto: web.notifica
 livello: medio
-vedi: tauri.permessi-plugin
+vedi: tauri.permessi-plugin, electron.notifica-mostra
 
 ```ts
 // src/main.ts
@@ -427,4 +427,48 @@ import { Command } from '@tauri-apps/plugin-shell'
 
 const esito = await Command.create('git', ['--version']).execute()
 console.log(esito.code, esito.stdout)
+```
+
+## Aprire un indirizzo o un file dal Rust {#opener-rust}
+sintassi: app.opener().open_url(indirizzo, None::<&str>) · open_path · reveal_item_in_dir
+cosa: Il trait `OpenerExt` apre link e file con il programma predefinito dal backend, per esempio dopo un’esportazione. Gli scope della capability valgono solo per la pagina: dal Rust decidi tu.
+cerca: OpenerExt opener open_url open_path reveal_item_in_dir Rust aprire browser file programma predefinito
+concetto: web.apri-esterno
+livello: base
+vedi: tauri.opener-url-ts, tauri.opener-percorso-ts
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::AppHandle;
+use tauri_plugin_opener::OpenerExt;
+
+#[tauri::command]
+fn apri_sito(app: AppHandle) -> Result<(), String> {
+    app.opener()
+        .open_url("https://tauri.app", None::<&str>)
+        .map_err(|e| e.to_string())
+}
+```
+
+## Cercare e installare un aggiornamento dal Rust {#updater-rust}
+sintassi: app.updater()?.check().await? · update.download_and_install(avanzamento, fine).await?
+cosa: Con `UpdaterExt` il backend controlla l’aggiornamento e lo installa senza la pagina. `check` restituisce `None` se sei già all’ultima versione; dopo l’installazione riavvia con `app.restart()`.
+cerca: UpdaterExt updater check download_and_install Update restart aggiornamento Rust automatico versione
+concetto: web.aggiornamento-app
+livello: avanzato
+vedi: tauri.updater-ts, tauri.updater-config
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::AppHandle;
+use tauri_plugin_updater::UpdaterExt;
+
+async fn aggiorna(app: AppHandle) -> tauri_plugin_updater::Result<()> {
+    if let Some(update) = app.updater()?.check().await? {
+        println!("nuova versione {}", update.version);
+        update.download_and_install(|_scaricati, _totale| {}, || println!("scaricato")).await?;
+        app.restart();
+    }
+    Ok(())
+}
 ```

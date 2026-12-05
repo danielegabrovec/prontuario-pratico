@@ -9,7 +9,7 @@ sintassi: const Riga = memo(function Riga(props) { … })
 cosa: `memo` ricorda l’ultimo risultato di un componente e lo riusa se le props sono uguali, anche quando il genitore si ridisegna.
 cerca: memo React.memo ridisegno inutile re-render props uguali ottimizzare
 concetto: web.memorizza-componente
-livello: medio
+livello: base
 prova: esegui
 vedi: react.memo-confronto, react.usecallback-memo
 
@@ -57,7 +57,7 @@ sintassi: const valore = useMemo(() => calcola(a), [a])
 cosa: `useMemo` conserva il risultato di un calcolo e lo rifà solo quando cambiano le dipendenze.
 cerca: useMemo memoizzare calcolo costoso filtro cache dipendenze ricalcolare
 concetto: web.memorizza-valore
-livello: medio
+livello: base
 prova: esegui
 vedi: react.stato-derivato
 
@@ -105,7 +105,7 @@ sintassi: const funzione = useCallback((x) => { … }, [dipendenze])
 cosa: `useCallback` restituisce la stessa funzione finché le dipendenze non cambiano: serve a un figlio in `memo` o a un effetto, altrimenti non cambia nulla.
 cerca: useCallback funzione stabile memo callback prop riferimento handler
 concetto: web.memorizza-funzione
-livello: medio
+livello: base
 prova: esegui
 
 Senza `memo` sul figlio, `useCallback` aggiunge lavoro e non toglie nulla.
@@ -129,7 +129,7 @@ export default function Elenco() {
 sintassi: babel({ presets: [reactCompilerPreset()] })
 cosa: React Compiler aggiunge da solo la memoizzazione ai componenti che rispettano le regole di React, quindi scrivi meno `memo`, `useMemo` e `useCallback`.
 cerca: React Compiler babel-plugin-react-compiler memoizzazione automatica vite config rolldown
-livello: avanzato
+livello: medio
 
 Installa con `npm install -D @rolldown/plugin-babel @babel/core babel-plugin-react-compiler`. Fino a `@vitejs/plugin-react` 5 si scriveva invece `react({ babel: { plugins: ['babel-plugin-react-compiler'] } })`.
 
@@ -165,7 +165,7 @@ sintassi: const Pagina = lazy(() => import('./Pagina'))
 cosa: `lazy` scarica il file di un componente solo al primo disegno: il resto dell’app parte prima. Va dentro un `Suspense` che mostra l’attesa.
 cerca: lazy React.lazy code splitting import dinamico bundle Suspense divisione
 concetto: web.carica-pigro
-livello: medio
+livello: base
 vedi: react.suspense-base
 
 Il componente caricato deve essere esportato come `default`. Dichiara `lazy` fuori dai componenti, mai dentro.
@@ -246,7 +246,7 @@ export default function Rubrica() {
 sintassi: useVirtualizer({ count, getScrollElement, estimateSize })
 cosa: Con migliaia di righe la virtualizzazione disegna solo quelle nella finestra visibile; librerie come `@tanstack/react-virtual` fanno il calcolo.
 cerca: virtualizzazione lista lunga react-virtual windowing react-window scroll migliaia righe
-livello: avanzato
+livello: medio
 
 Prima di aggiungere una libreria prova la paginazione: spesso è più semplice e più accessibile.
 
@@ -272,7 +272,7 @@ export default function ElencoLungo({ nomi }) {
 sintassi: const [inCorso, avvia] = useTransition()
 cosa: Dentro `avvia(() => …)` i cambi di stato diventano non urgenti: l’interfaccia resta pronta a rispondere e `inCorso` dice se l’aggiornamento è ancora in corso.
 cerca: useTransition startTransition isPending aggiornamento non urgente interfaccia fluida
-livello: avanzato
+livello: medio
 prova: esegui
 vedi: react.transizione-sospesa
 
@@ -297,7 +297,7 @@ export default function Schede() {
 sintassi: const calmo = useDeferredValue(valore)
 cosa: `useDeferredValue` restituisce il valore di prima finché React non ha tempo di aggiornare: la casella di testo risponde subito e la lista segue.
 cerca: useDeferredValue differito ricerca lista pesante digitazione lenta ritardo
-livello: avanzato
+livello: medio
 prova: esegui
 
 Confronta `valore !== calmo` per mostrare che l’aggiornamento è in corso.

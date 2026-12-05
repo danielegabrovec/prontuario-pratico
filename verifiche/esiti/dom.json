@@ -207,6 +207,126 @@
     "adattatore": "browser/3",
     "quando": "2026-12-05"
   },
+  "dom.seleziona-attributo": {
+    "impronta": "a01dd8806b04c53ca2d46d8d29e76d3586f48a1278945ad11fbad5edc1cabd90",
+    "stato": "eseguito",
+    "uscita": "2\nPDF\n3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-scope": {
+    "impronta": "245def1f9e673ba975adc778b84fd79d1ca150fe6575ecdf08ff8184233d5870",
+    "stato": "eseguito",
+    "uscita": "4\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-piu-selettori": {
+    "impronta": "1fa6ee44026495180389276c33ea7910170b187bbfce6c9a94cb5efd83e573e6",
+    "stato": "eseguito",
+    "uscita": "H1 H2 H2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-stato": {
+    "impronta": "f867260df8d949f0e9e8d79bba009fef30edd24c5576fbfbe6141d5dab3cd27e",
+    "stato": "eseguito",
+    "uscita": "1\n2\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-posizione": {
+    "impronta": "58f46642480ec2d9e79cb1b4565f8d1506f27975b7cfc028cd85f76c1a975d38",
+    "stato": "eseguito",
+    "uscita": "Marco\nLuca\nMarco, Luca",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-has": {
+    "impronta": "f997dce93ee23bc2a57a8847f2ce4d35c41c24b67a0f770deb413cfb6a96c927",
+    "stato": "eseguito",
+    "uscita": "2\nMarco",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.css-escape": {
+    "impronta": "ac5cc63d1e0141beb8cf0acc28c64f2bf943f16964803b8abb41030298108d44",
+    "stato": "eseguito",
+    "uscita": "SyntaxError\n\\31 \\.contatto\n1.contatto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.get-elements-by-name": {
+    "impronta": "1c4f66ea760d9f97037fcf66a92bc922a2d9fb225820c5bae9a6802c32e39d1e",
+    "stato": "eseguito",
+    "uscita": "3\nAmici",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.get-by-tag-name": {
+    "impronta": "2405db8982a239f8d6859037404dd48f2772d8aa6a94a82359b20838cd782566",
+    "stato": "eseguito",
+    "uscita": "2\n3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.document-radici": {
+    "impronta": "fe7276f48d371d2e17d998aeb46c55f3b78afa251e8c29579da03845b1abc8e1",
+    "stato": "eseguito",
+    "uscita": "HTML HEAD BODY\nRubrica\nit",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.active-element": {
+    "impronta": "01c4e5f115541b00b48f2d58b12ae2b9da841ad02ebb1f6dec78093afa2c1693",
+    "stato": "eseguito",
+    "uscita": "BODY\ncognome",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.element-from-point": {
+    "impronta": "98d351562c037fd244d7311d6df831f0e0fcbb72384584f948c12a0dbda8fa89",
+    "stato": "eseguito",
+    "uscita": "riquadro\nDIV > BODY > HTML\nnull",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-per-testo": {
+    "impronta": "c86a791d0837b0e560e0cb46d0cc26080e9704f58b4b4970f635149f9563f44b",
+    "stato": "eseguito",
+    "uscita": "<button>Annulla</button>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.seleziona-assente": {
+    "impronta": "76600ea67a9a97c1af09e7fc276187d442c2a3bfd4bb13e8265beaf195be627d",
+    "stato": "eseguito",
+    "uscita": "TypeError\nsenza titolo",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.document-collezioni": {
+    "impronta": "aea6e46392e55e82fdb3d800b88bacabed3526cc45202e83a46165b626b84ae2",
+    "stato": "eseguito",
+    "uscita": "nome\n2 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
   "dom.text-content": {
     "impronta": "eff580e177e7d2d68f808aa155c8fd53173c0a4bcaceb2a054927e705c2187bc",
     "stato": "eseguito",
@@ -335,6 +455,142 @@
     "adattatore": "browser/3",
     "quando": "2026-12-05"
   },
+  "dom.outer-html": {
+    "impronta": "a3857c542e7aebe6070aa8bbb3ca9f55476c125f72a221004015070295389bee",
+    "stato": "eseguito",
+    "uscita": "<p id=\"saluto\" class=\"nota\">Ciao</p>\n<h2>Ciao Anna</h2>\nP false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.attributi-elenco": {
+    "impronta": "3458c169b27478fb184c72453027964f8c409db9c5aab8559fabca7200bf7a1e",
+    "stato": "eseguito",
+    "uscita": "id, href, target, rel\nid = link\nhref = /contatti\ntarget = _blank\nrel = noopener",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.class-name": {
+    "impronta": "c3dab577435aa3cf1b894d3245c598ed3a7460200c0d31f8d502bfae6ba4b075",
+    "stato": "eseguito",
+    "uscita": "scheda attiva\nscheda nascosta",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.style-rimuovi": {
+    "impronta": "2c75cb8925c4709ae41d493bd2b1b1c5e9ced11e648cce9d9bfc98e5ff39e300",
+    "stato": "eseguito",
+    "uscita": "width: 50px;\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.style-important": {
+    "impronta": "93426a4d138a675cc6aa9266512ff6020a4a6ff5ccd55cfa354b94552f459e8b",
+    "stato": "eseguito",
+    "uscita": "rgb(0, 0, 255)\nrgb(255, 0, 0) important",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.value-proprieta": {
+    "impronta": "fd730eb9e47e7867666622b257eab7e84bb2414a5bbe4dd09b9ddb7d6b3aa42c",
+    "stato": "eseguito",
+    "uscita": "Marco Anna Anna\nMarco",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.checked-proprieta": {
+    "impronta": "c07063a0a3aab8005fa9592783a39dc42879e7880e95dafb88e34639541b286a",
+    "stato": "eseguito",
+    "uscita": "true false\nAmici 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.proprieta-riflesse": {
+    "impronta": "bae6001b662c6d72c11500ea9d83b7a4c2eaea66bf50adf58951e76da20e1b0a",
+    "stato": "eseguito",
+    "uscita": "<label id=\"etichetta\" for=\"nome\" title=\"Il tuo nome\" tabindex=\"0\">Nome</label>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.aria-proprieta": {
+    "impronta": "79985745e48311f587926f48846335665dec7152de379ddb7a12c7eeddd51a52",
+    "stato": "eseguito",
+    "uscita": "false Apri il menu\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.inner-html-trappola": {
+    "impronta": "f8ecc38f87780c4db4710db00ff7bd825371f6934a47334b5bcd266e847c0bca",
+    "stato": "eseguito",
+    "uscita": "2 false\ntrue 3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dataset-elenco": {
+    "impronta": "4c8a1c3a7fffaee84558fabc9fb2a4ef0da5db66b5e1eb2cc46c70d2e5c73948",
+    "stato": "eseguito",
+    "uscita": "id, gruppo, preferito\n{\"id\":\"7\",\"gruppo\":\"Famiglia\",\"preferito\":\"true\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.link-esterno": {
+    "impronta": "cbf48dbf66c3093b7455d5b1bb07292ea3a5a0cd54020d66194b7ed80bfa2e76",
+    "stato": "eseguito",
+    "uscita": "<a id=\"sito\" href=\"https://example.com\" target=\"_blank\" rel=\"noopener noreferrer\">Sito</a>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.inner-text-scrivi": {
+    "impronta": "08da9f013c180558b501ec6af57c70b17bff2d3b64f0b09b25c4bf03f37a7604",
+    "stato": "eseguito",
+    "uscita": "Anna<br>Marco\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.progress-valore": {
+    "impronta": "ac18ea15d23f1df7a4f5a57634f1a6f6b688f2436d1363e99e1c19f7c00362b6",
+    "stato": "eseguito",
+    "uscita": "40 0.4\n-1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.immagine-src": {
+    "impronta": "ab8b8ed8c0d4e1c0e49a89f45493c6dee99f73a314b5164dd110109af3b8ad40",
+    "stato": "eseguito",
+    "uscita": "true 1 anna.png",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.attributo-stato-css": {
+    "impronta": "97e9e5495b1e434e2c8b6a16f6fb07e3a2c9140137212add4d89dcb8585588ed",
+    "stato": "eseguito",
+    "uscita": "rgb(128, 128, 128)\nrgb(0, 128, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.favicon-meta": {
+    "impronta": "83a839f895b6dccac96c91bb25195658b3408af5a7f8dc1205b0f9e08e2e7639",
+    "stato": "eseguito",
+    "uscita": "#c0392b\n1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
   "dom.crea-elemento": {
     "impronta": "18fd29e9416cc2d33ae1ac322cb4861cfc05f35d1d450104d7bdb9330ad9357c",
     "stato": "eseguito",
@@ -427,6 +683,118 @@
     "impronta": "963641fd68f6ae609b93a36490ab142652006da036f79cca54dde1801aa6b898",
     "stato": "eseguito",
     "uscita": "<p>Ciao <b>Anna</b></p>\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.crea-con-proprieta": {
+    "impronta": "868f5fab0f88ab4382e16cc11593e9ab0b571a3eb32354a40be58217a12d7199",
+    "stato": "eseguito",
+    "uscita": "<a href=\"/contatti\" class=\"menu-voce\">Contatti</a>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.insert-adjacent-element": {
+    "impronta": "b5ce8a3229baffefb51a6d6eb402d1a8c664643c906ea3cd727d53238b69656c",
+    "stato": "eseguito",
+    "uscita": "<h2>Saluti</h2><p id=\"frase\">Ciao Anna</p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.insert-before": {
+    "impronta": "bfb77cddf0321de549a159737185a7dfbf2163266045e175e85dc6ce063de523",
+    "stato": "eseguito",
+    "uscita": "AnnaMarcoGiuliaLuca",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.remove-child": {
+    "impronta": "d2383bbd3e42f4553ecd899bb847880386f00d0cefef55931f187f479383586a",
+    "stato": "eseguito",
+    "uscita": "Anna 1\nNotFoundError",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sposta-elemento": {
+    "impronta": "c06385411c2e00147fbe83fb7094bf1120eb347c200679f0c75e215031c66aaf",
+    "stato": "eseguito",
+    "uscita": "0 1\nfatto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.import-node": {
+    "impronta": "e19a55d81c1279b61c5ff5466ed0dfd92f4b440f8c7b5ffbdff087cf4938db81",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\n<li class=\"riga\">Modello</li>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dom-parser": {
+    "impronta": "74e39d49a503e6fc75ec2fb4ce41df25e211492c2cd5d1598dc9e6649c031009",
+    "stato": "eseguito",
+    "uscita": "Rubrica\n2\n3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.contextual-fragment": {
+    "impronta": "beda0dc059efadfd0b03c7dd5b2898f889f6547df32c66a050e9d61d18748b91",
+    "stato": "eseguito",
+    "uscita": "undefined\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.tabella-insert-row": {
+    "impronta": "8d0bf92dec2fd8db8e04ecf5ce797ac962842889d659829c088f8942b222ff43",
+    "stato": "eseguito",
+    "uscita": "2 Milano\n1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.new-option": {
+    "impronta": "c3fd7fdfdc41906f924292d51a3e3b5f1510e1f806a3a7f4b0f40c816f655873",
+    "stato": "eseguito",
+    "uscita": "3 1\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.new-image": {
+    "impronta": "84b8a6f8ac460c29c428b4984308b510a33f133579a1e1fb99d68ad3d3c39b5a",
+    "stato": "eseguito",
+    "uscita": "32 1 true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.crea-commento": {
+    "impronta": "bb989e376bffd903607deedf0c060b53b306f32b8911832b19472f1c16e07dea",
+    "stato": "eseguito",
+    "uscita": "<!--rubrica--><li></li>\n2 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.append-stringhe": {
+    "impronta": "ae285793b2cbe04da267a5d19fe35b575e0938d2784118a68019ef95752b40e4",
+    "stato": "eseguito",
+    "uscita": "Ciao <b>Anna</b> &lt;3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.script-dinamico": {
+    "impronta": "29e7c627ac0e108c9df5344b7109feb54c9714b7fcfadfc8d6bcee1ae84d6183",
+    "stato": "eseguito",
+    "uscita": "2",
     "strumento": "Chromium 149.0.7827.55",
     "adattatore": "browser/3",
     "quando": "2026-12-05"
@@ -583,6 +951,14 @@
     "adattatore": "browser/3",
     "quando": "2026-12-05"
   },
+  "dom.menu-clic-fuori": {
+    "impronta": "741d4cd46b18276339accec33407fb8641ba85e43223b3df58106a30d9e43493",
+    "stato": "eseguito",
+    "uscita": "false\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
   "dom.form-valore": {
     "impronta": "9d72a733b424bc6e40d66c7a4ebd1637a9f90e8ddb26344e494dfadacb6d527c",
     "stato": "eseguito",
@@ -691,6 +1067,38 @@
     "impronta": "b7ddcc67eb46bfe17bcfde7ad4ebbe0a526226f4f3ceed750604678b2ac170bd",
     "stato": "eseguito",
     "uscita": "true false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.checkbox-seleziona-tutti": {
+    "impronta": "d313745a5e43a363b41218a76a117431f316957122c5ee24008562517d999812",
+    "stato": "eseguito",
+    "uscita": "false true\ntrue false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.form-data-valore": {
+    "impronta": "e5d0ad7885533fd5c57816b38b5069800befe0101584b74ff72053838c840df3",
+    "stato": "eseguito",
+    "uscita": "1990-05-17\n1990\n2026-12-25\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.form-submitter": {
+    "impronta": "c8aa1c2bfda83e7d9d4e1da035f525fd2fcd37baf2de97caa63dedd3f3b10e49",
+    "stato": "eseguito",
+    "uscita": "elimina\nnessun pulsante",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.password-mostra": {
+    "impronta": "bc947d89e917ba063e7307966af00f4933a130fee46fab44503f05c39cc2bf64",
+    "stato": "eseguito",
+    "uscita": "text Nascondi",
     "strumento": "Chromium 149.0.7827.55",
     "adattatore": "browser/3",
     "quando": "2026-12-05"
@@ -811,6 +1219,14 @@
     "impronta": "092321bba9edb8e724cd25331a829c3ec908c2e7bf4f7c86969aa2a71c7154c9",
     "stato": "eseguito",
     "uscita": "abcdef",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fetch-segnali-insieme": {
+    "impronta": "eedeb70d528e3f878aed1d210c164bcbfe2defd157bfa3ffc2a13d6a6d9a0b2f",
+    "stato": "eseguito",
+    "uscita": "AbortError\ntrue AbortError",
     "strumento": "Chromium 149.0.7827.55",
     "adattatore": "browser/3",
     "quando": "2026-12-05"
@@ -1171,6 +1587,22 @@
     "impronta": "eb9f3eadf5cd98f0d5659467dd3f949a7f514fe24b36e286b5549e941caea9aa",
     "stato": "eseguito",
     "uscita": "inizio-caricamento mark",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.attendi-elemento": {
+    "impronta": "20be007b8d400c98b8b9e4a876c7c5b3cd69be78ee0b245a06f9441ebef7915a",
+    "stato": "eseguito",
+    "uscita": "Ciao",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-spy": {
+    "impronta": "ff7093c37db93fbc5ab93c308ce3a8669634fd6c2871d6595ac03e0b26725ea0",
+    "stato": "eseguito",
+    "uscita": "attiva: uno",
     "strumento": "Chromium 149.0.7827.55",
     "adattatore": "browser/3",
     "quando": "2026-12-05"
@@ -1579,6 +2011,2755 @@
     "impronta": "7a7d0c69486b134f7ba8bbf6bf5dcb21d3aa0ec52159bba7735d70613191f586",
     "stato": "eseguito",
     "uscita": "it-IT 1234,5",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.window-open": {
+    "impronta": "e674e51d13dacf6a29b3146ba130e787174c364efcaee6c28c3ffff48491ec8c",
+    "stato": "eseguito",
+    "uscita": "aperta",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.child-nodes": {
+    "impronta": "22c56de5e2798c1c1f3f2cfb7f557627239b2dd3a450af272b5ecff5a82d6ac2",
+    "stato": "eseguito",
+    "uscita": "1 3\n#text B #text",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.node-type": {
+    "impronta": "8b73a995b41ea5391e368fd6252fb53c45b1d5b91c0eaa778d16fc47e1d2eb93",
+    "stato": "eseguito",
+    "uscita": "P #text #comment #document\n1 3 8 9\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.first-child-nodi": {
+    "impronta": "41d5944c8c35ce52d29a0550d6c61547ee552fb4abce96363d446d612b908e6c",
+    "stato": "eseguito",
+    "uscita": "#text LI\n\"\\n  \"",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.parent-node": {
+    "impronta": "44f1784dcf18f4923de0bb0cd998dcbf4e15b9055b305170a9624fb22830f429",
+    "stato": "eseguito",
+    "uscita": "#document\nnull\nHTML",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.antenati-elenco": {
+    "impronta": "02def9a81c09b8c57b8dc6da9de8b2c767e3bcaefb829a4fdd0cd09f60c1ffee",
+    "stato": "eseguito",
+    "uscita": "li < ul < section < main < body < html",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.child-element-count": {
+    "impronta": "e60b9038c8c84b1983c62904b86d31f84afb85b2b99d43b5706cca6b3603b73b",
+    "stato": "eseguito",
+    "uscita": "2 true\n0 false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.indice-elemento": {
+    "impronta": "9e1a504adfeee36131ffb9809175cf9914a076712c891e0d99977ccd57ef9239",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.tutti-fratelli": {
+    "impronta": "6bda05720a734581f8eba747d8ffbaf1636dba7a9e7750b2e3493601aa51d98b",
+    "stato": "eseguito",
+    "uscita": "Anna, Giulia, Luca\ndopo: Giulia\ndopo: Luca",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.compare-position": {
+    "impronta": "b5271d4ee29d03117623f0cafdbf590d9b2b8719e673cd61b78cac864f550934",
+    "stato": "eseguito",
+    "uscita": "4\n2\n16",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.is-connected": {
+    "impronta": "715816ad79c00b6f7b4cf6f2885b8c19e026b0e21384545f1aa418e082033ab4",
+    "stato": "eseguito",
+    "uscita": "false\ntrue\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.get-root-node": {
+    "impronta": "ca2d143bb4113491a6003ca6db537392a4fe4c3b351ad0cfd1c411c2d6fe0acb",
+    "stato": "eseguito",
+    "uscita": "true true\ntrue true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.tree-walker": {
+    "impronta": "cccc713158b6636b4c86e8def174ec89c4c10807298b1c3021b9891aa3687863",
+    "stato": "eseguito",
+    "uscita": "H2 P B",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.nodi-di-testo": {
+    "impronta": "b2a8ac8b4a12f388d9de8229d97fe37ac23df06de7881b77deb932fa5d076c87",
+    "stato": "eseguito",
+    "uscita": "Anna|Roma |centro",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sostituisci-in-testi": {
+    "impronta": "fcd3bf21a9e1d9cba38a17a889e7d9e96ca0ec50e64e1fda58812302c71a0b55",
+    "stato": "eseguito",
+    "uscita": "<h2>Anna a Milano</h2><p>Milano <b>centro</b></p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.node-iterator": {
+    "impronta": "f66984f5fb11439547f135663d7826346233694fa841687b4b092f9353d45e0f",
+    "stato": "eseguito",
+    "uscita": "H2 B",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.is-equal-node": {
+    "impronta": "fc7ec3a67b6dd95ce81f717db04d5dba55b61fa91f5e55e438212e9a09ec6423",
+    "stato": "eseguito",
+    "uscita": "false true\nfalse true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.visita-albero": {
+    "impronta": "1932dbfaa181f5afa8379ee4395d221e635a059aac0449740adddc7f0e7523de",
+    "stato": "eseguito",
+    "uscita": "LI\n-UL\n--LI\n--LI\nLI",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.normalize": {
+    "impronta": "c7b95c6f337979ac698886107c433cac023b64beb0bb65d495fa9d754a0f68f8",
+    "stato": "eseguito",
+    "uscita": "2\n1 Ciao Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.split-text": {
+    "impronta": "4b9143567841b22f7ed4d14fa9767461555e0586707e625d6f7c4329eee8a5f1",
+    "stato": "eseguito",
+    "uscita": "2 Anna |Bianchi\nAnna <b>Bianchi</b>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.html-collection-metodi": {
+    "impronta": "2d3fc8deaaf8ae818e4a67519ce4c03d5db8c501536168efc8826f02f6852518",
+    "stato": "eseguito",
+    "uscita": "anna marco Marco\nnull undefined",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.style-pseudo-elemento": {
+    "impronta": "4866d75e73f4c1307618fd288a10a8483eef8415b8f50170a6f5b37d14e27b94",
+    "stato": "eseguito",
+    "uscita": "\"Nuovo: \" rgb(255, 0, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.variabile-css-leggi": {
+    "impronta": "d35cd6935b42895455a46ca0eceed2410403360515832d3980bd8b3b86491db6",
+    "stato": "eseguito",
+    "uscita": "#2563eb\n8\n\"\"",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.variabile-css-tema": {
+    "impronta": "44fa398ce008f5db3badd99ce3756866b1ef65dbd97a496f5b8d34262b7dbc79",
+    "stato": "eseguito",
+    "uscita": "rgb(255, 255, 255)\nrgb(0, 0, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.variabile-css-progresso": {
+    "impronta": "3a7999d3ca7be74eb4220289cbc363769af72e17f25b25be91e42b7b8df058b8",
+    "stato": "eseguito",
+    "uscita": "80",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.bounding-rect": {
+    "impronta": "b093ce1e270dfc145e0fb79b8493ae281e6c6d2a705d407a3476845319579efb",
+    "stato": "eseguito",
+    "uscita": "20 30 100 50\n120 80",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.coordinate-pagina": {
+    "impronta": "089de0efa4c196ce3ac76d3f008670ff5ce758d7c5a98b85d5258e8934287955",
+    "stato": "eseguito",
+    "uscita": "600 1000",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.offset-client-scroll": {
+    "impronta": "9e1d8d6881c24f7191ec80d5d3a742108ec355fa170d3b5acdcd569a8e12ec9f",
+    "stato": "eseguito",
+    "uscita": "110 100 300\n110 100 300",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-in-fondo": {
+    "impronta": "c6aad192fb11486453088d4b15d8d53087b04c4a50b2d4fda29297d1e7130ee8",
+    "stato": "eseguito",
+    "uscita": "false\ntrue 100",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-into-view": {
+    "impronta": "d29b496e2b89966ecbaf2adae65a69e7b717144e89565c94a1636990f6a586b0",
+    "stato": "eseguito",
+    "uscita": "0\n2000 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-to-morbido": {
+    "impronta": "3a296ae4eb27379d5b22d1a22b58a2af6a02100ef2dbea37efafbf1b4e7be0d7",
+    "stato": "eseguito",
+    "uscita": "500",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-by": {
+    "impronta": "abe96c659a389427723c3320bbd3447757ece819319540c64b8a12d265ee660a",
+    "stato": "eseguito",
+    "uscita": "350\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-orizzontale": {
+    "impronta": "41eebf6ff84ec2b1beb3343929e609d6fa460eeddf05b9568c7657300b9c66e3",
+    "stato": "eseguito",
+    "uscita": "100\n300 300",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.device-pixel-ratio": {
+    "impronta": "56ad3a0638d59bc0f68fc1d68acf9af04855ff3f518bdca8b721a8b5a774d413",
+    "stato": "eseguito",
+    "uscita": "1 100",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.larghezza-senza-barra": {
+    "impronta": "7d828962fe84c23fc0919e2a1f995759b166ac98d8c530655473441eefcab38c",
+    "stato": "eseguito",
+    "uscita": "true\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.visibile-nella-finestra": {
+    "impronta": "be2358ff63e5bb654bb132b4e13fb6443d2d7803ae4e2fef416f8bcf87c8308f",
+    "stato": "eseguito",
+    "uscita": "false\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.layout-thrashing": {
+    "impronta": "202b3bbc4150eead22e43f05cc2fbba3d7821012a0e59a1fc6b781f5fe163535",
+    "stato": "eseguito",
+    "uscita": "20,30,40\n40px,60px,80px",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.css-style-sheet-nuovo": {
+    "impronta": "d69fc75c2a0b378c39f0b6b96703094ba87a4c1baa7c535c35b5fdcb7d9e2e62",
+    "stato": "eseguito",
+    "uscita": "2 .nota\n.nota { color: red; }",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.adopted-style-sheets": {
+    "impronta": "816fdd34b26269e242bff274432cd267bcfd474f60d37966f0af26789a7d179d",
+    "stato": "eseguito",
+    "uscita": "rgb(0, 128, 0)\n20px",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.insert-rule": {
+    "impronta": "98e860633daffd3fd67d13e0a2ac76e2abee9b3a0dfa3dcbee9dd9bea037dd26",
+    "stato": "eseguito",
+    "uscita": "2 rgb(255, 0, 0)\nrgb(0, 0, 255)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fogli-di-stile-regole": {
+    "impronta": "cffac3675f83955ab9c2ff2c183f9f8c36d2393321766ff1e916d1ab2be786ac",
+    "stato": "eseguito",
+    "uscita": "CSSStyleRule h1\nCSSStyleRule .nota\nCSSMediaRule (min-width: 600px)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.crea-style": {
+    "impronta": "eea9dd326c6bc9e58ba946dc307f5e46833416caedc6da1927e05ce281b6093f",
+    "stato": "eseguito",
+    "uscita": "rgb(238, 238, 255)\n1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.check-visibility": {
+    "impronta": "1b622380e2a93204fee866dca328fa5cd6a9b174e2681ad75d640f96ca1c7600",
+    "stato": "eseguito",
+    "uscita": "false\ntrue false\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.client-rects": {
+    "impronta": "29c9e488ebf82bb6685202e14b6c8c3463affd1c44701778cb5d55b8f2cb7987",
+    "stato": "eseguito",
+    "uscita": "true\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.textarea-auto-altezza": {
+    "impronta": "fd0b9b1a4aeb10b07b9bcc96384fc4fd2edb554860b6151fb43f436235bb91fd",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fonts-ready": {
+    "impronta": "df0772ecf8e54f8680cbefe4c2f66b1a0339e463a1bbc75c24b17f44fc1eaaf6",
+    "stato": "eseguito",
+    "uscita": "loaded",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.css-supports": {
+    "impronta": "666a101fec227ce5ae2d051f03e35c867dfbe638e3402fa72e7bb5538a6dca49",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\ntrue\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.colore-calcolato": {
+    "impronta": "45fab9c8f79578b49b30aff99d3ba57da6595ec02443560d9bc02acec7a1b991",
+    "stato": "eseguito",
+    "uscita": "rgb(255, 99, 71)\n255 99 71",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-pagina-da-zero": {
+    "impronta": "075bd3a14b7fea28287656eafd5cc9dab869f01396ef75929e01a60f8faf55ef",
+    "stato": "eseguito",
+    "uscita": "3 3\nRubrica",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-da-albero-json": {
+    "impronta": "8a9da24efa16b893099b405636b412cfb69a8b721796bd36ce901a36f7bb3076",
+    "stato": "eseguito",
+    "uscita": "<section id=\"rubrica\"><h2>Contatti</h2><ul><li>Anna Bianchi</li><li>Marco Conti</li></ul></section>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-lista-array": {
+    "impronta": "ef0410de3a17f14b46e96919c59a7489e8fbb2b132cb4625954284548b54a592",
+    "stato": "eseguito",
+    "uscita": "<ul id=\"rubrica\"><li>Anna Bianchi</li><li>Marco Conti</li><li>Giulia Amato</li></ul>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-lista-map": {
+    "impronta": "fd543cea6f46b13149255bd049d9d2488b0a3b98c2c6fd2a4c466324ce560d80",
+    "stato": "eseguito",
+    "uscita": "3\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-template-literal": {
+    "impronta": "111d118a8335df1ccd7c5e872dce692c211963ba5c8e9986c31f75792ee03298",
+    "stato": "eseguito",
+    "uscita": "3\nAnna Bianchi (Roma)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-escape-html": {
+    "impronta": "6a0476415d5e963927986703082a6cba5981db20418f755596538317fbdd5da7",
+    "stato": "eseguito",
+    "uscita": "0\n<img src=x onerror=alert(1)>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-tag-html": {
+    "impronta": "71d66a6a7110eaadc6c8312e4e257c55c1846f42062e2dcd8cdb6c86d3fbc3db",
+    "stato": "eseguito",
+    "uscita": "<li>Anna &lt;b&gt;</li><li>3</li>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-template-campi": {
+    "impronta": "118e19a7373518821b37093f2fe54a62c123786691a572b5ced2f0a63962208e",
+    "stato": "eseguito",
+    "uscita": "3 Anna Bianchi Roma",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-funzione-h": {
+    "impronta": "e547e0dcb3c948abb368477bc0129fa3c22f53f1908c68aaa4002ebf112ee525",
+    "stato": "eseguito",
+    "uscita": "<li class=\"preferito\">Anna <b>Bianchi</b></li>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-h-eventi": {
+    "impronta": "2fc24062ba7f4ad512640036589571253d876a7ae798f8db9afca0be00f678d9",
+    "stato": "eseguito",
+    "uscita": "click\n<button type=\"button\" data-id=\"7\">Chiama</button>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-componenti-funzione": {
+    "impronta": "2c0c9c2d1bff22b1add9da78c54178352c8a310c4f75016e58d45e14a4e9bc1a",
+    "stato": "eseguito",
+    "uscita": "<ul><li><strong>Anna Bianchi</strong> (Roma)</li><li><strong>Marco Conti</strong> (Milano)</li></ul>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-componente-figli": {
+    "impronta": "307c292b70b98202128916065be33de58c13117c006afa5e56692bfc5c95ab9a",
+    "stato": "eseguito",
+    "uscita": "<section class=\"scheda\"><h2>Preferiti</h2><p>Anna</p><p>Giulia</p></section>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-stato": {
+    "impronta": "e831891b19e98b4ca96838530f37f84e213ed68dafa6ebd6619949d15a9a2cee",
+    "stato": "eseguito",
+    "uscita": "3\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-focus-perso": {
+    "impronta": "524b75d0a35ffd2a857b5b0a905e5a4a5bf00fe3dad3a2ebf59600d90ef1048a",
+    "stato": "eseguito",
+    "uscita": "campo\nBODY",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-conserva-focus": {
+    "impronta": "0037adcf635e75f24a390f19e8d80b14bac241c6b48ccb9cb308d4da36dd4a93",
+    "stato": "eseguito",
+    "uscita": "campo Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-lista-chiavi": {
+    "impronta": "060b17d89fa8d14670fb7510e1f2a53246c2c5f50638d431a07223a929e84154",
+    "stato": "eseguito",
+    "uscita": "2 true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-scrivi-se-cambia": {
+    "impronta": "b97f23ef3593407c518110c994b28543824471e7b215ffc7277216de70777247",
+    "stato": "eseguito",
+    "uscita": "modifiche: 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-delega-azioni": {
+    "impronta": "602bdbf71e7e08017c6b4afe4d1a6a39c9ca6702905361208e520f60ef5fd97f",
+    "stato": "eseguito",
+    "uscita": "elimino 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-input-legato": {
+    "impronta": "a626dc5c72ddd95eff90a673b37556bf376a9f6153d844692623c2293c8dc109",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-valori-derivati": {
+    "impronta": "359c5774bb8766934df5bf59dc46559e69294e41f99e394970ee37ada0cf9036",
+    "stato": "eseguito",
+    "uscita": "2\n3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-store-eventtarget": {
+    "impronta": "c4d57c175c5fe1cec3fcb4a737946d55bf52a5130f0853f7f6ac24a4b7a3405b",
+    "stato": "eseguito",
+    "uscita": "nuovo stato {\"conteggio\":1}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-store-subscribe": {
+    "impronta": "d882195453344265f1cef64ef0a353cf7852d906415984223ebebdd410e75f3b",
+    "stato": "eseguito",
+    "uscita": "n = 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-segnali": {
+    "impronta": "9c81765edd608e666854a7107bce7fa89ddad37369470fd5e265ab03f5ac286c",
+    "stato": "eseguito",
+    "uscita": "conteggio: 0\nconteggio: 1\nconteggio: 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-segnali-dom": {
+    "impronta": "68451f608bcf93e1156d65e86d457e816a9451479001941d233b9ddc85726af5",
+    "stato": "eseguito",
+    "uscita": "Scheda di Anna\nScheda di Marco",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-condizionale": {
+    "impronta": "cf0184694d548911ab793d30131832d133a335b1ac4f645e179114e43779fb51",
+    "stato": "eseguito",
+    "uscita": "false true\ntrue false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-stato-vuoto": {
+    "impronta": "05527148ebbbe7a0cca99b8eec2d93f59d1ba3d1d1b5898297bc5815433dd9a8",
+    "stato": "eseguito",
+    "uscita": "AnnaMarco\nNessun contatto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-tabella": {
+    "impronta": "6e704dd91675412ac780b7a1cc21a4cec486e50f7aeb33888bacdbc7dc0c5167",
+    "stato": "eseguito",
+    "uscita": "3 Torino",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-tabella-ordina": {
+    "impronta": "88fc4ac12584f52c393dacb999a3e9a995002ae27f67dd68c589791a12be4f41",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi, Giulia Amato, Marco Conti\nGiulia Amato, Anna Bianchi, Marco Conti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-tabella-filtro": {
+    "impronta": "a6498d9f8f8fd9dfd5385b99fcf5ec92a998479cdf736fa4479687914e787923",
+    "stato": "eseguito",
+    "uscita": "2 di 3\nAnna Bianchi, Giulia Amato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-paginazione": {
+    "impronta": "3cb544fd6f975359a2f0a91b378c121e4007a6fd106227d6eedf543070602faf",
+    "stato": "eseguito",
+    "uscita": "3\nContatto 1, Contatto 2, Contatto 3\nContatto 7, Contatto 8",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-caricamento-errore": {
+    "impronta": "53928abe4bc9f4899c2d0de6acdf9b5837bf583b524ea94dcda12106f5af3f84",
+    "stato": "eseguito",
+    "uscita": "Carico…\nAnna Bianchi, Marco Conti\nCarico…\nErrore: la risposta non è JSON",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-form-schema": {
+    "impronta": "edc6e8559fbebb4fd776c00f2826c8c8fdf0042dcdbcff9cdd7403d9d0394a26",
+    "stato": "eseguito",
+    "uscita": "3 true 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-albero": {
+    "impronta": "69fa1ab09669385829089308ff8ee93ab885f1bb4a38b500df3ea895415a8347",
+    "stato": "eseguito",
+    "uscita": "6\n4",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-classi-condizionali": {
+    "impronta": "2d57a9d6efec6343100339088ea1b2c33970e573c4ed0ad5fb336b4cca7f9a34",
+    "stato": "eseguito",
+    "uscita": "2\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-monta-smonta": {
+    "impronta": "5e0399f06d3a976e86cb3fd2b6eb003dec1544be0b2a9f8179e31c442be5562d",
+    "stato": "eseguito",
+    "uscita": "1\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.render-confronta-prima": {
+    "impronta": "3fa5f424b7589393f7e13131ffbad4417b9f592d548f9230e627b292c8d1ace4",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-router-hash": {
+    "impronta": "886fb2b251ffd58bc24a002fecf202e0c560206563e697f56b07b314a7854de0",
+    "stato": "eseguito",
+    "uscita": "Home\nElenco contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-router-parametri": {
+    "impronta": "b5ee785a833aed935a0f07e7ba0f22f48ebf91296533d0b826b829da10c87e47",
+    "stato": "eseguito",
+    "uscita": "Home | Contatto 7 | Non trovata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-router-history": {
+    "impronta": "157dca47c6e132cb823f84aa63a5a89bbfc682223c4f63c99d910e117963f663",
+    "stato": "eseguito",
+    "uscita": "/contatti Contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-pagina-404": {
+    "impronta": "44180746ae69b8d585d0d77acd0ed2a9d7a9081fe4edf6f11243a4ca2f99ac9c",
+    "stato": "eseguito",
+    "uscita": "Home\nLa pagina /manca non esiste",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-import-dinamico": {
+    "impronta": "3889a20416e7a4da9cafa3d3023653314837d8c707a9ea05a92262ac03fc8427",
+    "stato": "eseguito",
+    "uscita": "Vista contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-moduli": {
+    "impronta": "fb494e05f36a966384b829e23d50557611bfd7f8b1d746861ab2fdbd8eee26e7",
+    "stato": "eseguito",
+    "uscita": "11",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-titolo-vista": {
+    "impronta": "4c34574c196c2ec4cdc086ec64e1fcdde2e53796967a0d3474415b222b819089",
+    "stato": "eseguito",
+    "uscita": "Contatti · Rubrica\nNon trovata · Rubrica",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-focus-navigazione": {
+    "impronta": "713291e3c288da86b866c67ea3c857940fd5818c6df6edf753743888efab848f",
+    "stato": "eseguito",
+    "uscita": "H1 Contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-link-attivo": {
+    "impronta": "8032a01b17f7047b2f23a49d190969a4dac7596f4a7776d1da6b19e11e827aa7",
+    "stato": "eseguito",
+    "uscita": "Contatti\nHome",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-view-transition": {
+    "impronta": "949f99e1599c9da170dc870f94af775cef5b69f02be3d81eaecd234c43c0bcf3",
+    "stato": "eseguito",
+    "uscita": "Contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-idratazione": {
+    "impronta": "9bc132b86b7363bd4062bbd52aa09b660f48728eab7f96e789559a288c6bac3b",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-raggruppa-raf": {
+    "impronta": "c4f0f76d8036d1ab213fb5131a96fad75f224df69835614d4768c4d254fe390a",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-raggruppa-microtask": {
+    "impronta": "827c2db0d6081dff5f69d8227ac970cd964d37be88d55ca15caeb07e574e59a7",
+    "stato": "eseguito",
+    "uscita": "0\n1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-diecimila-righe": {
+    "impronta": "2444b060487b68d68a7219c77cfee6841c19aebcc87f9f1736d57bfc98db7bea",
+    "stato": "eseguito",
+    "uscita": "10000 Contatto 10000",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-lista-virtuale": {
+    "impronta": "fc54b2656593f4e103b9b66f481399e69fe867a6e742a103bbb2cacded177d79",
+    "stato": "eseguito",
+    "uscita": "6 Riga 100",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-scroll-conservato": {
+    "impronta": "e583c96bc72a00ed786a3c9de7f8e0e9f8e967a4af41851b788ae4a49e490bc4",
+    "stato": "eseguito",
+    "uscita": "300",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-stato-in-url": {
+    "impronta": "e0f4fddad9e99cf472465f2f5baf85b95a9d46703ed4efdaf0850391696937fb",
+    "stato": "eseguito",
+    "uscita": "?filtro=ia&pagina=2\n{\"filtro\":\"ia\",\"pagina\":\"2\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-stato-salvato": {
+    "impronta": "8b068c083df4966c4dccb2d8ab0571beade1cc3a0d991a07439ca90186197e60",
+    "stato": "eseguito",
+    "uscita": "{\"tema\":\"chiaro\",\"filtro\":\"\"}\n{\"tema\":\"scuro\",\"filtro\":\"\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-annulla-ripeti": {
+    "impronta": "5f737ecefb79c24be461bfc5a76683df827811df54ff3354cb128d8e250373c0",
+    "stato": "eseguito",
+    "uscita": "b\nc",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-errore-vista": {
+    "impronta": "fdc4427aca52ab8ff781b4db211b2681e233b4ba8a9f0e05fcd32b25760c4979",
+    "stato": "eseguito",
+    "uscita": "Tutto bene\nQualcosa non va: dati mancanti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-skeleton": {
+    "impronta": "903ec346052c24efaca15a38ef386869d5a734b506e955115fde1191ebf68eb5",
+    "stato": "eseguito",
+    "uscita": "3\n0 AnnaMarcoGiulia",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-toast": {
+    "impronta": "2878bc4b8f6bc38d532b45dfaf4388d83b511f401c4adc0d0b578e6f1c4c57b0",
+    "stato": "eseguito",
+    "uscita": "1\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-modale-stato": {
+    "impronta": "afa1191c244ea0e3ac0f98e0f2ceb696d18dd107d04b08ae8c9e36ea5eba0094",
+    "stato": "eseguito",
+    "uscita": "true\nfalse false elimina",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-carica-altri": {
+    "impronta": "b2df767aa50c79ae43ee6f56848d352d9503c41f5ddf85ac8085a130bf28a282",
+    "stato": "eseguito",
+    "uscita": "5 true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-scroll-infinito": {
+    "impronta": "6cf2233117f899ea26558e0d7abc5736f9576b022c3f299c33ef78cb3bb55b1c",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-ricerca-debounce": {
+    "impronta": "1c6e92d9253e16da9a0bf5fe9941e6009c141d283556d78f0cce8b665b710ac6",
+    "stato": "eseguito",
+    "uscita": "risultati per anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-eventi-componenti": {
+    "impronta": "6805925a735bd6a6fea5528e94fd24b342280e6e179f824c14e795ab2f1acf06",
+    "stato": "eseguito",
+    "uscita": "selezionato 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-cache-dati": {
+    "impronta": "73a58d8d87e369438c461c4fb68f606adf2837126133a18dead3598baf2905d0",
+    "stato": "eseguito",
+    "uscita": "1\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-guardia-rotta": {
+    "impronta": "5b4bfc61f8668ad2a75ccd014dc60deb8a2d3f71b96d7dbd69402a9058f98ea7",
+    "stato": "eseguito",
+    "uscita": "Accesso\nProfilo",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.app-i18n": {
+    "impronta": "01669abdf76459f03e32902188e210bdd543f45552420b85474dcbc5bbd9bac0",
+    "stato": "eseguito",
+    "uscita": "Contacts Save\nen",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-rubrica-spa": {
+    "impronta": "f7339a079b9c355e0bee8397027828140af07aabb7c46822b98bce8979525166",
+    "stato": "eseguito",
+    "uscita": "3\n1\nAnna B., Marco Conti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-carrello": {
+    "impronta": "a9fa2b183822a19dd95cfd06abc44b39293932ee6d9c48d5434fd51800df9545",
+    "stato": "eseguito",
+    "uscita": "Penna x 2, Quaderno x 1\n6,20 €\n4,70 €",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-tabella-dati": {
+    "impronta": "7689bf3d5cd28cce6302d235841d811fd886f21a538b4e2050482b51957a1907",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi, Giulia Amato, Luca Ferri, Marco Conti\nMarco Conti, Luca Ferri, Anna Bianchi, Giulia Amato\nGiulia Amato, Anna Bianchi, Marco Conti, Luca Ferri\nMarco Conti, Luca Ferri | descending",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-galleria-modale": {
+    "impronta": "ff52e9d56de9b0a66abc29227cde1af34343bfe40bbdbd9d55a6b728c430564d",
+    "stato": "eseguito",
+    "uscita": "true 3 di 3: Torino\n1 di 3: Roma\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-form-passi": {
+    "impronta": "5af41edc65f7e6412813d4ae3b25e5f2a726db25af3171c6704ae0dcd0f9b4ea",
+    "stato": "eseguito",
+    "uscita": "passo 1\npasso 3 {\"nome\":\"Anna\",\"email\":\"anna@example.com\"}\ninviato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-dashboard": {
+    "impronta": "4d384ea36da18bc30fa8b928096a79055e1b50173ae6f72d56503403b4324139",
+    "stato": "eseguito",
+    "uscita": "7 chiamate | 78 minuti | 3 preferiti\n46% 100% 77%",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-router-tre-pagine": {
+    "impronta": "a159634290638f22973d9c09eb03e022f49595a43abe933c968dd8b3a484707e",
+    "stato": "eseguito",
+    "uscita": "Home · Rubrica | HomeBenvenuta nella rubrica | Home\nContatti · Rubrica | ContattiAnna BianchiMarco Conti | Contatti\nNon trovata · Rubrica | Non trovataNessuna pagina in /manca | undefined",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ricetta-accordion": {
+    "impronta": "8bb9572f1e3d482043258a01dc39c472364caf4f96bab7829e2a887bb2e28a4e",
+    "stato": "eseguito",
+    "uscita": "true false\nfalse false\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-definisci": {
+    "impronta": "cce0552c94c60fd88a039b7a7a2126a225615da531c54733f66c63f6e3a9a1ca",
+    "stato": "eseguito",
+    "uscita": "Contatto: Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-crea": {
+    "impronta": "b5d2939d78efa28fe2d2ce53ded1b7913edc2322b02e7cc1da79973c8363f69a",
+    "stato": "eseguito",
+    "uscita": "Contatto: Marco true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-connessione": {
+    "impronta": "b09c4a06fb08b02f9a3a9e7f595e692d46b190e3c169ea6342cd0928773e1a59",
+    "stato": "eseguito",
+    "uscita": "connesso\nscollegato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-attributi-osservati": {
+    "impronta": "f50ae6a803481b96aed8e6d0f60909cde9946955d14a0669ee170dedd5b85c6f",
+    "stato": "eseguito",
+    "uscita": "nome: null -> Anna\nnome: Anna -> Marco\nnome: Marco -> null",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-riflette": {
+    "impronta": "b2c4e28cbb9033f85a213d482e82619736d6453663c2ef185bf81b48931c51fb",
+    "stato": "eseguito",
+    "uscita": "<conta-click valore=\"5\">5</conta-click>\n7 7",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-classe-base": {
+    "impronta": "aaaae50baa8c92f2661c34aaa84c4fb9bab1c13f67612302643e840108815d9f",
+    "stato": "eseguito",
+    "uscita": "Ciao ospite\nCiao Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.attacca-ombra": {
+    "impronta": "e467eaa581a699e50763570e4e6189530e417ef35f4f9edabfbc3e0e67da1baa",
+    "stato": "eseguito",
+    "uscita": "0 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-modalita": {
+    "impronta": "bc3bd8b14de952702ea35b77ee30c7de80914fc9839e83edae6e1bb5f081aba0",
+    "stato": "eseguito",
+    "uscita": "true\nnull",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-stili": {
+    "impronta": "6d0ca70bff5cae6e7c1d6c1ce631e6a90e12605e22520a60f55eb0cea4203484",
+    "stato": "eseguito",
+    "uscita": "rgb(255, 0, 0)\nrgb(0, 0, 255)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.slot-predefinito": {
+    "impronta": "e63650e39be49c23b573054ced0a38b539fbca370285f9525ec385d89a58ac23",
+    "stato": "eseguito",
+    "uscita": "2 B\nCiao Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.slot-con-nome": {
+    "impronta": "6abd818b32874beea554b84157da5137dfdf9e6145fa0aa5dfd9fc5f39f809e1",
+    "stato": "eseguito",
+    "uscita": "Anna\nP\ntitolo",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.slot-riserva": {
+    "impronta": "a0941a071a4be6920983af67698f0d1884a993a894290bf43e6154ab0cd12dc9",
+    "stato": "eseguito",
+    "uscita": "0\nNessun contenuto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.slot-slotchange": {
+    "impronta": "3ec5bf52731a98afc0acdae5e5b4cacc30316a7b028268cc33ddfc756819f00d",
+    "stato": "eseguito",
+    "uscita": "figli: 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-host": {
+    "impronta": "d45b0ff8600f5409c23f54a07a3504a1f1690b642b571d2a5ffd1f8bb3b3acfa",
+    "stato": "eseguito",
+    "uscita": "block rgb(255, 255, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-part": {
+    "impronta": "e227be224a61c4d44b99926e66d9fc1681404d5c507e475567ab35b38ca3e3ff",
+    "stato": "eseguito",
+    "uscita": "rgb(255, 0, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-variabili-css": {
+    "impronta": "6b291ddfd3e39f5d23d44e582afd4a5963082af1a67ccfd18bc752463978d5e2",
+    "stato": "eseguito",
+    "uscita": "rgb(0, 128, 0)\nrgb(0, 0, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-slotted": {
+    "impronta": "bcbf7ef5f54a8dbecb6dda507b29d704ac686fe80193ee7b4ac8d24f74822f01",
+    "stato": "eseguito",
+    "uscita": "rgb(255, 0, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-dichiarativa": {
+    "impronta": "9a9571a16acd972b581f8e395fdf2850783c990ed01d160cde86543a0361a5c8",
+    "stato": "eseguito",
+    "uscita": "true\nDentro\nnull",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-set-html-unsafe": {
+    "impronta": "063d5e4437c1758ba10bd11cf6eddc8706ab07fbd3921ac3f08cdffca26097c4",
+    "stato": "eseguito",
+    "uscita": "0\n<b>Dentro</b>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-fogli-adottati": {
+    "impronta": "7390211ccfb02ac646af9437f0dfa5a907c6a84fe8d194c93e12aa7a33436023",
+    "stato": "eseguito",
+    "uscita": "rgb(0, 128, 0)\nrgb(0, 128, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-host-da-dentro": {
+    "impronta": "d2129e36729bc7ba67681309fbd06491895dfb3ea86aeb365d6ec05c9c8a4e9d",
+    "stato": "eseguito",
+    "uscita": "true\ntrue host",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-delega-focus": {
+    "impronta": "e87992df9c792c38647e0c727fc177a4ffaef0a860654a4cf80e95e11f582d1c",
+    "stato": "eseguito",
+    "uscita": "true\ninput",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-evento-composed": {
+    "impronta": "08d4d1eef7907f44cecc0c431b42a33bd34ef86c29c16c8f20e2f373888ad03d",
+    "stato": "eseguito",
+    "uscita": "uno arrivato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-ritargeting": {
+    "impronta": "d34816c6d33b5c67a0fd776f713de9d926755e14f7115c38c908aa64b342865d",
+    "stato": "eseguito",
+    "uscita": "div button",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-when-defined": {
+    "impronta": "8b1194fec28116322f4825b4c5bac3a81eccf6b7dd7fe7c7cb4295e84622a993",
+    "stato": "eseguito",
+    "uscita": "undefined\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-upgrade": {
+    "impronta": "719c41913ae11fc38743e4f71b51b7b6eddd221a7d83bc59befbc8f99adb9dfc",
+    "stato": "eseguito",
+    "uscita": "false undefined\ntrue function",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-gia-definito": {
+    "impronta": "d840cd6f3aa1caecc67a43acce77d5c965375debe9f56b02464d07b8bc1c9166",
+    "stato": "eseguito",
+    "uscita": "NotSupportedError\nSyntaxError\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-built-in": {
+    "impronta": "65c57543507d7ebc8a0884309b28e0b0a3328daf53f647205e05d7d8d117cde1",
+    "stato": "eseguito",
+    "uscita": "true button Extra",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-template": {
+    "impronta": "313d87c84ba7f032e825e9242f587015498110b6a5d910e2a5801250e392bf0c",
+    "stato": "eseguito",
+    "uscita": "Anna\nrgb(128, 0, 128)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-contatore": {
+    "impronta": "a461cec22845da2d966e303789b5c18f619e8359797ee514b0a19ce6cb17b3dd",
+    "stato": "eseguito",
+    "uscita": "valore 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-proprieta-oggetto": {
+    "impronta": "2cdb2a36ae9c74da7a2ea4a463a9af67842aff70ee7b0377b79dd3d0b6a91575",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-form": {
+    "impronta": "6ce5204775cca9bd72151341403bf593031adb406847ae51a0641590f383d118",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-validita": {
+    "impronta": "984c3ccf013aaf95d807e1a397a4ca380f33af4113bfe2c04179e932b5a594c8",
+    "stato": "eseguito",
+    "uscita": "false Campo obbligatorio\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-callback-form": {
+    "impronta": "b870ce498d2eecd115a145ca0b44f222816232be501fec84c1ee4b156d3c4a45",
+    "stato": "eseguito",
+    "uscita": "azzerato\ndisabilitato: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-aria-interni": {
+    "impronta": "c9a1d837a7967393b8934429d9aa53e0121d614315e87bcdaaa2004b640c5b08",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.componente-stato-css": {
+    "impronta": "e4dbf282af971d3f712cd08fbef368b38c150d320f45ca797a301f6fe772a4db",
+    "stato": "eseguito",
+    "uscita": "false\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.ombra-cerca-dentro": {
+    "impronta": "c801458eb8b027662ed058b0c77adb8a29152f24533db63aa970c0160b970390",
+    "stato": "eseguito",
+    "uscita": "null\nAnna Bianchi",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.stop-immediate": {
+    "impronta": "9d0d260c3515d642f7d5240200d15b18750c77998baad9522822a32d164f5715",
+    "stato": "eseguito",
+    "uscita": "primo",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.composed-path": {
+    "impronta": "4d4936bcf32e4bc31f95057d244d35f556ed954488442eb777ef5e15e8e9eac5",
+    "stato": "eseguito",
+    "uscita": "pulsante > interno > esterno > BODY",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.custom-event-annulla": {
+    "impronta": "9c769c7fae0b912dce6c1c7cde731ce2b054fa3d2b9d053aed3f8198126a89c9",
+    "stato": "eseguito",
+    "uscita": "annullato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.event-is-trusted": {
+    "impronta": "cc08d41d9a5f463e78fd47fb4759add4435d1c32b92b4f4efdebd7dacce9f41f",
+    "stato": "eseguito",
+    "uscita": "false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.key-repeat": {
+    "impronta": "4764108c8ecec71ab7fd5606334c922a22e9a17f91d592af59ef50a7d566a048",
+    "stato": "eseguito",
+    "uscita": "a nuovo\na ripetuto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.key-frecce": {
+    "impronta": "321017cbd8961c981035a52f3684ca90b3668ae7b3fef0134254ab791fd0fa20",
+    "stato": "eseguito",
+    "uscita": "10 0\n20 0\n20 10",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.key-premuti": {
+    "impronta": "6ce5e2ef46cbaccfb1383a975ca1cf1366092543467224575e74a19e0a8d9a90",
+    "stato": "eseguito",
+    "uscita": "KeyW + KeyD\nKeyD",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.key-ignora-campi": {
+    "impronta": "f925a1eea1d79e99616477584b2256d3fc3963fc98ba71ca33fe02dac96999fd",
+    "stato": "eseguito",
+    "uscita": "scorciatoia k",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.pointer-trascina": {
+    "impronta": "09e888ecc4c231c3584071f105653b1053f47367f1f32b16fbddfb33c7378681",
+    "stato": "eseguito",
+    "uscita": "translate(50px, 30px)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.pointer-tipo": {
+    "impronta": "68a087ead2cd6e039c97263d7992d024fed3e3b31164a0f8ff0d463a1fc4b878",
+    "stato": "eseguito",
+    "uscita": "touch true 0.5",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.mouse-pulsanti": {
+    "impronta": "0321804dd64978b9470ec9788ef3508104db2f3011175270f010aa0c7fd0f7f5",
+    "stato": "eseguito",
+    "uscita": "destro 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-dblclick": {
+    "impronta": "989fca6a397d33127576ad46c706f804603a6a26df742a37a08ede32be6d7752",
+    "stato": "eseguito",
+    "uscita": "click numero 1\nclick numero 2\ndoppio click",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-contextmenu": {
+    "impronta": "3e50ddd2d1b5716172d18e8ee142eac316d6e8e99291f43ac4bc1efc4a2a2388",
+    "stato": "eseguito",
+    "uscita": "menu in 20, 30",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-wheel": {
+    "impronta": "29361ca8893087c3016b23b10d0e225acbfda50c44b45eb69a079b355cc5824d",
+    "stato": "eseguito",
+    "uscita": "1.1\n1.0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.touch-eventi": {
+    "impronta": "6cd2402ef01cf3e1aca3a203f1baf04c38cfc8d1824f23ac43ae3308f81a1b6a",
+    "stato": "eseguito",
+    "uscita": "dita: 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.pointer-enter-over": {
+    "impronta": "f5a50b6707902e7d3aff6fc1aeebf869b6a4d88ed4473b6ae7dbe2dde2de3e7d",
+    "stato": "eseguito",
+    "uscita": "over voce",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.pressione-lunga": {
+    "impronta": "45c4fd54cdb9b1e61c7122173777b135f74b55c6b4968bb99cb7bbe09137dca3",
+    "stato": "eseguito",
+    "uscita": "pressione lunga",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.drag-html5": {
+    "impronta": "b125dbc4143bdebd95e2466308e6c7f0621ba2d2a0c61804c4ee9804f6cbd001",
+    "stato": "eseguito",
+    "uscita": "rilasciato anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.drag-riordina": {
+    "impronta": "d077c738eee33ece4866ca928c5519bf756282c6997c89f8cb9146b367bbdac7",
+    "stato": "eseguito",
+    "uscita": "Marco, Anna, Giulia",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-focus-blur": {
+    "impronta": "3111b19af724b082dd65b248008eb3a9855280d92cacc50a1b134b7479605582",
+    "stato": "eseguito",
+    "uscita": "focus\nblur",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-focusin": {
+    "impronta": "c0cbdb3069300cac9e6ff34a2aaa80e9cf88aa188e05f553bb34b3d73ef7c944",
+    "stato": "eseguito",
+    "uscita": "dentro: nome\ndentro: email\nuscito dal form",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-beforeinput": {
+    "impronta": "1a8961b163b1290aef845d19ed123c9b2511e21d6a8c3a34ccb0ac95312bb56e",
+    "stato": "eseguito",
+    "uscita": "rifiutato a",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.key-composizione": {
+    "impronta": "7d9c21646e8667e12423423fca03c99ba438d92f8ce8bbe67cf6c6b07e5c6942",
+    "stato": "eseguito",
+    "uscita": "composizione in corso\ncerco",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.resize-ritardo": {
+    "impronta": "badedcf82ad1f6d2fbf9202074af0e78de850d53171e684628e7179f7b986341",
+    "stato": "eseguito",
+    "uscita": "ridimensionata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-scroll": {
+    "impronta": "4d7bc3b4ee37d7d96938719ec9475909593cad921774db80a05112b27132ff58",
+    "stato": "eseguito",
+    "uscita": "scrollTop 120",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-scrollend": {
+    "impronta": "4e7fb379e45810b854c380c5d138033edef4750389dbc8e94123d8df5cc6b95a",
+    "stato": "eseguito",
+    "uscita": "fermo a 200",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-beforeunload": {
+    "impronta": "43322746abcb0e8586f04fd4960c2bd74e31d3c3d7863ec0402d7dc2e468758c",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.pageshow-bfcache": {
+    "impronta": "f1c37371e3458a3e5a613aec901d34214103cd0b476b84d2b7aaf6da4cc1fafa",
+    "stato": "eseguito",
+    "uscita": "dalla cache\ncaricata da zero",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-load": {
+    "impronta": "1e3248978b0d9a5b2c8393603d50fb83aa4304793df44a84cbd88c003dd82aee",
+    "stato": "eseguito",
+    "uscita": "interactive\nload complete",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dialog-open": {
+    "impronta": "c2e4491c45721f429cf3354de11660c5fe1e626fd49dca7e32fd76324f48a7f6",
+    "stato": "eseguito",
+    "uscita": "false\ntrue true\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dialog-cancel": {
+    "impronta": "f2c303198d1886b04caa88cdef456119969bc5ab8d731cb0309552b4f2b9e45c",
+    "stato": "eseguito",
+    "uscita": "ancora aperto: true\nchiuso",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dialog-promessa": {
+    "impronta": "be023f06a5959b442f59fff9da9ebc7e5ce1b9bd8f7888abc2db50195d4a0f10",
+    "stato": "eseguito",
+    "uscita": "elimina",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dialog-crea": {
+    "impronta": "dddccb18d3c15329482a6c0293590662853f13ae846aa3963431d1ec03732557",
+    "stato": "eseguito",
+    "uscita": "rimosso: null",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dialog-valida": {
+    "impronta": "07c8f1e9a9890218a327160c8806d38850c47d30c72ba535a1af073cc0678027",
+    "stato": "eseguito",
+    "uscita": "aperto: true\naperto: false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dialog-focus-ritorno": {
+    "impronta": "3c1fefc5f67fb53f3a63c0276e1e8a8d34ae13163dde40a3d274a36887559d20",
+    "stato": "eseguito",
+    "uscita": "ok\napri",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.focus-trap": {
+    "impronta": "e3850107309713add9d2e1157ffd3b442114699abafec062ed80f676f1055ae2",
+    "stato": "eseguito",
+    "uscita": "primo",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.popover-toggle-evento": {
+    "impronta": "2693d39b7d31c9965e184f632ce9114327c5a5b9da5fc4f0da06d53237c2268c",
+    "stato": "eseguito",
+    "uscita": "closed -> open\nopen -> closed",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.popover-beforetoggle": {
+    "impronta": "af3ffc440cd521f1576eabe307fcaeb609f64d25dcaa261abf2319dc5f903cf2",
+    "stato": "eseguito",
+    "uscita": "apertura rifiutata\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.popover-aperto": {
+    "impronta": "430ecc1512322acdd7b2b909ecd7b64a5431031fb656c49b58838f62567fafea",
+    "stato": "eseguito",
+    "uscita": "false\ntrue\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.popover-forza": {
+    "impronta": "3c3de4e9541c6677a3dbe166bc6ce6e45f72d68d54c13162a648f534a48fd6a3",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\nfalse\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.popover-notifica": {
+    "impronta": "e9d01fd8069df9cfe909c20294b58dbe760e22aadfa57036f0c4452b9ad6de4e",
+    "stato": "eseguito",
+    "uscita": "true Contatto salvato\nnascosto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.inert-js": {
+    "impronta": "417704ffd63185d5a3d38882882dda6d06b469ebc62bd78c0fff6c8d706615b0",
+    "stato": "eseguito",
+    "uscita": "false\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.details-apri-tutti": {
+    "impronta": "03d7db9b0c0e2ad10b10c7ac1c6e1443565c62e846fc89da531590c37f3879b7",
+    "stato": "eseguito",
+    "uscita": "[true,true]\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.hidden-until-found": {
+    "impronta": "bcac8884e903a9ea65d28e811fb9ad97d3fd5b05e5bafe4fafe3b3d8ec76a219",
+    "stato": "eseguito",
+    "uscita": "until-found hidden",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.alert-confirm-prompt": {
+    "impronta": "418b4914f4bd94e79714a994b0fed870fc3dc7987a6447bef6d2c4b74526cf2d",
+    "stato": "eseguito",
+    "uscita": "alert: Contatto salvato\nconfirm: Eliminare Anna?\ntrue\nprompt: Come si chiama?\ninserito",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evento-command": {
+    "impronta": "e95d5477550c9d537c481609ca8964bef37cf27cec1607ad497ee62d9a022d74",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.selezione-leggi": {
+    "impronta": "2795087a09d1a63fd2fce23a0dbd1f9dbf648723d2ce7ab268ca2135fe2ee0d9",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi vive a Milano.\n1 false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.selezione-imposta": {
+    "impronta": "ee634831ad17ecf530316e70194e76e7bb825381fc16eb6e376f3a698ba22be4",
+    "stato": "eseguito",
+    "uscita": "Anna\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.range-crea": {
+    "impronta": "38bfcb2fd333cac8bd4273eb402f26a0ba988f68c51f1a4bd77ef175cd5b8740",
+    "stato": "eseguito",
+    "uscita": "Bianchi false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.range-circonda": {
+    "impronta": "6eb61699b8c0418715859206ebf3773b464d657abe2604f1b6bae0fb1e01c5db",
+    "stato": "eseguito",
+    "uscita": "Anna <mark>Bianchi</mark> vive a Milano.",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.range-estrai": {
+    "impronta": "1032de39ff58f69008db8ead3c8c9100c772490598cc62ed380b2b2bf4a3bf03",
+    "stato": "eseguito",
+    "uscita": "\"Anna \"\n\"Bianchi vive a Milano.\"",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.range-rettangolo": {
+    "impronta": "e99a0d33a2eb185aa3e9dc80589741a3fcff2a1fe1b85224be4d7918bd4d5ff3",
+    "stato": "eseguito",
+    "uscita": "true 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.selectionchange": {
+    "impronta": "0b7a67c596fe30bfa396fa865f3f57bcee5a6df0eb06a8920f251ab70a62ea67",
+    "stato": "eseguito",
+    "uscita": "selezione: Anna Bianchi vive a Milano.",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.input-selezione": {
+    "impronta": "a52bcee05953a9106edd682eca6886184295a2f5c077f09b0a96bbd829b90e64",
+    "stato": "eseguito",
+    "uscita": "0 4 anna\n0 16",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.input-setrangetext": {
+    "impronta": "82ba0acb69a9c27ce4cf842fcf1564562e6b097da82c7cb3fc0fc9af71380ae5",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna! 9",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.contenteditable": {
+    "impronta": "c452cdfc50ee01ec1ea6ad6c23c01fcdfb6cacb0f41a30683e6d7f2c1212e696",
+    "stato": "eseguito",
+    "uscita": "true true\nplaintext-only\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.contenteditable-input": {
+    "impronta": "00e5aeaa7b1222bc7fa4f7efd871ef46e8caa4f5b426c52ab508706e7487833d",
+    "stato": "eseguito",
+    "uscita": "testo: Nuova nota",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.exec-command": {
+    "impronta": "c18578d12a10165c1f0cfc87e1acfb17c1a6a8dc77d586005832c78b6b14f7a2",
+    "stato": "eseguito",
+    "uscita": "<b>Anna</b>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.editor-incolla-testo": {
+    "impronta": "894125e0c8e3c1a4dfe40dcfdee02987b6c5d63e7f5ae6d798dcafd90b9ecff7",
+    "stato": "eseguito",
+    "uscita": "Grassetto",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.cursore-posizione": {
+    "impronta": "f715628f4e2c22b4d3630af7f1690a592a0dfa509371dffc3cfa66646a61b6d7",
+    "stato": "eseguito",
+    "uscita": "4 true true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.cursore-fine": {
+    "impronta": "0c6238c848cd9e0aa02d976d498b4253e916a5fbda0c0c255b09dd1246abdf42",
+    "stato": "eseguito",
+    "uscita": "true 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.highlight-api": {
+    "impronta": "aaf3b1d2e0d1db53a9d7ca309abf0c88ee172014f82ce6f7ed6210bf1b57cee7",
+    "stato": "eseguito",
+    "uscita": "true 1\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.evidenzia-testo": {
+    "impronta": "e85e69b9844305ebb21bdcbcae2b8ded4fa8f3f92020c36388a5543742cc0d63",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.selectstart": {
+    "impronta": "00edab4c9cde901b78e3794311edeea4a558ede9a147ea819bfe60d015b12aef",
+    "stato": "eseguito",
+    "uscita": "selezione bloccata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animate-opzioni": {
+    "impronta": "df9e8639119adf3e94409afac49f332d3a8dc59740457b3cbb5509fe7b1210b9",
+    "stato": "eseguito",
+    "uscita": "300 2 alternate ease-out\n700",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animate-keyframe": {
+    "impronta": "2801632b8e4babd978a261342b19cb9e30a78ec00aa1538c345f5de3816b51ee",
+    "stato": "eseguito",
+    "uscita": "[0,0.3,1]\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animate-rimuovi": {
+    "impronta": "36cc88e31cd6716746b59107ce5176696f0127a4bf22aef49dfee0b80c14e737",
+    "stato": "eseguito",
+    "uscita": "null",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animate-sequenza": {
+    "impronta": "138f97e6033856e14b38028f3aa40df77f147ba08a9ffdfa2e95ceee632612d0",
+    "stato": "eseguito",
+    "uscita": "uno finito\ndue e tre finiti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.get-animations": {
+    "impronta": "15288b555b94eb071a3565663d632b501118f40754479df614ab07c07be93a1a",
+    "stato": "eseguito",
+    "uscita": "1 salta pallina\npaused",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animationend": {
+    "impronta": "3ea08779cbdec379a76f46077c0386cd6408725b9f1cc1782ca38d488357635a",
+    "stato": "eseguito",
+    "uscita": "inizio appari\nfine appari 0.05",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.transitionend": {
+    "impronta": "713c57520e2f6f272f6a673edbce5c987ce9c4b44af711727158dfb889a92554",
+    "stato": "eseguito",
+    "uscita": "fine opacity 0.06",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animazione-riavvia": {
+    "impronta": "a0bf9a09944f039199f1a2b6084e8c30c498b2f82cc9c4f325fcc0c6e7562c68",
+    "stato": "eseguito",
+    "uscita": "avvii: 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.raf-timestamp": {
+    "impronta": "d5a9259ea44f5800ce67fac0e221daab71a5e440a425e90d76b2cfd6f85ea4a3",
+    "stato": "eseguito",
+    "uscita": "circa 30 pixel: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.raf-easing": {
+    "impronta": "e68e0ce139d4c3251401f103189d6209de6d0df8bbb640e3d24aba2c4d94630e",
+    "stato": "eseguito",
+    "uscita": "100",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.raf-pausa-riprendi": {
+    "impronta": "0dff75cdc379b859cb699b149eaefdbf68e040e4d572849f73250478ce0a4dac",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.view-transition": {
+    "impronta": "d7f5700abe7f3cdf998169519a3d1acee6b5c7a4ef9e97d5b523d7db859bb2e0",
+    "stato": "eseguito",
+    "uscita": "Dettaglio",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.flip": {
+    "impronta": "08576963c1d6a6f0cd9dc0017b5dea93446487e6f80309d39d2da51ef24b99ac",
+    "stato": "eseguito",
+    "uscita": "-60",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-timeline": {
+    "impronta": "603c988a9d5ae574fe567fe20a82b523fbe018a199c03a51e44baa57cfb65d50",
+    "stato": "eseguito",
+    "uscita": "true block",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animate-commit": {
+    "impronta": "4c62c50e805a664229828a3480a29c074eac2f6cf45e0488da5562cc3d51ae05",
+    "stato": "eseguito",
+    "uscita": "0.8",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.animate-altezza": {
+    "impronta": "a8b6e2e6cd45f74e5013d065020670df21d676068519c298787b8330bc6b0fd3",
+    "stato": "eseguito",
+    "uscita": "60px",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-crea-elemento": {
+    "impronta": "d84353dc640c9bb7b46ebfbee8c3fa3d2a6095e028befadb4640aab7b965d66f",
+    "stato": "eseguito",
+    "uscita": "true http://www.w3.org/2000/svg\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-attributi-js": {
+    "impronta": "ef59731103d5975560d39bb21afcba28a8176ee89c5f1ce7e40226a0df83a0c9",
+    "stato": "eseguito",
+    "uscita": "50 tomato\n80",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-colore": {
+    "impronta": "1eb7beb8520f899d00cf427b99e7581a71479d164a196346b83c902008869d83",
+    "stato": "eseguito",
+    "uscita": "rgb(255, 99, 71)\nrgb(255, 215, 0)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-grafico-barre": {
+    "impronta": "2fbf5c82d79be23dba2208b1693d103a31a83e792e5204deae48dfe0dbd03ddd",
+    "stato": "eseguito",
+    "uscita": "3 45",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-grafico-linee": {
+    "impronta": "0bff27f0832046baebc96c854fc88cdf64691ca1d0e66dfff90c1346c9a93057",
+    "stato": "eseguito",
+    "uscita": "10,90 50,60 90,75 130,40 170,55",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-path-area": {
+    "impronta": "3e16a5b482e9d01d6299c104ed79aa1cf0bf2ca99f948b1ea0fd748ba303ad0a",
+    "stato": "eseguito",
+    "uscita": "M10 90 L50 60 L90 75 L130 40\nM10 90 L50 60 L90 75 L130 40 L130 100 L10 100 Z",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-torta": {
+    "impronta": "35ecfdc122a8a02b3748db61dedd5afada8c91a772cc78bd88d3e136856d558b",
+    "stato": "eseguito",
+    "uscita": "M50 50 L50.0 10.0 A40 40 0 1 1 26.5 82.4 Z\n3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-lunghezza-path": {
+    "impronta": "1503477b561c2d5b467b9072c0121a290a1ccea2d2377ee83039a67d1bc8aa82",
+    "stato": "eseguito",
+    "uscita": "100\n25 50",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-getbbox": {
+    "impronta": "fb6ebd2d1f9a1873470cd0f052bd4f63fcd5e1d434364ee27b1bd1eb07813f79",
+    "stato": "eseguito",
+    "uscita": "10 20 80 40",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-coordinate-mouse": {
+    "impronta": "b1213e94e3617d14212167068636b1856c2c25655f8f0572b80af98077d4c9e9",
+    "stato": "eseguito",
+    "uscita": "50 25",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-eventi": {
+    "impronta": "f0f01e18d5209bac8c847532203ab0edf8796a4858ee4da233f2ab254154ae94",
+    "stato": "eseguito",
+    "uscita": "Roma",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-use": {
+    "impronta": "d43e94eced85990d80f505289bb1713aedfc8b2dfccd26de70769d171b8edd41",
+    "stato": "eseguito",
+    "uscita": "#punto 20",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-disegna-tratto": {
+    "impronta": "3d6a6460870623f3690f1c0b2352858a343784b7b07d2a7621db2137573dbf77",
+    "stato": "eseguito",
+    "uscita": "100 0px",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-esporta": {
+    "impronta": "cb3aff66a6f67152f5d27a526b2136eecfe22926868fc33ec4a6e8c581e23e21",
+    "stato": "eseguito",
+    "uscita": "true\nimage/svg+xml true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-in-png": {
+    "impronta": "6bf18722e81ea23ef5d63fc9681a3d9dd315c5dedb8d50a8afd3b625047c7a5e",
+    "stato": "eseguito",
+    "uscita": "data:image/png;base64,",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.svg-carica-inline": {
+    "impronta": "8b21f5d82c71f695a3f956f84de77960eea1dcbaa821b6bb1ff92e544784b095",
+    "stato": "eseguito",
+    "uscita": "svg 10",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.post-message-iframe": {
+    "impronta": "4c1c9898c635bd2dbec28828be8b30badb7713fa0798c0ffa1a16845037a305c",
+    "stato": "eseguito",
+    "uscita": "eco: ciao",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.post-message-origine": {
+    "impronta": "c75dd486798779aa99df9ba51f5800ccd3edec54927c2f7573324b68535803fa",
+    "stato": "eseguito",
+    "uscita": "ignorato https://sito-ignoto.example\naccettato ciao",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.send-beacon": {
+    "impronta": "065b0ad936a523a88c56d6e83c732e1a6328f06873e254f703e386ea90a2454a",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fetch-keepalive": {
+    "impronta": "ee30d460ec4bc90a22db1e3f612ec6848fbc48d2888641b8cdafb54aa1f06d07",
+    "stato": "eseguito",
+    "uscita": "200",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fetch-avanzamento": {
+    "impronta": "2ed11b8e024c768c99480f1b314ca7ab4dd17de721d77c24d071c9b616af876f",
+    "stato": "eseguito",
+    "uscita": "100%",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.xhr-upload-avanzamento": {
+    "impronta": "6e2fcc769ba49ce81fd0a7f2b9b563c8f9676ad0abcb87554f34842d05b4e1b3",
+    "stato": "eseguito",
+    "uscita": "200",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.request-crea": {
+    "impronta": "17a4c455c2a6e490b1fab96e56f2576f29391291a4d21fd2e5dcc7deaf7b59bd",
+    "stato": "eseguito",
+    "uscita": "POST /api/contatti application/json\n{\"nome\":\"Anna\"}\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.response-clona": {
+    "impronta": "2359f8877fc9dcdd6e7b5d73a98cbd9d1e6d0961358afa08d225331c1bc49ad0",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\ntrue false\nTypeError\nCiao Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.formdata-file": {
+    "impronta": "e0477bc92827b5805be1d243a9610ceb2bba13fdfc4fd0d7ea0341b9ce779838",
+    "stato": "eseguito",
+    "uscita": "[\"nome\",\"allegato\"] nota.txt\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fetch-ndjson": {
+    "impronta": "ba524d85253d231e71d569afd7b970b8a16c165dfbb65efd184ae9c18a17ef82",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nGiulia",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.polling": {
+    "impronta": "e34df2f12cd5961b571d641d16c8c65571f891ec70a9b6fb3c9e4fe458364249",
+    "stato": "eseguito",
+    "uscita": "tentativo 1: false\ntentativo 2: false\ntentativo 3: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.fetch-opzioni": {
+    "impronta": "eb779d9a73916d417d22f0d5893c0940fb88bd99ef5eb59ee1931571716bee28",
+    "stato": "eseguito",
+    "uscita": "no-store include cors manual",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.iframe-contenuto": {
+    "impronta": "f252a236b7c0352f0505b5e8a298d6b4ccd78f6601df46d9afb1afd6869f1b7f",
+    "stato": "eseguito",
+    "uscita": "Ciao\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-registra": {
+    "impronta": "da38bbf327fa617a68dca27ca37676e92cff927c8006f707309f098a737a60c1",
+    "stato": "eseguito",
+    "uscita": "https://prova.locale/\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-messaggio": {
+    "impronta": "e18feae21ed16b069b9e0027f6ae44b1f1d6b0103e07bf8405890be9daf18cd1",
+    "stato": "eseguito",
+    "uscita": "eco: ciao",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-annulla": {
+    "impronta": "7fb34735365dbbc3428d628565784c40b4c03690afc5c546d49f23eda889121e",
+    "stato": "eseguito",
+    "uscita": "1\ntrue\n0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-aggiorna": {
+    "impronta": "22c12c13082ce12916960f2767f0b4ff57c6e80c9fcd981812e510fc0858c53e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-eventi-ciclo": {
+    "impronta": "a9a7619dc36ef7395035808afce80ba563fa643ef010c1376ba256f89bc69c6e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-precache": {
+    "impronta": "d8252221bd9f8ff83d835f208b1f523235202b0a12d84730748fa0713a5e12cb",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-intercetta": {
+    "impronta": "ca7e196ceed8063633c83d9d8684322af26fc88f1f032f99463c35b44def53a2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-cache-prima": {
+    "impronta": "86eae3ef37eb1534eef14e0b1ddf8ecf153b3c8de9f94d937bcb68567f619b4b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-rete-prima": {
+    "impronta": "31644f68a5af5f0eb91a145d0f009b8264723d536abd93771a3a8e94b9532814",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-swr": {
+    "impronta": "55154eed19d9d48f3eda5f77286496651c422156d7e29609ea1f834f1bb75a4f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-offline-pagina": {
+    "impronta": "417b6f32c16ecec752c00311669e650fa1f60f17daa6be0104c4949c57fa43e7",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.sw-pulisci-cache": {
+    "impronta": "92bfb811d8fabb0afa15cbe18b4aa53f6c1054464170a5a9f933d3e5c79341f0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.cache-api": {
+    "impronta": "fe51c5ae01c134fe01f482e094be45672b9f9d15ec1e544e2f0173693c15e2c4",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna\"}\nundefined",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.cache-aggiungi": {
+    "impronta": "e98c6706627b76e1ed8516c271ac0ab43a6eb3926311bb50494c539c52db9ded",
+    "stato": "eseguito",
+    "uscita": "[\"/stile.css\",\"/app.js\"]\n1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.cache-elenca-elimina": {
+    "impronta": "b82dfcfd8e42df82cbb02af9b47c815aa5bd729b0d30e683896e7621c411d356",
+    "stato": "eseguito",
+    "uscita": "[\"v1\",\"v2\"]\nfalse true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.manifest-pwa": {
+    "impronta": "2ce6617e68f7bd90b08e6ba1d3d980f3033e8917a8b93f4f47fd4062e4d7901a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dom.install-prompt": {
+    "impronta": "d2a6695ca1fcec4c56d4452223ed7ff07595dd2517ae351a902271aff4953859",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dom.storage-estimate": {
+    "impronta": "3032fa544826e2697fee18b36892348a9b4090a7b560a8e18c91df2dccaed4ab",
+    "stato": "eseguito",
+    "uscita": "number number true\nboolean",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.permessi-query": {
+    "impronta": "a2ebf01ca32430b015d10d176c2ef669f18cb53cf6f129e527ba4b2057e72cea",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.notifica-permesso": {
+    "impronta": "de22cc58c13079a38734b2410d5c9128cb7ce3e0db8a52aa748e58d06389eb5e",
+    "stato": "eseguito",
+    "uscita": "string",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.geo-distanza": {
+    "impronta": "5ddcfccfe9876fa18e4170b29a28378fe270e9ee98272e5c58a513eb95e7c5e4",
+    "stato": "eseguito",
+    "uscita": "477 km",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.schermo-orientamento": {
+    "impronta": "a2bee7375631c305f0cfc4c38bd92b348f4d58544f9f475c257dd5629f380b3f",
+    "stato": "eseguito",
+    "uscita": "landscape-primary 0\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.device-orientation": {
+    "impronta": "a1f59f691056c4e770b9b7002013f2c2746cfc3ddd01a71619c9e1f9ef19cbd0",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.dispositivi-elenca": {
+    "impronta": "2dd3c1a3a65676b7acc47a33f829229b34f677a7796361cf9fcdf3bbd5409b54",
+    "stato": "eseguito",
+    "uscita": "true\ntrue function",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.media-recorder-tipi": {
+    "impronta": "691a36ee52f0ac3d758ad6e648d8fc632b0542640c65cda315038a9b1c65cc23",
+    "stato": "eseguito",
+    "uscita": "audio/webm true\nvideo/webm;codecs=vp9 true\nvideo/x-inventato false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.rete-connessione": {
+    "impronta": "f1376c6a889acc8122b68bd86ccea45f4bc577d2c1eb31ce88839801eaeeef79",
+    "stato": "eseguito",
+    "uscita": "string boolean number\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.touch-supporto": {
+    "impronta": "d24c323ded1950163b3af0f2be9dc0091053d2a7ef60f099b016ccd223cea48c",
+    "stato": "eseguito",
+    "uscita": "tocco: false\npuntatore grosso: false\nhover: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.user-agent-data": {
+    "impronta": "2ae74c49dd73394b8f8ee6b1eaeaf4e01f49e941a596c41a022a966fbe0a9eeb",
+    "stato": "eseguito",
+    "uscita": "boolean string\nstring",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.gamepad": {
+    "impronta": "1153f2f2c9d65172067bcc91453c0f2bb20fa70c2eb9882abb67f94b8795f602",
+    "stato": "eseguito",
+    "uscita": "nessun controller",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.sintesi-vocale": {
+    "impronta": "26b087069a9a64a8655225f954b619c08cc17d7963066d61460ae1ab5bc017e2",
+    "stato": "eseguito",
+    "uscita": "number",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.stampa-eventi": {
+    "impronta": "1aab4db4b9e920107117a1b12a2473e4ce16d9c94f2aa0f466ab5dc38fa87bfe",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scarica-csv": {
+    "impronta": "60c8f50ea5627b3f0e4f864b4d8b048dc6e59252edf61d9002ede9b15890ea61",
+    "stato": "eseguito",
+    "uscita": "[239,187,191]",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.csv-leggi-file": {
+    "impronta": "0afb9e0c60db08aa4edd27091db063be6293665de4a5e718a48a6ce9db1a472d",
+    "stato": "eseguito",
+    "uscita": "[{\"nome\":\"Anna\",\"citta\":\"Roma\"},{\"nome\":\"Marco\",\"citta\":\"Milano\"}]",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.file-codifica": {
+    "impronta": "370352c84c66233839ea30838b5b768a064548edee3b1add2fa4e0fca7f0e57d",
+    "stato": "eseguito",
+    "uscita": "false\nCaffè",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.file-json-valida": {
+    "impronta": "d668fec2fce1739e191151eede82b0bebd6bd7e2a2eda320cfc3cfee4680ef8e",
+    "stato": "eseguito",
+    "uscita": "{\"dati\":{\"nome\":\"Anna\"}}\n{\"errore\":\"Il file non è un JSON valido\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.anteprima-immagine": {
+    "impronta": "f79f3f852a6e00f6aebf4c8f610ecfa8f5ec9fb1b3c257ce8a6320ffd8f5e1b0",
+    "stato": "eseguito",
+    "uscita": "40 20",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.immagine-ridimensiona": {
+    "impronta": "300a94a9e090cb51e5eaee4cba99ec3d29278e0fad44327db751462c9f02d2c7",
+    "stato": "eseguito",
+    "uscita": "image/jpeg 100 50",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.opfs-scrivi": {
+    "impronta": "039badee4a913563856ab11d54efad42e2b7196460172bed94195dfd27f9f3f2",
+    "stato": "eseguito",
+    "uscita": "note.txt 11 Chiama Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.opfs-cartelle": {
+    "impronta": "90776cf590fa5b8782c7e8f836c0d6b59584e064c876ac5738690ae5e7cc37dd",
+    "stato": "eseguito",
+    "uscita": "[\"a.txt\",\"b.txt\"]\nNotFoundError",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.compressione-gzip": {
+    "impronta": "15692ab69c6a1f98e450fb4dcc5b398dac79115a1cc72f254d6ce941e7b77f8c",
+    "stato": "eseguito",
+    "uscita": "true\ntrue",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.file-hash": {
+    "impronta": "6f3ed99ecf44e064cc5022027c38c4a1919d013a6882542acb9dd5275a6e4aae",
+    "stato": "eseguito",
+    "uscita": "e261110cc8c0cfea747b3f38f9bd0604e966761db4e3498061729fe0528e49d9",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.file-pezzi": {
+    "impronta": "6f15086d34cc3f2fe40f8fc1c728301dd5858b3db25267075bb2f59e529a0517",
+    "stato": "eseguito",
+    "uscita": "250000 true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.file-righe": {
+    "impronta": "3622246863af0dcef6c6a2e4a8f5ffeabc2f21e123ce6d257c2d06bd59dee053",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nGiulia",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-mark-measure": {
+    "impronta": "3b7eb44b2f334079c3bebe53eb812e0ff9445a115d328e44c52bcbd07e6f93f2",
+    "stato": "eseguito",
+    "uscita": "4999950000 true 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-supportati": {
+    "impronta": "fdec9e38386335bca25f7bf750ee22b47aa4e610941b0047063c1e8786951a26",
+    "stato": "eseguito",
+    "uscita": "mark true\nmeasure true\nresource true\nnavigation true\npaint true\nlongtask true\nlayout-shift true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-lcp": {
+    "impronta": "145ce38b6ec9eab45760ade28002344354f12016b0edb6a4e369ef7b4e39b91b",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-cls": {
+    "impronta": "601d91b5da982117ecb003c18b1687c2ed823c69d247fb1aa92bc76c81cad841",
+    "stato": "eseguito",
+    "uscita": "sotto 0,1: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-longtask": {
+    "impronta": "54d530f575101791d33bb642d8d270fb6eae481818336caadea5ea783c85792e",
+    "stato": "eseguito",
+    "uscita": "attività lunga rilevata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-navigation": {
+    "impronta": "8cddb82c2ddf39a3f396ab2e3ca4b2dfcb0ddda12218dfb414c42ec1a85a9a7a",
+    "stato": "eseguito",
+    "uscita": "navigate number true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.perf-risorse": {
+    "impronta": "ab0e9eb375ed78ba0b320956d74f29ae21c45159cba37eeb5c71a55d95fff3e2",
+    "stato": "eseguito",
+    "uscita": "1 fetch true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.idle-callback": {
+    "impronta": "cd168eba90cdb56a678e26b22b4760743aafe1b0e87ba28c3eeef488c5a0abe4",
+    "stato": "eseguito",
+    "uscita": "fatto: indicizza\nfatto: precarica\nfatto: pulisci",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scheduler-yield": {
+    "impronta": "43f72b19fe5de66bae39e2ec18e80b4170276cee853992c692a40c696c47f42d",
+    "stato": "eseguito",
+    "uscita": "elaborati 1000",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scheduler-post-task": {
+    "impronta": "8e19bb03139da2e354ccf06c128c2e34b0e440518a802f366404d6f673b72d3e",
+    "stato": "eseguito",
+    "uscita": "urgente > normale > sfondo",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.scroll-raf": {
+    "impronta": "824e0e8a23cecb8112a981197e90ff97436ab33ed05245de8757583cf1469e66",
+    "stato": "eseguito",
+    "uscita": "aggiornamenti: 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.immagini-lazy": {
+    "impronta": "e38b04a4bf8fb6322d2c331a018014e6c1253516199fb42c07449b0e51d58cb5",
+    "stato": "eseguito",
+    "uscita": "lazy async low",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.preload-js": {
+    "impronta": "3f0db9f1f794e3439ba550fddc1131912643b710618c3b9d4d5f62cfddf2f121",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.cache-promesse": {
+    "impronta": "be34f0b2b76629e8ce1df9dfcb9ab8466dfe22973ba95746e0090c0c5576c144",
+    "stato": "eseguito",
+    "uscita": "1 1 richieste: 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.aria-espandi": {
+    "impronta": "47c49c7601d3542a94bc1884c55cb6821ad98a528b385b2fb486af92ca38e3fd",
+    "stato": "eseguito",
+    "uscita": "true false\nfalse true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.aria-live": {
+    "impronta": "22def9245d85803373f78f1194e4e1ada0b64dc85f0098c0bd30a85a65d93eac",
+    "stato": "eseguito",
+    "uscita": "3 contatti trovati polite",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.aria-errore-campo": {
+    "impronta": "b4d188521c7e080537ef70f89b83ca895bb9711c3d91c7ec9ea8745a04512a51",
+    "stato": "eseguito",
+    "uscita": "true errore-email",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.aria-busy": {
+    "impronta": "205256c0253f87132b38a8a43ded732156799b7829392e983d054e81dacc394d",
+    "stato": "eseguito",
+    "uscita": "occupato: true\noccupato: false 2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.focus-elenco": {
+    "impronta": "8140caff02ae3f4f98941439f5cdcb4e71c8e3910f8df53ebebac81239f55798",
+    "stato": "eseguito",
+    "uscita": "4 [\"A\",\"BUTTON\",\"INPUT\",\"DIV\"]",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.tabindex-mobile": {
+    "impronta": "3bc806c0c3f56b610b0b532e39b7ac05213533b383b3979cb2f1b0d6b34ffb2c",
+    "stato": "eseguito",
+    "uscita": "Corsivo [-1,0,-1]",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.tastiera-pulsante-div": {
+    "impronta": "c4d5964270a9bce24fe48d5655160cc9b446902cc60e8c030d803453092ebef5",
+    "stato": "eseguito",
+    "uscita": "azione",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.label-campo": {
+    "impronta": "1ef5ac4f424d1dfa8d025208bfaf0e91adf592c1d94eaf4c17987f9e2f5f7305",
+    "stato": "eseguito",
+    "uscita": "1 Telefono",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.set-html": {
+    "impronta": "11dfb0390efe065d254de8788c0e4098b9664b486e8f58069cffc48b83516724",
+    "stato": "eseguito",
+    "uscita": "<p>Ciao <b>Anna</b></p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.trusted-types": {
+    "impronta": "77132046626c3e8b28688eb420cb3cc573c576e93fe52dbe179c1457415f4905",
+    "stato": "eseguito",
+    "uscita": "true &lt;img src=x onerror=alert(1)&gt;\n<img src=x onerror=alert(1)>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.link-esterno-sicuro": {
+    "impronta": "fc6ba688e28ca296cefbf2acceacc65d3ae7db832171fc06fee4f5216e9a25d3",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.url-sicuro": {
+    "impronta": "c0503d219db4db6cdaff1ef28ac90767548888afe8a7506c9468b058b7602b07",
+    "stato": "eseguito",
+    "uscita": "https://example.com/pagina\nnull",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.iframe-sandbox": {
+    "impronta": "5bbb644649d2a3c87d9a15b6d9d6bf9eea2e6175f41e14129306f6407f962f2f",
+    "stato": "eseguito",
+    "uscita": "allow-scripts false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.cookie-store": {
+    "impronta": "550be3d9bd9e027b353d76a3e26dbca1bd7e6ac3f8242f62df7113fec30cca52",
+    "stato": "eseguito",
+    "uscita": "scuro lax true\nnull",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.uuid-crea": {
+    "impronta": "aa10cddc026bbf05e43d04b756e14a122ff17c3da57a13e26eef582a7c9b6386",
+    "stato": "eseguito",
+    "uscita": "36 true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.random-password": {
+    "impronta": "18e151184f0a7b550ddc6d130ad66746ee2ef20c13ff7169fc8cbc8dd2c9a1da",
+    "stato": "eseguito",
+    "uscita": "16 true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.crypto-sha256": {
+    "impronta": "894396dde2f50cf7cd1bf1c90f642268aa96a09951da55c0b315e1fbdb28b055",
+    "stato": "eseguito",
+    "uscita": "25c73520e69f4bf229811e8e46ffe7d80471544b9bee15ed25044b86be4115ad",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.aes-gcm": {
+    "impronta": "ad4eb7859f5a37db645e452da73aa168767da68770f6e0de914d840188cf7450",
+    "stato": "eseguito",
+    "uscita": "35\nChiama Anna alle 15",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.hmac-firma": {
+    "impronta": "868c4fa73a0ae30532765405513b67f9c84df50c5dc8be9e4ab6b8a84988d3b4",
+    "stato": "eseguito",
+    "uscita": "32\ntrue\nfalse",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "dom.pbkdf2-chiave": {
+    "impronta": "8d0d23c5a708c349fc04f236683f637723eda1c8f457c9393708a588dc4d90a6",
+    "stato": "eseguito",
+    "uscita": "32",
     "strumento": "Chromium 149.0.7827.55",
     "adattatore": "browser/3",
     "quando": "2026-12-05"

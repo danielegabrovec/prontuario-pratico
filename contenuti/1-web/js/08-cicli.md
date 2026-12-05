@@ -333,7 +333,7 @@ for (let i = 10; i > 0; i -= 3) {
 1
 ```
 
-## Variabili del ciclo dentro le funzioni {#ciclo-closure}
+## Usare la variabile del ciclo dentro una funzione {#ciclo-closure}
 sintassi: for (let i …) · for (var i …)
 cosa: Con `let` ogni giro ha una variabile propria; con `var` ne esiste una sola, e le funzioni create nel ciclo vedono il valore finale.
 cerca: closure var let setTimeout funzioni nel ciclo trappola classica

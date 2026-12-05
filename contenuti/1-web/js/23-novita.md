@@ -44,7 +44,7 @@ console.log(await Array.fromAsync([Promise.resolve('a'), 'b']))
 [ 'a', 'b' ]
 ```
 
-## Promise.try: errori sincroni e asincroni insieme {#promise-try}
+## Unire errori sincroni e asincroni con Promise.try {#promise-try}
 sintassi: Promise.try(funzione, argomento, …)
 cosa: Esegue la funzione e restituisce sempre una Promise: se la funzione lancia o rifiuta, ottieni un rifiuto. Uniforma il trattamento di funzioni che possono essere sincrone o asincrone.
 cerca: Promise.try sincrono asincrono errore lancia catch uniformare funzione promise
@@ -66,7 +66,7 @@ await Promise.try(raddoppia, -1).catch((errore) => console.log('errore:', errore
 errore: negativo
 ```
 
-## Operazioni sugli insiemi nelle regex con il flag v {#regexp-flag-v}
+## Sottrarre e intersecare classi con il flag v {#regexp-flag-v}
 sintassi: /[\p{L}--[aeiou]]/v · /[A--B]/v · /[A&&B]/v
 cosa: Il flag `v` permette di sottrarre (`--`) e intersecare (`&&`) classi di caratteri, anche con le proprietà Unicode `\p{…}`. Per esempio: le lettere meno le vocali.
 cerca: regex flag v unicodeSets sottrazione intersezione classe caratteri \p proprietà unicode
@@ -101,7 +101,7 @@ console.log(regola.test('xa.b (1+1)y'), regola.test('xaXb (1+1)y'))
 true false
 ```
 
-## Stesso nome per più gruppi regex {#regexp-gruppi-duplicati}
+## Usare lo stesso nome per più gruppi regex {#regexp-gruppi-duplicati}
 sintassi: /(?<nome>…)|(?<nome>…)/
 cosa: Lo stesso nome di gruppo può comparire in rami diversi dell’alternativa `|`. Una sola proprietà in `groups` raccoglie il valore, qualunque ramo abbia trovato.
 cerca: gruppi nominati duplicati named groups alternativa regex stesso nome groups data formati
@@ -170,7 +170,7 @@ true
 false
 ```
 
-## Sottoinsiemi e insiemi disgiunti con Set {#set-sottoinsieme}
+## Verificare sottoinsiemi e insiemi disgiunti {#set-sottoinsieme}
 sintassi: a.isSubsetOf(b) · a.isSupersetOf(b) · a.isDisjointFrom(b)
 cosa: Verificano se `a` è contenuto in `b`, se lo contiene, o se non hanno elementi in comune. Completano `union`, `intersection` e `difference`.
 cerca: Set isSubsetOf isSupersetOf isDisjointFrom sottoinsieme sovrainsieme disgiunti insiemi confronto
@@ -244,7 +244,7 @@ console.log(durata.format({ hours: 2, minutes: 30 }))
 2 ore e 30 minuti
 ```
 
-## Riferimenti deboli con WeakRef {#weakref}
+## Tenere un riferimento debole con WeakRef {#weakref}
 sintassi: new WeakRef(oggetto) · riferimento.deref()
 cosa: Un `WeakRef` punta a un oggetto senza impedire che venga eliminato dalla memoria. `deref()` restituisce l’oggetto, o `undefined` se è già stato raccolto. Serve per cache.
 cerca: WeakRef deref riferimento debole cache garbage collector memoria FinalizationRegistry

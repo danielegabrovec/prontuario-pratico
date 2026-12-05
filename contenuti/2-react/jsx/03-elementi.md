@@ -91,7 +91,7 @@ export default function Chiudi() {
 sintassi: <svg viewBox="…"><path strokeWidth="2" /></svg>
 cosa: Gli attributi SVG con il trattino si scrivono in camelCase: `stroke-width` diventa `strokeWidth`, `fill-rule` diventa `fillRule`. `viewBox` resta com’è.
 cerca: svg icona stroke fill path linecap trattino camel icon vettoriale xlink
-livello: medio
+livello: base
 prova: esegui
 
 Gli SVG si possono scrivere direttamente nel componente e colorare con `currentColor`.
@@ -151,7 +151,7 @@ export default function Attributi() {
 sintassi: <input {...oggetto} />
 cosa: Lo spread riversa tutte le chiavi di un oggetto come attributi del tag; se un attributo si ripete vince quello scritto dopo.
 cerca: spread oggetto attributi tutti insieme tre punti sovrascrivere ordine input
-livello: medio
+livello: base
 prova: esegui
 vedi: react.props-spread
 
@@ -259,5 +259,21 @@ export default function Appunto() {
       Scrivi qui il tuo appunto
     </p>
   )
+}
+```
+
+## Mettere il cursore in un campo all’apertura {#autofocus-campo}
+sintassi: <input autoFocus />
+cosa: `autoFocus` (con la F maiuscola) dà il focus al campo quando il componente compare, per esempio in una ricerca o in una finestra di dialogo.
+cerca: autofocus focus automatico cursore campo apertura input auto focus maiuscola
+livello: base
+prova: esegui
+vedi: react.ref-focus
+
+React chiama `focus()` al montaggio: usalo con parsimonia, perché sposta il focus anche chi usa lo screen reader. Per spostarlo dopo un clic serve un ref.
+
+```jsx
+export default function Cerca() {
+  return <input autoFocus placeholder="Cerca un contatto" aria-label="Cerca" />
 }
 ```

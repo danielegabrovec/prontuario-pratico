@@ -250,3 +250,26 @@ performance.measure('ciclo', 'inizio', 'fine')
 ```uscita
 ciclo measure
 ```
+
+## Capire perché il programma non termina {#risorse-attive}
+sintassi: process.getActiveResourcesInfo()
+cosa: Elenca i tipi di risorse ancora attive (timer, socket, server, file): finché la lista non è vuota il ciclo degli eventi ha lavoro e il programma non esce.
+cerca: non termina non esce appeso hang timer handle getActiveResourcesInfo
+livello: medio
+vedi: node.timer-unref, node.timeout-annulla
+
+I nomi sono quelli interni di Node (`Timeout`, `TCPServerWrap`, `FSReqCallback`…). Chiudi, annulla o fai `unref()` di ciò che compare.
+
+```js
+const timer = setInterval(() => {}, 1000)
+const attivi = () => process.getActiveResourcesInfo().filter((nome) => nome === 'Timeout').length
+
+console.log(attivi())
+clearInterval(timer)
+console.log(attivi())
+```
+
+```uscita
+1
+0
+```

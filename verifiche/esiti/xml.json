@@ -1,0 +1,1308 @@
+{
+  "xml.ricetta-csv-in-xml": {
+    "impronta": "5c9746b291d0ebf43c7edbece428564b932a896785acd688ee413bcbcceb64c4",
+    "stato": "eseguito",
+    "uscita": "8 Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-xml-in-csv": {
+    "impronta": "9b206bba9eeb0e0b940c5895d56dceea3eaf8f48cd6cbf73e5985b7770bb9924",
+    "stato": "eseguito",
+    "uscita": "['id,nome,cognome,citta', '1,Anna,Bianchi,Roma', '2,Marco,Conti,Milano']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-xml-grande-csv": {
+    "impronta": "424f1736490a968be5ad24e68d8272a8c86824e263b02ae109c5dd947e1dab02",
+    "stato": "eseguito",
+    "uscita": "['1,Anna,Roma', '2,Marco,Milano']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-formatta-file": {
+    "impronta": "0f2f586f15d79a5c6638b60251c703d158943963be091b59ea6ef1ad864acc55",
+    "stato": "eseguito",
+    "uscita": "    <gruppi>\n        <gruppo id=\"1\">Famiglia</gruppo>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-per-gruppo": {
+    "impronta": "b6e21dd8235ebe771d3ba80bd3c5d48ce76f7724a8e6a05600960d769750458e",
+    "stato": "eseguito",
+    "uscita": "Amici ['Giulia', 'Sara', 'Elena']\nFamiglia ['Anna', 'Paolo']\nLavoro ['Marco', 'Luca']\nsenza gruppo ['Davide']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-unisci": {
+    "impronta": "898fbe68697dbd37c441a82d63bd355cac4b6740894d0230b0992e4d698d6636",
+    "stato": "eseguito",
+    "uscita": "9 Irene",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-confronta": {
+    "impronta": "41650de4adec0911c606b551a0ade439419bf574614969923f624690a397300b",
+    "stato": "eseguito",
+    "uscita": "False\nTrue",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-rinomina": {
+    "impronta": "ecadb17acbffeb44294924203053e0a67ac5c0e9816581e46ee79ea1bf0325b9",
+    "stato": "eseguito",
+    "uscita": "7 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-in-html": {
+    "impronta": "92c5a3190778fdeb38eac74e4cde3a5639b4fd7f19b04693bc1eb44bc3139086",
+    "stato": "eseguito",
+    "uscita": "<tr><td>Anna</td><td>Roma</td></tr>\n8",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-aggiorna-cs": {
+    "impronta": "c5015039408765119183dae002bb896a916b0f6079f53d862d2378d8810290be",
+    "stato": "eseguito",
+    "uscita": "8\nn.d.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.ricetta-telefono-node": {
+    "impronta": "52d0bbd31dc684650ffafc0a2d2bcdf8bd2a8d4706be6d0edf7d1d66a865de2b",
+    "stato": "eseguito",
+    "uscita": "333 000 0102 non trovato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-parse": {
+    "impronta": "39dfe460d75ed476cda17163d2af09d0d4a0c0e70b0f90d90722a597d4bf3fa1",
+    "stato": "eseguito",
+    "uscita": "rubrica 1.0\n8 contatti",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-da-testo": {
+    "impronta": "da8681a711cbc22cc35ec7a3ecf7d040ba6ceb9e9ff780ea0da0c5d7d216ed51",
+    "stato": "eseguito",
+    "uscita": "contatto 1 Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-codifica": {
+    "impronta": "2e97073c5043ff0ccea58e1ce8e800a6cf584de3711348ad9ea95cae98cd2e41",
+    "stato": "eseguito",
+    "uscita": "bytes Città e caffè",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-findall": {
+    "impronta": "7cc7d43c89da248e0858734a84125a32d8109b0c91454b20e8d7d715980257f9",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti\nGiulia Amato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-iter": {
+    "impronta": "748030f86f9da66131122868806b20985f137bf11188946dd6e13e46819590d5",
+    "stato": "eseguito",
+    "uscita": "['Bologna', 'Milano', 'Napoli', 'Roma', 'Torino']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-attributo": {
+    "impronta": "ad79133326e5b981ffb6e1460e3049a0be6fb941b7da33285c8fe47c4020c208",
+    "stato": "eseguito",
+    "uscita": "1 true assente\n{'id': '1', 'preferito': 'true', 'gruppo': '1'}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-testo": {
+    "impronta": "7057772bb59099463d99c4aaaf45ff1c5a005f636f0cfb519d835d85c4693291",
+    "stato": "eseguito",
+    "uscita": "None\n-\nRoma",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-tipi": {
+    "impronta": "8d146532f205343ac608d02d578fad5b877ad3ab935ae8ea04a0c3532bc47844",
+    "stato": "eseguito",
+    "uscita": "1 True 1990",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-predicati": {
+    "impronta": "1561093b647da3d2c772dd8d420c462435e17a82a516b9e2d0d3c33f23df491b",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Giulia', 'Paolo']\n2\n7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-crea": {
+    "impronta": "f57155ac31b9ec3dcb2e4e6367fee363c05091f7a9e3af86a58c29ec791e31c1",
+    "stato": "eseguito",
+    "uscita": "<rubrica versione=\"1.0\"><contatto id=\"1\"><nome>Anna</nome><telefono>333 000 0101</telefono></contatto></rubrica>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-modifica": {
+    "impronta": "cd1035b9e25e2484c9734705d475328752c6b9aa7cc63d5eb1e8bbb3c8741dee",
+    "stato": "eseguito",
+    "uscita": "333 000 9999 false",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-aggiungi": {
+    "impronta": "96c35ff3305169d847d54eda4030f57d9b1993366a92c4701d861d84acaa55c4",
+    "stato": "eseguito",
+    "uscita": "9 Irene",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-rimuovi": {
+    "impronta": "0b599a853cb337a8c7ae8c7fda9e7ff65eced60b66d2b9a378b5b9ab72f468eb",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-scrivi": {
+    "impronta": "8a5fc5020e5f69fcc8a67ea0106acfd78f4d0dcab957ad50de3aaad713d8bc8e",
+    "stato": "eseguito",
+    "uscita": "<?xml version='1.0' encoding='utf-8'?>\n2.0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-indent": {
+    "impronta": "af42d5edd51c25a9b78113787af4ea972948ac9605fffeec44bdeaf9ebb23ec2",
+    "stato": "eseguito",
+    "uscita": "<rubrica>\n  <contatto id=\"1\">\n    <nome>Anna</nome>\n  </contatto>\n</rubrica>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-tostring": {
+    "impronta": "d7a599cc46507ff39eb2b46cbecc62e297f29c940a8cec9fd613d082287fa7a4",
+    "stato": "eseguito",
+    "uscita": "bytes\n<?xml version='1.0' encoding='utf-8'?>\n<nota>Città &amp; più</nota>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-namespace": {
+    "impronta": "dab3e0f78ab57810bc8456c6a60db91380e5b4f0699e08a477754884ec3a9292",
+    "stato": "eseguito",
+    "uscita": "{http://example.com/rubrica}rubrica\nAnna\nAnna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-registra-ns": {
+    "impronta": "60911bde76e3934ea5ffcbb065aa596f29c792173cfadac401cd6d2a718fc7de",
+    "stato": "eseguito",
+    "uscita": "<r:rubrica xmlns:r=\"http://example.com/rubrica\"><r:contatto>Anna</r:contatto></r:rubrica>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-iterparse": {
+    "impronta": "602fa95c2e00e7315259b6b755baace87524540b16dcb3ead407a932913413df",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-errore": {
+    "impronta": "7394e427b2d8e675a26671c4ff81d900e731699cec74207c8670ee56af7c1907",
+    "stato": "eseguito",
+    "uscita": "mismatched tag: line 1, column 8\n(1, 8)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-tail": {
+    "impronta": "a95d03d6983baa019207ff4f39877a94d912065c53bb4915842e90df16790da4",
+    "stato": "eseguito",
+    "uscita": "Chiama |Anna| domani\nChiama Anna domani",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-ordina": {
+    "impronta": "6176921b8a53defcdd1883b1da858711bfc65751eb44c72358f83d4e55390da9",
+    "stato": "eseguito",
+    "uscita": "['Amato', 'Bianchi', 'Bruni']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-dizionari": {
+    "impronta": "de299047ecc47c6d2aeb3d50b17e095b2a983848ff7526f32e2542b6504528eb",
+    "stato": "eseguito",
+    "uscita": "[{\"id\": 1, \"nome\": \"Anna\", \"citta\": \"Roma\"}, {\"id\": 2, \"nome\": \"Marco\", \"citta\": \"Milano\"}]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-et-pullparser": {
+    "impronta": "015e0f14debe6a29be47b6c8719ab69e37f89361ef5a9e393b0aa65b9e6e1e85",
+    "stato": "eseguito",
+    "uscita": "start rubrica\nstart contatto\nend contatto\nend rubrica",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-parse": {
+    "impronta": "a46fd5dd18301f19f7fbe8c4225a51ee4a944ff1c95f3b044dfcbd3e68660735",
+    "stato": "eseguito",
+    "uscita": "rubrica 1.0 8",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-da-testo": {
+    "impronta": "34161b9537a9c3da6747aefc6c0abc505eaa9d4a3e650e8fc89cb2d8d2402931",
+    "stato": "eseguito",
+    "uscita": "contatto Anna",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xpath": {
+    "impronta": "70bd4d7870b2285ea03229952eac23e9f95eaf73d98c369bb5003fb2af78d734",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Giulia', 'Paolo']\n8.0\n['2']",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xpath-funzioni": {
+    "impronta": "3db128b345805fac53832f5a354338c8e25b61618697466eed7e406601f04d68",
+    "stato": "eseguito",
+    "uscita": "['Sara']\n['Davide']\n['Bianchi', 'Conti']\nDavide",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xpath-variabili": {
+    "impronta": "f14ad8b6429a031c51aab2a1ba7616c318bd519583fa2f98e855b9a01981f937",
+    "stato": "eseguito",
+    "uscita": "['Marco', 'Luca']",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-namespace": {
+    "impronta": "a04deb862ea4254f070c6c713c5b5032c9ec2b8ebbd4f6c589e87b1586196b62",
+    "stato": "eseguito",
+    "uscita": "['Ciao']\n{None: 'http://www.w3.org/2005/Atom'}",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-crea": {
+    "impronta": "c0bc0939392181267f4ee67971772808989a24dd03045aff734efa0e39e37418",
+    "stato": "eseguito",
+    "uscita": "b'<rubrica><contatto id=\"1\"><nome>Anna</nome></contatto></rubrica>'\n<rubrica><contatto id=\"1\"><nome>Anna</nome></contatto></rubrica>",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-builder": {
+    "impronta": "8f374f6661e856bd04e99900d7fec3bd4aaa93bd4d2077e265789e3638bcd19c",
+    "stato": "eseguito",
+    "uscita": "<rubrica versione=\"1.0\">\n  <contatto id=\"1\">\n    <nome>Anna</nome>\n    <citta>Roma</citta>\n  </contatto>\n</rubrica>",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-pretty": {
+    "impronta": "15715daecbf03a365a51ed270d8359c6ec2d4e45f9b27c1b4f12c220e2cbea83",
+    "stato": "eseguito",
+    "uscita": "<a>\n  <b>1</b>\n  <c>\n    <d>2</d>\n  </c>\n</a>",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-rimuovi": {
+    "impronta": "e0a91796ad1a76cac2983f045698ab6b15468f4a77e9fdee3dee8ff8a506682b",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-scrivi": {
+    "impronta": "99b15b81db932188f3535e52df4418e6aa91d2707f4f5c07fc55d243b79c32a6",
+    "stato": "eseguito",
+    "uscita": "<?xml version='1.0' encoding='UTF-8'?>",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xsd": {
+    "impronta": "4613bef1a9e9a3143ee1f9d797c9e78866d26a09a27d52689a40eb4e29657aad",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xsd-errori": {
+    "impronta": "4a034b2fa40b080efca9e11cf971b48d3cfbaa2cf3a53cc65d35d7917bd28af1",
+    "stato": "eseguito",
+    "uscita": "Element 'contatto', attribute 'preferito': 'forse' is not a valid value of the atomic type 'xs:boolean'.",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xslt": {
+    "impronta": "47558501cf86075645c654891b634804d401d9bc0bd4c9a0b48b3056d9e87d6d",
+    "stato": "eseguito",
+    "uscita": "Rubrica (8 contatti)\n8 righe\n['Giulia Amato']",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-xslt-param": {
+    "impronta": "7cdaa2155b8120a347bfc3539c37d86a366b10dcf714476bd3510a218c871960",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-iterparse": {
+    "impronta": "c22a37660653adfd5444aaaf8536549d59d93e0eae98deed5ee1dd9658c06acf",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.py-lxml-errore": {
+    "impronta": "7b7985cd3b81eadba19193b31b287151afa8ee0c5892cd86834f08714660caf0",
+    "stato": "eseguito",
+    "uscita": "1 Opening and ending tag mismatch: b line 1 and a, line 1, column 11",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-xxe": {
+    "impronta": "76748006bddcde1518ae33a5226b4e4cd9c892ecd753d49e98535db469f06bac",
+    "stato": "eseguito",
+    "uscita": "sicuro: entità esterna rifiutata\npericoloso: id,nome,cog",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-defusedxml": {
+    "impronta": "16df2e1c38048b93f24d1ed6f7fcf8651ba9106c1484fbf47b9d7da30ac2fe02",
+    "stato": "eseguito",
+    "uscita": "bloccata l’entità x\nrubrica",
+    "strumento": "Python 3.13.17 + defusedxml 0.7.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-escape": {
+    "impronta": "ffaa42d6790ed26fd21f7130f81e6b3378db0b6ad8dcb2f95039e43acda20201",
+    "stato": "eseguito",
+    "uscita": "<nome>Tom &amp; Jerry &lt;3</nome>\n<contatto nota='dice \"ciao\"'/>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-xslt-acl": {
+    "impronta": "a23cec5bdb4fb77a9ee81ae4e01cfcf444f82ce0a2e843ad62f9d4ee3d5f0a62",
+    "stato": "eseguito",
+    "uscita": "Anna\nbloccato: xsltLoadDocument: read rights for rubrica.xml denied",
+    "strumento": "Python 3.13.17 + lxml 6.2.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-java-factory": {
+    "impronta": "1fe7df9c43712b6a2c550f8acb60326d8682d0b0bee7c72eb9160534ce4a02b7",
+    "stato": "eseguito",
+    "uscita": "DOCTYPE rifiutato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-java-xpath-var": {
+    "impronta": "22b69424181cba4521209bc37da65809fb72163258ea4692abe8a4c1168ea2d9",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-cs-dtd": {
+    "impronta": "c4e8a5d69fc03c95b8168027f13f54caa440df06879ebd29c6eb1d05a02fb6c7",
+    "stato": "eseguito",
+    "uscita": "DOCTYPE rifiutato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-go-entita": {
+    "impronta": "4e818f68edaaba58b571feb146d256ac2a780d344abbc30ab8a4d96771ff31df",
+    "stato": "eseguito",
+    "uscita": "XML syntax error on line 1: invalid character entity &x;",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.sicurezza-rust-dtd": {
+    "impronta": "8760ade70acceb817d9b3b3c0d55b6d7f4155725b0e601e1e6c6d5041c907e62",
+    "stato": "eseguito",
+    "uscita": "true\nSome(\"ciao\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-testo": {
+    "impronta": "4a734a3a5a5bec41390b0d936e4b9e03313244dd48b3a7d2387d94bf98862eb5",
+    "stato": "eseguito",
+    "uscita": "1 Anna\n2 Marco\nrubrica application/xml",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-errore": {
+    "impronta": "3c7ebeb489bed29e033ff499fa6b24722f5a394be8809d7b8d6ea0cea109e6f7",
+    "stato": "eseguito",
+    "uscita": "a\nXML non valido",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-xpath": {
+    "impronta": "aef334eb2252bf6aff02386b3df5e323b73ec6810aba51b077e87c490d931aee",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\n3",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-crea": {
+    "impronta": "153ad7cd2073b04e1f895da77528bcb5200fc4ae02b2caf1a39e7179b0c93ad3",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto id=\"1\">Anna</contatto></rubrica>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-serializer": {
+    "impronta": "3f768de9ba874f75e89943206cc907253095cf42a0288c3d6769425981d6b545",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto>Anna &amp; Marco</contatto></rubrica>\n<contatto>Anna &amp; Marco</contatto>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-modifica": {
+    "impronta": "2dda63473c0d5071fbc85bee50b7b81bd0a9fa64a6dfcc812286470ebb9fd0e4",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto id=\"1\"><nome>Anna Maria</nome></contatto><contatto id=\"3\"/></rubrica>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-namespace": {
+    "impronta": "0731c6b02e5430c08cbfc193c3164e4768e1ecfc72a602c4dbbf053f97919154",
+    "stato": "eseguito",
+    "uscita": "Ciao\ntrue\n<entry xmlns=\"http://www.w3.org/2005/Atom\"/>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-fetch": {
+    "impronta": "48c49184b49c7178ecfb720d89bb8bba32fbe57155e886309e341cfa8b44de9e",
+    "stato": "eseguito",
+    "uscita": "true Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-dom-xslt": {
+    "impronta": "19d736cfe111485ba2a1d4c04f702704961fea390b0c04dfda5ce85d331d1d54",
+    "stato": "eseguito",
+    "uscita": "2 contatti",
+    "avvisi": "XSLTProcessor and XSLT Processing Instructions have been deprecated by all browsers. These features will be removed from this browser soon. See https://chromestatus.com/feature/4709671889534976.",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "xml.js-fxp-parse": {
+    "impronta": "024429a67e77a3748130207c3d19524925279a9f7309d3b61b653e1cde24f71b",
+    "stato": "eseguito",
+    "uscita": "8 Anna 333 000 0102",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-fxp-array": {
+    "impronta": "c0585d74757eb144e5e785faee5c3c11bc6ff8dfeb78170075adde1c19b214f9",
+    "stato": "eseguito",
+    "uscita": "false\ntrue Anna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-fxp-attributi": {
+    "impronta": "1acfa8b8729abcbb97952fd2bf479851014938a791a68096de0f667d5fc58907",
+    "stato": "eseguito",
+    "uscita": "1 true number",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-fxp-build": {
+    "impronta": "c5d70df5782f32003d48e17c2dd8439d7226741979753af5d64dc80929bdb31f",
+    "stato": "eseguito",
+    "uscita": "<rubrica>\n  <contatto id=\"1\">\n    <nome>Anna</nome>\n  </contatto>\n  <contatto id=\"2\">\n    <nome>Marco</nome>\n  </contatto>\n</rubrica>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-fxp-valida": {
+    "impronta": "187844a33c6c62f24a360d670661cc462b83a8faaf752a048edc5c58656cf4a0",
+    "stato": "eseguito",
+    "uscita": "true\nInvalidTag 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-xmldom-parse": {
+    "impronta": "86677e989a3d29fd02941d46af78cb3d5fee982a038e09c6fac057bb0b5cc2ea",
+    "stato": "eseguito",
+    "uscita": "8 1\nMarco",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-xmldom-xpath": {
+    "impronta": "e0b617d7a118d655bdd3c867df43af02957deff9e9fd6143a31b15f8064ae805",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Giulia', 'Paolo' ]\n8\nMilano",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.js-xmldom-modifica": {
+    "impronta": "35c928d6f32eaed9263606c99a2550484714a44b2310971eed33f29de6b2cc5b",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto id=\"1\" preferito=\"true\"><nome>Anna</nome><citta>Roma</citta></contatto></rubrica>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-load": {
+    "impronta": "f42a7c7fb39bf2e42635a9813f78c3ae3705f4400d2462cf976dc0b47f22bc87",
+    "stato": "eseguito",
+    "uscita": "rubrica 1.0\n8",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-parse": {
+    "impronta": "fb7134b02ea1c08de8661ae90d44d54020400a78758899ba1ab77e5847c04fbc",
+    "stato": "eseguito",
+    "uscita": "contatto 1 Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-elements": {
+    "impronta": "4003ec966650a4e20887d04b530eea940493af4c7cdf92f4f2fa7b623db20985",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti\nGiulia Amato\n7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-attributo": {
+    "impronta": "61f6179439c35d2dced2dbbe6e07b80b8d1b3b2eabfc60fa38e936ceea18d7f2",
+    "stato": "eseguito",
+    "uscita": "1 True assente",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-testo": {
+    "impronta": "415f597937994aa4c21be1bca7440d219549e11844d08b3611ed1de30bc7c983",
+    "stato": "eseguito",
+    "uscita": "senza email\n1993-04-08",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-linq-filtra": {
+    "impronta": "60a0dfa8fddc69051a3c33d766b927e8162e987f9a1dc54b929d6196c8b71350",
+    "stato": "eseguito",
+    "uscita": "Marco Conti\nLuca Ferri",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xpath": {
+    "impronta": "cbdad336f60d8f3f316767c41461928e6b5a73c4b230f8a178e81eff339c1789",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nPaolo\n8\nMilano",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xelement-crea": {
+    "impronta": "df87539e3b983d5b46beca5bf9c95404da7c7ab42a2aa8693ec26093488aa58e",
+    "stato": "eseguito",
+    "uscita": "<rubrica versione=\"1.0\">\n  <contatto id=\"1\">\n    <nome>Anna</nome>\n    <citta>Roma</citta>\n  </contatto>\n</rubrica>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xelement-modifica": {
+    "impronta": "e31e51de8f7128133d5d3f43522cbbe609beb66d0338d14f687b72453dc72746",
+    "stato": "eseguito",
+    "uscita": "333 000 9999 false Firenze",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xelement-aggiungi": {
+    "impronta": "29f52058e0749b31910ab1876a0f803ddb82a6c74ca96f5681b82e60cb4e4328",
+    "stato": "eseguito",
+    "uscita": "10 0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xelement-rimuovi": {
+    "impronta": "ec490c26275637de49d264ae8c078bba94a7abef5ff39a9a301cebec7ed6e347",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-save": {
+    "impronta": "78f762420927b6a49489b0d8d8d0a8f1d8854ec43d35e871e771b1a1a4a9b195",
+    "stato": "eseguito",
+    "uscita": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xdocument-indent": {
+    "impronta": "f6069db847a5c18d182d282568d68a32d750be5943f7d76ff6a4fe20bb37a3a7",
+    "stato": "eseguito",
+    "uscita": "<a>\n  <b>1</b>\n</a>\n<a><b>1</b></a>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xnamespace": {
+    "impronta": "9efe21f1a180f6e8ecdbac313063315d1388571090da84f86a926a51a0d27fb1",
+    "stato": "eseguito",
+    "uscita": "Ciao\nTrue\n{http://www.w3.org/2005/Atom}feed",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xmlreader": {
+    "impronta": "cd8cbe17eeddfd6d4ec93b581f6ca448fec577382dfa1008894e9c19de3d62e4",
+    "stato": "eseguito",
+    "uscita": "Roma, Milano, Torino, Milano, Napoli, Bologna, Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xmlwriter": {
+    "impronta": "d93806e4c5413026c69dc38ccf811711333e7bbbaca604e9ac0ba7c42af31bec",
+    "stato": "eseguito",
+    "uscita": "<rubrica>\n  <contatto id=\"1\">\n    <nome>Anna</nome>\n  </contatto>\n</rubrica>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xmlserializer-scrivi": {
+    "impronta": "cbf0eb5002eca798a02881a07c42c9c4fb9e03d47f6f50146754704321cba43b",
+    "stato": "eseguito",
+    "uscita": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Contatto id=\"1\">\n  <nome>Anna</nome>\n  <citta>Roma</citta>\n</Contatto>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xmlserializer-leggi": {
+    "impronta": "c01d25419395f1fc82e98cfa54da5eccc9080c82fe932d459d288862b2f9466e",
+    "stato": "eseguito",
+    "uscita": "8 Anna 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xsd": {
+    "impronta": "15f58d55f5a4efabb05405b7ff15442e853ec6b9127da782d6f757c8e2ad9770",
+    "stato": "eseguito",
+    "uscita": "valido",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xsd-errori": {
+    "impronta": "9d3acc93ca377443fdefbfdb5a0ce9f87d34f6fdc6cdabb952fb2b39f37599fc",
+    "stato": "eseguito",
+    "uscita": "Error: The 'preferito' attribute is invalid - The value 'forse' is invalid according to its datatype 'http://www.w3.org/2001/XMLSchema:boolean' - The string 'forse' is not a valid Boolean value.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xslt": {
+    "impronta": "cd462d3853f009f4ba9ff3ab0d89969fbb9a728586794cf3c2a431643111311d",
+    "stato": "eseguito",
+    "uscita": "True\n8 righe di dati",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xmldocument": {
+    "impronta": "066ada1e8d396d34083101d97891001f57ff44a70a9dfa15cd0b6b2032058bb1",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nPaolo\n1.0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.cs-xmlexception": {
+    "impronta": "70d123b353953a6e1aa48d728f6ca47ecbbb9268b0ab569ae75ef9160e8590fa",
+    "stato": "eseguito",
+    "uscita": "1:9 The 'b' start tag on line 1 position 5 does not match the end tag of 'a'. Line 1, position 9.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-parse": {
+    "impronta": "03ec5ce1c34de406516af2e5652a5f3d48ef5ebd6fec759e2444072efca461e3",
+    "stato": "eseguito",
+    "uscita": "rubrica 1.0\n8",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-testo": {
+    "impronta": "c8e73e329cc37822f184b4d7217d3466ab366522a9347fe804372b83dc3bfc3a",
+    "stato": "eseguito",
+    "uscita": "contatto\nAnna",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-nodi": {
+    "impronta": "46a4f7247167c78d70d265837e92b1b55a7de2518a262668acc23315d5c8b150",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nGiulia",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-attributo": {
+    "impronta": "f1f2bddbaa2d9695397bccbbc5b5fcc6566b17af7b06431ed874114f9e4441c0",
+    "stato": "eseguito",
+    "uscita": "1 true\n[] false",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-xpath": {
+    "impronta": "99ddedcec99c593035afdf9de59525cd6fa133a877c5c3566041cdd9a2121224",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nPaolo\n8\nMilano",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-ns": {
+    "impronta": "090995b331e6b2abbcf7def0fda8c3a8bc7b103dc89961ec4bcfdc535091cabd",
+    "stato": "eseguito",
+    "uscita": "Ciao feed",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-crea": {
+    "impronta": "845bb0fcda9d355c10582c1f4de49a63cfa49ae1eab1cb580f562f6cc9061248",
+    "stato": "eseguito",
+    "uscita": "1 rubrica",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-modifica": {
+    "impronta": "df6744b72939db6a824898d24e4b9a7e42faf0f392136e990735a20f147bf74d",
+    "stato": "eseguito",
+    "uscita": "333 000 9999 false",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-rimuovi": {
+    "impronta": "67205160a1805d54680027b8b48882d6fbba68644571ae5d1eae1d1ed247651d",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-transformer-scrivi": {
+    "impronta": "a9b355e04c515dc9a128d365e2da0b08270a7866ceda7634d20e5c874b9993e4",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-transformer-indent": {
+    "impronta": "692ada8cf2b42c481d52b7c3cdabffcf61324fc6fa102244ff0a0c9ee1f8cb68",
+    "stato": "eseguito",
+    "uscita": "<rubrica>\n  <contatto id=\"1\">\n    <nome>Anna</nome>\n  </contatto>\n</rubrica>",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-stax-leggi": {
+    "impronta": "fbde8b9edf2a5fc19a2099809065892bf97361ce59318b913ed1fb1a67454fe0",
+    "stato": "eseguito",
+    "uscita": "Roma, Milano, Torino, Milano, Napoli, Bologna, Roma",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-stax-scrivi": {
+    "impronta": "9c1ab72aa19d63eb86af86a8d88475d640337b330bcaa4dbedf4fb09d56c99b3",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto id=\"1\">Anna &amp; Marco</contatto></rubrica>",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-sax": {
+    "impronta": "96039d781ba48e1d850b7ce651c8ba31ea5fd1b9f92755f7e953526307ba0e1e",
+    "stato": "eseguito",
+    "uscita": "3 preferiti",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-xsd": {
+    "impronta": "f6bed634be16b900eef049d25b1d3fce1e5a9854e66f22462721ea2edf7c0d26",
+    "stato": "eseguito",
+    "uscita": "valido\ncvc-complex-type.2.4.b",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-xslt": {
+    "impronta": "dc7f48c91cdd8959b453814e46253c69c1e4368d1bc8ab576217c2764dc7c18a",
+    "stato": "eseguito",
+    "uscita": "true\n8 righe di dati",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-jackson-leggi": {
+    "impronta": "f84af96b48b079189dd20a6e1edd81d86dfc97bc5156002ce63bb8d847c497ad",
+    "stato": "eseguito",
+    "uscita": "Contatto[id=1, nome=Anna, citta=Roma]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-jackson-scrivi": {
+    "impronta": "b36f646515b4b58580c809ef7afe198f95e0a25b258e4609676879d1a9393687",
+    "stato": "eseguito",
+    "uscita": "<contatto id=\"1\">\n  <nome>Anna</nome>\n  <citta>Roma</citta>\n</contatto>",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.java-dom-errore": {
+    "impronta": "3f71f7a30cd6d365a9ee7f2e91bf8c9bf2bdcd9cd177af8ea11de20401020d14",
+    "stato": "eseguito",
+    "uscita": "1:9",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-rox-parse": {
+    "impronta": "d3f748a2e37cf6e9cc60b7d0b032549b111dc227b75e3b23ef790cca171547a2",
+    "stato": "eseguito",
+    "uscita": "rubrica 1.0\n8",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-rox-cerca": {
+    "impronta": "5a0d0e5f23cef2fc0d67d2fef5c2c737654de40c5fae8ae146c31d1737b5d495",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nGiulia",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-rox-attributo": {
+    "impronta": "af85670853623e953ed939c47d4bdf5e59c3d0363661517fea41d5d89c1386c7",
+    "stato": "eseguito",
+    "uscita": "1 true None",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-rox-testo": {
+    "impronta": "8b1457fd7e4062002f9bdb4b658f5bab40f4828713c0c5bd154d33147a3e3608",
+    "stato": "eseguito",
+    "uscita": "None senza email",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-rox-ns": {
+    "impronta": "33efcbe4365d881c2a084f79ae1ce3a59659809d89bb4831af0030bf1ed6de79",
+    "stato": "eseguito",
+    "uscita": "Some(\"Ciao\")\nSome(\"http://www.w3.org/2005/Atom\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-rox-errore": {
+    "impronta": "864da391aa2b35a12198dc02c7c8cdf2ce54fb1f7aad259b3601b8236de2f70f",
+    "stato": "eseguito",
+    "uscita": "expected 'b' tag, not 'a' at 1:7",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-quickxml-leggi": {
+    "impronta": "f90f6d2fd1ad7ab23499e8c0b437d3eae35167cc80273b2a42862d869f46e0a0",
+    "stato": "eseguito",
+    "uscita": "Roma, Milano, Torino, Milano, Napoli, Bologna, Roma",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-quickxml-attributi": {
+    "impronta": "7cc0ca71ec14e90695737dc42e38ec332a20562cd19504824755a06f5d8a97df",
+    "stato": "eseguito",
+    "uscita": "preferito: 1\npreferito: 3\npreferito: 6",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-quickxml-scrivi": {
+    "impronta": "92fa02c2b0f6f0bb97096e303a304955cc7cf82f278ea12fc26d93b3ac5b93bd",
+    "stato": "eseguito",
+    "uscita": "<rubrica>\n  <contatto id=\"1\">Anna &amp; Marco</contatto>\n</rubrica>",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-serde-leggi": {
+    "impronta": "4cc7f1cb7872fc33be766d84e461d8ec76995e9bb9d35269fe42a81d1a138c6b",
+    "stato": "eseguito",
+    "uscita": "Contatto { id: 1, nome: \"Anna\", citta: Some(\"Roma\") }",
+    "avvisi": "warning: fields `id`, `nome`, and `citta` are never read\n --> voce.rs:6:5\n  |\n4 | struct Contatto {\n  |        -------- fields in this struct\n5 |     #[serde(rename = \"@id\")]\n6 |     id: u32,\n  |     ^^\n7 |     nome: String,\n  |     ^^^^\n8 |     citta: Option<String>,\n  |     ^^^^^\n  |\n  = note: `Contatto` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-serde-lista": {
+    "impronta": "82ed0cd1658cb2e06af0d4d173ad50afa91b3461da35a7a57445c4f740cce80b",
+    "stato": "eseguito",
+    "uscita": "8 1 Anna",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.rust-serde-scrivi": {
+    "impronta": "1551fc43b05851b405d27bafc70c289ebd15cf55c9fd1eadb2e66c5786f9832e",
+    "stato": "eseguito",
+    "uscita": "<contatto id=\"1\"><nome>Anna</nome></contatto>",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "xml.go-unmarshal": {
+    "impronta": "9885d6bacb10e0fdbd49a5946ceec2f5609a7df464786628deb9a0e367a6cfac",
+    "stato": "eseguito",
+    "uscita": "<nil> {Nome:Anna Citta:Roma}",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-leggi-file": {
+    "impronta": "a233fc3394b5690d699cbf231dac654eed1b49181c240ea678b5c2a3bef2315a",
+    "stato": "eseguito",
+    "uscita": "8 Anna",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-attr": {
+    "impronta": "75442af9d2b9d38dd8b43ff33bf75f706f70bcbc01e831b043a456eae7989375",
+    "stato": "eseguito",
+    "uscita": "{ID:1 Preferito:true Gruppo:}",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-chardata": {
+    "impronta": "9e7f4a6ed49b10d3261b6562d3243763969ed3c3595106ef637d60bf2b6a51e5",
+    "stato": "eseguito",
+    "uscita": "lavoro anna@example.com",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-facoltativi": {
+    "impronta": "d97418f5f16e6e393d92c456cb60bdcfc1414dd6ca9b77a5811cbc349a1f4cf0",
+    "stato": "eseguito",
+    "uscita": "Davide true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-data": {
+    "impronta": "0cd3641706931fbef08155a4184586b8691cdd5ee66521bb76609a0707761036",
+    "stato": "eseguito",
+    "uscita": "1990 May <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-marshal": {
+    "impronta": "2a7b4b75da0ca7b97ec330f998947c78c9e0723ce645ac37fcc8ef61e5569a94",
+    "stato": "eseguito",
+    "uscita": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<contatto id=\"1\">\n  <nome>Anna</nome>\n</contatto>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-scrivi-file": {
+    "impronta": "cdc2ce1304868be226ef99c94ab4cefe114d77ec3d60c6206a80d1bdabff977a",
+    "stato": "eseguito",
+    "uscita": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Nota><testo>Città &amp; più</testo></Nota>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-decoder": {
+    "impronta": "eb173dc8ffca26578caf6f4e461c84cdaf63a7720777a23f87c9be72e83272bf",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-encoder": {
+    "impronta": "3ae54596efa0e26072497a81e43bd065dda126834cd6263042e0151abaddf380",
+    "stato": "eseguito",
+    "uscita": "<rubrica>\n  <nome>Anna</nome>\n</rubrica>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-namespace": {
+    "impronta": "bd7cb6540c5b4638bfaec14cf42dec013440f612053de2d89386eae7eb30f73a",
+    "stato": "eseguito",
+    "uscita": "Ciao http://www.w3.org/2005/Atom",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.go-errore": {
+    "impronta": "514c78c46ff980d9fce1c263d9661265de60912a844970daa52a5fcdc13be1eb",
+    "stato": "eseguito",
+    "uscita": "true 1 element <b> closed by </a>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-leggi": {
+    "impronta": "ddd678150b3bfdad17794dbe58ac28d329e3cfeeeb9a78a3bebb565672105ac0",
+    "stato": "eseguito",
+    "uscita": "1.0\n8",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-nodi": {
+    "impronta": "a72fd94c36745a24e7cb0e84dcdb43f147497a513be6e7ef3c2f9a9b8d4c4e22",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi (id 1, preferito: true)\nMarco Conti (id 2, preferito: false)\nGiulia Amato (id 3, preferito: true)",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-select-xml": {
+    "impronta": "a7b8520d28545fe91c6a1b9ff022026d07b9bcb75ae4508a1cf0bcf9172bdf71",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nPaolo\n3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-select-xml-ns": {
+    "impronta": "45e6d9b3f2b9d3d4424a5479508a5e47cf1b4074fbc326f6b70a2712de5c24fe",
+    "stato": "eseguito",
+    "uscita": "Ciao",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-crea": {
+    "impronta": "342a3af727cf49499ac52e3e82a2cb40f994a75a8ea9cc086f179c050d5973de",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto id=\"1\">Anna</contatto></rubrica>",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-modifica": {
+    "impronta": "7086351017a9883a797dd57227e68dffafdfb8642711649879c5878ed63f7466",
+    "stato": "eseguito",
+    "uscita": "333 000 9999 false 7",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-salva": {
+    "impronta": "0d1266a3bf49c0a2a4980a02c3c38b3675eb94f481eaacf0ec9ece155c164f2c",
+    "stato": "eseguito",
+    "uscita": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-xsd": {
+    "impronta": "5062d8ec2f215dd39e6d270c40a731b19b7daa83d3d6981f215439acb2c0d6bc",
+    "stato": "eseguito",
+    "uscita": "prima: 0 errori\ndopo: 1 errori",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.ps-xml-errore": {
+    "impronta": "83c848d9ccf3aebc408fc7555bd2b7c1bde5ddbc738e6f890e0eff0f3074d385",
+    "stato": "eseguito",
+    "uscita": "1:9",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-rss-leggi": {
+    "impronta": "3bf4e4e763a5b930f8815e5c816cdc506bc226e404251fe4b601534dacaa0ebb",
+    "stato": "eseguito",
+    "uscita": "Novità\nPrimo https://example.com/1 Mon, 03 May 2027\nSecondo https://example.com/2 -",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-rss-node": {
+    "impronta": "e94bfbe90cf839b0ba6fdaf8df3849f9d0cf29931939c2d3f8b78f5c1c0103c3",
+    "stato": "eseguito",
+    "uscita": "Primo https://example.com/1\nSecondo https://example.com/2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-rss-crea": {
+    "impronta": "c84e4d98414d45dd06cd00c3272547b83275926028c57dd3868ececd7654e0ab",
+    "stato": "eseguito",
+    "uscita": "<rss version=\"2.0\">\n  <channel>\n    <title>Novità della rubrica</title>\n    <link>https://example.com</link>\n    <description>Gli ultimi contatti aggiunti</description>\n    <item>\n      <title>Nuovo contatto: Anna Bianchi</title>\n    </item>\n  </channel>\n</rss>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-atom-leggi": {
+    "impronta": "20afd9f291849c8faf86aea9aea45cfe89cf18237cc85f3a62bf08400f2c9017",
+    "stato": "eseguito",
+    "uscita": "Primo https://example.com/1 2027-05-03T10:30:00Z",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-sitemap-crea": {
+    "impronta": "c1e2eb6fb191a41e62d2eabd373fa1634c51818d6c99b36b28445f087c8ebef6",
+    "stato": "eseguito",
+    "uscita": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://example.com/</loc>\n    <lastmod>2027-05-03</lastmod>\n  </url>\n  <url>\n    <loc>https://example.com/contatti</loc>\n    <lastmod>2027-04-20</lastmod>\n  </url>\n</urlset>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-fattura-leggi": {
+    "impronta": "a7c2e3838ef9b2f3ae96280994f15ada5716f1fcc2dd89d72bed490a2a6325a3",
+    "stato": "eseguito",
+    "uscita": "FatturaElettronica Bianchi Servizi\n12/2027 122.00",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-sitemap-leggi": {
+    "impronta": "e82653441cf177a73dc7fceda91df088a6c42b2d2bfbc51df7fe7eb15d08634f",
+    "stato": "eseguito",
+    "uscita": "https://example.com/ 2027-05-03\nhttps://example.com/contatti -",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-svg-crea": {
+    "impronta": "59860deffe29159e9d5c3aa135e5d8bfe16899f730c1ac14987cbbb882602c60",
+    "stato": "eseguito",
+    "uscita": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"60\"><circle cx=\"30\" cy=\"30\" r=\"20\" fill=\"#2563eb\" /><text x=\"60\" y=\"36\">Anna</text></svg>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-json-xml": {
+    "impronta": "e60e4073f428efc13a68c62a94b84bf4c858da1e2b316978c605ba2d1f65e482",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Sara\",\"cognome\":\"Bruni\",\"telefono\":\"333 000 0105\",\"email\":\"sara@example.com\",\"id\":5,\"preferito\":false,\"gruppo\":2}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "xml.formati-pom-leggi": {
+    "impronta": "7eba80ad07f9664668a6df8c63e685cf5bb5d211b93bd4596c3dfc74463ff896",
+    "stato": "eseguito",
+    "uscita": "junit-jupiter 5.11.0\nguava 33.0.0-jre",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

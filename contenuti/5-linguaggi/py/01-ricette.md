@@ -185,7 +185,7 @@ print(rubrica)
 ## Appiattire una lista di liste {#ricetta-appiattisci}
 sintassi: list(chain.from_iterable(liste))
 cosa: Trasforma una lista di liste in un’unica lista con tutti gli elementi, nell’ordine.
-cerca: flatten appiattire annidata chain from_iterable liste di liste unire sottoliste
+cerca: flatten appiattire annidata chain from_iterable liste di liste unire sottoliste chain.from_iterable
 concetto: lista.appiattisci
 livello: medio
 vedi: py.comprensione-annidata

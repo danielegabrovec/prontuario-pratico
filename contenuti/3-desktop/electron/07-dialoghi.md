@@ -10,7 +10,7 @@ cosa: Mostra la finestra di sistema «Apri» e restituisce `canceled` e l’elen
 cerca: showOpenDialog aprire file scegliere selettore file picker openFile canceled filePaths
 concetto: web.dialogo-file
 livello: base
-vedi: electron.dialog-filtri, electron.dialog-apri-piu
+vedi: electron.dialog-filtri, electron.dialog-apri-piu, tauri.dialog-apri-ts
 
 Passando la finestra come primo argomento il dialogo resta agganciato a lei. Il modulo `dialog` si usa solo nel processo principale.
 
@@ -32,6 +32,7 @@ app.whenReady().then(async () => {
 sintassi: properties: ['openFile', 'multiSelections']
 cosa: Con `multiSelections` l’utente può selezionare più file; `filePaths` li elenca tutti.
 cerca: multiSelections più file selezione multipla openFile importare molti file
+concetto: web.dialogo-file
 livello: base
 vedi: electron.dialog-apri
 
@@ -55,6 +56,7 @@ app.whenReady().then(async () => {
 sintassi: properties: ['openDirectory']
 cosa: Il dialogo accetta solo cartelle; `createDirectory` aggiunge il pulsante «Nuova cartella» su macOS.
 cerca: openDirectory cartella directory selezionare folder percorso createDirectory esporta
+concetto: web.dialogo-file
 livello: base
 vedi: electron.dialog-apri
 
@@ -104,7 +106,7 @@ cosa: Mostra la finestra «Salva con nome» e restituisce `canceled` e il `fileP
 cerca: showSaveDialog salva con nome save as defaultPath filePath esporta nome file
 concetto: web.dialogo-salva
 livello: base
-vedi: electron.dialog-filtri, electron.scrivi-file-main
+vedi: electron.dialog-filtri, electron.scrivi-file-main, tauri.dialog-salva-ts
 
 Il dialogo sceglie solo il percorso: scrivere il file tocca a te, con `fs`.
 
@@ -128,7 +130,7 @@ cosa: Mostra un messaggio con pulsanti a scelta e restituisce in `response` l’
 cerca: showMessageBox messaggio alert confirm buttons response conferma domanda sì no warning
 concetto: web.messaggio-dialogo
 livello: base
-vedi: electron.dialog-conferma, electron.dialog-errore
+vedi: electron.dialog-conferma, electron.dialog-errore, tauri.dialog-messaggio-ts
 
 `type` può essere `info`, `warning`, `error`, `question` o `none` e cambia l’icona. Chiudere il dialogo con Esc restituisce `cancelId`.
 
@@ -153,6 +155,7 @@ app.whenReady().then(async () => {
 sintassi: { buttons, defaultId, cancelId, checkboxLabel }
 cosa: Un dialogo con pulsante di conferma, annullamento e una casella «Non chiedere più» letta da `checkboxChecked`.
 cerca: conferma elimina cancella checkboxLabel checkboxChecked non chiedere più detail messaggio distruttivo
+concetto: web.messaggio-dialogo
 livello: medio
 vedi: electron.dialog-message-box
 
@@ -183,7 +186,7 @@ cerca: showErrorBox errore messaggio errore fatale crash eccezione non gestita a
 livello: base
 vedi: electron.dialog-message-box
 
-Non restituisce niente e blocca finché l’utente non la chiude. Va bene per gli errori fatali all’avvio.
+Non restituisce niente e blocca finché l’utente non la chiude. Prima di `ready` su Linux scrive solo nel terminale, senza finestra.
 
 ```js
 // main.js

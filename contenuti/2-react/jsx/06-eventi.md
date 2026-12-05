@@ -83,7 +83,7 @@ export default function Gruppi() {
 sintassi: async function invia(e) { e.preventDefault(); await … }
 cosa: Un gestore può essere `async`. Chiama `preventDefault()` prima del primo `await`: dopo, il browser ha già eseguito l’azione predefinita.
 cerca: async await gestore submit preventDefault attesa promessa evento asincrono
-livello: medio
+livello: base
 prova: esegui
 
 Dopo un `await` anche `e.currentTarget` vale `null`: leggilo prima.
@@ -190,7 +190,7 @@ export default function Telefono() {
 sintassi: <img onError={…} onLoad={…} />
 cosa: `onError` scatta se l’immagine non si carica: cambia `src` con una immagine di riserva. Controlla di non rimettere la stessa, o il ciclo non finisce più.
 cerca: img onError fallback immagine rotta non si carica placeholder onLoad avatar
-livello: medio
+livello: base
 prova: esegui
 
 `onLoad` scatta a caricamento finito: serve per togliere uno scheletro di attesa.

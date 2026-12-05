@@ -43,7 +43,7 @@ console.log(quadrato(4), somma(2, 3), saluta())
 16 5 Ciao
 ```
 
-## Differenza tra funzione dichiarata e assegnata {#function-espressione}
+## Distinguere funzione dichiarata e assegnata {#function-espressione}
 sintassi: const nome = function (parametri) { … }
 cosa: Una funzione assegnata a una `const` esiste solo dalla riga in cui è scritta: prima di allora è nella zona morta e lancia un `ReferenceError`.
 cerca: function expression espressione hoisting sollevamento dichiarazione differenza
@@ -204,7 +204,7 @@ cosa: Una funzione interna continua a vedere le variabili della funzione che l�
 cerca: closure chiusura ambito lessicale funzione fabbrica factory ricorda variabili
 concetto: funzione.chiusura
 livello: medio
-vedi: js.contatore-closure
+vedi: js.contatore-closure, js.closure-fabbrica, js.closure-condivisa
 ex: rp:js/9#5
 
 ```js
@@ -306,7 +306,7 @@ cosa: Una `Map` dentro una closure ricorda i risultati già calcolati: la stessa
 cerca: memoize memoizzazione cache risultati fibonacci prestazioni map
 concetto: funzione.memoizza
 livello: avanzato
-vedi: js.closure
+vedi: js.closure, js.fn-memoize-chiave
 
 ```js
 function memoizza(funzione) {
@@ -324,26 +324,25 @@ console.log(fib(50))
 12586269025
 ```
 
-## Comporre più funzioni in una {#compose}
-sintassi: (...funzioni) => (valore) => funzioni.reduce((v, f) => f(v), valore)
-cosa: Crea una funzione che applica le altre in sequenza, passando a ognuna il risultato della precedente.
-cerca: compose pipe composizione pipeline catena funzioni concatenare trasformazioni
+## Comporre più funzioni da destra a sinistra {#compose}
+sintassi: (...funzioni) => (valore) => funzioni.reduceRight((v, f) => f(v), valore)
+cosa: Crea una funzione che applica le altre da destra a sinistra, come in matematica: `componi(f, g)(x)` vale `f(g(x))`. Per l’ordine da sinistra a destra vedi `pipe`.
+cerca: compose composizione funzioni destra sinistra reduceRight f(g(x)) catena trasformazioni
 concetto: funzione.composizione
 livello: avanzato
-vedi: js.callback
+vedi: js.fn-pipe, js.callback
 
 ```js
-const componi = (...funzioni) => (valore) => funzioni.reduce((v, f) => f(v), valore)
-const pulisci = componi(
-  (t) => t.trim(),
-  (t) => t.toLowerCase(),
-  (t) => t.replaceAll(' ', '-'),
-)
-console.log(pulisci('  Ciao Mondo  '))
+const componi = (...funzioni) => (valore) => funzioni.reduceRight((v, f) => f(v), valore)
+const doppio = (n) => n * 2
+const piuUno = (n) => n + 1
+console.log(componi(doppio, piuUno)(5))
+console.log(componi(piuUno, doppio)(5))
 ```
 
 ```uscita
-ciao-mondo
+12
+11
 ```
 
 ## Capire a cosa si riferisce this in un metodo {#this-metodo}
@@ -351,7 +350,7 @@ sintassi: oggetto.metodo()
 cosa: In un metodo `this` è l’oggetto a sinistra del punto al momento della chiamata. Se estrai il metodo in una variabile, quel legame si perde.
 cerca: this contesto metodo perso undefined chiamata staccata oggetto
 livello: medio
-vedi: js.bind-call-apply, js.this-freccia
+vedi: js.bind-call-apply, js.this-freccia, js.this-perso-callback
 
 ```js
 const contatto = {
@@ -489,8 +488,9 @@ connessione
 sintassi: f.bind(null, a) · const g = (a) => (b) => …
 cosa: Crea una funzione più specifica da una più generale, fissando i primi argomenti con `bind` oppure scrivendo funzioni che restituiscono funzioni (currying).
 cerca: currying applicazione parziale partial application bind argomenti fissati
+concetto: funzione.applicazione-parziale
 livello: avanzato
-vedi: js.bind-call-apply, js.closure
+vedi: js.bind-call-apply, js.closure, js.fn-curry
 
 ```js
 const somma = (a, b, c) => a + b + c

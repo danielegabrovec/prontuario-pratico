@@ -4,7 +4,7 @@ titolo: Caricamento ed errori
 intro: loading.tsx, Suspense, error.tsx, not-found.tsx e i confini d’errore.
 ---
 
-## Stato di caricamento della rotta {#loading}
+## Mostrare lo stato di caricamento di una rotta {#loading}
 sintassi: app/percorso/loading.tsx
 cosa: Un file `loading.tsx` viene mostrato subito, mentre la pagina nella stessa cartella attende i suoi dati; poi viene sostituito dal contenuto.
 cerca: loading.tsx caricamento spinner attesa streaming skeleton istantaneo
@@ -20,7 +20,7 @@ export default function Loading() {
 }
 ```
 
-## Scheletro al posto dello spinner {#loading-scheletro}
+## Usare uno scheletro al posto dello spinner {#loading-scheletro}
 sintassi: loading.tsx con segnaposto della forma finale
 cosa: Uno scheletro ripete la forma della pagina con blocchi grigi: l’utente capisce dove arriveranno i dati e il layout non salta.
 cerca: skeleton scheletro placeholder shimmer layout shift caricamento ui
@@ -40,7 +40,7 @@ export default function Loading() {
 }
 ```
 
-## Caricamento di una sola parte della pagina {#suspense-parte}
+## Caricare una sola parte della pagina {#suspense-parte}
 sintassi: <Suspense fallback={…}><Componente /></Suspense>
 cosa: Avvolgi in `Suspense` il componente lento: il resto della pagina arriva subito e quella parte compare quando i dati sono pronti.
 cerca: suspense fallback streaming componente lento parziale async attesa
@@ -65,7 +65,7 @@ export default function Dashboard() {
 }
 ```
 
-## Pagina di errore di un segmento {#error-tsx}
+## Mostrare una pagina di errore per un segmento {#error-tsx}
 sintassi: app/percorso/error.tsx ('use client')
 cosa: Un `error.tsx` mostra un’interfaccia di riserva se qualcosa lancia un errore durante il rendering; deve essere un Client Component.
 cerca: error.tsx error boundary errore pagina fallback reset riprova catch
@@ -73,7 +73,7 @@ concetto: web.errore-protetto
 livello: base
 vedi: react.errori-boundary-classe
 
-Il pulsante `reset` cancella l’errore e disegna di nuovo il contenuto, senza rileggere i dati.
+Il pulsante `reset` cancella l’errore e disegna di nuovo il contenuto, senza rileggere i dati: per rileggerli dalla 16.3 c’è `retry`.
 
 ```tsx
 // app/contatti/error.tsx
@@ -91,11 +91,11 @@ export default function Errore({ reset }: { error: Error; reset: () => void }) {
 
 ## Riprovare ricaricando i dati con retry {#error-retry}
 sintassi: function Errore({ error, retry })
-cosa: Nella documentazione della 16.5 il componente riceve anche `retry`: rilegge i dati del segmento e ridisegna, invece di limitarsi a togliere l’errore come `reset`.
-cerca: retry reset errore riprova rilettura dati error.tsx 16.5 recupero
-livello: avanzato
+cosa: Dalla 16.3 il componente riceve anche `retry`: rilegge i dati del segmento e ridisegna, invece di limitarsi a togliere l’errore come `reset`.
+cerca: retry reset errore riprova rilettura dati error.tsx unstable_retry recupero
+livello: medio
 
-Per il solo azzeramento dello stato, senza nuova lettura, esiste ancora `reset`.
+Nella 16.2 si chiamava `unstable_retry`. Per il solo azzeramento dello stato, senza nuova lettura, esiste ancora `reset`.
 
 ```tsx
 // app/contatti/error.tsx
@@ -129,7 +129,7 @@ export default function Errore({ error }: { error: Error & { digest?: string } }
 }
 ```
 
-## Errore nel layout radice con global-error {#global-error}
+## Gestire l’errore del layout radice {#global-error}
 sintassi: app/global-error.tsx
 cosa: `error.tsx` non intercetta gli errori del layout radice; `global-error.tsx` li gestisce e sostituisce l’intero documento, quindi contiene `html` e `body`.
 cerca: global-error layout radice errore fatale html body fallback root
@@ -151,7 +151,7 @@ export default function GlobalError({ reset }: { error: Error; reset: () => void
 }
 ```
 
-## Dove si ferma error.tsx {#error-limiti}
+## Sapere dove si ferma error.tsx {#error-limiti}
 cosa: Un `error.tsx` protegge la `page.tsx` e i layout sotto di sé nella stessa cartella, ma non il `layout.tsx` accanto a lui: per quello serve il file del livello superiore.
 cerca: error boundary gerarchia layout livello superiore propagazione errori cartelle
 livello: medio
@@ -169,7 +169,7 @@ app/
    └─ page.tsx
 ```
 
-## Pagina 404 personalizzata {#not-found-tsx}
+## Personalizzare la pagina 404 {#not-found-tsx}
 sintassi: app/not-found.tsx
 cosa: Il file mostra la pagina che l’utente vede per un indirizzo inesistente o quando una pagina chiama `notFound()`.
 cerca: not-found.tsx 404 pagina non trovata personalizzata errore indirizzo
@@ -193,7 +193,7 @@ export default function NonTrovata() {
 }
 ```
 
-## 404 diversa per una sezione {#not-found-segmento}
+## Usare una 404 diversa per una sezione {#not-found-segmento}
 sintassi: app/contatti/not-found.tsx
 cosa: Un `not-found.tsx` dentro una cartella viene usato quando una pagina di quella sezione chiama `notFound()`: messaggio e collegamento adatti al contesto.
 cerca: not-found segmento sezione contatto inesistente notFound messaggio locale
@@ -276,5 +276,78 @@ export default async function Contatto() {
     unstable_rethrow(errore)
     return <p>Errore gestito dal programma</p>
   }
+}
+```
+
+## Disegnare la pagina di unauthorized() {#unauthorized-pagina}
+sintassi: app/unauthorized.tsx
+cosa: Il file `unauthorized.tsx` disegna la schermata per l’errore 401, di solito con un invito ad accedere; non riceve proprietà.
+cerca: unauthorized.tsx 401 pagina login non autenticato schermata accesso richiesto authInterrupts
+livello: medio
+vedi: next.forbidden-unauthorized
+
+Richiede `experimental.authInterrupts: true`. Il codice di stato è 401 solo se la risposta non ha già iniziato lo streaming.
+
+```tsx
+// app/unauthorized.tsx
+import Link from 'next/link'
+
+export default function NonAutorizzato() {
+  return (
+    <main>
+      <h1>Accesso necessario</h1>
+      <p>Entra per vedere questa pagina.</p>
+      <Link href='/login'>Vai al login</Link>
+    </main>
+  )
+}
+```
+
+## Disegnare la pagina di forbidden() {#forbidden-pagina}
+sintassi: app/forbidden.tsx
+cosa: Il file `forbidden.tsx` disegna la schermata per l’errore 403: l’utente è entrato ma non ha il permesso per quella risorsa.
+cerca: forbidden.tsx 403 pagina permessi accesso negato ruolo schermata authInterrupts
+livello: medio
+vedi: next.forbidden-unauthorized
+
+Come per `unauthorized.tsx`, serve attivare `experimental.authInterrupts` in `next.config.ts`.
+
+```tsx
+// app/forbidden.tsx
+import Link from 'next/link'
+
+export default function Vietato() {
+  return (
+    <main>
+      <h1>Non hai il permesso</h1>
+      <p>Chiedi l’accesso a un amministratore.</p>
+      <Link href='/'>Torna alla home</Link>
+    </main>
+  )
+}
+```
+
+## Mostrare una 404 unica con global-not-found {#global-not-found}
+sintassi: app/global-not-found.tsx + experimental.globalNotFound
+cosa: Disegna la 404 degli indirizzi che non corrispondono ad alcuna rotta, anche con più layout radice o con un segmento dinamico in cima: salta i layout e deve avere `html` e `body`.
+cerca: global-not-found 404 globale più layout radice globalNotFound html body pagina non trovata
+livello: avanzato
+vedi: next.not-found-tsx
+
+È sperimentale: va attivata con `experimental: { globalNotFound: true }`. Importa tu stili e font, perché i layout non vengono usati.
+
+```tsx
+// app/global-not-found.tsx
+import './globals.css'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = { title: '404: pagina non trovata' }
+
+export default function GlobalNotFound() {
+  return (
+    <html lang='it'>
+      <body><h1>Pagina non trovata</h1></body>
+    </html>
+  )
 }
 ```

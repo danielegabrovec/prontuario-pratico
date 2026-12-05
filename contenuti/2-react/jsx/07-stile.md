@@ -66,6 +66,7 @@ export default function Numeri() {
 sintassi: style={{ '--nome': valore }}
 cosa: Le variabili CSS (`--nome`) si impostano in `style` con la chiave tra apici; il foglio di stile le legge con `var(--nome)`. In TypeScript l’oggetto letterale richiede un cast.
 cerca: custom properties variabile css var dinamico tema valore calcolato trattini
+concetto: web.variabile-css
 livello: medio
 prova: esegui
 
@@ -87,7 +88,7 @@ sintassi: [a, b && 'c'].filter(Boolean).join(' ')
 cosa: Per classi fisse e classi che dipendono dalle props, usa una piccola funzione che scarta i valori falsi e unisce il resto con lo spazio.
 cerca: classnames clsx unire classi condizionali filter boolean join className multiple
 concetto: web.stile-condizionale
-livello: medio
+livello: base
 prova: esegui
 vedi: react.stato-stile
 

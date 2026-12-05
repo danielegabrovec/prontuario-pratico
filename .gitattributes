@@ -4,3 +4,16 @@
 *.ico binary
 manuale.html linguist-generated -diff
 verifiche/esiti/*.json linguist-generated
+
+# file campione per le prove (strumenti/prova-ambiente/campioni): binari e testi con fine riga propria
+*.pdf binary
+*.xlsx binary
+*.ods binary
+*.docx binary
+*.pptx binary
+*.zip binary
+*.gz binary
+*.jpg binary
+strumenti/prova-ambiente/campioni/rubrica-excel.csv -text
+strumenti/prova-ambiente/campioni/*.vcf -text
+strumenti/prova-ambiente/campioni/*.ics -text

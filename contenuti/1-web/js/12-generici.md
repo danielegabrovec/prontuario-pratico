@@ -4,7 +4,7 @@ titolo: Protocolli e duck typing
 intro: JavaScript non ha interfacce né generici: usa protocolli basati su metodi e simboli noti.
 ---
 
-## Duck typing: contano i metodi, non il tipo {#duck-typing}
+## Usare il duck typing al posto delle interfacce {#duck-typing}
 sintassi: typeof oggetto.metodo === 'function'
 cosa: In JavaScript un oggetto va bene se ha i metodi che servono, qualunque sia la sua classe. Controlli l’esistenza del metodo e lo chiami.
 cerca: duck typing anatra interfaccia implicita metodo typeof function polimorfismo
@@ -63,7 +63,7 @@ true true true
 false false false
 ```
 
-## Dove si usano gli iterabili {#iterabile-usi}
+## Sapere dove si usano gli iterabili {#iterabile-usi}
 sintassi: [...iterabile] · const [a, b] = iterabile · Array.from(iterabile)
 cosa: Lo stesso protocollo alimenta `for…of`, lo spread, la destrutturazione degli array, `Array.from`, `new Set` e `Promise.all`. Rendi iterabile il tuo oggetto e funziona con tutti.
 cerca: iterabile spread destrutturazione Array.from for of Set protocollo iterazione
@@ -86,6 +86,7 @@ console.log(primo, secondo, Array.from(insieme, (n) => n * 2))
 sintassi: *[Symbol.iterator]() { yield … }
 cosa: Un metodo con chiave `Symbol.iterator` che restituisce un iteratore rende l’oggetto utilizzabile in `for…of` e con lo spread. Un generatore è il modo più corto per scriverlo.
 cerca: Symbol.iterator iterabile classe generatore yield for of personalizzato
+concetto: ciclo.iterabile
 livello: medio
 vedi: js.iteratore-manuale, js.generatore-base
 
@@ -208,7 +209,7 @@ console.log(4 instanceof Pari, 3 instanceof Pari)
 true false
 ```
 
-## Far valere un oggetto con then come Promise {#thenable}
+## Usare un oggetto con then come una Promise {#thenable}
 sintassi: { then(risolvi, rifiuta) { … } }
 cosa: Qualunque oggetto con un metodo `then` è trattato come una Promise da `await` e da `Promise.resolve`. Succede senza controllare la classe: è duck typing.
 cerca: thenable then promise-like await Promise.resolve duck typing compatibile
@@ -250,7 +251,7 @@ sintassi: Array.from({ length: n, 0: …, 1: … })
 cosa: Un array-like ha `length` e chiavi numeriche ma non i metodi degli array. `Array.from` lo converte; `Array.prototype.map.call` lo usa senza convertirlo.
 cerca: array-like arguments NodeList length simile array from call prestito metodi
 livello: medio
-vedi: js.array-from
+vedi: js.array-from, js.this-prestito
 
 ```js
 const simile = { 0: 'a', 1: 'b', length: 2 }
@@ -263,7 +264,7 @@ console.log(Array.prototype.map.call(simile, (x) => x.toUpperCase()))
 [ 'A', 'B' ]
 ```
 
-## Funzioni generiche senza tipi {#funzione-generica}
+## Scrivere funzioni che accettano qualsiasi tipo {#funzione-generica}
 sintassi: const primo = (iterabile) => { for (const x of iterabile) return x }
 cosa: JavaScript non ha generici: una funzione lavora con qualunque tipo purché rispetti il protocollo usato. Questa prende il primo elemento di un array, un testo o un insieme.
 cerca: generico generics funzione qualunque tipo iterabile polimorfismo parametrico
@@ -282,7 +283,7 @@ console.log(primo([7, 8]), primo('xyz'), primo(new Set([true])), primo([]))
 7 x true undefined
 ```
 
-## Risorse che si chiudono da sole con using {#simbolo-dispose}
+## Chiudere le risorse in automatico con using {#simbolo-dispose}
 sintassi: using risorsa = valore · [Symbol.dispose]() { … }
 cosa: `using` chiama `[Symbol.dispose]()` alla fine del blocco, anche se c’è un errore. È il modo moderno di chiudere file, connessioni e lock.
 cerca: using dispose Symbol.dispose risorsa chiudere pulizia blocco scope raii
@@ -308,7 +309,7 @@ chiusa
 fuori dal blocco
 ```
 
-## Chiusura asincrona con await using {#using-asincrono}
+## Chiudere una risorsa in modo asincrono {#using-asincrono}
 sintassi: await using risorsa = valore · async [Symbol.asyncDispose]() { … }
 cosa: Come `using`, ma per risorse che si chiudono in modo asincrono: il blocco aspetta la fine di `Symbol.asyncDispose` prima di proseguire.
 cerca: await using asyncDispose asincrono risorsa chiudere pulizia promise

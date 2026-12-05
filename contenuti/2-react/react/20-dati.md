@@ -9,7 +9,7 @@ sintassi: useEffect(() => { fetch(url, { signal }) … return () => controllo.ab
 cosa: Il modello completo di una richiesta in un componente: tre esiti (attesa, errore, dati) e annullamento nella pulizia dell’effetto.
 cerca: fetch useEffect caricamento errore dati stato AbortController richiesta componente pattern
 concetto: web.richiesta-dati
-livello: medio
+livello: base
 prova: esegui
 vedi: react.effetto-abort, react.dati-controlla-ok
 
@@ -145,7 +145,7 @@ export async function leggi(url) {
 sintassi: fetch(url, { method: 'POST', headers, body: JSON.stringify(dati) })
 cosa: Per salvare un contatto manda un POST con il corpo in JSON e l’intestazione `Content-Type`, poi controlla la risposta.
 cerca: POST fetch JSON body headers Content-Type salvare creare invio dati server
-livello: medio
+livello: base
 prova: esegui
 vedi: react.dati-controlla-ok
 
@@ -165,7 +165,7 @@ export async function aggiungi(contatto) {
 sintassi: <QueryClientProvider client={client}>
 cosa: TanStack Query gestisce cache, caricamento, errori e ricaricamenti al posto tuo: crea un `QueryClient` e metti il provider attorno all’app.
 cerca: TanStack Query react-query QueryClient QueryClientProvider installare cache dati libreria
-livello: medio
+livello: base
 
 Installa con `npm install @tanstack/react-query`. Crea il `QueryClient` fuori dai componenti.
 
@@ -262,9 +262,10 @@ export default function Gruppi() {
 
 ## Salvare dati con useMutation {#dati-mutazione}
 sintassi: useMutation({ mutationFn, onSuccess })
-cosa: `useMutation` esegue una scrittura; in `onSuccess` invalida la query dell’elenco, così la libreria lo ricarica con il dato nuovo.
+cosa: `useMutation` esegue una scrittura sul server (POST, PUT, DELETE): `mutate(valori)` la avvia, `isPending` e `error` dicono come va, `onSuccess` parte a salvataggio riuscito.
 cerca: useMutation mutate mutationFn invalidateQueries onSuccess salvare TanStack Query POST
-livello: avanzato
+livello: medio
+vedi: react.rq-mutazione-invalida
 
 Con TypeScript scrivi il tipo del parametro di `mutationFn`: è da lì che `mutate` sa che cosa accettare.
 

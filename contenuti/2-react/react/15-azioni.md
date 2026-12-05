@@ -9,7 +9,7 @@ sintassi: <form action={async (dati) => { … }}>
 cosa: In React 19 `action` accetta anche una funzione `async`: React la esegue in una transizione e tiene l’interfaccia reattiva mentre attende.
 cerca: form action async funzione asincrona invio fetch FormData React 19 transizione
 concetto: web.azione-form
-livello: medio
+livello: base
 prova: esegui
 vedi: react.form-action, react.azione-pulsante-attesa
 
@@ -32,7 +32,7 @@ export default function Iscrizione() {
 sintassi: const [stato, azione, inCorso] = useActionState(funzione, iniziale)
 cosa: `useActionState` collega un form a una funzione: ti restituisce l’ultimo risultato, l’azione da passare a `action` e se l’invio è in corso.
 cerca: useActionState form risultato esito pending azione stato React 19 useFormState
-livello: medio
+livello: base
 prova: esegui
 
 La funzione riceve prima lo stato precedente e poi i dati del form.
@@ -81,7 +81,7 @@ export default function Somma() {
 sintassi: const { pending } = useFormStatus()
 cosa: `useFormStatus` dice se il form che contiene il componente sta inviando: lo usi in un pulsante per disattivarlo e mostrare l’attesa.
 cerca: useFormStatus pending invio in corso disabilita pulsante react-dom attesa
-livello: medio
+livello: base
 prova: esegui
 
 Deve essere chiamato in un componente figlio del form, non in quello che disegna il `form`.
@@ -201,7 +201,7 @@ sintassi: const [mostrato, anticipa] = useOptimistic(valore)
 cosa: `useOptimistic` mostra subito il valore atteso mentre la richiesta è in corso; se fallisce o finisce, torna al valore vero.
 cerca: useOptimistic ottimistico aggiornamento anticipato preferito mi piace subito rollback
 concetto: web.aggiornamento-ottimistico
-livello: avanzato
+livello: medio
 prova: esegui
 
 Chiama la funzione di anticipo dentro un’azione o una transizione, mai nel disegno.
@@ -268,7 +268,7 @@ export default function App() {
 sintassi: async function salva(dati) { 'use server' … }
 cosa: In un framework con i componenti server, la direttiva `'use server'` fa girare la funzione sul server: il form la chiama come una action qualsiasi.
 cerca: use server server action Next.js direttiva funzione server form framework
-livello: avanzato
+livello: medio
 vedi: react.azione-async, next.azione-form
 
 Serve un framework o un bundler che supporti le funzioni server (per esempio Next.js): con Vite semplice non funziona.

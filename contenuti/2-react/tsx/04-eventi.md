@@ -95,7 +95,7 @@ export default function Modulo() {
 sintassi: typeof dato === 'string'
 cosa: `FormData.get` restituisce `FormDataEntryValue | null`: un testo, un file oppure niente. Controlla con `typeof` prima di usarlo come testo.
 cerca: FormData get null string file typeof restringere tipo campo modulo non controllato
-livello: medio
+livello: base
 prova: esegui
 vedi: react.form-formdata
 
@@ -141,7 +141,7 @@ export default function App() {
 sintassi: const cambia: ChangeEventHandler<HTMLInputElement> = (e) => …
 cosa: Invece di annotare il parametro, annota l’intera costante con il tipo del gestore (`ChangeEventHandler`, `MouseEventHandler`…): `e` viene dedotto.
 cerca: EventHandler ChangeEventHandler MouseEventHandler tipo gestore costante freccia annotare funzione
-livello: medio
+livello: base
 prova: esegui
 
 È comodo con le funzioni freccia, dove annotare il parametro appesantisce la riga.
@@ -162,7 +162,7 @@ export default function App() {
 sintassi: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
 cosa: Per condividere un solo gestore tra campi di tipo diverso, usa l’unione dei tre elementi: `name` e `value` esistono in tutti.
 cerca: unione elementi input select textarea un solo gestore name value tipo
-livello: medio
+livello: base
 prova: esegui
 vedi: react.form-un-solo-stato
 
@@ -188,7 +188,7 @@ export default function Modulo() {
 sintassi: if (!(e.target instanceof HTMLElement)) return
 cosa: `e.target` è un `EventTarget` generico: con `instanceof HTMLElement` TypeScript lo restringe e puoi usare `closest` e `dataset` senza cast.
 cerca: target EventTarget instanceof HTMLElement cast closest dataset delegazione eventi restringere
-livello: medio
+livello: base
 prova: esegui
 
 `e.currentTarget`, invece, ha già il tipo dell’elemento a cui hai attaccato il gestore.
@@ -253,7 +253,7 @@ export default function Telefono() {
 sintassi: onClick: MouseEventHandler<HTMLButtonElement>
 cosa: Per una prop che inoltra il gestore al tag usa `MouseEventHandler<…>`: chi la passa riceve l’evento già tipizzato. Se l’evento non ti serve, `() => void` è più semplice.
 cerca: MouseEventHandler prop gestore inoltrare onClick tipo funzione evento componente pulsante
-livello: medio
+livello: base
 prova: esegui
 vedi: react.props-funzione
 

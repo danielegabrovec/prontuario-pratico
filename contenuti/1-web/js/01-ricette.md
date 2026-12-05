@@ -229,7 +229,7 @@ console.log(euro.format(0.1 + 0.2))
 0,30 €
 ```
 
-## Numero casuale in un intervallo {#casuale-intervallo}
+## Generare un numero casuale in un intervallo {#casuale-intervallo}
 sintassi: Math.floor(Math.random() * (max - min + 1)) + min
 cosa: Restituisce un intero a caso compreso tra `min` e `max`, estremi inclusi.
 cerca: random casuale dado intero estremi Math.random
@@ -259,7 +259,7 @@ da: Node 17
 vedi: js.oggetto-copia, js.structuredclone-limiti, dom.structured-clone, node.structured-clone
 ex: rp:js/7#10
 
-Più affidabile di `JSON.parse(JSON.stringify(…))`, che trasforma le date in testo; lancia un errore se l’oggetto contiene funzioni. Lo spread `{ ...oggetto }` copia solo il primo livello.
+Più affidabile di `JSON.parse(JSON.stringify(…))`, che trasforma le date in testo; `structuredClone` però lancia un errore se trova funzioni. Lo spread `{ ...oggetto }` copia solo il primo livello.
 
 ```js
 const originale = { nome: 'Anna', indirizzo: { citta: 'Roma' } }
@@ -272,10 +272,11 @@ console.log(originale.indirizzo.citta, copia.indirizzo.citta)
 Roma Milano
 ```
 
-## Dividere un elenco in pagine {#dividi-pagine}
+## Estrarre una pagina da un elenco {#dividi-pagine}
 sintassi: elenco.slice((pagina - 1) * perPagina, pagina * perPagina)
 cosa: Estrae solo gli elementi della pagina scelta; `Math.ceil` dà il numero totale di pagine.
 cerca: paginazione pagina slice offset limite elementi per pagina
+concetto: lista.pagina
 livello: base
 ex: rp:js/1#13
 
@@ -295,6 +296,7 @@ console.log(visibili, Math.ceil(tutti.length / perPagina))
 sintassi: scambia a caso ogni elemento con uno precedente (Fisher-Yates)
 cosa: Rimescola gli elementi in modo uniforme senza toccare l’elenco originale.
 cerca: shuffle casuale ordine a caso mischiare carte Fisher Yates
+concetto: lista.mescola
 livello: medio
 uscita: varia
 
@@ -316,6 +318,7 @@ console.log(mescola(['Anna', 'Marco', 'Giulia', 'Luca']))
 sintassi: elenco[Math.floor(Math.random() * elenco.length)]
 cosa: Pesca un elemento a caso da un array, ognuno con la stessa probabilità.
 cerca: random casuale estrarre pescare sorteggio elemento
+concetto: lista.elemento-casuale
 livello: base
 
 ```js
@@ -332,6 +335,7 @@ true
 sintassi: testo.charAt(0).toUpperCase() + testo.slice(1)
 cosa: Rende maiuscola la prima lettera e lascia invariato il resto del testo.
 cerca: capitalize prima lettera maiuscolo iniziale uppercase
+concetto: testo.iniziale-maiuscola
 livello: base
 ex: rp:js/1#15
 
@@ -350,6 +354,7 @@ Anna bianchi
 sintassi: testo.length > massimo ? testo.slice(0, massimo - 1) + '…' : testo
 cosa: Taglia il testo alla lunghezza massima e aggiunge il carattere dei puntini, senza superare il limite.
 cerca: troncare tagliare ellipsis puntini anteprima lunghezza massima
+concetto: testo.accorcia
 livello: base
 ex: rp:js/1#16
 
@@ -369,6 +374,7 @@ Breve
 sintassi: testo.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')
 cosa: Produce un testo adatto agli indirizzi web: minuscolo, senza accenti, con i trattini al posto di spazi e simboli.
 cerca: slug url indirizzo permalink trattini titolo
+concetto: testo.slug
 livello: medio
 vedi: js.normalizza-accenti
 
@@ -391,6 +397,7 @@ citta-di-perugia-guida-2027
 sintassi: function ritarda(funzione, ms) { … }
 cosa: Esegue la funzione solo dopo una pausa di `ms` millisecondi dall’ultima chiamata. Serve per le ricerche mentre l’utente digita.
 cerca: debounce ritardo ricerca digitazione timeout clearTimeout
+concetto: funzione.limita-frequenza
 livello: medio
 vedi: dom.ricetta-debounce, js.set-timeout
 ex: rp:js/1#14

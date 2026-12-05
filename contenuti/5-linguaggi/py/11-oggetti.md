@@ -146,6 +146,7 @@ cosa: Un metodo con `@property` si legge senza parentesi, come un attributo, ma 
 cerca: property proprietà getter attributo calcolato decoratore lettura senza parentesi
 concetto: oggetto.proprieta
 livello: medio
+vedi: py.classe-sola-lettura
 
 ```python
 class Cerchio:
@@ -343,7 +344,7 @@ cosa: Di norma `==` confronta l’identità. Con `__eq__` decidi tu quando due o
 cerca: eq uguaglianza confronto oggetti equals dunder == uguali attributi
 concetto: oggetto.uguaglianza
 livello: medio
-vedi: py.dataclass-base
+vedi: py.dataclass-base, py.classe-hash, py.classe-eq-notimplemented
 
 Se definisci `__eq__` l’oggetto non è più hashable: per usarlo in un `set` aggiungi anche `__hash__`.
 
@@ -367,7 +368,7 @@ sintassi: def __lt__(self, altro)
 cosa: Con `__lt__` (minore di) `sorted`, `min` e `max` sanno ordinare i tuoi oggetti; `functools.total_ordering` genera gli altri confronti.
 cerca: lt ordinamento confronto sorted oggetti minore dunder total_ordering ordinare classi
 livello: avanzato
-vedi: py.dataclass-order
+vedi: py.dataclass-order, py.classe-total-ordering
 
 ```python
 class Voto:
@@ -394,6 +395,7 @@ sintassi: def __len__(self) · def __getitem__(self, indice)
 cosa: Con `__len__` l’oggetto risponde a `len()`; con `__getitem__` si legge con le parentesi quadre e funziona anche con gli slice.
 cerca: len getitem dunder collezione contenitore protocollo sequenza indice parentesi quadre
 livello: avanzato
+vedi: py.classe-setitem
 
 ```python
 class Rubrica:
@@ -420,6 +422,7 @@ cosa: `__iter__` restituisce un iteratore: da quel momento l’oggetto si usa in
 cerca: iter iterabile iteratore for dunder ciclo oggetto proprio scorrere __next__
 concetto: ciclo.iterabile
 livello: avanzato
+vedi: py.classe-next
 
 ```python
 class Rubrica:
@@ -488,6 +491,7 @@ sintassi: getattr(oggetto, 'nome', predefinito) · setattr(oggetto, 'nome', valo
 cosa: Permettono di usare un nome di attributo scritto in una variabile; `hasattr` lo verifica e `vars` mostra tutti gli attributi.
 cerca: getattr setattr hasattr vars dict attributi dinamico riflessione introspezione nome
 livello: medio
+vedi: py.classe-getattr, py.classe-vars
 
 ```python
 class Contatto:

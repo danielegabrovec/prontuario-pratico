@@ -642,7 +642,7 @@
   "pg.data-adesso": {
     "impronta": "59f5d4e5495cf9c928e7f99fb43a604ff047e12eea4aa11f0a4912dfebbf1de4",
     "stato": "eseguito",
-    "uscita": "adesso                        | stesso                        | reale\n2026-12-05 18:43:18.628605+01 | 2026-12-05 18:43:18.628605+01 | 2026-12-05 18:43:18.628772+01",
+    "uscita": "adesso                        | stesso                        | reale\n2026-12-05 22:27:13.195326+01 | 2026-12-05 22:27:13.195326+01 | 2026-12-05 22:27:13.197749+01",
     "strumento": "PostgreSQL 18.6",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
@@ -858,7 +858,7 @@
   "pg.explain-analyze": {
     "impronta": "b5cc29a5ea317c5ae1e0cbbb0f4bc8fa51c266ca5a2083a78cacb6a04fe02588",
     "stato": "eseguito",
-    "uscita": "QUERY PLAN\nAggregate  (cost=34.67..34.68 rows=1 width=8) (actual time=0.013..0.013 rows=1.00 loops=1)\n  Buffers: shared hit=1\n  ->  Seq Scan on chiamate  (cost=0.00..33.12 rows=617 width=0) (actual time=0.009..0.010 rows=5.00 loops=1)\n        Filter: (minuti > 5)\n        Rows Removed by Filter: 2\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=69\nPlanning Time: 1.256 ms\nExecution Time: 0.056 ms",
+    "uscita": "QUERY PLAN\nAggregate  (cost=34.67..34.68 rows=1 width=8) (actual time=0.018..0.018 rows=1.00 loops=1)\n  Buffers: shared hit=1\n  ->  Seq Scan on chiamate  (cost=0.00..33.12 rows=617 width=0) (actual time=0.014..0.015 rows=5.00 loops=1)\n        Filter: (minuti > 5)\n        Rows Removed by Filter: 2\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=68\nPlanning Time: 1.447 ms\nExecution Time: 0.062 ms",
     "strumento": "PostgreSQL 18.6",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
@@ -890,7 +890,7 @@
   "pg.explain-buffers": {
     "impronta": "abeda21fd1cb601b0ba0beb1e31964aba7c703ab1b1bf7dec0f2e3f03848ecb9",
     "stato": "eseguito",
-    "uscita": "QUERY PLAN\nSeq Scan on chiamate  (cost=0.00..33.12 rows=9 width=16) (actual time=0.010..0.011 rows=2.00 loops=1)\n  Filter: (contatto_id = 1)\n  Rows Removed by Filter: 5\n  Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=72\nPlanning Time: 2.067 ms\nExecution Time: 0.046 ms",
+    "uscita": "QUERY PLAN\nSeq Scan on chiamate  (cost=0.00..33.12 rows=9 width=16) (actual time=0.014..0.015 rows=2.00 loops=1)\n  Filter: (contatto_id = 1)\n  Rows Removed by Filter: 5\n  Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=68\nPlanning Time: 1.426 ms\nExecution Time: 0.053 ms",
     "strumento": "PostgreSQL 18.6",
     "adattatore": "sql/1",
     "quando": "2026-12-05"

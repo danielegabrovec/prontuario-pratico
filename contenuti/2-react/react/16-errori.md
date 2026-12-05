@@ -9,7 +9,7 @@ sintassi: static getDerivedStateFromError(errore) { return { errore } }
 cosa: Un error boundary è una classe che cattura gli errori lanciati durante il disegno dei figli e mostra un’interfaccia alternativa al posto della pagina bianca.
 cerca: error boundary getDerivedStateFromError classe errore disegno schermo bianco crash
 concetto: web.errore-protetto
-livello: medio
+livello: base
 prova: esegui
 vedi: react.errori-diagnostica, react.errori-libreria
 
@@ -120,7 +120,7 @@ export default function Pagina() {
 sintassi: <ErrorBoundary FallbackComponent={Errore} onReset={…}>
 cosa: La libreria `react-error-boundary` offre un componente già pronto, con fallback, pulsante di ripristino e hook `useErrorBoundary`, senza scrivere la classe.
 cerca: react-error-boundary ErrorBoundary FallbackComponent resetErrorBoundary useErrorBoundary libreria
-livello: medio
+livello: base
 
 Installa con `npm install react-error-boundary`. L’hook `useErrorBoundary` permette di mandare al confine anche un errore asincrono.
 
@@ -173,7 +173,7 @@ export default function Salva() {
 sintassi: setStato(() => { throw errore })
 cosa: Lanciare dentro la funzione di `setStato` sposta l’errore nel disegno: così un errore di una promessa arriva all’error boundary più vicino.
 cerca: errore asincrono promessa error boundary setState throw catch forzare propagare
-livello: avanzato
+livello: medio
 prova: esegui
 
 È un trucco: per i casi comuni preferisci mostrare l’errore con lo stato.
@@ -250,7 +250,7 @@ export default function Pagina({ promessa }) {
 sintassi: createRoot(elemento, { onCaughtError, onUncaughtError })
 cosa: In React 19 `createRoot` accetta funzioni per gli errori catturati da un boundary, quelli non gestiti e quelli recuperabili: un solo punto per il log.
 cerca: createRoot onCaughtError onUncaughtError onRecoverableError log errori globali React 19
-livello: avanzato
+livello: medio
 da: React 19
 
 ```jsx

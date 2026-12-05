@@ -100,7 +100,7 @@ console.log(1 === 1, 1 === '1', 'a' !== 'b', null === undefined)
 true false true false
 ```
 
-## Perché evitare == {#uguale-lasco}
+## Evitare il confronto lasco == {#uguale-lasco}
 sintassi: a == b · a != b
 cosa: Prima di confrontare converte i tipi, con risultati poco intuitivi. L’unico uso utile è `valore == null`, che vale per `null` e `undefined`.
 cerca: uguaglianza lasca loose coercizione == diverso trappola confronto
@@ -144,6 +144,7 @@ cosa: `===` su oggetti confronta i riferimenti, non il contenuto. Per un confron
 cerca: deep equal uguaglianza profonda oggetti array confronto contenuto isEqual
 concetto: operatore.uguaglianza-profonda
 livello: medio
+vedi: js.coll-array-uguali, js.assert-deep-equal
 
 Il trucco dipende dall’ordine delle chiavi e perde `undefined`, funzioni e date. Per casi seri usa `assert.deepStrictEqual` di Node o una libreria.
 
@@ -215,7 +216,7 @@ console.log(null ?? 'riserva', undefined ?? 'riserva')
 riserva riserva
 ```
 
-## Optional chaining ?.: proprietà che può mancare {#accesso-sicuro}
+## Leggere una proprietà che può mancare con ?. {#accesso-sicuro}
 sintassi: oggetto?.proprietà · oggetto?.[chiave] · funzione?.()
 cosa: Se la parte a sinistra è `null` o `undefined` si ferma e restituisce `undefined`, invece di lanciare un errore.
 cerca: optional chaining opzionale proprietà annidata null undefined punto interrogativo sicuro
@@ -388,7 +389,7 @@ console.log(1 << 3, 16 >> 2)
 8 4
 ```
 
-## L’ordine in cui si fanno le operazioni {#precedenza}
+## Capire la precedenza degli operatori {#precedenza}
 sintassi: (a + b) * c
 cosa: Prima `**`, poi `*` e `/`, poi `+` e `-`. Le parentesi cambiano l’ordine. Con numeri e testi mescolati si va da sinistra a destra.
 cerca: precedenza priorità parentesi ordine operazioni associatività
@@ -404,7 +405,7 @@ console.log(1 + 2 + '3', '1' + 2 + 3)
 33 123
 ```
 
-## Il confronto a catena non funziona {#confronto-catena}
+## Evitare il confronto a catena 1 < x < 3 {#confronto-catena}
 sintassi: a < b && b < c
 cosa: `1 < x < 3` non verifica un intervallo: confronta il risultato del primo confronto, un booleano, con `3`. Scrivi due confronti uniti da `&&`.
 cerca: intervallo tra range doppio confronto catena trappola compreso

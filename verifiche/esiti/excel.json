@@ -1,0 +1,1770 @@
+{
+  "excel.py-ricetta-csv-xlsx": {
+    "impronta": "9eeb1aefe2537a3731187233d9a1f6c20b8754d0ec5ab09fbb942cf62e8061c7",
+    "stato": "eseguito",
+    "uscita": "A1:I9 8",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-ricetta-riepilogo-grafico": {
+    "impronta": "8b373accf5fe1a6fd0a89bc07477ecfa7f359b05f883fe737654ee0e4e0c713e",
+    "stato": "eseguito",
+    "uscita": "Giulia Amato 25 =SUM(B2:B6)",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-ricetta-xlsx-csv": {
+    "impronta": "02c044ae216d6b07354ec928b232961e35138c2791e423234ff9308d33fb5761",
+    "stato": "eseguito",
+    "uscita": "1;Anna;Bianchi;333 000 0101;anna@example.com;Roma;Famiglia;vero;12/05/1990",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.js-ricetta-csv-xlsx": {
+    "impronta": "8128cbfb6fc10a3f3146d18e8d648418c7eb535deece19dedf1c5f0dc7c1867d",
+    "stato": "eseguito",
+    "uscita": "9 righe 9 colonne",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-ricetta-csv-xlsx": {
+    "impronta": "9d6930b6a8cc6a22d1dc168bda9838458f1121b21d0dd186eaff0bcdc0e47971",
+    "stato": "eseguito",
+    "uscita": "A1:I9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.java-ricetta-xlsx-csv": {
+    "impronta": "14b06898558f8055c732184b826b1701feca728708b90d74427c139f2d1126ee",
+    "stato": "eseguito",
+    "uscita": "9 righe\n1,Anna,Bianchi,333 000 0101,anna@example.com,Roma,Famiglia,TRUE,1990-05-12",
+    "avvisi": "2026-12-05T21:25:34.941854400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-ricetta-csv-xlsx": {
+    "impronta": "19572f42c3050ee0005c7346d9b070cfab8c449fa9903a51fc3dc69e945699f8",
+    "stato": "eseguito",
+    "uscita": "9 righe",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-reader": {
+    "impronta": "74e042671be6271ca23ef013a45749d0f5452c5594bed50dc24ab8e148c06537",
+    "stato": "eseguito",
+    "uscita": "['id', 'nome', 'cognome']\n8 Anna Bianchi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-dict": {
+    "impronta": "831c50b9e68a21508814cdbf52d64016d9f44836fe4387894bc736891d80a4e1",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Giulia', 'Paolo']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-writer": {
+    "impronta": "4ac89456dde8e67eebe2654b3c80481ee9d1554370c675d2e3d7b2cc6761bfe0",
+    "stato": "eseguito",
+    "uscita": "nome,telefono\nAnna,333 000 0101\nMarco,333 000 0102",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-dictwriter": {
+    "impronta": "319553e810e1cb50827a76b62abafcb22e43d785d30384601863bad76377193b",
+    "stato": "eseguito",
+    "uscita": "nome,citta\nAnna,Roma\nMarco,Milano\nGiulia,Torino",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-excel-scrivi": {
+    "impronta": "1d4e7437193465f54bf9665e401623b29821fc2336afed008a34d963884940b0",
+    "stato": "eseguito",
+    "uscita": "b'\\xef\\xbb\\xbf' 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-excel-leggi": {
+    "impronta": "0ff415736c7c5536552efd7c665c5d43183f356abdb60b53d5a1419ca1cdac46",
+    "stato": "eseguito",
+    "uscita": "8 id 12/05/1990",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-tipi": {
+    "impronta": "2c142e74b2aee09ee70371fbc2a37fe343ff9c9d7e2e62c215db18921614c0d1",
+    "stato": "eseguito",
+    "uscita": "{'id': 1, 'nome': 'Anna', 'preferito': True, 'nato': datetime.date(1990, 5, 12)}\nSara None",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-data-italiana": {
+    "impronta": "2f87c02584c372c08c129d30f51f8ed1c6b413c92c586fe17c83e2e2e662082c",
+    "stato": "eseguito",
+    "uscita": "1990-05-12 None\n[1990, 1985, 1998, 1979, 1965, 2001, 1993]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-virgolette": {
+    "impronta": "a3751bd9f4c5a292b661a10ba8aaa835f2c519086630d3b80a2532d6d3e12046",
+    "stato": "eseguito",
+    "uscita": "\"Anna\",\"Roma\",42,1.5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-da-stringa": {
+    "impronta": "23ce9da24830ecb583b6ea409d91555458ad888a715dcbf1144bc2bf972eeb23",
+    "stato": "eseguito",
+    "uscita": "Anna Roma\nMarco Milano",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-senza-intestazione": {
+    "impronta": "63c4efa40903047e42686a2bcb4805cd338be05791ff34acaec7428049216c34",
+    "stato": "eseguito",
+    "uscita": "2 {'nome': 'Anna', 'citta': 'Roma'}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-conta": {
+    "impronta": "4591930bf2cfbe023d450626d6c3a1745378b19be2ce4e5eb0306387a5704148",
+    "stato": "eseguito",
+    "uscita": "[('Roma', 2), ('Milano', 2)]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-sniffer": {
+    "impronta": "129f0404a14fa0b51ee2c1638227a8560a5fd555fb132bdab8a7844be5736252",
+    "stato": "eseguito",
+    "uscita": "';' 9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-csv-dialetto": {
+    "impronta": "bf9632fb78c3c81a957fa62a33862026fca67170cb7d8815f63d2a28cc6d15a9",
+    "stato": "eseguito",
+    "uscita": "['id', 'nome', 'cognome']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-leggi": {
+    "impronta": "23eeafb954660168e5b8f603b62941ecdceda9a69c7efe277979f66f85418e56",
+    "stato": "eseguito",
+    "uscita": "8 Anna 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-tipi": {
+    "impronta": "88351068212a2f81881b914df8d492c3bfa6059b11fe958dfc35264d07e61adc",
+    "stato": "eseguito",
+    "uscita": "number null vero",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-excel": {
+    "impronta": "56f3980495ea7e9e6b0d754c0a63147e8e7c2be85a136ba4f7a0d20555d0566b",
+    "stato": "eseguito",
+    "uscita": "8 id 12/05/1990",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-auto": {
+    "impronta": "181c9c6f7b5ba0f4a21a852967bd3a45743aa0c2ada78a38d297f55c0eec5831",
+    "stato": "eseguito",
+    "uscita": "\";\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-scrivi": {
+    "impronta": "ea2d7275907d3b3f75aaebce48add74798be144c6f44966b59940fca6a7ca55d",
+    "stato": "eseguito",
+    "uscita": "nome;note\nAnna;\"dice \"\"ciao\"\", poi esce\"\nMarco;",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-step": {
+    "impronta": "b2f546e6523cc53ecb3224bbbe6503d259abec0e3dc9fe155a208c87e33b4532",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-papaparse-ts": {
+    "impronta": "c941752b93862c904f583de2ef5b236c7f25bf687d2a8c90732af2e81eb02378",
+    "stato": "eseguito",
+    "uscita": "[ 'Marco', 'Luca' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-parse-leggi": {
+    "impronta": "707dac9fcb8aecd96f10f2bdd917995a9039d2af10b1f2d2f715305a138e0198",
+    "stato": "eseguito",
+    "uscita": "8 Marco Conti",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-parse-excel": {
+    "impronta": "20d654bd4f0010b54360310a429ed93dea209b045c896689e414309c4b9c5649",
+    "stato": "eseguito",
+    "uscita": "8 id no",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-parse-cast": {
+    "impronta": "1d8b38980bf86f5ecab4e1f02e26ff8bf1ef3668d261e67e6ddc9c5af3103af5",
+    "stato": "eseguito",
+    "uscita": "2 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-parse-flusso": {
+    "impronta": "d31f4523f9330fbcd4917c16a77cd6728a3d6bfc2ded344e387683c86558af6f",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-stringify": {
+    "impronta": "eb455f076825cb7169d6c720acaad75723df09ab6658a6e00ecec901692bdfff",
+    "stato": "eseguito",
+    "uscita": "<Buffer ef bb bf> Caffè;1,20",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-csv-a-mano": {
+    "impronta": "bfda85cce704e1520cdede2684133a6f83088e18e1d2efca2a90dc7c72cc9969",
+    "stato": "eseguito",
+    "uscita": "9 8 Anna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-leggi": {
+    "impronta": "f27290361c1f5cc82e2c13785dbeb3afff6fb6d497f8e28ccf04f91a9dd0d251",
+    "stato": "eseguito",
+    "uscita": "8 Anna 1990-05-12",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-dynamic": {
+    "impronta": "89654a3765cdc987bf696f2d81314b831667bdefae7df0f4a2a01d69c72b7356",
+    "stato": "eseguito",
+    "uscita": "Marco\nLuca",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-excel-leggi": {
+    "impronta": "c56f8777cb2bea279eb51e2b5b19ccf76c8a308de4312404e4c433ee08d27962",
+    "stato": "eseguito",
+    "uscita": "8 Anna 12/05/1990",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-tipi": {
+    "impronta": "fe2ceaed10fb032ecaee845562c2232402d5f5350850f05768746dc073ce64ca",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-scrivi": {
+    "impronta": "78670250a8ea295f1c1ce1b4ef4928e3392fb8649a05c62c89c142d7324f21e6",
+    "stato": "eseguito",
+    "uscita": "nome,nato\nAnna,1990-05-12\nMarco,",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-excel-scrivi": {
+    "impronta": "567bef860e53192b77b84603a26217021c757ed86ecc9aa4a55616cdd3472629",
+    "stato": "eseguito",
+    "uscita": "EFBBBF\nCaffe;1,2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-classmap": {
+    "impronta": "f4d9bac5e06e73a98921cc9856909377b3959cbfea53a7c4bc4a358a7d71a0c2",
+    "stato": "eseguito",
+    "uscita": "sconosciuta",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-manuale": {
+    "impronta": "d0ffedad7c346eadf333717892f52d76a5bc49a400b4073c1ffbd82ba1cf8228",
+    "stato": "eseguito",
+    "uscita": "36",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-mancanti": {
+    "impronta": "22ddfe94a9086a535587522db3014b4e923b8040017452100912d7c8d3ebdccf",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csvhelper-flusso": {
+    "impronta": "9c62cd94279e9e0519f1f0ee247332d690b2b44ee493f5d6952fbd51c78e69a3",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csv-a-mano": {
+    "impronta": "57de6632a78f389d9c8b202146b6cab069fb39c01ec7eb1374450cfc34f978fe",
+    "stato": "eseguito",
+    "uscita": "8 Anna Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-csv-scrivi-a-mano": {
+    "impronta": "3328e0fefc3f3a9323bb773e84b489aa53bd37324b721ab85dc388b997d2f8b0",
+    "stato": "eseguito",
+    "uscita": "nome,nota\nAnna,\"dice \"\"ciao\"\", poi esce\"\nMarco,ok",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-leggi": {
+    "impronta": "a0e0d130636695928fd6ea5fd43152eba8e6aeb17fc36169e013a553dca8419b",
+    "stato": "eseguito",
+    "uscita": "8 Anna Roma",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-excel-leggi": {
+    "impronta": "da8526886c602d6486a60d2d8d2d947efe090371bf9adba58e71f7da89e4f98a",
+    "stato": "eseguito",
+    "uscita": "8 1 12/05/1990",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-tipi": {
+    "impronta": "28aa3d0ddbc1d51423c40f794c720a8029c89c099e4d3efd80406abd2a637738",
+    "stato": "eseguito",
+    "uscita": "Anna 1990\nMarco 1985",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-null": {
+    "impronta": "f53364e5a8dd08eadeefb4866a2cf2b8f3580d33a6e78f0026390bb852fd4fbe",
+    "stato": "eseguito",
+    "uscita": "Davide non ha email",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-stream": {
+    "impronta": "5ce27871bacba7a2cc804f7d82c7d9a6a96e729e651191705f4438c9471fe974",
+    "stato": "eseguito",
+    "uscita": "[Anna, Giulia, Paolo]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-scrivi": {
+    "impronta": "328f234175237677dfc977824062508f956ff0855222760dfeb3e67da576360e",
+    "stato": "eseguito",
+    "uscita": "nome,nota\nAnna,\"dice \"\"ciao\"\", poi esce\"\nMarco,ok",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-excel-scrivi": {
+    "impronta": "551c5e3f085dd64756e21603572040408f908b45e23837ca1856f384ef47f694",
+    "stato": "eseguito",
+    "uscita": "efbbbf",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-csv-a-mano": {
+    "impronta": "f1612ff72ad50273723a18d59341b3fb3aac29c53197678d1633213fcebaa61f",
+    "stato": "eseguito",
+    "uscita": "8 Anna Roma",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-leggi": {
+    "impronta": "536207dbe946d79663103b329a06200972a334166a49d12f0e5603e2ebd5ded8",
+    "stato": "eseguito",
+    "uscita": "[\"id\", \"nome\", \"cognome\"]\n8 Anna",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-serde": {
+    "impronta": "fe2bd5c9cae173834d479d9395718a1385c1ccdb6de5e09c97872d6b3c49f187",
+    "stato": "eseguito",
+    "uscita": "8 [\"Davide\"]",
+    "avvisi": "warning: field `id` is never read\n --> voce.rs:5:19\n  |\n5 | struct Contatto { id: u32, nome: String, email: Option<String> }\n  |        --------   ^^\n  |        |\n  |        field in this struct\n  |\n  = note: `Contatto` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-excel-leggi": {
+    "impronta": "c0ebb01ba9ceabd131de10930edcf672fce8cdb49647b3f57e01442fd919906a",
+    "stato": "eseguito",
+    "uscita": "id 12/05/1990",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-senza-intestazione": {
+    "impronta": "2f85fdddd030ecdcda02fcf007d81b0ef4f50544686f13b1767833d4c5302d1f",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma\nMarco abita a Milano",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-flessibile": {
+    "impronta": "be74057b5e2d0a8b36500ed9420aebaefa504c9a6202597524873e6fb5bed2dc",
+    "stato": "eseguito",
+    "uscita": "[2, 4]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-scrivi": {
+    "impronta": "ca7561946e8d7729dd5712a4ce0f77b36ad2e5a75e94bbe1b4dc163ef9cb589d",
+    "stato": "eseguito",
+    "uscita": "nome,nota\nAnna,\"dice \"\"ciao\"\", poi esce\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-serialize": {
+    "impronta": "503297dd7ad3f10ca42948e161826a08d4f3b60935ad5ab7f8bf07f860ef0d11",
+    "stato": "eseguito",
+    "uscita": "nome,citta\nAnna,Roma\nSara,",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-csv-excel-scrivi": {
+    "impronta": "3f5530327dac586e28205c0e251e150bc3d8148a38b0549323125bb3c24ef4ce",
+    "stato": "eseguito",
+    "uscita": "[ef, bb, bf] 2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-leggi": {
+    "impronta": "aac52519ebbbaa3e5921638042b998ddef910878ef6b72a0b40a70b9c4073728",
+    "stato": "eseguito",
+    "uscita": "9 nome Anna",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-leggi-riga": {
+    "impronta": "9760fd3732bbbbf1f61782efac756fc1ac6d93c101f25143b4efa27d0a71ba0b",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma\nMarco abita a Milano\nGiulia abita a Torino",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-mappe": {
+    "impronta": "7415fe9d6d16b679b0685913c2976982d1aa6c45a8d1ae3f2401897bd9422430",
+    "stato": "eseguito",
+    "uscita": "2 Marco Milano",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-tipi": {
+    "impronta": "ee2a1cd8c1a96d84dadf2a6d7b23f8ffcc75bb1e14582e12f2a496d434372294",
+    "stato": "eseguito",
+    "uscita": "2 1990 <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-campi-variabili": {
+    "impronta": "6fa49a094e313519b9a8cfde9dabdbe147e23e4f92f9947799bd413db4537f06",
+    "stato": "eseguito",
+    "uscita": "3 <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-opzioni": {
+    "impronta": "0e60e96b35e920f880c4200e4906f29ef2f0236781afeb57c1fc938993119b8f",
+    "stato": "eseguito",
+    "uscita": "[[nome citta] [Anna Roma]]",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-excel-leggi": {
+    "impronta": "049257317cfdbf99b59b6433b3da22689ad93c9bc26c04679add99bfb8be2e11",
+    "stato": "eseguito",
+    "uscita": "9 id 12/05/1990",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-scrivi": {
+    "impronta": "12bb60dc25a74237d6a5c627f01004e0e4386bd768a7181a14f9821011bce030",
+    "stato": "eseguito",
+    "uscita": "nome,nota\nAnna,\"dice \"\"ciao\"\", poi esce\"",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-csv-excel-scrivi": {
+    "impronta": "682be0447b0f7b6c0a8ee4a6fcc78163559d8294a980740c3526bf3122e39709",
+    "stato": "eseguito",
+    "uscita": "ef bb bf 29",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-importa": {
+    "impronta": "127889576d1f267fd5691c95c349c61b235f73918d2df3e9aab849938ff2329e",
+    "stato": "eseguito",
+    "uscita": "8 contatti, primo: Anna Bianchi\nMarco\nLuca",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-excel-leggi": {
+    "impronta": "df9ac3804d7ff3ca19e9974ec0ea3ae1a8f1728b4f65a8028db5e7d2c474c85c",
+    "stato": "eseguito",
+    "uscita": "8\nid\n12/05/1990",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-tipi": {
+    "impronta": "375101e91cc9b1bde80da07f1cfb7bb61af58f82579e2561e9f127432e30b657",
+    "stato": "eseguito",
+    "uscita": "Marco 1985\nLuca 1979\nPaolo 1965",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-esporta": {
+    "impronta": "c43f9574f88d29ecae6130dd233e3d598c85b732fad4039013633e2addcb5273",
+    "stato": "eseguito",
+    "uscita": "nome,citta\nAnna,Roma\nMarco,Milano\nGiulia,Torino",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-excel-scrivi": {
+    "impronta": "5b99075549262ccac7a08683c4ce1b34e4f321eed4a7421ebc8c272ed2ef7f19",
+    "stato": "eseguito",
+    "uscita": "239 187 191",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-aggiungi": {
+    "impronta": "cb7db9a5efd3a9db1e74368561b4056e3017c28276ed92772ac400a77305377a",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.ps-csv-stringa": {
+    "impronta": "49bb9a5450f38a30d3e3a1dbfe226b9b29afe6b85b96c8618060c6162bc8482c",
+    "stato": "eseguito",
+    "uscita": "Anna -> Roma\nMarco -> Milano\nnome,citta\nAnna,Roma\nMarco,Milano",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-apri": {
+    "impronta": "898e4df31e955cc0531988e44af8218071a604e827fdb79ce3899d73e0f37e82",
+    "stato": "eseguito",
+    "uscita": "['Contatti', 'Chiamate']\nContatti",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-fogli": {
+    "impronta": "400ecef698fc0b650b222fec10856b503ce0486bc9f899cca9c81f2aed865806",
+    "stato": "eseguito",
+    "uscita": "Contatti A1:I9 9 9\nContatti 9\nChiamate 9",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-cella": {
+    "impronta": "febdfeb3c9e55d965f2146d6c5e6f88e35fa5c6eb86ba228032debdeb423dbb2",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nNone None",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-righe": {
+    "impronta": "437b7b49f0034ab04181a10a78a3636fa4158b3fc1fd530fa3e91834549a9a45",
+    "stato": "eseguito",
+    "uscita": "8\n[(1, 'Anna', 'Bianchi'), (2, 'Marco', 'Conti')]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-dizionari": {
+    "impronta": "2317dc0f5c3b21e1d3feebd53f72f09ebb0a8d14713643c69085b6d1037ad548",
+    "stato": "eseguito",
+    "uscita": "8 Anna None",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-colonna": {
+    "impronta": "0d3ddfd0079868baa0bf9f97d1aef45da95efbe68c8ed7141efb68b002019438",
+    "stato": "eseguito",
+    "uscita": "('Anna', 'Marco', 'Giulia')\n['nome', 'Anna']",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-intervallo": {
+    "impronta": "633084f6466334ba85eebc8b48ff6144399817d6da3f24f0b47fc36e1034bf38",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Bianchi']\n['Marco', 'Conti']",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-cerca": {
+    "impronta": "99db1f05004651448c7483a8f1c8aa1124f5880d1dc6e062b2dda156f3fc5e84",
+    "stato": "eseguito",
+    "uscita": "B5 5 2",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-somma": {
+    "impronta": "7dfef4070adce88bd313618038d571e439b990fd42e2d2aba4f2b0712fefade8",
+    "stato": "eseguito",
+    "uscita": "78 25",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-formule-valori": {
+    "impronta": "fd0a4e2e3ea69695bc884038f5476bc8112238c6e2b880aa090887e0136c7e02",
+    "stato": "eseguito",
+    "uscita": "=SUM(D2:D8) 78",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-unite-leggi": {
+    "impronta": "f863b5220be0bff735302b7f87ee9b4376fee394872eb62d79f6a27c79f87f67",
+    "stato": "eseguito",
+    "uscita": "Rubrica None MergedCell\nA1:C1 Rubrica",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-leggi-data": {
+    "impronta": "111951ff76f38f9a86f05fc0627b55b78913bbb1f43fb5c2923886c5cbc8bf9e",
+    "stato": "eseguito",
+    "uscita": "1990-05-12 00:00:00 datetime\nyyyy-mm-dd True",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-nuovo": {
+    "impronta": "5375cfe5e3ec8d53cee7e278a070ff317e52d332371b236b59c8735b393924db",
+    "stato": "eseguito",
+    "uscita": "Roma",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-append": {
+    "impronta": "c6edaf7a536e56c41944218dfee45d316dd1914e2f3eed070fe0321b577f42cc",
+    "stato": "eseguito",
+    "uscita": "3 ['Marco', None, False]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-fogli-gestione": {
+    "impronta": "9c8158c6415539de4db6110695eb4fed4365d193efb11259c0162cd611394954",
+    "stato": "eseguito",
+    "uscita": "['Appunti', 'Contatti', 'Copia']",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-modifica": {
+    "impronta": "98afb1ddbcdd46563d3d21d1349e86de931609c4022ffc622a062b003e423151",
+    "stato": "eseguito",
+    "uscita": "Roma (RM) Roma (RM)",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-inserisci-righe": {
+    "impronta": "53f422acb14ef233159ec4fbe45373fbd2cd266521106f0458ae1f71cd22b7dc",
+    "stato": "eseguito",
+    "uscita": "[1, None, 2, 3]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-scrivi-data": {
+    "impronta": "c5ab83974e49c875695df632095c915defed85b2df1c43ba81bf989e8a3237fa",
+    "stato": "eseguito",
+    "uscita": "2027-05-03 00:00:00 dd/mm/yyyy",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-ultima-riga": {
+    "impronta": "65e55daf88273752d4b00db288944b1b06e84ef892cfad7f54e192c1affb95ce",
+    "stato": "eseguito",
+    "uscita": "10 3",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-sola-lettura": {
+    "impronta": "922ad29f7b469b752d669fb70219ea11b8cd040bf5efe2ec024c364a30ebe0e1",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-solo-scrittura": {
+    "impronta": "7cc0235bbd892897f5c8b10494ff4de93b5f34c3627b727a4a9e83b89cc3ed2b",
+    "stato": "eseguito",
+    "uscita": "1001",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-proprieta": {
+    "impronta": "1552310e8784bfeb16a23317970172bd371fc1998d09a1830f7201efb517a4fc",
+    "stato": "eseguito",
+    "uscita": "Prontuario Pratico Rubrica",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-font": {
+    "impronta": "1cd067f10385f46a2b899155cf1671fb3c843e16561be40b1ee769aefe77dd90",
+    "stato": "eseguito",
+    "uscita": "True 14.0 FF0000",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-sfondo": {
+    "impronta": "f9a05c8f4613ff3f056b39b441033bf58e8a94437f922bd991093c20d5388e95",
+    "stato": "eseguito",
+    "uscita": "solid DDEBF7",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-bordi": {
+    "impronta": "1b0d191684bf2bbcb59855f8e56b9eb84aded0bfb3574230d6aae9800488f2e0",
+    "stato": "eseguito",
+    "uscita": "thin 000000",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-allineamento": {
+    "impronta": "4d182a6cbb2835255a7c649b6945229de11ce48b6d4c076c059a4288d9640d63",
+    "stato": "eseguito",
+    "uscita": "center top True",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-formato-numero": {
+    "impronta": "73f7a32f353365d18f39999e0c00aca284f219687ea512cfc2bf75d071851f26",
+    "stato": "eseguito",
+    "uscita": "#,##0.00 \"€\" 0.0%",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-stile-nome": {
+    "impronta": "24a2aad4525846b14bee3bd6e6969058e5b4d426afc6a09a29ebeb3f2990052e",
+    "stato": "eseguito",
+    "uscita": "titolo True",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-larghezza": {
+    "impronta": "0f5e6062b670db68927c9bd7e6420fcbd62e05ccd3c061e5f1d72b309a908b39",
+    "stato": "eseguito",
+    "uscita": "24.0 30.0",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-larghezza-auto": {
+    "impronta": "76052d988f6acdc314ba504a2ff248e0fd6ae63db335981d583ce66ff4b1570a",
+    "stato": "eseguito",
+    "uscita": "8.0 20.0",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-unisci": {
+    "impronta": "30b83708b116776949ba4c51a745c1b984b9492dcff5294a0787efd7e18e7308",
+    "stato": "eseguito",
+    "uscita": "['A1:C1']",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-blocca": {
+    "impronta": "b1cd43aa90c3a0693baf49be2758c0b926c3338261d0146556f39e3f4248ec6f",
+    "stato": "eseguito",
+    "uscita": "A2",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-filtro": {
+    "impronta": "6dc6edf661f94170faea73ab2c816f697a8ff8026e8fa1f83b10c8e4fa1366b1",
+    "stato": "eseguito",
+    "uscita": "A1:B2",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-convalida-elenco": {
+    "impronta": "27f89f65229869240b1c5b1eaae7d6d82824aa42b7e9134e9e2cbdcd3a4d0e37",
+    "stato": "eseguito",
+    "uscita": "list G2:G100 \"Famiglia,Amici,Lavoro\"",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-condizionale": {
+    "impronta": "6915d12cae038eee458a062558eae63a99b2196811bb47799f20de059d79701c",
+    "stato": "eseguito",
+    "uscita": "[('D2:D8', 'cellIs')]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-condizionale-formula": {
+    "impronta": "a14cb3509184c8058a8f30f60fae9c9c5ce552cdcf88d0ebc645ba0aa21410f4",
+    "stato": "eseguito",
+    "uscita": "[('A2:I9', ['$H2=TRUE'])]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-formula": {
+    "impronta": "5d391fb6b29df47f01f330f934ffa7a44c4b0f24655c7ce660384f6ddab23a7e",
+    "stato": "eseguito",
+    "uscita": "=SUM(A1:A3) =IF(A4>50, \"alto\", \"basso\")",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-grafico-barre": {
+    "impronta": "e61b0067fa88150fc3e88e632fc1af6dbf2a780536e91f840c03ab822e4dee8c",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-grafico-torta": {
+    "impronta": "5bd542babfe43666d6078c2331ae6d62862e978bed13872e3fbb03f96c18e0dd",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-immagine": {
+    "impronta": "373eb0e4a2df0ffe966efb64685ea132f7935f42e840c87449075ae2450f3ac4",
+    "stato": "eseguito",
+    "uscita": "['xl/media/image1.png']",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-tabella": {
+    "impronta": "3f1da64d5a5b1fea1bfa9c0f2b7769d08ec17bd92c21a3fd3a18f12a958fd865",
+    "stato": "eseguito",
+    "uscita": "A1:I9",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-link": {
+    "impronta": "854de92e9edbb3293490840c89df5113851e22f849819154625c7bfb7e730d1f",
+    "stato": "eseguito",
+    "uscita": "mailto:anna@example.com",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-commento": {
+    "impronta": "b728f573bc6d324dcf64ae61619bc35e42d2cc52ac55461874b676ed5a86fb5a",
+    "stato": "eseguito",
+    "uscita": "Telefono da verificare / Prontuario",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-nascondi": {
+    "impronta": "5a979692c3928f7422dfadc19099a3369c71c0dfdd58c6ce1b7c48d52a7ef696",
+    "stato": "eseguito",
+    "uscita": "True hidden",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-proteggi": {
+    "impronta": "3972fe21a678fe7b257bfe55219ae46805c644769c83025b1fd2a9a5f36b22c9",
+    "stato": "eseguito",
+    "uscita": "True False",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-stampa": {
+    "impronta": "29ea0e0a7f30cf29da2dbc762b20ca2b6de1b50780ab0ef8ba6d6ca1e0c33d34",
+    "stato": "eseguito",
+    "uscita": "landscape 'Contatti'!$A$1:$I$9 $1:$1",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-openpyxl-nome-definito": {
+    "impronta": "86ffe4f824abb792929b8d9cfab1515e6169953ecb03c67e35f5fbdc0637faf4",
+    "stato": "eseguito",
+    "uscita": "['Totale'] Chiamate!$D$9",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-nuovo": {
+    "impronta": "79283ec934afa10e9ce6ff48a779c04530d2d1dd15acd36f208a81212d9fe6a6",
+    "stato": "eseguito",
+    "uscita": "Roma",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-righe": {
+    "impronta": "5be93494e8c551d2681055b0234f5ca85ec223de9dfef7057aa04f70bd5884f1",
+    "stato": "eseguito",
+    "uscita": "A1:D3",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-formato": {
+    "impronta": "1f445b445951e98ee002430f0cf15c991a1d60f1378efd1c59d3f5b713c91616",
+    "stato": "eseguito",
+    "uscita": "True DDEBF7 thin center",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-formato-numero": {
+    "impronta": "0122a679331601669f2300c3ebd71e7eac1fe702409760b38d3a0dffdbb700f6",
+    "stato": "eseguito",
+    "uscita": "#,##0.00 \"€\" 0.0%",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-data": {
+    "impronta": "b2fb6bf78c0fe29da9ca26451829fca013b7e907fae3c72177e3ed7c2c4a7c9f",
+    "stato": "eseguito",
+    "uscita": "2027-05-03 10:30:00 2027-06-10 00:00:00 dd/mm/yyyy",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-formula": {
+    "impronta": "dbc2c8290a463e16d1f7cb778406987d9da4695501dffe3f0fecbb7278580dff",
+    "stato": "eseguito",
+    "uscita": "=SUM(A1:A3) 60",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-larghezza": {
+    "impronta": "933c270b94dfc8e45b22ec0d8851769548ff964e29efebdbba73c5076d34cfce",
+    "stato": "eseguito",
+    "uscita": "20 30.0",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-unisci": {
+    "impronta": "155c1af79b68a745cd549b43da869bcc084f63304f0ff02759a787e6d24ac31d",
+    "stato": "eseguito",
+    "uscita": "['A1:C1'] Rubrica",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-blocca": {
+    "impronta": "f7b1b961ea115d87bf381995d991e52afaf540dd44d04ad033e3802196fe5c00",
+    "stato": "eseguito",
+    "uscita": "A2 A1:B2",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-convalida": {
+    "impronta": "c4af5daa66ca6fb5f3a4ab0a7f0af5c69ecd05eab53abfc7163d39dd3c16b9f8",
+    "stato": "eseguito",
+    "uscita": "list G2:G100 \"Famiglia,Amici,Lavoro\"",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-condizionale": {
+    "impronta": "79ceba0589a2dcc674403fa0f7b8ec52d16b52b7c035d0010117ecf5d2edf992",
+    "stato": "eseguito",
+    "uscita": "[('A1:A3', 'cellIs')]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-grafico": {
+    "impronta": "808b1b11469ea45e3485ed55554973243f805911c8616a286779ce7c8c754cca",
+    "stato": "eseguito",
+    "uscita": "['xl/charts/chart1.xml']",
+    "strumento": "Python 3.13.17 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-immagine": {
+    "impronta": "77fa0179020ff5aa6a7edca39478c68ae4ffe6887af5c9be41ca8a5f36f416f4",
+    "stato": "eseguito",
+    "uscita": "['xl/media/image1.png']",
+    "strumento": "Python 3.13.17 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-tabella": {
+    "impronta": "ee8bc78e7b155c1d23f0ad2a3e28adde98ffc5cf334ac6230554db8ee636f086",
+    "stato": "eseguito",
+    "uscita": "Chiamate A1:C3",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-memoria-costante": {
+    "impronta": "461ccb45508c9a057765b8659d6090c7241710f452dafc29ab12169fa1897ec5",
+    "stato": "eseguito",
+    "uscita": "10000",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-xlsxwriter-in-memoria": {
+    "impronta": "43de8c3701f6521388e430329a57b0a417441b6ad2ae9b417374fc7881690954",
+    "stato": "eseguito",
+    "uscita": "b'PK' True",
+    "strumento": "Python 3.13.17 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-apri": {
+    "impronta": "cada8b3db0d5df5cb2e2129471d3638cee1b731afd328f256d65d947d5db13b9",
+    "stato": "eseguito",
+    "uscita": "[ 'Contatti', 'Chiamate' ]\n9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-cella": {
+    "impronta": "ac530f38805ef17084f8fe9e3ec318c7a3b207b400dcd341aa36bb9a5def5319",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nnull\n1990-05-12T00:00:00.000Z",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-righe": {
+    "impronta": "79c08729f93929ece61ff53b7bfae8d3a479ea7626ae9cb48a0f1448beadb692",
+    "stato": "eseguito",
+    "uscita": "8 Anna null",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-formule": {
+    "impronta": "56dd93ff7d6ecad862fe6366a91ba9db3b0309aed477233c110bae0fa0da400c",
+    "stato": "eseguito",
+    "uscita": "SUM(D2:D8) 78 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-nuovo": {
+    "impronta": "0a2daea505426115f6e60baa62494cdf1bd042c0d0b3c444c42644d666464017",
+    "stato": "eseguito",
+    "uscita": "Roma",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-colonne": {
+    "impronta": "908b43c89758a7a151eca3e75f9019b8edb9daef5f060c8265982d0aae0597b3",
+    "stato": "eseguito",
+    "uscita": "4 14 Torino",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-stile": {
+    "impronta": "4c8f29a1698c2eb5453e8782ec25ea5c068e2cf958d186e7f01ab5182f513e97",
+    "stato": "eseguito",
+    "uscita": "true FFDDEBF7 thin #,##0.00",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-formula": {
+    "impronta": "bdecc33cf27b675d4e544830f372f02a452e61e4faa87b64415531a98520a9c9",
+    "stato": "eseguito",
+    "uscita": "SUM(A1:A3) 60",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-unisci": {
+    "impronta": "2ed05974ca22c7c6d81ec95d70651a8d5a92a9acdc9f38a6a825974ef641ca81",
+    "stato": "eseguito",
+    "uscita": "[ 'A1:C1' ] Rubrica",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-blocca": {
+    "impronta": "907a19fc3f8fd8b4b0db0e4046a45ab5fb04a8431b2143bb641ac22a0cc0c0b3",
+    "stato": "eseguito",
+    "uscita": "frozen 1 \"A1:B1\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-immagine": {
+    "impronta": "bfc04aeb254154ee490d23615992c3133b998b84096a1f054c7388032f54cd9d",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-flusso-scrittura": {
+    "impronta": "091f5b8414826d4a774938da8d9634e7b180527b073e7d87c7cc51a6457e5fb9",
+    "stato": "eseguito",
+    "uscita": "10000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-flusso-lettura": {
+    "impronta": "72380168969a221758422cd4ca5874242b917778e8f9619945403d5bafade179",
+    "stato": "eseguito",
+    "uscita": "500500",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.js-exceljs-buffer": {
+    "impronta": "75774022a5200ab44ec6bd62e13067cd6889bd8dc764aa32e5a3c8cadd8d9de8",
+    "stato": "eseguito",
+    "uscita": "true\nContatti",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-apri": {
+    "impronta": "2900fc6551ab0ceb9760930499f68ea839cbcf65f5a3806193230c32b9f4ec7d",
+    "stato": "eseguito",
+    "uscita": "Contatti, Chiamate\n9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-cella": {
+    "impronta": "c6098cfbd7461a7bc79431debffe6622928125d060dfe3ac7222b5e56052e075",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nTrue\n1990-05-12 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-righe": {
+    "impronta": "872bf9c38f23f1cd5dfd4bf80385a165ce0c1b1b4848ce508fa0a23e1bbd7658",
+    "stato": "eseguito",
+    "uscita": "8 Anna []",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-formule-leggi": {
+    "impronta": "51bde5694cb202d64cc25f187bb19b635ec9b17c3f0069eaac92aac2b28a5baf",
+    "stato": "eseguito",
+    "uscita": "True SUM(D2:D8) 78",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-nuovo": {
+    "impronta": "fa3f04b73163b582622ac83bb0d61b8e19cd72add18752d8ad467c2edd2005ea",
+    "stato": "eseguito",
+    "uscita": "Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-tabella": {
+    "impronta": "87cd78e3382bd68f2acd11fc17efe65ef0f4b36c1de775ba05fc4f90de441a5b",
+    "stato": "eseguito",
+    "uscita": "Nome 4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-stile": {
+    "impronta": "233c9318fdaee0126f738cae6ffc1ecc98c05761790c947e2b537b24eeeea5b4",
+    "stato": "eseguito",
+    "uscita": "True ffddebf7 Thin #,##0.00",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-formula": {
+    "impronta": "ba9ca8de9ace2cb6f4896700511d913923227f6af5d995c8db4c7fd4f7e7d59e",
+    "stato": "eseguito",
+    "uscita": "60 SUM(A1:A3)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-larghezza": {
+    "impronta": "62aa350daeae9317f2161867a5ec1967e52c9c1d618194b6072b9859d4285351",
+    "stato": "eseguito",
+    "uscita": "20 30 True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-unisci": {
+    "impronta": "d94aee275569de4e62ceb2af965740e28645de3a067b5b6a72784aaea3c0445a",
+    "stato": "eseguito",
+    "uscita": "A1:C1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-blocca": {
+    "impronta": "81ca1c0ec5303abe4d6ebdd5131a839bf0bd2ce9770cb04107faffecd06856fe",
+    "stato": "eseguito",
+    "uscita": "1 True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-immagine": {
+    "impronta": "b4b7552dab539093f5d2b5a3fea77d88b0ba76ed503b1b232c3a28b3b1bee5df",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-fogli": {
+    "impronta": "b85db508ca26166e0332fc4471888fcf1ffe6a056a15f65cbc726372718ffe78",
+    "stato": "eseguito",
+    "uscita": "Appunti, Contatti, Copia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.cs-closedxml-memoria": {
+    "impronta": "96dd21d0f593fe0cc05c243626aa59039ce734042d7d5893503a794af8bd108b",
+    "stato": "eseguito",
+    "uscita": "True Contatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-apri": {
+    "impronta": "1fde4315af152458fac0cbd800bbfc5d85026466a20a81d3c5a451f7022f5ce9",
+    "stato": "eseguito",
+    "uscita": "2 fogli\nContatti 9\nChiamate 9",
+    "avvisi": "2026-12-05T21:25:37.060463400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-cella": {
+    "impronta": "4822d897a6d85afdd7b347f00a6c63df04b7e2c87b6c1117476b441b987658ae",
+    "stato": "eseguito",
+    "uscita": "Anna 1.0\ntrue 1990-05-12\nnull",
+    "avvisi": "2026-12-05T21:25:37.136463300Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-righe": {
+    "impronta": "a667f1198234dd0b13c41972572ce7934917a28437402c5aa8cf37c2e56b68ba",
+    "stato": "eseguito",
+    "uscita": "78.0",
+    "avvisi": "2026-12-05T21:25:37.559032100Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-testo-formattato": {
+    "impronta": "f2156681b05e0914654ad59fd4982990d626a14df2031a4df86f0f386f355370",
+    "stato": "eseguito",
+    "uscita": "1|Anna|Bianchi|333 000 0101|anna@example.com|Roma|Famiglia|TRUE|1990-05-12|",
+    "avvisi": "2026-12-05T21:25:39.198736500Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-formule-leggi": {
+    "impronta": "3c6c5c3d08666b63c27a451bd936a82e4ad2e727d59bb42a62919ae1b4088bd8",
+    "stato": "eseguito",
+    "uscita": "SUM(D2:D8) 78.0\n78.0",
+    "avvisi": "2026-12-05T21:25:39.661998300Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-nuovo": {
+    "impronta": "e01811e2be1b3393d6e9ef53ca74520dd8a07400331070a13d20fcf476c811f7",
+    "stato": "eseguito",
+    "uscita": "true",
+    "avvisi": "2026-12-05T21:25:39.284739600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-stile": {
+    "impronta": "03705d82ef3f2d635683dbe2ce205c646b492b746f419d9d0190ab067b70b7cc",
+    "stato": "eseguito",
+    "uscita": "#,##0.00 true",
+    "avvisi": "2026-12-05T21:25:39.596554300Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-formula": {
+    "impronta": "3905cd570903253e471dbf9e032aec03b541d3c0d3aac76c52d6f5da81f8a056",
+    "stato": "eseguito",
+    "uscita": "SUM(A1:A3) 60.0",
+    "avvisi": "2026-12-05T21:25:40.107418300Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-larghezza": {
+    "impronta": "cebeb78b5500022d1f34f1c992b0843be7025f1ac29bc915dd11a84609eddf21",
+    "stato": "eseguito",
+    "uscita": "20 30.0",
+    "avvisi": "2026-12-05T21:25:38.990221300Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-unisci": {
+    "impronta": "b50201d9b931ec8fe5d810191168119f3583bafb7fe60789f9f4ae06512c8e29",
+    "stato": "eseguito",
+    "uscita": "A1:C1 1",
+    "avvisi": "2026-12-05T21:25:40.521123600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-immagine": {
+    "impronta": "d7245653f7eb3fc53ae25052a6860d14d5fe60250fd430e83d7ab3e8db61e6f7",
+    "stato": "eseguito",
+    "uscita": "1",
+    "avvisi": "2026-12-05T21:25:40.308419800Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-flusso": {
+    "impronta": "0821a2a997eaf5466b460e95c095fe833efee0069b5f7b9ed0c971628f7edc1e",
+    "stato": "eseguito",
+    "uscita": "10000",
+    "avvisi": "riga 13: warning: [deprecation] dispose() in SXSSFWorkbook has been deprecated\n    wb.dispose();\n      ^\n1 warning\n2026-12-05T21:25:40.226418800Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.java-poi-memoria": {
+    "impronta": "0bc3dd8dd051dc37343ce3406f3b743e4c09c0f58034f4e6c6d889bc74ebc175",
+    "stato": "eseguito",
+    "uscita": "true Contatti",
+    "avvisi": "2026-12-05T21:25:40.245418600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-apri": {
+    "impronta": "008a7e6820c9c22dd8614c28f601842c2a7a69a086f8dfe3e4022522bb3b1066",
+    "stato": "eseguito",
+    "uscita": "[\"Contatti\", \"Chiamate\"]\n(9, 9) false",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-cella": {
+    "impronta": "5bab5718854cc571ad916571f39e10f2182746ced9edf13b1e0bb40f3f55802e",
+    "stato": "eseguito",
+    "uscita": "Anna Some(Empty)\npreferito: true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-righe": {
+    "impronta": "456bfd1f204ae918f935c3cecace3084ade9b0cc2f00e5a222ccbc9160bf3368",
+    "stato": "eseguito",
+    "uscita": "78",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-data": {
+    "impronta": "f91dd3961da889d9665a65aaf6de34fef3e895c2604a5b58787037ede0d7dc91",
+    "stato": "eseguito",
+    "uscita": "33005 true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-formule": {
+    "impronta": "ef1ee3a8423695b333a6194a822971d7ba6b4dd0a981502f30d54a1e407fbdaf",
+    "stato": "eseguito",
+    "uscita": "Some(\"SUM(D2:D8)\")\n78",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-serde": {
+    "impronta": "4ff6cd6911f12c7c50fc7fa0f98285d87c9ca4803393d5f43dce940b0a9ebfec",
+    "stato": "eseguito",
+    "uscita": "8 Contatto { nome: \"Sara\", citta: None }",
+    "avvisi": "warning: fields `nome` and `citta` are never read\n --> voce.rs:5:19\n  |\n5 | struct Contatto { nome: String, citta: Option<String> }\n  |        --------   ^^^^          ^^^^^\n  |        |\n  |        fields in this struct\n  |\n  = note: `Contatto` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-xlsxwriter-nuovo": {
+    "impronta": "c6dc71f89ba8d107d3242450b3561c5533f0249c064df3cd9ddd478fa3880ecd",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-xlsxwriter-formato": {
+    "impronta": "a696ec6c0390619d50d5d017f7cdc691116023cbe0086843a235969c5da7f492",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-xlsxwriter-formula": {
+    "impronta": "2de66fcc9d28cc83c3a11624077d625c94776f4a734c0776ef3453d8e2244ffc",
+    "stato": "eseguito",
+    "uscita": "Some(\"SUM(A1:A3)\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-xlsxwriter-layout": {
+    "impronta": "cd52dfb4c0e8228203ad0655d9dbcc88fdfae006765d7a3ab376c9fa993cea09",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-xlsxwriter-grafico": {
+    "impronta": "f54bb2c84a1622082a2a963fa659d76ea6ada63462e45eff98ef4609841f4d15",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-xlsxwriter-buffer": {
+    "impronta": "f205a72d6f83b888368b44d2b4aea87c8ffdb4ff3d5167944bf74a2009b6e75a",
+    "stato": "eseguito",
+    "uscita": "true [\"Contatti\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-apri": {
+    "impronta": "400ce2bc06bed089359e76c3be40e8e1b8e9b5dabc51fea240d803167aa0bb15",
+    "stato": "eseguito",
+    "uscita": "[Contatti Chiamate] Anna",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-righe": {
+    "impronta": "beae8f96e187f06921d2ad9c8eda179cf24f4b6ae9128654ba0cd02065bb8d34",
+    "stato": "eseguito",
+    "uscita": "9 [id nome cognome] 1990-05-12 8",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-flusso-lettura": {
+    "impronta": "d674a5b2c1567b9b5757a15d61ff002d916492d54acec8707e07da81f1323a06",
+    "stato": "eseguito",
+    "uscita": "Davide Marini",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-nuovo": {
+    "impronta": "8e73bfee94177fbc3be60640ef7d88fe6058790b6840b97c0f44814965f48b68",
+    "stato": "eseguito",
+    "uscita": "[Contatti Chiamate] Anna",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-stile": {
+    "impronta": "9309a4e77557f83b58092193aed1781be72ddc19de42e6576af014d28cfa9672",
+    "stato": "eseguito",
+    "uscita": "1,234.50",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-formula": {
+    "impronta": "a2399c0509e0580de0ab1c079c5f423e51496b685b4966043021cf26d5adc0eb",
+    "stato": "eseguito",
+    "uscita": "SUM(A1:A3) 60",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-larghezza": {
+    "impronta": "3770c1a4a58b4c4adbdb6f1a2a914e2e244253836fdb622a0f3fae979f61c484",
+    "stato": "eseguito",
+    "uscita": "20 30",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-unisci": {
+    "impronta": "9d9e3009342c56173214ad659ec60307d8e3a1ed7430bd8f80b348ac5ca37efe",
+    "stato": "eseguito",
+    "uscita": "A1 C1 Rubrica",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-immagine": {
+    "impronta": "00ae4fb45c15071e41cecd270b7e427cdb3abc84a032c4fb7e7b0b52a456abfb",
+    "stato": "eseguito",
+    "uscita": "<nil>\n[B2]",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-grafico": {
+    "impronta": "8074de0745190ac9309f61709ead687ebe44eb0003d9ebfb9f36576fafe8f28f",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-flusso-scrittura": {
+    "impronta": "1762e3203bee2395126dff0ec90bbb1eb44c5d6612a5bf191213dab8c19307cf",
+    "stato": "eseguito",
+    "uscita": "10000",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.go-excelize-buffer": {
+    "impronta": "f25b36c01945678a626d782712ff4fabc4dcfa547addbd0e4520f5cb5828c4a7",
+    "stato": "eseguito",
+    "uscita": "true [Contatti]",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "excel.py-ods-pandas": {
+    "impronta": "9762025032188271b17b0f8ca017a45c4471e2f2807b018f4931bfcb65e6f16c",
+    "stato": "eseguito",
+    "uscita": "{'Contatti': (8, 9), 'Chiamate': (7, 4)}",
+    "strumento": "Python 3.13.17 + pandas 3.1.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.py-ods-odfpy": {
+    "impronta": "aac1902a7ffa160cfe7a557aa21122a9a7ea60c93ede5ab855366efe67aca9bb",
+    "stato": "eseguito",
+    "uscita": "Contatti 9\nChiamate 8",
+    "strumento": "Python 3.13.17 + odf 1.4.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.rust-calamine-ods": {
+    "impronta": "5299dc359c8358c9bbfff1903aa33c98e92ba9bb2ff5e154eb819d2d79dea2f3",
+    "stato": "eseguito",
+    "uscita": "[\"Contatti\", \"Chiamate\"]\nAnna",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-separatore": {
+    "impronta": "d9650b74a1e5ca32d4be3c63191d439eb05c3dbfdd2f3c6442c14fa1f3cb523e",
+    "stato": "eseguito",
+    "uscita": "2.1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-bom": {
+    "impronta": "969817e14d46a761ced335f364d012981e5a58ae5935d548aa3d01eb5a1585a0",
+    "stato": "eseguito",
+    "uscita": "utf-8 b'\\xef\\xbb\\xbfid'\nutf-8-sig b'id'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-codifiche": {
+    "impronta": "70f7ec395e0165fca7f0ef048bb37e461bb04b03f9c609cf59f85d2e159df969",
+    "stato": "eseguito",
+    "uscita": "utf-8: invalid continuation byte\n'Caff\\xe8;1,20'",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-date-seriali": {
+    "impronta": "7c0f9c168aa19e6060a886e8b244b8c0fcf00553774902fef69e6fe7ff8613dd",
+    "stato": "eseguito",
+    "uscita": "1990-05-12\n1990-05-12 00:00:00",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-numeri-testo": {
+    "impronta": "5b90429171a0449ada2752f8984df058139ad21e32ce8c0688090d662200090c",
+    "stato": "eseguito",
+    "uscita": "[('00123', 's'), (123, 'n'), ('333 000 0101', 's')]",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-formule-non-calcolate": {
+    "impronta": "5eecafeda0d86f4e6869983e11ca3c68ba2b472284f6a7541d9fc504c445b2af",
+    "stato": "eseguito",
+    "uscita": "None",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-formule-inglesi": {
+    "impronta": "5ccef4dafdfeeaea2dc55107fbbaa248a5749d103b7c8779f24dbb8e06868d70",
+    "stato": "eseguito",
+    "uscita": "True False True False",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-csv-injection": {
+    "impronta": "090bfc00fb3f1392bf87ef1112d8a56c657338870e335a8c5c56882f0b497172",
+    "stato": "eseguito",
+    "uscita": "'=1+1 Anna -5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-xls": {
+    "impronta": "2e1822cd9bc1a4267a98d6b5fdf9b6e84c7eab69c869a4c138710deedb883e89",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + openpyxl 3.1.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "excel.trappole-limiti": {
+    "impronta": "87c93a6373339ba71f92295cea67bbe0fc6a2e04732587451c6d4cde37991557",
+    "stato": "eseguito",
+    "uscita": "0 -1",
+    "strumento": "Python 3.13.17 + xlsxwriter 3.3.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

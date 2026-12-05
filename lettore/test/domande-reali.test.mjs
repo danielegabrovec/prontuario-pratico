@@ -318,6 +318,211 @@ const DOMANDE = [
   ['claude errore 429 rate limit', 'claude.rate-limit'],
 ]
 
+// Ondata 7: i contenuti nuovi (DOM e API del browser, formati di file in più linguaggi, NumPy, pandas,
+// PyTorch, database dal codice, I/O nei linguaggi, errori TypeScript, React 19, Next 16, Electron, Tauri).
+// Le voci attese sono quelle che rispondono davvero alla domanda: dove la domanda non nomina un
+// linguaggio vanno bene le voci di tutti i linguaggi. `{ cat: 'dom' }`: basta una voce di quel catalogo.
+const NUOVE = [
+  // ── DOM e API del browser (pagine disegnate solo con il DOM, componenti web, eventi, PWA) ──
+  ['dom', { cat: 'dom' }, { imp: true }],
+  ['selezionare un elemento dom', ['dom.query-selector', 'dom.query-selector-all', 'dom.get-element-by-id', 'dom.seleziona-attributo', 'dom.seleziona-scope', 'dom.seleziona-piu-selettori', 'dom.seleziona-stato', 'dom.seleziona-posizione', 'dom.seleziona-has', 'dom.seleziona-per-testo', 'dom.seleziona-assente'], { imp: true }],
+  ['renderizzare una lista senza framework', ['dom.render-lista-array', 'dom.render-lista-map'], { imp: true }],
+  ['router vanilla js', ['dom.app-router-hash', 'dom.app-router-parametri', 'dom.app-router-history', 'dom.ricetta-router-tre-pagine']],
+  ['web component shadow dom', ['dom.componente-definisci', 'dom.attacca-ombra', 'dom.ombra-modalita', 'dom.ombra-stili']],
+  ['slot di un web component', ['dom.slot-predefinito', 'dom.slot-con-nome', 'dom.slot-riserva']],
+  ['creare una pagina solo con js senza framework', ['dom.render-pagina-da-zero'], { tipo: 'parlato' }],
+  ['mostrare una pagina offline con il service worker', ['dom.sw-intercetta', 'dom.sw-offline-pagina']],
+  ['pwa installabile manifest', ['dom.manifest-pwa', 'dom.install-prompt']],
+  ['scroll infinito', ['dom.app-scroll-infinito']],
+  ['aggiungere un record indexeddb', ['dom.idb-add', 'dom.idb-put']],
+  ['annullare una fetch', ['dom.fetch-abort']],
+  ['fetch con timeout', ['dom.fetch-timeout', 'dom.fetch-segnali-insieme']],
+  ['sapere quando un elemento entra nello schermo', ['dom.ricetta-compare', 'dom.intersection-observer', 'dom.intersection-soglia', 'dom.visibile-nella-finestra', 'react.hu-in-vista'], { tipo: 'parlato' }],
+  ['leggere i tasti premuti', ['dom.tastiera-keydown']],
+  ['creare un evento personalizzato', ['dom.custom-event', 'dom.custom-event-annulla']],
+  ['messaggio di errore personalizzato nel form', ['dom.ricetta-validazione-form', 'dom.form-custom-validity'], { tipo: 'parlato' }],
+  ['cambiare tema con una variabile css da js', ['dom.style-variabile', 'dom.variabile-css-tema']],
+  ['disegnare un cerchio su canvas', ['dom.canvas-cerchio']],
+  ['web worker', ['dom.worker-crea', 'dom.worker-messaggio']],
+  ['store reattivo senza framework', ['dom.render-store-eventtarget', 'dom.render-store-subscribe', 'dom.render-segnali', 'dom.render-segnali-dom']],
+
+  // ── PDF (cataloghi multilingua: Python, JavaScript, C#, Java, Rust, Go) ──
+  ['aprire un pdf in python', ['pdf.py-pypdf-testo-pagina', 'pdf.py-pypdf-tutto', 'pdf.py-pdfplumber-testo'], { imp: true }],
+  ['unire pdf', ['pdf.r-py-unisci', 'pdf.r-js-unisci', 'pdf.r-java-unisci', 'pdf.r-go-unisci', 'pdf.r-cs-unisci', 'pdf.sh-qpdf-unisci'], { imp: true }],
+  ['estrarre testo da pdf java', ['pdf.java-testo-tutto', 'pdf.java-testo-pagine', 'pdf.java-testo-zona']],
+  ['dividere un pdf in pagine', ['pdf.r-py-dividi', 'pdf.py-estrai-pagine']],
+  ['creare un pdf con reportlab', ['pdf.r-py-reportlab', 'pdf.py-rl-pagine', 'pdf.py-rl-formato', 'pdf.py-rl-paragrafi']],
+  ['pdf con password', ['pdf.r-py-cifra', 'pdf.py-pypdf-cifrato', 'pdf.py-togli-password', 'pdf.cs-pdfsharp-cifra']],
+  ['ruotare le pagine di un pdf', ['pdf.r-py-ruota', 'pdf.py-ruota-una', 'pdf.cs-pdfsharp-ruota', 'pdf.rust-lopdf-ruota']],
+  ['estrarre tabelle da un pdf python', ['pdf.py-pdfplumber-tabella', 'pdf.py-pdfplumber-tabelle']],
+  ['filigrana su un pdf', ['pdf.r-py-filigrana', 'pdf.py-filigrana-sotto']],
+
+  // ── Excel e CSV ──
+  ['leggere un file excel python', ['excel.py-openpyxl-apri', 'excel.py-openpyxl-leggi-data'], { imp: true }],
+  ['scrivere un file xlsx c#', ['excel.cs-closedxml-nuovo', 'excel.cs-closedxml-tabella', 'excel.cs-closedxml-stile', 'excel.cs-closedxml-formula']],
+  ['csv con punto e virgola', ['py.csv-punto-e-virgola', 'formati.csv-separatore', 'excel.py-ricetta-xlsx-csv', 'excel.py-csv-excel-leggi', 'excel.trappole-separatore']],
+  ['leggere csv in javascript', ['dom.csv-leggi-file', 'node.csv-leggi', 'excel.js-csv-papaparse-leggi', 'excel.js-csv-parse-leggi']],
+  ['formula excel con openpyxl', ['excel.py-openpyxl-formula']],
+  ['grafico excel con python', ['excel.py-openpyxl-grafico-barre', 'excel.py-openpyxl-grafico-torta', 'excel.py-xlsxwriter-grafico']],
+  ['convertire csv in xlsx', ['excel.py-ricetta-csv-xlsx', 'excel.js-ricetta-csv-xlsx', 'excel.cs-ricetta-csv-xlsx', 'excel.go-ricetta-csv-xlsx']],
+  ['apache poi leggere il valore di una cella', ['excel.java-poi-apri', 'excel.java-poi-cella', 'excel.java-poi-righe']],
+  ['csv powershell', ['ps.importa-csv', 'ps.esporta-csv', 'excel.ps-csv-importa', 'excel.ps-csv-esporta']],
+
+  // ── Word e PowerPoint ──
+  ['creare un documento word', ['office.py-docx-crea', 'office.js-docx-crea', 'office.cs-word-crea', 'office.java-xwpf-crea'], { imp: true }],
+  ['leggere un docx python', ['office.py-docx-leggi-testo', 'office.py-docx-leggi-run', 'office.py-docx-leggi-tabella']],
+  ['sostituire il testo in un docx', ['office.py-docx-sostituisci', 'office.py-docx-sostituisci-run', 'office.py-docx-sostituisci-ovunque']],
+  ['creare una presentazione powerpoint', ['office.py-pptx-crea', 'office.js-pptx-crea', 'office.cs-pptx-crea', 'office.java-xslf-crea']],
+  ['leggere un word da javascript', ['office.js-mammoth-testo', 'office.js-mammoth-html']],
+
+  // ── XML ──
+  ['leggere xml', ['formati.xml-python-leggi', 'xml.py-et-parse', 'xml.js-fxp-parse', 'xml.js-xmldom-parse', 'xml.cs-xdocument-load', 'xml.java-dom-parse', 'xml.ps-xml-leggi'], { imp: true }],
+  ['xpath java', ['xml.java-xpath']],
+  ['validare xml con xsd', ['xml.py-lxml-xsd', 'xml.cs-xsd', 'xml.java-xsd', 'xml.ps-xml-xsd']],
+  ['xxe', ['xml.sicurezza-xxe', 'xml.sicurezza-defusedxml', 'xml.sicurezza-java-factory']],
+  ['leggere un feed rss', ['xml.formati-rss-leggi', 'xml.formati-rss-node', 'xml.formati-atom-leggi']],
+  ['xml c# linq', ['xml.cs-xdocument-load', 'xml.cs-xdocument-elements', 'xml.cs-linq-filtra']],
+  ['creare un file xml', ['xml.py-et-crea', 'xml.py-et-scrivi', 'xml.py-lxml-crea', 'xml.js-dom-crea', 'xml.cs-xelement-crea', 'xml.java-dom-crea', 'xml.ps-xml-crea', 'xml.formati-rss-crea', 'xml.formati-sitemap-crea', 'xml.formati-svg-crea']],
+
+  // ── Immagini ──
+  ['ridimensionare un’immagine con pillow', ['immagini.py-ridimensiona', 'immagini.py-miniatura', 'immagini.py-riempi'], { imp: true }],
+  ['ridimensionare immagine c#', ['immagini.cs-ridimensiona']],
+  ['convertire png in jpg', ['immagini.py-converti', 'immagini.js-converti', 'immagini.cs-converti', 'immagini.java-converti', 'immagini.rust-converti', 'immagini.go-converti']],
+  ['leggere i dati exif di una foto', ['immagini.py-exif', 'immagini.py-exif-ripresa', 'immagini.py-exif-gps']],
+  ['ritagliare un’immagine', ['immagini.py-riempi', 'immagini.py-ritaglia', 'immagini.js-riempi', 'immagini.js-ritaglia', 'immagini.cs-ritaglia', 'immagini.java-ritaglia', 'immagini.rust-ritaglia', 'immagini.go-ritaglia']],
+  ['scrivere un testo sopra un’immagine', ['immagini.py-testo', 'immagini.py-testo-centro', 'immagini.py-filigrana-testo']],
+  ['creare una gif animata', ['immagini.py-gif-crea']],
+  ['sfocare un’immagine', ['immagini.py-sfoca']],
+
+  // ── Archivi e compressione ──
+  ['estrarre uno zip', ['bash.zip-estrai', 'ps.expand-archive', 'archivi.py-zip-estrai', 'archivi.js-zip-estrai', 'archivi.cs-zip-estrai', 'archivi.java-zip-estrai'], { imp: true }],
+  ['creare un archivio zip in python', ['archivi.py-zip-crea', 'archivi.py-zip-cartella']],
+  ['comprimere una cartella in zip c#', ['archivi.cs-zip-crea', 'archivi.cs-zip-cartella']],
+  ['creare un tar.gz', ['bash.tar-crea', 'archivi.py-tar-crea', 'archivi.cs-tar-crea', 'archivi.java-tar-crea', 'archivi.rust-tar-crea', 'archivi.go-tar-crea']],
+  ['gzip javascript', ['archivi.js-fflate-gzip', 'archivi.js-gzip-flusso']],
+  ['zip slip', ['archivi.py-zip-slip', 'archivi.js-zip-slip', 'archivi.cs-zip-slip', 'archivi.rust-zip-slip', 'archivi.go-zip-slip', 'archivi.py-tar-filtro-sicurezza']],
+
+  // ── Markdown, HTML e altri formati (QR, vCard, iCalendar, Base64, EML) ──
+  ['convertire markdown in html', ['md.py-markdown-base', 'md.js-marked-base', 'md.js-mdit-base', 'md.cs-markdig-base', 'md.go-goldmark-base'], { imp: true }],
+  ['creare un qr code', ['md.py-qr-png', 'md.js-qr-png', 'md.cs-qr-png', 'md.java-qr-png', 'md.go-qr-png'], { imp: true }],
+  ['vcard', ['md.r-rubrica-vcard', 'md.py-vcf-leggi', 'md.py-vcf-crea', 'md.js-vcf-leggi', 'md.cs-vcf-leggi']],
+  ['creare un file ics per un evento', ['md.py-ics-crea', 'md.py-ics-ricorrenza', 'md.js-ics-crea', 'md.cs-ics-crea']],
+  ['base64 in python', ['py.base64-base', 'py.base64-urlsafe', 'py.base64-data-uri']],
+  ['leggere un file eml', ['md.py-eml-leggi']],
+  ['parsare html con beautifulsoup', ['md.py-bs4-apri', 'md.py-bs4-seleziona', 'md.py-bs4-testo', 'md.py-bs4-attributi', 'md.py-bs4-tabella', 'md.py-bs4-testo-pagina']],
+  ['scraping con cheerio', ['md.js-cheerio-apri', 'md.js-cheerio-seleziona', 'md.js-cheerio-testo']],
+  ['leggere il front matter di una nota markdown', ['md.js-matter-leggi', 'md.py-front-matter-meta', 'md.py-front-matter-separa', 'md.cs-front-matter-leggi', 'md.java-front-matter-leggi', 'md.go-front-matter-leggi']],
+  ['da html a markdown', ['md.js-turndown-base', 'md.py-markdownify-base']],
+
+  // ── NumPy, pandas, PyTorch ──
+  ['numpy array da lista', ['numpy.avvio-array-lista', 'numpy.crea-da-lista'], { imp: true }],
+  ['cambiare la forma di un array numpy', ['numpy.forma-reshape', 'numpy.forma-reshape-meno1']],
+  ['trasporre una matrice', ['numpy.forma-trasponi', 'numpy.forma-transpose-assi']],
+  ['salvare un array numpy su file', ['numpy.file-save', 'numpy.file-savez', 'numpy.file-savetxt']],
+  ['numeri interi casuali numpy', ['numpy.rng-integers']],
+  ['pandas leggere csv', ['pandas.csv-leggi'], { imp: true }],
+  ['pandas leggere un excel', ['pandas.excel-leggi']],
+  ['filtrare le righe di un dataframe', ['pandas.filtra-condizione', 'pandas.filtra-combina', 'pandas.filtra-query']],
+  ['rinominare le colonne pandas', ['pandas.col-rinomina', 'pandas.col-rinomina-tutte']],
+  ['valori mancanti in pandas', ['pandas.mancanti-conta', 'pandas.mancanti-percentuale', 'pandas.mancanti-righe', 'pandas.mancanti-fillna', 'pandas.mancanti-fillna-dizionario', 'pandas.mancanti-media', 'pandas.mancanti-ffill', 'pandas.mancanti-dropna', 'pandas.mancanti-dropna-subset', 'pandas.mancanti-colonne', 'pandas.mancanti-interpola', 'pandas.mancanti-vuoti', 'pandas.mancanti-tipi', 'pandas.mancanti-somma']],
+  ['convertire una colonna in data pandas', ['pandas.data-to-datetime']],
+  ['leggere un json con pandas', ['pandas.json-leggi', 'pandas.json-normalize']],
+  ['addestrare una rete pytorch', ['pytorch.ricetta-classificatore', 'pytorch.cnn-addestra-sintetiche']],
+  ['dataloader', ['pytorch.dati-dataloader'], { imp: true }],
+  ['salvare un modello pytorch', ['pytorch.salva-pesi', 'pytorch.salva-modello-intero'], { imp: true }],
+  ['definire una rete con nn.module', ['pytorch.modulo-classe']],
+  ['cross entropy loss', ['pytorch.perdita-cross-entropy']],
+  ['backward gradiente', ['pytorch.grad-backward']],
+  ['ottimizzatore adam', ['pytorch.ottim-adam']],
+  ['disattivare il calcolo dei gradienti', ['pytorch.grad-no-grad', 'pytorch.grad-inference-mode']],
+  ['dividere i dati in train e validation', ['pytorch.dati-random-split']],
+
+  // ── Database dal codice ──
+  ['sqlalchemy insert', ['dbcodice.sa-core-inserisci', 'dbcodice.sa-orm-inserisci'], { imp: true }],
+  ['transazione jdbc', ['java.jdbc-transazione', 'dbcodice.java-transazione'], { imp: true }],
+  ['entity framework migrazione', ['dbcodice.cs-ef-migrazioni']],
+  ['inserire una riga con parametri in java', ['dbcodice.java-inserisci']],
+  ['sqlx rust', ['dbcodice.rust-sqlx-connetti', 'dbcodice.rust-sqlx-query', 'dbcodice.rust-sqlx-inserisci', 'dbcodice.rust-sqlx-transazione', 'dbcodice.rust-sqlx-pool']],
+  ['connection pool go database sql', ['dbcodice.go-pool']],
+  ['drizzle transazione', ['dbcodice.orm-drizzle-transazione']],
+  ['prisma inserire', ['dbcodice.orm-prisma-inserisci']],
+  ['leggere tutte le righe python sqlite', ['py.sqlite3-fetchall', 'py.sqlite3-row', 'dbcodice.py-sqlite-tutte']],
+  ['mysql2 pool node', ['dbcodice.node-mysql-pool']],
+  ['evitare sql injection nel codice', ['node.sec-sql-injection', 'py.sqlite3-parametri', 'dbcodice.sicurezza-injection', 'dbcodice.sicurezza-parametri', 'ricette.sicurezza-sql-injection-python'], { tipo: 'parlato' }],
+
+  // ── I/O nei linguaggi ──
+  ['leggere stdin rust', ['rust.stdin-riga', 'rust.io-stdin-righe', 'rust.io-stdin-tutto'], { imp: true }],
+  ['file binario c', ['c.file-fwrite-binario', 'c.file-fread-binario', 'c.io-struct-binario', 'c.io-fread-blocchi']],
+  ['leggere tutte le righe da stdin in go', ['go.io-stdin-righe']],
+  ['leggere input da tastiera in python', ['py.avvio-input']],
+  ['leggere stdin in node', ['node.stdin-testo', 'node.stdin-leggi', 'node.readline-righe']],
+
+  // ── TypeScript, React, Next, Electron, Tauri, Python, Node ──
+  ['errore TS2322', ['ts.ts2322-non-assegnabile', 'ts.ts2322-letterale']],
+  ['ts2345 argomento non valido', ['ts.ts2345-argomento']],
+  ['errore ts forse undefined', ['ts.ts2532-undefined']],
+  ['useActionState', ['tsx.azione-stato-tipi', 'tsx.azione-stato-payload', 'react.azione-stato', 'react.azione-stato-precedente', 'next.use-action-state'], { imp: true }],
+  ['useOptimistic', ['next.use-optimistic']],
+  ['usare use con una promessa react', ['react.use-promessa', 'react.use-promessa-stabile']],
+  ['react compiler', ['react.compiler-attiva', 'react.compiler-regole', 'next.react-compiler']],
+  ['proxy next 16', ['next.proxy-base', 'next.middleware-in-proxy', 'next.proxy-matcher'], { imp: true }],
+  ['use cache next', ['next.use-cache']],
+  ['revalidatetag', ['next.azione-revalidate-tag']],
+  ['electron deep link', ['electron.deep-link-windows', 'electron.deep-link-mac', 'electron.deep-link-valida'], { imp: true }],
+  ['electron auto update', ['electron.auto-update']],
+  ['electron contextbridge', ['electron.context-bridge']],
+  ['electron firmare l’app', ['electron.firma-codice']],
+  ['tauri store', ['tauri.store-ts', 'tauri.store-rust'], { imp: true }],
+  ['tauri aggiornamento automatico updater', ['tauri.updater-rust', 'tauri.updater-config', 'tauri.updater-ts', 'tauri.updater-json', 'tauri.updater-segnaposto']],
+  ['tauri tray icona', ['tauri.ricetta-tray', 'tauri.tray-crea', 'tauri.tray-ts']],
+  ['python typing protocol', ['py.typing-protocol']],
+  ['python match case', ['py.cond-match', 'py.cond-match-pattern']],
+  ['python percorso pathlib', ['py.pathlib-unisci', 'py.pathlib-parti']],
+  ['node stream pipeline', ['node.pipeline']],
+  ['node parseargs', ['node.parseargs']],
+  ['node leggere un file riga per riga', ['node.leggi-righe', 'node.file-leggi-righe', 'node.readline-righe']],
+
+  // ── altre domande: pandas, NumPy, PyTorch, parlato, inglese, refusi e prefissi dei nuovi cataloghi ──
+  ['usare la gpu in pytorch', ['pytorch.ricetta-dispositivo', 'pytorch.avvio-dispositivo', 'pytorch.avvio-to-device']],
+  ['groupby pandas', ['pandas.raggr-riepiloghi', 'pandas.raggr-somma', 'pandas.raggr-agg', 'pandas.raggr-piu-chiavi', 'pandas.raggr-size'], { imp: true }],
+  ['unire due tabelle pandas merge', ['pandas.unisci-merge', 'pandas.unisci-how', 'pandas.unisci-chiavi-diverse', 'pandas.unisci-join']],
+  ['pivot table pandas', ['pandas.pivot-table']],
+  ['broadcasting numpy', ['numpy.op-broadcasting', 'numpy.op-broadcasting-media', 'numpy.op-broadcasting-errore']],
+  ['media di un array numpy', ['numpy.agg-media']],
+  ['array di zeri numpy', ['numpy.crea-zeros']],
+  ['creare un tensore da una lista', ['pytorch.tensore-lista']],
+  ['ordinare un dataframe per colonna', ['pandas.ordina-colonna', 'pandas.ordina-piu-colonne']],
+  ['how to read excel file in python', ['excel.py-openpyxl-apri', 'excel.py-openpyxl-leggi-data', 'pandas.excel-leggi'], { tipo: 'inglese' }],
+  ['merge pdf files python', ['pdf.r-py-unisci'], { tipo: 'inglese' }],
+  ['unzip file python', ['archivi.py-zip-estrai-uno', 'archivi.py-zip-estrai'], { tipo: 'inglese' }],
+  ['resize image python', ['immagini.py-ridimensiona', 'immagini.py-miniatura', 'immagini.py-riempi'], { tipo: 'inglese' }],
+  ['ridimensionre immagine python', ['immagini.py-ridimensiona', 'immagini.py-miniatura', 'immagini.py-riempi'], { tipo: 'refuso' }],
+  ['unire pdf pyton', ['pdf.r-py-unisci'], { tipo: 'refuso' }],
+  ['estrarre il testo da un pdf con javscript', ['pdf.js-pdfjs-pagine', 'pdf.js-pdfjs-tutto', 'pdf.js-pdfjs-posizione'], { tipo: 'refuso' }],
+  ['pdf: ruotare', ['pdf.r-py-ruota', 'pdf.py-ruota-una', 'pdf.js-pdflib-ruota', 'pdf.cs-pdfsharp-ruota', 'pdf.rust-lopdf-ruota'], { tipo: 'prefisso' }],
+  ['py: leggere excel', ['excel.py-openpyxl-apri', 'excel.py-openpyxl-leggi-data', 'pandas.excel-leggi'], { tipo: 'prefisso' }],
+  ['word: creare una tabella', ['office.py-docx-tabella', 'office.js-docx-tabella', 'office.cs-word-tabella', 'office.java-xwpf-tabella'], { tipo: 'prefisso' }],
+  ['numpy: matrice identità', ['numpy.crea-eye'], { tipo: 'prefisso' }],
+  ['torch: salvare i pesi', ['pytorch.salva-pesi'], { tipo: 'prefisso' }],
+  ['rust: leggere un csv', ['excel.rust-csv-leggi'], { tipo: 'prefisso' }],
+  ['creare un file xlsx con javascript', ['excel.js-ricetta-csv-xlsx', 'excel.js-exceljs-nuovo', 'excel.js-exceljs-colonne', 'excel.js-exceljs-buffer']],
+  ['leggere un file excel in rust', ['excel.rust-calamine-apri', 'excel.rust-calamine-cella', 'excel.rust-calamine-righe']],
+  ['aprire un file docx in java', ['office.java-xwpf-apri']],
+  ['come si legge un xml in python', ['formati.xml-python-leggi', 'xml.py-et-parse', 'xml.py-et-da-testo'], { tipo: 'parlato' }],
+  ['leggere da postgresql con pandas', ['pandas.sql-leggi', 'pandas.sql-sqlalchemy', 'pandas.sql-postgres']],
+  ['scrivere un dataframe su excel', ['pandas.excel-scrivi', 'pandas.excel-piu-fogli', 'pandas.excel-aggiungi-foglio']],
+  ['grafico a barre con pandas', ['pandas.grafico-barre']],
+  ['addestrare una lstm in pytorch', ['pytorch.seq-lstm', 'pytorch.seq-gru', 'pytorch.seq-classifica-testi']],
+  ['transformer attention pytorch', ['pytorch.att-multihead', 'pytorch.att-encoder-layer', 'pytorch.att-encoder']],
+  ['esportare un modello pytorch in onnx', ['pytorch.espo-onnx', 'pytorch.espo-onnxruntime']],
+  ['learning rate scheduler', ['pytorch.ottim-scheduler', 'pytorch.reg-scheduler-coseno', 'pytorch.reg-scheduler-onecycle', 'pytorch.reg-scheduler-plateau']],
+  ['fermare l’addestramento quando non migliora', ['pytorch.addestra-early-stopping', 'pytorch.reg-early-stopping-pesi']],
+  ['dapper join c#', ['dbcodice.cs-dapper-multimappa']],
+  ['hibernate entità java', ['dbcodice.java-jpa-config', 'dbcodice.java-jpa-entita']],
+  ['pool di connessioni hikari', ['dbcodice.java-pool-hikari']],
+  ['mongodb con node collegarsi', ['dbcodice.node-mongo-connetti']],
+]
+
 // ---------- dati veri e indice (una volta sola) ----------
 const t0 = performance.now()
 const costruito = await costruisci({ scrivi: false, bozza: true })
@@ -331,10 +536,11 @@ if (dati) {
   tempoIndice = performance.now() - t1
 }
 
-const accettabili = (atteso) => (typeof atteso === 'string' ? [atteso] : Array.isArray(atteso) ? atteso : atteso.tutti)
-// Posto (1…) della voce attesa; 0 se non c’è. Con `tutti`: il posto della peggiore.
+const accettabili = (atteso) => (typeof atteso === 'string' ? [atteso] : Array.isArray(atteso) ? atteso : atteso.tutti ?? [])
+// Posto (1…) della voce attesa; 0 se non c’è. Con `tutti`: il posto della peggiore. Con `cat`: la prima voce di quel catalogo.
 function posto(r, atteso) {
   const ids = r.voci.map((x) => x.v.id)
+  if (atteso.cat) return r.voci.findIndex((x) => x.v.cat === atteso.cat) + 1
   if (atteso.tutti) {
     const posti = atteso.tutti.map((id) => ids.indexOf(id) + 1)
     return posti.includes(0) ? 0 : Math.max(...posti)
@@ -343,13 +549,15 @@ function posto(r, atteso) {
   return at + 1
 }
 
+// «vecchie»: le domande di prima dell’ondata 7 (non devono peggiorare); «nuove»: quelle dell’ondata 7.
+const TUTTE = [...DOMANDE.map(([q, a, o = {}]) => [q, a, o, 'vecchie']), ...NUOVE.map(([q, a, o = {}]) => [q, a, o, 'nuove'])]
 const esiti = []
 if (indice) {
-  for (const [q, atteso, opz = {}] of DOMANDE) {
+  for (const [q, atteso, opz = {}, gruppo] of TUTTE) {
     const t = performance.now()
     const r = cerca(indice, q)
     const ms = performance.now() - t
-    esiti.push({ q, atteso, opz, posto: posto(r, atteso), ms, vicine: r.vicine, primi: r.voci.slice(0, 5).map((x) => x.v.id) })
+    esiti.push({ q, atteso, opz, gruppo, posto: posto(r, atteso), ms, vicine: r.vicine, primi: r.voci.slice(0, 5).map((x) => x.v.id) })
   }
 }
 const descrivi = (e) => `«${e.q}» → ${e.posto ? `${e.posto}°` : 'assente'}${e.vicine ? ' (vicine)' : ''}; attesa ${JSON.stringify(e.atteso)}; primi: ${e.primi.join(', ')}`
@@ -363,29 +571,43 @@ test('i dati veri si caricano e l’indice si costruisce', () => {
 
 test('gli id attesi esistono e coprono tutti i cataloghi', () => {
   const ids = new Set(dati.voci.map((v) => v.id))
-  const mancanti = DOMANDE.flatMap(([q, atteso]) => accettabili(atteso).filter((id) => !ids.has(id)).map((id) => `«${q}»: ${id}`))
+  const mancanti = TUTTE.flatMap(([q, atteso]) => accettabili(atteso).filter((id) => !ids.has(id)).map((id) => `«${q}»: ${id}`))
   assert.deepEqual(mancanti, [], 'id attesi che non esistono più nei contenuti')
-  const coperti = new Set(DOMANDE.flatMap(([, atteso]) => accettabili(atteso).map((id) => id.split('.')[0])))
+  const cataloghi = new Set(dati.cataloghi.map((c) => c.id))
+  const senzaCatalogo = TUTTE.filter(([, atteso]) => atteso.cat && !cataloghi.has(atteso.cat)).map(([q]) => q)
+  assert.deepEqual(senzaCatalogo, [], 'domande che aspettano un catalogo che non esiste')
+  const coperti = new Set(TUTTE.flatMap(([, atteso]) => [...accettabili(atteso).map((id) => id.split('.')[0]), ...(atteso.cat ? [atteso.cat] : [])]))
   const scoperti = dati.cataloghi.map((c) => c.id).filter((c) => !coperti.has(c))
   assert.deepEqual(scoperti, [], 'cataloghi senza nessuna domanda')
-  assert.ok(DOMANDE.length >= 120, `servono almeno 120 domande, sono ${DOMANDE.length}`)
-  assert.ok(DOMANDE.filter((d) => d[2]?.tipo === 'refuso').length >= 10, 'servono almeno 10 domande con refusi')
-  assert.ok(DOMANDE.filter((d) => d[2]?.tipo === 'prefisso').length >= 10, 'servono almeno 10 domande con prefisso')
+  assert.ok(DOMANDE.length >= 120, `servono almeno 120 domande vecchie, sono ${DOMANDE.length}`)
+  assert.ok(NUOVE.length >= 150, `servono almeno 150 domande nuove, sono ${NUOVE.length}`)
+  assert.ok(TUTTE.filter((d) => d[2]?.tipo === 'refuso').length >= 10, 'servono almeno 10 domande con refusi')
+  assert.ok(TUTTE.filter((d) => d[2]?.tipo === 'prefisso').length >= 10, 'servono almeno 10 domande con prefisso')
 })
 
-test('almeno il 95% delle domande trova la voce giusta fra i primi 5', () => {
-  const n = esiti.length
-  const entro = (k) => esiti.filter((e) => e.posto > 0 && e.posto <= k).length
-  const pc = (x) => `${((100 * x) / n).toFixed(1)}%`
-  console.log(`  ${n} domande: primo posto ${pc(entro(1))}, primi 3 ${pc(entro(3))}, primi 5 ${pc(entro(5))}`)
+test('almeno il 95% delle domande trova la voce giusta fra i primi 5 (le vecchie non peggiorano)', () => {
+  const misure = {}
+  for (const gruppo of ['vecchie', 'nuove', 'tutte']) {
+    const parte = gruppo === 'tutte' ? esiti : esiti.filter((e) => e.gruppo === gruppo)
+    const n = parte.length
+    const entro = (k) => parte.filter((e) => e.posto > 0 && e.posto <= k).length
+    const pc = (x) => `${((100 * x) / n).toFixed(1)}%`
+    misure[gruppo] = { n, e1: entro(1), e5: entro(5) }
+    console.log(`  ${gruppo}: ${n} domande: primo posto ${pc(entro(1))}, primi 3 ${pc(entro(3))}, primi 5 ${pc(entro(5))}`)
+  }
   for (const tipo of ['refuso', 'prefisso', 'inglese', 'parlato']) {
     const parte = esiti.filter((e) => e.opz.tipo === tipo)
     console.log(`    ${tipo}: ${parte.filter((e) => e.posto > 0 && e.posto <= 5).length}/${parte.length} fra i primi 5`)
   }
-  if (process.env.DETTAGLIO) for (const e of esiti) console.log(`    ${String(e.posto || '-').padStart(2)} ${descrivi(e)}`)
+  if (process.env.DETTAGLIO) for (const e of esiti) console.log(`    ${String(e.posto || '-').padStart(2)} ${e.gruppo === 'nuove' ? '+' : ' '} ${descrivi(e)}`)
   const fuori = esiti.filter((e) => !(e.posto > 0 && e.posto <= 5))
   if (fuori.length) console.log(`  fuori dai primi 5:\n    ${fuori.map(descrivi).join('\n    ')}`)
-  assert.ok(entro(5) / n >= 0.95, `solo ${entro(5)}/${n} fra i primi 5`)
+  const { vecchie, nuove, tutte } = misure
+  assert.ok(tutte.e5 / tutte.n >= 0.95, `solo ${tutte.e5}/${tutte.n} fra i primi 5`)
+  assert.ok(nuove.e5 / nuove.n >= 0.95, `domande nuove: solo ${nuove.e5}/${nuove.n} fra i primi 5`)
+  // Prima dell’ondata 7: 99,2% fra i primi 5 e 86,3% al primo posto su 263 domande.
+  assert.ok(vecchie.e5 / vecchie.n >= 0.985, `domande vecchie: solo ${vecchie.e5}/${vecchie.n} fra i primi 5`)
+  assert.ok(vecchie.e1 / vecchie.n >= 0.8, `domande vecchie: solo ${vecchie.e1}/${vecchie.n} al primo posto`)
 })
 
 test('le domande importanti trovano la voce fra i primi 3', () => {
@@ -402,7 +624,7 @@ test('un titolo identico alla domanda viene per primo (anche nella tavolozza, ch
   for (const t of campione) {
     const r = cerca(indice, t, {}, { quante: 7 })
     const primo = r.voci[0]?.v
-    const pulito = (s) => s.normalize('NFD').replace(/[^p{L}p{N}#+]+/gu, ' ').trim().toLowerCase()
+    const pulito = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}#+]+/gu, ' ').trim().toLowerCase()
     if (!primo || pulito(primo.t) !== pulito(t)) male.push(`«${t}» → ${primo ? `«${primo.t}» (${primo.id})` : 'niente'}`)
   }
   console.log(`  ${campione.length} titoli cercati così come sono`)
@@ -418,7 +640,7 @@ test('un refuso con altre parole giuste mostra subito le voci giuste e propone l
 
 test('una ricerca sull’indice vero resta sotto i 60 ms in media', () => {
   // Un secondo giro: il primo ha già scaldato il motore JIT.
-  const tempi = DOMANDE.map(([q]) => { const t = performance.now(); cerca(indice, q); return performance.now() - t })
+  const tempi = TUTTE.map(([q]) => { const t = performance.now(); cerca(indice, q); return performance.now() - t })
   const media = tempi.reduce((a, b) => a + b, 0) / tempi.length
   const peggiore = Math.max(...tempi)
   console.log(`  ${tempi.length} ricerche: media ${media.toFixed(1)} ms, peggiore ${peggiore.toFixed(1)} ms`)

@@ -17,7 +17,7 @@
 // Il confronto con l’uscita attesa, `atteso: errore` e `uscita: varia` li gestisce prova.mjs.
 
 import { spawn, spawnSync } from 'node:child_process'
-import { existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { availableParallelism, homedir, tmpdir } from 'node:os'
 import { dirname, join, normalize } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -421,3 +421,21 @@ export function codiceLeggibile(codice) {
 }
 
 export const scrivi = (file, testo) => { mkdirSync(dirname(file), { recursive: true }); writeFileSync(file, testo) }
+
+// ─────────────────────────────── file campione (ondata 7) ───────────────────────────────
+
+// File campione per gli esempi dei cataloghi di documenti, dati e database (rubrica.csv,
+// rubrica.xlsx, rubrica.pdf, foto.jpg…): strumenti/prova-ambiente/campioni/, generati da
+// genera-campioni.py. Ogni esempio di questi cataloghi li trova COPIATI nella sua cartella di
+// lavoro (può leggerli, modificarli e sovrascriverli senza toccare gli originali).
+export const cartellaCampioni = join(ambiente, 'campioni')
+export const CATALOGHI_CON_CAMPIONI = new Set(['pdf', 'excel', 'office', 'xml', 'immagini', 'archivi', 'md', 'numpy', 'pandas', 'pytorch', 'dbcodice'])
+
+export function copiaCampioni(el, cartella) {
+  if (!CATALOGHI_CON_CAMPIONI.has(el.catalogo) || !existsSync(cartellaCampioni)) return
+  for (const f of readdirSync(cartellaCampioni)) {
+    if (/^(genera|LEGGIMI)/i.test(f)) continue
+    const dove = join(cartella, f)
+    if (!existsSync(dove)) copyFileSync(join(cartellaCampioni, f), dove)
+  }
+}

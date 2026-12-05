@@ -7,7 +7,7 @@ intro: Import ed export di valori e di tipi, moduli ES e CommonJS, risoluzione d
 ## Esportare e importare tra file {#esporta-importa}
 sintassi: import { nome } from 'percorso' · export function nome() { … }
 cosa: Un file con `import` o `export` è un modulo: ha il suo ambito e mostra agli altri solo ciò che esporti.
-cerca: import export modulo ES module named export esportare importare percorso file
+cerca: import export modulo ES module named export esportare importare percorso file TS2306
 concetto: modulo.importa-nome
 livello: base
 prova: esegui
@@ -72,7 +72,7 @@ Ciao, Anna
 ## Importare solo un tipo {#import-type}
 sintassi: import type { Nome } from 'percorso'
 cosa: L’import con `type` porta solo tipi: sparisce dal JavaScript prodotto, e non c’è rischio di caricare codice inutile.
-cerca: import type solo tipi elisione rimuove interfaccia type-only modulo importazione tipi
+cerca: import type solo tipi elisione rimuove interfaccia type-only modulo importazione tipi TS1361
 concetto: modulo.importa-solo-tipi
 livello: base
 prova: esegui
@@ -141,7 +141,7 @@ console.log(inspect({ a: { b: 1 } }, opzioni))
 ## Obbligare a marcare i tipi con type {#verbatim-module-syntax}
 sintassi: "verbatimModuleSyntax": true
 cosa: Gli import restano come li scrivi: solo quelli marcati `type` vengono tolti. Così il codice emesso è prevedibile.
-cerca: verbatimModuleSyntax importsNotUsedAsValues isolatedModules elisione import type opzione tsconfig
+cerca: verbatimModuleSyntax importsNotUsedAsValues isolatedModules elisione import type opzione tsconfig TS1484
 livello: medio
 prova: sintassi
 da: TypeScript 5.0
@@ -178,7 +178,7 @@ sintassi: await import('percorso')
 cosa: `import()` come funzione restituisce una promessa con il modulo: carica codice solo al momento dell’uso e il tipo resta corretto.
 cerca: import dinamico lazy loading code splitting import() await modulo condizionale
 concetto: modulo.importa-dinamico
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.esporta-importa
 
@@ -239,7 +239,7 @@ true
 sintassi: "type": "module"
 cosa: Nel `package.json` fa trattare i file `.js` come moduli ES; senza, Node li legge come CommonJS.
 cerca: package.json type module commonjs esm estensione .mjs .cjs .mts .cts formato
-livello: medio
+livello: base
 prova: sintassi
 vedi: ts.module-resolution-nodenext
 
@@ -261,7 +261,7 @@ prova: sintassi
 da: TypeScript 5.0
 vedi: ts.module-resolution-nodenext
 
-Il codice prodotto non gira direttamente in Node: sarà il bundler a unire e riscrivere gli import.
+Il codice prodotto non gira direttamente in Node: sarà il bundler a unire e riscrivere gli import. In TypeScript 7 `bundler` è già il valore predefinito, tranne quando `module` è uno dei valori `node…` (come `nodenext`).
 
 ```json
 {
@@ -276,7 +276,7 @@ Il codice prodotto non gira direttamente in Node: sarà il bundler a unire e ris
 ## Configurare i moduli per il codice di Node {#module-resolution-nodenext}
 sintassi: "module": "nodenext"
 cosa: Segue le regole di Node: formato deciso da `package.json` e dall’estensione, e import relativi con l’estensione scritta.
-cerca: module nodenext node16 risoluzione import estensione .js esm cjs opzione tsconfig node
+cerca: module nodenext node16 risoluzione import estensione .js esm cjs tsconfig TS2835
 livello: medio
 prova: sintassi
 vedi: ts.module-resolution-bundler, ts.estensione-import
@@ -292,22 +292,23 @@ Negli import scrivi `./util.js` anche se il file è `util.ts`: TypeScript lo ass
 }
 ```
 
-## Importare file con estensione .ts {#estensione-import}
-sintassi: "rewriteRelativeImportExtensions": true
-cosa: Permette di scrivere `./util.ts` negli import: `tsc` lo riscrive in `./util.js` nei file prodotti, e `node` esegue gli stessi sorgenti.
-cerca: estensione .ts import allowImportingTsExtensions rewriteRelativeImportExtensions riscrive tsc node
-livello: avanzato
+## Permettere import con estensione .ts {#estensione-import}
+sintassi: "allowImportingTsExtensions": true
+cosa: Con `noEmit` l’opzione lascia scrivere `./util.ts` negli import: serve quando a eseguire il codice è Node o un bundler e `tsc` si limita a controllare.
+cerca: allowImportingTsExtensions estensione .ts import TS5097 noEmit node bundler
+livello: medio
 prova: sintassi
-da: TypeScript 5.7
-vedi: ts.module-resolution-nodenext, ts.node-esegui-ts
+da: TypeScript 5.0
+vedi: ts.rewrite-estensioni, ts.import-estensione-ts, ts.module-resolution-nodenext
 
-Con `noEmit` serve invece `allowImportingTsExtensions`, che lascia scrivere l’estensione senza riscriverla.
+Senza l’opzione l’errore è TS5097. Per far produrre a `tsc` i file `.js` con gli import riscritti serve invece `rewriteRelativeImportExtensions`.
 
 ```json
 {
   "compilerOptions": {
     "module": "nodenext",
-    "rewriteRelativeImportExtensions": true
+    "noEmit": true,
+    "allowImportingTsExtensions": true
   }
 }
 ```
@@ -320,7 +321,7 @@ livello: medio
 prova: sintassi
 vedi: ts.module-resolution-bundler
 
-`paths` serve solo al controllo dei tipi e non riscrive gli import: bundler o runtime devono conoscere lo stesso alias.
+`paths` serve solo al controllo dei tipi e non riscrive gli import: bundler o runtime devono conoscere lo stesso alias. In TypeScript 7 `baseUrl` è stato tolto: i percorsi di `paths` partono da `./`, relativi al `tsconfig.json`.
 
 ```json
 {
@@ -335,7 +336,7 @@ vedi: ts.module-resolution-bundler
 ## Importare un file JSON {#import-json}
 sintassi: "resolveJsonModule": true
 cosa: Con questa opzione `import dati from './dati.json' with { type: 'json' }` ottiene un tipo ricavato dal contenuto del file.
-cerca: json import resolveJsonModule file json tipizzato with type json attributi importazione
+cerca: json import resolveJsonModule file json tipizzato with type json attributi importazione TS2732
 livello: medio
 prova: sintassi
 vedi: ts.module-resolution-nodenext, ts.ricetta-risposta-json

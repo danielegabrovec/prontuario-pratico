@@ -1,7 +1,7 @@
 ---
 argomento: oggetti
 titolo: Oggetti e classi
-intro: Oggetti letterali, Object.*, copie, getter e setter, classi, campi privati ed ereditarietà.
+intro: Oggetti letterali, Object.*, copie, getter e setter, classi, campi privati ed ereditarietà. Per mixin, statici e tecniche avanzate vedi «Classi: modelli e tecniche».
 ---
 
 ## Creare un oggetto {#oggetto-crea}
@@ -81,7 +81,7 @@ console.log(contatto, senzaEta)
 { nome: 'Luca', eta: 41 } { nome: 'Luca' }
 ```
 
-## Proprietà abbreviate {#oggetto-abbreviato}
+## Abbreviare le proprietà di un oggetto {#oggetto-abbreviato}
 sintassi: { nome, eta } al posto di { nome: nome, eta: eta }
 cosa: Se la variabile ha lo stesso nome della chiave, scrivi il nome una sola volta. Vale anche per i metodi: `saluta() { … }`.
 cerca: shorthand abbreviazione scorciatoia chiave uguale variabile metodo breve
@@ -99,7 +99,7 @@ console.log(persona.saluta(), persona.eta)
 Ciao, sono Sara 29
 ```
 
-## Chiavi calcolate {#oggetto-chiave-calcolata}
+## Calcolare il nome di una chiave {#oggetto-chiave-calcolata}
 sintassi: { [espressione]: valore }
 cosa: Le parentesi quadre nella definizione usano il risultato di un’espressione come nome della chiave. Utile per costruire oggetti da dati dinamici.
 cerca: computed property chiave dinamica variabile nome costruire parentesi quadre
@@ -143,6 +143,7 @@ console.log(conto.versa(50).saldo)
 sintassi: Object.hasOwn(oggetto, 'chiave') · 'chiave' in oggetto
 cosa: `Object.hasOwn` dice se la chiave è propria dell’oggetto, anche con valore `undefined`. Confrontare con `undefined` non distingue i due casi.
 cerca: esiste chiave hasOwn in operatore controllare presente proprietà undefined
+concetto: mappa.contiene-chiave
 livello: base
 da: ES2022
 vedi: js.prototipo-propria, js.oggetto-leggi
@@ -298,12 +299,12 @@ console.log(opzioni, predefiniti)
 { lingua: 'it', tema: 'scuro' } { lingua: 'it', tema: 'chiaro' }
 ```
 
-## Limiti di structuredClone {#structuredclone-limiti}
+## Conoscere i limiti di structuredClone {#structuredclone-limiti}
 sintassi: structuredClone(valore)
 cosa: Le funzioni non si possono copiare e lanciano `DataCloneError`. Le istanze di classe diventano oggetti semplici: perdono prototipo e metodi.
 cerca: structuredClone errore funzione classe prototipo DataCloneError metodi persi
 livello: avanzato
-vedi: js.copia-profonda
+vedi: js.copia-profonda, js.json-copia-confronto
 
 ```js
 class Punto { constructor(x) { this.x = x } }
@@ -324,6 +325,7 @@ DataCloneError
 sintassi: Object.freeze(oggetto)
 cosa: Rende l’oggetto immutabile: non si aggiungono, tolgono o cambiano proprietà. Nei moduli (modalità strict) il tentativo lancia `TypeError`. Il blocco è solo superficiale.
 cerca: freeze immutabile congelare costante isFrozen sola lettura bloccare
+concetto: oggetto.congela
 livello: medio
 vedi: js.enum-freeze, js.object-seal
 
@@ -385,7 +387,7 @@ console.log(Object.getOwnPropertyDescriptor(contatto, 'id').writable)
 false
 ```
 
-## Ordine delle chiavi di un oggetto {#oggetto-ordine-chiavi}
+## Prevedere l’ordine delle chiavi di un oggetto {#oggetto-ordine-chiavi}
 sintassi: Object.keys(oggetto)
 cosa: Le chiavi che sono numeri interi vengono per prime, in ordine crescente; poi le altre, nell’ordine di inserimento. Se l’ordine conta usa una `Map`.
 cerca: ordine chiavi numeri interi inserimento sorted keys sorpresa map
@@ -407,7 +409,7 @@ cosa: Trasforma un oggetto in testo JSON. `undefined` e le funzioni vengono omes
 cerca: JSON stringify serializzare oggetto testo indentare pretty print replacer toJSON salvare
 concetto: json.in-testo
 livello: base
-vedi: js.json-parse, js.classe-to-string
+vedi: js.json-parse, js.classe-to-string, js.json-indentazione, js.json-replacer-funzione
 ex: rp:js/14#1
 
 ```js
@@ -434,7 +436,7 @@ cosa: Trasforma un testo JSON in valori JavaScript. Se il testo non è JSON vali
 cerca: JSON parse leggere deserializzare testo oggetto reviver SyntaxError non valido
 concetto: json.da-testo
 livello: base
-vedi: js.json-stringify, js.catch-senza-variabile
+vedi: js.json-stringify, js.catch-senza-variabile, js.json-reviver-date, js.json-errore-parse
 ex: rp:js/14#2
 
 ```js
@@ -454,7 +456,7 @@ try {
 SyntaxError
 ```
 
-## Getter in un oggetto {#oggetto-getter}
+## Calcolare una proprietà con un getter {#oggetto-getter}
 sintassi: { get nome() { return … }, set nome(valore) { … } }
 cosa: Un getter si legge come una proprietà ma esegue una funzione: calcola il valore al momento. Senza setter la proprietà è di sola lettura.
 cerca: get set accessor proprietà calcolata sola lettura letterale
@@ -475,7 +477,7 @@ console.log(rettangolo.area)
 30
 ```
 
-## Una struttura dati semplice {#oggetto-struttura}
+## Definire una struttura dati semplice {#oggetto-struttura}
 sintassi: const creaPunto = (x, y) => ({ x, y })
 cosa: Per dati senza comportamento serve solo un oggetto letterale creato da una funzione. Le parentesi attorno alle graffe dicono che è un oggetto e non il corpo della freccia.
 cerca: record struttura dati funzione fabbrica factory struct tupla oggetto semplice
@@ -517,7 +519,7 @@ console.log(c, typeof Contatto)
 Contatto { nome: 'senza nome' } function
 ```
 
-## Il costruttore di una classe {#classe-costruttore}
+## Inizializzare un oggetto con il costruttore {#classe-costruttore}
 sintassi: class Nome { constructor(parametri) { this.campo = … } }
 cosa: `constructor` viene eseguito a ogni `new` e inizializza l’istanza. Ce ne può essere uno solo per classe.
 cerca: constructor costruttore inizializzare this new parametri istanza
@@ -540,12 +542,12 @@ console.log(new Contatto('Giulia', 'giulia@example.com'))
 Contatto { nome: 'Giulia', email: 'giulia@example.com' }
 ```
 
-## Campi di classe {#classe-campi}
+## Dichiarare i campi di una classe {#classe-campi}
 sintassi: class Nome { campo = valorePredefinito }
 cosa: I campi dichiarati nel corpo della classe nascono a ogni `new`, prima del costruttore (nelle classi figlie, dopo `super()`). Servono per i valori predefiniti e per le frecce che ricordano `this`.
 cerca: campo field proprietà istanza valore predefinito inizializzatore freccia this
 livello: medio
-vedi: js.classe-costruttore, js.classe-privato
+vedi: js.classe-costruttore, js.classe-privato, js.classe-metodo-freccia
 
 ```js
 class Carrello {
@@ -562,7 +564,7 @@ console.log(carrello.prodotti)
 [ 'latte' ]
 ```
 
-## Metodi di una classe {#classe-metodo}
+## Scrivere i metodi di una classe {#classe-metodo}
 sintassi: class Nome { metodo(parametri) { … } }
 cosa: I metodi si scrivono senza `function`, sono condivisi da tutte le istanze (stanno nel prototipo) e usano `this`. Restituire `this` permette di concatenare le chiamate.
 cerca: metodo method this concatenare fluent chaining istanza prototipo
@@ -586,13 +588,13 @@ console.log(new Totale().aggiungi(5).aggiungi(7).somma)
 12
 ```
 
-## Campi e metodi privati {#classe-privato}
+## Nascondere campi e metodi con # {#classe-privato}
 sintassi: class Nome { #campo = 0; #metodo() { … } }
 cosa: Il prefisso `#` rende il nome visibile solo dentro la classe: da fuori leggerlo è un errore di sintassi. È una privacy vera, non una convenzione.
 cerca: privato private hash incapsulamento nascosto campo # metodo privato
 concetto: oggetto.privato
 livello: medio
-vedi: js.classe-getter-setter, js.classe-privato-in
+vedi: js.classe-getter-setter, js.classe-privato-in, js.classe-privato-invisibile
 ex: pl:javascript/js-cap7-classi-oop#3
 
 ```js
@@ -630,13 +632,13 @@ console.log(Token.valido(new Token()), Token.valido({}))
 true false
 ```
 
-## Metodi e campi statici {#classe-static}
+## Definire metodi e campi statici {#classe-static}
 sintassi: class Nome { static campo = …; static metodo() { … } }
 cosa: Ciò che è `static` appartiene alla classe, non alle istanze: si chiama come `Nome.metodo()`. Serve per utilità e costruttori alternativi.
 cerca: static statico metodo classe factory costruttore alternativo contatore
 concetto: oggetto.metodo-statico
 livello: medio
-vedi: js.classe-static-blocco
+vedi: js.classe-static-blocco, js.classe-fabbrica-statica, js.classe-statici-ereditati
 
 ```js
 class Contatto {
@@ -655,7 +657,7 @@ console.log(Contatto.da('Paolo,paolo@example.com'), Contatto.creati)
 Contatto { nome: 'Paolo', email: 'paolo@example.com' } 1
 ```
 
-## Blocco di inizializzazione statico {#classe-static-blocco}
+## Inizializzare una classe con un blocco static {#classe-static-blocco}
 sintassi: class Nome { static { … } }
 cosa: Un blocco `static { … }` gira una volta, quando la classe viene definita. Serve per inizializzazioni che non stanno in una sola espressione.
 cerca: static block inizializzazione classe una volta setup tabella
@@ -677,7 +679,7 @@ console.log(Colori.elenco)
 [ 'ROSSO', 'VERDE' ]
 ```
 
-## Getter e setter in una classe {#classe-getter-setter}
+## Definire getter e setter in una classe {#classe-getter-setter}
 sintassi: get nome() { … } · set nome(valore) { … }
 cosa: Il getter espone un valore calcolato, il setter intercetta le assegnazioni e può validarle. Si usano come proprietà normali, senza parentesi.
 cerca: getter setter accessor proprietà validazione calcolata get set
@@ -822,7 +824,7 @@ cosa: Si può estendere `Array`, `Map`, `Error` e altri tipi nativi aggiungendo 
 cerca: extends Array Map sottoclasse tipo nativo aggiungere metodi pila estensione
 concetto: oggetto.estensione
 livello: avanzato
-vedi: js.classe-extends, js.errore-classe
+vedi: js.classe-extends, js.errore-classe, js.classe-species, js.classe-estendi-map
 
 ```js
 class Pila extends Array {
@@ -836,10 +838,11 @@ console.log(pila.cima(), pila.length, pila.map((n) => n * 2) instanceof Pila)
 3 3 true
 ```
 
-## Classe astratta con new.target {#classe-new-target}
+## Impedire di istanziare una classe astratta {#classe-new-target}
 sintassi: new.target
 cosa: Dentro il costruttore `new.target` è la classe chiamata con `new`. Confrontandolo con la classe madre puoi impedire di istanziarla direttamente.
 cerca: astratta abstract new.target impedire istanziare classe base costruttore
+concetto: oggetto.classe-astratta
 livello: avanzato
 vedi: js.classe-extends
 
@@ -861,4 +864,94 @@ try {
 ```uscita
 true
 Forma è astratta
+```
+
+## Verificare se un oggetto è vuoto {#oggetto-vuoto}
+sintassi: Object.keys(oggetto).length === 0
+cosa: Un oggetto `{}` è truthy, quindi `if (oggetto)` non è sufficiente: conta le chiavi proprie con `Object.keys`. Lo stesso controllo vale per un array vuoto, che ha zero chiavi.
+cerca: oggetto vuoto empty object isEmpty keys length controllare senza proprietà
+concetto: mappa.vuota
+livello: base
+vedi: js.object-keys, js.trappola-array-vuoto
+
+```js
+const eVuoto = (oggetto) => Object.keys(oggetto).length === 0
+console.log(eVuoto({}), eVuoto({ nome: 'Anna' }), eVuoto([]))
+console.log(Boolean({}))
+```
+
+```uscita
+true false true
+true
+```
+
+## Invertire chiavi e valori di un oggetto {#oggetto-inverti}
+sintassi: Object.fromEntries(Object.entries(oggetto).map(([chiave, valore]) => [valore, chiave]))
+cosa: Scambia ogni coppia da `[chiave, valore]` a `[valore, chiave]` e ricostruisce l’oggetto. Se due chiavi hanno lo stesso valore, nel risultato resta solo l’ultima.
+cerca: invertire scambiare chiavi valori reverse lookup dizionario inverso entries fromEntries
+concetto: mappa.inverti
+livello: medio
+vedi: js.oggetto-trasforma-valori, js.object-from-entries
+
+```js
+const sigle = { it: 'Italia', fr: 'Francia', es: 'Spagna' }
+const inverso = Object.fromEntries(
+  Object.entries(sigle).map(([chiave, valore]) => [valore, chiave]),
+)
+console.log(inverso)
+console.log(inverso.Francia)
+```
+
+```uscita
+{ Italia: 'it', Francia: 'fr', Spagna: 'es' }
+fr
+```
+
+## Unire due oggetti in profondità {#oggetto-merge-profondo}
+sintassi: unisci(base, aggiunte) // ricorsiva sugli oggetti annidati
+cosa: Lo spread `{ ...a, ...b }` sostituisce un intero oggetto annidato. Con una funzione ricorsiva unisci invece livello per livello e tieni le chiavi che `aggiunte` non nomina. L’originale non cambia.
+cerca: deep merge unire annidati ricorsiva configurazione predefiniti opzioni lodash merge spread
+livello: avanzato
+vedi: js.spread-oggetto, js.pattern-opzioni, js.fn-annidato-immutabile
+
+```js
+const eOggetto = (v) => typeof v === 'object' && v !== null && !Array.isArray(v)
+function unisci(base, aggiunte) {
+  const risultato = { ...base }
+  for (const [chiave, valore] of Object.entries(aggiunte)) {
+    risultato[chiave] =
+      eOggetto(valore) && eOggetto(base[chiave]) ? unisci(base[chiave], valore) : valore
+  }
+  return risultato
+}
+const predefinite = { tema: { colore: 'blu', font: 'serif' }, lingua: 'it' }
+console.log(unisci(predefinite, { tema: { colore: 'rosso' } }))
+console.log(predefinite.tema.colore)
+```
+
+```uscita
+{ tema: { colore: 'rosso', font: 'serif' }, lingua: 'it' }
+blu
+```
+
+## Confrontare due oggetti in profondità {#oggetto-uguale-profondo}
+sintassi: isDeepStrictEqual(a, b)
+cosa: `util.isDeepStrictEqual` di Node confronta contenuto e tipi di oggetti, array, date, `Map` e `Set`, senza badare all’ordine delle chiavi. Il trucco con `JSON.stringify` invece dipende da quell’ordine.
+cerca: deep equal uguaglianza profonda isDeepStrictEqual isEqual confrontare oggetti array date node util
+concetto: operatore.uguaglianza-profonda
+livello: medio
+vedi: js.confronta-oggetti, js.assert-deep-equal, js.json-chiavi-ordinate
+
+```js
+import { isDeepStrictEqual } from 'node:util'
+
+const a = { nome: 'Anna', tag: ['a', 'b'], quando: new Date(0) }
+const b = { quando: new Date(0), tag: ['a', 'b'], nome: 'Anna' }
+console.log(a === b, JSON.stringify(a) === JSON.stringify(b))
+console.log(isDeepStrictEqual(a, b), isDeepStrictEqual(a, { ...b, nome: 'Marco' }))
+```
+
+```uscita
+false false
+true false
 ```

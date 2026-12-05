@@ -66,7 +66,7 @@ const pronto = () => (avvio ??= avvia())
 const liberi = []
 let creati = 0
 
-async function prendi() {
+export async function prendi() {
   const s = await pronto()
   const nome = liberi.pop() ?? `lavoro_${++creati}`
   const k = await mysql.createConnection({ host: '127.0.0.1', port: s.porta, user: 'root', multipleStatements: true })

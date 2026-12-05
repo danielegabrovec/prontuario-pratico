@@ -119,6 +119,7 @@ cerca: match case switch scelta valore costante comando alternativa underscore 3
 concetto: condizione.switch
 livello: medio
 da: Python 3.10
+vedi: py.cond-match-pattern, py.match-costanti
 
 Non c’è «caduta» nel caso successivo: si esegue un solo `case`, senza `break`.
 
@@ -144,6 +145,7 @@ cerca: match pattern structural pattern matching destrutturare guardia sequenza 
 concetto: condizione.pattern-matching
 livello: avanzato
 da: Python 3.10
+vedi: py.match-cattura, py.match-mappa, py.match-classe
 
 ```python
 def descrivi(dato):

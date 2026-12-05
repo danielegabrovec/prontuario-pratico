@@ -1,0 +1,1350 @@
+{
+  "pdf.r-py-reportlab": {
+    "impronta": "f720371372ec7eec30b2911c2bde1910bd9e770e7f580e607a1f877fba1aa002",
+    "stato": "eseguito",
+    "uscita": "Ciao dal PDF",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-fpdf": {
+    "impronta": "767bdeca7ec63e6bb4b7b241e166010e3528d757f469d7a10bfecc5978cfdb5b",
+    "stato": "eseguito",
+    "uscita": "Rubrica con fpdf2",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-js-crea": {
+    "impronta": "ffd5431733d1f8972bfaf45e5f7f69c64b83ff21adcad53296308b012906a153",
+    "stato": "eseguito",
+    "uscita": "1 pagina",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-cs-crea": {
+    "impronta": "3e3b7a3251473a53c258975da8f642926c6ce50a63adf8fbd4296073cfa37e3b",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-java-crea": {
+    "impronta": "22fd349dadf9e8db490416b7159324caed5aa7378e43fb2c352ffc7272b9b848",
+    "stato": "eseguito",
+    "uscita": "1 pagina",
+    "avvisi": "2026-12-05T21:25:30.097196800Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-go-crea": {
+    "impronta": "1edde25b4c43a62c3602ef6ae0549c5c56b5e38e4e47479e3ecb43f3a62108b3",
+    "stato": "eseguito",
+    "uscita": "<nil> 1",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-rust-crea": {
+    "impronta": "9fa6b1f967a5c134ce36bffe73a93ba9ceb3940f1a172005794ec106a597bdb3",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-report": {
+    "impronta": "2755a264160e50e29a537e90f1006637adf763743d46fb26f40c64618eb4fcf4",
+    "stato": "eseguito",
+    "uscita": "True 78 True",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-unisci": {
+    "impronta": "877460fc608efc4e97e49cef44891a3f5347abc3fad0328c1dae3f4ade29c81f",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-js-unisci": {
+    "impronta": "753acb5dc5b4592f4784ede7b00111132913b3b9d7cdc2bad3fc03a6c765c4b2",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-java-unisci": {
+    "impronta": "8e2b15f22fb93abfc92135c2f6351c285e6f3a6ffcabb8a82aa9d0424fb89e24",
+    "stato": "eseguito",
+    "uscita": "true",
+    "avvisi": "2026-12-05T21:25:30.103196200Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-go-unisci": {
+    "impronta": "205682f62700a3b543056cb3fd5d5442d681b2c2156d336d29a0e91c2f87a8c9",
+    "stato": "eseguito",
+    "uscita": "<nil> 3",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-cs-unisci": {
+    "impronta": "45c4c08554b359da4b70db6f3799f7d2c76b9d95a2bf25e8aa400cd2b4ad1fc3",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-dividi": {
+    "impronta": "7531441f4fdc5259fea123b60a4587b2ca2982ea4ee7dc20b45bfbb66b742542",
+    "stato": "eseguito",
+    "uscita": "pagina-1.pdf\npagina-2.pdf",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-ruota": {
+    "impronta": "88fe4fb0ba6830623af0af2b78dcf42c8a4fc51dbeb444c4292c89a1ad5910aa",
+    "stato": "eseguito",
+    "uscita": "[90, 90]",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-filigrana": {
+    "impronta": "e0efb2da4f400be42591c1bda6ad54aaed6d35ba87a18a80ebedb9b2886a44df",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-cifra": {
+    "impronta": "1de1564d7a2799a83c9284c50ed2c19aa86ac11a464cb74c9ecfea1f696ee178",
+    "stato": "eseguito",
+    "uscita": "True True 2",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-metadati": {
+    "impronta": "4bf88133b8da5a053161e2af28d4b4d596ef64e4a8ae1f8c7025b871c4b49c74",
+    "stato": "eseguito",
+    "uscita": "Rubrica 2027 | Anna Bianchi",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-py-modulo": {
+    "impronta": "afe719d0b51c786e6ddf2ef040af745d95bc80c409cd2e4a379fbfcb41054fc8",
+    "stato": "eseguito",
+    "uscita": "Anna anna@example.com",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-js-modulo": {
+    "impronta": "0426a4575c057ed1a8ac4ec98020e718f6a4447bda27577acb9b1399691223e8",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-java-modulo": {
+    "impronta": "a9e8464f4f13800fcb208161e96b74eae5bdffb15cb122abd7ce2d144cc8bb81",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "avvisi": "2026-12-05T21:25:30.958031700Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.r-cs-testo": {
+    "impronta": "328e0598aad1f445b8e1a5f99abaaf509fef55471d357853016b7c92b00c5ac9",
+    "stato": "eseguito",
+    "uscita": "pagina 1: True\npagina 2: True\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-font": {
+    "impronta": "5b8974eba8e89f553d6381f3a0d8f3b02841c4d571ca5911f50b738063a474ea",
+    "stato": "eseguito",
+    "uscita": "['Titolo in blu', 'Testo normale in Times']",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-allinea": {
+    "impronta": "7f9b1be8429d858c2104d71ed5622de5e768dd0f385d5b5ee780bd5dabd8b04b",
+    "stato": "eseguito",
+    "uscita": "595 842",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-forme": {
+    "impronta": "27ca7c755f53239dfedfa932cea08ae3bc5e95be6f9fde2648086884f01711a7",
+    "stato": "eseguito",
+    "uscita": "creato",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-immagine": {
+    "impronta": "d6a4a18e4832d623ed6e0edd8a5ccef254ce622d4eeb592d79603180aa5ad1ee",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-pagine": {
+    "impronta": "710ca00eaec6e8cd01129f300736ff191320b825807271bda334fd48885cfdd1",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-numeri": {
+    "impronta": "f78eef5dc7e960b2c5946c368d0040f39dbe8df3c0fc98d7a71e506c6063027a",
+    "stato": "eseguito",
+    "uscita": "Pagina 3",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-formato": {
+    "impronta": "2e767d599c17fbe02523e369cba8ac938d6a5ffac306aab650d0f8e64c198002",
+    "stato": "eseguito",
+    "uscita": "842 595",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-metadati": {
+    "impronta": "144773305e80a7cf465eca7d337ca13df7e6a0909fb2738d0707eb8db0f0cd32",
+    "stato": "eseguito",
+    "uscita": "Rubrica 2027",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-accenti": {
+    "impronta": "6446037440d66b56f5b3dd781cef99d7b9ce53468fcb2443505172787df99a4b",
+    "stato": "eseguito",
+    "uscita": "Città: Perù, caffè e perché. Prezzo: 12,50 €",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-paragrafi": {
+    "impronta": "df358da0fd0018c67cb078eb2b56bb3e3890502c429959cc4eef517179eac808",
+    "stato": "eseguito",
+    "uscita": "Rubrica\nContiene otto contatti, tra cui Anna Bianchi.",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-stili": {
+    "impronta": "b2c2817831fc095c2a8e4b757fed24c4cf323376713ad7db605b51b07ee3e9c1",
+    "stato": "eseguito",
+    "uscita": "16 11",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-tabella": {
+    "impronta": "91ff3af78a9880bb173b2004e7d75633d91f452dc870358dfdcda4b2c8ec2efe",
+    "stato": "eseguito",
+    "uscita": "4 righe",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-tabella-stile": {
+    "impronta": "cf4877ea7a5c2f6f04fb662c3a8b5824c0776142eec70c730ff372ce74bf84a9",
+    "stato": "eseguito",
+    "uscita": "creato",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-elenco": {
+    "impronta": "e2fb795464b3d81cb1b22a822dbdc6938abe3f371612f10f75aef754aa440080",
+    "stato": "eseguito",
+    "uscita": "3 voci",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-interruzione": {
+    "impronta": "3004db5f8c7751aea0b05ba639b3ee46483b1e15ea309d4dc66da54580b80beb",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-intestazione": {
+    "impronta": "7b38ec96e5ea49be4e3036b5fd13341f0dcd160fcdde1fdc2b5211ae80f953ef",
+    "stato": "eseguito",
+    "uscita": "creato",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-link": {
+    "impronta": "ac25642d8d88152773a662ac4d3d830a3de2f1c795a128d68fee21cd13b29a1d",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-segnalibri": {
+    "impronta": "b3f848617852e66d7b68f5cd43784b2ca771ad6c01f48e8e827a624ca359e02f",
+    "stato": "eseguito",
+    "uscita": "['Contatti', 'Chiamate']",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-modulo": {
+    "impronta": "8446e37b5b1adc45c2b7470b6a29b39c7eaecdfb815c613dec3934969c07c0e1",
+    "stato": "eseguito",
+    "uscita": "['nome', 'preferito']",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-rl-memoria": {
+    "impronta": "dbe44ba0d3ea96729c9f0840f08180ea74d40115929b7d3edbbb434ab4341b27",
+    "stato": "eseguito",
+    "uscita": "b'%PDF-' True",
+    "strumento": "Python 3.13.17 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-font": {
+    "impronta": "92ef7cf00253478578fbaebb419b7a96fe37529b88932142d10be3af593ff5ad",
+    "stato": "eseguito",
+    "uscita": "1 pagina",
+    "strumento": "Python 3.13.17 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-multicell": {
+    "impronta": "79b63e2c7014a8cdf5c8bc5093ae173e9cade2c7298615862df7a56875abd29e",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-immagine": {
+    "impronta": "bea02b015e88d6c510806f0cf11d27c7b6b26f51f02dcfd67b4185867b55b558",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-tabella": {
+    "impronta": "9ef2f9a9613df8221c4938223780ed2c7348da6a4a0361ef2b7f78fa2bc45c1a",
+    "stato": "eseguito",
+    "uscita": "4 righe",
+    "strumento": "Python 3.13.17 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-intestazione": {
+    "impronta": "190591c2e5b40c9cac57f1492bd9643dfb84d31da965e8419a9c7a4331cf9540",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-forme": {
+    "impronta": "69e7a9e39e834d64867e207a27f821207f2a36630d5e3f5d9fec7b9c980d7a25",
+    "stato": "eseguito",
+    "uscita": "creato",
+    "strumento": "Python 3.13.17 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-html": {
+    "impronta": "e605b45078e669266ce51db14f32db46b67e88f74573484af59dc07cb6b06a31",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-fpdf-metadati": {
+    "impronta": "5bb4712830b45e469199f34909bb5d7487d3d312c0c7b92c4723e6cac105780d",
+    "stato": "eseguito",
+    "uscita": "Rubrica 2027 | Anna Bianchi",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + fpdf 2.9.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-testo-pagina": {
+    "impronta": "997c0b3b7f17aa696b0948d8a68bdc709ec33652de0172ed175979605aab9052",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-tutto": {
+    "impronta": "eeb65c62e293daaed0be39569cec78831fbd2c857b7bfec9e17124fe80f91f39",
+    "stato": "eseguito",
+    "uscita": "2 pagine\nTrue True",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-cerca": {
+    "impronta": "ea368cd563e788dc71bcdecf3bbd9e1f41a6383752af666ee62e320bbd3519d2",
+    "stato": "eseguito",
+    "uscita": "trovata a pagina 1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-pagine": {
+    "impronta": "3c6fae17eb384888262032c6a62075613d20646c87160dd91f80d4b60599272c",
+    "stato": "eseguito",
+    "uscita": "2\n1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-metadati": {
+    "impronta": "bba3e112ea63d19a2218f114e45fb71b6bd6d6861359ac3b5a904f054e8a55bc",
+    "stato": "eseguito",
+    "uscita": "Rubrica | Prontuario Pratico\nRubrica di prova",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-dimensioni": {
+    "impronta": "841d76080512bdf3b81f7799e6b0dd4c0a166e54b705aff020d368fc81744fdc",
+    "stato": "eseguito",
+    "uscita": "595 842\n210 mm",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-segnalibri-leggi": {
+    "impronta": "3b9dcd91c067f625a7d8d2d469c94fd54645527599202ed90151f1df0e78788f",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-campi-leggi": {
+    "impronta": "7168e457dedea7c539f70e06d4fc65c6f053354bb2b1167f21fb48fd499bfff4",
+    "stato": "eseguito",
+    "uscita": "nome =\ncognome =\nemail =\ntelefono =\ngruppo = Famiglia\npreferito = /Off\nnote =",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-cifrato": {
+    "impronta": "ff9ba4e4ebad295c0de576a56deb33c85e330cad99947674b1ca693bcd7c9836",
+    "stato": "eseguito",
+    "uscita": "True True\nRubrica di prova",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-immagini": {
+    "impronta": "5ccf42d189ce77d94090a8a0cc866035088f3643ff10b8b2a52f8dac2aecb6d4",
+    "stato": "eseguito",
+    "uscita": "FormXob.e85fa36b59e2cdbf071e5c543a4fd0bb.png True",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-testo": {
+    "impronta": "c31a5ab00e8db89cd957454c33956afe037d0554306170126be52280c3683c42",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova\n2",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-layout": {
+    "impronta": "0d5b273a726b7d2355ef2f2051bbcda9badb358e6641d9b0a0082e2a50f6f8fe",
+    "stato": "eseguito",
+    "uscita": "['Elenco', 'dei', 'contatti']",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-tabella": {
+    "impronta": "ede1c8e7421d35f8e874149811c54fa295680e16003ee08eabbfd85f70db8d0a",
+    "stato": "eseguito",
+    "uscita": "9 righe\n['Nome', 'Cognome', 'Telefono', 'Email', 'Città']\n['Anna', 'Bianchi']",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-tabelle": {
+    "impronta": "84e9583a88ba9e464da155b1ea070b0affde4bfd35a69c11574054482448a7a3",
+    "stato": "eseguito",
+    "uscita": "pagina 1 : 0 tabelle\npagina 2 : 1 tabelle",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-csv": {
+    "impronta": "3a48c701ed90ba187bd7b5ec624e0716e7b334cfc0cdbe2a0c6b6935c87f51db",
+    "stato": "eseguito",
+    "uscita": "Nome,Cognome,Telefono,Email,Città",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-parole": {
+    "impronta": "385931f0a0c157e027644faf0d6a78b81c317c7752752f37d12d576309dd5e24",
+    "stato": "eseguito",
+    "uscita": "Rubrica 227 81",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-ritaglio": {
+    "impronta": "9781a4323b4d8c8d7f1d7fc9f0265a48045b7fcfddfab5699d465d7b6869c1c6",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-cerca": {
+    "impronta": "b1d843ffc0ad99babe98086a4b95049c5bf6cf056284e675eb59ed33968fcca6",
+    "stato": "eseguito",
+    "uscita": "1 78 minuti",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pdfplumber-immagine": {
+    "impronta": "bc94f66c7e05a79d269ebe551143ef22daeba54d817388770fcc05818584262b",
+    "stato": "eseguito",
+    "uscita": "842",
+    "strumento": "Python 3.13.17 + pdfplumber 0.11.11 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pypdf-scansione": {
+    "impronta": "81576c6953939759df21b45822a7a49a4e3f63da27fab53babe25caf4c350209",
+    "stato": "eseguito",
+    "uscita": "1 con testo\n2 con testo",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-estrai-pagine": {
+    "impronta": "cae020ff99e46912c3265cc9659dc33284a5e0b18400bf8808aa4c73aca83782",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-elimina-pagina": {
+    "impronta": "110be679ee760bb4c05b8d3501aa2b0849546eb1bee2a868f39324fda86d2cf6",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-riordina": {
+    "impronta": "62cba44d6eeb079b147bfe5afaeedfba9b686ed29207c824292bd828f7d875eb",
+    "stato": "eseguito",
+    "uscita": "Elenco dei contatti",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-pagina-vuota": {
+    "impronta": "994438f15a76d8f409e4b7f1ec4921ff16607a475acac38ceaf542ead457fd75",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-unisci-scelte": {
+    "impronta": "437bdd9c845d89cb89c4f64444de6e0ea0377c0ca20c3eab9d50c51d841dfb7b",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-unisci-segnalibri": {
+    "impronta": "c4e5dec86eabaf01a792e5e35573420c01171e7601a7345410f8ba49f093cc7f",
+    "stato": "eseguito",
+    "uscita": "['Rubrica', 'Modulo']",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-segnalibro": {
+    "impronta": "1c6b22cb3c729662ce75b74446eb850c264af9afc38a8c246603dc35c53d6f09",
+    "stato": "eseguito",
+    "uscita": "Elenco dei contatti",
+    "avvisi": "<tmp>\\voce.py:4: DeprecationWarning: Passing positional arguments to PdfWriter.add_outline_item() is deprecated and will be removed in pypdf 8.0.0. Use keyword arguments instead.\n  scrittore.add_outline_item('Elenco dei contatti', 1)",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-ruota-una": {
+    "impronta": "f2299093f6ebf002e980c21643ff4626458bbeea0efbc3e280b121a180bee795",
+    "stato": "eseguito",
+    "uscita": "[0, 90]",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-ritaglia": {
+    "impronta": "83f790f3c57871e46269102941c574a893610452cc007b8f3b14e95bdb54d382",
+    "stato": "eseguito",
+    "uscita": "421.0",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-scala": {
+    "impronta": "01f9dfcaf60ea5772baf23c5e3510c1f5de184c2b892e3ad16d3e0cb6866bcd1",
+    "stato": "eseguito",
+    "uscita": "298",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-numera-pagine": {
+    "impronta": "6670b8f04f940ad372de94130e6f5e540c80d77e8577181500e52eb79d19d6c0",
+    "stato": "eseguito",
+    "uscita": "2 / 2",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-logo-sopra": {
+    "impronta": "3382164361bb292988d5b2a65a583b60e38d43ef6678288f486705432e175931",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-filigrana-sotto": {
+    "impronta": "fb35e4e24b3dc11faa70e425ad33a35762d6f001e7c20b12ee5d91858ddf3a8f",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0 + reportlab 5.1.3",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-comprimi": {
+    "impronta": "1ded6c565b2cfad8d177ba00045c27ab78ac288ecdc18210f1bb668440651f6a",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-permessi": {
+    "impronta": "7d836c5d4380601cc42006cafeaaf456081e951ae03732ff4e67df62a3fb2493",
+    "stato": "eseguito",
+    "uscita": "True 2",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-togli-password": {
+    "impronta": "2455a5d52dcb959df327886d56b93715229c2b81e686a1803ce12444cbe2623c",
+    "stato": "eseguito",
+    "uscita": "False",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-link": {
+    "impronta": "cc3787da920b2606784af26baca21b4ab158efb9dcef7191363b3a71e74498aa",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-allega": {
+    "impronta": "f3bd23d29d503182a7b9ba4d744990d77513247229f01748694abc3b03458e2e",
+    "stato": "eseguito",
+    "uscita": "['rubrica.csv']",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-metadati-clone": {
+    "impronta": "da9c45491027bed86ce092995e76ef4a923666d5024884a22605cded877bfd26",
+    "stato": "eseguito",
+    "uscita": "Rubrica | rubrica, contatti",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-modulo-tipi": {
+    "impronta": "68008cd9b24398e4a08b97e3c20dc86cdaef514296ce3d52cfb5831fcdfe2fbf",
+    "stato": "eseguito",
+    "uscita": "Amici /Yes",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-modulo-appiattisci": {
+    "impronta": "314cc495cda4b1df622d12bf3e3a6ba07de316ecb7ca7d575d3f35584e91c504",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-memoria": {
+    "impronta": "1fdd8aa58c113a6156ee7d2904f5dbec02c2f7094fc3ac67a70ef0f05695fa71",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.py-danneggiato": {
+    "impronta": "de760fb96f189351b177d244d91c1729de7caaf31e05f905d4424fb8da3d027f",
+    "stato": "eseguito",
+    "uscita": "2",
+    "avvisi": "invalid pdf header: b'JUNK '\nincorrect startxref pointer(1)\nparsing for Object Streams",
+    "strumento": "Python 3.13.17 + pypdf 7.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-testo": {
+    "impronta": "598992973113baa194aefca8d5e9aea76293d5e8da841707a980189f317bbcf7",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-forme": {
+    "impronta": "757aa8eacff77d66d3a0acc98f48273a33e7c1124aa0747648026c847798b5c2",
+    "stato": "eseguito",
+    "uscita": "{ width: 595.28, height: 841.89 }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-immagine": {
+    "impronta": "50b0b6c15dd34cf9ffd76244f2487bcec2895a0c26d7e3b1fa1cd5d72f4c0968",
+    "stato": "eseguito",
+    "uscita": "120 120",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-pagine": {
+    "impronta": "fb0dfcfddc0741c73e86c52067010d3251b355a15bba37c96e4bd8dc76d7d446",
+    "stato": "eseguito",
+    "uscita": "4\n3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-numeri": {
+    "impronta": "7820d4eb8fc3774a041c4aa51944d0f9055549bb4bbe872e58117571104809eb",
+    "stato": "eseguito",
+    "uscita": "2 pagine numerate",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-metadati": {
+    "impronta": "c92005b5b7ed5ad11a4015ef41c1acd030766ff7e0ba40ae526f1240820373b6",
+    "stato": "eseguito",
+    "uscita": "Rubrica | Prontuario Pratico\nRubrica 2027 rubrica contatti",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-ruota": {
+    "impronta": "e9de9e90a336b9076fbdab55f8092f7f9fcf13f85073bc18b566b3a8c308c47f",
+    "stato": "eseguito",
+    "uscita": "[ 0, 90 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-estrai": {
+    "impronta": "5cc662976bbccc0cf574525c27ad40eb9f7c79dfb15c6b00401791ceb7eeafd7",
+    "stato": "eseguito",
+    "uscita": "2 -> 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-filigrana": {
+    "impronta": "fb7574a2e7a25eed65aa6e321a678ed0718e1a193f7aeafcee08403e2b3a88a3",
+    "stato": "eseguito",
+    "uscita": "filigrana su 2 pagine",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-campi": {
+    "impronta": "788eabeec1aafff1292f2f51be123c437a5e9e0245f1d4e28611c4c351c0646a",
+    "stato": "eseguito",
+    "uscita": "nome PDFTextField\ncognome PDFTextField\nemail PDFTextField\ntelefono PDFTextField\ngruppo PDFDropdown\npreferito PDFCheckBox\nnote PDFTextField",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-menu": {
+    "impronta": "41439f6f66435be4e66ac4caaf1727d5129655657f502230773cf5ff7bfdcded",
+    "stato": "eseguito",
+    "uscita": "[ 'Amici' ] true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-appiattisci": {
+    "impronta": "4835c7fa480fa5428cfa60622a3615ad0826e1a9498cf52faa8ecb2674fa0c5a",
+    "stato": "eseguito",
+    "uscita": "0 campi rimasti",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdflib-memoria": {
+    "impronta": "c7c9aa534a9272d17c4cf9dc6009757aa431b02b4621fc5c508cf6d35fa6c480",
+    "stato": "eseguito",
+    "uscita": "true %PDF-\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdfjs-pagine": {
+    "impronta": "fd07b2a48c5ac0a019ade414bc2e265e1e3f00325a883fef5ad2233eb954944a",
+    "stato": "eseguito",
+    "uscita": "2 Rubrica Prontuario Pratico",
+    "avvisi": "Warning: Cannot load \"@napi-rs/canvas\" package: \"Error: Cannot find module '@napi-rs/canvas'\nRequire stack:\n- <libro>\\strumenti\\prova-ambiente\\node_modules\\pdfjs-dist\\legacy\\build\\pdf.mjs\".\nWarning: Cannot polyfill `DOMMatrix`, rendering may be broken.\nWarning: Cannot polyfill `Path2D`, rendering may be broken.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdfjs-tutto": {
+    "impronta": "550f8b149fd15c492f599ab1db003fc1dbe2d2d872411574a7a49f728427cfbc",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "avvisi": "Warning: Cannot load \"@napi-rs/canvas\" package: \"Error: Cannot find module '@napi-rs/canvas'\nRequire stack:\n- <libro>\\strumenti\\prova-ambiente\\node_modules\\pdfjs-dist\\legacy\\build\\pdf.mjs\".\nWarning: Cannot polyfill `DOMMatrix`, rendering may be broken.\nWarning: Cannot polyfill `Path2D`, rendering may be broken.\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdfjs-posizione": {
+    "impronta": "6aaa85f381b630351a34f4e6475d363139d508b433642a09115a3b6ac5c7df0b",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova 227 747",
+    "avvisi": "Warning: Cannot load \"@napi-rs/canvas\" package: \"Error: Cannot find module '@napi-rs/canvas'\nRequire stack:\n- <libro>\\strumenti\\prova-ambiente\\node_modules\\pdfjs-dist\\legacy\\build\\pdf.mjs\".\nWarning: Cannot polyfill `DOMMatrix`, rendering may be broken.\nWarning: Cannot polyfill `Path2D`, rendering may be broken.\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdfjs-cerca": {
+    "impronta": "ec0e6ae1e170b7e5fbac06e85868f5f80b7a8c16f06be994c5539f37814e80a6",
+    "stato": "eseguito",
+    "uscita": "trovata a pagina 2",
+    "avvisi": "Warning: Cannot load \"@napi-rs/canvas\" package: \"Error: Cannot find module '@napi-rs/canvas'\nRequire stack:\n- <libro>\\strumenti\\prova-ambiente\\node_modules\\pdfjs-dist\\legacy\\build\\pdf.mjs\".\nWarning: Cannot polyfill `DOMMatrix`, rendering may be broken.\nWarning: Cannot polyfill `Path2D`, rendering may be broken.\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.js-pdfjs-campi": {
+    "impronta": "ed81bec4ed42d75300653d60710b38d2b66c15aa421274eb49b75283314a0581",
+    "stato": "eseguito",
+    "uscita": "nome text\ncognome text\nemail text\ntelefono text\ngruppo combobox\npreferito checkbox\nnote text",
+    "avvisi": "Warning: Cannot load \"@napi-rs/canvas\" package: \"Error: Cannot find module '@napi-rs/canvas'\nRequire stack:\n- <libro>\\strumenti\\prova-ambiente\\node_modules\\pdfjs-dist\\legacy\\build\\pdf.mjs\".\nWarning: Cannot polyfill `DOMMatrix`, rendering may be broken.\nWarning: Cannot polyfill `Path2D`, rendering may be broken.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfsharp-testo": {
+    "impronta": "a3c7121aa862eab7ca725697ce8478e86b30322d34e46e5c2c89991ba9e080e8",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfsharp-immagine": {
+    "impronta": "dbb5fe538eea7f69f3248584bdbb8224a2be6cd1506c227ae6d402e5ebcdb2e2",
+    "stato": "eseguito",
+    "uscita": "256x256",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfsharp-sopra": {
+    "impronta": "525976d95e782fca34827d194d152af787683607cf0a8133694ba68602144dc5",
+    "stato": "eseguito",
+    "uscita": "2",
+    "avvisi": "voce.cs(14,50): warning CS0618: 'PdfDocumentOpenMode.ReadOnly' is obsolete: 'ReadOnly is not implemented, use Import instead.'",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfsharp-ruota": {
+    "impronta": "355be69628bd48d1eea9ec6530c47ce26b39a7fa0eab356d81266e9e07308a62",
+    "stato": "eseguito",
+    "uscita": "0 90",
+    "avvisi": "voce.cs(7,45): warning CS0618: 'PdfDocumentOpenMode.ReadOnly' is obsolete: 'ReadOnly is not implemented, use Import instead.'",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfsharp-metadati": {
+    "impronta": "57a4a7ec9808486875d0ba515657ab8c897adf46a69c285c027fd70b79d6c5b3",
+    "stato": "eseguito",
+    "uscita": "Rubrica | Prontuario Pratico\nRubrica 2027",
+    "avvisi": "voce.cs(8,48): warning CS0618: 'PdfDocumentOpenMode.ReadOnly' is obsolete: 'ReadOnly is not implemented, use Import instead.'",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfsharp-cifra": {
+    "impronta": "5b546b24b389df73c00b096bdd376b70d5b872a691f029e5e5f0e11f8cb42870",
+    "stato": "eseguito",
+    "uscita": "2",
+    "avvisi": "voce.cs(9,56): warning CS0618: 'PdfDocumentOpenMode.ReadOnly' is obsolete: 'ReadOnly is not implemented, use Import instead.'",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-questpdf-tabella": {
+    "impronta": "eb97969f91ee91865d91cd8ba9f30d243044b6d91fade68c9e3fc912ba7a239a",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-questpdf-cornice": {
+    "impronta": "82864ce4148dc141e0c93ea9e172d7c8f1753a3f3c9983ff6c3de068684c91f4",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-questpdf-immagine": {
+    "impronta": "b6feeb69173d44e819b3da752006171d6a856677e2ba8de98f4d1d023133fd35",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-questpdf-memoria": {
+    "impronta": "935a59ad0bf0870a21661143af25784514daac391d855d82f71b230b5b7f19b0",
+    "stato": "eseguito",
+    "uscita": "%PDF-\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfpig-parole": {
+    "impronta": "2a26711f6dc05301dfd5085517ca9eca04d6c02259f4b21ab2fbf1675314c077",
+    "stato": "eseguito",
+    "uscita": "Rubrica 227\ndi 299\nprova 320",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfpig-metadati": {
+    "impronta": "21013d7866cbebdf6b38973b82a2cbf8456517fcb0b5832dfd83c638f4f8c5d2",
+    "stato": "eseguito",
+    "uscita": "Rubrica | Prontuario Pratico\n1: 595 x 842\n2: 595 x 842",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfpig-modulo": {
+    "impronta": "3f27b72e9f2c3cb6a538dbc5da75b4e2ec514fc298559b4d282d15087dac99cf",
+    "stato": "eseguito",
+    "uscita": "nome Text\ncognome Text\nemail Text\ntelefono Text\ngruppo ComboBox\npreferito Checkbox\nnote Text",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfpig-password": {
+    "impronta": "1e170ee43a979f395acd7dd2fa3650b2de1899e14a44185e7475dd41b053ed1f",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.cs-pdfpig-crea": {
+    "impronta": "bdbf2ee513c1ad9f5b40487109fc512ca7a97d29e08ad008404e493e2a0b3101",
+    "stato": "eseguito",
+    "uscita": "Ciao da PdfPig",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-testo-font": {
+    "impronta": "b49bd3c903b792073b584fef619bae1fd5e39fe15a1fa75448a394ada60d735a",
+    "stato": "eseguito",
+    "uscita": "1",
+    "avvisi": "2026-12-05T21:25:31.232529Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-immagine": {
+    "impronta": "3768a5f8b1a6b271873e0072cbd06e8618d979233bd8c63fa75ca18c24f6854c",
+    "stato": "eseguito",
+    "uscita": "256x256",
+    "avvisi": "2026-12-05T21:25:31.403575200Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-pagine": {
+    "impronta": "89388cd97f11a4fe875c47891252f0894b6f038ec56bdc46408c05080edef697",
+    "stato": "eseguito",
+    "uscita": "2\n595 x 842",
+    "avvisi": "2026-12-05T21:25:30.588106200Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-dividi": {
+    "impronta": "2e8d58909c013bd58c1098ec0ef6f5390c3a71cfd18c5028c3ded14a7a42902d",
+    "stato": "eseguito",
+    "uscita": "2 file",
+    "avvisi": "2026-12-05T21:25:31.943679100Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-ruota": {
+    "impronta": "f72e234ad0a4e8a2dba21ae13f7d4f8b203a04c66c9f0189a1613e1d0e8cecd0",
+    "stato": "eseguito",
+    "uscita": "0 90",
+    "avvisi": "2026-12-05T21:25:30.939032Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-metadati": {
+    "impronta": "9e56845126f59155630a3414c1873a13fca1b0455a5eae68e18811337a3b0ff2",
+    "stato": "eseguito",
+    "uscita": "Rubrica | Prontuario Pratico",
+    "avvisi": "2026-12-05T21:25:31.277487100Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-cifra": {
+    "impronta": "62b7ae18a4f26e631458ce1da03eb9f085e14f7ce171b8d52548be743883b283",
+    "stato": "eseguito",
+    "uscita": "true 2",
+    "avvisi": "2026-12-05T21:25:31.382998800Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-testo-tutto": {
+    "impronta": "81e7e593bf9574bca4859808fda8ac3124ee9c2dc4b3cef6dd4656ad9f8d5d69",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova\ntrue",
+    "avvisi": "2026-12-05T21:25:31.868337200Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-testo-pagine": {
+    "impronta": "6b32e99fcc5d67a2e236f0dc09328e2ca847d49fc7359d1d266562ad035ea55f",
+    "stato": "eseguito",
+    "uscita": "Elenco dei contatti",
+    "avvisi": "2026-12-05T21:25:32.150536Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-testo-zona": {
+    "impronta": "e398249c8adb1636657f13844ba8989709a453e2a37626495f420db6bb534f8d",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova",
+    "avvisi": "2026-12-05T21:25:32.725607400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-pagina-immagine": {
+    "impronta": "498aa58d70e51455dc96acb29b2b94d9b8aded8b25ee82d63c00ecff9df1e5a0",
+    "stato": "eseguito",
+    "uscita": "595 x 841",
+    "avvisi": "2026-12-05T21:25:32.246442400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-sopra": {
+    "impronta": "f2c05f7293b90fadcd13e559937cba46a6550a96f14d4357efaad351249e1356",
+    "stato": "eseguito",
+    "uscita": "2",
+    "avvisi": "2026-12-05T21:25:32.432139100Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-campi": {
+    "impronta": "8850f33628ded6654dba07183a15301d3183a09792ddf860f8bae8bcd78365e1",
+    "stato": "eseguito",
+    "uscita": "nome PDTextField\ncognome PDTextField\nemail PDTextField\ntelefono PDTextField\ngruppo PDComboBox\npreferito PDCheckBox\nnote PDTextField",
+    "avvisi": "2026-12-05T21:25:34.666236Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-appiattisci": {
+    "impronta": "ae7f6328e9303b46b78976185e38b81a2a968b5eb8ace8b4df743f6b392ef085",
+    "stato": "eseguito",
+    "uscita": "0 campi rimasti",
+    "avvisi": "2026-12-05T21:25:35.126384900Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.java-memoria": {
+    "impronta": "3bec06f7b2337d908e2f8f9a26f28c54d5d17b0a3f16762b2675656b2ed90a55",
+    "stato": "eseguito",
+    "uscita": "1 pagina, true",
+    "avvisi": "2026-12-05T21:25:34.660235700Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-printpdf-testo": {
+    "impronta": "95b00c2d2e9b24235ff1d7d4ed0d5e45aa427a558175e80afd3e0967ea71cc23",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-printpdf-forme": {
+    "impronta": "477304ef292764c033ad3aeb470111bb0143c66253d8384b6421810d8742f483",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-printpdf-immagine": {
+    "impronta": "fc63e0df4ed5eba45636bfb0466fda5a29eab1e512c5c939f03326de6b2e7d02",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-printpdf-pagine": {
+    "impronta": "322468c83d576c3bbbffb0a37b41014bb91115f8c95f9224f31d7b87a56a1b0d",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-lopdf-pagine": {
+    "impronta": "16d42425f2773343b863c371ad6f39c7a7c10811740dfe51e39a1a0ad6ad19d1",
+    "stato": "eseguito",
+    "uscita": "2 pagine\nnumeri: [1, 2]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-lopdf-metadati": {
+    "impronta": "7463a579557a6a7ba88943f16fa93c969a7d9f94c0d75d687f475df214bb30c3",
+    "stato": "eseguito",
+    "uscita": "Some(\"Rubrica\")\nSome(\"Prontuario Pratico\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-lopdf-testo-pagina": {
+    "impronta": "6bd5dac7d6bb84ef7f34dd0e7b0a5a2a26a077607851ef2d3b45cc060133ef5b",
+    "stato": "eseguito",
+    "uscita": "[\"Elenco dei contatti\", \"Nome\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-lopdf-elimina": {
+    "impronta": "67dc40c06c201e995cd01b313ae6e3b4692b787d7cff460c1c07e56c8313d569",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.rust-lopdf-ruota": {
+    "impronta": "d3932d9dc860284ad9484439302c74c4ae0b29e219bca73306437f6ea67efd80",
+    "stato": "eseguito",
+    "uscita": "90",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-fpdf-font": {
+    "impronta": "2151b7ece2f2863e4950aea69c83b9cf609d086dd5785d58a22e5698937eb9a3",
+    "stato": "eseguito",
+    "uscita": "<nil> 1",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-fpdf-accenti": {
+    "impronta": "986d8e11870bdbd8c5d5759755962b9d406de7397d06f50a95009a42eb0bb6b9",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-fpdf-multicell": {
+    "impronta": "dc90d9c6f1e4d5bbc9a42df444f3648d48e2930427737889fbaf1f44f01527e5",
+    "stato": "eseguito",
+    "uscita": "true <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-fpdf-tabella": {
+    "impronta": "b174c74f4e97d0169751c4d3b871bc5db6e5106609a1757c9cd6aa59f0b87d38",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-fpdf-immagine": {
+    "impronta": "6ac72b8aafa3454a691e38a889d8a8611ab5583120c2c2e3beccc3af9dbb74e8",
+    "stato": "eseguito",
+    "uscita": "<nil> <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-fpdf-cornice": {
+    "impronta": "488e040a051766deb6a508db3d30efa7d735be6c5ee6c3717eaf5954044e639f",
+    "stato": "eseguito",
+    "uscita": "2 <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-pagine": {
+    "impronta": "37e7b85a7710377b6e970b78fe7f42997ef9b319dc15626fd296906fd8abe7b2",
+    "stato": "eseguito",
+    "uscita": "2 <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-dividi": {
+    "impronta": "e9888ac51ee49f42346395e1bb03e004b62a7d11f9efcb4404d5c718e4c1d493",
+    "stato": "eseguito",
+    "uscita": "<nil> 2 file",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-estrai": {
+    "impronta": "7610a92da62259e8f6de282382d6430242f56e52ac784718f325039f77580168",
+    "stato": "eseguito",
+    "uscita": "<nil> 1",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-elimina": {
+    "impronta": "cbdedcf3ad1785e1bcf66ed8d0e140573411316590e568aec6f4e02f295251da",
+    "stato": "eseguito",
+    "uscita": "<nil> 1",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-ruota": {
+    "impronta": "74302bdb2dd5adeacbc6a8b381c72aa37ba2beb83e8f7673c3141d0cb3ceb926",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-filigrana": {
+    "impronta": "7e8ab5d7acfab617cce40c5faedb537f10d5b442dcb2817003d8119a2d8db6a2",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-cifra": {
+    "impronta": "e70ca29388d8129805d230beb75aed73a6c4c65f7a340fc263cf54934bc3d5de",
+    "stato": "eseguito",
+    "uscita": "<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-decifra": {
+    "impronta": "a87688c333984dade148e2e5ec1c75490a3c353df3c6663190222cf24d9b5e24",
+    "stato": "eseguito",
+    "uscita": "<nil> <nil> 2",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "pdf.go-pdfcpu-campi": {
+    "impronta": "e70969b57651e76e12cf0674191f63f949c9c5263688dc54fd8ea9482159a0a4",
+    "stato": "eseguito",
+    "uscita": "<nil> 9 righe",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  }
+}

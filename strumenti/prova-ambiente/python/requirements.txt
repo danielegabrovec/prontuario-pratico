@@ -1,9 +1,60 @@
 # Pacchetti Python per le prove degli esempi (strumenti/adattatori/python.mjs), in un ambiente
 # virtuale LOCALE, mai nel Python di sistema. Per ricrearlo, dalla cartella prova-ambiente:
 #   python -m venv python/.venv
+#   set PIP_CACHE_DIR=python/.pip-cache        (cache di pip locale, non quella dell'utente)
 #   python/.venv/Scripts/python.exe -m pip install -r python/requirements.txt
+#   python/.venv/Scripts/python.exe -m pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+# (torch si installa a parte: viene dall'indice ufficiale di PyTorch, build CPU.)
 # Collaudati con Python 3.13: psycopg 3.3.9 (libpq 18), PySide6 6.12.1, anthropic 2.17.0.
-# PySide6 gira con QT_QPA_PLATFORM=offscreen (lo imposta l’adattatore): nessuna finestra.
+# PySide6 gira con QT_QPA_PLATFORM=offscreen (lo imposta l'adattatore): nessuna finestra.
+# Ondata 7: formati di file, dati, database.
 psycopg[binary]>=3.2,<4
 PySide6==6.12.1
 anthropic==2.17.0
+
+# dati e calcolo
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+matplotlib==3.11.2        # backend Agg (MPLBACKEND=Agg è impostato dall'adattatore)
+
+# fogli di calcolo
+openpyxl==3.1.5
+XlsxWriter==3.3.5
+xlrd==2.0.2
+odfpy==1.4.1
+
+# PDF
+pypdf==7.2.0
+cryptography==51.0.1      # serve a pypdf per cifrare/decifrare con AES
+pdfplumber==0.11.11
+reportlab==5.1.3
+fpdf2==2.9.0
+
+# Word e PowerPoint
+python-docx==1.2.0
+python-pptx==1.0.2
+
+# XML, HTML, Markdown, immagini, formati vari
+lxml==6.2.1
+defusedxml==0.7.1
+beautifulsoup4==4.15.0
+Markdown==3.11.4
+markdownify==1.2.4
+pillow==13.0.0
+icalendar==7.3.2
+vobject==0.9.10
+qrcode==8.2
+msgpack==1.2.4
+
+# database
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+pymongo==4.20.2
+mongomock==4.3.0
+redis==8.2.0
+fakeredis==2.41.0
+
+# PyTorch (build CPU): vedi il comando sopra
+# torch==2.15.0+cpu
+# torchvision==0.29.2+cpu

@@ -22,3 +22,8 @@ descrizione: Libreria per costruire interfacce a componenti: stato, eventi, form
 - [Riferimento delle API](https://react.dev/reference/react)
 - [Riferimento di React DOM](https://react.dev/reference/react-dom)
 - [Vite](https://vite.dev/guide/)
+- [React Compiler](https://react.dev/learn/react-compiler)
+- [React Router](https://reactrouter.com/)
+- [TanStack Query](https://tanstack.com/query/latest)
+- [Zustand](https://zustand.docs.pmnd.rs/)
+- [Testing Library](https://testing-library.com/docs/react-testing-library/intro/)

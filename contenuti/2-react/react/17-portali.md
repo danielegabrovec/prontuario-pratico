@@ -9,7 +9,7 @@ sintassi: createPortal(figli, nodoDom)
 cosa: `createPortal` disegna i figli dentro un altro elemento del DOM, per esempio `document.body`, ma li lascia nell’albero React del componente.
 cerca: createPortal portale portal react-dom body fuori genitore overlay
 concetto: web.portale
-livello: medio
+livello: base
 vedi: react.portale-eventi, react.portale-modale
 
 Serve quando un contenitore con `overflow: hidden` o `z-index` taglierebbe l’elemento.

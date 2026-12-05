@@ -118,12 +118,12 @@ console.log('fine')
 fine
 ```
 
-## Ordine tra sincrono, microtask e nextTick {#next-tick}
+## Capire l’ordine tra sincrono, promesse e nextTick {#next-tick}
 sintassi: process.nextTick(funzione) · Promise.resolve().then(funzione)
 cosa: Prima gira il codice sincrono, poi le promesse e `nextTick`, infine timer e `setImmediate`.
 cerca: nextTick microtask promise ordine esecuzione event loop queueMicrotask priorità
 livello: avanzato
-vedi: node.set-immediate
+vedi: node.set-immediate, js.next-tick
 
 In un modulo ES le promesse passano prima di `nextTick`; in CommonJS è il contrario. Non contare su questo ordine.
 
@@ -147,7 +147,7 @@ sintassi: setImmediate(funzione)
 cosa: `setImmediate` mette la funzione nella fase che segue l’I/O: dentro una callback di I/O parte sempre prima di un `setTimeout` a 0.
 cerca: setImmediate setTimeout 0 differenza fase check event loop callback i/o
 livello: avanzato
-vedi: node.next-tick
+vedi: node.next-tick, js.event-loop-set-immediate
 
 Fuori da una callback di I/O l’ordine tra `setTimeout(…, 0)` e `setImmediate` non è garantito.
 
@@ -171,7 +171,7 @@ cosa: Passi `signal` alle API che lo accettano e chiami `abort()` per interrompe
 cerca: AbortController abort signal annullare interrompere cancel AbortError ABORT_ERR operazione
 concetto: asincrono.annulla
 livello: medio
-vedi: node.abort-timeout, node.fetch-annulla
+vedi: node.abort-timeout, node.fetch-annulla, js.abort-controller
 
 Lo stesso `signal` funziona con `fetch`, `fs`, `child_process` e `events`.
 
@@ -196,8 +196,9 @@ AbortError ABORT_ERR
 sintassi: AbortSignal.timeout(millisecondi)
 cosa: Crea un segnale che scatta da solo dopo il tempo indicato: non serve un controller né un timer a mano.
 cerca: AbortSignal timeout limite tempo scadenza TimeoutError segnale automatico cause
+concetto: asincrono.annulla
 livello: medio
-vedi: node.annulla-abort, node.fetch-timeout, js.timeout-abort
+vedi: node.annulla-abort, node.fetch-timeout, js.timeout-abort, js.abort-signal-any
 
 L’operazione fallisce con `AbortError`, e il motivo (`TimeoutError`) è in `errore.cause`.
 
@@ -248,7 +249,7 @@ cosa: `Promise.race` si risolve con la prima promessa che finisce: affianca al l
 cerca: timeout promise race scadenza tempo massimo lento limite rifiuta
 concetto: asincrono.timeout
 livello: medio
-vedi: node.abort-timeout
+vedi: node.abort-timeout, js.timeout-race
 
 `race` non ferma il lavoro che perde: se puoi, passa un `signal` all’operazione.
 
@@ -277,7 +278,7 @@ cosa: `util.promisify` converte una funzione che chiama `callback(errore, risult
 cerca: promisify callback promessa convertire util errore primo argomento nodeback async
 concetto: asincrono.callback-in-promessa
 livello: medio
-vedi: node.callbackify
+vedi: node.callbackify, js.promisify
 
 Funziona solo se la callback è l’ultimo argomento e ha la forma `(errore, risultato)`.
 

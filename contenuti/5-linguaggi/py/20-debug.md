@@ -4,7 +4,7 @@ titolo: Debug, log e misure
 intro: print con f-string, pdb, logging, avvisi, timeit e cProfile.
 ---
 
-## Stampare un valore con il suo nome {#debug-fstring-uguale}
+## Controllare un valore con print per il debug {#debug-fstring-uguale}
 sintassi: print(f'{variabile=}')
 cosa: Il modo più rapido per controllare una variabile con `print`: scrive il nome e il valore, senza etichette scritte a mano.
 cerca: print debug controllo variabile stampare valore repr !r ispezione rapida console.log
@@ -94,7 +94,7 @@ cosa: I livelli, dal più leggero, sono `DEBUG`, `INFO`, `WARNING`, `ERROR`, `CR
 cerca: logging basicConfig livelli debug info warning error critical log format
 concetto: debug.log-livelli
 livello: base
-vedi: py.logging-logger
+vedi: py.logging-logger, py.logging-formato, py.logging-console-file, py.logging-dictconfig
 
 Il livello predefinito è `WARNING`; senza `stream` i messaggi vanno sull’errore standard.
 
@@ -144,6 +144,7 @@ cerca: logging file filename log su file salvare registro app.log filemode
 concetto: debug.log-file
 livello: base
 da: Python 3.9
+vedi: py.logging-rotazione
 
 ```python
 import logging
@@ -166,7 +167,7 @@ sintassi: logging.exception('messaggio')
 cosa: Dentro un `except`, `logging.exception` scrive il messaggio al livello `ERROR` e aggiunge la traccia dello stack: niente da formattare a mano.
 cerca: logging exception traceback errore log traccia stack except registrare
 livello: medio
-vedi: py.eccezione-traccia
+vedi: py.eccezione-traccia, py.logging-exc-info
 
 Qui il log va in un buffer di testo per mostrarne la prima e l’ultima riga.
 
@@ -194,6 +195,7 @@ cosa: `warnings` segnala usi sconsigliati senza fermare il programma; con `-W er
 cerca: warnings warn DeprecationWarning avvisi -W -X dev errori obsoleto
 concetto: debug.avvisi
 livello: medio
+vedi: py.warnings-filtro, py.warnings-deprecated
 
 `DeprecationWarning` di norma è nascosto fuori dai test: lanciando `python -W default` lo vedi.
 
@@ -217,6 +219,7 @@ cerca: timeit tempo misurare prestazioni benchmark perf_counter durata secondi v
 concetto: debug.misura-pezzo
 livello: medio
 uscita: varia
+vedi: py.timeit-confronta
 
 Per confrontare due versioni, misura entrambe con lo stesso `number` e guarda il valore più basso di `timeit.repeat`.
 
@@ -234,6 +237,7 @@ cerca: cProfile profilo profiler pstats lento collo di bottiglia ottimizzare cum
 concetto: debug.profila
 livello: avanzato
 uscita: varia
+vedi: py.cprofile-with, py.cprofile-salva
 
 `sort_stats('cumulative')` ordina per tempo totale, comprese le funzioni chiamate.
 

@@ -22,7 +22,7 @@ export default function Contatti() {
 }
 ```
 
-## Il file del CSS Module {#css-modules-file}
+## Scrivere il file di un CSS Module {#css-modules-file}
 sintassi: .classe { … }
 cosa: Dentro il file scrivi CSS normale con selettori di classe: Next.js rinomina ogni classe con un nome univoco, così non si scontra con altre.
 cerca: module.css selettore classe locale stile file scope univoco
@@ -78,7 +78,7 @@ export default function Layout({ children }: { children: ReactNode }) {
 }
 ```
 
-## Variabili CSS e tema scuro {#css-variabili}
+## Usare variabili CSS e tema scuro {#css-variabili}
 sintassi: :root { --nome: valore } · var(--nome)
 cosa: Definisci i colori una volta nel foglio globale come variabili CSS e cambiali con `prefers-color-scheme` per il tema scuro.
 cerca: variabili css custom properties root dark mode prefers-color-scheme colori tema
@@ -105,7 +105,7 @@ body {
 }
 ```
 
-## Stile in linea con l’attributo style {#stile-inline}
+## Applicare uno stile in linea con style {#stile-inline}
 sintassi: style={{ proprieta: valore }}
 cosa: `style` vuole un oggetto con proprietà in camelCase: `backgroundColor`, non `background-color`; i numeri diventano pixel.
 cerca: style inline oggetto camelCase cssproperties dinamico valore calcolato
@@ -123,7 +123,7 @@ export default function Barra({ percentuale }: { percentuale: number }) {
 }
 ```
 
-## Classi condizionali {#classi-condizionali}
+## Applicare classi in modo condizionale {#classi-condizionali}
 sintassi: [classi].filter(Boolean).join(' ')
 cosa: Costruisci l’elenco di classi con un array e togli i valori vuoti: nessuna libreria necessaria per i casi semplici.
 cerca: classi condizionali className clsx classnames filter boolean join dinamiche
@@ -182,7 +182,7 @@ prova: doc
 @import 'tailwindcss';
 ```
 
-## Classi di utilità Tailwind {#tailwind-classi}
+## Usare le classi di utilità Tailwind {#tailwind-classi}
 sintassi: className='classe classe'
 cosa: Lo stile si scrive con piccole classi nel markup: spaziature, colori e dimensioni; i prefissi come `md:` e `hover:` gestiscono schermi e stati.
 cerca: tailwind classi utility padding colori responsive md hover flex grid
@@ -199,7 +199,7 @@ export default function Scheda({ nome }: { nome: string }) {
 }
 ```
 
-## Colori e misure personalizzate con @theme {#tailwind-tema}
+## Personalizzare colori e misure con @theme {#tailwind-tema}
 sintassi: @theme { --color-nome: valore }
 cosa: Il blocco `@theme` nel CSS crea nuove classi: `--color-marchio` diventa `bg-marchio`, `text-marchio` e simili.
 cerca: theme personalizzare colori font breakpoint tailwind 4 variabili token
@@ -212,6 +212,109 @@ prova: doc
 @theme {
   --color-marchio: #0a7d5a;
   --font-titoli: 'Georgia', serif;
+}
+```
+
+## Usare Sass in un progetto Next.js {#sass-uso}
+sintassi: import stili from './scheda.module.scss'
+cosa: Dopo `npm install -D sass` i file `.scss` e `.module.scss` funzionano come i CSS e i CSS Module, senza altra configurazione; puoi usare variabili, annidamento e mixin.
+cerca: sass scss installare sassoptions mixin variabili nesting module.scss preprocessore
+livello: base
+
+Le opzioni del compilatore stanno in `sassOptions` di `next.config.ts`. Con Turbopack non usare il prefisso `~` negli import da `node_modules`.
+
+```tsx
+// app/contatti/Scheda.tsx
+import stili from './scheda.module.scss'
+
+export default function Scheda({ nome }: { nome: string }) {
+  return <div className={stili.scheda}>{nome}</div>
+}
+```
+
+## Attivare il tema scuro con una classe {#tailwind-dark}
+sintassi: @custom-variant dark (&:where(.dark, .dark *))
+cosa: In Tailwind 4 `dark:` segue la preferenza del sistema. Con `@custom-variant` lo colleghi alla classe `.dark` sull’elemento `html`, che attivi tu con un pulsante.
+cerca: tailwind dark mode classe custom-variant selector tema scuro manuale toggle dark class
+concetto: web.tema-scuro
+livello: medio
+prova: doc
+
+Il pulsante cambia la classe di `document.documentElement` e salva la scelta in un cookie o in `localStorage`.
+
+```css
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+```
+
+## Leggere il tema scuro dal cookie {#tema-cookie}
+sintassi: <html className={tema}> dal cookie
+cosa: Il layout legge il cookie `tema` sul server e mette la classe su `html`: la prima pagina arriva già col tema giusto, senza lampeggio.
+cerca: dark mode cookie tema server flash fouc layout className html senza lampeggio
+concetto: web.tema-scuro
+livello: medio
+vedi: next.tailwind-dark
+
+Leggere un cookie nel layout rende dinamiche tutte le pagine. Per pagine statiche usa uno script prima dell’idratazione e `suppressHydrationWarning`.
+
+```tsx
+// app/layout.tsx
+import { cookies } from 'next/headers'
+import type { ReactNode } from 'react'
+
+export default async function RootLayout({ children }: { children: ReactNode }) {
+  const scuro = (await cookies()).get('tema')?.value === 'scuro'
+  return (
+    <html lang='it' className={scuro ? 'dark' : ''}>
+      <body>{children}</body>
+    </html>
+  )
+}
+```
+
+## Collegare next/font a Tailwind {#font-tailwind}
+sintassi: Inter({ variable: '--font-inter' }) + @theme inline
+cosa: Il font espone una variabile CSS: la classe `variable` sull’`html` la definisce e `@theme inline { --font-sans: var(--font-inter) }` fa usare quel font alla classe `font-sans`.
+cerca: next/font tailwind variable font-sans theme inline inter geist variabile css font famiglia
+livello: medio
+vedi: next.font-variabile
+
+```tsx
+// app/layout.tsx
+import { Inter } from 'next/font/google'
+import type { ReactNode } from 'react'
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return (
+    <html lang='it' className={inter.variable}>
+      <body className='font-sans'>{children}</body>
+    </html>
+  )
+}
+```
+
+## Animare il passaggio tra pagine {#view-transition}
+sintassi: <ViewTransition name='…'>
+cosa: Il componente `ViewTransition` di React usa le View Transitions del browser: due elementi con lo stesso `name` su pagine diverse si trasformano l’uno nell’altro durante la navigazione.
+cerca: view transition animazione navigazione shared element morph react viewtransition pagina
+livello: avanzato
+
+Funziona nell’App Router senza configurazione, nei browser che supportano le View Transitions. Il `name` deve essere unico nella pagina.
+
+```tsx
+// app/contatti/Elenco.tsx
+import Link from 'next/link'
+import { ViewTransition } from 'react'
+
+export default function Elenco({ nomi }: { nomi: string[] }) {
+  return nomi.map((nome) => (
+    <Link key={nome} href={`/contatti/${nome}`}>
+      <ViewTransition name={`contatto-${nome}`}><h2>{nome}</h2></ViewTransition>
+    </Link>
+  ))
 }
 ```
 

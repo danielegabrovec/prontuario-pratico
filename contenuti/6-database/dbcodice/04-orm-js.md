@@ -1,6 +1,6 @@
 ---
 argomento: orm-js
-titolo: ORM per JavaScript e TypeScript
+titolo: ORM in JS e TS: Drizzle e Prisma
 intro: Drizzle e Prisma: la tabella descritta nel codice, le query scritte come chiamate di funzione e tipi controllati dal compilatore.
 ---
 
@@ -36,7 +36,6 @@ cerca: drizzle insert values returning crea riga nuova scrivere orm
 concetto: dbcodice.inserisci
 livello: medio
 vedi: dbcodice.orm-prisma-inserisci, dbcodice.node-pg-inserisci
-prova: compila
 
 ```ts prepara
 // file: schema.ts
@@ -53,7 +52,7 @@ export const contatti = pgTable('contatti', {
 
 ```ts
 import { drizzle } from 'drizzle-orm/node-postgres'
-import { contatti } from './schema'
+import { contatti } from './schema.ts'
 
 const db = drizzle(process.env.DATABASE_URL!)
 const [nuovo] = await db
@@ -61,6 +60,11 @@ const [nuovo] = await db
   .values({ nome: 'Chiara', cognome: 'Neri', citta: 'Padova' })
   .returning()
 console.log(nuovo.id, nuovo.nome)
+await db.$client.end()
+```
+
+```uscita
+9 Chiara
 ```
 
 ## Leggere righe con un filtro in Drizzle {#orm-drizzle-leggi}
@@ -70,7 +74,6 @@ cerca: drizzle select from where eq like orderBy leggere righe filtro query buil
 concetto: dbcodice.interroga
 livello: base
 vedi: dbcodice.orm-prisma-leggi, dbcodice.node-pg-per-id
-prova: compila
 
 Una lettura per id restituisce comunque un array: prendi il primo elemento con `[trovato]`.
 
@@ -90,12 +93,17 @@ export const contatti = pgTable('contatti', {
 ```ts
 import { eq } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/node-postgres'
-import { contatti } from './schema'
+import { contatti } from './schema.ts'
 
 const db = drizzle(process.env.DATABASE_URL!)
 const milanesi = await db.select().from(contatti).where(eq(contatti.citta, 'Milano'))
 const [anna] = await db.select().from(contatti).where(eq(contatti.id, 1))
 console.log(milanesi.length, anna?.nome)
+await db.$client.end()
+```
+
+```uscita
+2 Anna
 ```
 
 ## Aggiornare ed eliminare con Drizzle {#orm-drizzle-aggiorna}
@@ -105,7 +113,6 @@ cerca: drizzle update set delete where modificare cancellare righe orm
 concetto: dbcodice.aggiorna
 livello: base
 vedi: dbcodice.node-pg-aggiorna, dbcodice.node-pg-elimina
-prova: compila
 
 ```ts prepara
 // file: schema.ts
@@ -123,11 +130,17 @@ export const contatti = pgTable('contatti', {
 ```ts
 import { eq } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/node-postgres'
-import { contatti } from './schema'
+import { contatti } from './schema.ts'
 
 const db = drizzle(process.env.DATABASE_URL!)
 await db.update(contatti).set({ citta: 'Torino' }).where(eq(contatti.id, 5))
-await db.delete(contatti).where(eq(contatti.id, 8))
+const eliminati = await db.delete(contatti).where(eq(contatti.id, 8)).returning({ nome: contatti.nome })
+console.log(eliminati)
+await db.$client.end()
+```
+
+```uscita
+[ { nome: 'Davide' } ]
 ```
 
 ## Fare una transazione con Drizzle {#orm-drizzle-transazione}
@@ -137,7 +150,6 @@ cerca: drizzle transaction tx rollback commit atomica tutto o niente orm
 concetto: dbcodice.transazione
 livello: avanzato
 vedi: dbcodice.node-pg-transazione, dbcodice.orm-prisma-transazione
-prova: compila
 
 Per annullare di proposito chiama `tx.rollback()`: lancia un errore speciale che chiude la transazione.
 
@@ -157,13 +169,19 @@ export const contatti = pgTable('contatti', {
 ```ts
 import { eq } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/node-postgres'
-import { contatti } from './schema'
+import { contatti } from './schema.ts'
 
 const db = drizzle(process.env.DATABASE_URL!)
 await db.transaction(async (tx) => {
   await tx.update(contatti).set({ preferito: true }).where(eq(contatti.id, 2))
   await tx.update(contatti).set({ preferito: true }).where(eq(contatti.id, 4))
 })
+console.log('transazione confermata')
+await db.$client.end()
+```
+
+```uscita
+transazione confermata
 ```
 
 ## Descrivere un modello con Prisma {#orm-prisma-modello}
@@ -215,7 +233,7 @@ await prisma.$disconnect()
 sintassi: prisma.modello.findMany({ where, orderBy }) · findUnique({ where: { id } })
 cosa: `findMany` restituisce un array, `findUnique` una riga sola oppure `null`. I filtri sono oggetti e viaggiano come parametri.
 cerca: prisma findMany findUnique findFirst where orderBy select leggere righe null
-concetto: dbcodice.parametri
+concetto: dbcodice.interroga
 livello: base
 vedi: dbcodice.orm-drizzle-leggi, dbcodice.node-pg-per-id
 prova: fermo

@@ -34,7 +34,7 @@
 //   rn, electron, tauri → non si eseguono: restano «compilato».
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { TIMEOUT_PRIMA, ambiente, ambienteFigli, breve, esegui, esitoProcesso, filePrepara, inParallelo, moduliAmbiente, moduliStrumenti, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
+import { TIMEOUT_PRIMA, ambiente, ambienteFigli, breve, copiaCampioni, esegui, esitoProcesso, filePrepara, inParallelo, moduliAmbiente, moduliStrumenti, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
 import { databaseSeServe, erroreNode, eseguiNode } from './js.mjs'
 import { vaNelBrowser } from './indice.mjs'
 
@@ -203,6 +203,7 @@ async function eseguiUna(el, ctx) {
   try {
     pg = await databaseSeServe(el.testo)
     const env = ambienteFigli(pg?.db.env ?? {})
+    copiaCampioni(el, dir)
     const prep = await preparaCartella(dir, el.prepara.filter((p) => p.lingua !== el.lingua && !eModulo(p)), el.lingua, { env })
     if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
     for (const m of moduliLocali(el)) {

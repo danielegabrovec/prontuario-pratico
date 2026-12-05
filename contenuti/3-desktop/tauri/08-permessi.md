@@ -4,7 +4,7 @@ titolo: Permessi, capabilities e CSP
 intro: Dire a Tauri che cosa può fare ogni finestra: file di capability, permessi dei plugin, scope e sicurezza della pagina.
 ---
 
-## Capability minima per la finestra principale {#capability-base}
+## Scrivere la capability minima della finestra {#capability-base}
 sintassi: src-tauri/capabilities/default.json
 cosa: Un file di capability collega un elenco di permessi a una o più finestre. Senza permessi, la pagina non può usare né le API di Tauri né i plugin.
 cerca: capabilities default.json identifier windows permissions core:default permessi finestra
@@ -48,7 +48,7 @@ La lista dei permessi di un plugin è nella sua pagina della documentazione, sez
 }
 ```
 
-## Permessi per controllare la finestra {#permessi-finestre}
+## Dare i permessi per controllare la finestra {#permessi-finestre}
 sintassi: core:window:allow-set-title
 cosa: `core:default` permette soprattutto di leggere informazioni sulla finestra. Per modificarla (titolo, chiusura, creazione di finestre) servono permessi espliciti.
 cerca: core:window allow-close allow-minimize allow-set-title create-webview-window permessi finestra not allowed
@@ -96,7 +96,7 @@ Altre variabili: `$APPCONFIG`, `$APPLOCALDATA`, `$APPCACHE`, `$DOWNLOAD`, `$DESK
 }
 ```
 
-## Capability solo per certi sistemi {#capability-piattaforme}
+## Limitare una capability a certi sistemi {#capability-piattaforme}
 sintassi: "platforms": ["windows", "linux"]
 cosa: Con `platforms` la capability vale solo sui sistemi elencati: utile per i permessi che esistono solo su desktop o solo su mobile.
 cerca: platforms windows linux macos android ios capability piattaforma desktop mobile
@@ -152,7 +152,7 @@ I permessi dei plugin si danno a pagine remote solo se strettamente necessario.
 }
 ```
 
-## Permessi per i comandi della tua app {#comandi-app-manifest}
+## Dare permessi ai comandi della tua app {#comandi-app-manifest}
 sintassi: tauri_build::AppManifest::new().commands(&["comando"])
 cosa: Di norma ogni comando dell’app è chiamabile da qualsiasi finestra. Dichiarandoli in `build.rs`, Tauri genera `allow-<comando>` e `deny-<comando>` e li controlla.
 cerca: AppManifest build.rs commands permessi comandi app allow deny try_build tauri_build
@@ -207,7 +207,7 @@ description = "Consente di leggere i contatti"
 commands.allow = ["elenca_contatti", "conta_contatti"]
 ```
 
-## Content Security Policy della pagina {#csp}
+## Impostare la Content Security Policy {#csp}
 sintassi: app.security.csp
 cosa: La CSP dice al webview da dove può caricare script, stili, immagini e connessioni. Una politica stretta limita i danni se la pagina carica contenuti non fidati.
 cerca: csp content security policy default-src script-src connect-src sicurezza xss ipc
@@ -279,4 +279,157 @@ Se l’errore parla di «forbidden path», il permesso c’è ma lo scope non in
 ```text
 fs.read_text_file not allowed. Permissions associated with this command:
 fs:allow-read-text-file, fs:default, fs:read-all
+```
+
+## Leggere e scrivere nelle cartelle dell’app {#permessi-fs-cartelle-app}
+sintassi: "fs:allow-appdata-read-recursive", "fs:allow-appdata-write-recursive"
+cosa: I permessi con il nome della cartella (`appdata`, `appconfig`, `applocaldata`, `appcache`, `applog`) uniscono azioni e scope: accesso a quella cartella e alle sottocartelle, senza scrivere percorsi.
+cerca: fs allow-appdata-read-recursive allow-app-write-recursive appconfig applocaldata permessi cartelle scope
+livello: base
+prova: sintassi
+vedi: tauri.permessi-scope, tauri.fs-leggi-ts
+
+Per escludere una sottocartella aggiungi `{ "identifier": "fs:scope", "deny": [{ "path": "$APPDATA/segreti/**" }] }`: `deny` vince sempre.
+
+```json
+{
+  "identifier": "dati-app",
+  "windows": ["main"],
+  "permissions": [
+    "fs:allow-appdata-read-recursive",
+    "fs:allow-appdata-write-recursive",
+    { "identifier": "fs:scope", "deny": [{ "path": "$APPDATA/segreti/**" }] }
+  ]
+}
+```
+
+## Consentire solo certi indirizzi al plugin http {#permessi-http-url}
+sintassi: { "identifier": "http:default", "allow": [{ "url": "https://…" }] }
+cosa: `http:default` abilita le funzioni di `fetch`, ma nessun indirizzo: ogni sito va elencato nello scope. L’asterisco copre i sottodomini; `deny` esclude gli indirizzi da non raggiungere mai.
+cerca: plugin-http scope url allow deny https wildcard sottodominio fetch url not allowed
+livello: base
+prova: sintassi
+vedi: tauri.http-fetch-ts, tauri.csp-api-esterne
+
+```json
+{
+  "identifier": "rete",
+  "windows": ["main"],
+  "permissions": [
+    {
+      "identifier": "http:default",
+      "allow": [{ "url": "https://api.example.com/*" }, { "url": "https://*.example.org" }],
+      "deny": [{ "url": "https://api.example.com/admin/*" }]
+    }
+  ]
+}
+```
+
+## Consentire un programma esterno e i suoi argomenti {#permessi-shell-comando}
+sintassi: { "identifier": "shell:allow-execute", "allow": [{ "name", "cmd", "args" }] }
+cosa: Ogni programma lanciabile dalla pagina ha un `name` (quello di `Command.create`), il `cmd` reale e gli argomenti ammessi. Un argomento libero si limita con un `validator` (regex).
+cerca: shell allow-execute allow-spawn scope name cmd args validator regex Command.create
+livello: avanzato
+prova: sintassi
+vedi: tauri.shell-comando-ts, tauri.sidecar-config
+
+```json
+{
+  "identifier": "programmi",
+  "windows": ["main"],
+  "permissions": [
+    {
+      "identifier": "shell:allow-execute",
+      "allow": [
+        { "name": "git-versione", "cmd": "git", "args": ["--version"] },
+        { "name": "git-stato", "cmd": "git", "args": ["status", { "validator": "--short|--branch" }] }
+      ]
+    }
+  ]
+}
+```
+
+## Usare una capability per più finestre {#capability-finestre-multiple}
+sintassi: "windows": ["main", "dettaglio-*"]
+cosa: `windows` accetta più etichette e anche modelli con `*`: tutte le finestre aperte a runtime con etichetta che inizia per `dettaglio-` ottengono gli stessi permessi, senza una capability ciascuna.
+cerca: capability windows glob wildcard etichette finestre multiple dettaglio-* webviews finestre dinamiche label
+livello: base
+prova: sintassi
+vedi: tauri.capability-base, tauri.finestra-builder
+
+```json
+{
+  "identifier": "finestre-contatti",
+  "description": "Finestra principale e finestre di dettaglio",
+  "windows": ["main", "dettaglio-*"],
+  "permissions": ["core:default", "core:window:allow-set-title", "dialog:default"]
+}
+```
+
+## Dare i permessi di base: eventi, percorsi, app {#permessi-core-gruppi}
+sintassi: core:event:default · core:path:default · core:app:default
+cosa: `core:default` raggruppa i permessi dei moduli base. Puoi darli uno alla volta: `core:event` (emit e listen), `core:path`, `core:app`, `core:menu`, `core:tray`, `core:image`, `core:resources`.
+cerca: core:default core:event core:path core:app core:menu core:tray core:image core:webview permessi base gruppi
+livello: medio
+prova: sintassi
+vedi: tauri.capability-base, tauri.permessi-finestre
+
+Con `core:event:allow-emit-to` la pagina può inviare eventi a una finestra precisa.
+
+```json
+{
+  "identifier": "base-minima",
+  "windows": ["main"],
+  "permissions": [
+    "core:event:default",
+    "core:path:default",
+    "core:app:default",
+    "core:menu:default",
+    "core:tray:default"
+  ]
+}
+```
+
+## Dare i permessi dei plugin di sistema {#permessi-plugin-sistema}
+sintassi: "clipboard-manager:allow-write-text", "global-shortcut:allow-register", …
+cosa: Alcuni plugin non abilitano nulla per default: appunti e scorciatoie globali vanno dati azione per azione. Altri hanno un `default` già pronto, come `autostart`, `updater` e `window-state`.
+cerca: permessi clipboard-manager global-shortcut autostart process updater log deep-link window-state positioner capability
+livello: medio
+prova: sintassi
+vedi: tauri.permessi-plugin, tauri.appunti-scrivi-ts
+
+```json
+{
+  "identifier": "sistema",
+  "windows": ["main"],
+  "permissions": [
+    "clipboard-manager:allow-write-text",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister",
+    "autostart:default",
+    "process:allow-restart",
+    "updater:default",
+    "window-state:default"
+  ]
+}
+```
+
+## Isolare i messaggi con il pattern isolation {#sicurezza-isolation}
+sintassi: app.security.pattern: { "use": "isolation", "options": { "dir": … } }
+cosa: Il pattern isolation esegue una piccola pagina intermedia (iframe) che controlla ogni messaggio verso il Rust prima di inoltrarlo: protegge da script di terze parti nelle dipendenze del frontend.
+cerca: isolation pattern iframe isolamento sicurezza ipc dipendenze compromesse supply chain dir options
+livello: avanzato
+prova: sintassi
+vedi: tauri.csp, tauri.valida-argomenti
+
+Rende ogni chiamata un po’ più lenta e cifra i messaggi: attivalo solo se la pagina carica codice di cui non ti fidi del tutto.
+
+```json
+{
+  "app": {
+    "security": {
+      "pattern": { "use": "isolation", "options": { "dir": "../dist-isolation" } }
+    }
+  }
+}
 ```

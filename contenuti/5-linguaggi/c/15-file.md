@@ -30,10 +30,10 @@ puts("file scritto");
 file scritto
 ```
 
-## Leggere un file riga per riga con fgets {#file-fgets-righe}
+## Leggere un file riga per riga {#file-fgets-righe}
 sintassi: fgets(buffer, dimensione, f)
-cosa: Legge una riga alla volta nel buffer, newline compreso, e restituisce `NULL` alla fine del file.
-cerca: fgets righe linea per linea buffer newline strcspn while leggere testo
+cosa: `fgets` legge una riga alla volta nel buffer, newline compreso, e restituisce `NULL` alla fine del file.
+cerca: fgets righe linea per linea buffer newline strcspn while leggere testo readline
 concetto: file.leggi-righe
 livello: base
 vedi: c.file-leggi-tutto-memoria, c.file-feof-ferror
@@ -68,7 +68,7 @@ fclose(f);
 3: Giulia
 ```
 
-## Leggere un file intero in memoria {#file-leggi-tutto-memoria}
+## Leggere un file intero {#file-leggi-tutto-memoria}
 sintassi: fseek(f, 0, SEEK_END); n = ftell(f); rewind(f); fread(…)
 cosa: Misura il file con `fseek` e `ftell`, alloca un buffer di quella dimensione e legge tutto con `fread`. Ricorda il byte in più per il terminatore.
 cerca: leggere tutto file intero contenuto buffer malloc fread ftell dimensione stringa
@@ -105,7 +105,7 @@ free(testo);
 Chiamare Anna
 ```
 
-## Scrivere testo formattato con fprintf {#file-fprintf}
+## Scrivere un file con fprintf {#file-fprintf}
 sintassi: fprintf(f, formato, …)
 cosa: Come `printf`, ma scrive sul file indicato invece che sullo schermo. Con `stderr` o `stdout` al posto di `f` scrive sugli stream standard.
 cerca: fprintf scrivere file testo formattato printf stdio.h salvare dati formato
@@ -201,7 +201,7 @@ Anna ha 30 anni
 Marco ha 25 anni
 ```
 
-## Scrivere dati binari con fwrite {#file-fwrite-binario}
+## Scrivere un file binario con fwrite {#file-fwrite-binario}
 sintassi: fwrite(dati, dimensioneElemento, quanti, f)
 cosa: Copia byte dalla memoria al file così come sono; restituisce il numero di elementi scritti, che va confrontato con quelli richiesti.
 cerca: fwrite binario scrivere byte array struct wb dati grezzi serializzare
@@ -226,7 +226,7 @@ printf("%zu valori scritti\n", scritti);
 3 valori scritti
 ```
 
-## Leggere dati binari con fread {#file-fread-binario}
+## Leggere un file binario con fread {#file-fread-binario}
 sintassi: fread(buffer, dimensioneElemento, quanti, f)
 cosa: Legge fino a `quanti` elementi nel buffer e restituisce quanti ne ha letti davvero; un valore minore indica fine del file o errore.
 cerca: fread binario leggere byte array struct rb dati grezzi deserializzare
@@ -291,8 +291,9 @@ fine del file
 sintassi: fseek(f, scostamento, SEEK_SET | SEEK_CUR | SEEK_END) · ftell(f)
 cosa: `fseek` sposta la posizione di lettura o scrittura a partire dall’inizio, dalla posizione corrente o dalla fine; `ftell` dice dove ci si trova.
 cerca: fseek ftell rewind SEEK_SET SEEK_END posizione cursore salto accesso casuale offset
+concetto: file.posizione
 livello: medio
-vedi: c.file-leggi-tutto-memoria
+vedi: c.file-leggi-tutto-memoria, c.io-aggiorna-record
 
 Per file di testo su Windows usa solo scostamenti ottenuti da `ftell`; con `rb` gli scostamenti sono byte esatti.
 

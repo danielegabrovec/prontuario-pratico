@@ -1,7 +1,7 @@
 ---
 argomento: libreria-standard
 titolo: Libreria standard: sistema, testo e sicurezza
-intro: os, argparse, subprocess, re, textwrap, uuid, hashlib, hmac, secrets, base64, copy, pprint e shlex.
+intro: os, argparse, subprocess, re, textwrap, uuid, hashlib, hmac, secrets (token e password), base64, copy, pprint e shlex. Le funzioni avanzate di argparse e re sono nei loro argomenti.
 ---
 
 ## Leggere una variabile d’ambiente {#os-environ-leggi}
@@ -71,10 +71,10 @@ print(platform.system(), sys.platform, os.name)
 ## Leggere le opzioni con argparse {#argparse-base}
 sintassi: parser = argparse.ArgumentParser(); parser.add_argument(…); parser.parse_args()
 cosa: `argparse` definisce argomenti posizionali e opzioni (`--citta`, `-v`), li legge da `sys.argv`, e genera da solo `--help` e i messaggi d’errore.
-cerca: argparse argomenti riga di comando opzioni flag parse_args ArgumentParser cli
+cerca: argparse argomenti riga di comando opzioni flag parse_args ArgumentParser cli getopt
 concetto: processo.argomenti-analizza
 livello: medio
-vedi: py.argparse-tipi
+vedi: py.argparse-tipi, py.argparse-sottocomandi, py.argparse-help, py.argparse-obbligatoria
 
 Qui `parse_args` riceve una lista per mostrare il risultato; nel programma vero lascia vuoto e usa gli argomenti reali.
 
@@ -120,10 +120,10 @@ print(a.minuti + 1, a.gruppo, a.file)
 ## Eseguire un comando esterno {#subprocess-run}
 sintassi: subprocess.run([programma, argomento, …])
 cosa: `run` lancia un programma e aspetta che finisca; gli argomenti vanno in una lista, senza passare dalla shell.
-cerca: subprocess run eseguire comando esterno programma processo shell lanciare
+cerca: subprocess run eseguire comando esterno programma processo shell lanciare os.system comando shell
 concetto: processo.esegui-comando
 livello: base
-vedi: py.subprocess-output, py.subprocess-esito
+vedi: py.subprocess-output, py.subprocess-esito, py.subprocess-timeout, py.subprocess-popen, py.asyncio-subprocess
 
 Evita `shell=True` con testi che vengono dall’utente: permette di iniettare comandi.
 
@@ -189,6 +189,7 @@ cosa: `search` cerca il modello in qualunque punto del testo e restituisce un og
 cerca: re search regex espressione regolare trovare primo match group start
 concetto: regex.trova-primo
 livello: base
+vedi: py.re-match, py.re-finditer
 
 Il modello va in una stringa raw `r'…'`, così le barre rovesciate restano intatte.
 
@@ -234,6 +235,7 @@ cosa: `findall` restituisce la lista di tutte le corrispondenze; se il modello h
 cerca: findall finditer tutte corrispondenze regex lista occorrenze numeri
 concetto: regex.trova-tutti
 livello: base
+vedi: py.re-finditer
 
 ```python
 import re
@@ -254,6 +256,7 @@ cosa: Le parentesi catturano parti del testo; `(?P<nome>…)` le chiama per nome
 cerca: gruppi cattura group groupdict named group parentesi regex estrarre
 concetto: regex.gruppi
 livello: medio
+vedi: py.re-gruppo-assente
 
 ```python
 import re
@@ -275,6 +278,7 @@ cosa: `sub` sostituisce ogni corrispondenza; nella sostituzione `\1` richiama un
 cerca: sub sostituire replace regex funzione gruppo backreference mascherare
 concetto: regex.sostituisci
 livello: medio
+vedi: py.re-sub-nomi, py.re-subn
 
 ```python
 import re
@@ -295,6 +299,7 @@ cosa: `compile` prepara il modello una volta sola: si riusa con `.search`, `.fin
 cerca: compile re.compile riusare modello flags IGNORECASE MULTILINE prestazioni
 concetto: regex.compila
 livello: medio
+vedi: py.re-verbose
 
 ```python
 import re
@@ -356,10 +361,10 @@ cfbff0d1-9375-5685-968c-48ce8b15ae17
 ## Calcolare l’hash di un testo {#hashlib-sha256}
 sintassi: hashlib.sha256(byte).hexdigest()
 cosa: Un hash è un’impronta di lunghezza fissa: lo stesso contenuto dà sempre lo stesso risultato, e dal risultato non si risale al contenuto.
-cerca: hashlib sha256 hash impronta checksum md5 sha1 hexdigest integrità
+cerca: hashlib sha256 hash impronta checksum md5 sha1 hexdigest integrità sha1 md5 crittografia
 concetto: sicurezza.hash
 livello: base
-vedi: py.hashlib-password
+vedi: py.hashlib-password, py.io-hash-file
 
 Il testo va convertito in byte con `.encode()`. `md5` e `sha1` non sono più sicuri per scopi di sicurezza.
 
@@ -425,6 +430,7 @@ cosa: Il modulo `secrets` usa il generatore casuale del sistema operativo, adatt
 cerca: secrets token_hex token_urlsafe token casuale sicuro sessione reset password api key
 concetto: sicurezza.token-casuale
 livello: base
+vedi: py.secrets-password
 
 Il numero indica i byte casuali: `token_hex(16)` produce 32 caratteri.
 
@@ -530,4 +536,28 @@ print(shlex.quote('file con spazi.txt'))
 ```uscita
 ['cp', 'file con spazi.txt', 'dest']
 'file con spazi.txt'
+```
+
+## Generare una password casuale {#secrets-password}
+sintassi: ''.join(secrets.choice(alfabeto) for _ in range(n))
+cosa: Scegli ogni carattere con `secrets.choice` da un alfabeto (`string.ascii_letters`, `string.digits`, `string.punctuation`): è casuale in modo sicuro, a differenza di `random`.
+cerca: password casuale generare secrets choice string ascii_letters digits punctuation
+livello: base
+vedi: py.secrets-token, py.random-choice
+
+Per avere almeno un carattere di ogni tipo, scegline prima uno per gruppo e completa con il resto.
+
+```python
+import secrets
+import string
+
+alfabeto = string.ascii_letters + string.digits
+password = ''.join(secrets.choice(alfabeto) for _ in range(12))
+print(len(password), all(c in alfabeto for c in password))
+print(string.digits, string.ascii_lowercase)
+```
+
+```uscita
+12 True
+0123456789 abcdefghijklmnopqrstuvwxyz
 ```

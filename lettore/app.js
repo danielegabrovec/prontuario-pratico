@@ -252,16 +252,16 @@ function filtraTabella() {
 function filtraCatalogo(input) {
   const vista = $('.vista-catalogo')
   const testo = input.value.trim()
-  const lista = $('.lista-argomenti', vista)
   const uscita = $('.risultati-rapidi', vista)
   const basso = testo.toLowerCase()
-  for (const li of lista.children) li.hidden = !!testo && !li.dataset.titolo.includes(basso)
+  for (const lista of $$('.lista-argomenti', vista)) for (const li of lista.children) li.hidden = !!testo && !li.dataset.titolo.includes(basso)
   if (!testo) { uscita.innerHTML = ''; return }
-  const ris = cerca(ctx.indice, testo, { cat: input.dataset.cat }, { quante: 60 })
+  const cats = input.dataset.cat.split(' ')
+  const ris = cerca(ctx.indice, testo, { cat: cats.length > 1 ? cats : cats[0] }, { quante: 60 })
   const voci = ris.voci.filter((x) => !x.quanti).map((x) => x.v)
   uscita.innerHTML = voci.length
-    ? `<h2 class="sezione">${voci.length} ${voci.length === 1 ? 'voce' : 'voci'} per «${e(testo)}»</h2>${tabellaVoci(voci, { dove: 'arg' })}`
-    : `<p class="nessuna">Nessuna voce di ${e(cat(input.dataset.cat)?.titolo ?? '')} contiene «${e(testo)}».</p>`
+    ? `<h2 class="sezione">${voci.length} ${voci.length === 1 ? 'voce' : 'voci'} per «${e(testo)}»</h2>${tabellaVoci(voci, { dove: cats.length > 1 ? 'cat' : 'arg' })}`
+    : `<p class="nessuna">Nessuna voce di ${e(cats.map((id) => cat(id)?.titolo ?? '').join(', '))} contiene «${e(testo)}».</p>`
   osservaCodice(uscita)
   evidenzia(uscita, ris.analisi.termini)
 }

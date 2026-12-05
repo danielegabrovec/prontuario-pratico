@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rubrica versione="1.0">
+  <gruppi>
+    <gruppo id="1">Famiglia</gruppo>
+    <gruppo id="2">Amici</gruppo>
+    <gruppo id="3">Lavoro</gruppo>
+  </gruppi>
+  <contatti>
+    <contatto id="1" preferito="true" gruppo="1">
+      <nome>Anna</nome>
+      <cognome>Bianchi</cognome>
+      <telefono>333 000 0101</telefono>
+      <email>anna@example.com</email>
+      <citta>Roma</citta>
+      <nato>1990-05-12</nato>
+    </contatto>
+    <contatto id="2" preferito="false" gruppo="3">
+      <nome>Marco</nome>
+      <cognome>Conti</cognome>
+      <telefono>333 000 0102</telefono>
+      <email>marco@example.com</email>
+      <citta>Milano</citta>
+      <nato>1985-11-03</nato>
+    </contatto>
+    <contatto id="3" preferito="true" gruppo="2">
+      <nome>Giulia</nome>
+      <cognome>Amato</cognome>
+      <telefono>333 000 0103</telefono>
+      <email>giulia@example.com</email>
+      <citta>Torino</citta>
+      <nato>1998-02-21</nato>
+    </contatto>
+    <contatto id="4" preferito="false" gruppo="3">
+      <nome>Luca</nome>
+      <cognome>Ferri</cognome>
+      <telefono>333 000 0104</telefono>
+      <email>luca@example.com</email>
+      <citta>Milano</citta>
+      <nato>1979-07-30</nato>
+    </contatto>
+    <contatto id="5" preferito="false" gruppo="2">
+      <nome>Sara</nome>
+      <cognome>Bruni</cognome>
+      <telefono>333 000 0105</telefono>
+      <email>sara@example.com</email>
+    </contatto>
+    <contatto id="6" preferito="true" gruppo="1">
+      <nome>Paolo</nome>
+      <cognome>Galli</cognome>
+      <telefono>333 000 0106</telefono>
+      <email>paolo@example.com</email>
+      <citta>Napoli</citta>
+      <nato>1965-12-01</nato>
+    </contatto>
+    <contatto id="7" preferito="false" gruppo="2">
+      <nome>Elena</nome>
+      <cognome>Costa</cognome>
+      <telefono>333 000 0107</telefono>
+      <email>elena@example.com</email>
+      <citta>Bologna</citta>
+      <nato>2001-09-15</nato>
+    </contatto>
+    <contatto id="8" preferito="false">
+      <nome>Davide</nome>
+      <cognome>Marini</cognome>
+      <telefono>333 000 0108</telefono>
+      <citta>Roma</citta>
+      <nato>1993-04-08</nato>
+    </contatto>
+  </contatti>
+</rubrica>

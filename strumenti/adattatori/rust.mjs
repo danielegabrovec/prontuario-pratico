@@ -16,14 +16,25 @@
 // fallire: finiscono in `avvisi`. prepara rust → elementi in più in fondo al file.
 import { existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { TIMEOUT_PRIMA, ambiente, ambienteFigli, breve, chiedi, esegui, esitoProcesso, inParallelo, normalizza, nomeSicuro, nuovaCartella, preparaCartella, profondita, rimuovi } from './comune.mjs'
-import { creaFileRubrica } from './rubrica.mjs'
+import { TIMEOUT_PRIMA, ambiente, ambienteFigli, breve, chiedi, copiaCampioni, esegui, esitoProcesso, inParallelo, normalizza, nomeSicuro, nuovaCartella, preparaCartella, profondita, rimuovi } from './comune.mjs'
+import { chiudiDatabase, prendiDatabase, rubricaSeServe } from './database.mjs'
 
 export const SPAZIO = join(ambiente, 'rust')
+// Ondata 7: secondo spazio di lavoro, con il suo Cargo.lock e il suo target, per i formati di file
+// (prove-formati: calamine, rust_xlsxwriter, quick-xml, roxmltree, lopdf, printpdf, zip, flate2, tar,
+// image, csv, pulldown-cmark, scraper…), per i database senza rusqlite (prove-db: sqlx con SQLite,
+// PostgreSQL e MySQL, SeaORM, tokio-postgres, postgres, mongodb) e per Diesel (prove-diesel). Sta
+// separato da ../rust perché là rusqlite 0.32 e sqlx 0.8 condividono libsqlite3-sys (un solo crate può
+// collegare sqlite3 per Cargo.lock). Il CARGO_HOME (registro e sorgenti scaricati) è lo stesso.
+export const SPAZIO_DOC = join(ambiente, 'rust-doc')
 const CARGO_HOME = join(SPAZIO, '.cargo-home')
-const CRATE = /\b(tokio_util|tokio_stream|tokio|serde_json|serde|anyhow|thiserror|rand|regex|chrono|uuid|futures|bytes|tracing_subscriber|tracing|axum|tower_http|tower|tauri|rusqlite)::|#\[(tokio|tauri)::/
+const PACCHETTI_DOC = ['prove-formati', 'prove-db', 'prove-diesel']
+const spazioDi = (pacchetto) => (PACCHETTI_DOC.includes(pacchetto) ? SPAZIO_DOC : SPAZIO)
+const CRATE = /\b(tokio_util|tokio_stream|tokio|serde_json|serde|anyhow|thiserror|rand|regex|chrono|uuid|futures|bytes|tracing_subscriber|tracing|axum|tower_http|tower|tauri|rusqlite|diesel|diesel_migrations|sea_orm|sea_orm_migration|sqlx|tokio_postgres|postgres|mongodb|calamine|rust_xlsxwriter|quick_xml|roxmltree|lopdf|printpdf|zip|flate2|tar|bzip2|image|csv|pulldown_cmark|scraper|toml|encoding_rs|rmp_serde|qrcode|docx_rs|icalendar|walkdir|tempfile|base64|hex)::|#\[(tokio|tauri|diesel|sea_orm)(::|\()/
 const PACCHETTI = { tokio: 'prove-tokio', axum: 'prove-axum', tauri: 'prove-tauri' }
 const CON_RUSQLITE = /\brusqlite::/
+const CON_DIESEL = /\b(diesel|diesel_migrations)::|#\[diesel\(/
+const CON_DB = /\b(sqlx|sea_orm|sea_orm_migration|tokio_postgres|postgres|mongodb)::|#\[sea_orm\(|DeriveEntityModel/
 
 // cargo se il catalogo lo chiede, se usa un crate esterno o se è un frammento con .await
 // (che verrà avvolto in #[tokio::main])
@@ -33,7 +44,8 @@ export const usaCargo = (el) => Boolean(PACCHETTI[el.catalogo]) || CRATE.test(el
 // ─────────────────────────────── avvolgimento ───────────────────────────────
 
 // Toglie stringhe e commenti (per cercare `?` e `.await` solo nel codice).
-const soloCodice = (t) => t.replace(/\/\/.*$/gm, '').replace(/r#*"[\s\S]*?"#*|"(?:\\.|[^"\\])*"/g, '""')
+// (un solo passaggio: una stringa che contiene `//`, come un URL, non deve far sparire il resto della riga)
+const soloCodice = (t) => t.replace(/\/\/.*$|r#*"[\s\S]*?"#*|"(?:\\.|[^"\\])*"/gm, (m) => (m.startsWith('//') ? '' : '""'))
 
 // → { codice, mappa: [riga dell’esempio per ogni riga del file | 0] }
 export function avvolgiRust(testo, { prima = [], asincrono = false } = {}) {
@@ -91,7 +103,7 @@ let versione
 
 export default {
   nome: 'rust',
-  versione: '2', // 2: rusqlite (in prove-axum) e rubrica.db già caricata
+  versione: '3', // 2: rusqlite (in prove-axum) e rubrica.db già caricata · 3: secondo spazio rust-doc (formati, database, Diesel), file campione e server di database
   async strumento(elementi) {
     versione ??= `Rust ${/rustc (\S+)/.exec(chiedi('rustc', ['--version']))?.[1] ?? '?'}`
     return elementi?.some(usaCargo) ? `${versione} (cargo)` : versione
@@ -105,12 +117,16 @@ export default {
     await Promise.all(lavori)
     return risultati
   },
+  async chiudi() {
+    await chiudiDatabase()
+  },
 }
 
 async function conRustcUna(el, ctx) {
   const dir = nuovaCartella(el.chiave)
   try {
     const env = ambienteFigli()
+    copiaCampioni(el, dir)
     const prep = await preparaCartella(dir, el.prepara, 'rust', { env })
     if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
     const { codice, mappa } = avvolgiRust(el.testo, { prima: prep.stessi })
@@ -141,12 +157,18 @@ function erroriRust(testo) {
 
 // ─────────────────────────────── cargo ───────────────────────────────
 
-function pacchettoDi(el, forzato) { return forzato ?? PACCHETTI[el.catalogo] ?? (CON_RUSQLITE.test(el.testo) ? 'prove-axum' : 'prove-rust') }
-
-// `rubrica.db` con la rubrica, se l’esempio lo apre senza creare la tabella e prepara non l’ha fatto.
-async function rubricaSeServe(dir, testo) {
-  const file = join(dir, 'rubrica.db')
-  if (/"rubrica\.db"/.test(testo) && !/CREATE TABLE (IF NOT EXISTS )?contatti\b/i.test(testo) && !existsSync(file)) await creaFileRubrica(file)
+// Il pacchetto dello spazio di lavoro per un esempio: prima il catalogo (tokio, axum, tauri), poi i
+// crate che il codice nomina (Diesel, rusqlite, database, formati), altrimenti prove-rust.
+const CON_FORMATI = /\b(calamine|rust_xlsxwriter|quick_xml|roxmltree|lopdf|printpdf|zip|flate2|tar|bzip2|image|csv|pulldown_cmark|scraper|toml|encoding_rs|rmp_serde|qrcode|docx_rs|icalendar|walkdir|tempfile|base64|hex)::/
+function pacchettoDi(el, forzato) {
+  if (forzato) return forzato
+  if (PACCHETTI[el.catalogo]) return PACCHETTI[el.catalogo]
+  const testo = [el.testo, ...el.prepara.filter((p) => p.lingua === 'rust').map((p) => p.testo)].join('\n')
+  if (CON_DIESEL.test(testo)) return 'prove-diesel'
+  if (CON_RUSQLITE.test(testo)) return 'prove-axum'
+  if (CON_DB.test(testo)) return 'prove-db'
+  if (CON_FORMATI.test(testo)) return 'prove-formati'
+  return 'prove-rust'
 }
 
 function pulisciVecchiEsempi(cartella) {
@@ -167,7 +189,8 @@ export async function conCargoTutti(elementi, ctx, { pacchetto: forzato, trasfor
   const perPacchetto = new Map()
   elementi.forEach((el, i) => perPacchetto.set(pacchettoDi(el, forzato), [...(perPacchetto.get(pacchettoDi(el, forzato)) ?? []), i]))
   for (const [pacchetto, indici] of perPacchetto) {
-    const cartella = join(SPAZIO, pacchetto, 'examples')
+    const spazio = spazioDi(pacchetto)
+    const cartella = join(spazio, pacchetto, 'examples')
     mkdirSync(cartella, { recursive: true })
     pulisciVecchiEsempi(cartella)
     const voci = []
@@ -181,12 +204,12 @@ export async function conCargoTutti(elementi, ctx, { pacchetto: forzato, trasfor
     }
     try {
       // prima compilazione delle dipendenze (tauri: alcuni minuti) → tempo molto più lungo
-      const segno = join(SPAZIO, 'target', `.dipendenze-pronte-${pacchetto}`)
+      const segno = join(spazio, 'target', `.dipendenze-pronte-${pacchetto}`)
       const pronti = existsSync(segno)
       const timeout = pronti ? TIMEOUT_PRIMA + voci.length * 3_000 : 20 * 60_000
       if (!pronti) ctx.log(`  cargo: prima compilazione delle dipendenze di ${pacchetto} (può richiedere qualche minuto)…`)
       const t0 = performance.now()
-      const r = await esegui('cargo', ['build', '-p', pacchetto, '--keep-going', '--message-format=json', ...voci.flatMap((v) => ['--example', v.nome])], { cwd: SPAZIO, env, timeout })
+      const r = await esegui('cargo', ['build', '-p', pacchetto, '--keep-going', '--message-format=json', ...voci.flatMap((v) => ['--example', v.nome])], { cwd: spazio, env, timeout })
       if (!pronti && /"reason":"build-finished"/.test(r.stdout)) writeFileSync(segno, `${new Date().toISOString()}\n`)
       const msCompilazione = (performance.now() - t0) / voci.length
       const messaggi = new Map(voci.map((v) => [v.nome, { errori: [], avvisi: [], exe: null }]))
@@ -206,7 +229,7 @@ export async function conCargoTutti(elementi, ctx, { pacchetto: forzato, trasfor
       await inParallelo(voci, ctx.paralleli, async (v) => {
         const m = messaggi.get(v.nome)
         const file = `${v.nome}.rs`
-        const sistema = (t) => normalizza(rimappa(t, file, v.mappa).replaceAll(v.nome, 'voce').replace(/prove-\w+[\\/]examples[\\/]/g, ''), [SPAZIO])
+        const sistema = (t) => normalizza(rimappa(t, file, v.mappa).replaceAll(v.nome, 'voce').replace(/prove-\w+[\\/]examples[\\/]/g, ''), [spazio])
         const avvisi = m.avvisi.filter((a) => !/warnings? emitted/.test(a)).map(sistema).join('\n').trim()
         const livello = { esegui: 'eseguito', compila: 'compilato', sintassi: 'sintassi' }[v.el.prova]
         if (m.errori.length || !m.exe) {
@@ -219,21 +242,27 @@ export async function conCargoTutti(elementi, ctx, { pacchetto: forzato, trasfor
           return
         }
         const dir = nuovaCartella(v.el.chiave)
+        let db = null
         try {
-          const prep = await preparaCartella(dir, v.el.prepara, 'rust', { env: ambienteFigli() })
+          const sorgenti = [v.el.testo, ...v.el.prepara.filter((p) => p.lingua === 'rust').map((p) => p.testo)].join('\n')
+          db = await prendiDatabase(sorgenti)
+          const envEsempio = ambienteFigli(db?.env ?? {})
+          copiaCampioni(v.el, dir)
+          const prep = await preparaCartella(dir, v.el.prepara, 'rust', { env: envEsempio })
           if (prep.errore) { risultati[v.i] = { ok: false, livello, errore: prep.errore }; return }
-          await rubricaSeServe(dir, v.el.testo)
-          const x = await esegui(m.exe, [], { cwd: dir, env: ambienteFigli() })
+          await rubricaSeServe(dir, sorgenti, { rubricaDb: true })
+          const x = await esegui(m.exe, [], { cwd: dir, env: envEsempio })
           const e = esitoProcesso(x, { percorsi: [dir], errore: (t) => sistema(t) })
           risultati[v.i] = { ...e, avvisi: avvisi ? breve(avvisi) : e.avvisi, ms: msCompilazione + x.ms }
         } finally {
+          db?.rilascia()
           if (!ctx.tieni) rimuovi(dir)
         }
       })
     } finally {
       for (const v of voci) rmSync(join(cartella, `${v.nome}.rs`), { force: true })
       // gli eseguibili di questi esempi non servono più: non lasciarli accumulare in target/
-      const binari = join(SPAZIO, 'target', 'debug', 'examples')
+      const binari = join(spazio, 'target', 'debug', 'examples')
       if (existsSync(binari)) for (const f of readdirSync(binari)) if (f.startsWith(`${prefisso}_`) && voci.some((v) => f.startsWith(v.nome))) rmSync(join(binari, f), { force: true, recursive: true })
     }
   }

@@ -18,8 +18,13 @@
 // disabled»): serve `#:property PublishAot=false` in cima o un JsonSerializerContext.
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { TIMEOUT, TIMEOUT_PRIMA, ambienteFigli, breve, cartellaGiro, chiedi, esegui, esitoProcesso, inParallelo, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
+import { CATALOGHI_CON_CAMPIONI, TIMEOUT, TIMEOUT_PRIMA, ambiente, ambienteFigli, breve, cartellaGiro, chiedi, copiaCampioni, esegui, esitoProcesso, inParallelo, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
+import { chiudiDatabase, prendiDatabase, rubricaSeServe } from './database.mjs'
 
+// Pacchetti NuGet dei cataloghi «File e documenti», «Dati» e «Database dal codice»: cartella LOCALE
+// (prova-ambiente/nuget, precaricata da nuget-precarica/), impostata come NUGET_PACKAGES solo nel
+// processo dell’esempio. Gli altri cataloghi (cs, aspnet…) continuano a usare la cache dell’utente.
+const NUGET_LOCALE = join(ambiente, 'nuget')
 const SDK = { sdk: { version: '10.0.100', rollForward: 'latestFeature' } }
 const WEB = /^\s*#:sdk\s+Microsoft\.NET\.Sdk\.Web\b/m
 const AMBIENTE_WEB = {
@@ -38,12 +43,17 @@ function globalJson() {
   if (!existsSync(f)) writeFileSync(f, `${JSON.stringify(SDK, null, 2)}\n`)
 }
 
+// Avvisi di MSBuild che vengono dai pacchetti (file .targets/.props), per esempio il controllo
+// della licenza di ImageSharp 4: non fanno parte dell’uscita del programma.
+const MSBUILD = /^(?:.*[\\/])?([^\\/]+\.(?:targets|props))\((\d+),(\d+)\): warning\s*:\s*(.*)$/
 // stdout di dotnet run = diagnostica del compilatore + uscita del programma
 export function separa(testo) {
   const avvisi = [], errori = [], programma = []
   for (const r of String(testo).replace(/\r\n?/g, '\n').split('\n')) {
     const m = DIAG.exec(r.trim())
+    const b = m ? null : MSBUILD.exec(r.trim())
     if (m) (m[4] === 'error' ? errori : avvisi).push(`${m[1]}(${m[2]},${m[3]}): ${m[4]} ${m[5]}: ${m[6]}`)
+    else if (b) avvisi.push(`${b[1]}(${b[2]},${b[3]}): warning: ${b[4]}`)
     else if (!RUMORE.test(r)) programma.push(r)
   }
   const uniche = (l) => [...new Set(l)]
@@ -54,7 +64,7 @@ let versione
 
 export default {
   nome: 'csharp',
-  versione: '2', // 2: app Web (ASP.NET Core) su porta libera, log su stderr
+  versione: '3', // 2: app Web (ASP.NET Core) su porta libera, log su stderr · 3: NuGet locale, database e file campione
   async strumento() {
     globalJson()
     versione ??= `.NET SDK ${chiedi('dotnet', ['--version'], { cwd: cartellaGiro() })}`
@@ -69,16 +79,25 @@ export default {
     const resto = await inParallelo(altre, ctx.paralleli, (el) => una(el, TIMEOUT + 5_000))
     return [r0, ...resto]
   },
+  async chiudi() {
+    await chiudiDatabase()
+  },
 }
 
 async function provaUna(el, ctx, timeout) {
   const dir = nuovaCartella(el.chiave)
+  let db = null
   try {
     const tmp = join(dir, '.tmp')
     mkdirSync(tmp)
-    const env = ambienteFigli({ TEMP: tmp, TMP: tmp, DOTNET_CLI_UI_LANGUAGE: 'en', ...(eWeb(el) ? AMBIENTE_WEB : {}) })
+    const codice = [el.testo, ...el.prepara.filter((p) => p.lingua === 'csharp').map((p) => p.testo)].join('\n')
+    if (el.prova === 'esegui') db = await prendiDatabase(codice)
+    const locale = CATALOGHI_CON_CAMPIONI.has(el.catalogo) && existsSync(NUGET_LOCALE)
+    const env = ambienteFigli({ TEMP: tmp, TMP: tmp, DOTNET_CLI_UI_LANGUAGE: 'en', ...(eWeb(el) ? AMBIENTE_WEB : {}), ...(locale ? { NUGET_PACKAGES: NUGET_LOCALE, NuGetAudit: 'false' } : {}), ...(db?.env ?? {}) })
+    copiaCampioni(el, dir)
     const prep = await preparaCartella(dir, el.prepara, 'csharp', { env })
     if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
+    await rubricaSeServe(dir, codice)
     writeFileSync(join(dir, 'voce.cs'), `${[el.testo, ...prep.stessi].join('\n')}\n`)
     const livello = { esegui: 'eseguito', compila: 'compilato', sintassi: 'sintassi' }[el.prova]
     const r = el.prova === 'esegui'
@@ -92,6 +111,7 @@ async function provaUna(el, ctx, timeout) {
     if (!base.ok && !r.scaduto) base.errore = err ? breve(err.split('\n').filter((x) => !/^\s+at (System\.|Microsoft\.)/.test(x)).join('\n')) : base.errore
     return { ...base, avvisi: avvisi.length ? breve(avvisi.join('\n')) : base.avvisi, ms: r.ms }
   } finally {
+    db?.rilascia()
     if (!ctx.tieni) rimuovi(dir)
   }
 }

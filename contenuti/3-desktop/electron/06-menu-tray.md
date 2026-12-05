@@ -10,7 +10,7 @@ cosa: Costruisce un menu da un elenco di oggetti e lo imposta come menu dell’a
 cerca: Menu buildFromTemplate setApplicationMenu barra menu template file modifica voci
 concetto: web.menu
 livello: base
-vedi: electron.menu-ruoli, electron.menu-accelerator
+vedi: electron.menu-ruoli, electron.menu-accelerator, tauri.menu-crea
 
 Su Windows e Linux il menu compare in cima alle finestre, su macOS nella barra di sistema.
 
@@ -128,14 +128,14 @@ app.whenReady().then(() => {
 })
 ```
 
-## Abilitare, nascondere e cambiare voci a runtime {#menu-abilita}
+## Abilitare, nascondere e cambiare le voci {#menu-abilita}
 sintassi: menu.getMenuItemById(id)
 cosa: Dai un `id` alla voce, poi la ritrovi con `getMenuItemById` per cambiarne `enabled`, `visible` o `checked`.
 cerca: getMenuItemById enabled disabled visible grigio disabilitare voce menu aggiornare id
 livello: medio
 vedi: electron.menu-crea
 
-Le proprietà `enabled`, `visible` e `checked` si possono riassegnare dopo la creazione; `label` no, almeno non su tutte le piattaforme.
+Le proprietà `enabled`, `visible`, `checked` e `label` si possono riassegnare dopo la creazione, senza ricostruire il menu. Per cambiare la struttura (aggiungere voci) si crea un menu nuovo.
 
 ```js
 // main.js
@@ -174,6 +174,7 @@ app.whenReady().then(() => {
 sintassi: menu.popup({ window })
 cosa: Mostra un menu sotto il cursore; la pagina lo chiede con un messaggio IPC quando l’utente preme il tasto destro.
 cerca: contextmenu popup tasto destro menu contestuale click destro Menu.popup ipc
+concetto: gui.menu-contestuale
 livello: medio
 vedi: electron.menu-modifica-testo, electron.ipc-send
 
@@ -194,7 +195,7 @@ app.whenReady().then(() => {
 })
 ```
 
-## Copia e incolla nel menu del tasto destro {#menu-modifica-testo}
+## Mettere copia e incolla nel menu del tasto destro {#menu-modifica-testo}
 sintassi: finestra.webContents.on('context-menu', funzione)
 cosa: Electron non mostra un menu contestuale da solo: lo costruisci all’evento `context-menu`, anche con i ruoli di copia e incolla.
 cerca: context-menu copia incolla taglia isEditable params tasto destro campo testo selectionText
@@ -225,7 +226,7 @@ cosa: Crea un’icona nell’area di notifica (Windows, Linux) o nella barra dei
 cerca: Tray icona system tray area notifiche barra menu setToolTip nativeImage icona sistema
 concetto: web.icona-tray
 livello: medio
-vedi: electron.tray-menu
+vedi: electron.tray-menu, tauri.tray-crea
 
 Tieni la `Tray` in una variabile a livello di modulo: se la perdi, il garbage collector la fa sparire.
 
@@ -343,5 +344,33 @@ app.whenReady().then(() => {
   const originale = nativeImage.createFromPath(path.join(__dirname, 'icona.png'))
   tray = new Tray(originale.resize({ width: 16, height: 16 }))
   console.log(originale.getSize())
+})
+```
+
+## Mostrare la finestra Informazioni sull’app {#about-panel}
+sintassi: app.setAboutPanelOptions(opzioni) · app.showAboutPanel()
+cosa: `setAboutPanelOptions` imposta nome, versione, copyright e sito; la voce di menu con il ruolo `about` (o `showAboutPanel()`) apre la finestra «Informazioni su».
+cerca: about informazioni su versione copyright credits showAboutPanel setAboutPanelOptions finestra info app
+concetto: web.finestra-informazioni
+livello: medio
+vedi: electron.menu-ruoli, electron.versioni, tauri.menu-informazioni
+
+Su macOS il pannello viene dal sistema e usa anche l’`Info.plist`; su Linux compare solo ciò che imposti tu, senza valori predefiniti.
+
+```js
+// main.js
+const { app, Menu } = require('electron')
+
+app.whenReady().then(() => {
+  app.setAboutPanelOptions({
+    applicationName: 'Rubrica',
+    applicationVersion: app.getVersion(),
+    copyright: '© 2026 Studio Esempio',
+    authors: ['Studio Esempio'],
+    website: 'https://example.com',
+  })
+  Menu.setApplicationMenu(Menu.buildFromTemplate([
+    { label: 'Aiuto', submenu: [{ role: 'about', label: 'Informazioni su Rubrica' }] },
+  ]))
 })
 ```

@@ -14,7 +14,7 @@ prova: sintassi
 ex: pl:typescript/ts-rif-moduli-e-compilazione#4
 vedi: ts.tsc-strict, ts.strict-uno, ts.tsconfig-minimo
 
-Per un progetto nuovo scrivila subito. In uno esistente attivala e correggi gli errori un file alla volta.
+In TypeScript 7 `strict` è acceso anche se non scrivi niente (prima partiva spenta); per un progetto vecchio scrivi `"strict": false` e riaccendila poco alla volta.
 
 ```json
 {
@@ -43,7 +43,7 @@ Quelle comprese in `strict` sono `strictNullChecks`, `noImplicitAny`, `noImplici
 }
 ```
 
-## Errore in catch con strict {#use-unknown-catch}
+## Capire l’errore su catch con unknown {#use-unknown-catch}
 sintassi: catch (errore) { errore.message }
 cosa: Con `strict` la variabile del `catch` ha tipo `unknown`: prima di leggerne le proprietà devi verificare che sia un `Error`.
 cerca: useUnknownInCatchVariables catch unknown errore TS18046 eccezione variabile error.message
@@ -69,7 +69,7 @@ livello: medio
 prova: sintassi
 vedi: ts.lib, ts.module-resolution-nodenext
 
-Il `target` non aggiunge funzioni mancanti: se l’ambiente non ha `Array.prototype.at`, riscrivere la sintassi non lo risolve.
+Il `target` non aggiunge funzioni mancanti: se l’ambiente non ha `Array.prototype.at`, riscrivere la sintassi non lo risolve. Il valore predefinito di TypeScript 7 è `es2025`, e `es5` non esiste più.
 
 ```json
 {
@@ -101,7 +101,7 @@ vedi: ts.module-resolution-bundler, ts.module-resolution-nodenext
 sintassi: "lib": ["es2024", "dom"]
 cosa: Elenca le API che il compilatore conosce: la libreria standard di JavaScript e, se vuoi, il DOM del browser.
 cerca: lib librerie tipi es2024 esnext dom webworker api standard ambiente opzione
-livello: medio
+livello: base
 prova: sintassi
 vedi: ts.lib-dom, ts.target
 
@@ -125,7 +125,7 @@ da: TypeScript 4.1
 ex: pl:typescript/ts-rif-moduli-e-compilazione#5
 vedi: ts.firma-indice, ts.tipo-indicizzato
 
-Non fa parte di `strict`: va attivata a parte. È fra i controlli che più spesso evitano un errore a runtime.
+Non fa parte di `strict`: va attivata a parte, e `tsc --init` di TypeScript 7 la scrive già accesa. È fra i controlli che più spesso evitano un errore a runtime.
 
 ```json
 {
@@ -139,13 +139,13 @@ Non fa parte di `strict`: va attivata a parte. È fra i controlli che più spess
 ## Distinguere facoltativo da undefined {#exactoptional}
 sintassi: "exactOptionalPropertyTypes": true
 cosa: Con questa opzione `nome?: string` accetta il testo o l’assenza della proprietà, ma non il valore `undefined` scritto a mano.
-cerca: exactOptionalPropertyTypes facoltativo undefined proprietà opzionale assenza differenza opzione precisa
+cerca: exactOptionalPropertyTypes facoltativo undefined proprietà opzionale assenza differenza opzione precisa TS2375
 livello: avanzato
 prova: sintassi
 da: TypeScript 4.4
 vedi: ts.proprieta-facoltativa, ts.nouncheckedindexedaccess
 
-Se vuoi ammettere `undefined`, scrivilo: `nome?: string | undefined`.
+Se vuoi ammettere `undefined`, scrivilo: `nome?: string | undefined`. Anche questa è accesa nel file di `tsc --init`.
 
 ```json
 {
@@ -232,6 +232,7 @@ vedi: ts.outdir-rootdir, ts.tsconfig-minimo
 sintassi: "references": [{ "path": "./cartella" }]
 cosa: Indica altri progetti da compilare prima di questo: ogni parte ha il suo `tsconfig.json` con `composite: true` e si compila con `tsc -b`.
 cerca: project references composite tsc -b build monorepo progetti riferimenti incrementale workspace
+concetto: build.workspace
 livello: avanzato
 prova: sintassi
 da: TypeScript 3.0
@@ -269,7 +270,7 @@ I percorsi del file base sono relativi al file base. `include` e `exclude` del f
 }
 ```
 
-## Non produrre file se ci sono errori {#no-emit-on-error}
+## Bloccare i file prodotti se ci sono errori {#no-emit-on-error}
 sintassi: "noEmitOnError": true
 cosa: Se il controllo dei tipi trova un errore, `tsc` non scrive nessun file: non puoi pubblicare per sbaglio codice che non passa.
 cerca: noEmitOnError errori emissione build bloccare output compilazione ci pubblicazione sicurezza
@@ -289,13 +290,13 @@ Senza questa opzione `tsc` scrive il JavaScript anche in presenza di errori di t
 
 ## Limitare i pacchetti @types caricati {#types-opzione}
 sintassi: "types": ["node"]
-cosa: Elenca i pacchetti `@types` aggiunti in automatico a tutti i file; gli altri si caricano solo se li importi.
-cerca: types @types pacchetti globali node jest caricare automatico limitare conflitti opzione tsconfig
+cosa: Elenca i pacchetti `@types` caricati in automatico per tutti i file: in TypeScript 7 la lista parte vuota, quindi `node` o `jest` vanno scritti qui.
+cerca: types @types pacchetti globali node jest caricare automatico opzione tsconfig TS2591
 livello: medio
 prova: sintassi
-vedi: ts.installa-types, ts.lib
+vedi: ts.installa-types, ts.lib, ts.ts2591-tipi-node
 
-Con `"types": []` nessun pacchetto globale viene caricato: utile se i tipi di un framework di test sporcano il codice dell’applicazione.
+Un pacchetto non elencato si carica solo se lo importi: senza `node` qui, `process` e `Buffer` danno TS2591. Per i framework di test si può usare un `tsconfig` a parte.
 
 ```json
 {
@@ -305,7 +306,7 @@ Con `"types": []` nessun pacchetto globale viene caricato: utile se i tipi di un
 }
 ```
 
-## Controlli aggiuntivi fuori da strict {#controlli-extra}
+## Attivare controlli extra fuori da strict {#controlli-extra}
 sintassi: "noUnusedLocals": true, "noImplicitReturns": true
 cosa: Segnalano codice morto o dimenticanze: variabili e parametri mai usati, percorsi di una funzione che non restituiscono niente, `case` che continuano.
 cerca: noUnusedLocals noUnusedParameters noImplicitReturns noFallthroughCasesInSwitch lint variabili inutilizzate controlli
@@ -327,7 +328,7 @@ vedi: ts.strict, ts.esaustivita-never
 ## Obbligare a scrivere override {#noimplicitoverride}
 sintassi: "noImplicitOverride": true
 cosa: Ogni metodo che ridefinisce quello di una classe base deve avere `override`: se il metodo base cambia nome, lo scopri subito.
-cerca: noImplicitOverride override metodo classe base sottoclasse ereditarietà rinomina opzione obbligo
+cerca: noImplicitOverride override metodo classe base sottoclasse ereditarietà rinomina opzione obbligo TS4114 TS4113
 livello: medio
 prova: sintassi
 da: TypeScript 4.3
@@ -344,7 +345,7 @@ vedi: ts.override, ts.strict
 ## Trattare ogni file come un modulo {#module-detection}
 sintassi: "moduleDetection": "force"
 cosa: Per impostazione predefinita un file è un modulo solo se contiene `import` o `export`; con `force` lo sono tutti e non ci sono nomi globali in conflitto.
-cerca: moduleDetection force auto script modulo globale nomi conflitto ambito file export vuoto
+cerca: moduleDetection force auto script modulo globale nomi conflitto ambito file TS2451
 livello: avanzato
 prova: sintassi
 da: TypeScript 4.7
@@ -390,4 +391,23 @@ Per l’elenco dei file compilati aggiungi `--listFilesOnly`.
 
 ```bash
 npx tsc --showConfig
+```
+
+## Vedere le righe del .ts negli errori (sourceMap) {#source-map}
+sintassi: "sourceMap": true
+cosa: `tsc` scrive accanto a ogni `.js` un file `.js.map`: debugger e messaggi d’errore mostrano le righe del `.ts` originale e non quelle del JavaScript prodotto.
+cerca: sourceMap source map debug debugger .js.map stack trace enable-source-maps inlineSourceMap
+livello: medio
+prova: sintassi
+vedi: ts.outdir-rootdir, js.source-maps, ts.node-esegui-ts
+
+Per avere le righe giuste negli errori di Node lancia `node --enable-source-maps dist/app.js`. Con `node app.ts` non servono: i tipi sono sostituiti da spazi e le righe coincidono già.
+
+```json
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "sourceMap": true
+  }
+}
 ```

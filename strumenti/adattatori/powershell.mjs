@@ -7,7 +7,7 @@
 //   prepara powershell → eseguito prima nella stessa cartella; altri blocchi → file.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { TIMEOUT_PRIMA, ambienteFigli, breve, chiedi, esegui, inParallelo, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
+import { TIMEOUT_PRIMA, ambienteFigli, breve, chiedi, copiaCampioni, esegui, inParallelo, normalizza, nuovaCartella, preparaCartella, rimuovi } from './comune.mjs'
 
 const PARSER = `
 $ErrorActionPreference = 'Stop'
@@ -74,6 +74,7 @@ async function eseguiUna(el, ctx) {
   const percorsi = [[lavoro, '<tmp>'], [dir, '<tmp>']]
   try {
     const env = ambienteFigli({ NO_COLOR: '1', POWERSHELL_TELEMETRY_OPTOUT: '1', POWERSHELL_UPDATECHECK: 'Off' })
+    copiaCampioni(el, lavoro)
     const prep = await preparaCartella(lavoro, el.prepara, 'powershell', { env })
     if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
     const passi = [...prep.stessi.map((t, k) => [`prepara${k}.ps1`, t]), ['voce.ps1', el.testo]]

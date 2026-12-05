@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Rubrica di prova</title>
+  <meta name="description" content="Pagina HTML di prova con la rubrica">
+</head>
+<body>
+  <header>
+    <h1 id="titolo">Rubrica di prova</h1>
+    <nav>
+      <a href="/contatti">Contatti</a>
+      <a href="/gruppi" class="attivo">Gruppi</a>
+      <a href="https://example.com/aiuto" rel="noopener">Aiuto</a>
+    </nav>
+  </header>
+  <main>
+    <p class="intro">Elenco dei <strong>contatti</strong> con telefono ed email.</p>
+    <table id="contatti">
+      <thead><tr><th>Nome</th><th>Cognome</th><th>Telefono</th><th>Email</th><th>Città</th></tr></thead>
+      <tbody>
+        <tr data-id="1"><td>Anna</td><td>Bianchi</td><td class="tel">333 000 0101</td><td><a href="mailto:anna@example.com">anna@example.com</a></td><td>Roma</td></tr>
+        <tr data-id="2"><td>Marco</td><td>Conti</td><td class="tel">333 000 0102</td><td><a href="mailto:marco@example.com">marco@example.com</a></td><td>Milano</td></tr>
+        <tr data-id="3"><td>Giulia</td><td>Amato</td><td class="tel">333 000 0103</td><td><a href="mailto:giulia@example.com">giulia@example.com</a></td><td>Torino</td></tr>
+        <tr data-id="4"><td>Luca</td><td>Ferri</td><td class="tel">333 000 0104</td><td><a href="mailto:luca@example.com">luca@example.com</a></td><td>Milano</td></tr>
+        <tr data-id="5"><td>Sara</td><td>Bruni</td><td class="tel">333 000 0105</td><td><a href="mailto:sara@example.com">sara@example.com</a></td><td></td></tr>
+        <tr data-id="6"><td>Paolo</td><td>Galli</td><td class="tel">333 000 0106</td><td><a href="mailto:paolo@example.com">paolo@example.com</a></td><td>Napoli</td></tr>
+        <tr data-id="7"><td>Elena</td><td>Costa</td><td class="tel">333 000 0107</td><td><a href="mailto:elena@example.com">elena@example.com</a></td><td>Bologna</td></tr>
+        <tr data-id="8"><td>Davide</td><td>Marini</td><td class="tel">333 000 0108</td><td></td><td>Roma</td></tr>
+      </tbody>
+    </table>
+    <ul id="gruppi">
+      <li>Famiglia</li>
+      <li>Amici</li>
+      <li>Lavoro</li>
+    </ul>
+    <img src="logo.png" alt="Logo della rubrica" width="64" height="64">
+  </main>
+  <footer><p>Aggiornata il 15 gennaio 2027</p></footer>
+</body>
+</html>

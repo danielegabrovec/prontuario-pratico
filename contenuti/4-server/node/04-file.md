@@ -206,7 +206,7 @@ concetto: cartella.visita
 livello: medio
 vedi: node.elenca-ricorsivo
 
-Su Windows i separatori sono barre rovesciate: qui li uniformo.
+Su Windows i separatori sono barre rovesciate: l’esempio le trasforma in barre normali per mostrare lo stesso risultato ovunque.
 
 ```js
 import { mkdir, readdir, writeFile } from 'node:fs/promises'
@@ -555,7 +555,7 @@ console.log(readFileSync('nota.txt', 'utf8'))
 ciao
 ```
 
-## Le tre forme delle funzioni di file {#file-forme-fs}
+## Scegliere tra callback, promesse e Sync {#file-forme-fs}
 sintassi: node:fs (callback e Sync) · node:fs/promises (promesse)
 cosa: Ogni operazione esiste con callback, con promesse e sincrona; nel codice nuovo si usano le promesse.
 cerca: callback promise sync fs promises util.promisify confronto async stili
@@ -583,7 +583,7 @@ sintassi: errore.code (ENOENT, EACCES, EEXIST, EISDIR…)
 cosa: Gli errori di `node:fs` hanno un `code` testuale che dice la causa: il confronto con il codice è più sicuro che leggere il messaggio.
 cerca: ENOENT EACCES EEXIST EISDIR ENOTEMPTY errore codice catch file mancante permesso
 livello: base
-vedi: node.config-riserva
+vedi: node.config-riserva, node.err-codici-sistema
 
 `ENOENT` = non esiste · `EACCES` = permesso negato · `EEXIST` = esiste già · `EISDIR` = è una cartella.
 

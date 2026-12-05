@@ -203,11 +203,11 @@
     "quando": "2026-12-05"
   },
   "cargo.cfg-feature": {
-    "impronta": "579c0060253ea71096f09bd41396c38413c2692c3cb468adc0021c74a0879bc2",
+    "impronta": "8d08d357a60ac030750f13ea51450eca1a1ea1e302e313281da37b86b4e78f89",
     "stato": "eseguito",
     "uscita": "Ciao dalla rubrica",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "cargo.features-opzionali": {
@@ -225,19 +225,19 @@
     "quando": "2026-12-05"
   },
   "cargo.cfg-piattaforma": {
-    "impronta": "d56c0e46308ed02cdb6bd5b34ac091af33a21dfa67f436d25660b1fff5af9244",
+    "impronta": "e94d82ece7d4caa312a398ccf20e077aac2311e2f3e1bc868d830c86414c9481",
     "stato": "eseguito",
     "uscita": "%APPDATA%\\rubrica",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "cargo.cfg-macro": {
-    "impronta": "c66e2c051cba14fcc8230afb4ed3d79735c167ce544144cf095b998dc2a7a91d",
+    "impronta": "605ea24dd19bc8412301fdaf7d8af1482774b7fe17915509f36cdd9733dbf5d7",
     "stato": "eseguito",
     "uscita": "Build di debug\nA 64 bit: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "cargo.dipendenze-piattaforma": {
@@ -283,11 +283,11 @@
     "quando": "2026-12-05"
   },
   "cargo.test-unitario": {
-    "impronta": "9a4495abded86e0720f9627cf2edf7d04d3b9b06b13166fbdddc4ac25733945d",
+    "impronta": "0443fba2e2ccddf4c4096dec5c804b1a10fca5b6ff0e9df3445bff916cbab1ac",
     "stato": "eseguito",
     "uscita": "5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "cargo.test-selezione": {

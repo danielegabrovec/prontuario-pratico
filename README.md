@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/icona.png" alt="" width="120"></p>
 <h1 align="center">Prontuario Pratico</h1>
-<p align="center">La programmazione in tabelle: 10.698 voci da cercare, confrontare e copiare.<br><strong>Un libro di Daniele Gabrovec</strong></p>
+<p align="center">La programmazione in tabelle: 15.207 voci da cercare, confrontare e copiare.<br><strong>Un libro di Daniele Gabrovec</strong></p>
 
-![La pagina iniziale: la ricerca, alcune domande di esempio e le nove aree con i loro cataloghi](verifiche/schermate/01-home.png)
+![La pagina iniziale: la ricerca, alcune domande di esempio e le undici aree con i loro cataloghi](verifiche/schermate/01-home.png)
 
 ## Che cos'è
 
-Un prontuario non si legge dall'inizio alla fine: lo apri quando ti serve una cosa precisa. Come tolgo i doppioni da una lista in Python? Come si scrive un join sinistro? Come annullo l'ultimo commit?
+Un prontuario non si legge dall'inizio alla fine: lo apri quando ti serve una cosa precisa. Come tolgo i doppioni da una lista in Python? Come si scrive un join sinistro? Come annullo l'ultimo commit? Come apro un PDF, leggo un foglio Excel o disegno una pagina web solo con il DOM?
 
 Ogni voce è una riga di tabella: il nome, la sintassi, che cosa fa e un esempio breve. Apri la riga e trovi il codice intero, quello che stampa e una nota per non sbagliare. Gli esempi sono stati provati davvero: più di otto su dieci sono stati eseguiti o compilati.
 
@@ -23,21 +23,25 @@ Ogni voce è una riga di tabella: il nome, la sintassi, che cosa fa e un esempio
 
 ## Che cosa contiene
 
-10.698 voci in 66 cataloghi, divisi in nove aree: i linguaggi, ma anche i framework e i servizi che si usano davvero, da Tailwind a Qt, da ASP.NET Core a Stripe e all'API di Claude.
+15.207 voci in 76 cataloghi, divisi in undici aree: i linguaggi, ma anche i framework e i servizi che si usano davvero, da Tailwind a Qt, da ASP.NET Core a Stripe e all'API di Claude, i documenti (PDF, Excel, Word, XML, immagini, archivi) e i dati con NumPy, pandas e PyTorch.
 
 | Area | Voci | Cataloghi |
 |---|---:|---|
-| 1. Web | 1.996 | HTML 364 · CSS 406 · JavaScript 463 · TypeScript 272 · API del browser 212 · Tailwind CSS 109 · HTMX 83 · Three.js 87 |
-| 2. Interfacce con React | 914 | JSX 113 · TSX 91 · React 310 · Next.js 227 · React Native 173 |
-| 3. App desktop e interfacce | 769 | Electron 141 · Tauri 133 · Qt 6 in C++ 134 · PySide6 120 · Tkinter 102 · Slint 77 · FTXUI 62 |
-| 4. Server, servizi e IA | 1.046 | Node.js 265 · Tokio 123 · Axum 120 · HTTP e REST 109 · ASP.NET Core 138 · Supabase 86 · Stripe 76 · Resend 44 · API di Claude 85 |
-| 5. Linguaggi | 2.810 | C 282 · C++ 407 · C# 407 · Java 420 · Rust 455 · Python 467 · Go 173 · Kotlin 49 · Swift 50 · PHP 50 · Dart 50 |
-| 6. Database | 1.238 | SQL 259 · SQLite 129 · MySQL e MariaDB 120 · PostgreSQL 201 · Redis 126 · MongoDB 172 · Altri NoSQL 98 · Database dal codice 133 |
+| 1. Web | 2.913 | HTML 364 · CSS 406 · JavaScript 744 · DOM e API del browser 628 · TypeScript 492 · Tailwind CSS 109 · HTMX 83 · Three.js 87 |
+| 2. Interfacce con React | 1.460 | JSX 196 · TSX 195 · React 499 · Next.js 397 · React Native 173 |
+| 3. App desktop e interfacce | 1.029 | Electron 269 · Tauri 265 · Qt 6 in C++ 134 · PySide6 120 · Tkinter 102 · Slint 77 · FTXUI 62 |
+| 4. Server, servizi e IA | 1.260 | Node.js 479 · Tokio 123 · Axum 120 · HTTP e REST 109 · ASP.NET Core 138 · Supabase 86 · Stripe 76 · Resend 44 · API di Claude 85 |
+| 5. Linguaggi | 3.294 | C 314 · C++ 439 · C# 439 · Java 452 · Rust 486 · Python 754 · Go 211 · Kotlin 49 · Swift 50 · PHP 50 · Dart 50 |
+| 6. Database | 1.611 | SQL 259 · SQLite 129 · MySQL e MariaDB 120 · PostgreSQL 201 · Redis 126 · MongoDB 172 · Altri NoSQL 98 · Database dal codice 506 |
 | 7. Terminale | 688 | Bash 218 · PowerShell 225 · Prompt dei comandi 72 · Git 173 |
-| 8. Build, pacchetti e formati | 838 | CMake 133 · Make e Ninja 40 · Compilatori 69 · npm e Vite 95 · Cargo 73 · dotnet 68 · Maven e Gradle 68 · JSON 85 · YAML, TOML e XML 62 · Espressioni regolari 94 · Docker 51 |
+| 8. Build, pacchetti e formati | 838 | CMake 133 · Make e Ninja 40 · Compilatori 69 · npm e Vite 95 · Cargo 73 · dotnet 68 · Maven e Gradle 68 · JSON 85 · YAML, TOML, XML e INI 62 · Espressioni regolari 94 · Docker 51 |
 | 9. Algoritmi e ricette | 399 | Strutture dati 129 · Algoritmi 150 · Ricette pratiche 120 |
+| 10. File e documenti | 1.036 | PDF 177 · Excel, CSV e fogli di calcolo 220 · Word e PowerPoint 141 · XML dal codice 163 · Immagini 114 · Archivi e compressione 93 · Markdown, HTML e altri formati 128 |
+| 11. Dati e IA | 679 | NumPy 176 · pandas 213 · PyTorch 290 |
 
-Ogni catalogo è diviso in argomenti. I linguaggi hanno tutti gli stessi argomenti, nello stesso ordine: dalle ricette pronte e dall'avvio fino ai test e al debug. Così passi da Python a Rust senza perderti.
+Ogni catalogo è diviso in argomenti. I linguaggi hanno tutti gli stessi argomenti, nello stesso ordine: dalle ricette pronte e dall'avvio fino ai file, ai test e al debug. Così passi da Python a Rust senza perderti.
+
+Alcuni cataloghi sono collegati: la pagina di JavaScript mostra anche gli argomenti del DOM e di Node.js, quella di Python anche NumPy e pandas. I cataloghi dei documenti (PDF, Excel, Word, XML, immagini, archivi) e «Database dal codice» sono multilingua: la stessa operazione in Python, JavaScript, C#, Java, Rust e Go, con le librerie più usate.
 
 ![L'argomento «Liste, tuple, dizionari e insiemi» di Python: a sinistra l'indice, a destra la tabella con voce, sintassi, che cosa fa ed esempio](verifiche/schermate/03-argomento.png)
 
@@ -54,6 +58,8 @@ Scrivi quello che vuoi fare, con parole tue. Premi `/` da qualsiasi pagina per a
 | `py: ordinare` | solo le voci in Python: prima il catalogo Python, poi gli algoritmi, le ricette e i framework scritti in Python. Il prefisso può essere la sigla o il nome: `rust:`, `pg:`, `postgres:`, `c#:` |
 | `?.` oppure `std::vector<int>` | le voci che contengono quel codice, simboli compresi |
 | `"variabile d'ambiente"` | la frase intera, parola per parola |
+| `unire pdf java` | la voce di PDFBox, e accanto le stesse operazioni con pypdf, pdf-lib e le altre librerie |
+| `renderizzare una lista senza framework` | le voci del DOM che disegnano pagine con JavaScript puro |
 
 I risultati sono divisi per catalogo e si filtrano per area, catalogo, livello (base, medio, avanzato) e raccolta. Se una parola è scritta male, il prontuario ti propone quella giusta; se nessuna voce contiene tutte le parole, ti mostra le più vicine.
 
@@ -80,7 +86,7 @@ Anche dentro le voci che esistono in più linguaggi trovi «Lo stesso negli altr
 ## Voci, ricette e algoritmi
 
 - **Voce**: una cosa sola, con un esempio di poche righe e la sua uscita. Gli esempi di JavaScript puro hanno il pulsante **Prova**, che li esegue nella pagina.
-- **Ricetta**: un compito pratico in più passi, per esempio un CRUD con SQLite o un'API JSON con Axum. Una tabella spiega i passi, poi c'è il programma completo, provato. Le ricette sono 592: 120 nel catalogo «Ricette pratiche», le altre nei cataloghi dei linguaggi e degli strumenti.
+- **Ricetta**: un compito pratico in più passi, per esempio un CRUD con SQLite o un'API JSON con Axum. Una tabella spiega i passi, poi c'è il programma completo, provato. Le ricette sono 629: 120 nel catalogo «Ricette pratiche», le altre nei cataloghi dei linguaggi e degli strumenti.
 - **Algoritmo**: i passi in parole, il costo in tempo e in spazio, il codice in almeno tre linguaggi (JavaScript, Python e C) e fino a otto (anche C++, C#, Java, Rust e Go). Tutte le versioni stampano lo stesso risultato. Gli algoritmi sono 154, fra il catalogo «Algoritmi» e le strutture dati.
 
 Ogni voce ha il pulsante **Copia** sul codice e **Copia collegamento**, che porta dritto a quella voce.
@@ -100,12 +106,12 @@ Ogni voce ha un segno che dice come è stato controllato il suo esempio.
 
 | Segno | Che cosa vuol dire | Esempi |
 |---|---|---:|
-| **E** Eseguito | l'esempio è stato eseguito e quello che stampa è stato controllato | 7.998 |
-| **C** Compilato | il codice è stato compilato, o controllato nei tipi, senza errori | 1.376 |
-| **S** Sintassi | il codice non si può eseguire qui (comandi che installano o cambiano il sistema, la shell di MongoDB): è stato controllato che sia scritto bene | 611 |
-| **D** Da documentazione | non si può provare su un computer solo (Redis, HTTP, Docker, Kotlin, Swift, PHP, Dart, i servizi in rete come Stripe o Supabase): è stato confrontato con la documentazione ufficiale | 1.248 |
+| **E** Eseguito | l'esempio è stato eseguito e quello che stampa è stato controllato | 11.851 |
+| **C** Compilato | il codice è stato compilato, o controllato nei tipi, senza errori | 1.883 |
+| **S** Sintassi | il codice non si può eseguire qui (comandi che installano o cambiano il sistema, la shell di MongoDB): è stato controllato che sia scritto bene | 672 |
+| **D** Da documentazione | non si può provare su un computer solo (Redis, HTTP, Docker, Kotlin, Swift, PHP, Dart, i servizi in rete come Stripe o Supabase): è stato confrontato con la documentazione ufficiale | 1.336 |
 
-In tutto 11.233 esempi, perché un algoritmo ne ha uno per linguaggio. Nessuno è fallito, e l'83,5% è stato eseguito o compilato davvero. Le prove usano i programmi veri: Node.js, Chromium, Python, GCC, .NET, Java, Go, Rust, SQLite, PostgreSQL 18, MariaDB, Git, Bash, PowerShell, CMake e Qt 6. Gli esempi dei servizi in rete (Stripe, Resend, Supabase, l'API di Claude) sono compilati con i tipi veri delle loro librerie, e quelli che non chiamano il servizio sono anche eseguiti: niente chiavi e niente spese. Le app per il desktop girano senza aprire finestre.
+In tutto 15.742 esempi, perché un algoritmo ne ha uno per linguaggio. Nessuno è fallito, e l'87,2% è stato eseguito o compilato davvero. Le prove usano i programmi veri: Node.js, Chromium, Python, GCC, .NET, Java, Go, Rust, SQLite, PostgreSQL 18, MariaDB, MongoDB, Git, Bash, PowerShell, CMake e Qt 6. I documenti vengono creati, letti e modificati davvero con le librerie di ogni linguaggio, partendo da file campione (una rubrica in PDF, Excel, Word, XML, ZIP…); NumPy, pandas e PyTorch girano sul processore. Gli esempi dei servizi in rete (Stripe, Resend, Supabase, l'API di Claude) sono compilati con i tipi veri delle loro librerie, e quelli che non chiamano il servizio sono anche eseguiti: niente chiavi e niente spese. Le app per il desktop girano senza aprire finestre.
 
 ## Chiaro o scuro, computer o telefono
 
@@ -148,7 +154,7 @@ Serve [Node.js](https://nodejs.org) 24 o successivo. La prima volta, nella carte
 
 Per `verifica` serve il Chromium di Playwright: in `strumenti` lancia `npx playwright install chromium`. Playwright è fissato alla versione 1.61.1.
 
-Per `prova` servono i programmi dei linguaggi: Python 3, GCC e G++ (MSYS2, con FTXUI e SQLite), .NET 10, un JDK, Go, Rust con Cargo, PostgreSQL 18, MariaDB, Git per Windows con Git Bash, PowerShell, CMake con Ninja e Qt 6 per MinGW. PostgreSQL e MariaDB partono da soli in una cartella temporanea e si fermano alla fine. Le librerie che servono solo alle prove stanno in `strumenti/prova-ambiente`: lì lancia `npm install --ignore-scripts --omit=optional --legacy-peer-deps` (Tailwind, HTMX, Three.js, Stripe, Resend, Supabase, l'SDK di Claude), per Python crea `python/.venv` con `python/requirements.txt` (PySide6 compreso), e Slint si scarica da solo con Cargo. Le finestre di Qt, PySide6, Tkinter e Slint non si aprono: le prove girano senza schermo. Se un programma manca, i suoi esempi restano senza prova e gli altri vengono provati lo stesso.
+Per `prova` servono i programmi dei linguaggi: Python 3, GCC e G++ (MSYS2, con FTXUI e SQLite), .NET 10, un JDK, Go, Rust con Cargo, PostgreSQL 18, MariaDB, Git per Windows con Git Bash, PowerShell, CMake con Ninja e Qt 6 per MinGW. PostgreSQL e MariaDB partono da soli in una cartella temporanea e si fermano alla fine. Le librerie che servono solo alle prove stanno in `strumenti/prova-ambiente`: lì lancia `npm install --ignore-scripts --omit=optional --legacy-peer-deps` (Tailwind, HTMX, Three.js, Stripe, Resend, Supabase, l'SDK di Claude), per Python crea `python/.venv` con `python/requirements.txt` (PySide6, le librerie dei documenti, NumPy, pandas e PyTorch per CPU), e Slint si scarica da solo con Cargo. I cataloghi dei documenti e «Database dal codice» usano anche i jar di Maven in `java/lib`, i pacchetti NuGet in `nuget`, il modulo Go in `go`, i progetti Cargo in `rust-doc`, un `mongod` locale e i file campione di `campioni`: come ricrearli è scritto in `strumenti/prova-ambiente/LEGGIMI.md`. Le finestre di Qt, PySide6, Tkinter e Slint non si aprono: le prove girano senza schermo. Se un programma manca, i suoi esempi restano senza prova e gli altri vengono provati lo stesso.
 
 ## Hai trovato un errore?
 

@@ -94,7 +94,7 @@ sintassi: Buffer.from(testo, codifica) · buffer.length
 cosa: Un `Buffer` è una sequenza di byte: `Buffer.from` converte un testo in UTF-8 e `length` conta i byte, non i caratteri.
 cerca: Buffer from byte utf8 testo lunghezza byteLength caratteri accentati binario dati
 livello: base
-vedi: node.text-encoder, node.buffer-subarray
+vedi: node.text-encoder, node.buffer-subarray, js.bin-buffer-node
 
 Una lettera accentata come `è` occupa 2 byte: per i byte di un testo senza creare il buffer c’è `Buffer.byteLength(testo)`.
 
@@ -116,7 +116,7 @@ cosa: Passa da testo a base64 e ritorno: serve per portare dati binari in un tes
 cerca: base64 base64url codificare decodificare atob btoa Buffer toString encoding immagine
 concetto: sicurezza.base64
 livello: base
-vedi: node.buffer-hex
+vedi: node.buffer-hex, js.bin-buffer-base64
 
 Con `'base64url'` ottieni la variante sicura per gli indirizzi web. Non è cifratura: chiunque la decodifica.
 
@@ -136,7 +136,7 @@ sintassi: buffer.toString('hex') · Buffer.from(testo, 'hex')
 cosa: Con `'hex'` ogni byte diventa due caratteri esadecimali: la forma comune per hash, chiavi e identificatori.
 cerca: hex esadecimale byte codifica toString Buffer from hash chiave dump
 livello: base
-vedi: node.buffer-base64
+vedi: node.buffer-base64, js.bin-esadecimale
 
 Un testo esadecimale ha sempre lunghezza pari: due cifre per byte.
 
@@ -180,7 +180,7 @@ sintassi: Buffer.concat([buffer1, buffer2, …])
 cosa: Crea un nuovo `Buffer` con i byte di tutti quelli della lista, nell’ordine: tipico per ricomporre i pezzi di uno stream.
 cerca: Buffer concat unire pezzi chunk stream accodare byte lista ricomporre
 livello: medio
-vedi: node.stream-consumers
+vedi: node.stream-consumers, js.bin-concatena
 
 Per raccogliere un intero flusso in memoria, vedi anche `stream/consumers`.
 
@@ -200,7 +200,7 @@ sintassi: buffer.equals(altro) · Buffer.compare(a, b)
 cosa: `===` confronta i riferimenti; `equals` confronta i byte, e `compare` dà -1, 0 o 1 per ordinare.
 cerca: Buffer equals compare confrontare uguali byte ordinare sort buffer identici
 livello: medio
-vedi: node.timing-safe-equal
+vedi: node.timing-safe-equal, js.bin-confronta
 
 Per confrontare segreti usa `crypto.timingSafeEqual`, che non rivela dove i byte differiscono.
 

@@ -415,6 +415,7 @@ app.get('/contatti/:id', (req, res) => {
 sintassi: app.use(express.json())
 cosa: Il middleware `express.json()` legge il corpo delle richieste JSON e lo mette in `req.body`.
 cerca: express.json body-parser req.body json corpo richiesta post middleware undefined
+concetto: rete.json-entrata
 livello: base
 prova: compila
 vedi: node.api-express
@@ -563,7 +564,7 @@ contatti.get('/:id', (req, res) => res.json({ id: req.params.id }))
 // app.use('/contatti', contatti)
 ```
 
-## Jolly e parti facoltative nei percorsi Express 5 {#express-5-percorsi}
+## Usare jolly e parti facoltative in Express 5 {#express-5-percorsi}
 sintassi: app.get('/file/*percorso') · app.get('/contatti{/:id}')
 cosa: In Express 5 il jolly `*` deve avere un nome e le parti facoltative si scrivono tra graffe, non più con `?`.
 cerca: express 5 wildcard splat path-to-regexp migrazione graffe opzionale percorso asterisco
@@ -581,4 +582,66 @@ const app = express()
 app.get('/file/*percorso', (req, res) => res.send('jolly con nome'))
 
 app.get('/contatti{/:id}', (req, res) => res.send('con o senza id'))
+```
+
+## Rispondere a pezzi con write {#server-risposta-a-pezzi}
+sintassi: risposta.write(parte) · risposta.end()
+cosa: Senza `Content-Length` ogni `write` invia subito una parte e Node usa `Transfer-Encoding: chunked`: serve per esportazioni lunghe e per testo prodotto poco per volta.
+cerca: streaming chunked transfer-encoding write end risposta a pezzi progressiva http lunga
+concetto: rete.risposta-a-pezzi
+livello: medio
+vedi: node.express-sse, node.stream-file-risposta
+
+Chiama sempre `end()`: senza, il client resta in attesa della fine.
+
+```js
+import { createServer } from 'node:http'
+import { setTimeout as attendi } from 'node:timers/promises'
+
+const server = createServer(async (richiesta, risposta) => {
+  risposta.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' })
+  for (const parte of ['uno\n', 'due\n', 'tre\n']) {
+    risposta.write(parte)
+    await attendi(10)
+  }
+  risposta.end()
+}).listen(0, async () => {
+  const risposta = await fetch(`http://127.0.0.1:${server.address().port}/`)
+  console.log(risposta.headers.get('transfer-encoding'), (await risposta.text()).trim().split('\n'))
+  server.close()
+})
+```
+
+```uscita
+chunked [ 'uno', 'due', 'tre' ]
+```
+
+## Leggere il corpo con gli eventi data e end {#server-corpo-eventi}
+sintassi: richiesta.on('data', (pezzo) => {}) · richiesta.on('end', () => {})
+cosa: Il corpo di una richiesta arriva a pezzi: raccogli i `Buffer` in `data` e uniscili con `Buffer.concat` quando arriva `end`.
+cerca: req.on data end body corpo richiesta post leggere raw chunks buffer concat
+livello: medio
+vedi: node.server-json-entrata, node.buffer-concat, node.stream-consumers
+
+È la forma dei vecchi tutorial: oggi `await text(richiesta)` di `node:stream/consumers` fa lo stesso in una riga.
+
+```js
+import { createServer } from 'node:http'
+
+const server = createServer((richiesta, risposta) => {
+  const pezzi = []
+  richiesta.on('data', (pezzo) => pezzi.push(pezzo))
+  richiesta.on('end', () => {
+    const testo = Buffer.concat(pezzi).toString('utf8')
+    risposta.end(`Ricevuti ${testo.length} caratteri`)
+  })
+}).listen(0, async () => {
+  const risposta = await fetch(`http://127.0.0.1:${server.address().port}/`, { method: 'POST', body: 'ciao mondo' })
+  console.log(await risposta.text())
+  server.close()
+})
+```
+
+```uscita
+Ricevuti 10 caratteri
 ```

@@ -43,7 +43,7 @@ ga(`avvio-${__VERSIONE__}`)
 ## Aggiungere una variabile globale {#declare-global}
 sintassi: declare global { var nome: tipo }
 cosa: Dentro un modulo, `declare global` aggiunge dichiarazioni all’ambito globale: qui una variabile su `globalThis`.
-cerca: declare global globalThis variabile globale estendere ambito modulo augmentation var
+cerca: declare global globalThis variabile globale estendere ambito modulo augmentation var TS2669
 livello: avanzato
 prova: esegui
 vedi: ts.aumenta-array, ts.aumenta-window, ts.declare-variabile
@@ -207,12 +207,12 @@ export { colori }
 ## Ignorare un errore con @ts-expect-error {#ts-expect-error}
 sintassi: // @ts-expect-error motivo
 cosa: Il commento fa ignorare l’errore sulla riga successiva; se un giorno l’errore sparisce, il commento stesso diventa un errore.
-cerca: ts-expect-error ts-ignore sopprimere ignorare errore commento riga test errore atteso
+cerca: ts-expect-error ts-ignore ts-nocheck sopprimere ignorare errore commento riga file
 livello: medio
 prova: esegui
 vedi: ts.import-senza-tipi, ts.asserzione-as
 
-Preferiscilo a `@ts-ignore`, che resta anche quando non serve più. Scrivi sempre il motivo.
+Preferiscilo a `@ts-ignore`, che resta anche quando non serve più. Per un intero file esiste `// @ts-nocheck` in cima, che nasconde anche gli errori veri.
 
 ```ts
 // @ts-expect-error il valore non è un numero
@@ -227,7 +227,7 @@ trentaquattro
 ## Importare file che non sono JavaScript {#modulo-wildcard}
 sintassi: declare module '*.svg' { const x: string; export default x }
 cosa: Un modulo con un asterisco nel nome descrive tutti i file con quell’estensione, come immagini o fogli di stile importati dal bundler.
-cerca: declare module wildcard asterisco svg png css immagini vite webpack asset
+cerca: declare module wildcard asterisco svg png css immagini vite webpack asset TS2307
 livello: medio
 prova: doc
 vedi: ts.file-dts
@@ -245,6 +245,7 @@ declare module '*.svg' {
 sintassi: npm install --save-dev @types/nome
 cosa: I tipi di molti pacchetti JavaScript stanno in un pacchetto a parte, `@types/nome`, da installare come dipendenza di sviluppo.
 cerca: @types DefinitelyTyped npm install tipi pacchetto node react dipendenza sviluppo dev
+concetto: build.dipendenze-sviluppo
 livello: base
 prova: fermo
 vedi: ts.types-opzione, ts.modulo-senza-tipi

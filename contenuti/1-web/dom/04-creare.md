@@ -315,3 +315,350 @@ console.log(frase.childNodes.length)
 <p>Ciao <b>Anna</b></p>
 2
 ```
+
+## Creare un elemento con le sue proprietà {#crea-con-proprieta}
+sintassi: Object.assign(document.createElement(tag), proprietà)
+cosa: `Object.assign` copia sull’elemento appena creato più proprietà in una volta: testo, classe, `href`, `type`.
+cerca: Object.assign createElement proprietà multiple creare link bottone una riga inizializzare
+livello: base
+vedi: dom.crea-elemento
+
+Vanno bene le proprietà dell’elemento (`className`, `textContent`), non le chiavi di `dataset` o di `style`.
+
+```js
+const link = Object.assign(document.createElement('a'), {
+  href: '/contatti',
+  textContent: 'Contatti',
+  className: 'menu-voce',
+})
+console.log(link.outerHTML)
+```
+
+```uscita
+<a href="/contatti" class="menu-voce">Contatti</a>
+```
+
+## Inserire un elemento già pronto in una posizione {#insert-adjacent-element}
+sintassi: elemento.insertAdjacentElement(posizione, nuovo)
+cosa: Inserisce un elemento creato da te in una delle quattro posizioni e lo restituisce; `insertAdjacentText` fa lo stesso con un testo.
+cerca: insertAdjacentElement insertAdjacentText beforebegin afterend posizione elemento testo
+livello: medio
+vedi: dom.insert-adjacent, dom.before-after
+
+Le posizioni sono le stesse di `insertAdjacentHTML`: `beforebegin`, `afterbegin`, `beforeend`, `afterend`.
+
+```html prepara
+<div id="pagina"><p id="frase">Ciao</p></div>
+```
+
+```js
+const frase = document.querySelector('#frase')
+const titolo = document.createElement('h2')
+titolo.textContent = 'Saluti'
+frase.insertAdjacentElement('beforebegin', titolo)
+frase.insertAdjacentText('beforeend', ' Anna')
+console.log(document.querySelector('#pagina').innerHTML)
+```
+
+```uscita
+<h2>Saluti</h2><p id="frase">Ciao Anna</p>
+```
+
+## Inserire prima di un elemento di riferimento {#insert-before}
+sintassi: genitore.insertBefore(nuovo, riferimento)
+cosa: È il metodo classico: inserisce `nuovo` prima di `riferimento`; con `null` come riferimento aggiunge in fondo.
+cerca: insertBefore appendChild genitore riferimento metodo classico vecchio
+livello: medio
+vedi: dom.before-after
+
+Il riferimento deve essere un figlio diretto del genitore, altrimenti scatta un errore.
+
+```html prepara
+<ul id="rubrica"><li>Anna</li><li id="giulia">Giulia</li></ul>
+```
+
+```js
+const lista = document.querySelector('#rubrica')
+const marco = document.createElement('li')
+marco.textContent = 'Marco'
+lista.insertBefore(marco, document.querySelector('#giulia'))
+lista.insertBefore(document.createElement('li'), null).textContent = 'Luca'
+console.log(lista.textContent)
+```
+
+```uscita
+AnnaMarcoGiuliaLuca
+```
+
+## Togliere un figlio dal genitore {#remove-child}
+sintassi: genitore.removeChild(figlio)
+cosa: Toglie un figlio e lo restituisce; lancia `NotFoundError` se il nodo non è figlio di quel genitore.
+cerca: removeChild remove genitore figlio NotFoundError vecchio metodo classico
+livello: medio
+vedi: dom.remove
+
+Oggi si preferisce `elemento.remove()`: non serve il genitore.
+
+```html prepara
+<ul id="rubrica"><li>Anna</li><li>Marco</li></ul>
+```
+
+```js
+const lista = document.querySelector('#rubrica')
+const tolto = lista.removeChild(lista.firstElementChild)
+console.log(tolto.textContent, lista.children.length)
+try {
+  lista.removeChild(tolto)
+} catch (errore) {
+  console.log(errore.name)
+}
+```
+
+```uscita
+Anna 1
+NotFoundError
+```
+
+## Spostare un elemento invece di copiarlo {#sposta-elemento}
+sintassi: nuovoGenitore.append(elemento)
+cosa: Un nodo può stare in un solo posto: inserirlo altrove lo sposta e lo toglie da dove era.
+cerca: spostare muovere nodo appendChild stesso elemento riordinare duplicare passare
+livello: base
+vedi: dom.clone-node
+
+Per averne due copie usa `cloneNode`.
+
+```html prepara
+<ul id="da-fare"><li id="spesa">Spesa</li></ul>
+<ul id="fatto"></ul>
+```
+
+```js
+const spesa = document.querySelector('#spesa')
+document.querySelector('#fatto').append(spesa)
+console.log(document.querySelectorAll('#da-fare li').length, document.querySelectorAll('#fatto li').length)
+console.log(spesa.parentElement.id)
+```
+
+```uscita
+0 1
+fatto
+```
+
+## Portare un nodo da un altro documento {#import-node}
+sintassi: document.importNode(nodo, profondo)
+cosa: Copia un nodo preso da un altro documento (un `<template>`, un `iframe`, un testo analizzato) e lo rende proprio di questa pagina.
+cerca: importNode adoptNode documento altro template content cross document copia ownerDocument
+livello: avanzato
+vedi: dom.template, dom.dom-parser
+
+`append` adotta i nodi da solo: `importNode` serve quando vuoi lavorarci prima di inserirli.
+
+```html prepara
+<template id="modello"><li class="riga">Modello</li></template>
+<ul id="rubrica"></ul>
+```
+
+```js
+const modello = document.querySelector('#modello')
+const copia = document.importNode(modello.content, true)
+console.log(copia.firstElementChild.ownerDocument === document)
+console.log(modello.content.firstElementChild.ownerDocument === document)
+document.querySelector('#rubrica').append(copia)
+console.log(document.querySelector('#rubrica').innerHTML)
+```
+
+```uscita
+true
+false
+<li class="riga">Modello</li>
+```
+
+## Trasformare un testo HTML in un documento {#dom-parser}
+sintassi: new DOMParser().parseFromString(html, 'text/html')
+cosa: Trasforma un testo HTML in un documento separato che puoi interrogare senza metterlo nella pagina; gli script non partono.
+cerca: DOMParser parseFromString html stringa parse documento analizzare risposta fetch
+livello: medio
+vedi: dom.import-node
+
+Con `'application/xml'` analizza un XML; gli errori compaiono come elemento `parsererror`.
+
+```js
+const html = '<h1>Rubrica</h1><p>Anna</p><p>Marco</p>'
+const pagina = new DOMParser().parseFromString(html, 'text/html')
+console.log(pagina.querySelector('h1').textContent)
+console.log(pagina.querySelectorAll('p').length)
+console.log(pagina.body.children.length)
+```
+
+```uscita
+Rubrica
+2
+3
+```
+
+## Creare HTML che esegue anche gli script {#contextual-fragment}
+sintassi: document.createRange().createContextualFragment(html)
+cosa: Crea un frammento da un testo HTML; quando lo inserisci, i suoi `<script>` vengono eseguiti, a differenza di `innerHTML`.
+cerca: createContextualFragment range html frammento script eseguire stringa
+livello: avanzato
+vedi: dom.inner-html
+
+Un rischio di sicurezza: usalo solo con HTML scritto da te, mai con testi dell’utente.
+
+```html prepara
+<div id="zona"></div>
+```
+
+```js
+const html = '<p>Ciao</p><script>window.eseguito = true</' + 'script>'
+const frammento = document.createRange().createContextualFragment(html)
+console.log(window.eseguito)
+document.querySelector('#zona').append(frammento)
+console.log(window.eseguito)
+```
+
+```uscita
+undefined
+true
+```
+
+## Costruire una tabella con insertRow {#tabella-insert-row}
+sintassi: tabella.insertRow(posizione) / riga.insertCell(posizione)
+cosa: Le tabelle hanno metodi propri: `insertRow` aggiunge una riga, `insertCell` una cella; senza argomenti inseriscono in fondo.
+cerca: insertRow insertCell deleteRow table tbody righe celle tabella creare rows cells
+livello: medio
+vedi: dom.render-tabella
+
+```html prepara
+<table id="rubrica"><tbody></tbody></table>
+```
+
+```js
+const tabella = document.querySelector('#rubrica')
+for (const [nome, citta] of [['Anna', 'Roma'], ['Marco', 'Milano']]) {
+  const riga = tabella.tBodies[0].insertRow()
+  riga.insertCell().textContent = nome
+  riga.insertCell().textContent = citta
+}
+console.log(tabella.rows.length, tabella.rows[1].cells[1].textContent)
+tabella.deleteRow(0)
+console.log(tabella.rows.length)
+```
+
+```uscita
+2 Milano
+1
+```
+
+## Aggiungere opzioni a una select {#new-option}
+sintassi: new Option(testo, valore, predefinita, selezionata)
+cosa: Crea una `<option>` in una riga sola; si aggiunge con `select.add` o `append`, e `select.length = 0` le toglie tutte.
+cerca: Option select option aggiungere opzioni menu tendina creare options.add
+livello: base
+vedi: dom.form-select
+
+```html prepara
+<select id="citta"></select>
+```
+
+```js
+const citta = document.querySelector('#citta')
+for (const nome of ['Roma', 'Milano', 'Torino']) {
+  citta.add(new Option(nome, nome.toLowerCase()))
+}
+citta.value = 'milano'
+console.log(citta.options.length, citta.selectedIndex)
+citta.length = 0
+console.log(citta.options.length)
+```
+
+```uscita
+3 1
+0
+```
+
+## Creare un’immagine senza markup {#new-image}
+sintassi: new Image(larghezza, altezza)
+cosa: Crea un `<img>` da codice: assegni `src` e aspetti `decode()` o `onload`; utile per precaricare o per disegnare su un canvas.
+cerca: new Image precaricare immagine preload onload src canvas drawImage HTMLImageElement
+livello: medio
+vedi: dom.canvas-immagine, dom.immagine-src
+
+```js
+const immagine = new Image(32, 32)
+immagine.src = 'anna.png'
+await immagine.decode()
+console.log(immagine.width, immagine.naturalWidth, immagine.complete)
+```
+
+```uscita
+32 1 true
+```
+
+## Creare un commento HTML {#crea-commento}
+sintassi: document.createComment(testo)
+cosa: Crea un commento `<!-- … -->`: segna un punto nella pagina senza mostrare niente, ed è un nodo che `children` non conta.
+cerca: createComment commento html segnaposto marcatore nodo nodeType childNodes
+livello: avanzato
+vedi: dom.child-nodes
+
+```js
+const lista = document.createElement('ul')
+const segno = document.createComment('rubrica')
+lista.append(segno, document.createElement('li'))
+console.log(lista.innerHTML)
+console.log(lista.childNodes.length, lista.children.length)
+```
+
+```uscita
+<!--rubrica--><li></li>
+2 1
+```
+
+## Aggiungere testo e nodi nella stessa chiamata {#append-stringhe}
+sintassi: contenitore.append('testo', elemento)
+cosa: `append`, `prepend`, `before`, `after` e `replaceWith` accettano anche stringhe: diventano nodi di testo, mai HTML.
+cerca: append stringa testo mescolare nodo string html non interpretato misto
+livello: base
+vedi: dom.append, dom.crea-testo
+
+```js
+const frase = document.createElement('p')
+const nome = document.createElement('b')
+nome.append('Anna')
+frase.append('Ciao ', nome, ' <3')
+console.log(frase.innerHTML)
+```
+
+```uscita
+Ciao <b>Anna</b> &lt;3
+```
+
+## Caricare uno script o uno stile dal codice {#script-dinamico}
+sintassi: document.head.append(Object.assign(document.createElement('script'), { src }))
+cosa: Crei un `<script>` o un `<link rel="stylesheet">` e lo aggiungi a `head`: il file parte a scaricarsi subito e `onload` dice quando è pronto, `onerror` quando non si carica.
+cerca: caricare script dinamicamente createElement script src onload link stylesheet css libreria esterna
+concetto: web.script-esterno
+livello: medio
+vedi: dom.crea-style, dom.app-import-dinamico
+
+Per i moduli ES è più semplice `await import(indirizzo)`: lo script aggiunto così è un file classico.
+
+```js
+function carica(tag, attributi) {
+  return new Promise((risolvi, rifiuta) => {
+    const el = Object.assign(document.createElement(tag), attributi)
+    el.onload = risolvi
+    el.onerror = () => rifiuta(new Error('Non si carica: ' + (attributi.src ?? attributi.href)))
+    document.head.append(el)
+  })
+}
+await carica('script', { src: '/extra.js' })
+await carica('link', { rel: 'stylesheet', href: '/stile.css' })
+console.log(document.querySelectorAll('script[src="/extra.js"], link[href="/stile.css"]').length)
+```
+
+```uscita
+2
+```

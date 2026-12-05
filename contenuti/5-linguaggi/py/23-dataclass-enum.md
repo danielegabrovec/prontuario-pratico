@@ -117,6 +117,7 @@ cosa: Con `slots=True` gli oggetti non hanno il dizionario `__dict__`: occupano 
 cerca: slots memoria __slots__ attributi dinamici dataclass ottimizzare
 livello: avanzato
 da: Python 3.10
+vedi: py.classe-slots
 
 ```python
 from dataclasses import dataclass
@@ -194,7 +195,7 @@ cosa: Un `Enum` dà un nome a un insieme chiuso di valori; ogni membro ha `name`
 cerca: enum enumerazione costanti nome valore membri stato opzioni elenco valori fissi
 concetto: variabile.enumerazione
 livello: base
-vedi: py.enum-auto, py.enum-accesso
+vedi: py.enum-auto, py.enum-accesso, py.match-costanti
 
 Usare un enum al posto di stringhe o numeri sparsi evita refusi: `Gruppo.AMICI` non si scrive male senza che Python se ne accorga.
 

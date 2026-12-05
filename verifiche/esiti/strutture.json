@@ -16,19 +16,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-array-java": {
-    "impronta": "29f93e574720f32b05a2fca203b61e4480403f2164dee656dbe5e9764ec9dc4e",
+    "impronta": "4ecb4dc6687ac93fc44111fee4b86caa83510587cb0e9756e670698afa1689ab",
     "stato": "eseguito",
     "uscita": "[1, 3, 5, 8] 4",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-array-csharp": {
-    "impronta": "8d5032d5788f256a4a10408171bb11bc06023f3018817d13452b83a86dfacd6b",
+    "impronta": "884dc364d207263ed09c2a42257e9fb3c2dca47966cd6ce4faff5a402a6658b4",
     "stato": "eseguito",
     "uscita": "[1, 3, 5, 8] 4",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-array-cpp": {
@@ -40,19 +40,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-array-rust": {
-    "impronta": "bdcb0fd95824cf0327b5862b84e15bcc0c62003f3ac3bf7082c6e2cfc8e5fa50",
+    "impronta": "746c5e19a72521fd20688b2b6db422ba3953c2c9b114f71d74f498045949a3d2",
     "stato": "eseguito",
     "uscita": "[1, 3, 5, 8] 4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-array-go": {
-    "impronta": "807bf39f95ddbf7268db24939a43eae40ee1daf6358b29f3771aff6134236e02",
+    "impronta": "d556197154cb23e650f002ba182fd2de2d3ab44d5ee36913a73a71d78acddc28",
     "stato": "eseguito",
     "uscita": "[1 3 5 8] 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-array-c": {
@@ -72,19 +72,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-capacita-rust": {
-    "impronta": "205c2f7a67572bde3ea1a01cf4819ea0b545d8bc444ceede3184d5ba8e84db4f",
+    "impronta": "79c3e0cf083c3e441aacb529cb4b63c59df578f9dfb61d6b381de4e457340a5d",
     "stato": "eseguito",
     "uscita": "100 true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-capacita-go": {
-    "impronta": "ebf6fa16eb39c22a23bf546cc2d84a47f91f401073d0bc67eb41a21d33f649c6",
+    "impronta": "24a2d6872d6c90b6014e1356dd7d336bcd1b733fa89927ccd3a5869a9af13260",
     "stato": "eseguito",
     "uscita": "100 true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-array-dinamico-impl@js": {
@@ -112,19 +112,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-lista-java": {
-    "impronta": "ef416522ed95d192287436378bb4f91549bc6da56488bc7c945c722b996369bd",
+    "impronta": "96bdb23e123e3170a551177c4a1872ecaf9dbbb04122bc01cb8d0611ddd615b3",
     "stato": "eseguito",
     "uscita": "[b, c] b",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-lista-csharp": {
-    "impronta": "c81ae94943871e8d0e82ed29db336e444056be4f8b79b303648e6cc4125f1c21",
+    "impronta": "ed08478aca8c81522a863fb16baaad612ccb49e0a88da1f00e2b2d582b2aab7c",
     "stato": "eseguito",
     "uscita": "a x b",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-lista-cpp": {
@@ -152,19 +152,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-lista-rust": {
-    "impronta": "ec1c191989d9b3f602318ade982305676c864547a778572bd8b039840cee76ac",
+    "impronta": "0086b7be16d450a0857619379019018ffd51f2e690a46aa3d2bbe8218afdf004",
     "stato": "eseguito",
     "uscita": "Some(1) [2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-lista-go": {
-    "impronta": "76717b9380093cfd15e7caf1949348d1748db1f31e6f385aa799af2b977b7f9c",
+    "impronta": "2d3e6c650282f4f813fd290632ef115c60eafd9ac298bede1df8424d7afed2cc",
     "stato": "eseguito",
     "uscita": "1 2 3 3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-lista-python": {
@@ -240,19 +240,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-java": {
-    "impronta": "83852ebade98b48d580a5bc1a64d67837ca401e232a954679a0332c4bbadfeeb",
+    "impronta": "0a51968a6a6faf2bf40a2ab90003b041572d951209ce923d8269193e9b867df7",
     "stato": "eseguito",
     "uscita": "3 3 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-csharp": {
-    "impronta": "1982936e88e79876a4a169b7898a37a0e5b8e656000631e3980544b658ed064f",
+    "impronta": "7073525dbfc95faf7b66353161b0cc7a2415d0d2517d7e198a43cc653be4cb4c",
     "stato": "eseguito",
     "uscita": "3 3 2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-cpp": {
@@ -264,19 +264,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-rust": {
-    "impronta": "7e33056903c581f1eb1c1b7c839271d04f9ac81b7fbf168e33a9579d4712aa8a",
+    "impronta": "25e7cbc3b603f260e33def5c0d484ef1f823bfb7fe7733939e98a9ededcdd316",
     "stato": "eseguito",
     "uscita": "Some(3) Some(3) 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-go": {
-    "impronta": "11a7c35b5ce0642253500c59fc324d4bef8f0eeb32c1170610ebf424eb36dba6",
+    "impronta": "7e7735e6f392fb31682f6678055d4202bdaf0fa86cf98683e3443464314335e0",
     "stato": "eseguito",
     "uscita": "3 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-c": {
@@ -320,19 +320,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-impl@java": {
-    "impronta": "7b1294c2fb81e65ded1ab484169b9e19b0a9a9f7cbe635ec1effab3c5e8544d5",
+    "impronta": "98cb1050e1b370718dd065b1286da7acd7b4a8e15add7d50158576fa6dc8d89a",
     "stato": "eseguito",
     "uscita": "30\n30 20\n1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-impl@rust": {
-    "impronta": "2d5c9b576ad18557e713f0ade3766f57f40efe600460996b5160a3e3e0057d9c",
+    "impronta": "e0a69db499578922f806617cdeac0b0727ef2e1129d9ac10d2c3fc8b637ba505",
     "stato": "eseguito",
     "uscita": "30\n30 20\n1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-pila-parentesi@js": {
@@ -376,19 +376,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-java": {
-    "impronta": "9e8fc0c7ebce9d19170ce54374b377052532405a8cfe8c09a6f30ee5df19ca48",
+    "impronta": "072be6af78d9610dbd40327601066b06e76c77179d0fc8b896a8deb81179d0bf",
     "stato": "eseguito",
     "uscita": "1 1 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-csharp": {
-    "impronta": "196b3d1925c144d274ca4ae862d22b6a818c1af9b53bed3fe87f4ce559b37dbb",
+    "impronta": "fe0231fe9d4ae59832f9ec4cf3fb5ed42de90b34203fe706a28fa0cb11acc142",
     "stato": "eseguito",
     "uscita": "1 1 2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-cpp": {
@@ -400,19 +400,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-rust": {
-    "impronta": "e2065ff68ad1fef2c5e45d25462419b4056aa13efaf7469ab75b00de4d074f37",
+    "impronta": "e4b0658c2d8f9d237827cc98d3d95aeefde7d57c60002d8b39b2f4a2ebe26cfb",
     "stato": "eseguito",
     "uscita": "Some(1) Some(1) 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-go": {
-    "impronta": "144a0e204e4d0739a9a0a23567ae9da281222f607b953bda8f3de5d9bf907885",
+    "impronta": "01bcebcefbf081db39b014125697c6be3691f1c3d6739bc029357fedc1e23668",
     "stato": "eseguito",
     "uscita": "1 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-deque-python": {
@@ -424,11 +424,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-deque-java": {
-    "impronta": "8510737d42f8882d3d138e18855d6e8ed3e9d0fd856f9473d593eae6ce4def93",
+    "impronta": "614eebb7d10f0eb78676546d48a822a621e723237d743a9457a27aa8b2029277",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4] 4 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-deque-cpp": {
@@ -440,11 +440,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-deque-rust": {
-    "impronta": "94ccc3058f62d52433f4b9138352626fa687bfe9c069e0a3d141762c66a442a6",
+    "impronta": "05b230614238705ff287262c2facb2f2c3cd8846cd59636e0141b6207d26ab0f",
     "stato": "eseguito",
     "uscita": "Some(1) Some(4) [2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-maxlen": {
@@ -480,19 +480,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-circolare@java": {
-    "impronta": "980ebafdaa6b09e678c3406cd8e50090562b5d05a9f02084a1d53aeda0898cb3",
+    "impronta": "0bf260145076a76900eb16d2ff0b192a33f3a729f51bdd4c45c9495f6dd06c2a",
     "stato": "eseguito",
     "uscita": "1 2\nok ok piena\n3 4 5 6",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-coda-circolare@rust": {
-    "impronta": "2417499dfe9933c6b2af25ebd7336882a67014d05a03caf898f697f04bca1611",
+    "impronta": "d0235204aaa9e7a2c9ba718617daab190ea3cf7a84e41714e3136ced8c338da2",
     "stato": "eseguito",
     "uscita": "1 2\nok ok piena\n3 4 5 6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-python": {
@@ -528,27 +528,27 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-java": {
-    "impronta": "f86bdf9e9bac9073315a458cad203f637044e21e668227f08c7cd0164c0b05ff",
+    "impronta": "0c12c0a2610ee1f87888d648e37e665559b91117ffc57023cff40ae3b7acfd9a",
     "stato": "eseguito",
     "uscita": "1 1 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-java-max": {
-    "impronta": "0348bafaeb8e0185e0db6d996335417a9b64c015e18325af86794ee46cffc0c8",
+    "impronta": "477dc2fdd388c330cfee6c9778eb216579337319372618392af4059a1863a4aa",
     "stato": "eseguito",
     "uscita": "5 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-csharp": {
-    "impronta": "a6a395fd9b46168596ef6d789afa80c3b43da2a14cf42064016ef50a93d4bcf4",
+    "impronta": "698c8fe97316b5e5d4473e1cb38dc408bcbef07e8f7fa99ab6bf2513c5bb969c",
     "stato": "eseguito",
     "uscita": "uno uno 2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-cpp-max": {
@@ -568,27 +568,27 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-rust-max": {
-    "impronta": "7e28a5e9309b3bf37e7d27de807f29d62e5ae9a4b401497d83b2b2fc2741d1ad",
+    "impronta": "9f0fda21e1600b531a7feda243ee70b6de461cc82d505da5590a9707dceb1198",
     "stato": "eseguito",
     "uscita": "Some(5) Some(5) 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-rust-min": {
-    "impronta": "2e93974f486f48afba9bf79b0f1ad2f0aa08e79aaeaf8a5823be317cee705c2e",
+    "impronta": "39f31839a3448cd97e56b625d10cf29c2c0b96789874b65f1bccba2d8b35ae95",
     "stato": "eseguito",
     "uscita": "1 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-go": {
-    "impronta": "f0e94df25a9da7b09ee512edc6868c45293f9155f55d408aae0ed864e6d2f1ed",
+    "impronta": "f083c4878785f1f2b187f6d18ee67b757f24ccb5a14b8d014f55feb1a0c36b5e",
     "stato": "eseguito",
     "uscita": "1 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-impl@js": {
@@ -616,19 +616,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-impl@java": {
-    "impronta": "0a787c5080da11c3c4824328ac174c9cb42b659ebfd9e3611bca84937ec8158e",
+    "impronta": "11a54bdc5c1fe286dd006204086f995cafa9e53ceb1d455f74c4b208195dfdfc",
     "stato": "eseguito",
     "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-impl@rust": {
-    "impronta": "07298d967ec4c01c883cb84c481801a034d1eac865fe5274bec99fd0827c5339",
+    "impronta": "7273a8853635166610c9c9566482ff474b06462a0b2f8f515a7b518c8016a9c0",
     "stato": "eseguito",
     "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-heap-sort@js": {
@@ -672,19 +672,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-java": {
-    "impronta": "b13c5e4420b6e6a8457c2c2d67657de06b540a7725eaf6c78a7be8fbe997a0b0",
+    "impronta": "183a68b3f8e6a9206c0126a9cacddab7a84e88c241d15c62f47262196ef66fb8",
     "stato": "eseguito",
     "uscita": "35 false 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-csharp": {
-    "impronta": "71a87be561410aecece23bfe8d65b439c1e1b4db4b8a4af02af99b16c6b6a53a",
+    "impronta": "bbe7ef64dd74588d840734f3efac67f544c057d90e94897854ab8a489d3896eb",
     "stato": "eseguito",
     "uscita": "35 False 2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-cpp": {
@@ -696,27 +696,27 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-rust": {
-    "impronta": "a8c3e2f23ce954eadbd61624826c9c810d0f1d8a236d952bd51e23cf5767a0f7",
+    "impronta": "c45ee6df1908e363f58c79a54bf8770d1e24cd8793d3a7befa8c0f448ce01997",
     "stato": "eseguito",
     "uscita": "Some(35) false 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-go": {
-    "impronta": "41b2290571738b5b1cec5c5cc2d92a2b547c389fb4eec019df2f92cd0fe3cc81",
+    "impronta": "78961cc9978190a088b3f6d48c7e91caea0fcf4b2d5651908f68c315a646a491",
     "stato": "eseguito",
     "uscita": "35 false 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-albero-java": {
-    "impronta": "a6e4344bd1b41a2f1f7b87d54dc5a245daee6ac8f5690db9d61d71b8db52f55b",
+    "impronta": "ad6f34f4d51eee3d9a9e47b1c3056213f2314a4840a5d146e949af2ba965d2f5",
     "stato": "eseguito",
     "uscita": "{Anna=34, Giulia=41, Marco=29} Anna Anna",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-albero-cpp": {
@@ -728,11 +728,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-albero-rust": {
-    "impronta": "08d649d8f4cdd5f4a3bc4ae06bc63602cee3021bcfef6978562485fced5af23f",
+    "impronta": "96889ce4961a1f447fd8d532437b4b27a4324127566b757fe55074a867464fb4",
     "stato": "eseguito",
     "uscita": "{\"Anna\": 34, \"Giulia\": 41, \"Marco\": 29}\nSome((\"Giulia\", 41))",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-ordine-js": {
@@ -752,11 +752,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-hash-ordine-go": {
-    "impronta": "a87400199e48f70ef371e7e9a2489f5b60ad534656ef4422961f5ae1e4e3af76",
+    "impronta": "826ec9eb70575732e60e218155dd0f95a7478e7494f993f00d786e316fb70423",
     "stato": "eseguito",
     "uscita": "Anna=34 Giulia=41 Marco=29 3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-tabella-hash-impl@js": {
@@ -784,19 +784,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-tabella-hash-impl@java": {
-    "impronta": "b734dc2a8adaebee01fd9e4a633aa18d9a886838bb4beaf26f9718e291b00636",
+    "impronta": "8b59b2708f4119f987398b7bd104503d21760d0dd03548133bd441ac942bd6f5",
     "stato": "eseguito",
     "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-tabella-hash-impl@rust": {
-    "impronta": "6550769dbf596303722a13a449e0bc92aa790db71837392119588f86ce090032",
+    "impronta": "5cceb9307f4971225c8432d23679f0177c19eebbea17390776392da502f061b0",
     "stato": "eseguito",
     "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-js": {
@@ -816,19 +816,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-java": {
-    "impronta": "4a59686b35f8de765e89dd9d6a4a180987f7d08ac3d31391ad953041a6b99ed3",
+    "impronta": "0a1355dd0158abee55b228a9823e8c111afbd4a25a502fb51708e4f4b1ba9e91",
     "stato": "eseguito",
     "uscita": "false true 3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-csharp": {
-    "impronta": "49ed98fe38c29775877a43c291e04787884d66c99dd4291b181e4e15f773599c",
+    "impronta": "1cfe131c1017b3db3034d26f6f8fc75960721db36226039a0d3b3913df7d7304",
     "stato": "eseguito",
     "uscita": "False True 3",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-cpp": {
@@ -840,27 +840,27 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-rust": {
-    "impronta": "5b5eba8a0c29ebcf32095ab7e63e52906a7f8f43014696c530b2acf1f72fd46d",
+    "impronta": "e5d40ea54e2d77aedaee098f94dddd476a58106019d5e2ea31d7f5f5c9ef934b",
     "stato": "eseguito",
     "uscita": "false true 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-go": {
-    "impronta": "0134ff6e4bf2c7dc22e6ba929f12ad4afe898f64502f92e3f7c0fd2a0a22ca50",
+    "impronta": "9a71ded27ffc2a69eb2ec8b4c6552488e21ab147cdae7279220a82f8c33352b0",
     "stato": "eseguito",
     "uscita": "true 3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-ordinato-java": {
-    "impronta": "67f5facb0115fc1f9230cbf0ec62dcf106efe67a40000c983f54b4257db6f214",
+    "impronta": "352a4c891bc10f7650a129fbff74fa02784ab74f631f624255c6fb62e527554b",
     "stato": "eseguito",
     "uscita": "[1, 3, 7] 1 7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-ordinato-cpp": {
@@ -872,19 +872,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-insieme-ordinato-rust": {
-    "impronta": "8913db4d9c99cf5d2fd384ecb1caf533178e7a2a1bd525976ea1c3c53e10c18b",
+    "impronta": "fa6084a00ec511de9ae054dbf8b35471c4ba7e7a951c8ca478decb1770e6cfab",
     "stato": "eseguito",
     "uscita": "{1, 3, 7} Some(1) Some(7)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-successivo-java": {
-    "impronta": "b0c38d0502f7c8d921fe56df2f21a48c7040def8bdd26231b164332942456891",
+    "impronta": "fbcbf6a3fbb1e7cfa82374c27bf021a482761da6f385fca99efaacef660b4e19",
     "stato": "eseguito",
     "uscita": "30 20 null",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-successivo-cpp": {
@@ -896,11 +896,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-successivo-rust": {
-    "impronta": "ab59ab818fbe0150aabd24ea16c2fcec8b82890d291728b84e6efb195cbdc42b",
+    "impronta": "d5d66cc1dfd819766e945727d0c7576513e58cb78150d13a42b7d1ee96ab22be",
     "stato": "eseguito",
     "uscita": "Some(30) Some(20)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-successivo-python": {
@@ -936,19 +936,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-bst-impl@java": {
-    "impronta": "856bee0a32e3a12f802fb7ae0de4b4775307b144034bdcf3d0c87316c6779f1d",
+    "impronta": "5ac888e39db8fedde107191bae4c67db55c4f7d44753d1e74c8fd9f1b95291b1",
     "stato": "eseguito",
     "uscita": "20 30 40 50 60 70 80\nvero falso",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-bst-impl@rust": {
-    "impronta": "5880049f6bff57bcb81a2f7195845239463767fb6941b116578c772f211a8075",
+    "impronta": "f4ed48f208ff0723c75b96f10434bc4737c42b890142b7e29df9562f75adedc9",
     "stato": "eseguito",
     "uscita": "20 30 40 50 60 70 80\nvero falso",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-albero-livelli@js": {
@@ -1080,11 +1080,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-grafo-java": {
-    "impronta": "07879469b2aa420f27e3a9a529aa12918d6d7b921a7f8ba6e17e2e1be7c61dfd",
+    "impronta": "f56d33ffea90a7a41b6cf2822545b1292ac0cc01e330376ad065a2c34efed1f6",
     "stato": "eseguito",
     "uscita": "[1, 2, 4] 3",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-grafo-cpp": {
@@ -1096,19 +1096,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-grafo-rust": {
-    "impronta": "68e3602ec03357108fa29c506c59818477794a710ed58a96b2b5765eb3f2a5b2",
+    "impronta": "a16bda9f3025f5944d91b565e70a09fea9bd320e04567d9932b77ad77914d397",
     "stato": "eseguito",
     "uscita": "[1, 2, 4] 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-grafo-go": {
-    "impronta": "c59e8c266a6f23bf1b23d4c1ebedfeb4d97e8ed0e74abdce085427a16e643a0d",
+    "impronta": "0eed8bf3ae6fe44bdf2052ef9f58e3ec1f1a311f4df529d798443ade44ca91d0",
     "stato": "eseguito",
     "uscita": "[1 2 4] 3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-grafo-matrice-c": {
@@ -1248,11 +1248,11 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-lru-java": {
-    "impronta": "de69358fe35ad543fd7569114da0d9a11e0a1b0af94994d91da7fe605f2a9570",
+    "impronta": "71a2c77c7d4dd91e68b5f4bce4e632d512ec5e75edbe20e4e73ed4814272f7aa",
     "stato": "eseguito",
     "uscita": "[a, c]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-lru-js": {
@@ -1296,19 +1296,19 @@
     "quando": "2026-12-05"
   },
   "strutture.sd-lru-impl@java": {
-    "impronta": "d15fbfaace7013472ec5d444ac8b2829937f9763046d2bbfbf175595fb689502",
+    "impronta": "0a74f65b697b409783a768d5103a0ccf80b8e1c5cf13addd023c64d026a16f1c",
     "stato": "eseguito",
     "uscita": "10\n-1\n30\n-1 30 40",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "strutture.sd-lru-impl@rust": {
-    "impronta": "7eef5766e9e2209f87e1776a1caf09cb3018a74555deb204a3f6c329f14cd53c",
+    "impronta": "ab63269c2ad13f9d52fabf451f806e0843ecc09ca8f6b4926e080f2b0809b49f",
     "stato": "eseguito",
     "uscita": "10\n-1\n30\n-1 30 40",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "strutture.sd-o-grande": {

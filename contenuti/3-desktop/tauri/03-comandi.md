@@ -10,7 +10,7 @@ cosa: Una funzione Rust con `#[tauri::command]`, registrata in `generate_handler
 cerca: command invoke_handler generate_handler IPC funzione esposta backend command not found
 concetto: web.comunicazione-nativa
 livello: base
-vedi: tauri.invoke-ts, tauri.argomenti-camelcase
+vedi: tauri.invoke-ts, tauri.argomenti-camelcase, electron.ipc-handle
 
 Senza `generate_handler!` il comando esiste, ma la pagina riceve l’errore «command not found».
 
@@ -35,7 +35,7 @@ cosa: `invoke` manda il nome del comando e gli argomenti in un oggetto, e restit
 cerca: invoke @tauri-apps/api/core chiamare comando promessa await frontend
 concetto: web.comunicazione-nativa
 livello: base
-vedi: tauri.comando-minimo, tauri.invoke-errore
+vedi: tauri.comando-minimo, tauri.invoke-errore, electron.ipc-invoke
 
 ```ts
 // src/main.ts
@@ -45,7 +45,7 @@ const messaggio = await invoke<string>('saluta', { nome: 'Anna' })
 console.log(messaggio)
 ```
 
-## Argomenti: snake_case in Rust, camelCase in JS {#argomenti-camelcase}
+## Passare gli argomenti: snake_case e camelCase {#argomenti-camelcase}
 sintassi: invoke('crea_contatto', { nomeCompleto: 'Anna' })
 cosa: Tauri converte i parametri Rust `nome_completo` nella chiave `nomeCompleto` dell’oggetto passato a `invoke`. Il nome del comando resta com’è.
 cerca: camelCase snake_case argomenti parametri nomi chiavi invoke conversione missing key
@@ -149,7 +149,7 @@ fn dividi(a: f64, b: f64) -> Result<f64, String> {
 }
 ```
 
-## Errore proprio serializzabile con thiserror {#errore-thiserror}
+## Creare un errore serializzabile con thiserror {#errore-thiserror}
 sintassi: impl Serialize for Errore
 cosa: Il tipo dell’errore di un comando deve implementare `Serialize`. Con `thiserror` scrivi i messaggi, poi serializzi l’errore come testo.
 cerca: thiserror Serialize errore personalizzato enum messaggio comando anyhow
@@ -222,7 +222,7 @@ fn leggi_nota(app: AppHandle, nome: String) -> Result<String, String> {
 }
 ```
 
-## Comando asincrono {#comando-async}
+## Scrivere un comando asincrono {#comando-async}
 sintassi: #[tauri::command] async fn nome() -> Result<T, String>
 cosa: Un comando `async` gira nel pool dei thread e non blocca l’interfaccia. Per calcoli lunghi usa `spawn_blocking`.
 cerca: async await spawn_blocking thread pool calcolo lungo non blocca interfaccia
@@ -247,20 +247,19 @@ async fn conta_primi(limite: u32) -> Result<usize, String> {
 ## Usare AppHandle in un comando {#comando-app-handle}
 sintassi: fn comando(app: tauri::AppHandle)
 cosa: Un argomento di tipo `AppHandle` viene fornito da Tauri, non dalla pagina. Dà accesso a finestre, percorsi, stato ed eventi.
-cerca: AppHandle argomento iniettato exit app handle chiudere applicazione
-concetto: processo.esci
+cerca: AppHandle argomento iniettato app handle Manager finestre webview_windows clonare thread
 livello: base
-vedi: tauri.comando-finestra, tauri.stato-app-handle
+vedi: tauri.comando-finestra, tauri.stato-app-handle, tauri.app-esci-rust
 
 `AppHandle` si può clonare e spostare in un thread: il `State` invece segue il comando.
 
 ```rust
 // src-tauri/src/lib.rs
-use tauri::AppHandle;
+use tauri::{AppHandle, Manager};
 
 #[tauri::command]
-fn chiudi_app(app: AppHandle) {
-    app.exit(0);
+fn etichette_finestre(app: AppHandle) -> Vec<String> {
+    app.webview_windows().keys().cloned().collect()
 }
 ```
 
@@ -281,7 +280,7 @@ fn imposta_titolo(finestra: WebviewWindow, titolo: String) -> Result<(), String>
 }
 ```
 
-## Comandi in un modulo separato {#comando-modulo}
+## Mettere i comandi in un modulo separato {#comando-modulo}
 sintassi: generate_handler![modulo::comando]
 cosa: Nei moduli i comandi sono `pub` e si registrano con il percorso del modulo. Nella radice di `lib.rs` non devono essere `pub`.
 cerca: mod modulo file separato pub generate_handler percorso organizzare comandi
@@ -308,7 +307,7 @@ pub fn run() {
 }
 ```
 
-## Funzione tipizzata attorno a invoke {#invoke-tipi}
+## Tipizzare invoke con una funzione {#invoke-tipi}
 sintassi: invoke<Tipo>('comando')
 cosa: Il parametro di tipo di `invoke` descrive la risposta. Una piccola funzione per comando tiene i nomi e i tipi in un solo posto.
 cerca: invoke tipo generico interface typescript wrapper tipizzare risposta
@@ -353,7 +352,7 @@ fn leggi_immagine() -> Response {
 // pagina: const dati = await invoke<ArrayBuffer>('leggi_immagine')
 ```
 
-## Argomento facoltativo con Option {#argomento-opzionale}
+## Rendere facoltativo un argomento con Option {#argomento-opzionale}
 sintassi: fn comando(limite: Option<u32>)
 cosa: Un parametro `Option<T>` si può omettere nell’oggetto di `invoke`: nel Rust arriva `None`.
 cerca: Option argomento facoltativo opzionale None default parametro omesso
@@ -385,4 +384,158 @@ type Tauri = typeof import('@tauri-apps/api')
 
 const { invoke } = (window as unknown as { __TAURI__: Tauri }).__TAURI__.core
 console.log(await invoke<string>('saluta', { nome: 'Luca' }))
+```
+
+## Usare i campi in camelCase nella pagina {#serde-camelcase}
+sintassi: #[serde(rename_all = "camelCase")]
+cosa: I campi di una struct arrivano alla pagina con il nome Rust (`con_email`). Con `rename_all = "camelCase"` diventano `conEmail`, come ci si aspetta in JavaScript. Vale anche per le struct ricevute.
+cerca: serde rename_all camelCase campi struct nomi json snake_case conversione risposta proprietà
+livello: base
+vedi: tauri.restituire-dati, tauri.argomenti-camelcase
+
+```rust
+// src-tauri/src/lib.rs
+use serde::Serialize;
+
+#[derive(Serialize)]
+#[serde(rename_all = "camelCase")]
+struct Riepilogo {
+    totale_contatti: usize,
+    con_email: usize,
+}
+
+#[tauri::command]
+fn riepilogo() -> Riepilogo {
+    Riepilogo { totale_contatti: 8, con_email: 7 }
+}
+```
+
+## Restituire un valore facoltativo o una mappa {#restituire-option-mappa}
+sintassi: fn comando() -> Option<T> · HashMap<String, T>
+cosa: `Option<T>` diventa `T | null` nella pagina; `HashMap<String, T>` diventa un oggetto con le chiavi; una tupla diventa un array. Tutto ciò che implementa `Serialize` si può restituire.
+cerca: Option null None HashMap mappa tupla array oggetto Serialize restituire opzionale
+livello: base
+vedi: tauri.restituire-dati
+
+```rust
+// src-tauri/src/lib.rs
+use std::collections::HashMap;
+
+#[tauri::command]
+fn trova_telefono(nome: String) -> Option<String> {
+    (nome == "Anna Bianchi").then(|| "333 000 0101".to_string())
+}
+
+#[tauri::command]
+fn contatti_per_citta() -> HashMap<String, u32> {
+    HashMap::from([("Roma".to_string(), 3), ("Milano".to_string(), 2)])
+}
+```
+
+## Eseguire un comando fuori dal thread principale {#comando-async-attr}
+sintassi: #[tauri::command(async)]
+cosa: Un comando normale (non `async`) gira sul thread principale e può bloccare l’interfaccia. L’attributo `async` lo sposta su un thread del pool, senza dover scrivere `async fn` e `await`.
+cerca: command async attributo thread principale blocco interfaccia bloccata lento pool sincrono freeze
+livello: medio
+vedi: tauri.comando-async
+
+Una `async fn` non bloccante è più efficiente, ma l’attributo è il modo più rapido per sistemare un comando lento già scritto.
+
+```rust
+// src-tauri/src/lib.rs
+use std::{thread, time::Duration};
+
+#[tauri::command(async)]
+fn ricalcola_indice() -> usize {
+    thread::sleep(Duration::from_secs(2));
+    8
+}
+```
+
+## Annullare un lavoro lungo {#comando-annulla}
+sintassi: AtomicBool nello stato · annulla.store(true, Ordering::SeqCst)
+cosa: Un secondo comando alza un flag condiviso; il lavoro lungo lo controlla a ogni passo e si ferma. È più semplice e sicuro di terminare il thread.
+cerca: annullare cancel interrompere stop lavoro lungo flag AtomicBool stato condiviso passo
+livello: medio
+vedi: tauri.stato-atomico, tauri.canale-progressi
+
+Registra il flag con `.manage(AtomicBool::new(false))` e fai un secondo comando che esegue `annulla.store(true, SeqCst)`.
+
+```rust
+// src-tauri/src/lib.rs
+use std::{sync::atomic::{AtomicBool, Ordering::SeqCst}, time::Duration};
+use tauri::State;
+
+#[tauri::command]
+async fn importa_tutto(annulla: State<'_, AtomicBool>) -> Result<u32, String> {
+    annulla.store(false, SeqCst);
+    for passo in 1..=100 {
+        if annulla.load(SeqCst) {
+            return Err(format!("annullato al passo {passo}"));
+        }
+        tokio::time::sleep(Duration::from_millis(20)).await;
+    }
+    Ok(100)
+}
+```
+
+## Rendere un comando generico sul runtime {#comando-generico}
+sintassi: fn comando<R: tauri::Runtime>(app: tauri::AppHandle<R>)
+cosa: Rendere il comando generico su `R` permette di usarlo sia con il runtime vero sia con quello dei test (`tauri::test::MockRuntime`). I plugin devono scriverli sempre così.
+cerca: Runtime generico AppHandle<R> MockRuntime test comando plugin trait bound tauri::test
+livello: avanzato
+vedi: tauri.test-app-finta-rust, tauri.plugin-proprio
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::{AppHandle, Manager, Runtime};
+
+#[tauri::command]
+fn nome_app<R: Runtime>(app: AppHandle<R>) -> String {
+    app.package_info().name.clone()
+}
+
+#[tauri::command]
+fn finestre_aperte<R: Runtime>(app: AppHandle<R>) -> usize {
+    app.webview_windows().len()
+}
+```
+
+## Inviare byte grezzi a un comando {#comando-byte-ricevuti}
+sintassi: fn comando(richiesta: tauri::ipc::Request<'_>) · InvokeBody::Raw(byte)
+cosa: Per file o immagini evita il JSON: la pagina passa un `Uint8Array` come argomento e il comando legge `richiesta.body()`. I dati in più viaggiano nelle intestazioni (`headers`).
+cerca: ipc Request InvokeBody Raw byte Uint8Array upload file grande binario headers
+livello: avanzato
+vedi: tauri.risposta-binaria, tauri.invia-byte-ts
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::ipc::{InvokeBody, Request};
+
+#[tauri::command]
+fn salva_byte(richiesta: Request<'_>) -> Result<String, String> {
+    let InvokeBody::Raw(byte) = richiesta.body() else {
+        return Err("servono dei byte".into());
+    };
+    let nome = richiesta.headers().get("nome-file").and_then(|v| v.to_str().ok());
+    Ok(format!("{}: {} byte", nome.unwrap_or("senza nome"), byte.len()))
+}
+```
+
+## Inviare byte da TypeScript a Rust {#invia-byte-ts}
+sintassi: invoke('comando', uint8array, { headers: { … } })
+cosa: Se il secondo argomento di `invoke` è un `Uint8Array` o un `ArrayBuffer`, i byte arrivano al comando senza passare dal JSON. Il terzo argomento porta le intestazioni.
+cerca: invoke Uint8Array ArrayBuffer headers InvokeOptions byte binario upload file comando Request
+livello: avanzato
+vedi: tauri.comando-byte-ricevuti
+
+```ts
+// src/main.ts
+import { invoke } from '@tauri-apps/api/core'
+
+const byte = new TextEncoder().encode('contenuto della foto')
+const esito = await invoke<string>('salva_byte', byte, {
+  headers: { 'nome-file': 'anna.png' },
+})
+console.log(esito)
 ```

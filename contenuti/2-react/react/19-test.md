@@ -117,7 +117,7 @@ test('il pulsante Salva è attivo', () => {
 sintassi: screen.queryByRole('alert')  →  null se manca
 cosa: `getBy…` lancia un errore se non trova nulla; `queryBy…` restituisce `null`, quindi è la query giusta per controllare un’assenza.
 cerca: queryBy getBy assenza non presente not toBeInTheDocument null elemento mancante
-livello: medio
+livello: base
 
 ```js prepara
 // file: setup.js
@@ -288,7 +288,7 @@ test('il caricamento finisce', async () => {
 sintassi: vi.stubGlobal('fetch', vi.fn().mockResolvedValue(…))
 cosa: Un test non deve usare la rete: sostituisci `fetch` con una funzione finta che restituisce i dati che vuoi, e ripristinala alla fine.
 cerca: mock fetch stubGlobal vi.fn mockResolvedValue finto rete test caricamento dati
-livello: medio
+livello: base
 
 Il finto deve avere `ok` e `json`, come la risposta vera.
 
@@ -332,7 +332,7 @@ test('mostra i contatti caricati', async () => {
 sintassi: const f = vi.fn(); expect(f).toHaveBeenCalledWith(…)
 cosa: `vi.fn()` crea una funzione spia da passare come prop: dopo il gesto controlli quante volte è stata chiamata e con quali argomenti.
 cerca: vi.fn spy mock funzione prop callback toHaveBeenCalledWith toHaveBeenCalledTimes chiamata
-livello: medio
+livello: base
 
 ```jsx prepara
 // file: Modulo.jsx
@@ -436,7 +436,7 @@ test('mostra il contatto 3', () => {
 sintassi: vi.useFakeTimers(); vi.advanceTimersByTime(ms)
 cosa: I timer finti fanno scorrere il tempo a comando: provi un componente che conta i secondi in pochi millisecondi, dentro `act`.
 cerca: useFakeTimers advanceTimersByTime setInterval setTimeout debounce tempo finto act
-livello: avanzato
+livello: medio
 vedi: react.effetto-timer
 
 ```js prepara

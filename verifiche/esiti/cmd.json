@@ -58,7 +58,7 @@
   "cmd.ricetta-log": {
     "impronta": "224fe93ba1fa3214997294584537faa31f2fc13e57f6fc50de12e201979a1a35",
     "stato": "eseguito",
-    "uscita": "05/12/2026 18:43:35 Avvio del backup\n05/12/2026 18:43:35 Backup terminato",
+    "uscita": "05/12/2026 22:27:29 Avvio del backup\n05/12/2026 22:27:29 Backup terminato",
     "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
     "adattatore": "cmd/1",
     "quando": "2026-12-05"
@@ -250,7 +250,7 @@
   "cmd.variabili-sistema": {
     "impronta": "e30a9cef23d5e207de58315a6d6de11cdc55f90d3ca11c147ba06677d03b7a15",
     "stato": "eseguito",
-    "uscita": "Utente: danie\nCartella temporanea: <temp>\nSistema: Windows_NT\nNumero casuale: 2888",
+    "uscita": "Utente: danie\nCartella temporanea: <temp>\nSistema: Windows_NT\nNumero casuale: 13987",
     "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
     "adattatore": "cmd/1",
     "quando": "2026-12-05"
@@ -474,7 +474,7 @@
   "cmd.tasklist-processi": {
     "impronta": "b21fb4c5900c61e5c6a12b27cf24ea1e8bfd5368bc70bebcfd98ee732a8d90f3",
     "stato": "eseguito",
-    "uscita": "cmd.exe                      30624 Console                    1      6.832 K\ncmd.exe                      32696 Console                    1      1.740 K\ncmd.exe                      14696 Console                    1      7.956 K\ncmd.exe                      16968 Console                    1      7.504 K\ncmd.exe                       3320 Console                    1      7.372 K\ncmd.exe                      29652 Console                    1      7.344 K\ncmd.exe                      16516 Console                    1      7.224 K\ncmd.exe                      11936 Console                    1      7.200 K\ncmd.exe                       5324 Console                    1      8.208 K\ncmd.exe                      19636 Console                    1      7.228 K\ncmd.exe                      25848 Console                    1      7.232 K\ncmd.exe                       2628 Console                    1      7.220 K\ncmd.exe                       6928 Console                    1      7.336 K\ncmd.exe                      24896 Console                    1      7.312 K\ncmd.exe                      24368 Console                    1      7.944 K\ncmd.exe                       9320 Console                    1      7.324 K\ncmd.exe                      11716 Console                    1      7.228 K\ncmd.exe                      20684 Console                    1      8.140 K\ncmd.exe                      13008 Console                    1      7.856 K\ncmd.exe                       6216 Console                    1      8.120 K\ncmd.exe                      35416 Console                    1     10.440 K\ncmd.exe                       5908 Console                    1      5.644 K\ncmd.exe                      37208 Console                    1     11.336 K\ncmd.exe                       7212 Console                    1     11.156 K\ncmd.exe                       4040 Console                    1     11.384 K\ncmd.exe                      28784 Console                    1     11.212 K\ncmd.exe                      38180 Console                    1      8.424 K\ncmd.exe                       8456 Console                    1     10.908 K\ncmd.exe                      40928 Console                    1      8.240 K\ncmd.exe                      34188 Console                    1     11.060 K\ncmd.exe                      18128 Console                    1     11.112 K",
+    "uscita": "cmd.exe                      30624 Console                    1      7.280 K\ncmd.exe                      32696 Console                    1      2.328 K\ncmd.exe                      14696 Console                    1      8.348 K\ncmd.exe                      16968 Console                    1      7.816 K\ncmd.exe                       3320 Console                    1      7.656 K\ncmd.exe                      29652 Console                    1      7.660 K\ncmd.exe                      35416 Console                    1     11.056 K\ncmd.exe                       5908 Console                    1      5.796 K\ncmd.exe                      37208 Console                    1      8.488 K\ncmd.exe                       7212 Console                    1      8.440 K\ncmd.exe                       4040 Console                    1      8.596 K\ncmd.exe                      28784 Console                    1      8.632 K\ncmd.exe                      36936 Console                    1      8.520 K\ncmd.exe                      39388 Console                    1     11.012 K\ncmd.exe                      11232 Console                    1      8.324 K\ncmd.exe                        448 Console                    1     11.116 K\ncmd.exe                       2356 Console                    1     11.168 K",
     "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
     "adattatore": "cmd/1",
     "quando": "2026-12-05"

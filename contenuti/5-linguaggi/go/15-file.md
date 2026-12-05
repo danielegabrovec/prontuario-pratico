@@ -104,7 +104,7 @@ sintassi: os.OpenFile(percorso, os.O_APPEND|os.O_CREATE|os.O_WRONLY, permessi)
 cosa: `OpenFile` con i flag di append apre il file senza cancellarlo e scrive in fondo. `defer f.Close()` lo chiude a fine funzione.
 cerca: append aggiungere in fondo openfile O_APPEND log scrivere coda file
 concetto: file.aggiungi
-livello: medio
+livello: base
 
 I flag si combinano con `|`. Senza `os.O_CREATE` il file deve già esistere.
 
@@ -136,8 +136,9 @@ cosa: `os.Stat` restituisce un errore se il file manca. `errors.Is(err, os.ErrNo
 cerca: esiste exists stat file mancante ErrNotExist verificare presenza controllare
 concetto: file.esiste
 livello: base
+vedi: go.io-cartella-esiste, go.io-errori-fs
 
-Per eliminare un file si usa `os.Remove(percorso)`; `os.RemoveAll` elimina anche una cartella con tutto il contenuto.
+`Stat` segue i collegamenti simbolici; `os.Lstat` guarda il collegamento stesso. Per sapere se è una cartella usa `info.IsDir()`.
 
 ```go
 import (
@@ -157,12 +158,45 @@ true
 true
 ```
 
+## Leggere un file binario {#file-leggi-binario}
+sintassi: os.ReadFile(percorso) · f.Read(buffer) · io.ReadFull(f, buffer)
+cosa: Per i byte `os.ReadFile` restituisce un `[]byte` senza nessuna conversione; per leggerne solo una parte, come l’intestazione di un file, si usa `io.ReadFull` con un buffer della misura giusta.
+cerca: readfile byte binario []byte ReadFull intestazione header leggere dati grezzi immagine rb
+concetto: file.leggi-binario
+livello: base
+vedi: go.file-leggi-tutto, go.io-binario, go.io-blocchi
+
+`ReadFull` restituisce `io.ErrUnexpectedEOF` se il file finisce prima del buffer, ed `io.EOF` se non c’è nessun byte.
+
+```go
+import (
+	"fmt"
+	"io"
+	"os"
+)
+
+os.WriteFile("dati.bin", []byte{0x89, 'P', 'N', 'G', 1, 2, 3}, 0o644)
+tutto, _ := os.ReadFile("dati.bin")
+fmt.Println(len(tutto), "byte")
+f, _ := os.Open("dati.bin")
+defer f.Close()
+intestazione := make([]byte, 4)
+io.ReadFull(f, intestazione)
+fmt.Printf("%x %q\n", intestazione, intestazione[1:])
+```
+
+```uscita
+7 byte
+89504e47 "PNG"
+```
+
 ## Creare cartelle annidate {#cartella-crea}
 sintassi: os.MkdirAll(percorso, permessi)
 cosa: Crea la cartella e tutte quelle intermedie mancanti. Se esiste già non dà errore. `os.Mkdir` crea invece una sola cartella e fallisce se manca il padre.
 cerca: mkdir mkdirall creare cartella directory annidate intermedie percorso
 concetto: cartella.crea-annidata
 livello: base
+vedi: go.cartella-mkdir, go.cartella-elenca
 
 ```go
 import (
@@ -178,6 +212,35 @@ fmt.Println(info.IsDir())
 
 ```uscita
 <nil>
+true
+```
+
+## Creare una cartella {#cartella-mkdir}
+sintassi: os.Mkdir(percorso, permessi)
+cosa: Crea una sola cartella: il padre deve già esistere e la cartella no, altrimenti restituisce un errore che `errors.Is(err, os.ErrExist)` riconosce.
+cerca: mkdir creare cartella directory nuova ErrExist permessi 0o755 singola
+concetto: cartella.crea
+livello: base
+vedi: go.cartella-crea, go.io-errori-fs
+
+Con `os.MkdirAll` le cartelle intermedie mancanti si creano da sole e una cartella già esistente non è un errore.
+
+```go
+import (
+	"errors"
+	"fmt"
+	"os"
+)
+
+fmt.Println(os.Mkdir("archivio", 0o755))
+err := os.Mkdir("archivio", 0o755)
+fmt.Println(errors.Is(err, os.ErrExist))
+fmt.Println(os.Mkdir("a/b/c", 0o755) != nil)
+```
+
+```uscita
+<nil>
+true
 true
 ```
 
@@ -253,12 +316,13 @@ docs/archivio/due.txt
 docs/uno.txt
 ```
 
-## Unire e scomporre i percorsi {#percorso-unisci}
-sintassi: filepath.Join(parti…) · filepath.Base(p) · filepath.Ext(p) · filepath.Dir(p)
-cosa: `Join` unisce le parti con il separatore del sistema operativo. `Base`, `Ext` e `Dir` estraggono nome, estensione e cartella.
-cerca: filepath join percorso path unire separatore basename estensione dirname
+## Unire le parti di un percorso {#percorso-unisci}
+sintassi: filepath.Join(parti…)
+cosa: `Join` unisce le parti con il separatore del sistema operativo (`\` su Windows, `/` altrove) e ripulisce `.` e `..`.
+cerca: filepath join percorso path unire separatore concatenare cartella nome
 concetto: percorso.unisci
 livello: base
+vedi: go.io-percorso-scomponi
 
 Non costruire percorsi con `+ "/" +`. Per i percorsi dentro un URL usa il pacchetto `path`, non `filepath`.
 
@@ -270,10 +334,10 @@ import (
 
 p := filepath.Join("dati", "2027", "rubrica.csv")
 fmt.Println(filepath.ToSlash(p))
-fmt.Println(filepath.Base(p), filepath.Ext(p), filepath.ToSlash(filepath.Dir(p)))
+fmt.Println(filepath.ToSlash(filepath.Join("dati", "vecchi", "..", "nota.txt")))
 ```
 
 ```uscita
 dati/2027/rubrica.csv
-rubrica.csv .csv dati/2027
+dati/nota.txt
 ```

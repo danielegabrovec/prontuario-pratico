@@ -117,7 +117,7 @@ export default function App() {
 sintassi: function Pulsante({ etichetta, ...resto }) {}
 cosa: `...resto` raccoglie le props non nominate: puoi passarle a un elemento DOM con lo spread.
 cerca: rest resto props inoltrare wrapper type disabled aria passare attributi
-livello: medio
+livello: base
 
 Così il tuo componente accetta `type`, `disabled`, `aria-label` senza elencarli.
 
@@ -135,7 +135,7 @@ export default function App() {
 sintassi: Children.map(children, funzione)
 cosa: `Children` conta, trasforma e converte in array i `children`, anche se sono un solo elemento o un testo.
 cerca: Children map count toArray figli iterare children wrapper
-livello: avanzato
+livello: medio
 vedi: react.componenti-children
 
 Evita di ispezionare i figli: spesso una prop esplicita è più chiara.

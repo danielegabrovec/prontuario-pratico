@@ -229,3 +229,155 @@ canale.onmessage = (messaggio) => console.log(`${messaggio.percentuale}%`)
 
 await invoke('scarica', { suAvanzamento: canale })
 ```
+
+## Scegliere un nome valido per un evento {#evento-nomi}
+sintassi: app.emit("contatti:aggiornati", payload)
+cosa: Il nome di un evento può contenere solo lettere, cifre e i simboli `-`, `/`, `:` e `_`. Un punto o uno spazio fanno fallire `emit` e `listen` con l’errore «invalid event name».
+cerca: invalid event name nome evento caratteri validi punto spazio errore due punti
+livello: base
+vedi: tauri.emit-rust, tauri.listen-ts
+
+Un prefisso con i due punti (`contatti:aggiornati`) aiuta a raggruppare gli eventi dell’app.
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::{AppHandle, Emitter};
+
+#[tauri::command]
+fn aggiorna(app: AppHandle) -> Result<(), String> {
+    app.emit("contatti:aggiornati", 8).map_err(|e| e.to_string())?;
+    // «contatti.aggiornati» (con il punto) darebbe errore
+    Ok(())
+}
+```
+
+## Ascoltare un evento una volta dal Rust {#once-rust}
+sintassi: app.once("evento", |evento| …)
+cosa: `once` registra un gestore che si disattiva da solo dopo il primo evento. Restituisce un `EventId` per annullarlo prima, con `app.unlisten(id)`.
+cerca: Listener once EventId unlisten primo evento una sola volta Rust FnOnce
+livello: medio
+vedi: tauri.listen-rust, tauri.once-ts
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::Listener;
+
+fn attendi_pagina(app: &tauri::App) {
+    let id = app.once("pagina-pronta", |evento| {
+        println!("la pagina è pronta: {}", evento.payload());
+    });
+    // se non serve più
+    app.unlisten(id);
+}
+```
+
+## Ascoltare gli eventi di sistema di Tauri {#eventi-sistema-ts}
+sintassi: listen(TauriEvent.WINDOW_FOCUS, gestore)
+cosa: L’enumerazione `TauriEvent` elenca gli eventi generati da Tauri (`tauri://focus`, `tauri://resize`, `tauri://close-requested`…). Si ascoltano con `listen` come gli altri.
+cerca: TauriEvent tauri://focus resize close-requested theme-changed WINDOW_FOCUS eventi sistema finestra enum
+livello: medio
+vedi: tauri.finestra-ridimensiona-ts, tauri.listen-ts
+
+Per le finestre spesso è più comodo `onFocusChanged` e simili.
+
+```ts
+// src/main.ts
+import { listen, TauriEvent } from '@tauri-apps/api/event'
+
+await listen<boolean>(TauriEvent.WINDOW_FOCUS, () => console.log('finestra in primo piano'))
+await listen<{ width: number; height: number }>(TauriEvent.WINDOW_RESIZED, (evento) => {
+  console.log(evento.payload.width, evento.payload.height)
+})
+```
+
+## Trascinare file sulla finestra {#drag-drop-ts}
+sintassi: getCurrentWebview().onDragDropEvent((evento) => …)
+cosa: Quando l’utente trascina file dal sistema sulla finestra, l’evento `drop` porta i percorsi. Gli altri tipi (`enter`, `over`, `leave`) servono per evidenziare la zona di rilascio.
+cerca: onDragDropEvent drag drop trascinare file rilasciare percorsi paths finestra importare drop zone
+concetto: web.trascina-file
+livello: medio
+vedi: tauri.drag-drop-rust, tauri.dragdrop-config, electron.drag-drop-ricevi
+
+```ts
+// src/main.ts
+import { getCurrentWebview } from '@tauri-apps/api/webview'
+
+await getCurrentWebview().onDragDropEvent((evento) => {
+  if (evento.payload.type === 'drop') {
+    console.log('file trascinati:', evento.payload.paths)
+  }
+})
+```
+
+## Riconoscere il trascinamento di file dal Rust {#drag-drop-rust}
+sintassi: WindowEvent::DragDrop(DragDropEvent::Drop { paths, .. })
+cosa: Anche il backend vede i file rilasciati sulla finestra, tramite `on_window_event`. I percorsi sono completi e dal Rust si possono leggere senza scope del plugin `fs`.
+cerca: on_window_event WindowEvent DragDrop DragDropEvent Drop paths Rust file trascinati importare
+concetto: web.trascina-file
+livello: medio
+vedi: tauri.drag-drop-ts, tauri.finestra-nascondi-rust
+
+```rust
+// src-tauri/src/lib.rs
+use tauri::{DragDropEvent, WindowEvent};
+
+pub fn run() {
+    tauri::Builder::default()
+        .on_window_event(|_finestra, evento| {
+            if let WindowEvent::DragDrop(DragDropEvent::Drop { paths, .. }) = evento {
+                println!("{} file rilasciati", paths.len());
+            }
+        })
+        .run(tauri::generate_context!())
+        .expect("impossibile avviare l'app");
+}
+```
+
+## Mandare messaggi di tipi diversi su un canale {#canale-enum-rust}
+sintassi: #[serde(tag = "evento", content = "dati")] enum Messaggio { … }
+cosa: Un canale può portare più tipi di messaggio se usi un `enum` serializzato con `tag`: la pagina riconosce il tipo dal campo `evento` e gestisce ognuno con un `switch`.
+cerca: Channel enum serde tag content messaggi tipi diversi progresso download streaming
+livello: avanzato
+vedi: tauri.canale-progressi, tauri.canale-enum-ts
+
+```rust
+// src-tauri/src/lib.rs
+use serde::Serialize;
+use tauri::ipc::Channel;
+
+#[derive(Clone, Serialize)]
+#[serde(tag = "evento", content = "dati", rename_all = "camelCase")]
+enum Messaggio { Iniziato { totale: u32 }, Avanzato { fatti: u32 }, Finito }
+
+#[tauri::command]
+fn importa(canale: Channel<Messaggio>) {
+    let _ = canale.send(Messaggio::Iniziato { totale: 2 });
+    let _ = canale.send(Messaggio::Avanzato { fatti: 1 });
+    let _ = canale.send(Messaggio::Finito);
+}
+```
+
+## Gestire i tipi di messaggio di un canale {#canale-enum-ts}
+sintassi: if (messaggio.evento === 'iniziato') … else if …
+cosa: Descrivi i messaggi come unione discriminata: TypeScript restringe il tipo di `dati` dopo il controllo del campo `evento` e ti avvisa se leggi un campo che non esiste.
+cerca: Channel onmessage union discriminata evento dati typescript messaggi enum tipi narrowing
+livello: avanzato
+vedi: tauri.canale-enum-rust, tauri.canale-ts
+
+```ts
+// src/main.ts
+import { Channel, invoke } from '@tauri-apps/api/core'
+
+type Messaggio =
+  | { evento: 'iniziato'; dati: { totale: number } }
+  | { evento: 'avanzato'; dati: { fatti: number } }
+  | { evento: 'finito' }
+
+const canale = new Channel<Messaggio>()
+canale.onmessage = (m) => {
+  if (m.evento === 'iniziato') console.log('totale', m.dati.totale)
+  else if (m.evento === 'avanzato') console.log('fatti', m.dati.fatti)
+  else console.log('finito')
+}
+await invoke('importa', { canale })
+```

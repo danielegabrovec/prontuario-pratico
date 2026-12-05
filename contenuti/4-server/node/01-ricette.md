@@ -815,3 +815,70 @@ console.log(conFile, senzaFile)
 ```uscita
 { porta: 4000, citta: 'Roma' } { porta: 3000, citta: 'Roma' }
 ```
+
+## Creare e verificare un token JWT senza librerie {#jwt-hs256}
+tipo: ricetta
+cosa: Un JWT è formato da tre parti in base64url (intestazione, dati, firma HMAC): lo crei e lo verifichi con `node:crypto`, controllando firma e scadenza.
+cerca: jwt json web token hs256 firma hmac autenticazione token accesso exp scadenza
+concetto: sicurezza.jwt
+livello: avanzato
+vedi: node.crypto-base64url, node.crypto-webhook, node.express-proteggi
+
+In produzione usa una libreria collaudata (`jose`): questa ricetta serve a capire come funziona.
+
+### 1. Costruire intestazione e dati
+cosa: Intestazione e dati sono oggetti JSON, trasformati in testo e poi in base64url.
+
+```js
+const base64url = (oggetto) => Buffer.from(JSON.stringify(oggetto)).toString('base64url')
+```
+
+### 2. Firmare
+cosa: La firma è l’HMAC-SHA256 delle prime due parti unite da un punto, con il segreto del server.
+
+```js
+const firma = (dati) => createHmac('sha256', segreto).update(dati).digest('base64url')
+```
+
+### 3. Verificare
+cosa: Ricalcoli la firma, la confronti a tempo costante e controlli che `exp` non sia passato.
+
+```js
+if (!timingSafeEqual(attesa, ricevuta)) return null
+```
+
+### Completo
+
+```js
+import { createHmac, timingSafeEqual } from 'node:crypto'
+
+const segreto = 'segreto-di-prova'
+const base64url = (oggetto) => Buffer.from(JSON.stringify(oggetto)).toString('base64url')
+const firma = (dati) => createHmac('sha256', segreto).update(dati).digest('base64url')
+
+function creaToken(dati, durataSecondi) {
+  const exp = Math.floor(Date.now() / 1000) + durataSecondi
+  const parti = `${base64url({ alg: 'HS256', typ: 'JWT' })}.${base64url({ ...dati, exp })}`
+  return `${parti}.${firma(parti)}`
+}
+
+function verificaToken(token) {
+  const [intestazione, corpo, ricevuta = ''] = token.split('.')
+  const attesa = Buffer.from(firma(`${intestazione}.${corpo}`))
+  const arrivata = Buffer.from(ricevuta)
+  if (attesa.length !== arrivata.length || !timingSafeEqual(attesa, arrivata)) return null
+  const dati = JSON.parse(Buffer.from(corpo, 'base64url'))
+  return dati.exp > Date.now() / 1000 ? dati : null
+}
+
+const token = creaToken({ sub: 'anna', ruolo: 'admin' }, 3600)
+console.log(verificaToken(token).sub)
+console.log(verificaToken(`${token.slice(0, -2)}xx`))
+console.log(verificaToken(creaToken({ sub: 'anna' }, -10)))
+```
+
+```uscita
+anna
+null
+null
+```

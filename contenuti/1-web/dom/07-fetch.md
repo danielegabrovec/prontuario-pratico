@@ -399,3 +399,28 @@ console.log(testo)
 ```uscita
 abcdef
 ```
+
+## Unire timeout e annullamento manuale {#fetch-segnali-insieme}
+sintassi: AbortSignal.any([controllo.signal, AbortSignal.timeout(ms)])
+cosa: `AbortSignal.any` crea un segnale che scatta appena scatta uno di quelli dati: un pulsante «Annulla» e un tempo massimo insieme, con un solo `signal` per `fetch`.
+cerca: AbortSignal.any combinare segnali timeout annulla pulsante abort fetch reason TimeoutError
+livello: avanzato
+vedi: dom.fetch-abort, dom.fetch-timeout, js.abort-signal-any
+
+`segnale.reason` dice quale dei due è scattato: `AbortError` per `abort()`, `TimeoutError` per il tempo massimo.
+
+```js
+const controllo = new AbortController()
+const segnale = AbortSignal.any([controllo.signal, AbortSignal.timeout(5000)])
+const richiesta = fetch('data:text/plain,ciao', { signal: segnale })
+  .then((risposta) => risposta.text())
+  .catch((errore) => errore.name)
+controllo.abort()
+console.log(await richiesta)
+console.log(segnale.aborted, segnale.reason.name)
+```
+
+```uscita
+AbortError
+true AbortError
+```

@@ -290,7 +290,7 @@ sintassi: protocol.handle('app', funzione)
 cosa: Carica le pagine da un indirizzo come `app://…` invece di `file://`, con più controllo su percorsi e permessi.
 cerca: protocol handle registerSchemesAsPrivileged app custom scheme net.fetch file path traversal
 livello: avanzato
-vedi: electron.load-file
+vedi: electron.load-file, electron.schema-privilegi, electron.protocol-handle-json
 
 Controlla sempre che il percorso resti dentro la cartella delle pagine: un `..` nell’indirizzo potrebbe uscirne. Il controllo con `path.sep` evita anche cartelle vicine con lo stesso inizio di nome.
 

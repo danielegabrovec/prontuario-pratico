@@ -50,7 +50,7 @@ console.log(`${marco.nome} ${marco.cognome}`)
 Marco Conti
 ```
 
-## Proprietà facoltative {#proprieta-facoltativa}
+## Rendere una proprietà facoltativa {#proprieta-facoltativa}
 sintassi: proprieta?: tipo
 cosa: Il punto interrogativo rende la proprietà non obbligatoria: il suo tipo diventa `tipo | undefined`.
 cerca: optional facoltativo opzionale proprietà punto interrogativo undefined manca
@@ -71,7 +71,7 @@ console.log(sara.email ?? 'nessuna email', sara.email?.length)
 nessuna email undefined
 ```
 
-## Proprietà in sola lettura {#readonly-proprieta}
+## Rendere una proprietà di sola lettura {#readonly-proprieta}
 sintassi: readonly proprieta: tipo
 cosa: Una proprietà `readonly` si imposta alla creazione e poi non si può riassegnare.
 cerca: readonly sola lettura immutabile non modificabile proprietà costante id
@@ -92,12 +92,12 @@ anna.nome = 'Annalisa'
 anna.id = 2
 ```
 
-## Chiavi dinamiche con una firma di indice {#firma-indice}
+## Descrivere chiavi dinamiche con [chiave: string] {#firma-indice}
 sintassi: { [chiave: string]: tipo }
 cosa: Descrive un oggetto con un numero qualsiasi di chiavi testuali, tutte con lo stesso tipo di valore.
 cerca: index signature indice chiavi dinamiche dizionario mappa oggetto chiave stringa
 concetto: mappa.crea
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.record
 
@@ -186,7 +186,7 @@ console.log(Object.keys(telefoni).length)
 3
 ```
 
-## Record con chiavi limitate {#record-chiavi-fisse}
+## Limitare le chiavi di un Record a un’unione {#record-chiavi-fisse}
 sintassi: Record<'a' | 'b', tipo>
 cosa: Se la chiave è un’unione di testi, l’oggetto deve avere esattamente quelle chiavi, né più né meno.
 cerca: Record unione chiavi obbligatorie tutte le chiavi esaustivo mappa completa
@@ -237,7 +237,7 @@ console.log(colori.rosso.map((c) => c / 255), colori.verde.toUpperCase())
 sintassi: type Nome = … · interface Nome { … }
 cosa: Per gli oggetti sono quasi equivalenti; `type` serve anche per unioni, tuple e funzioni, `interface` si estende e si riapre.
 cerca: type interface differenza quale usare confronto alias interfaccia scelta
-livello: medio
+livello: base
 vedi: ts.type-alias, ts.interface, ts.declaration-merging
 
 Una scelta pratica: `interface` per gli oggetti che altri possono estendere, `type` per tutto il resto.
@@ -271,12 +271,12 @@ console.log(base)
 { tema: 'scuro', lingua: 'it' }
 ```
 
-## Metodi in un’interfaccia {#metodi-interfaccia}
+## Descrivere i metodi in un’interfaccia {#metodi-interfaccia}
 sintassi: nomeMetodo(parametro: tipo): tipoRitorno
 cosa: Un’interfaccia descrive anche le funzioni di un oggetto; dentro il metodo `this` è l’oggetto stesso.
 cerca: metodo interfaccia funzione proprietà oggetto this contratto metodi
 concetto: oggetto.metodo
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.interface, ts.this-tipo
 
@@ -300,7 +300,7 @@ console.log(contatore.valore)
 6
 ```
 
-## Oggetti annidati {#oggetto-annidato}
+## Descrivere oggetti annidati {#oggetto-annidato}
 sintassi: proprieta: { campo: tipo } oppure proprieta: Interfaccia
 cosa: Una proprietà può essere a sua volta un oggetto o un array: dai un nome al tipo interno per riusarlo.
 cerca: annidato nested oggetto dentro oggetto sotto-tipo struttura array proprietà
@@ -327,11 +327,11 @@ console.log(paolo.indirizzo.citta)
 Napoli
 ```
 
-## Errore sulle proprietà in più {#proprieta-in-eccesso}
+## Capire l’errore sulle proprietà in più {#proprieta-in-eccesso}
 sintassi: const x: Tipo = { … }
 cosa: Un oggetto letterale assegnato a un tipo non può avere proprietà che il tipo non conosce.
 cerca: excess property check proprietà extra sconosciuta oggetto letterale errore TS2353
-livello: medio
+livello: base
 atteso: errore
 vedi: ts.interface
 
@@ -404,7 +404,7 @@ sintassi: enum Nome { Voce = valore }
 cosa: Un `enum` raggruppa costanti con nome, numeriche o testuali, ed esiste anche a runtime come oggetto.
 cerca: enum enumerazione costanti nominate valori fissi stato const enum
 concetto: variabile.enumerazione
-livello: medio
+livello: base
 vedi: ts.ricetta-enum-unione, ts.erasable-syntax-only
 
 Node non toglie gli `enum` e `erasableSyntaxOnly` li vieta: spesso conviene un’unione di testi.
@@ -461,4 +461,32 @@ console.log(anna.citta, copia.citta)
 
 ```uscita
 Roma Milano
+```
+
+## Capire la tipizzazione strutturale {#tipizzazione-strutturale}
+sintassi: function f(p: Punto) · f(oggettoConLaStessaForma)
+cosa: TypeScript confronta la forma e non il nome: un valore è accettato se ha tutte le proprietà richieste, anche se viene da un’altra interfaccia o da una classe.
+cerca: structural typing duck typing tipizzazione strutturale forma compatibile nominale assegnabilità
+livello: base
+prova: esegui
+vedi: ts.interface, ts.classe-come-tipo, ts.proprieta-in-eccesso, ts.branded
+
+Le proprietà in più sono ammesse, tranne negli oggetti letterali scritti direttamente. Per distinguere due tipi con la stessa forma serve una marca (branded type).
+
+```ts
+interface Punto { x: number; y: number }
+interface Segnaposto { x: number; y: number; etichetta: string }
+class Cursore {
+  x = 6
+  y = 8
+}
+function distanza(punto: Punto): number {
+  return Math.hypot(punto.x, punto.y)
+}
+const segnaposto: Segnaposto = { x: 3, y: 4, etichetta: 'A' }
+console.log(distanza(segnaposto), distanza(new Cursore()))
+```
+
+```uscita
+5 10
 ```

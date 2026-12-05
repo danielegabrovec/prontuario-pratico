@@ -1,0 +1,927 @@
+{
+  "immagini.py-apri": {
+    "impronta": "5855ad1f63a7ee7a74a29f0ffdfdddedc0efe1ee35f4a14d1f28502266f4470c",
+    "stato": "eseguito",
+    "uscita": "JPEG (640, 480) RGB",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-info": {
+    "impronta": "04eafe80cb02a188699c6d4dedf64b74d3a486c87835eef98bf748b31ef5d269",
+    "stato": "eseguito",
+    "uscita": "256 256 RGBA PNG",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-ridimensiona": {
+    "impronta": "9fbfcf13e959014d7074703fe3a9c84c383f8ef1376d6f9db83d405d300471cd",
+    "stato": "eseguito",
+    "uscita": "(640, 480) -> (320, 240)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-proporzioni": {
+    "impronta": "3efe57fa4da5a0a79142977406a15a2ac84da4e7c48fdf6ae10a98ce95e748e7",
+    "stato": "eseguito",
+    "uscita": "(200, 150)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-miniatura": {
+    "impronta": "a5e23864ca32ab1d772c4db8f140ae2f9569db74cc8387d2c238b295d423e877",
+    "stato": "eseguito",
+    "uscita": "(100, 75)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-riempi": {
+    "impronta": "6f5e5b57cba2aae1cf7902436b6a022cf9c3f6b2be5fdbbe3147704c9ba45bfd",
+    "stato": "eseguito",
+    "uscita": "(200, 200)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-ritaglia": {
+    "impronta": "659f346881769c4ca6ffc0067772b5c2698634850296772daca6177bc1667676",
+    "stato": "eseguito",
+    "uscita": "(200, 200)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-ruota": {
+    "impronta": "ed1e0102fa9504b3287492b2541242bfc883af4f29c3da0992de9dc5076b61b9",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-ruota-90": {
+    "impronta": "e2ec0ced934300f99d481e1a79738fa027d0bd90caaca41325109731cbd139ca",
+    "stato": "eseguito",
+    "uscita": "(640, 480) -> (480, 640)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-specchia": {
+    "impronta": "d15116dc39ee2e414c16de5612a860710e36c1c47f120ff5661809ce7e5d4064",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-converti": {
+    "impronta": "610bb915dabc968101c222145b800365dc2c26137c49897d4300fc9b3b5c7f08",
+    "stato": "eseguito",
+    "uscita": "PNG (640, 480)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-qualita-jpeg": {
+    "impronta": "fddd534f280f443f14219a7e1d1171dc16f39919a95321a925ff8e1341ead975",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-togli-trasparenza": {
+    "impronta": "a4891372f910b9d13b93259757d6b0e6a2ecfd731321c42be8f70a8ebd815ccd",
+    "stato": "eseguito",
+    "uscita": "RGB (255, 255, 255)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-grigi": {
+    "impronta": "deb0d87c2d5ae80da6c88072c85fd9ae976e9e48ced02c39bb9b79b6725084e9",
+    "stato": "eseguito",
+    "uscita": "L (640, 480)\nint",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-webp": {
+    "impronta": "0e5358ac071924d55bc2943d5589fae2fd1e00ffd0ae1a808b87adde34a98cb1",
+    "stato": "eseguito",
+    "uscita": "WEBP (640, 480)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-nuova": {
+    "impronta": "1154fb2f74acf2ead2c1cbbb687973e525ab6b73d83f5c9b0fa6dee405f2f614",
+    "stato": "eseguito",
+    "uscita": "(200, 100) (255, 200, 0)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-pixel": {
+    "impronta": "16c5eedf36f2d002157d9e69e022482b4cb4186c27e262a11ebfd753e1512724",
+    "stato": "eseguito",
+    "uscita": "(0, 0, 0, 0)\n(255, 0, 0, 255)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-da-byte": {
+    "impronta": "4d382342d1251d931570dda681be1705b16307a856573b6f791725425c28782e",
+    "stato": "eseguito",
+    "uscita": "JPEG (640, 480)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-in-byte": {
+    "impronta": "1175540123162421ce72be32045b3e81e1ba3ef07e201b01bece03107c62b01b",
+    "stato": "eseguito",
+    "uscita": "b'\\x89PNG' iVBORw0KGgo",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-verifica": {
+    "impronta": "7decdf014d8d16dfcc576fc1ae1779b647933f1009aa57e41fd6fb66ff6c5b9b",
+    "stato": "eseguito",
+    "uscita": "foto.jpg valida\nfinto.jpg non è un’immagine",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-cartella": {
+    "impronta": "65160d32c43c83623153b22e937e57d7e1a534fd85413131a331208aa09fa840",
+    "stato": "eseguito",
+    "uscita": "['vacanza0.jpg', 'vacanza1.jpg', 'vacanza2.jpg']",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-ricampionamento": {
+    "impronta": "7d078d822b4932f8d59d65c0f866d7a226d8e9e616d3bd1ade1a851e551e8b10",
+    "stato": "eseguito",
+    "uscita": "2 True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-exif": {
+    "impronta": "ef9dcaedff81d48f9e1bfe4114f48663ec1fc8ed348f08a5b9081995681ca816",
+    "stato": "eseguito",
+    "uscita": "Make Prontuario\nModel Fotocamera di prova\nOrientation 6",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-exif-ripresa": {
+    "impronta": "7ee6832a947dcf0511a2986023113f94a3521d8cd213160d98b58d6e918bfc0a",
+    "stato": "eseguito",
+    "uscita": "2027:05:03 10:30:00 200\n2.8 0.008",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-exif-gps": {
+    "impronta": "6753d1692e49a1baf5d26a507010e49ffcb59168c67c6fa0967374da876c5e54",
+    "stato": "eseguito",
+    "uscita": "41.9028 12.4844",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-orientamento": {
+    "impronta": "03183e2c82dfeb6d88775b55da2ec24b2e5fca597ef7109243047d2100a219bd",
+    "stato": "eseguito",
+    "uscita": "(640, 480) -> (480, 640)\nNone",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-exif-scrivi": {
+    "impronta": "1a6012bfef2d8c2339d9df6ddf10957ef0a5dcd9615aadd00ad96349f8b6633a",
+    "stato": "eseguito",
+    "uscita": "Gita sul lago | Anna Bianchi",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-exif-rimuovi": {
+    "impronta": "60db357e7e5a6939a1af93b665e129686614a79d3b56da5fa090614d5cce32a6",
+    "stato": "eseguito",
+    "uscita": "prima 7\ndopo 0 (480, 640)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-testo": {
+    "impronta": "1dc27eff67e8b5169eb75c5a937f01c326e89487d1e2b776b58565657ac50f8c",
+    "stato": "eseguito",
+    "uscita": "(300, 80) True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-testo-centro": {
+    "impronta": "cefcee8f24efc38e54b026834f581413a2a4bf45f7833242ce4cf0c44d847d1b",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-disegna": {
+    "impronta": "16f9940f776b9a838cd2f4523e2fb1b4536b9d2550398a7cdcc782e859c49868",
+    "stato": "eseguito",
+    "uscita": "(255, 215, 0) (255, 255, 255)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-componi": {
+    "impronta": "27f495b86cfea0309ed0ad25c94f58b3825de48ba9b2e6bdc25c3f40756062b3",
+    "stato": "eseguito",
+    "uscita": "(640, 480) True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-filigrana-testo": {
+    "impronta": "0d9e4e3fc73e832959cf1425d08123dc6ed229d001088ca8c95ef33df457f2c7",
+    "stato": "eseguito",
+    "uscita": "RGB (640, 480)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-filigrana-logo": {
+    "impronta": "d446c0acb39f70c5de7a95774a4c65ddd88873e462eef074e5291dad65058b1e",
+    "stato": "eseguito",
+    "uscita": "(528, 368)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-sfoca": {
+    "impronta": "80ff02a317d28dee8c996e7d06e1308e1c6d6c4b570d305fa6f62b00417abd79",
+    "stato": "eseguito",
+    "uscita": "(640, 480) RGB",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-nitidezza": {
+    "impronta": "1bb969059943c11e25556f7d3cffda22b598ec1914ad976bad8b7f588da159c1",
+    "stato": "eseguito",
+    "uscita": "(320, 240)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-regola": {
+    "impronta": "08062d0af6a796652476ed72ab25236f5cf2abc5c0622601056a07e9b1d3cde5",
+    "stato": "eseguito",
+    "uscita": "(640, 480) True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-soglia": {
+    "impronta": "394309ed87c50e975d27f22423f34bf84f2e14b13ea4a6a15579c6f4779858f1",
+    "stato": "eseguito",
+    "uscita": "[0, 255]",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-bordo": {
+    "impronta": "f25331a4070d6f780d595a5c12fefa837703324e60b29696367a71857a584cc1",
+    "stato": "eseguito",
+    "uscita": "(640, 480) -> (660, 500)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-cerchio": {
+    "impronta": "079b5a5040dd8d147a8641564c930e928372ba04aabca2cebf6c587f2b1d0c97",
+    "stato": "eseguito",
+    "uscita": "0 255",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-ritaglia-margini": {
+    "impronta": "265d83cb6ee8ccf0c126b4f3a535de1601e8caf157506001d4f34ab643dcb83a",
+    "stato": "eseguito",
+    "uscita": "(16, 16, 241, 241)\n(225, 225)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-colore-medio": {
+    "impronta": "6c5a2008f6c39fa63f4d639f5a886c41115761baccdf04c233dd3184abb4ba58",
+    "stato": "eseguito",
+    "uscita": "3 True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-quantizza": {
+    "impronta": "00b70e8a5ceb3f865d91c157a374504c2953649c3a85b241b0b5f8ed81762149",
+    "stato": "eseguito",
+    "uscita": "P 8",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-istogramma": {
+    "impronta": "df4289832ecbcba2cca291ed7b8079ca1b58f5d327e7cb3917af6e222fe53309",
+    "stato": "eseguito",
+    "uscita": "768 True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-confronta": {
+    "impronta": "08eb7cdfb43594cb9d8b988048882bfb2f386e823eeb8320a3f63d9f3c807ccf",
+    "stato": "eseguito",
+    "uscita": "None\n(5, 5, 6, 6)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-collage": {
+    "impronta": "5c4154b6f32ec69b8946120e203561498d0e73661f475d616e374d1ad21b9462",
+    "stato": "eseguito",
+    "uscita": "(480, 240)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-gif-crea": {
+    "impronta": "804f9de29bfc237e2096ccf73d39ff8795209177cd4f6f7cceece2ed43dbdd8c",
+    "stato": "eseguito",
+    "uscita": "5 True",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-gif-leggi": {
+    "impronta": "e09c981494d1e14aeace7315e4d244ac59c9f4d84799b0e7b039e08df87a04bf",
+    "stato": "eseguito",
+    "uscita": "4 4 (40, 40)",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-limite-pixel": {
+    "impronta": "a9be23344a015690808b96c41652972ed254b750b68a56da17bc6618c4212ca1",
+    "stato": "eseguito",
+    "uscita": "rifiutata: Image size (307200 pixels) exceeds limit of 2000 pixels, could be decompression bomb DOS attack.",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-numpy": {
+    "impronta": "f4ba3243eb198e2edfa9536cfee8f6437b96d8f2588990a69c2245792b057c4b",
+    "stato": "eseguito",
+    "uscita": "(480, 640, 3) uint8\n(640, 480)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.py-dpi": {
+    "impronta": "8756881aae918abc6fb1ef263457a3302e6786c5455ac2af120f0797c4951988",
+    "stato": "eseguito",
+    "uscita": "(300, 300) 5.4 cm",
+    "strumento": "Python 3.13.17 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-apri": {
+    "impronta": "3c839ff9c3f586768ac2498d0b5c487131f179c029626efe2447e1769c600214",
+    "stato": "eseguito",
+    "uscita": "jpeg 640 480",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-ridimensiona": {
+    "impronta": "7f526450ba7e3c191025643d3b55a133ae14b0276d251098f670e94d777245b2",
+    "stato": "eseguito",
+    "uscita": "320 240",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-adatta": {
+    "impronta": "2383b8224b8eac3fe30d310ce80db9b83a11362d4098f00d5e3b6c70bac15525",
+    "stato": "eseguito",
+    "uscita": "200 150 200 200",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-miniatura": {
+    "impronta": "585cfb8ddcad0e3c811d20a6b2bb8fbe4124bae2b4df5c0ade52c16f5dc807db",
+    "stato": "eseguito",
+    "uscita": "png 100 75",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-riempi": {
+    "impronta": "a9e2b74d1670cb7f5b2a2becd6ab56e498e12b0efe1685293bc327df21ebac4a",
+    "stato": "eseguito",
+    "uscita": "200 200",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-ritaglia": {
+    "impronta": "d1f789915e334f2cc0c93ff432724b30717e3222789a98603900b77f7b0c50dc",
+    "stato": "eseguito",
+    "uscita": "200 200",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-ruota": {
+    "impronta": "c82f1338f979bd94357380c75f4a8f1c391d082c1b26306f346870ff7ec9f444",
+    "stato": "eseguito",
+    "uscita": "480 640 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-specchia": {
+    "impronta": "7685b105cc0fae02fe12f19c3e0a3bad6fc5343c5640a5297e3a3000eff50a3b",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-converti": {
+    "impronta": "e78edbe4b7199c7a4154b51885b4c8a8b0c6f8fa7d73f80c2acb4bf3a0fca1f1",
+    "stato": "eseguito",
+    "uscita": "png webp 640",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-qualita": {
+    "impronta": "d8826fe67d0f69b3b7700bdf86ad31a416d1ff1bda3c38849154c6cc7549bea2",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-sfondo": {
+    "impronta": "6806a05d2ba162760f42f44c327b407e20948dfad92f09afb7dc5f60c5b635f5",
+    "stato": "eseguito",
+    "uscita": "jpeg 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-grigi": {
+    "impronta": "789b85243e6cf12abadc61e609c2560e158f9f650ea3f3254b9ec3d931091115",
+    "stato": "eseguito",
+    "uscita": "3 640",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-sfoca": {
+    "impronta": "c7219f529e76030200925d7aaf055015177e731a04cb1605b83e799bc6658c0a",
+    "stato": "eseguito",
+    "uscita": "320 240",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-pixel": {
+    "impronta": "8172b65b8f2c2fef00ea53de31c71496b47747e0a65c7208b93102fa99ac296e",
+    "stato": "eseguito",
+    "uscita": "[ 40, 91, 200 ] 921600",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-byte": {
+    "impronta": "35277fce7636c76bb91e5621a27b6b037a61554d936e4784479b54053a726fdd",
+    "stato": "eseguito",
+    "uscita": "true jpeg 640",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-in-byte": {
+    "impronta": "ccde03aae9968bac5c2e0d9d042f533750a28ee949ac54884e3fef6b32f80f3c",
+    "stato": "eseguito",
+    "uscita": "true iVBORw0KGgo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-orientamento": {
+    "impronta": "da10dd651b3fe184cdc7ac0c3f6108b4f45d584a204c35c6c94bbe073b2b270e",
+    "stato": "eseguito",
+    "uscita": "100 133",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-exif": {
+    "impronta": "316515589819084efe1635f8c25cec3d28dc06dcd1c657283daba2cc0fe3e14c",
+    "stato": "eseguito",
+    "uscita": "6 Exif\nundefined 6",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-testo": {
+    "impronta": "5494117ef33b298d67b7f57fa622144829641faf9dd3ee2ac0be733e97bdd08d",
+    "stato": "eseguito",
+    "uscita": "640 480",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-filigrana": {
+    "impronta": "4a07026bb8f6716fc3768c6f0b1567da4ef4f0f452bd93276abd91cbf86e82c5",
+    "stato": "eseguito",
+    "uscita": "640 480",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-lotto": {
+    "impronta": "c0943d4b7a2b4ba712bfddb9de15a7f134a0fec33f3a22cacc54656e378f9579",
+    "stato": "eseguito",
+    "uscita": "[ 'vacanza0.jpg', 'vacanza1.jpg', 'vacanza2.jpg' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.js-verifica": {
+    "impronta": "d585af64d7d4aac6c184034174778ee6170beeaf863648c67d58b536aaae5cf1",
+    "stato": "eseguito",
+    "uscita": "Input buffer contains unsupported image format\nInput image exceeds pixel limit",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-apri": {
+    "impronta": "0a8cfd1f61d38ed14c0781dae57dc8a4dcc0681706f7255d7f5177cd06c740e7",
+    "stato": "eseguito",
+    "uscita": "640x480\n640x480 JPEG",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-ridimensiona": {
+    "impronta": "e86893d313d45c8a6dc5a402df1def4d8d51e10fb6a563d9054c3b1ee867a4a8",
+    "stato": "eseguito",
+    "uscita": "320x240 200x150",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-adatta": {
+    "impronta": "9b057a3d98c821de36b5d002116d45fe06c6e3799fec65efc1e3cc4ad863dcef",
+    "stato": "eseguito",
+    "uscita": "Max 200x150\nCrop 200x200\nPad 200x200",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-ritaglia": {
+    "impronta": "3333d355d7b54d17abffae269953a44adbf2e8dabfa6b9dc0afe2f85fe88a20a",
+    "stato": "eseguito",
+    "uscita": "200x200",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-ruota": {
+    "impronta": "503bf619a9781a9d20f02f27a6a39b2a0d5f44da7d5779c31d33405f3374e455",
+    "stato": "eseguito",
+    "uscita": "480x640 640x480 True",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-orientamento": {
+    "impronta": "800f62f7f18c6c7273bae5edd78812241397d3656f65ab4a9538cce724ab2bf1",
+    "stato": "eseguito",
+    "uscita": "6\n480x640",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-converti": {
+    "impronta": "4888e72aaad7d7e1da46dc0df008f68466f5a27d515e63e98ac5807a026ad2ba",
+    "stato": "eseguito",
+    "uscita": "PNG\nTrue",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-sfondo": {
+    "impronta": "7918fa7cb7fbacd7b2e2f1449c30f6a2a13060918a6afc6dcac0f56117d94c4e",
+    "stato": "eseguito",
+    "uscita": "Rgba32(0, 0, 0, 0)\nRgb24(255, 255, 255)",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-pixel": {
+    "impronta": "995e1641d2993469073824033d6de4966ec5ce1d7635ad7ddee9df1742b5a86a",
+    "stato": "eseguito",
+    "uscita": "Rgb24(255, 0, 0) Rgb24(255, 200, 0)\n1",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-filtri": {
+    "impronta": "ee08c15a14d3ad3047639ed3227251c992a11e12da0b46cc3c100ecb5a8e469c",
+    "stato": "eseguito",
+    "uscita": "640x480",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-testo": {
+    "impronta": "45a2416ba72ac75adb21581c98a8b9149ae9e8306f38803e75f77012710c3b14",
+    "stato": "eseguito",
+    "uscita": "640 True",
+    "avvisi": "SixLabors.ImageSharp.Drawing.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.Drawing.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.Drawing.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.Drawing.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-componi": {
+    "impronta": "8bdba7948e8b637f7f802d05d9cede92a163c7b7925333135df870e1c7bf69ee",
+    "stato": "eseguito",
+    "uscita": "528,368 640x480",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.cs-cartella": {
+    "impronta": "f49bad2494dc053b317e4ffeb04c2499678b2511e56b511cb8cfb2598d7866f8",
+    "stato": "eseguito",
+    "uscita": "vacanza0.jpg, vacanza1.jpg, vacanza2.jpg",
+    "avvisi": "SixLabors.ImageSharp.targets(35,5): warning: No Six Labors license found. This Debug build can continue, but Release builds require a valid license.\nSixLabors.ImageSharp.targets(35,5): warning: Set SixLaborsLicenseKey, set SixLaborsLicenseFile, or add 'sixlabors.lic' to your project.\nSixLabors.ImageSharp.targets(35,5): warning: If you use an assembly-scoped community key, ensure it covers this project's exact AssemblyName.\nSixLabors.ImageSharp.targets(35,5): warning: Please obtain a license from https://sixlabors.com/pricing/",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-apri": {
+    "impronta": "9f5a007762f35fc0dcd67936de395c39b7f4c23c0ad092b61db234f60dc116b6",
+    "stato": "eseguito",
+    "uscita": "640x480\nnull",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-ridimensiona": {
+    "impronta": "91e11946bec737867456596500adc510da0206cd2fe3861bc023836c5a64bd26",
+    "stato": "eseguito",
+    "uscita": "320x240",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-ritaglia": {
+    "impronta": "63b4061aba46ce9fcd1ed50c49474cbe1748d239fe20f37749c98262b16947b5",
+    "stato": "eseguito",
+    "uscita": "200x200",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-ruota": {
+    "impronta": "d77430c8b9280480a27ee6cf637f67e83a19ac651f4fa4e0d52d9966ebfbc9ad",
+    "stato": "eseguito",
+    "uscita": "480x640",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-converti": {
+    "impronta": "561f524024726fe816b3edf41592398406cbabbc108f9db62159721675a30f63",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-sfondo": {
+    "impronta": "0cfedf999c543d3c4b5790fb3ce0df6409c86e60002dd6ffa1fb3996789c44bc",
+    "stato": "eseguito",
+    "uscita": "true false\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-pixel": {
+    "impronta": "4caf6318a9869ed57dbc037c9254802d54b6bd123df8c9e7b3ebbae2ab80ea14",
+    "stato": "eseguito",
+    "uscita": "40,91,200\nffff0000",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-testo": {
+    "impronta": "5e0188cfa40f67a5c87d4f5e41deb9c045b74ed19a26620a6b61e8b3a082f7aa",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.java-cartella": {
+    "impronta": "67ea252e61e7d95a2b8ced59363cc7adca5cdd5d4f49c12d3d047dffd97d60f9",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-apri": {
+    "impronta": "5dd71b74b4636f7ce240dec0fa897a0a058f92fc60d270a02c130298aeca1fa0",
+    "stato": "eseguito",
+    "uscita": "640x480\n(640, 480)\n(256, 256)",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-ridimensiona": {
+    "impronta": "aba752fc60ea614dcc472f3e7546f39f1bb8a2832db70d4b5c1861a229c2f42d",
+    "stato": "eseguito",
+    "uscita": "320x240 200x150 200x200",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-miniatura": {
+    "impronta": "fc73aa8644ac45e80fab1a5827a41a7f356edcb1dd105f1eafabbc6b15092732",
+    "stato": "eseguito",
+    "uscita": "100x75",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-ritaglia": {
+    "impronta": "2cc92e9b8715bbf03f341be82841efb2f249f21fe7e2a7d2d0a046133bda906b",
+    "stato": "eseguito",
+    "uscita": "200x200",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-ruota": {
+    "impronta": "4e620821f28ed79383663e758660f1906eb551e1c27139ab62cbc69a8efdd8bf",
+    "stato": "eseguito",
+    "uscita": "480x640 640x480",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-converti": {
+    "impronta": "275536da8a29aa96a24071055708ad39eb58c6cfe0dbe128b9f9973ec3332729",
+    "stato": "eseguito",
+    "uscita": "Ok(Png)\ntrue",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-pixel": {
+    "impronta": "84d3540eed387463821f56109ae3c7c4af5c525fd29e2f868514ec30eb7b6644",
+    "stato": "eseguito",
+    "uscita": "307200\n[255, 0, 0] [255, 200, 0]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-sfoca": {
+    "impronta": "222de7bd76ba48b913a3378035c6930958ff85b981c22345f5999aac5cf12885",
+    "stato": "eseguito",
+    "uscita": "Rgb8 L8",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-cartella": {
+    "impronta": "5fa8a72883d8ba6c3838ac981bd967e826e5e63aa67af6ae7fb9d851a5c1ee09",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.rust-orientamento": {
+    "impronta": "01c6ed4841ce2371a6ae8e1c6d57fcf16c870bac26389c3d7bb0e78fd0a3edf6",
+    "stato": "eseguito",
+    "uscita": "Rotate90 640x480\n480x640",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-apri": {
+    "impronta": "b16eb5029f0fe5347cc6fd347868f017a43b48da2c96d1808d1c41dd141294b9",
+    "stato": "eseguito",
+    "uscita": "640 480\n480 640",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-ridimensiona": {
+    "impronta": "3b869aee515c38a4ab8b1ad4606a96ba62cb7290ab2ca46d4cc750ecc43da7b9",
+    "stato": "eseguito",
+    "uscita": "(320,240) (200,150)",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-adatta": {
+    "impronta": "a20df5f8767e91f71e94dd49cf4c2ddfcf0793078fa1bc54a884fb43757c2924",
+    "stato": "eseguito",
+    "uscita": "(200,150) (200,200) (100,100)",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-ritaglia": {
+    "impronta": "af362ca35dc73aca1ee2bef20ac3474d0da3c67bd6a6d7d1f6aa3942497c4880",
+    "stato": "eseguito",
+    "uscita": "200 200",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-ruota": {
+    "impronta": "d177e5b6d136265b09a2f87efa96f378564249f13cf81f7b381b68a401dc2091",
+    "stato": "eseguito",
+    "uscita": "(480,640) true (640,480)",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-converti": {
+    "impronta": "1db57a410472f4fd1e3a995adb38dcfd2e326ae52457dee68315e22f062bb524",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-pixel": {
+    "impronta": "26092de030bedde5114f42d2b6fcb8e07b15d878ab53c8d86951ae6dff9e8705",
+    "stato": "eseguito",
+    "uscita": "{0 0 0 0}\ntrue true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-sfoca": {
+    "impronta": "ccd0f552f2f349af5aae54dcbc28e372cf9f5771752845ceb9d1d3696c1dcfa6",
+    "stato": "eseguito",
+    "uscita": "(640,480)",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "immagini.go-cartella": {
+    "impronta": "4e59d7e0f72471f1a3fb919b2316a47c76e965df267a46a3309c1e034b556d32",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  }
+}

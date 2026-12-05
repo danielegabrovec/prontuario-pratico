@@ -1,0 +1,1410 @@
+{
+  "numpy.ricetta-normalizza": {
+    "impronta": "30ba13d2725d1abfb80866ba9bf4820dbca68ccb46b186151c7b256b7d92d2d9",
+    "stato": "eseguito",
+    "uscita": "[0.   0.33 0.67 1.  ]\n[-1.34 -0.45  0.45  1.34]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ricetta-media-mobile": {
+    "impronta": "9f5bd8514598538042f80ab012b2b1bb8f97e60f7f7bccac27689425f41d2063",
+    "stato": "eseguito",
+    "uscita": "[2. 3. 4. 5.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ricetta-distanze": {
+    "impronta": "bda1b70dda2e17acaf2a8c0d6036ab773850400466f70118bf1aa2cc771d4845",
+    "stato": "eseguito",
+    "uscita": "[[ 0.  5. 10.]\n [ 5.  0.  5.]\n [10.  5.  0.]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ricetta-piu-vicino": {
+    "impronta": "4841070b175119d6edbdf5e71bf3fe8cbec35f5988d915e4380de213c72be182",
+    "stato": "eseguito",
+    "uscita": "2 7.2",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ricetta-outlier": {
+    "impronta": "59b4a8b6cc49db7efdb476ed289b329313953fc6c0c45da57216e4f1627295ef",
+    "stato": "eseguito",
+    "uscita": "[95]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ricetta-analisi-chiamate": {
+    "impronta": "86df92b080ae9167bb0a2fd99c9f9fb8c6ec8ed3090d465be0ae06d6923ff5a1",
+    "stato": "eseguito",
+    "uscita": "Anna 19\nMarco 22\nGiulia 25\nLuca 9\nPaolo 3\nPiù minuti: Giulia\nMedia per chiamata: 11.1",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-import": {
+    "impronta": "e74638b36a9f6589a0476f6b0188a427dc1c2e04b56b9124f1ca39da53e62c2a",
+    "stato": "eseguito",
+    "uscita": "ndarray [1 2 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-versione": {
+    "impronta": "ee63698aa927b4dbac1894cb20d4f14c9926a10d40a93bd0408ba5e898dfef4a",
+    "stato": "eseguito",
+    "uscita": "2.5.5\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-attributi": {
+    "impronta": "515b7df363a420489a97e80fcf0498bd94a72f031d4f37029751abd0be4174e5",
+    "stato": "eseguito",
+    "uscita": "2 (2, 3) 6\nint64 8 48",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-array-lista": {
+    "impronta": "b0814ffe7bd1dfc534f2c24bbdbe4ba2f8c069a1c67323965e295bb019d8bade",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 3, 1, 2, 3]\n[2 4 6]\n[2 4 6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-veloce": {
+    "impronta": "0a788fbb27762fb0d94064c46ea39b14702fa1af8e891de07009d2223d570803",
+    "stato": "eseguito",
+    "uscita": "8000 True\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-scalari": {
+    "impronta": "1e7f1f0fdf6e210657fc46fcd721bc79a5df76e78ab5862a954c9bb222342606",
+    "stato": "eseguito",
+    "uscita": "float64 float\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-isinstance": {
+    "impronta": "08026876813586f43f4e51dbb7b6e9fd134282d7bdc675e5a32e3a29872f375e",
+    "stato": "eseguito",
+    "uscita": "True False\n0 1 2",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-stampa": {
+    "impronta": "9a8ac40dac732f72e92f103e5790c1a6b7bc3dd6a09a14736f8b0b63c6312fe1",
+    "stato": "eseguito",
+    "uscita": "[0.5 1.5 2.5]\narray([0.5, 1.5, 2.5])\n[0.5, 1.5, 2.5]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-printoptions": {
+    "impronta": "99f5b1fd2debd96a38b872eadd3083983826fa70ee82ab6c7012e37398fd85ae",
+    "stato": "eseguito",
+    "uscita": "[3.33333333e-01 6.66666667e-01 1.00000000e-08]\n[0.33 0.67 0.  ]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-stampa-intera": {
+    "impronta": "18644e2f17f05516cc23ec0b1747ca4ef3a7e993aab46a6138397aa82102b195",
+    "stato": "eseguito",
+    "uscita": "35\n10143\n[0 1 ... 8 9]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.avvio-aiuto": {
+    "impronta": "7d422484408f91b337ba3a9211b43f2442598a35b50741beff3cc9b55ca86423",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-da-lista": {
+    "impronta": "358cccd9d325180c81482b8ea56b491f7ef260f0ea8f11cdbf883b782ddc925b",
+    "stato": "eseguito",
+    "uscita": "[10 20 30]\n[[1 2 3]\n [4 5 6]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-zeros": {
+    "impronta": "9ab6cf1a977a1f309f00e103221d5690ebd3b4a0c92c0673c5c7c42b549d5846",
+    "stato": "eseguito",
+    "uscita": "[0. 0. 0.]\n[[0 0 0]\n [0 0 0]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-ones": {
+    "impronta": "c469c9c3a71ece61576e48c295992fc211f1208284c3136ae4c99167a56c636a",
+    "stato": "eseguito",
+    "uscita": "[[1. 1.]\n [1. 1.]]\n[[5. 5.]\n [5. 5.]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-full": {
+    "impronta": "8cb19a5bc8cb527c057d3975c29f0dc530f2501443f88e215662863fcf1a10f8",
+    "stato": "eseguito",
+    "uscita": "[[7 7 7]\n [7 7 7]]\n[nan nan nan]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-empty": {
+    "impronta": "993d7ba0c157925bfb7bfa757f87b51c2a816dcf9e348e29ece2dc0169f942b4",
+    "stato": "eseguito",
+    "uscita": "(2, 3) 24.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-arange": {
+    "impronta": "d1e5cdb383e56fd6d1a83041981bc67c499167e446870d27d19c77a7ee8b3782",
+    "stato": "eseguito",
+    "uscita": "[0 1 2 3 4]\n[2 5 8]\n[0.   0.25 0.5  0.75]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-linspace": {
+    "impronta": "e979e74e4a3fa5eac72c9889a7ee81fbbac9de52e7f85f4b73d6077d3dc51f94",
+    "stato": "eseguito",
+    "uscita": "[0.   0.25 0.5  0.75 1.  ]\n[0.  2.5 5.  7.5]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-logspace": {
+    "impronta": "c66e2b557ecae09de83cd7847bb90a935e21c7dc925b7265caa4884c9e49e7dc",
+    "stato": "eseguito",
+    "uscita": "[   1.   10.  100. 1000.]\n[   1.   10.  100. 1000.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-eye": {
+    "impronta": "2b2d9731e3e6a438d991c5326eab7dcfd3bebff2fef51d5d7ca101206dd936d7",
+    "stato": "eseguito",
+    "uscita": "[[1. 0. 0.]\n [0. 1. 0.]\n [0. 0. 1.]]\n[[0 1 0]\n [0 0 1]\n [0 0 0]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-diag": {
+    "impronta": "ba946e1cff259f5e1994548485d1e741f698ef4c32d90f88550d8d9cc6ebe146",
+    "stato": "eseguito",
+    "uscita": "[[1 0 0]\n [0 2 0]\n [0 0 3]]\n[1 2 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-like": {
+    "impronta": "b0c973c771bb17ff9eba384ae0ce0af256dc5c9da5d1dac84bd46df0bc5ccea2",
+    "stato": "eseguito",
+    "uscita": "[[0 0]\n [0 0]]\n[[9 9]\n [9 9]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-fromfunction": {
+    "impronta": "a721d3bc2b594e6c4fffecf34d4b04457ea1b152faa423c1097ed506817992af",
+    "stato": "eseguito",
+    "uscita": "[[ 1  2  3  4]\n [ 2  4  6  8]\n [ 3  6  9 12]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-meshgrid": {
+    "impronta": "b6fda6797c3ed1603d7f8a18d58724ddffb226ae1b79907d0fd447a6394e0476",
+    "stato": "eseguito",
+    "uscita": "[[1 2 3]\n [1 2 3]]\n[[10 10 10]\n [20 20 20]]\n[[11 12 13]\n [21 22 23]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-copia": {
+    "impronta": "5ff4de31402107d8bf547c776cf7594819d0b79148d3f2d5ebebcea7b9881b61",
+    "stato": "eseguito",
+    "uscita": "[99  2  3] [1 2 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.crea-fromiter": {
+    "impronta": "b1c9c4571b82ed19ee689662c358d90949fea759b6a8c9f1884c00b7ccb0c099",
+    "stato": "eseguito",
+    "uscita": "[ 0  1  4  9 16 25]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-vedi": {
+    "impronta": "3f000b95b06168fe9eb31d20063889d3a36edf5d8c392bb0b0b4903363762e76",
+    "stato": "eseguito",
+    "uscita": "int64\nfloat64\nbool",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-scegli": {
+    "impronta": "5b836ee32cc950e95666c530a08f714fb085c9e24ed48ff5d1db40f6cf058a4b",
+    "stato": "eseguito",
+    "uscita": "float32 4\nint8 1",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-astype": {
+    "impronta": "15c7a162b45de2afe0c129a5d9c1ba461d644c15a7372248074d214f57523460",
+    "stato": "eseguito",
+    "uscita": "[1. 2. 3.] float64\n['1' '2' '3'] <U21",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-float-int": {
+    "impronta": "648a88f1442032a25490525d412ecb699d0a20098e9c03252d453d0bb80135d9",
+    "stato": "eseguito",
+    "uscita": "[ 2 -2  0]\n[ 3. -3.  0.]\n[ 2. -3.  0.] [ 3. -2.  1.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-iinfo": {
+    "impronta": "d90eef584e10ea82ba33b79b4cf2271d649c4f74b4b01cfd480226da9a11b3a5",
+    "stato": "eseguito",
+    "uscita": "int8 -128 127\nuint8 0 255\nint32 -2147483648 2147483647",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-finfo": {
+    "impronta": "79d4344c4bbafde5f26e7b7ace775eb54f6b4ad45514e3820ba6b09b8fab249e",
+    "stato": "eseguito",
+    "uscita": "1.1920929e-07\n2.220446049250313e-16\n3.4028235e+38",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-precisione": {
+    "impronta": "ca74076d621ff8ea06d9725b989faceba4155853b53bff6000905233a607a697",
+    "stato": "eseguito",
+    "uscita": "0.10000000149011612\n0.1\nFalse",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-nan": {
+    "impronta": "a49dd366ce98abf6c797a0b6dc033efac593973d8c3247e36074c9e59c0aef11",
+    "stato": "eseguito",
+    "uscita": "False\n[False  True False]\n[1. 3.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-nan-sostituisci": {
+    "impronta": "da93416c74421fd595d90d34c6e702d5742724abca9422c882c0b80210c24484",
+    "stato": "eseguito",
+    "uscita": "[ 1.  0.  3. 99.]\n[1. 2. 3.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-inf": {
+    "impronta": "acf2f2207782a311a487af1fb2bf7ac150fe7c4068eaa473d1e0343eb7fe7826",
+    "stato": "eseguito",
+    "uscita": "[ 1. inf -1.]\n[False  True False] [ True False  True]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-bool": {
+    "impronta": "231b7ee538f33b76131eebbb8c21f1320d3512e37f318fa5f46a5b2159e32372",
+    "stato": "eseguito",
+    "uscita": "[False  True  True False  True]\n3 0.6",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-promozione": {
+    "impronta": "15e4fa3e8dc40e86e063101872c1b00fe692b27cd593a42f0d2cc4d839bd4775",
+    "stato": "eseguito",
+    "uscita": "[1.5 2.5]\nint16\nfloat64",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-testo": {
+    "impronta": "1f6f2364b6769b0258ac3c6a162146cf71536503cdf9171f5be388e045f1a683",
+    "stato": "eseguito",
+    "uscita": "<U6\n['ANNA' 'MARCO' 'GIULIA']\n[4 5 6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-strutturato": {
+    "impronta": "e90192eb6ad66c98aaea1bb2cbf5a7b447030d1c929e20622ce96addabd60480",
+    "stato": "eseguito",
+    "uscita": "['Anna' 'Marco']\n37.0\n('Anna', 34)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.dtype-complessi": {
+    "impronta": "d09f1719543f095a01dc627201951ca972597aac7f0898dd138044edb1b2ac9e",
+    "stato": "eseguito",
+    "uscita": "complex128\n[3. 1.] [ 4. -1.]\n5.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-reshape": {
+    "impronta": "2f9d617f07281f1db6ef23517ee39f2d03a7adc81106db001ad7d17be65c9c59",
+    "stato": "eseguito",
+    "uscita": "[[0 1 2]\n [3 4 5]]\ncannot reshape array of size 6 into shape (4,2)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-reshape-meno1": {
+    "impronta": "333e6dd036aff0e5230b140ec396c4e12541af28bb54a9ecba0c0b5d8999e9ec",
+    "stato": "eseguito",
+    "uscita": "(3, 4)\n(6, 2)\n(2, 2, 3)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-ravel": {
+    "impronta": "a92cb97d7da9d123658dc5361f22174999f15a60cd864226be427dda63ae31ee",
+    "stato": "eseguito",
+    "uscita": "[[99  2]\n [ 3  4]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-trasponi": {
+    "impronta": "dca22ae6d38a3ec0e23fc185121c4faa35f9e28207a0d3084a5cf2e3f506f423",
+    "stato": "eseguito",
+    "uscita": "[[0 3]\n [1 4]\n [2 5]]\n(2, 3) (3, 2)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-transpose-assi": {
+    "impronta": "63278371eac8bede3f3b05c7a9a90f48e4dca4c354fded0b153e957c8efd5626",
+    "stato": "eseguito",
+    "uscita": "(4, 2, 3)\n(4, 3, 2)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-moveaxis": {
+    "impronta": "e6c8831cf3295b8b939722815827bf9a3843fc23a139bf184253ae0ee8ba0520",
+    "stato": "eseguito",
+    "uscita": "(3, 4, 5)\n(5, 3, 4)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-newaxis": {
+    "impronta": "45cd18b6dfb68e2191a15a0eef81bc762b7b831dc95aa48b568401f0f1abd582",
+    "stato": "eseguito",
+    "uscita": "(3,)\n(3, 1)\n(1, 3)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-expand-dims": {
+    "impronta": "41afa08ae1f47ea9fede8544b6cad6e984e529ffa0cfb8723835ad21eff5b736",
+    "stato": "eseguito",
+    "uscita": "(1, 3, 4)\n(3, 4, 1)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-squeeze": {
+    "impronta": "367f90fce772d018399894fd087b9f10e655d76a06d672bca3a61437b295ca41",
+    "stato": "eseguito",
+    "uscita": "(3,)\n(3, 1)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-ordine": {
+    "impronta": "f6d01c7145135452998bfc72ef18620b939f5609fc77c7479ede3a2ddadd9ee3",
+    "stato": "eseguito",
+    "uscita": "[[0 1 2]\n [3 4 5]]\n[[0 2 4]\n [1 3 5]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-resize": {
+    "impronta": "d91606a2fa2effa8f7a370b8e8852194ea9896de378b18c6bfcccb8ebfb3aefe",
+    "stato": "eseguito",
+    "uscita": "[[1 2 3 1]\n [2 3 1 2]]\n[1 2]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-flip": {
+    "impronta": "0abcf23bd0d98e473097032cd2dc6edfa1d338a6d85ab8d4e5f68764ad540bc1",
+    "stato": "eseguito",
+    "uscita": "[[2 1 0]\n [5 4 3]]\n[[2 5]\n [1 4]\n [0 3]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-riga-colonna": {
+    "impronta": "4f946d45def654000f3eaee432da69c3032162c605bed04a496c83caa989f80e",
+    "stato": "eseguito",
+    "uscita": "(1, 3) (3, 1)\n[[1 2 3]\n [2 4 6]\n [3 6 9]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-pad": {
+    "impronta": "d8b6340e0b9642d08654416166baf4becb448483bf9d8f6dc517c410e17a88f2",
+    "stato": "eseguito",
+    "uscita": "[[0 0 0 0]\n [0 1 1 0]\n [0 1 1 0]\n [0 0 0 0]]\n[[1 1]\n [1 1]\n [9 9]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.forma-3d": {
+    "impronta": "7ba238be895b17402461e8180209ea6d86f5148b5afec94f9161f8c934caeac5",
+    "stato": "eseguito",
+    "uscita": "(4, 5, 3) [255   0   0]\n(4, 5)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-elemento": {
+    "impronta": "281aea972c1c525732c9276a1244cbff01b4e1b9549d791df5755d63b94c6512",
+    "stato": "eseguito",
+    "uscita": "60\n90\n[10 20 30]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-fetta": {
+    "impronta": "014ca56a3fde8ee3267c76d8f0595d46826d8f8ab47de4a7429ac3fd716e15da",
+    "stato": "eseguito",
+    "uscita": "[2 3 4]\n[0 1 2] [7 8 9]\n[7 8 9]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-fetta-2d": {
+    "impronta": "8c24750fdee212b8bd5de03fc6fcc29c0af7a5757664a58102279983d23126e0",
+    "stato": "eseguito",
+    "uscita": "[40 50 60]\n[20 50 80]\n[[20 30]\n [50 60]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-passo": {
+    "impronta": "d51035fcfe726af8f8880a3c378ab038320bfc9edb495cf86583e1e32f604f7e",
+    "stato": "eseguito",
+    "uscita": "[0 2 4 6 8]\n[1 4 7]\n[9 8 7 6 5 4 3 2 1 0]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-vista": {
+    "impronta": "2aa2e68f90e96b64919bd1e08642eeb2e7a9299e070d3eab3a87889d0f0fad55",
+    "stato": "eseguito",
+    "uscita": "[ 0 99  2  3  4  5]\nTrue False",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-maschera": {
+    "impronta": "a79914d7ebc210a9016e22076c08183e94f8b97b0a7d9311e793b8fb840c8296",
+    "stato": "eseguito",
+    "uscita": "[False  True  True  True False]\n[12  7 20]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-condizioni": {
+    "impronta": "4eaf258c183281139b38af8f11a26c64d0085419a397599740fd971446128a7d",
+    "stato": "eseguito",
+    "uscita": "[ 5 12  7]\n[ 5 20  3]\n[5 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-fancy": {
+    "impronta": "7c5e1ff7841171cf16ef679f9294ece3268ff8e1e3c6cd7205abcfb1e25a13d1",
+    "stato": "eseguito",
+    "uscita": "[10 30 50]\n[50 10 10]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-fancy-2d": {
+    "impronta": "80bbe32d9c328946019f3f5094d8a9acf4c6890800a582c3e03d19bc163a41ea",
+    "stato": "eseguito",
+    "uscita": "[20 90]\n[[10 20 30]\n [70 80 90]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-ix": {
+    "impronta": "61b092d4a952f8f86cd36daff4c5fb0557488a4bdc28f35749ddb818012ff5c3",
+    "stato": "eseguito",
+    "uscita": "[[10 30]\n [70 90]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-righe-condizione": {
+    "impronta": "28cb13a3fdfb2adf1af4599fe4e15e564f4459fc484e6d8f1f63f528d0e271fc",
+    "stato": "eseguito",
+    "uscita": "[[40 50 60]\n [70 80 90]]\n[[20 30]\n [50 60]\n [80 90]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-assegna-maschera": {
+    "impronta": "bfc7353d21bd1d5c5453a818283fc844a1142aaa014807be993e9455dc135084",
+    "stato": "eseguito",
+    "uscita": "[3 0 4 0 9]\n[ 3  0  4  0 90]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-assegna-fetta": {
+    "impronta": "ac0c9fd469d461f0a9c59daeb95811ad95cb4e734ac6a6965aa3f90c6a0b6612",
+    "stato": "eseguito",
+    "uscita": "[0 7 7 7 0 0]\n[1 7 2 7 3 0]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-where": {
+    "impronta": "2749e5bbab194240dd2243cc38efa0e0eb03ec83949db6d50dd33c58f8ddc454",
+    "stato": "eseguito",
+    "uscita": "['no' 'ok' 'ok' 'no']\n[3 0 4 0]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-select": {
+    "impronta": "eab9379caa3c48680583c13bbfecf9595b2147b076e1e575123eaffceb84651a",
+    "stato": "eseguito",
+    "uscita": "['piccolo' 'medio' 'medio' 'grande']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.idx-nonzero": {
+    "impronta": "c062e6b9656728e2e06a199b4e285a98fdc64804347d241a45fcef1ef7b9e8f3",
+    "stato": "eseguito",
+    "uscita": "[1 2 3]\n[[2 1]\n [2 2]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-aritmetica": {
+    "impronta": "2893df45763e6d1fd933baf3e9f05e812e78c64f1d0d1a6b944ff0dc8da25a2c",
+    "stato": "eseguito",
+    "uscita": "[11 22 33] [10 40 90]\n[10. 10. 10.] [2 5 7] [3 6 2]\n[1 4 9] [10 20 30]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-broadcasting": {
+    "impronta": "4ff4329bcbc6d3e9c03e82c6cb70726b0d1c555633736a0f7c9ddbe29f3f8c44",
+    "stato": "eseguito",
+    "uscita": "[[11 21 31]\n [12 22 32]\n [13 23 33]]\n(3, 1) (3,) (3, 3)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-broadcasting-media": {
+    "impronta": "384bea00e57022838a152322ebdd2c4f11871bbd4255637b0ff2fcf3b2d7300d",
+    "stato": "eseguito",
+    "uscita": "[2. 3. 4.]\n[[-1. -1. -1.]\n [ 1.  1.  1.]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-broadcasting-errore": {
+    "impronta": "2503166ddb54471371d156dfbc8634acad7b5068ea3dded466d228952a92c6d4",
+    "stato": "eseguito",
+    "uscita": "operands could not be broadcast together with shapes (3,) (4,)\n(2, 3)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-ufunc": {
+    "impronta": "0a871558bf2366eeecc143849d1d6ab3808a1b2763d35e0e8c582a9319748f90",
+    "stato": "eseguito",
+    "uscita": "[0. 1. 2. 3.]\n[0. 1. 2.]\n[1.    2.718 7.389]\n1.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-vectorize": {
+    "impronta": "3637e7dac421026daf027bb9f46b1109caf58b43b7b524cf310fd5ef37737635",
+    "stato": "eseguito",
+    "uscita": "[ 20  76  50 108]\n[ 20.   76.5  50.  108. ]\n[ 20.   76.5  50.  108. ]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-apply-axis": {
+    "impronta": "645becd4b7fe721f58ffad7c315e74ed086a2157cf556db6c816cb50641149ec",
+    "stato": "eseguito",
+    "uscita": "[2 2]\n[5 7 9]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-potenze": {
+    "impronta": "ad25380b819d25e8cf61ce60e4f66811813424866eda09b379c4b0f01ea9665e",
+    "stato": "eseguito",
+    "uscita": "[ 1  8 27]\n[2. 3.]\nIntegers to negative integer powers are not allowed.\n[1.         0.5        0.33333333]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-abs": {
+    "impronta": "f959919e1907cb09cccde5df86f0ace1ab61e069d0b75c6e669ad13589491613",
+    "stato": "eseguito",
+    "uscita": "[3 0 2 7]\n[-1  0  1 -1]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-arrotonda": {
+    "impronta": "efb13ee27e378a60ab7759eeb7e55bb05e4801092b1653cda087d7af7ec2abb6",
+    "stato": "eseguito",
+    "uscita": "[1.2 2.6 0.5 1.5 2.5]\n[1. 3. 0. 2. 2.]\n[1. 2. 0. 1. 2.] [2. 3. 1. 2. 3.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-confronti": {
+    "impronta": "a9ba2471e91add7064cd972a8b0101a0823fb65e9b6662ad426ea3e3eed95111",
+    "stato": "eseguito",
+    "uscita": "[False False  True]\n[False  True False]\n[ True  True False]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-any-all": {
+    "impronta": "4bd2ad56a967546042c55d50b2b4a9b0043adecdd1ba141550603f265f987de4",
+    "stato": "eseguito",
+    "uscita": "True False\nTrue 3\n[ True False]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-array-equal": {
+    "impronta": "00f1997352e62cccbd128297e950e5a651ccf5f58a5b1e7fcd1aa1b3b9c04fa0",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nFalse",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-allclose": {
+    "impronta": "7c9db4dd506776cb75bf08cbf3505a259e3ae40b64e3006839812f3508943934",
+    "stato": "eseguito",
+    "uscita": "False\nTrue\nTrue\n[ True False]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-clip": {
+    "impronta": "86c6cddb5699cf242af034ff4cc97686463c9bc02f5bc47d8f7909296c33752f",
+    "stato": "eseguito",
+    "uscita": "[ 0  3 10  8]\n[ 0  3 12  8]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-maximum": {
+    "impronta": "70a75dcb751c464254615aba50088703072c1e020e9cd6c86e8b46b61033bee6",
+    "stato": "eseguito",
+    "uscita": "[4 5 6]\n[1 2 3]\n[0 3 1]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.op-sul-posto": {
+    "impronta": "247d033609b966ba4a97e48ad628543c6c31b5ca3a681c20382000fa0bd14bcb",
+    "stato": "eseguito",
+    "uscita": "[22 24 26]\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-somma": {
+    "impronta": "6c28193b179285162acb26738a7fa32ea44ca652e0ecf4db4c7447b008b16004",
+    "stato": "eseguito",
+    "uscita": "10 21 24",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-axis": {
+    "impronta": "d3011567957fc98c7208bd72c11b4f9d2ae20b6c92db35bce2aedeca459e7b34",
+    "stato": "eseguito",
+    "uscita": "[5 7 9]\n[ 6 15]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-keepdims": {
+    "impronta": "d6dfb8f9db265f1dfacf965c6f9bd172ecf86f810364cfd1e228cc5273e8580d",
+    "stato": "eseguito",
+    "uscita": "(2, 1)\n[[0.17 0.33 0.5 ]\n [0.27 0.33 0.4 ]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-media": {
+    "impronta": "fb8efd48fbc31986491f918b357d33d52042003771bc3c0f19b5d442e20da9ae",
+    "stato": "eseguito",
+    "uscita": "3.5\n[2.5 3.5 4.5]\n12.5",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-percentili": {
+    "impronta": "3e40a4d9cf1f7bf429785db47496b06acc28548875003f75c298ed62d08b2095",
+    "stato": "eseguito",
+    "uscita": "5.0 23.2\n[3. 5. 7.]\n5.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-std": {
+    "impronta": "c76945f4bd63646feb486e03687da8c05f0794c97e5c34af8c2b9617b78c61c2",
+    "stato": "eseguito",
+    "uscita": "2.0 4.0\n2.138",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-correlazione": {
+    "impronta": "acb517abbd250872a0d12f7b2959c8778545883073f4d979bd46bb3c85f11b40",
+    "stato": "eseguito",
+    "uscita": "[[1.   0.99]\n [0.99 1.  ]]\n0.99",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-min-max": {
+    "impronta": "c7d46f8dd4f22bea1c8e7b4d255ef27d1bbf355778b7bb5ff7fdc4ef5253d46c",
+    "stato": "eseguito",
+    "uscita": "1 7\n[4 7 6]\n6",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-argmax": {
+    "impronta": "bb6d89a112b80e1282e789203abb42ac32cc3e829f1931f80d1d8592e859e1d3",
+    "stato": "eseguito",
+    "uscita": "1 2\n[1 2]\n1 2",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-cumsum": {
+    "impronta": "6e87049bac60b4d67072348737721067412324e891cee7fed940564304492d0f",
+    "stato": "eseguito",
+    "uscita": "[ 1  3  6 10]\n[ 1  2  6 24]\n[[ 1  3  6]\n [ 4  9 15]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-diff": {
+    "impronta": "ce199b82917bd5265b6c72086283ffc638227c25300bce18b63ed1d9e6189b00",
+    "stato": "eseguito",
+    "uscita": "[3 5 7]\n[2 2]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-unique": {
+    "impronta": "fae898c306b98fd758c1f16bdb5936354cf05fecc923af6f253692638c137db6",
+    "stato": "eseguito",
+    "uscita": "['Milano' 'Roma' 'Torino'] [1 3 1]\nRoma",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-bincount": {
+    "impronta": "41439e93336717c99114ce142b70019ea44a2bdfa144cc5b2f05410eeb7d698c",
+    "stato": "eseguito",
+    "uscita": "[1 0 3 1]\n[1 0 3 1 0 0]\n[1.5 0.  3.  2. ]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-histogram": {
+    "impronta": "bfb9ec0be1297adf8670400a9e58428e7ea9febe52cd10e975aa8b7a15e1c5bc",
+    "stato": "eseguito",
+    "uscita": "[3 5 1]\n[1 3 5 6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-nan": {
+    "impronta": "35210be102baf94d37958c87dc15f0b00dc8051090f0063bfdb94cebc068696f",
+    "stato": "eseguito",
+    "uscita": "nan nan\n2.0 4.0 3.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.agg-gruppo": {
+    "impronta": "ca5b1353a95a90dad6d1aea6cbbfc1f982480f51f8cab1349113b3d962b07c75",
+    "stato": "eseguito",
+    "uscita": "Milano 22\nRoma 22",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-matmul": {
+    "impronta": "607b0733bc71a58268d4615a653859d9a1a11a27c2e3c71baada8acf08e14004",
+    "stato": "eseguito",
+    "uscita": "[[2 1]\n [4 3]]\n[[0 2]\n [3 0]]\n[3 7]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-dot": {
+    "impronta": "c7823ae020c2ddfd7da97b94681c4a7cc92df9526a5bab5dfc19435cf9744cb0",
+    "stato": "eseguito",
+    "uscita": "32\n32\n32",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-inv": {
+    "impronta": "ec3b3c4b9258eb291095df53f19407490a0b78db8be2e44b95d9db71f31b1ed8",
+    "stato": "eseguito",
+    "uscita": "[[ 0.6 -0.7]\n [-0.2  0.4]]\nTrue\nSingular matrix",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-solve": {
+    "impronta": "028a3e1f4e95a2dd45d3d56453bcc0060b2b212ccab7222ee0a72007c90e68dd",
+    "stato": "eseguito",
+    "uscita": "[1. 3.]\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-det": {
+    "impronta": "e3f4d6a65a97d0a83f7973e02de502e9276bd16d0e93f42d3670b0f5f9691650",
+    "stato": "eseguito",
+    "uscita": "10.0\n0.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-norm": {
+    "impronta": "0d82fbb972a3733afb3c0a9f13ef26608a00da549ae9fa94c42876076c66cab4",
+    "stato": "eseguito",
+    "uscita": "5.0\n7.0\n[ 5. 10.]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-eig": {
+    "impronta": "e1cce6b8bf54b1f22bd8e2659aa713e8a2feee4218ee1b515c638747d71e7d1e",
+    "stato": "eseguito",
+    "uscita": "[1. 3.]\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-rango-traccia": {
+    "impronta": "879921ed0ac85b7ea602ad39b35f0fbb952a258b9186852efad283d2519f8132",
+    "stato": "eseguito",
+    "uscita": "1\n3\n3.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-polyfit": {
+    "impronta": "84746b0422172843ccc2b2583ea8751c6a47c4f7618c9e320c8f557356a69365",
+    "stato": "eseguito",
+    "uscita": "[2. 1.]\n9.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-lstsq": {
+    "impronta": "587b474299acf3381f2dd062e3606a77e23168854f758a941ba9ec4975076de3",
+    "stato": "eseguito",
+    "uscita": "[1.99 1.04] 2",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.alg-einsum": {
+    "impronta": "76e6bb8b2f5983c22cd9c2e75a0658a79c8173f134f4c699c827fd1039542a98",
+    "stato": "eseguito",
+    "uscita": "[4 6]\n5\n[3 7]\n[[10 20]\n [20 40]\n [30 60]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-crea": {
+    "impronta": "bbbf2b7e84fef201b4ebf7df4d3c5ed58a6758ea2eeb0b32bd3e6893a473af0c",
+    "stato": "eseguito",
+    "uscita": "Generator\n[0.77395605 0.43887844 0.85859792]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-random": {
+    "impronta": "17d198885254b1d63dcc7e137c2fcdc1ff7fb54dd60b2b236560df416abb2e54",
+    "stato": "eseguito",
+    "uscita": "[0.62509547 0.8972138  0.77568569]\n(2, 2)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-integers": {
+    "impronta": "07977831ea1796375b9576376fe3e0aca45ebc7114d8a02688af8623c9c50ef2",
+    "stato": "eseguito",
+    "uscita": "[3 4 5 6 1]\n[[1 8 9]\n [2 3 8]]\n[2 1 3 1 2 2]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-uniform": {
+    "impronta": "090fc7083169ef913711bbec1cf65e892f922ba717ec4f1d8670a7246e14caa9",
+    "stato": "eseguito",
+    "uscita": "[10.85649167 12.36810507 18.01274465]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-normal": {
+    "impronta": "7e7d617d42503f4061bd9337d601dc36ab6f9041c7653b56026842cc12e4e56a",
+    "stato": "eseguito",
+    "uscita": "170.1 10.0\n[ 0.48940762 -1.33654639 -1.11383088]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-choice": {
+    "impronta": "5b4cb07f20521fdf654f33581d80555c6f7b36a4a45fc36dddea07a2b3a83018",
+    "stato": "eseguito",
+    "uscita": "Luca\n['Giulia' 'Sara' 'Anna']\n['testa' 'testa' 'testa' 'testa' 'testa']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-shuffle": {
+    "impronta": "dbdc93b3c22fb083c574ab1ab21a845a8b922d9a4fc73803b05243defb0631c3",
+    "stato": "eseguito",
+    "uscita": "[3 7 5 2 4 0 6 1]\n[1 2 4 0 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-riproducibile": {
+    "impronta": "6ea031cb412a9dd95f5191db160926c7abfe91ea98f068576bd1c18523e4ffb3",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-spawn": {
+    "impronta": "2cdd7c291d11ca0654a2c2294ce40c3ec2038b19f0f803a6c40babfc32e74f9b",
+    "stato": "eseguito",
+    "uscita": "[0.9888176  0.34255496]\n[0.02566593 0.3781236 ]\n[50, 33, 17]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-vecchia": {
+    "impronta": "8e8765099c225be77ca644be280c436cbfcca4235d28a5f9a00106f6422c7808",
+    "stato": "eseguito",
+    "uscita": "[0.5488135  0.71518937]\n[3 3 7]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-binomiale": {
+    "impronta": "fcbb6fba963baff485b80f9278f08155299c7c1e3aa0172244131d59d6b427e8",
+    "stato": "eseguito",
+    "uscita": "[4 4 6 3 5]\n[2 3 6 2 6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.rng-simulazione": {
+    "impronta": "d46fa4273bf3b99cc078bb6d6b2c84daa19642832c6ceab88cdf473493420b5c",
+    "stato": "eseguito",
+    "uscita": "[116  90  96  95  99 104]\n3.47",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-sort": {
+    "impronta": "bf3ec4d4adc5aa59a3a76cbe458f15455ad1b76bdf64469ccb3f9efc63130656",
+    "stato": "eseguito",
+    "uscita": "[1 2 5 9]\n[9 5 2 1]\n[5 2 9 1]\n[1 2 5 9]\n[[1 2 3]\n [7 8 9]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-argsort": {
+    "impronta": "994d2016377c86bda371d46f99d49dde47fd1f61bc8f29ca32655db5f892b2e3",
+    "stato": "eseguito",
+    "uscita": "[2 0 1]\n['Giulia' 'Marco' 'Anna']\n['Anna' 'Marco' 'Giulia']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-tabella": {
+    "impronta": "a63ea08dbdb9272a4bfc057712499f0fd64cd292e3e3df4a57a091c27dbcdcf8",
+    "stato": "eseguito",
+    "uscita": "[[ 1 70]\n [ 2 80]\n [ 3 90]]\n[[ 3 90]\n [ 2 80]\n [ 1 70]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-lexsort": {
+    "impronta": "3f10181da36cb4c09c4a96c12ce050cda85e38f945432a8472b0e293392d2da2",
+    "stato": "eseguito",
+    "uscita": "[1 3 2 0]\n['Anna' 'Carlo' 'Bea' 'Zoe']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-searchsorted": {
+    "impronta": "0274f7af2122b7b142f1ff73b31324eceb0fc5f18b620c8bb83a30f96a8fcca9",
+    "stato": "eseguito",
+    "uscita": "2\n2 3\n[0 4]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-digitize": {
+    "impronta": "897819d04041d7edff268208919f82d6400d1e994bee4a221b9b28a1c31ba3c4",
+    "stato": "eseguito",
+    "uscita": "[0 0 1 1 2]\n['minorenne' 'minorenne' 'adulto' 'adulto' 'anziano']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-partition": {
+    "impronta": "35ce97ce8cf2547dd3fd040de257ee35632e3cd26fad713931c922147989d43c",
+    "stato": "eseguito",
+    "uscita": "[7 8 9]\n[1 2]\n[8 9]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-isin": {
+    "impronta": "4d5e84b6c4d7937a73526bb266ec6b5cacf4b98eeedd764f1e68cb4e20c4b585",
+    "stato": "eseguito",
+    "uscita": "[False  True False  True]\n[1 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.ord-insiemi": {
+    "impronta": "3c0cc288375ac798ed88b75fc62f47de0bf9771b3f24654a0a99480d6b1f3436",
+    "stato": "eseguito",
+    "uscita": "[3 4]\n[1 2 3 4 5]\n[1 2]\n[1 2 5]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-concatenate": {
+    "impronta": "225a5aba7967265953c185b5cc2e52ad954a12b1f18e4c0912b3ab331cceca4b",
+    "stato": "eseguito",
+    "uscita": "[[1 2]\n [3 4]\n [5 6]]\n[[1 2 9]\n [3 4 8]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-stack": {
+    "impronta": "cd8386a6d3f0323a395338f088217bcfac8134934a44c80c4f80f4e509f91367",
+    "stato": "eseguito",
+    "uscita": "(2, 3)\n[[1 4]\n [2 5]\n [3 6]]\n(2, 3)\n[1 2 3 4 5 6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-colonna": {
+    "impronta": "0b062e4b81e6c648d5c653d15678b1f112e94042b91c3d54f8bbcc26049bbba9",
+    "stato": "eseguito",
+    "uscita": "[[1 2 9]\n [3 4 8]]\n[[1. 1. 2.]\n [1. 3. 4.]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-append": {
+    "impronta": "5a44bd62a7691968b1092409f15e1f59c17f0a760ef107f384b2122309805c12",
+    "stato": "eseguito",
+    "uscita": "[1 2 3 4]\n[ 1 99  2  3]\n[2 3]\n[1 2 3]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-split": {
+    "impronta": "193878cb94bf66131869e67e64013f7a608eefe2ae076b1adcae8ca15db19687",
+    "stato": "eseguito",
+    "uscita": "[0 1]\n[2 3 4]\n[5]\n[0 1 2]\n[3 4]\n[5 6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-repeat": {
+    "impronta": "86fc92b85d769574de007963d9572916ccf8a51c070f6935a270aa7c48bb909c",
+    "stato": "eseguito",
+    "uscita": "[1 1 1 2 2 2]\n[[1 2]\n [1 2]\n [3 4]\n [3 4]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-tile": {
+    "impronta": "3b7133bf9e9a649b881a2d689556573759ed338c3da4b548639b8868914779e6",
+    "stato": "eseguito",
+    "uscita": "[1 2 1 2 1 2]\n[[1 2 1 2]\n [1 2 1 2]]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.unisci-train-test": {
+    "impronta": "9e78863abb6f0857b7798ee658f9e965e02e6cf3bb93e7c920ceda9896eaed61",
+    "stato": "eseguito",
+    "uscita": "7 3\n0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-save": {
+    "impronta": "b516cd6e42b5f1243b17cb668a71f2b47b6a4cfcec2faa43c903c3230f66d5e7",
+    "stato": "eseguito",
+    "uscita": "(2, 3) float32\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-savez": {
+    "impronta": "d1282d6710598a46e63f9292ca4ec0e27fa9dc2edd8d07363f639fa71fe3d7f9",
+    "stato": "eseguito",
+    "uscita": "True True",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-load-npz": {
+    "impronta": "7e22d63c31d750c6b39d471eb85f4c1ccf790c862101aaf2a309d04400fd63e4",
+    "stato": "eseguito",
+    "uscita": "['x', 'y']\n[1 2 3] (2, 2)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-savetxt": {
+    "impronta": "e0f56dd6712fd958004e01125486ec5cd01493f16fee389ec9c86b991cb677af",
+    "stato": "eseguito",
+    "uscita": "a,b\n1.50,2.00\n3.00,4.25",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-loadtxt": {
+    "impronta": "46ae08bdd0ba9c930428607ceb77c283a365d756b92eac3583416dd5debec559",
+    "stato": "eseguito",
+    "uscita": "[[1. 2.]\n [3. 4.]]\nfloat64",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-rubrica": {
+    "impronta": "98e1fb3a46a27d9962932926ab7467108586a74d82560fc70330508f19dc1cd5",
+    "stato": "eseguito",
+    "uscita": "[1 2 3 4 5 6 7 8]\n[['Anna' 'Roma']\n ['Marco' 'Milano']\n ['Giulia' 'Torino']]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-genfromtxt": {
+    "impronta": "842cca9f809524482a4aa792eaf79dd44d2c8262fc5253ee478c4ee4abe8232f",
+    "stato": "eseguito",
+    "uscita": "[[ 1.  2. nan]\n [ 4. nan  6.]]\n[[1. 2. 0.]\n [4. 0. 6.]]\n('id', 'nome', 'cognome') ['Anna' 'Marco' 'Giulia']\nTrue",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-json": {
+    "impronta": "c28d9acb875c1680b36bdd2a544cd6c1d14286fa9cfd80f0dafc411acb88d81d",
+    "stato": "eseguito",
+    "uscita": "[12  4  7 25  3 18  9] 78\n[12, 4, 7]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-tofile": {
+    "impronta": "f8b48f00db96d8d63fc47cf137803e7f6a189f6c168257cddee4f8feaeefd30f",
+    "stato": "eseguito",
+    "uscita": "20\n[0 1 2 3 4]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.file-memmap": {
+    "impronta": "d0a133d56ffd0be6d1612e4fa489085368a840264497f35664820d2511eea82f",
+    "stato": "eseguito",
+    "uscita": "memmap [10 11 12]\n499500",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-crea": {
+    "impronta": "602a8c465ce4aaf8677b0cf85e9671d762712a3dd53193878884797a9fa0a9c9",
+    "stato": "eseguito",
+    "uscita": "2027-05-03 datetime64[D]\ndatetime64[M] datetime64[m]\n2027-05-03T10:30",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-intervallo": {
+    "impronta": "4d55fddbaa27cedcfbf151f1333fcbfd5930efc74c0a23db0598f8c9298be44d",
+    "stato": "eseguito",
+    "uscita": "['2027-05-01' '2027-05-02' '2027-05-03']\n['2027-01' '2027-02' '2027-03']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-differenza": {
+    "impronta": "eb14ecbf977839c42a402ffea37c59b878d59ffe6e62ba2116281b4bca2279a9",
+    "stato": "eseguito",
+    "uscita": "59 days\n59\n59.0",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-aggiungi": {
+    "impronta": "83fafd701d1b91c9015c91bd167194dc46417682b9f5db99a32b0dd581b33531",
+    "stato": "eseguito",
+    "uscita": "2027-03-02\n2027-03\n['2027-05-10' '2027-06-17']",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-lavorativi": {
+    "impronta": "8e900008785ba6beeb18c621530f3d44def940af3358e09c6a1062df4213c19c",
+    "stato": "eseguito",
+    "uscita": "False\n5\n2027-06-14",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-eta": {
+    "impronta": "6fa872c028a593df1f73aed326f829a14fdd84a2e98fdee660e0ff17ebefa210",
+    "stato": "eseguito",
+    "uscita": "[37 41 29]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.data-nat": {
+    "impronta": "e436421ff376b43232e8db3c928296e9d2d49bbadd2fc97268ed2229667f7c03",
+    "stato": "eseguito",
+    "uscita": "[False  True False]\n['1990-05-12' '1985-11-03']\nNaT",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.perf-vettorizza": {
+    "impronta": "60ee0f858b299aa8a34f5eb15ffdd8d7ab0491723337813129ef51fae17243bf",
+    "stato": "eseguito",
+    "uscita": "True\n[12.2 24.4 36.6]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.perf-tempi": {
+    "impronta": "617779cbaf8fab38350c29d176bf189999114ee30662b4677147b9c951952876",
+    "stato": "eseguito",
+    "uscita": "True\nciclo Python: 0.0296 s, NumPy: 0.000474 s",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.trappola-argomento": {
+    "impronta": "b21d3e6dc449361aeac1d38d988ceb07e4f2a8c88333232adca850d9a53ee248",
+    "stato": "eseguito",
+    "uscita": "[ 3 -1  4]\n[3 0 4]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.trappola-copia-fancy": {
+    "impronta": "a274c56eba4e72e738c3e91ec23c2bc215b7c56522a762e159a767303a4f4503",
+    "stato": "eseguito",
+    "uscita": "[1 2 3 4]\n[ 1  2 99 99]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.trappola-overflow": {
+    "impronta": "bfc3c0a58f28a8fa78c1d9730417a3d2362ce2a88c11aa0fdd425301e6a0f0d2",
+    "stato": "eseguito",
+    "uscita": "[-128]\n[4]\n[128]",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.trappola-avvisi": {
+    "impronta": "56337840637efb3c105d65e839b5b675390a23eb6b590262ec1bc2051f38d966",
+    "stato": "eseguito",
+    "uscita": "[ 1. inf]\ndivide by zero encountered in divide",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.trappola-irregolari": {
+    "impronta": "609919f02fc6f557f1fc9e90b34280bff6a466ace532854ea57c2648cd79bf2f",
+    "stato": "eseguito",
+    "uscita": "ValueError\n(2,)",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "numpy.trappola-verita": {
+    "impronta": "42231876887b09152ec89a0e1072c1a9033ab584ba5dcf576bd48feb327c42db",
+    "stato": "eseguito",
+    "uscita": "The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\nTrue False",
+    "strumento": "Python 3.13.17 + numpy 2.5.5",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

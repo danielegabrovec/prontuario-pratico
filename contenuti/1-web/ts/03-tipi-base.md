@@ -48,7 +48,7 @@ console.log(copia, somma)
 Roma 6
 ```
 
-## Perché const ha un tipo più preciso {#const-tipo-preciso}
+## Capire perché const ha un tipo più preciso {#const-tipo-preciso}
 sintassi: const x = 'a'
 cosa: Una `const` primitiva ha il tipo del suo valore esatto; una `let` ha il tipo generale, perché può cambiare.
 cerca: widening letterale const let string restringere tipo letterale inferenza
@@ -89,7 +89,7 @@ console.log(typeof testo, typeof intero, typeof decimale, typeof maiuscolo)
 string number number boolean
 ```
 
-## Numeri grandi e simboli {#bigint-symbol}
+## Usare numeri grandi (bigint) e simboli {#bigint-symbol}
 sintassi: bigint · symbol
 cosa: `bigint` rappresenta interi oltre il limite di `number`; `symbol` crea un identificatore unico.
 cerca: bigint symbol BigInt Symbol numero enorme identificatore unico primitivi
@@ -131,12 +131,12 @@ console.log(nomi.length, eta[0])
 3 34
 ```
 
-## Array in sola lettura {#array-sola-lettura}
+## Rendere un array di sola lettura {#array-sola-lettura}
 sintassi: readonly tipo[]
 cosa: Un array `readonly` si legge ma non si modifica: `push`, `pop` e le assegnazioni agli indici danno errore.
 cerca: readonly ReadonlyArray immutabile sola lettura non modificabile array costante
 concetto: lista.sola-lettura
-livello: medio
+livello: base
 atteso: errore
 vedi: ts.array-tipo, ts.as-const
 
@@ -187,7 +187,7 @@ console.log(nome.toUpperCase(), eta + 1)
 ANNA 35
 ```
 
-## Tuple con etichette e valori facoltativi {#tupla-etichette}
+## Dare etichette e valori facoltativi a una tupla {#tupla-etichette}
 sintassi: [nome: tipo, altro?: tipo]
 cosa: Le etichette documentano ogni posizione; il punto interrogativo rende facoltativo l’ultimo elemento.
 cerca: tuple etichettate labeled optional facoltativo elemento coppia documentare
@@ -206,7 +206,7 @@ console.log(anna.length, paolo[2])
 2 true
 ```
 
-## any: spegnere i controlli {#any}
+## Spegnere i controlli con any {#any}
 sintassi: let x: any
 cosa: Un valore `any` accetta tutto e permette qualsiasi operazione: il compilatore non controlla più niente.
 cerca: any qualsiasi tipo disattivare controlli escape hatch pericoloso JSON.parse
@@ -220,10 +220,10 @@ const valore: any = '42'
 console.log(valore.toFixed(1))
 ```
 
-## unknown: un valore da verificare {#unknown}
+## Accettare un valore da verificare con unknown {#unknown}
 sintassi: let x: unknown
 cosa: Accetta qualsiasi valore ma non si può usare finché non lo restringi con un controllo.
-cerca: unknown sconosciuto sicuro any alternativa restringere typeof dati esterni
+cerca: unknown sconosciuto sicuro any alternativa restringere typeof dati esterni TS18046
 livello: base
 prova: esegui
 vedi: ts.any, ts.restringi-typeof
@@ -241,7 +241,7 @@ if (typeof valore === 'string') {
 CIAO
 ```
 
-## Errore sui parametri senza tipo {#noimplicitany}
+## Vietare i parametri senza tipo (noImplicitAny) {#noimplicitany}
 sintassi: "noImplicitAny": true
 cosa: Con `strict` un parametro senza tipo e senza valore predefinito è un errore, invece di diventare `any` in silenzio.
 cerca: noImplicitAny implicito parametro senza tipo strict errore TS7006
@@ -258,7 +258,7 @@ function raddoppia(n) {
 console.log(raddoppia(4))
 ```
 
-## never: un valore che non esiste {#never}
+## Rappresentare l’impossibile con never {#never}
 sintassi: function f(): never
 cosa: `never` è il tipo di ciò che non arriva mai: una funzione che lancia sempre un errore o un ramo impossibile.
 cerca: never impossibile throw non ritorna ramo irraggiungibile bottom
@@ -283,7 +283,7 @@ console.log(leggi('  ciao '))
 ciao
 ```
 
-## void: nessun valore restituito {#void}
+## Dichiarare una funzione senza risultato con void {#void}
 sintassi: function f(): void
 cosa: Indica una funzione che non restituisce niente di utile: serve solo per i suoi effetti.
 cerca: void ritorno nessun valore procedura effetti collaterali undefined
@@ -304,7 +304,7 @@ ciao
 undefined
 ```
 
-## null e undefined con strictNullChecks {#null-undefined}
+## Gestire null e undefined con strictNullChecks {#null-undefined}
 sintassi: tipo | null | undefined
 cosa: Con `strict` i valori `null` e `undefined` non rientrano negli altri tipi: se possono mancare, lo scrivi nel tipo.
 cerca: null undefined strictNullChecks assenza valore opzionale nullable ?. ??
@@ -326,7 +326,7 @@ console.log(lunghezza('Roma'), lunghezza(null), lunghezza(undefined))
 4 0 0
 ```
 
-## Errore: null non è una stringa {#strictnullchecks}
+## Vietare null con strictNullChecks {#strictnullchecks}
 sintassi: "strictNullChecks": true
 cosa: Con questa opzione, inclusa in `strict`, assegnare `null` a un tipo che non lo prevede è un errore.
 cerca: strictNullChecks null non assegnabile errore TS2322 possibly null
@@ -345,7 +345,7 @@ console.log(citta)
 sintassi: let x: 'valore' · let n: 3 · let b: true
 cosa: Un valore preciso può essere usato come tipo: la variabile accetta solo quel valore.
 cerca: literal type letterale valore esatto costante stringa numero true
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.unione-letterali, ts.const-tipo-preciso
 
@@ -364,7 +364,7 @@ it 3 true
 sintassi: valore as const
 cosa: Trasforma un valore in letterale e di sola lettura: i testi diventano tipi precisi e gli array tuple `readonly`.
 cerca: as const asserzione const letterale readonly immutabile costante oggetto array
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.array-sola-lettura, ts.ricetta-enum-unione
 
@@ -384,7 +384,7 @@ scuro 8080
 sintassi: type T = typeof valore
 cosa: `typeof` in posizione di tipo restituisce il tipo di una variabile già scritta, senza ripeterlo a mano.
 cerca: typeof tipo di variabile ricavare derivare tipo da oggetto esistente
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.ricetta-chiavi-oggetto, ts.keyof
 
@@ -409,7 +409,7 @@ livello: avanzato
 prova: esegui
 vedi: ts.interface
 
-Non usare `Object` con la maiuscola: accetta anche i valori primitivi.
+Non usare `Object` con la maiuscola, né `{}`: accettano anche testi e numeri (`{}` esclude solo `null` e `undefined`).
 
 ```ts
 function conta(valore: object): number {

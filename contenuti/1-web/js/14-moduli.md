@@ -32,7 +32,7 @@ console.log(IVA, conIva(100).toFixed(2))
 0.22 122.00
 ```
 
-## Esportazione predefinita {#export-default}
+## Esportare un solo valore predefinito {#export-default}
 sintassi: export default valore · import qualunqueNome from './file.mjs'
 cosa: Ogni modulo ha al massimo un `export default`. Chi importa lo scrive senza graffe e può dargli il nome che preferisce.
 cerca: export default predefinito unico import senza graffe nome libero modulo
@@ -57,7 +57,7 @@ console.log(ciao('Anna'))
 Ciao Anna
 ```
 
-## Importare con un altro nome {#import-alias}
+## Rinominare un nome importato con as {#import-alias}
 sintassi: import { nome as altroNome } from './file.mjs'
 cosa: `as` rinomina il nome importato. Serve per evitare conflitti con nomi già presenti o per un nome più chiaro.
 cerca: alias as rinominare importare nome conflitto import named
@@ -81,7 +81,7 @@ console.log(totale([2, 4, 6]), media([2, 4, 6]))
 12 4
 ```
 
-## Importare tutto in un oggetto {#import-namespace}
+## Importare tutto in un oggetto con * as {#import-namespace}
 sintassi: import * as nome from './file.mjs'
 cosa: Raccoglie tutti gli export nominati in un oggetto namespace di sola lettura. Utile per mantenere il prefisso e capire da dove viene una funzione.
 cerca: namespace import * as tutto oggetto modulo prefisso esportazioni
@@ -130,6 +130,7 @@ console.log(giorni.length, primoGiorno())
 sintassi: export { nome } from './file.mjs' · export * from './file.mjs'
 cosa: Un file indice raccoglie e ri-esporta i nomi di più moduli, così chi importa usa un solo percorso. Il nome non diventa disponibile nel file indice.
 cerca: re-export barrel indice raccolta export from export * riesportare cartella
+concetto: modulo.riesporta
 livello: medio
 vedi: js.import-namespace
 
@@ -159,7 +160,7 @@ console.log(uno + due + tre)
 6
 ```
 
-## Le importazioni sono collegamenti vivi {#binding-vivi}
+## Capire i collegamenti vivi delle importazioni {#binding-vivi}
 sintassi: import { variabile } from './file.mjs'
 cosa: Un nome importato non è una copia: riflette sempre il valore attuale nel modulo che lo esporta. Dal file che importa non puoi assegnarlo: è di sola lettura.
 cerca: live binding collegamento vivo variabile esportata let modifica sola lettura import
@@ -186,7 +187,7 @@ console.log(conteggio)
 1
 ```
 
-## Un modulo viene eseguito una sola volta {#modulo-una-volta}
+## Capire che un modulo gira una sola volta {#modulo-una-volta}
 sintassi: import './file.mjs'
 cosa: Anche se lo importi più volte, il codice del modulo gira alla prima richiesta e il risultato viene riusato. `import './file.mjs'` da solo serve per i soli effetti collaterali.
 cerca: cache modulo una volta effetto collaterale side effect import senza nomi inizializzazione
@@ -211,7 +212,7 @@ modulo caricato
 versione 1
 ```
 
-## Caricare un modulo quando serve {#import-dinamico}
+## Caricare un modulo quando serve con import() {#import-dinamico}
 sintassi: const modulo = await import('./file.mjs')
 cosa: `import()` è una funzione che restituisce una Promise con il namespace del modulo. Permette di caricare codice in base a una condizione e funziona anche negli script non-modulo.
 cerca: import() dinamico lazy caricamento condizionale promise code splitting await import
@@ -275,7 +276,7 @@ true
 string true
 ```
 
-## Importare un file JSON {#import-json}
+## Importare un JSON con gli import attributes {#import-json}
 sintassi: import dati from './file.json' with { type: 'json' }
 cosa: Con gli attributi di importazione un file JSON diventa un modulo: ottieni direttamente l’oggetto già letto, come valore predefinito. L’attributo `type: 'json'` è obbligatorio.
 cerca: json import attributes with type json leggere file configurazione modulo
@@ -339,7 +340,7 @@ console.log(vecchio.saluta('Marco'), require('./vecchio.cjs').saluta('Sara'))
 Ciao Marco Ciao Sara
 ```
 
-## Errore: estensione mancante nel percorso {#import-estensione}
+## Risolvere l’errore di estensione mancante {#import-estensione}
 sintassi: import './file.mjs'  (non './file')
 cosa: Negli ES module di Node il percorso va scritto per intero, con estensione. Senza, l’import fallisce con `ERR_MODULE_NOT_FOUND`. I bundler e TypeScript sono più permissivi, Node no.
 cerca: ERR_MODULE_NOT_FOUND cannot find module estensione mancante percorso errore import
@@ -382,7 +383,7 @@ sintassi: <script type="module">
 cosa: Gli script `type="module"` sono differiti: partono dopo che la pagina è stata letta, in modalità strict, e possono usare `import`. Nel browser i file si caricano da un server, non da `file://`.
 cerca: script type module browser html defer import pagina web strict
 livello: base
-vedi: js.import-dinamico
+vedi: js.import-dinamico, js.avvio-modulo-import, js.avvio-ordine-script
 
 ```html
 <script type="module">

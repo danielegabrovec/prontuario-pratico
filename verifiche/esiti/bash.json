@@ -1324,7 +1324,7 @@
   "bash.time": {
     "impronta": "a60f662689819fce11815c00bdfc7e07bcb78ee8b0e35ffb209bcbfa0c927f32",
     "stato": "eseguito",
-    "uscita": "real\t0m1.029s\nuser\t0m0.000s\nsys\t0m0.030s",
+    "uscita": "real\t0m1.085s\nuser\t0m0.015s\nsys\t0m0.046s",
     "strumento": "Bash 5.3.15 (Git for Windows)",
     "adattatore": "bash/1",
     "quando": "2026-12-05"
@@ -1598,7 +1598,7 @@
   "bash.casuale": {
     "impronta": "72d9111db7dfadedec7a5c6e98403850f62ef3ad1148f77dfc1dfa6ae6004b7f",
     "stato": "eseguito",
-    "uscita": "Dado: 6",
+    "uscita": "Dado: 5",
     "strumento": "Bash 5.3.15 (Git for Windows)",
     "adattatore": "bash/1",
     "quando": "2026-12-05"
@@ -1606,7 +1606,7 @@
   "bash.data-oggi": {
     "impronta": "44e4345aa19249cf28d87ba3defbf419556c0c139c34d3cc15cde65bb57bab7e",
     "stato": "eseguito",
-    "uscita": "2026-12-05\n05/12/2026 alle 18:34",
+    "uscita": "2026-12-05\n05/12/2026 alle 22:14",
     "strumento": "Bash 5.3.15 (Git for Windows)",
     "adattatore": "bash/1",
     "quando": "2026-12-05"

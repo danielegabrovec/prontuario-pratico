@@ -4,7 +4,7 @@ titolo: Proxy (ex middleware)
 intro: Dalla 16 il file middleware.ts si chiama proxy.ts: codice che gira prima di ogni richiesta.
 ---
 
-## Il file proxy.ts {#proxy-base}
+## Creare il file proxy.ts {#proxy-base}
 sintassi: export function proxy(request: NextRequest)
 cosa: Un solo file `proxy.ts` nella radice del progetto (accanto ad `app`) viene eseguito prima che la richiesta arrivi alle rotte.
 cerca: proxy.ts middleware.ts rinominato prima della richiesta nextrequest nextresponse
@@ -80,7 +80,7 @@ export const config = {
 }
 ```
 
-## Matcher con condizioni su header e cookie {#proxy-matcher-has}
+## Filtrare il proxy per header e cookie {#proxy-matcher-has}
 sintassi: matcher: [{ source, has, missing }]
 cosa: Con `has` il proxy gira solo se la richiesta contiene un certo header, cookie o parametro; con `missing` solo se manca.
 cerca: matcher has missing cookie header condizione source type
@@ -144,7 +144,7 @@ export const config = { matcher: '/' }
 ## Passare un header alla pagina {#proxy-header-richiesta}
 sintassi: NextResponse.next({ request: { headers } })
 cosa: Copia gli header della richiesta, aggiungine uno e passalo con `next`: i Server Component lo leggono con `headers()`.
-cerca: header richiesta inoltrare x-custom headers() pagina nonce identificativo
+cerca: header richiesta inoltrare x-custom headers() pagina pathname x-pathname percorso
 concetto: rete.intestazioni
 livello: medio
 
@@ -258,10 +258,11 @@ export function proxy(richiesta: NextRequest) {
 export const config = { matcher: '/' }
 ```
 
-## Lavoro in coda con waitUntil {#proxy-wait-until}
+## Mettere lavoro in coda con waitUntil {#proxy-wait-until}
 sintassi: proxy(request, event) · event.waitUntil(promessa)
 cosa: Il secondo argomento tiene in vita il proxy finché una Promise non finisce: log e statistiche partono dopo la risposta, senza rallentarla.
 cerca: waitUntil event nextfetchevent log analytics background dopo risposta
+concetto: rete.dopo-risposta
 livello: avanzato
 
 ```ts
@@ -274,4 +275,158 @@ export function proxy(richiesta: NextRequest, evento: NextFetchEvent) {
   )
   return NextResponse.next()
 }
+```
+
+## Impostare la Content Security Policy con nonce {#proxy-csp-nonce}
+sintassi: Content-Security-Policy: script-src 'nonce-…' 'strict-dynamic'
+cosa: Il proxy crea un nonce a ogni richiesta e lo mette nell’intestazione della CSP: Next.js lo applica ai suoi script e blocca quelli iniettati da un attaccante.
+cerca: csp content security policy nonce strict-dynamic xss sicurezza script-src x-nonce
+livello: avanzato
+
+Il nonce cambia a ogni richiesta, quindi le pagine devono essere dinamiche. In sviluppo serve anche `'unsafe-eval'`.
+
+```ts
+// proxy.ts
+import { NextResponse, type NextRequest } from 'next/server'
+
+export function proxy(richiesta: NextRequest) {
+  const nonce = Buffer.from(crypto.randomUUID()).toString('base64')
+  const csp = `default-src 'self'; script-src 'self' 'nonce-${nonce}' 'strict-dynamic'; object-src 'none'; frame-ancestors 'none'`
+  const intestazioni = new Headers(richiesta.headers)
+  intestazioni.set('x-nonce', nonce)
+  intestazioni.set('Content-Security-Policy', csp)
+  const risposta = NextResponse.next({ request: { headers: intestazioni } })
+  risposta.headers.set('Content-Security-Policy', csp)
+  return risposta
+}
+```
+
+## Proteggere un’anteprima con password {#proxy-auth-basic}
+sintassi: WWW-Authenticate: Basic realm="…"
+cosa: Il proxy risponde 401 con `WWW-Authenticate` finché il browser non manda utente e password: un accesso semplice per siti di prova o staging.
+cerca: basic auth password staging anteprima 401 www-authenticate protezione sito accesso browser
+livello: medio
+
+È un controllo minimo: usalo con HTTPS e per ambienti non pubblici, non per proteggere dati veri.
+
+```ts
+// proxy.ts
+import { NextResponse, type NextRequest } from 'next/server'
+
+export function proxy(richiesta: NextRequest) {
+  const atteso = `Basic ${btoa(`${process.env.ANTEPRIMA_UTENTE}:${process.env.ANTEPRIMA_PASSWORD}`)}`
+  if (richiesta.headers.get('authorization') === atteso) return NextResponse.next()
+  return new Response('Accesso riservato', {
+    status: 401,
+    headers: { 'WWW-Authenticate': 'Basic realm="Anteprima"' },
+  })
+}
+```
+
+## Forzare HTTPS dietro un proxy {#proxy-https}
+sintassi: request.headers.get('x-forwarded-proto')
+cosa: Quando un bilanciatore fa da terminatore TLS, l’app vede HTTP: l’intestazione `x-forwarded-proto` dice che cosa ha usato il visitatore, e il proxy lo reindirizza su HTTPS.
+cerca: https redirect forzare ssl x-forwarded-proto http sicuro terminazione tls 308
+livello: base
+
+Molte piattaforme lo fanno da sole: verifica prima di aggiungere il codice.
+
+```ts
+// proxy.ts
+import { NextResponse, type NextRequest } from 'next/server'
+
+export function proxy(richiesta: NextRequest) {
+  if (richiesta.headers.get('x-forwarded-proto') === 'http') {
+    const indirizzo = richiesta.nextUrl.clone()
+    indirizzo.protocol = 'https'
+    return NextResponse.redirect(indirizzo, 308)
+  }
+}
+```
+
+## Bloccare i bot sulle API {#proxy-bot}
+sintassi: userAgent(request).isBot
+cosa: L’helper `userAgent` riconosce i crawler più noti: il proxy può rifiutarli su certi percorsi o servire loro una versione diversa.
+cerca: bot crawler scraper user-agent isBot blocco 403 api robots proxy
+livello: medio
+vedi: next.route-user-agent
+
+Chi vuole scavalcare il controllo cambia lo `User-Agent`: non è una difesa contro attacchi veri.
+
+```ts
+// proxy.ts
+import { NextResponse, userAgent, type NextRequest } from 'next/server'
+
+export function proxy(richiesta: NextRequest) {
+  if (userAgent(richiesta).isBot) {
+    return new Response('Accesso negato ai bot', { status: 403 })
+  }
+  return NextResponse.next()
+}
+
+export const config = { matcher: '/api/:path*' }
+```
+
+## Servire un sottodominio per ogni cliente {#proxy-multi-tenant}
+sintassi: NextResponse.rewrite(new URL(`/clienti/${cliente}…`, request.url))
+cosa: Il proxy legge l’host (`anna.rubrica.example.com`) e riscrive verso la cartella del cliente: un solo progetto serve molti siti con indirizzi diversi.
+cerca: multi tenant sottodominio host rewrite saas cliente dominio personalizzato tenant
+livello: medio
+
+Metti nel `matcher` l’esclusione di file statici e API, come nell’esempio dedicato.
+
+```ts
+// proxy.ts
+import { NextResponse, type NextRequest } from 'next/server'
+
+export function proxy(richiesta: NextRequest) {
+  const host = richiesta.headers.get('host') ?? ''
+  const cliente = host.split('.')[0]
+  if (host.endsWith('.rubrica.example.com') && cliente !== 'www') {
+    return NextResponse.rewrite(new URL(`/clienti/${cliente}${richiesta.nextUrl.pathname}`, richiesta.url))
+  }
+}
+```
+
+## Mettere il sito in manutenzione con una variabile {#proxy-manutenzione}
+sintassi: NextResponse.rewrite(new URL('/manutenzione', request.url), { status: 503 })
+cosa: Con `MANUTENZIONE=1` ogni pagina mostra la rotta `/manutenzione` con codice 503: i motori di ricerca capiscono che l’interruzione è temporanea.
+cerca: manutenzione maintenance mode 503 chiusura sito variabile ambiente rewrite temporaneo
+livello: medio
+
+La variabile si legge a ogni richiesta, ma si cambia nell’ambiente del server: di solito serve un riavvio.
+
+```ts
+// proxy.ts
+import { NextResponse, type NextRequest } from 'next/server'
+
+export function proxy(richiesta: NextRequest) {
+  if (process.env.MANUTENZIONE === '1' && richiesta.nextUrl.pathname !== '/manutenzione') {
+    return NextResponse.rewrite(new URL('/manutenzione', richiesta.url), { status: 503 })
+  }
+}
+```
+
+## Limitare le richieste per indirizzo IP {#proxy-limita-richieste}
+sintassi: Map<ip, { conteggio, scade }> nel proxy
+cosa: Un contatore in memoria blocca con 429 chi supera il limite in una finestra di tempo: protegge le API da abusi semplici.
+cerca: rate limit limitare richieste 429 too many requests ip abuso brute force
+concetto: rete.limita-richieste
+livello: avanzato
+
+Il contatore vive in una sola istanza: con più server o serverless serve un archivio condiviso, per esempio Redis.
+
+```ts
+// proxy.ts
+const richieste = new Map<string, { conteggio: number; scade: number }>()
+
+export function proxy(richiesta: Request) {
+  const ip = richiesta.headers.get('x-forwarded-for')?.split(',')[0] ?? 'locale'
+  const ora = Date.now()
+  const voce = richieste.get(ip)
+  if (!voce || voce.scade < ora) richieste.set(ip, { conteggio: 1, scade: ora + 60_000 })
+  else if (++voce.conteggio > 30) return new Response('Troppe richieste', { status: 429 })
+}
+
+export const config = { matcher: '/api/:path*' }
 ```

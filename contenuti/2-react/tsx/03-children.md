@@ -55,7 +55,7 @@ export default function App() {
 sintassi: children: string
 cosa: Con `children: string` il tag accetta solo testo semplice. Un elemento al suo posto (`<b>…</b>`) è un errore di tipo, utile per etichette che non devono avere markup.
 cerca: children string solo testo etichetta pulsante restringere stringa figlio testuale
-livello: medio
+livello: base
 prova: esegui
 
 Per testo e numeri insieme usa `string | number`.
@@ -120,7 +120,7 @@ export default function App() {
 sintassi: titolo: ReactNode; azioni?: ReactNode
 cosa: Per un componente con più zone libere, oltre a `children` dichiara props di tipo `ReactNode`: chi lo usa passa elementi JSX interi.
 cerca: slot area header footer ReactNode pannello layout props elementi composizione
-livello: medio
+livello: base
 prova: esegui
 vedi: react.props-slot
 

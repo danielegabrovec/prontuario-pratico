@@ -189,7 +189,7 @@ pulsante.click()
 click A
 ```
 
-## Ascoltatori passivi {#passive}
+## Rendere passivo un ascoltatore {#passive}
 sintassi: elemento.addEventListener(tipo, funzione, { passive: true })
 cosa: Promette al browser che la funzione non chiamerà `preventDefault`, così lo scorrimento non aspetta il codice.
 cerca: passive scroll touch wheel prestazioni preventDefault ignorato
@@ -214,7 +214,7 @@ area.dispatchEvent(new WheelEvent('wheel', { deltaY: 40, cancelable: true }))
 number true
 ```
 
-## Un solo ascoltatore per tanti elementi {#delegazione-eventi}
+## Gestire molti elementi con un solo ascoltatore {#delegazione-eventi}
 sintassi: contenitore.addEventListener('click', (evento) => evento.target.closest(selettore))
 cosa: Ascolti il contenitore e scopri quale figlio è stato premuto: funziona anche per gli elementi aggiunti dopo.
 cerca: event delegation delegazione bubbling lista dinamica target closest
@@ -494,4 +494,36 @@ area.dispatchEvent(new PointerEvent('pointerdown', { clientX: 30, clientY: 40, p
 
 ```uscita
 30 40 mouse
+```
+
+## Chiudere un menu con un clic fuori {#menu-clic-fuori}
+sintassi: document.addEventListener('click', (evento) => { if (!menu.contains(evento.target)) … })
+cosa: Un ascoltatore sul documento controlla se il click è avvenuto dentro il menu con `contains`: se è fuori, chiude. Il pulsante che apre il menu sta dentro lo stesso contenitore.
+cerca: dropdown menu chiudere click esterno outside click contains tendina fuori
+livello: base
+vedi: dom.contiene, dom.stop-propagation, dom.popover-toggle-evento
+
+Aggiungi anche un ascoltatore su `keydown` per `Escape`. Per i riquadri veri conviene l’attributo `popover`, che si chiude da solo con un clic fuori.
+
+```html prepara
+<div id="menu"><button id="apri">Menu</button><ul id="voci" hidden><li>Famiglia</li><li>Amici</li></ul></div>
+<p id="fuori">Altrove nella pagina</p>
+```
+
+```js
+const menu = document.querySelector('#menu')
+const voci = document.querySelector('#voci')
+menu.querySelector('#apri').addEventListener('click', () => { voci.hidden = !voci.hidden })
+document.addEventListener('click', (evento) => {
+  if (!menu.contains(evento.target)) voci.hidden = true
+})
+menu.querySelector('#apri').click()
+console.log(voci.hidden)
+document.querySelector('#fuori').click()
+console.log(voci.hidden)
+```
+
+```uscita
+false
+true
 ```

@@ -38,6 +38,8 @@ export const linguaggi = {
   redis: { nome: 'Redis', breve: 'Rd' },
   mongo: { nome: 'MongoDB', breve: 'Mg' },
   cypher: { nome: 'Cypher', breve: 'Cyph' },
+  cuda: { nome: 'CUDA', breve: 'CUDA' },
+  markdown: { nome: 'Markdown', breve: 'MD' },
   text: { nome: 'Testo', breve: 'Txt' },
 }
 
@@ -45,7 +47,7 @@ export const linguaggi = {
 import { pathToFileURL } from 'node:url'
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const ammessi = 'js ts jsx tsx html css python c cpp csharp java go rust kotlin swift php dart sql bash powershell cmd json yaml toml xml ini cmake make dockerfile http redis mongo cypher text'.split(' ')
+  const ammessi = 'js ts jsx tsx html css python c cpp csharp java go rust kotlin swift php dart sql bash powershell cmd json yaml toml xml ini cmake make dockerfile http redis mongo cypher cuda markdown text'.split(' ')
   const errori = []
   for (const l of ammessi) if (!(l in linguaggi)) errori.push(`manca il linguaggio: ${l}`)
   for (const [l, v] of Object.entries(linguaggi)) {

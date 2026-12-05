@@ -10,6 +10,10 @@
 //     Poi i bonus: titolo identico alla domanda, titolo/id/argomento fatti delle parole
 //     della domanda, voce che apre il suo argomento.
 //     Un refuso in una domanda di più parole si corregge subito («pyhton togliere doppioni»).
+//     I cataloghi «per tema» (PDF, Excel, Word, XML, immagini, archivi, Markdown, NumPy, pandas, PyTorch,
+//     Database dal codice) hanno voci in tanti linguaggi: partono con una penalità, tolta e trasformata in
+//     spinta se la domanda nomina il tema o uno strumento («pdf», «openpyxl», «tensore»). Una domanda fatta
+//     solo del nome di un catalogo («dom») mostra prima le sue voci. «differenza» non esclude nessuna voce.
 //  3. Se nessuna voce li contiene tutti: «voci più vicine» (ne basta una parte e
 //     contano di più le parole rare) e, per i refusi, «Forse cercavi…».
 //
@@ -32,8 +36,12 @@ export const VUOTE = new Set(('a ad al allo alla ai agli alle all anche che chi 
   'dagli dalle dall dei degli delle del dello della dell di e ed fa fai fare faccio gli ho i il io la le lo l li ma mi mio mia ' +
   'miei mie ne nel nello nella nell nei negli nelle non o od per piu posso puo qual quale quali quando questo questa quello ' +
   'quella se si sia sono su sul sullo sulla sull sui sugli sulle ti tra fra tu un una uno un vorrei voglio devo modo ' +
-  'in sapere cm cmq ' +
+  'in sapere cm cmq usare usa usando utilizzare utilizza ' +
   'the of to how by is are do does what an my your can into').split(' '))
+
+// Parole che introducono un confronto («differenza put patch»): se una voce le ha meglio, ma non
+// devono escludere le voci che spiegano i due termini senza dirlo.
+const FACOLTATIVE = new Set(['differenza', 'differenze', 'versus', 'vs'])
 
 // Radici italiane: «ordinare», «ordinata», «ordinamento» → «ordin».
 const SUFFISSI = /(?<=^[a-z]{4,})(?:amento|amenti|imento|imenti|azione|azioni|izione|izioni|ando|endo|are|ere|ire|ato|ata|ati|ate|ito|ita|iti|ite|uto|uta|uti|ute|[aeio])$/
@@ -87,7 +95,7 @@ const SOLO_PAROLA = /^[\p{L}\p{N}_'-]+$/u
 const PREFISSO = /^\s*([\p{L}\p{N}#+.]+)\s*:(?!:)\s*/u
 
 // Nomi di due parole: «react native» è un linguaggio solo, non React più «native».
-const BIGRAMMI = { 'react native': 'rn', 'next js': 'next', 'node js': 'node', 'three js': 'threejs', 'asp net': 'aspnet' }
+const BIGRAMMI = { 'entity framework': 'entityframework', 'react native': 'rn', 'next js': 'next', 'node js': 'node', 'three js': 'threejs', 'asp net': 'aspnet' }
 
 // Restituisce { cat, gruppi: [{ tipo, orig, alt: [{ v, peso, coda }], lingua? }], frase, termini }.
 // `lingua`: il gruppo è il nome di un linguaggio o di uno strumento (vedi creaLingue).
@@ -100,7 +108,9 @@ export function analizza(testo, { alias, sinonimi, lingue } = {}) {
     resto = resto.slice(m[0].length)
   }
   const pezzi = []
-  for (const x of normale(resto).matchAll(/["“«]([^"”»]*)["”»]?|(\S+)/g)) {
+  // Nomi di più parole che per il lettore sono una parola sola: «foglio di calcolo» → «excel».
+  const unite = normale(resto).replace(/(^|\s)fogli?o?\s+di\s+calcolo(?=\s|$)/g, '$1excel').replace(/(^|\s)(?:codice\s+qr|qr\s+code)(?=\s|$)/g, '$1qr').replace(/(^|\s)base\s+64(?=\s|$)/g, '$1base64').replace(/(^|\s)data\s*-?\s*frames?(?=\s|$)/g, '$1dataframe')
+  for (const x of unite.matchAll(/["“«]([^"”»]*)["”»]?|(\S+)/g)) {
     if (x[1] !== undefined) { const f = x[1].trim().replace(/\s+/g, ' '); if (f) pezzi.push({ tipo: 'frase', v: f }) }
     else pezzi.push({ tipo: 'grezzo', v: x[2] })
   }
@@ -147,6 +157,8 @@ export function analizza(testo, { alias, sinonimi, lingue } = {}) {
     gruppi.push(g)
   }
   for (const f of frasi) gruppi.push({ tipo: 'frase', orig: f.v, alt: [{ v: f.v, peso: 1, coda: 0 }] })
+  const meta = gruppi.filter((g) => g.tipo === 'parola' && !g.lingua && FACOLTATIVE.has(g.orig))
+  if (meta.length && meta.length < gruppi.length) for (const g of meta) g.facoltativo = true
   const termini = gruppi.flatMap((g) => g.alt.map((a) => ({ v: a.v, parola: g.tipo === 'parola' })))
   const frase = normale(resto).trim().replace(/\s+/g, ' ')
   return { cat, gruppi, frase, esatta: frase.replace(/[^\p{L}\p{N}_#+]+/gu, ' ').trim(), termini, testo: resto }
@@ -161,7 +173,8 @@ const CAMPI = ['t', 's', 'i', 'q', 'c', 'x', 'n', 'k']
 // Il nome del linguaggio vale quanto una parola del titolo per le voci di quel linguaggio,
 // e qualcosa in più nel suo catalogo: «leggere file c» porta al catalogo C prima delle ricette.
 const PESO_LINGUA = 100
-const PESO_LINGUA_CATALOGO = 25
+const PESO_LINGUA_CATALOGO = 45
+const PESO_TEMA = 100
 
 function puntiParola(campo, p, coda, pesi) {
   let at = campo.indexOf(p)
@@ -223,6 +236,53 @@ const NOMI_SOLO_DOMANDA = { tkinter: 'tk' }
 export const FRAMEWORK = new Set(['tailwind', 'htmx', 'threejs', 'qt', 'pyside', 'tkinter', 'slint', 'ftxui', 'aspnet', 'supabase', 'stripe',
   'resend', 'claude', 'rn'])
 const PENALITA_FRAMEWORK = 120
+// Cataloghi «per tema»: formati di file (PDF, Excel, Word, XML, immagini, archivi, Markdown e simili),
+// librerie di dati (NumPy, pandas, PyTorch) e database dal codice. Hanno voci in tanti linguaggi
+// (Python, Java, C#…) su un tema solo: per «leggere un file» o «go leggere file» non devono
+// passare avanti alle voci dei linguaggi. Se la domanda nomina il tema («pdf», «word», «tensore»)
+// o uno strumento («openpyxl», «sqlalchemy»), il catalogo non ha penalità e riceve una spinta.
+export const TEMATICI = new Set(['pdf', 'excel', 'office', 'xml', 'immagini', 'archivi', 'md', 'numpy', 'pandas', 'pytorch', 'dbcodice'])
+const PENALITA_TEMATICO = 150
+const SPINTA_TEMATICO = 70
+// Una domanda fatta solo del nome di un catalogo («dom», «pdf», «numpy») mostra prima le sue voci.
+const SPINTA_SOLO_NOME = 250
+// Parole che nominano il tema: valgono come parole qualunque (con sinonimi e radici), ma
+// tolgono la penalità al catalogo e lo spingono. Quelle ambigue («csv», «json») non ci sono.
+const FORMATI = {
+  pdf: 'pdf pdfs',
+  excel: 'excel xlsx xls ods spreadsheet',
+  office: 'word docx dotx powerpoint pptx office presentazione presentazioni diapositiva diapositive',
+  xml: 'xml xpath xsd xslt dtd xxe rss atom sitemap',
+  immagini: 'immagine immagini image images foto png jpg jpeg gif webp exif miniatura thumbnail',
+  archivi: 'zip unzip tar gzip gz bz2 archivio archivi compressione comprimere',
+  md: 'markdown qr qrcode vcard vcf ics icalendar base64 eml msgpack messagepack scraping',
+  numpy: 'numpy np ndarray',
+  pandas: 'pandas pd dataframe dataframes',
+  pytorch: 'pytorch torch tensore tensori tensor tensors autograd dataloader',
+  dbcodice: 'orm',
+}
+// Strumenti e librerie dei cataloghi per tema: valgono come il nome di un linguaggio (la voce
+// «parla» di quello strumento se il suo argomento o il suo id lo nominano, e la parola non ha
+// sinonimi: «sqlalchemy» non è «prisma»). «sigla=id» dà a una sigla l’id dello strumento.
+const STRUMENTI = {
+  pdf: 'reportlab pypdf pdfplumber pdfbox pdfsharp questpdf pdflib pdfcpu qpdf pdfjs fpdf2 lopdf printpdf pdfpig',
+  excel: 'openpyxl xlsxwriter exceljs closedxml excelize calamine papaparse csvhelper',
+  office: 'mammoth xwpf pptxgenjs',
+  xml: 'lxml elementtree xdocument roxmltree',
+  immagini: 'pillow imagesharp',
+  md: 'beautifulsoup bs4 cheerio jsoup markdig goldmark turndown anglesharp qrcoder zxing',
+  dbcodice: 'sqlalchemy jdbc jpa hibernate dapper gorm sqlx diesel drizzle prisma psycopg pymongo mysql2 npgsql pgx rusqlite entityframework ef=entityframework',
+}
+const STRUMENTO_CAT = new Map()
+const STRUMENTO_ID = new Map()
+for (const [cat, nomi] of Object.entries(STRUMENTI)) {
+  for (const n of nomi.split(' ')) { const [parola, id = parola] = n.split('='); STRUMENTO_CAT.set(id, cat); STRUMENTO_ID.set(parola, id) }
+}
+const RADICE_FORMATO = new Map()
+for (const [cat, nomi] of Object.entries(FORMATI)) for (const n of nomi.split(' ')) RADICE_FORMATO.set(radice(n), cat)
+// Database e linguaggi di programmazione: «sqlite python» chiede il catalogo «Database dal codice».
+const CAT_DATABASE = new Set(['sql', 'sqlite', 'mysql', 'pg', 'mongo', 'redis', 'nosql'])
+const CAT_PROGRAMMAZIONE = new Set(['py', 'js', 'ts', 'cs', 'cpp', 'c', 'rust', 'go', 'java', 'kotlin', 'swift', 'php', 'dart', 'ps', 'node'])
 // Parole di NOMI_LINGUE troppo generiche per valere come nome di un linguaggio.
 const GENERICHE = new Set(['terminale', 'shell', 'prompt', 'browser', 'rest', 'native', 'formati'])
 // Lingua dei blocchi di codice → catalogo (solo i linguaggi di programmazione veri e propri).
@@ -238,6 +298,10 @@ export function creaLingue(cataloghi) {
   for (const c of conNome) for (const n of NOMI_LINGUE[c.id].split(' ')) metti(n, c.id)
   for (const c of conNome) metti(c.titolo, c.id)
   for (const c of conNome) for (const n of (NOMI_SOLO_DOMANDA[c.id] ?? '').split(' ')) metti(n, c.id)
+  // Strumenti dei cataloghi per tema: ognuno ha un id suo (non il catalogo), così «sqlalchemy»
+  // porta alle voci di SQLAlchemy e non a quelle di Prisma o Diesel.
+  const presenti = new Set(cataloghi.map((c) => c.id))
+  for (const [parola, id] of STRUMENTO_ID) if (presenti.has(STRUMENTO_CAT.get(id))) metti(parola, id)
   return lingue
 }
 
@@ -251,6 +315,10 @@ export function creaAlias(cataloghi) {
     metti(c.titolo, c.id)
     for (const n of (NOMI_LINGUE[c.id] ?? '').split(' ')) metti(n, c.id)
   }
+  // «word: tabella», «torch: salvare», «openpyxl: formula»: le parole che nominano un tema o uno strumento.
+  const presenti = new Set(cataloghi.map((c) => c.id))
+  for (const [cat, nomi] of Object.entries(FORMATI)) if (presenti.has(cat)) for (const n of nomi.split(' ')) metti(n, cat)
+  for (const [parola, id] of STRUMENTO_ID) if (presenti.has(STRUMENTO_CAT.get(id))) metti(parola, STRUMENTO_CAT.get(id))
   return alias
 }
 
@@ -307,6 +375,8 @@ export function creaIndice(dati, { sinonimi } = {}) {
       k: normale(codiceDi(v)),
       lingue: lingueDi(v, ctx, slug),
     }
+    // Il linguaggio principale: quello nominato dall’id («py-docx-crea», «node-sqlite-apri») o, se manca, quello del primo blocco di codice.
+    p.lp = slug.split(' ').slice(0, 2).map((w) => lingue.get(w)).find(Boolean) ?? CODICE_LINGUA[v.k?.l]
     p.pt = paroleTitolo(p.t)
     // Nell’id anche le parole brevi contano: «form-non-controllato» non è «form controllato».
     p.pi = slug.split(' ').filter(Boolean)
@@ -315,13 +385,18 @@ export function creaIndice(dati, { sinonimi } = {}) {
     p.tutto = [p.t, p.s, p.i, p.q, p.c, p.x, p.n, p.k].join(SEP)
     return (prep[i] = p)
   }
-  let ordinate = null
+  let ordinate = null, titoli = null
   const indice = {
     voci, prep, prepara, vocabolario, lingue,
     alias: creaAlias(dati.cataloghi),
     sinonimi: sinonimi ?? creaSinonimi(SIMILI, dati.sinonimi ?? []),
     catalogo: cat,
     get pronto() { return fatti >= voci.length },
+    // Vero se la domanda (senza punteggiatura) è identica al titolo di una voce.
+    titoloEsatto(testo) {
+      titoli ??= new Set(voci.map((v) => pulita(normale(v.t))))
+      return titoli.has(pulita(normale(testo)))
+    },
     // Il vocabolario in ordine alfabetico, per sapere in fretta se una parola esiste.
     get ordinate() { return indice.pronto ? (ordinate ??= [...vocabolario.keys()].sort()) : null },
     // Prepara le prossime `quante` voci; vero quando ha finito.
@@ -351,17 +426,24 @@ function candidati(indice, { area, cat, lingua, lv, solo, aree }) {
   } else for (let i = 0; i < voci.length; i++) out.push(i)
   return out.filter((i) => {
     const v = voci[i]
-    return (!cat || v.cat === cat) && (!lingua || v.cat === lingua || indice.prepara(i).lingue?.has(lingua)) &&
+    return (!cat || (Array.isArray(cat) ? cat.includes(v.cat) : v.cat === cat)) && (!lingua || v.cat === lingua || indice.prepara(i).lingue?.has(lingua)) &&
       (!catArea || catArea.has(v.cat)) && (!livelli || livelli.has(v.lv ?? 1))
   })
 }
 
 // Il nome di un linguaggio vale come una parola del titolo nelle voci di quel linguaggio.
 function puntiVoce(prep, v, g) {
-  const s = puntiGruppo(prep, g)
-  if (!g.lingua) return s
-  if (v.cat === g.lingua) return Math.max(s, PESO_LINGUA) + PESO_LINGUA_CATALOGO
-  return Math.max(s, prep.lingue?.has(g.lingua) ? PESO_LINGUA : 0)
+  // Una parola che nomina il tema di un catalogo («dataframe», «zip», «xml») vale come una parola del titolo per le sue voci.
+  if (g.tema && v.cat === g.tema) return Math.max(puntiGruppo(prep, g), PESO_TEMA)
+  if (g.lingua) {
+    // Il testo della voce si legge solo se il nome compare nel titolo (solo lì può valere più del linguaggio):
+    // leggerlo sempre è la parte più lenta della ricerca.
+    const nelTitolo = () => (g.alt.some((a) => prep.t.includes(a.v)) ? puntiGruppo(prep, g) : 0)
+    if (v.cat === g.lingua) return Math.max(nelTitolo(), PESO_LINGUA) + PESO_LINGUA_CATALOGO
+    // Fuori dal suo catalogo, il linguaggio pesa di più se è quello principale della voce.
+    if (prep.lingue?.has(g.lingua)) return Math.max(nelTitolo(), prep.lp && prep.lp !== g.lingua ? PESO_LINGUA - 20 : PESO_LINGUA)
+  }
+  return puntiGruppo(prep, g)
 }
 
 // Quanto una parola del titolo (o dell’id) è «coperta» dalla domanda: 1 se c’è la parola stessa,
@@ -383,7 +465,7 @@ function somiglianza(parole, gruppi, lingue, unito) {
   const interi = unito ? gruppi.filter((g) => g.tipo === 'parola' && g.alt.some((a) => a.v === unito)) : []
   if (interi.length) parole = [unito]
   const coperte = interi.length ? 1 : somma(parole, (w) => coperta(w, gruppi, lingue)) / parole.length
-  const contenuto = gruppi.filter((g) => !g.lingua)
+  const contenuto = gruppi.filter((g) => !g.lingua && !g.facoltativo)
   if (!contenuto.length) return coperte
   const presenti = somma(contenuto, (g) => (interi.includes(g) ? 1 : Math.max(0, ...parole.map((w) => coperta(w, [g], lingue)))))
   return coperte * (presenti / contenuto.length)
@@ -411,7 +493,9 @@ function bonus(prep, analisi, v, lingue) {
   // prima di `git.stash-pop`. L’id pesa di più: è il nome che l’autore ha dato alla voce.
   // Anche l’argomento conta un po’: «variabili css» → l’argomento «Variabili CSS».
   const sT = somiglianza(prep.pt, analisi.gruppi, lingue)
-  const sI = somiglianza(prep.pi, analisi.gruppi, lingue, prep.pi?.length > 1 ? prep.pi.join('') : null)
+  // Una voce «-base» (lambda-base) è la voce di partenza dell’argomento: «lambda» basta a nominarla.
+  const pi = prep.pi?.length > 1 ? prep.pi.filter((w, i) => !(w === 'base' && i === prep.pi.length - 1 && !prep.t.includes('base'))) : prep.pi
+  const sI = somiglianza(pi, analisi.gruppi, lingue, pi?.length > 1 ? pi.join('') : null)
   const sA = somiglianza(prep.pa, analisi.gruppi, lingue)
   b += 50 * sT * sT + 100 * sI * sI + 60 * sA * sA
   return b - prep.t.length / 100
@@ -460,9 +544,45 @@ function riscrivi(analisi, cambi) {
   return (analisi.cat ? `${analisi.cat}: ` : '') + testo.trim()
 }
 
+// Quali cataloghi per tema nomina la domanda: con una parola del tema («pdf», «tensore»), con uno
+// strumento («openpyxl»), con il prefisso, oppure — per «Database dal codice» — con un database e
+// un linguaggio insieme («transazione node postgres»).
+function cataloghiNominati(analisi, nominati) {
+  const out = new Set()
+  if (analisi.cat) out.add(analisi.cat)
+  for (const g of analisi.gruppi) {
+    if (g.lingua && STRUMENTO_CAT.has(g.lingua)) out.add(STRUMENTO_CAT.get(g.lingua))
+    // «xml» è anche il nome del catalogo «YAML, TOML, XML e INI»: il tema vale in più, non al posto.
+    else if (g.tipo === 'parola') { const c = RADICE_FORMATO.get(g.alt[0].v); if (c) { out.add(c); g.tema = c } }
+  }
+  const lista = [...nominati]
+  if (lista.some((c) => CAT_DATABASE.has(c)) && lista.some((c) => CAT_PROGRAMMAZIONE.has(c))) out.add('dbcodice')
+  return out
+}
+
+// Vero se la parola è proprio il nome del catalogo (id o sigla): «pdf», «numpy», non «word» né «foto».
+function nomeDelCatalogo(indice, cat, parola) {
+  const c = indice.catalogo.get(cat)
+  return !!c && [cat, c.sigla].some((n) => normale(n) === parola)
+}
+
+// Spinte e penalità dei cataloghi: il catalogo del prefisso, i cataloghi per tema e di framework che la
+// domanda non nomina, il catalogo che è l’unica cosa nominata.
+function aggiusta(p, v, analisi, nominati, tematici, soloNome) {
+  let punti = analisi.cat && v.cat === analisi.cat ? PESO_LINGUA_CATALOGO : 0
+  // Chi scrive il titolo di una voce, la vuole: niente penalità.
+  const titolo = analisi.esatta && pulita(p.t) === analisi.esatta
+  if (TEMATICI.has(v.cat)) punti += tematici.has(v.cat) ? SPINTA_TEMATICO : titolo ? 0 : -PENALITA_TEMATICO
+  else if (FRAMEWORK.has(v.cat) && !titolo && ![...nominati].some((l) => p.lingue.has(l))) punti -= PENALITA_FRAMEWORK
+  if (soloNome && v.cat === soloNome) punti += SPINTA_SOLO_NOME
+  return punti
+}
+
 // filtri: { area, cat, lv: '12', solo: Set(id), aree: Map(idArea → area) }
 export function cerca(indice, testo, filtri = {}, { quante = 400 } = {}) {
-  const analisi = analizza(testo, indice)
+  let analisi = analizza(testo, indice)
+  // «Node: validare l’input di un’API» è il titolo di una voce, non il prefisso «node:» + una domanda.
+  if (analisi.cat && indice.titoloEsatto?.(testo)) analisi = analizza(testo, { sinonimi: indice.sinonimi, lingue: indice.lingue })
   const risultato = { analisi, voci: [], totale: 0, vicine: false, suggerimento: null, cat: analisi.cat }
   if (!analisi.gruppi.length) return risultato
   const corretti = correggi(indice, analisi)
@@ -471,19 +591,24 @@ export function cerca(indice, testo, filtri = {}, { quante = 400 } = {}) {
   // parla di nessuno di loro parte con una penalità: per le domande generiche vincono i cataloghi di base.
   const nominati = new Set(analisi.gruppi.map((g) => g.lingua).filter(Boolean))
   if (analisi.cat) nominati.add(analisi.cat)
+  const tematici = cataloghiNominati(analisi, nominati)
+  // «dom», «pdf», «numpy»: la domanda è solo il nome di un catalogo, si mostrano prima le sue voci.
+  const soloNome = analisi.gruppi.length === 1 && !analisi.cat ? [...nominati, ...[...tematici].filter((c) => nomeDelCatalogo(indice, c, analisi.gruppi[0].orig))].find((c) => indice.catalogo.has(c)) : null
   const trovati = []
+  // Si controllano prima i linguaggi nominati (quasi gratis), poi le parole più lunghe (più rare), per scartare in fretta.
+  const ordine = [...analisi.gruppi].sort((a, b) => !!b.lingua - !!a.lingua || !!a.facoltativo - !!b.facoltativo || b.orig.length - a.orig.length)
   for (const i of scelti) {
     const p = indice.prepara(i)
     const v = indice.voci[i]
     let tot = 0
-    for (const g of analisi.gruppi) {
+    for (const g of ordine) {
       const s = puntiVoce(p, v, g)
+      if (!s && g.facoltativo) continue
       if (!s) { tot = -1; break }
       tot += s
     }
     if (tot > 0) {
-      const penalita = FRAMEWORK.has(v.cat) && ![...nominati].some((l) => p.lingue.has(l)) ? PENALITA_FRAMEWORK : 0
-      trovati.push({ v, punti: tot + bonus(p, analisi, v, indice.lingue) + (analisi.cat && v.cat === analisi.cat ? PESO_LINGUA_CATALOGO : 0) - penalita })
+      trovati.push({ v, punti: tot + bonus(p, analisi, v, indice.lingue) + aggiusta(p, v, analisi, nominati, tematici, soloNome) })
     }
   }
   if (trovati.length) {
@@ -509,8 +634,8 @@ export function cerca(indice, testo, filtri = {}, { quante = 400 } = {}) {
   const idf = df.map((d) => Math.log(1 + scelti.length / (1 + d)))
   const vicine = tabella.map(([i, riga]) => ({
     v: indice.voci[i],
-    quanti: riga.filter(Boolean).length,
-    punti: riga.reduce((s, x, j) => s + x * idf[j], 0),
+    quanti: riga.filter((x, j) => x && !analisi.gruppi[j].facoltativo).length,
+    punti: riga.reduce((s, x, j) => s + x * idf[j], 0) + aggiusta(indice.prepara(i), indice.voci[i], analisi, nominati, tematici, soloNome),
   })).sort((a, b) => b.quanti - a.quanti || b.punti - a.punti).slice(0, 20)
   risultato.voci = vicine
   risultato.totale = vicine.length
@@ -621,7 +746,7 @@ export function intervalli(testo, termini) {
 
 // Vero se il testo (già normalizzato) contiene tutti i gruppi: per la tavolozza.
 export function corrisponde(testoNormale, analisi) {
-  return analisi.gruppi.length > 0 && analisi.gruppi.every((g) => g.alt.some((a) => {
+  return analisi.gruppi.length > 0 && analisi.gruppi.every((g) => g.facoltativo || g.alt.some((a) => {
     if (g.tipo !== 'parola') return testoNormale.includes(a.v)
     return puntiParola(testoNormale, a.v, a.coda, [3, 2, 1]) > 0
   }))

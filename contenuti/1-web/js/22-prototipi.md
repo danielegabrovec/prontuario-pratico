@@ -4,7 +4,7 @@ titolo: Prototipi
 intro: Come funziona l’ereditarietà sotto le classi: catena dei prototipi, Object.create e funzioni costruttore.
 ---
 
-## La catena dei prototipi {#prototipo-catena}
+## Percorrere la catena dei prototipi {#prototipo-catena}
 sintassi: Object.getPrototypeOf(oggetto)
 cosa: Ogni oggetto ha un prototipo, a sua volta un oggetto, e così via fino a `null`. Se una proprietà non c’è nell’oggetto, JavaScript la cerca lungo questa catena.
 cerca: prototype prototipo catena getPrototypeOf proto ereditarietà ricerca proprietà null
@@ -63,7 +63,7 @@ console.log(cane.verso, Object.getPrototypeOf(cane) === animale)
 bau true
 ```
 
-## Un oggetto senza prototipo {#oggetto-senza-prototipo}
+## Creare un oggetto senza prototipo {#oggetto-senza-prototipo}
 sintassi: Object.create(null)
 cosa: Un oggetto con prototipo `null` non eredita nulla, nemmeno `toString`: va bene come dizionario puro, senza conflitti con i nomi di `Object.prototype`.
 cerca: Object.create null dizionario puro senza prototipo chiavi sicure toString hasOwnProperty
@@ -80,7 +80,7 @@ console.log(conteggi.toString, 'toString' in {}, Object.getPrototypeOf(conteggi)
 3 true null
 ```
 
-## Proprietà propria o ereditata {#prototipo-propria}
+## Distinguere proprietà proprie ed ereditate {#prototipo-propria}
 sintassi: Object.hasOwn(o, 'chiave') · 'chiave' in o
 cosa: `in` e `for…in` guardano anche i prototipi, `Object.hasOwn` e `Object.keys` solo l’oggetto stesso. Se ti servono solo le proprietà dell’oggetto, usa queste ultime.
 cerca: hasOwn in keys for in propria ereditata enumerabile differenza prototipo
@@ -101,7 +101,7 @@ nome
 colore
 ```
 
-## Una proprietà propria oscura quella ereditata {#prototipo-oscura}
+## Sovrascrivere una proprietà ereditata {#prototipo-oscura}
 sintassi: oggetto.chiave = valore
 cosa: Scrivere una proprietà crea una proprietà propria, anche se la chiave esiste nel prototipo (salvo un setter): quella del prototipo non cambia, viene solo oscurata. Con `delete` torna visibile.
 cerca: shadowing oscurare proprietà ereditata assegnazione prototipo delete sovrascrivere
@@ -165,7 +165,7 @@ console.log(cliente.saluta(), cliente instanceof Persona)
 Ciao Sara true
 ```
 
-## Le classi sono funzioni con un prototipo {#classe-zucchero}
+## Capire che le classi sono funzioni con prototipo {#classe-zucchero}
 sintassi: Classe.prototype
 cosa: `class` è una sintassi più comoda sopra i prototipi: la classe è una funzione e i suoi metodi stanno in `Classe.prototype`, condivisi dalle istanze.
 cerca: class zucchero sintattico typeof function prototype metodi getOwnPropertyNames elencare metodi
@@ -245,7 +245,7 @@ console.log(new Uccello('Tweety').vola())
 Tweety vola
 ```
 
-## Perché non modificare i prototipi nativi {#prototipo-nativi}
+## Evitare di modificare i prototipi nativi {#prototipo-nativi}
 sintassi: Array.prototype.metodo = …  // da evitare
 cosa: Aggiungere metodi a `Array.prototype` o `Object.prototype` li dà a tutti, ma compaiono nei cicli `for…in` e possono scontrarsi con future funzioni del linguaggio. Scrivi una funzione normale.
 cerca: monkey patch prototipo nativo Array.prototype estendere sconsigliato for in inquinamento gotcha

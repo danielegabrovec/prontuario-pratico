@@ -51,7 +51,7 @@ try {
 TypeError
 ```
 
-## Perché evitare var {#var-vecchio}
+## Evitare var nel codice nuovo {#var-vecchio}
 sintassi: var nome = valore
 cosa: `var` ignora i blocchi: la variabile esiste in tutta la funzione, anche prima della dichiarazione, con valore `undefined`. Nel codice nuovo usa `let` e `const`.
 cerca: var hoisting function scope sollevamento vecchio let const differenza
@@ -94,7 +94,7 @@ string number boolean undefined
 object object object function
 ```
 
-## I tipi primitivi {#tipi-primitivi}
+## Conoscere i tipi primitivi {#tipi-primitivi}
 sintassi: string · number · bigint · boolean · undefined · null · symbol
 cosa: Sono sette tipi di valore semplici e immutabili. Tutto il resto, array e funzioni compresi, è un oggetto.
 cerca: primitivi tipi string number boolean tipi base dati
@@ -117,7 +117,7 @@ object
 symbol
 ```
 
-## Differenza tra null e undefined {#null-undefined}
+## Distinguere null e undefined {#null-undefined}
 sintassi: let a · let b = null
 cosa: `undefined` è il valore di una variabile non assegnata; `null` è un’assenza scelta di proposito dal programmatore.
 cerca: nullo vuoto assenza valore non definito undefined null differenza
@@ -217,7 +217,7 @@ console.log(Boolean('ciao'), Boolean(''), !!0, !!'0', Boolean([]))
 true false false true true
 ```
 
-## Conversioni automatiche tra tipi {#coercizione}
+## Capire le conversioni automatiche tra tipi {#coercizione}
 sintassi: '5' + 1 · '5' - 1
 cosa: Con `+`, se un lato è testo, vince la concatenazione; con `-`, `*` e `/` i testi diventano numeri. Se non vuoi sorprese, converti da solo.
 cerca: coercizione implicita type coercion testo numero somma concatenazione sorpresa
@@ -234,7 +234,7 @@ console.log(1 + null, 1 + undefined)
 1 NaN
 ```
 
-## Valori truthy e falsy {#truthy-falsy}
+## Riconoscere i valori truthy e falsy {#truthy-falsy}
 sintassi: false · 0 · -0 · 0n · '' · null · undefined · NaN
 cosa: In una condizione questi otto valori contano come falso; tutto il resto, `'0'`, `[]` e `{}` compresi, conta come vero.
 cerca: falsy truthy falso vero condizione if valori booleano
@@ -256,6 +256,7 @@ sintassi: Symbol(descrizione)
 cosa: Ogni chiamata crea un valore diverso da tutti gli altri, anche con la stessa descrizione. Si usa come chiave di proprietà che non può scontrarsi con altre.
 cerca: symbol simbolo chiave unica descrizione Symbol.for registro
 livello: avanzato
+vedi: js.meta-simbolo-registro, js.simbolo-chiave
 ex: pl:javascript/js-cap2-variabili-tipi#9
 
 `Symbol.for('nome')` invece restituisce sempre lo stesso simbolo per quel nome.
@@ -272,7 +273,7 @@ false id
 true
 ```
 
-## Numeri molto grandi con BigInt {#bigint-grandi}
+## Calcolare con numeri molto grandi (BigInt) {#bigint-grandi}
 sintassi: 123n · BigInt(valore)
 cosa: Gli interi con la `n` finale non hanno limite di grandezza. `Number` perde precisione sopra `Number.MAX_SAFE_INTEGER`.
 cerca: bigint intero grande precisione overflow MAX_SAFE_INTEGER suffisso n
@@ -292,7 +293,7 @@ console.log(Number.MAX_SAFE_INTEGER + 2, BigInt(Number.MAX_SAFE_INTEGER) + 2n)
 9007199254740992 9007199254740993n
 ```
 
-## Variabili valide solo in un blocco {#ambito-blocco}
+## Limitare una variabile a un blocco {#ambito-blocco}
 sintassi: { let nome = valore }
 cosa: `let` e `const` esistono solo dentro le graffe in cui sono scritte: un `if`, un ciclo, una funzione o un blocco libero.
 cerca: scope ambito visibilità blocco graffe locale globale
@@ -355,7 +356,7 @@ console.log(a, b)
 2 1
 ```
 
-## Come chiamare le variabili {#nomi-variabili}
+## Scegliere i nomi delle variabili {#nomi-variabili}
 sintassi: camelCase · MAX_VALORE · $elemento · _privato
 cosa: I nomi possono contenere lettere (anche accentate), cifre, `_` e `$`, ma non cominciare con una cifra. Per convenzione: `camelCase` per le variabili, maiuscolo per le costanti fisse.
 cerca: identificatori nomi convenzioni camelCase maiuscolo parole riservate naming
@@ -374,7 +375,7 @@ console.log(nomeCompleto, _privato, $elemento, città, MAX_TENTATIVI)
 Anna Bianchi 1 2 Roma 3
 ```
 
-## L’oggetto globale {#global-this}
+## Raggiungere l’oggetto globale {#global-this}
 sintassi: globalThis
 cosa: Un nome che indica l’oggetto globale in qualunque ambiente: nel browser è `window`, in Node è `global`.
 cerca: global globale window self ambiente universale variabili globali

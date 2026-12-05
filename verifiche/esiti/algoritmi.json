@@ -32,35 +32,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-bolle@csharp": {
-    "impronta": "4e0e8169a0bc909a89f0bae900a61ffb8a068a2d9b049fe255c6108fab238c6d",
+    "impronta": "333d2aa91a7968d13c3361eb5afb4dfac3b383404bfb2cdb5497f334f21068ea",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-bolle@java": {
-    "impronta": "e2336f049f59533ff73e3e5fc6055ef6abbaeba284902c5faeef81712629078f",
+    "impronta": "3e76acfb7b368d3a6f79eb227329d1522add3be6cdc95b4bd50ce9b7a6f54aa9",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-bolle@rust": {
-    "impronta": "5b0c76cea4b20eacb607c946309a8be74389a7342238f302b92af08e370fb271",
+    "impronta": "4fdf8c48c165918d90f11d915d9ee9a97b54575ce7dd6ca611e994c6f5ebc44e",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-bolle@go": {
-    "impronta": "a8528e55083e561aa6b25815b2af79d65e675271ffeed7cd912874fbadf936d3",
+    "impronta": "8658fcf942771627a527e285fb91b95c2b1bc8b39f59a836a89c9a5f6822fee6",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-inserimento@js": {
@@ -96,35 +96,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-inserimento@csharp": {
-    "impronta": "f9b514f32e3dc7a129d1852a7e29fea67d5a1bdd561fb8a6306f045db661147f",
+    "impronta": "013ac826612ed91e39e7198f3e90fc825d9566ba7fc807b0fff00136c137f3ac",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-inserimento@java": {
-    "impronta": "02b3297429b1343dc7466c46eb42b5a905907b2579aeb312131a608e4f766186",
+    "impronta": "3c0bcdafb04152e5f3007a3e1502763ab20a7f5ce2d0bdcfc657b9a4fb585e12",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-inserimento@rust": {
-    "impronta": "f891789f3d54c3ca0d0132d0b00115c0668f79764c392b88864b9f2dd0adfc3a",
+    "impronta": "4f211db7beca56098daa79da59c98031e54dc25aa3d42a57b194ca1f224dcf35",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-inserimento@go": {
-    "impronta": "403612a7a324bb3be38d97bf47126a0c8271752abb002e326d3c6254ee359bf6",
+    "impronta": "2c715a7c41c85462b09890ad986d1da1a39c85ec7df8780ef195808df7ed401a",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-selezione@js": {
@@ -160,35 +160,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-selezione@csharp": {
-    "impronta": "3a13eb24eec64187ea7bf33765dd68387dd220c784084588fa46b16e9a2cec39",
+    "impronta": "696740290d625de979465e99bfd1bdb06490ae12fda7dbbe13358ff93cfbc101",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-selezione@java": {
-    "impronta": "43050f85b2c70790205de580d9d6ac568ace87e78efd8883651111131082950b",
+    "impronta": "998005a34aeb6459deceebf04f1ee0a5e7976f1556a095e0aca2de2405d28143",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-selezione@rust": {
-    "impronta": "aa3164644c19315fb80f10fbb9b9306d3f3d6a20132953943f29adf0cfa089f0",
+    "impronta": "24e25307753ebbfb7fc829419c0d6f1ffed11323671e6e4e545133e8543512c1",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-selezione@go": {
-    "impronta": "7c6d32c251c0264a4430ab0edda4114a3f7c96cd9e8259f8103eeacf89452d3c",
+    "impronta": "b4c51aca268ea20c7e1ece48b0a92bc7d583e93ecb058d1cd02c30d39c095f2d",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-fusione@js": {
@@ -224,35 +224,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-fusione@csharp": {
-    "impronta": "3f13674ceda460793a3b50ef09b060591812778de85c2c23776a50f921cc20e2",
+    "impronta": "039b779a2be1d7047c02043a96780b0b5eb1d4a76c3a33ba5febe5140535d9a7",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-fusione@java": {
-    "impronta": "c86a4d25431fa7625a9a1bbff4d9759c4f8b98e09b52f7c66ceb6276285387a2",
+    "impronta": "e91953bc1d6cfcd9460536ad437ff180551029b1d1f8a2829df0729f7f9ce2c1",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-fusione@rust": {
-    "impronta": "a9f24a3b31d02aee684ce4ec4a262f9ee0656a00a2211ccdebdf511d62b7718d",
+    "impronta": "0d12fa92dc710ff8fdff4aac91c7a8ab763cd77139fee0d091e6e23393591ec8",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-fusione@go": {
-    "impronta": "727553fd506a12fbe2186dc20cdf461926504787d99adaa7f07c4fc5e7db8fda",
+    "impronta": "39b8f5f271c2618104db8e5d9ab3957bd5ac32958e90bfafd3ba5b798a88fd77",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-quick@js": {
@@ -288,35 +288,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-quick@csharp": {
-    "impronta": "c4a3b9c6113ababcf9acd05f4a907bcc3344ab00b36a5c55b23e0165b2a55d23",
+    "impronta": "b54afdd80551e74f6d7e11417d459d4109a80df395e33d34ad385e36f264cb6a",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-quick@java": {
-    "impronta": "77c875489162b239dd9f7cb7490662cf1915ff4539596b39d31e52a9d1dd7f0e",
+    "impronta": "27b971a4aa4bc36d73aa1754e46bc3d68ec2f45cf8b9039dc157e2b47f3b33c9",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-quick@rust": {
-    "impronta": "f8cc86ad28b6d16fc061c0fd34084a19ef701e8904f105b18d605b6527c0a712",
+    "impronta": "082d14e06120ec19583687f4a8bac4570894b2a51c4e9d8e9dbf10b8d408d32d",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-quick@go": {
-    "impronta": "a26744194592f32c23ee95be1815ffcb8e276bec14f9be40852406e172707b47",
+    "impronta": "a0e8b833124d84921efe54f988ccc96a8a69ebb49e5b3a33dbc205fb8183ad8e",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-heap@js": {
@@ -352,35 +352,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-heap@csharp": {
-    "impronta": "de68432e0f67bfddaf8f79d5863acdf28038097f62b1f320ca8c43c7083a6d75",
+    "impronta": "23397998d87c423d4ec69ee3391fc70e60067462cdee527fab30dad10da34a71",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-heap@java": {
-    "impronta": "60b44f10e90233a7b9eef18d64429cead8e401e71bb4a4f569dd4c200d2b6b6b",
+    "impronta": "1ac6782b101e468fdd2d2ee3cb21d04e3fffd0390156c35b8e1623392af74ff6",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-heap@rust": {
-    "impronta": "e8892ab019a41603afc5438d589a1047ddc287c3d98216c93696cfb03601bb4d",
+    "impronta": "6401765de950482369dcbbeea65ceabdea272833bf32692ca10e3e962f7d75ef",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-heap@go": {
-    "impronta": "1f01734a5896ba28162e9965ff39b7ba99cabb9e0b820a4fa64e60ce8b69ee4b",
+    "impronta": "739ca088c82aabc8a4fd0ae866f8cc30f1bcef12d366a29391d2f43622ffa8c7",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-conteggio@js": {
@@ -416,35 +416,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-conteggio@csharp": {
-    "impronta": "cbd0ccac137c5a09ca9d2837b4ce362eb74804d94f839573439148f600e64067",
+    "impronta": "6778cbaf78fd172e13a92aaaa09655119e4f0b04b8e9fdbde0ca523e6b095ef3",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-conteggio@java": {
-    "impronta": "5240ab7d8c0374b782d0139983077e0230f897f803472766985b7904615a64e9",
+    "impronta": "2d38b2e75f2ff2240ce15f59ae92f47e9b96eea034b63d9444d760a61c60532e",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-conteggio@rust": {
-    "impronta": "0478c94f07547b54533151d30c4634813e5a7926d72c759f4b81f7631cd74907",
+    "impronta": "f3c3d0c9a1807010b0cb0a8e7efc042af48cd14c823dca551323453a074da856",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-conteggio@go": {
-    "impronta": "952afce3753c0f1dd9e1499b5ccea7da1220ac1ba0d30d52bb385a667a606689",
+    "impronta": "619c83876bf598716ffa81b7fbf9d4fd4450973e2302d434e47586a859bac013",
     "stato": "eseguito",
     "uscita": "[8, 19, 27, 27, 33, 34, 41, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ordina-radix@js": {
@@ -576,35 +576,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lineare@csharp": {
-    "impronta": "684a954e67472e054bf9ac3aa3f0d51e049bffd2f64db3a67ac6a2b71be64d55",
+    "impronta": "c31cec9618fd4993d6fe8758328acc87d44696b2572a6ae9de61db2ed70d4ed3",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lineare@java": {
-    "impronta": "9ba77f8e1715a5748031c4e93f872c10c8d5058bb749e13adbe1ae288663e65c",
+    "impronta": "1f88e12e63f31c33c0cacfb73052ac2007b04afb6aaa22bc4f887a27921b606e",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lineare@rust": {
-    "impronta": "30867596a117473f0861876ede77be9c76e39206d64bb7ef076f2dfddde0505f",
+    "impronta": "c76776cd054d030df1582be15c71100f58b32f7df96240d83ca85ff4acb6be35",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lineare@go": {
-    "impronta": "7a0c7ac630f10d12f97bd78cd26b78ea93a385a6e27728ece4c41c30a38122c7",
+    "impronta": "6ccebb484cb65e8bd2526b77cd25c528b0cde33c3ea3d4969dc7c5cf2d3e608b",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria@js": {
@@ -640,35 +640,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria@csharp": {
-    "impronta": "0942b9d4c82439b1152b8386c502be32ea94151bb267142e1a5ce1f52139d42e",
+    "impronta": "48be74ccfd8d12787aed92bd33cec9d7fbd916ac8e58f2cc7309816bc97e27c3",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria@java": {
-    "impronta": "4d4b5356ae16b08f3f257f3441bbd47bd8ac0a7e5bf7ec7b02af0eb0a7c772d5",
+    "impronta": "0b0c9e082764c7d2af8aaead551eedc61a818f701fc37054777826e57fc53aeb",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria@rust": {
-    "impronta": "5bf90e72ab7ad85c523d7f42c4302ac59ed4b173cff691383378799b9ceb72a1",
+    "impronta": "56fc302ed9b4113a724542375660e92ae48ea61cd4da3c22c10f851c30636c85",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria@go": {
-    "impronta": "ded96c052dedb6a44aafccd91b97e1460b04fe482f4ab7ff80995be883d0dec6",
+    "impronta": "07d2930fee846837b7db65bf0531b725c1943f0973fe8fbe687ed4c4d1b17e11",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria-ricorsiva@js": {
@@ -704,35 +704,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria-ricorsiva@csharp": {
-    "impronta": "abac2ca1e2d1e2e20725ecb90a4f4243f02d57d272188b7d3b6c071e67f1b3fb",
+    "impronta": "074bccb060baf88fa943d50edfe5816b3c5260e84fcd25a9a282dd5d84045b7c",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria-ricorsiva@java": {
-    "impronta": "e25ebe79d077b5854fc800e69b3d7677a048c2ad0d839d86eab52d849ae31864",
+    "impronta": "b3f9df9369ef5f097b36824dd951a3fc325852771258a71259d7e141ceb70c04",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria-ricorsiva@rust": {
-    "impronta": "5fa5321140cfe69c2057d5a6004ce666feb3a77780b4b4cc3add764b4978948b",
+    "impronta": "0abe8d604420fe41d89261954ae5d7d2d10ca0d53d62cf4348fa4d8643504fff",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-binaria-ricorsiva@go": {
-    "impronta": "9449407632dca4ab6dd6fb6024192ad35c60816c6316d1f030d8b013eb859a8f",
+    "impronta": "efdd2bb9338d89f3afc5b295217e6d8809f5ef10b4595fc71fa8a15332fef6e3",
     "stato": "eseguito",
     "uscita": "5 -1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lower-bound@js": {
@@ -768,35 +768,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lower-bound@csharp": {
-    "impronta": "2e77ed585b24082d95575e2c8179b239ad19920bb543406f7dff2c699ed85f55",
+    "impronta": "fc0a561bc3631eadb243d22f0f24e8fa8aea819306b08862e42623dad48a0c0c",
     "stato": "eseguito",
     "uscita": "2 4 8",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lower-bound@java": {
-    "impronta": "946c81432ef427c161bb8e69b1b34ae0ab38e63eee75dcea5a8f48dc4b874005",
+    "impronta": "3bed119ab237ac0bd7739c0372b96da4bd7824e78530f4818e714e98e5bf7487",
     "stato": "eseguito",
     "uscita": "2 4 8",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lower-bound@rust": {
-    "impronta": "ca53cff34ed2b2a76a743d2ad6c778bd9bc1ff2e75bfcaecaf7477a9ccba5dc9",
+    "impronta": "869ec22909eed3ea086b036e794c47af3553914dd6a7c04995b1f89eb3f5a926",
     "stato": "eseguito",
     "uscita": "2 4 8",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-lower-bound@go": {
-    "impronta": "d0d7c80f95dfc2f474b86d6b7d080fdd990dd4bcc5c546b5b53820cde4f8b393",
+    "impronta": "799d056d39fec8588df6621850b81ec4a6c018094588fdf5958d4b35c7e47a6a",
     "stato": "eseguito",
     "uscita": "2 4 8",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricerca-upper-bound@js": {
@@ -984,35 +984,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fattoriale@csharp": {
-    "impronta": "036661a3e99e583709a88fc58ceb0b215e11ab685f7c817bd1358b1734684858",
+    "impronta": "8c05a0299642b7c9780d34bbf3ed227870246a04d5460af7b66452468c9a8c93",
     "stato": "eseguito",
     "uscita": "120 3628800",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fattoriale@java": {
-    "impronta": "10b41376909afd3446f5156b3ac817d07114934125e5f1a5c065e92b560e6a5b",
+    "impronta": "cbfe4e5a606729b7eddd555aeea5213f6a53e30e7bc65430ba5324fc4b3e6cdc",
     "stato": "eseguito",
     "uscita": "120 3628800",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fattoriale@rust": {
-    "impronta": "7e5e162be3c5202ea656240774a8e7f6a2cb749a8fe1e986d8de9ea714ae3c6a",
+    "impronta": "fab10d519ab2afe6ace4a75735307527da0354400fb1a9808768abac6d06005c",
     "stato": "eseguito",
     "uscita": "120 3628800",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fattoriale@go": {
-    "impronta": "ae1703d2783906434f36e42db84ccd002239702d9c5c03bb081c5103321d134c",
+    "impronta": "1ca0d154e25eb658e7d20c630675b56a2d5665c8d9d9fb9a26d0898397d1dae1",
     "stato": "eseguito",
     "uscita": "120 3628800",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci@js": {
@@ -1048,35 +1048,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci@csharp": {
-    "impronta": "a1adfa9cdc00898e4f666b6c4407b04298fee15ecbe1bfd2cc2e47dd7220a515",
+    "impronta": "8753d84d462314308829a842e3305da2cdf351f650f17c526907320068e7a2ed",
     "stato": "eseguito",
     "uscita": "6765 21891",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci@java": {
-    "impronta": "d00157f5ccbb2743f6dd5bfccbf8c52a6b38d8da9555b56b036d84ec95711460",
+    "impronta": "e6a000e8873dd08f0e20c0e368980a6acd5a68f603c9c741154bf817251f5a50",
     "stato": "eseguito",
     "uscita": "6765 21891",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci@rust": {
-    "impronta": "829399c6694d86e14e26a02e0adc1dbff38bc96554449adba0823b5b160b9739",
+    "impronta": "37595e2447c84459ab6e8277222bad24830a816895d964dcbfa9ffcf48353d4c",
     "stato": "eseguito",
     "uscita": "6765 21891",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci@go": {
-    "impronta": "60b312147c7a2dfce4f797544e2d871d764062bf9b807ec7d1543ae1c257b92a",
+    "impronta": "7a855e2aacbb38ff5f64b10422dad12d6a16161fee4a701caebaf12b2672d9f2",
     "stato": "eseguito",
     "uscita": "6765 21891",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-memo@js": {
@@ -1112,35 +1112,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-memo@csharp": {
-    "impronta": "281d4d6706bdb430d9cd97f81418c309ec144013433f5bd314177e03de5a584b",
+    "impronta": "85857a8cda51f1fb5a9ee5acab0d50b953fbe4cbe4f9b86f5133d3da9fd28602",
     "stato": "eseguito",
     "uscita": "6765 39",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-memo@java": {
-    "impronta": "7d5ea90c38c3a9122fd807612a4dcb3685fbf683eda217947afbaaa7679bb9e3",
+    "impronta": "295c76ba7b357a7931142fa1d0ec95b349acea25bb51ceccb70ebf04466099d2",
     "stato": "eseguito",
     "uscita": "6765 39",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-memo@rust": {
-    "impronta": "1f3b6e991ba597803f4475c239dfc418a89b349005a73b1d9803b170ef9e4f40",
+    "impronta": "f3edd181b8ba381d4c9a7be478b47106bb08a32b3b44d7b2d0211703b8956aeb",
     "stato": "eseguito",
     "uscita": "6765 39",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-memo@go": {
-    "impronta": "902389f8b06afc5350df4408737c3fb8e31226735bb46fa6d03df6925ba46aa9",
+    "impronta": "09b870f9391231209e3ea065363b4d38208a18d3a63d16f8f38894fadac0cd85",
     "stato": "eseguito",
     "uscita": "6765 39",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-iterativo@js": {
@@ -1176,35 +1176,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-iterativo@csharp": {
-    "impronta": "dcd1adf57e3aacf65106955fe9872f9867551d1c03f63fb98b10714d9c7f6241",
+    "impronta": "3de3d03c8ea230b8dbbf72b35b89db6fb510df540ca0cf424dad8f3e2925b027",
     "stato": "eseguito",
     "uscita": "6765 12586269025",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-iterativo@java": {
-    "impronta": "39bbdf75aac8e44e851356198616c3ae282db3308c662862be9703b1a07713c5",
+    "impronta": "d834c1540f95f72387840772c92a4fe722c9f8b8ebed78a3c0a8f449107e2931",
     "stato": "eseguito",
     "uscita": "6765 12586269025",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-iterativo@rust": {
-    "impronta": "83bc5ce584db93fc652d7641b3070e1e759a1fd8cd437fdef88b2bd4d1236323",
+    "impronta": "c2ef2cb7fc141e0a3223c2d30ef7255074471986e8f7fc7af19b820599ac710f",
     "stato": "eseguito",
     "uscita": "6765 12586269025",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-fibonacci-iterativo@go": {
-    "impronta": "19a5816bebc191fa445c9d586f4956639d7330a7e46c4f7c499a22cadcc5e4bc",
+    "impronta": "6569e0ec2a2c316c247cea596f1c475b655097f721bf0e4050d89ee927953955",
     "stato": "eseguito",
     "uscita": "6765 12586269025",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-hanoi@js": {
@@ -1240,35 +1240,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-hanoi@csharp": {
-    "impronta": "f4362a7f325cfcdf46ff5666a8a940de074e2408ca926514154841563c5cfef9",
+    "impronta": "0c0d39a8d9edf7afbdbabff2ee58f5c6438a173b2e24696f6eca51a6b4c8d940",
     "stato": "eseguito",
     "uscita": "A -> C\nA -> B\nC -> B\nA -> C\nB -> A\nB -> C\nA -> C\nmosse: 7",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-hanoi@java": {
-    "impronta": "f0d55518a03934a81ab8ac7dc3ac323f1f04a2ca402b42a01007678e83d82f0f",
+    "impronta": "404d32fc8fbbe8245c362d4914ca4b6fe8992c97c5d0a3749a8d34012a43a69c",
     "stato": "eseguito",
     "uscita": "A -> C\nA -> B\nC -> B\nA -> C\nB -> A\nB -> C\nA -> C\nmosse: 7",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-hanoi@rust": {
-    "impronta": "edb1893264a8e367e341625eb415ac82f913d925435739597716543cc487f253",
+    "impronta": "8c9d0c0fd4ce2e5af5d7ae683e04f214f3f8e00ff442160e26fca4b0a1ea861c",
     "stato": "eseguito",
     "uscita": "A -> C\nA -> B\nC -> B\nA -> C\nB -> A\nB -> C\nA -> C\nmosse: 7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-hanoi@go": {
-    "impronta": "ff732b44fd701b540f48d30ce962a2aa0723246bb1d23431623e7c643f76aec3",
+    "impronta": "f174356bf3876b3b8e64b3bd7b34ea61aebb54459cd0f8af66c03d4c6ec89146",
     "stato": "eseguito",
     "uscita": "A -> C\nA -> B\nC -> B\nA -> C\nB -> A\nB -> C\nA -> C\nmosse: 7",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-potenza@js": {
@@ -1304,35 +1304,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-potenza@csharp": {
-    "impronta": "43050662fe170ca06f1d4354ec809c8f8b13164f12368c99ddfa12f20b6db14c",
+    "impronta": "f7d77e9cd8e5f3954ddaedadcf1ada7781f1e5ae5643396731d2cfcce71ccdeb",
     "stato": "eseguito",
     "uscita": "1024 1594323",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-potenza@java": {
-    "impronta": "5269cd48d89cfc65380646852abd819237ad7e5fce1a50549a9b29ec9d8d2c4f",
+    "impronta": "dc942902c17eb65c37344a372d03b68675f4b847f38e78daa6d87fd83425a1da",
     "stato": "eseguito",
     "uscita": "1024 1594323",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-potenza@rust": {
-    "impronta": "1958072711aa536a5d7634f09d52414d46acc998458a28f3f51bb2d90a262333",
+    "impronta": "fe7323e39e788239066c497b2f6329c816e8ede18d6eb852ffa1728dd512ac3e",
     "stato": "eseguito",
     "uscita": "1024 1594323",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-potenza@go": {
-    "impronta": "5f14410a89e6c848377d0c45a2b68eeef83886141d6ef5b620432885a331cdbd",
+    "impronta": "1c73fb902b692549e5fc19fa9c8ce3c77a5bdc7a20b8de6daebaab3a816d59d3",
     "stato": "eseguito",
     "uscita": "1024 1594323",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.ricorsione-somma-cifre@js": {
@@ -1448,35 +1448,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-coppia-somma@csharp": {
-    "impronta": "8152e4ef6d85a1ad41cb36b2e596e31bda5f8a0dff5937920327ea5f487a7cc6",
+    "impronta": "d94839adcd001cd164c102681a3019ec22fe9d19bae61d4720138a22f244209e",
     "stato": "eseguito",
     "uscita": "2 5\n-1 -1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-coppia-somma@java": {
-    "impronta": "b9ab00e74a0598f19ccd1a74589e32c35817afc96a20b7ed75477b935855f4b5",
+    "impronta": "fc7e37ed96f743111eddafa7d35bf78b64ee1f0c23f7874568e54a974ba3cf1a",
     "stato": "eseguito",
     "uscita": "2 5\n-1 -1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-coppia-somma@rust": {
-    "impronta": "1b69c3a45a4bb2870e345d169d4ba589826e11cb970a4a49f7417c6779c435ef",
+    "impronta": "050d87fc1b972d0874a65eb3260365d5cec91a38f632be7012a42e8ff4f44c9a",
     "stato": "eseguito",
     "uscita": "2 5\n-1 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-coppia-somma@go": {
-    "impronta": "5ef13de19a57c676bb70d068dbcf665e70b15f3636b821e5307ced6d726ac128",
+    "impronta": "151e6c92854d08fa01ca8a86ba61091c0dab33bd70e660c2ef136ecca19e0477",
     "stato": "eseguito",
     "uscita": "2 5\n-1 -1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.finestra-scorrevole@js": {
@@ -1512,35 +1512,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.finestra-scorrevole@csharp": {
-    "impronta": "db251d13e3f2de2e8da4af58ed5738f0e2df9fd05dcc437b2057bfbcd9e45d18",
+    "impronta": "db3fa47a6b440f7e49a8e3acc3fd540784db3c92248fa0bce00db3b71275c584",
     "stato": "eseguito",
     "uscita": "46",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.finestra-scorrevole@java": {
-    "impronta": "3e1ec1c20050b28502238636ee8d425793586a483c9de1f55f2e698db4f139ec",
+    "impronta": "b5464bb5debc18e2041765a59bca7fec69dc38bbff300665d52866459368e915",
     "stato": "eseguito",
     "uscita": "46",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.finestra-scorrevole@rust": {
-    "impronta": "09211fc70535887117abd7eeae35d4a9a79758d5e9a2fc0002fb8bad0a913604",
+    "impronta": "9a92d06013da7dd5c587f861f65b0d3bef7148404d9d57aa5322551981317679",
     "stato": "eseguito",
     "uscita": "46",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.finestra-scorrevole@go": {
-    "impronta": "ad8fe8b1eb3ee4b9aa532efcf326941da9a30998e742cbcf86478ed51f9936bc",
+    "impronta": "6636ae393a0b3eecbc8afb45e90e62b467600e928c877f34bdf1cf0cd2c812ae",
     "stato": "eseguito",
     "uscita": "46",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-rimuovi-duplicati@js": {
@@ -1576,35 +1576,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-rimuovi-duplicati@csharp": {
-    "impronta": "5aa564a78d49838c018ddd4db93d260ce741b0b8f6bfc3235ada4c7e32f50820",
+    "impronta": "5d17d758bc3f83eb346edadb4ec317a4e3c9466985141a01183331595928bca8",
     "stato": "eseguito",
     "uscita": "6 [8, 19, 27, 33, 34, 52]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-rimuovi-duplicati@java": {
-    "impronta": "a34d2449a57abef1300072aa886226d76b86137e99dddb91c604fd5b5b4c1015",
+    "impronta": "bf007bccd04c7b744668f0601165b830906ba377a5f0bfc30c631d54eb1f9c21",
     "stato": "eseguito",
     "uscita": "6 [8, 19, 27, 33, 34, 52]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-rimuovi-duplicati@rust": {
-    "impronta": "95612761ec8171cc35cf3910c77d6c9a9a9a6deb7a2354ab29be99bc2a7027c5",
+    "impronta": "063f47142561ab87d93dd606e73a395e790aa5a17b60e57ee91bb323905d7eba",
     "stato": "eseguito",
     "uscita": "6 [8, 19, 27, 33, 34, 52]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.puntatori-rimuovi-duplicati@go": {
-    "impronta": "b33f5bf9bb2af3eca443f8da87e9de60bb7d351bee08a1b73d8bcf63b59f1bd3",
+    "impronta": "f8f015c1862d36a3f244b21b35c8aec05f50756120d5f5ba265f70553d183d03",
     "stato": "eseguito",
     "uscita": "6 [8, 19, 27, 33, 34, 52]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.finestra-variabile@js": {
@@ -1856,35 +1856,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-bfs@csharp": {
-    "impronta": "885fddb281a1f104f65b1c30ab7290c534978f00d5496d2246b337d98e19e0fa",
+    "impronta": "1adbc2fed39b92372c09ac0bd50ea3f40b33c89e46ef367f2b7f0b18b16507ce",
     "stato": "eseguito",
     "uscita": "[0, 1, 2, 3, 4]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-bfs@java": {
-    "impronta": "8567248f54235ed69db5403f4a0561f97701c909f4164a047f6748e4d4b318be",
+    "impronta": "12645dda59873403f47d08b5de9fff0dfc187fd60fe5d71aac18979155c146dc",
     "stato": "eseguito",
     "uscita": "[0, 1, 2, 3, 4]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-bfs@rust": {
-    "impronta": "c61e53cf310315b2161dc9180ab6390ca0bed65591a3c17ecb80322b3c22e76a",
+    "impronta": "cc2425ac1e805dbbf758779f02b7796cba86fd4fa4d62418b391a6e843619632",
     "stato": "eseguito",
     "uscita": "[0, 1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-bfs@go": {
-    "impronta": "8a533299104ce50ca5b86f2568c416ee71c7dd9754a8c64a0278a62f60b8c609",
+    "impronta": "9f8dd33098a967de5aceed349f758641f8b39df9f1e2958afe831f102577d1b0",
     "stato": "eseguito",
     "uscita": "[0, 1, 2, 3, 4]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-bfs-cammino@js": {
@@ -1944,35 +1944,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dfs@csharp": {
-    "impronta": "9cda0d31f660d3515a02ae90a47a2b7a19fab416df18180fef8f89ec921602be",
+    "impronta": "95aa38639cd482f0b4a08d4ec9dcbcbfde824a4623894d3aa958701d78fe99a6",
     "stato": "eseguito",
     "uscita": "[0, 1, 3, 2, 4]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dfs@java": {
-    "impronta": "acb56f2f1d3f01d4072beb912d3176229991998d0fd94adfe4aca8f2d31f2de9",
+    "impronta": "161542fc41b9923713a39e0838e26c288517b426dcb3949afce17166239278ea",
     "stato": "eseguito",
     "uscita": "[0, 1, 3, 2, 4]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dfs@rust": {
-    "impronta": "81c7612879a3b1b8962cb8fa4b03d28101675480d757eee4bd97ac7005e44118",
+    "impronta": "f70cf7922b1e094e636fa4374384b07cafd4c323eab468837793377924b485ae",
     "stato": "eseguito",
     "uscita": "[0, 1, 3, 2, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dfs@go": {
-    "impronta": "2921800eb12b5808b7a1831899f8dfbbdb50a8c63ab855e2328aede4cf22f83b",
+    "impronta": "ddcf46fc1cc068298126743facd3e23ca5a6b6f554f4fc46d35ffb2155c26fc8",
     "stato": "eseguito",
     "uscita": "[0, 1, 3, 2, 4]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dfs-iterativa@js": {
@@ -2032,35 +2032,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dijkstra@csharp": {
-    "impronta": "11eef71f739ca9463846e8021dd93b96b0c1244d8603e9cdb8be048bfde6ee0f",
+    "impronta": "c96295b4fb06c00a1c2103b373aec643ae851892ac4c49dfc12e4ebb160fecac",
     "stato": "eseguito",
     "uscita": "[0, 7, 9, 20, 20, 11]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dijkstra@java": {
-    "impronta": "f6e2e21dca7419bc8f80cf03797bd794c17adb5811631e7ad11178ed4979515d",
+    "impronta": "c6d24ecee100fb1d9951ed041d8cb016a813d72a2bd03e36be9ccbac8bdec96c",
     "stato": "eseguito",
     "uscita": "[0, 7, 9, 20, 20, 11]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dijkstra@rust": {
-    "impronta": "59ce5d1eb693834835ceb6fa7beeba2c17f36e27f4ba0b0177f7426626a5185c",
+    "impronta": "38b1725ef480c5cb81bfefdcdcccd30cd43b47839bfd0c855959a4920fac0871",
     "stato": "eseguito",
     "uscita": "[0, 7, 9, 20, 20, 11]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-dijkstra@go": {
-    "impronta": "e462733b179b4e81027ddab1369a9af4770c21b59bdab1ea707b1375b1784dc0",
+    "impronta": "5ee1fb6ffbc5c0a90df89eefd85914cc1af7f0e69cca4927df18c7a9b0981eb0",
     "stato": "eseguito",
     "uscita": "[0, 7, 9, 20, 20, 11]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-topologico@js": {
@@ -2096,35 +2096,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-topologico@csharp": {
-    "impronta": "3b53375f0a4188a6894c44dd70e5d639d3e1cfa6e35551ccdef90a704e68a94e",
+    "impronta": "8c9ddbed584b1ba43a1fadd5a4714da38eab6c38691e6bbc6d9b70dc52216127",
     "stato": "eseguito",
     "uscita": "[4, 5, 2, 0, 3, 1]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-topologico@java": {
-    "impronta": "19486f2b4d0ed1924d5f8c7fa7ed218f65a56f392830b205ff095d2bfc058a34",
+    "impronta": "eb182286191f65575f2fe01eab627d2622754e95e38899e9f94b329dd53af066",
     "stato": "eseguito",
     "uscita": "[4, 5, 2, 0, 3, 1]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-topologico@rust": {
-    "impronta": "090bb83154ce9cc077f195dcc4579649464952803c9d679063028e96b6fdaa0a",
+    "impronta": "5d53ce5b522778846848fec850a867b13937109a92f24c1a93ce7d7932ec4c54",
     "stato": "eseguito",
     "uscita": "[4, 5, 2, 0, 3, 1]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-topologico@go": {
-    "impronta": "5da3535789d346b0458cc39d661e87ed0bf2c6becb040c3e31901dc4b94979c9",
+    "impronta": "46145dbf4c7e5c9b3772460e44701d9441ac3267029eec65c0352fab60ed2ce2",
     "stato": "eseguito",
     "uscita": "[4, 5, 2, 0, 3, 1]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-ciclo@js": {
@@ -2160,35 +2160,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-ciclo@csharp": {
-    "impronta": "e5796b07d81055fe99318ea780240c1b34c601eb119dcb5193bb56de9411a0f0",
+    "impronta": "51d28751ee052a7ec428040501879671c90a026355c6295eb2d15027e29bca52",
     "stato": "eseguito",
     "uscita": "ciclo\nnessun ciclo",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-ciclo@java": {
-    "impronta": "12b907abd0acbb2a76add1ef824d95fefaf1fc0f22124af198800270a991c547",
+    "impronta": "59ef4c356f3958320e4bca703b0dcf6c500100405779b094579613b2e0acc591",
     "stato": "eseguito",
     "uscita": "ciclo\nnessun ciclo",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-ciclo@rust": {
-    "impronta": "dc11a374a1a3cc22725ad5d5bd2f923a14c43cf83f149c7eb8527aedccb171fe",
+    "impronta": "3bb2016f505ce67ac25e482878eb8f297a1830cfaf11abc75dbe09aa733ee1fd",
     "stato": "eseguito",
     "uscita": "ciclo\nnessun ciclo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-ciclo@go": {
-    "impronta": "7d5d72500a3432b7979fcb570d2e5c8f3d664e3130fb5e623828cf49a1bfa301",
+    "impronta": "1d79fd410ae41fc9ddd7de29a4150bff4616e991fe52707d2bb0e2d108f87027",
     "stato": "eseguito",
     "uscita": "ciclo\nnessun ciclo",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-componenti@js": {
@@ -2224,35 +2224,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-componenti@csharp": {
-    "impronta": "8450e368fb67132c5fccfdededc80f572fdd40cb757c590e498875baa434db3c",
+    "impronta": "537d8de63e1004f93bcc950b4ec96c9bca64b136176b254ccb44e10ba14933b4",
     "stato": "eseguito",
     "uscita": "2\n[0, 0, 0, 0, 0, 1, 1]",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-componenti@java": {
-    "impronta": "2464632469cdcce7c1022ccc8e6b6561f73f726813ef5d68b9dc7f94266e1026",
+    "impronta": "8456dd0d26d22d4ec93e4e6d1ea8fbd52d3db8f19edad946a2ac3489e03553e7",
     "stato": "eseguito",
     "uscita": "2\n[0, 0, 0, 0, 0, 1, 1]",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-componenti@rust": {
-    "impronta": "14a646215f8cc1552c2e2b002f9fbba38a96c5071fcba74eb80a90dab1aca061",
+    "impronta": "66125ac492833117ac2364a401a3d85b3f78c8f0d4b8752da31761856b7bc070",
     "stato": "eseguito",
     "uscita": "2\n[0, 0, 0, 0, 0, 1, 1]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-componenti@go": {
-    "impronta": "1545430f79d56d93f66e21b85131152e38db07ab81e885119633c3e15cce1738",
+    "impronta": "fa6f965feb97f31568f85975dcaf97ba2d977c0a5ca2d50edace5ef4bbec12e1",
     "stato": "eseguito",
     "uscita": "2\n[0, 0, 0, 0, 0, 1, 1]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.grafo-bipartito@js": {
@@ -2456,35 +2456,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-fibonacci@csharp": {
-    "impronta": "ec267071544597d6b33fd5d402b0bbf3a34c02ecb0a7651ed9144da0b0f05c53",
+    "impronta": "9e367acc99c9881b8e940107b975bef0c734e0d45d38f00c07bed25fe2736c61",
     "stato": "eseguito",
     "uscita": "55 12586269025",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-fibonacci@java": {
-    "impronta": "a8164223397f375fd3fd3a051e4aa5426c3aa6a17e1fc858bdcbb3979f3d100f",
+    "impronta": "df497652d2ee10c3fa99e36f41fb652407aede8f918d28a3106da6a947bde781",
     "stato": "eseguito",
     "uscita": "55 12586269025",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-fibonacci@rust": {
-    "impronta": "14305a0d720601cd341b5de4985d277a19aed57fa11d800edc7d186d09b84e05",
+    "impronta": "05309beedb497e22278e2ab3fca8664bd740fede737686b75da473513155f8d4",
     "stato": "eseguito",
     "uscita": "55 12586269025",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-fibonacci@go": {
-    "impronta": "a9f87fc16596d93b2dcb943e4265e34bba42b030e573b53c937097cc547f0f28",
+    "impronta": "1731de4d0ba54894edbf684c7aa11294dbf5d45ade77f3a95b50e4e829a6d694",
     "stato": "eseguito",
     "uscita": "55 12586269025",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-scale@js": {
@@ -2520,35 +2520,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-scale@csharp": {
-    "impronta": "0bf83dc4e46b261d8e31b858222088056fb7bba4a02292c594a5d111cd700d12",
+    "impronta": "14fc299b72727b1c5d1b8d4701398a2cf8313dd8a4a71f89354262f798ffb38d",
     "stato": "eseguito",
     "uscita": "89 1836311903",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-scale@java": {
-    "impronta": "6d431a3c244f63b1c06fea6719b1cce19e8dbcd0b2e107c3d282b5bc2657b87e",
+    "impronta": "82733ea450621535c89a51d59d60cd113ea4c56489793ee12d27ff36fa0f9a02",
     "stato": "eseguito",
     "uscita": "89 1836311903",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-scale@rust": {
-    "impronta": "e45ca71db9a1961a78ac65fb766c4b30eb764c89ea0b8f086abcae6d52f2368b",
+    "impronta": "9fbe74d905366d7a3d02c1771a9cec3d2fa4536ac9392315914c65c850747461",
     "stato": "eseguito",
     "uscita": "89 1836311903",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-scale@go": {
-    "impronta": "0985d1f34ba3a9f61154360e80f9bbc8644a9e798e90dc2513ba41c52e9658e7",
+    "impronta": "4f16497819a22b9583cbc59b0cdb3085f678a22a1bb49ec7f5920ba44acf4e0c",
     "stato": "eseguito",
     "uscita": "89 1836311903",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-zaino@js": {
@@ -2584,35 +2584,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-zaino@csharp": {
-    "impronta": "84251bc9eb397326e77fca925eb77f717294e1ac2417c70c53481c0707a4caa8",
+    "impronta": "76325eb449daf6d7beb372fda8770569294df38e9f80fa7b8026c205e3a6c998",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-zaino@java": {
-    "impronta": "73f4e8284931c38bc7a33e1d831515335e37c6822a6e8c2e54dd69e058d63b77",
+    "impronta": "79701bd4aab9dfbc9d8525897c0aea9b89dc6e7f421d083c7e08c985b98d349e",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-zaino@rust": {
-    "impronta": "59242a1f9980d020ddbe53548dfc5c1574305813d784090a8c4513cb5b2b026a",
+    "impronta": "1a92552c3475a5e22302f395c5919a44974c61134cf031300b4f4df279204d1b",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-zaino@go": {
-    "impronta": "76ca6e0ec6470528e645598deb035b35844ac58868a1c120c55f79ca60ddc43a",
+    "impronta": "f8de8dd836da88b0df6fad3e3db1aa7211b11cf81e832201198da858269c42f9",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-lcs@js": {
@@ -2648,35 +2648,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-lcs@csharp": {
-    "impronta": "3e82eacc8b0f442f612a15fa97f91cd374670cf9e13cc22c6cd00dd571c66a31",
+    "impronta": "4f22d445baa56256cb266c603d10858afdf26c782fc8308d09d38f6e0c758be0",
     "stato": "eseguito",
     "uscita": "4",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-lcs@java": {
-    "impronta": "1c1c6d927ebefc83eebc62598c382f8c9b3899d2d7d85c7529548e3681632dd0",
+    "impronta": "42abc04aac831a1ae2863337de546a7f6a59879d40a3d1a7fbc8cd23cef9dc1c",
     "stato": "eseguito",
     "uscita": "4",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-lcs@rust": {
-    "impronta": "4928e065ef28aafd612846307ef145c4f2294a4841c9bb16346e8f13cbea8675",
+    "impronta": "9c7336212011ddb9d5f6502d924e71771f5142f5894cc88fb7fa6ebc4dcbdfb0",
     "stato": "eseguito",
     "uscita": "4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-lcs@go": {
-    "impronta": "a2155bacd17a2da205d016b3b54a47ac07c32743ec065244d0afb1d493b47410",
+    "impronta": "34bb09f7fbdd20fceb86dca61355525feeced0d82768789d6e54b0405c6bcf98",
     "stato": "eseguito",
     "uscita": "4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-levenshtein@js": {
@@ -2712,35 +2712,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-levenshtein@csharp": {
-    "impronta": "20a018e0fa25cb25cb3461f75b88ee68b37122d2abd0cc8fb3aea9bac7186aa7",
+    "impronta": "7c444094f2c708899f18bdaaf861aca71d2b94b2d79e7b1dc22a1379cbf7879a",
     "stato": "eseguito",
     "uscita": "3 2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-levenshtein@java": {
-    "impronta": "154acb383c53a90cc5580acdf9714135803617313e3db4e68d05785504e85cc1",
+    "impronta": "16355117209205840531a21052b92aa5e4bef4dc1209d4b99225969fa67c74cf",
     "stato": "eseguito",
     "uscita": "3 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-levenshtein@rust": {
-    "impronta": "e7a53e06dd10694dacdf36e97b60598e95c83f2a84513f88c61ead977d9683c1",
+    "impronta": "7104dc2d5f461af4e5011a18758d0154bdf5ff46920e48117bd1485dfeae9645",
     "stato": "eseguito",
     "uscita": "3 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-levenshtein@go": {
-    "impronta": "f787da857877579c978d3a0c37fac581831d992cce7d5676634c7a543485d9ef",
+    "impronta": "4bb47179f5af84abfb3be389b00fb3f2e339bedf10a49e21d7738bebc670bd34",
     "stato": "eseguito",
     "uscita": "3 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-monete@js": {
@@ -2776,35 +2776,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-monete@csharp": {
-    "impronta": "4571f2d7006bde39a07ea0de1a3cf709a25d0e7124a4ccb61dee1cc595de3dee",
+    "impronta": "90512c919a925b5d16aad1107d16001d42fb022f3d8ef39af7e2a4decba61952",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-monete@java": {
-    "impronta": "48bc70fb5bd649e80f36e2e3d4e516b4b5ff6943e014455edf94f089aaa278b4",
+    "impronta": "b33d7d80683dbd33a284f18e01bb262aa92eb70930ed7ee64da53dc944832486",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-monete@rust": {
-    "impronta": "5d8dd2e7ed7859092ab7c8d00bd65e755e78160fd77451e4c1ead11573bf74c1",
+    "impronta": "44779d0064110e6b4fa1bb9777738d7631a5b368f6c32236825e543a749ee583",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-monete@go": {
-    "impronta": "db6761fd4daa7ad907e6634f5c98cc02d5265b214d34b9399db1a2c1a5e77ed7",
+    "impronta": "29398c278018f53876e2efc8f9fc31b7caaef698cadfa9dc003430665aaea3be",
     "stato": "eseguito",
     "uscita": "2 -1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-kadane@js": {
@@ -2840,35 +2840,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-kadane@csharp": {
-    "impronta": "2646544f0c5bcc30d539e57672082c3f0337dc3a20d610671f281f7c2ff335fd",
+    "impronta": "1835c917ecd94c20d93e0124355f344ee5761848f3f7790b6a2fc0f6d2b48a92",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-kadane@java": {
-    "impronta": "172077ad36f16d114eb93e7d5e3bdca4c77895d02968b18538086ea80dd7c661",
+    "impronta": "ee9083c664c65da5638844a7109551318b329a5ba6e6f9845963eaff13552069",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-kadane@rust": {
-    "impronta": "63650bcf226c86349e89d522efc70d7225da4b1b8e2ecbb70a1d4c2bddb30972",
+    "impronta": "74b0229083ed9c92dfd693278498d6a15f838bf762eab9d2b869e4917d349f28",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-kadane@go": {
-    "impronta": "493b0c741952b636443a6bfcf415c4b441dd5ed743d1bbb02f74d616d6fa8b3d",
+    "impronta": "9e6bbd4b9719e1e7e2669ba24a526dbc4899f25313e96bcbde534099504e91c5",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.dinamica-lis@js": {
@@ -3248,35 +3248,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-permutazioni@csharp": {
-    "impronta": "a9e06bdea604e1c40b428f5e8b444cc791bc9ba97919695f5f3d069fad26032f",
+    "impronta": "1d7206b5faf16d24d5eecb04fe6f24b561dd0f0efab24299b10feabc2876cad3",
     "stato": "eseguito",
     "uscita": "1 2 3\n1 3 2\n2 1 3\n2 3 1\n3 1 2\n3 2 1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-permutazioni@java": {
-    "impronta": "8401de71e5da0c79741f09fefc58e2c024f5b1a675ffbbc61037aab0124a502f",
+    "impronta": "dac8c7964e880a2c7e7ff8bd8985972e98b6ac61dc3bd05fe61e55c206a4865a",
     "stato": "eseguito",
     "uscita": "1 2 3\n1 3 2\n2 1 3\n2 3 1\n3 1 2\n3 2 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-permutazioni@rust": {
-    "impronta": "ec8f7812350d77f3472c40f6cf4e1c9593f25fa6341c997f54bf348e219730f2",
+    "impronta": "2e52c9eab2bad88c218adb3d4f98dc877d7324e80e6e79394d241ed4d394aad9",
     "stato": "eseguito",
     "uscita": "1 2 3\n1 3 2\n2 1 3\n2 3 1\n3 1 2\n3 2 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-permutazioni@go": {
-    "impronta": "dc92c151df0cfbeccf391c5e4b37646543a693a48173e2f9e277b86f00687fc8",
+    "impronta": "c8dce841a262de628512bf19de2fdcfe73ab1284183d9aacd291eeef341375c9",
     "stato": "eseguito",
     "uscita": "1 2 3\n1 3 2\n2 1 3\n2 3 1\n3 1 2\n3 2 1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-combinazioni@js": {
@@ -3336,35 +3336,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-sottoinsiemi@csharp": {
-    "impronta": "6e60e4e4130a96b18f17cea6a139cf7216b1d59ea31a2c66b791a216f2e0f4ae",
+    "impronta": "7f4545c224ca797a0b3982b191d5f6f5f8091b4ba2cd15a5d905c93de37b1011",
     "stato": "eseguito",
     "uscita": "{}\n{1}\n{1 2}\n{1 2 3}\n{1 3}\n{2}\n{2 3}\n{3}",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-sottoinsiemi@java": {
-    "impronta": "20032747b4d5b727d2ff5f3632cd4b684614bd7fb19440ae241a6aaf0d656d15",
+    "impronta": "f730a29c06a4ac5b5757412d52456e15cf39984aae899354009fc65f452150cb",
     "stato": "eseguito",
     "uscita": "{}\n{1}\n{1 2}\n{1 2 3}\n{1 3}\n{2}\n{2 3}\n{3}",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-sottoinsiemi@rust": {
-    "impronta": "235a04f2c3cc6fe82aaac99520c9c392f96e1fd72e873d9eb53f112c779f57fa",
+    "impronta": "25de6d5c12972a054ca3e26d62d766e179e05eb373ecf40e6d0329459da2b036",
     "stato": "eseguito",
     "uscita": "{}\n{1}\n{1 2}\n{1 2 3}\n{1 3}\n{2}\n{2 3}\n{3}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-sottoinsiemi@go": {
-    "impronta": "3c16899575ba215f09784c6f9701e087715d6f6a6004b4f8e9446c77101335b3",
+    "impronta": "7d399077ae11929d4e614f26c1911c5cf5a448560e119cb8e1f3116de8e09fb3",
     "stato": "eseguito",
     "uscita": "{}\n{1}\n{1 2}\n{1 2 3}\n{1 3}\n{2}\n{2 3}\n{3}",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-n-regine@js": {
@@ -3400,35 +3400,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-n-regine@csharp": {
-    "impronta": "825d820f9821aae0845d9071de64365d5c1714fa0239b5809a19bd626123692c",
+    "impronta": "ea39cec31120d6ea9bf5da21b6ccd57fbffeb72fd4b8934177928465180a6e1d",
     "stato": "eseguito",
     "uscita": "4 soluzioni\nprima: 1 3 5 0 2 4",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-n-regine@java": {
-    "impronta": "bb483991c8e11fc731f0e772f377018d89bad49b4471865092150a91e359f75c",
+    "impronta": "8e7aa0368ff42e66e50a3118e5c1def091d6600b7ed116f1036c93aacd93e6be",
     "stato": "eseguito",
     "uscita": "4 soluzioni\nprima: 1 3 5 0 2 4",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-n-regine@rust": {
-    "impronta": "b1656041121118904c97a2baa5651d3001c82546666bffcb40766a9a268226d9",
+    "impronta": "6d2e00155998cfad0aef50210808f1b0c15c6470e9da041f5338fdb198e050c7",
     "stato": "eseguito",
     "uscita": "4 soluzioni\nprima: 1 3 5 0 2 4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-n-regine@go": {
-    "impronta": "93ccbe330d8295a51aa0c6fd5e4306b8140dcb2bfdc1c4b23d418385c91fadb7",
+    "impronta": "173f4dbf0983b42fc25c6ea38797ea09dc2811d9d6da49e3abe761ab6d55567b",
     "stato": "eseguito",
     "uscita": "4 soluzioni\nprima: 1 3 5 0 2 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.backtracking-sudoku-piccolo@js": {
@@ -3608,35 +3608,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-palindromo@csharp": {
-    "impronta": "073c4efa1dbe9973e6e29e8cd1bfa81c2d0bada9933460b87dd1478a7d63acc0",
+    "impronta": "43de3f5340f8799d46c5c9fecc6fea3451ea6a4a0b1e9dc1dcf0825af7d2d6e9",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-palindromo@java": {
-    "impronta": "9d27bfed93df484e2aea84a17a545386f1bf3b111153855b04bd2f270c4e1ce1",
+    "impronta": "f476cb8b5b850ada45ab1fd6a1130d979c6bea4a7937284871df7eaa0279b7ff",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-palindromo@rust": {
-    "impronta": "feccef74755aa511fa452259fd8e1e7e7d78474202857c5524407e155e63638b",
+    "impronta": "1ece55c61c9d4608f7b3c71a522f0794099659bbc0e9e5259bdb2d8906e027f1",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-palindromo@go": {
-    "impronta": "4a3e1673edcfb4233e1ef25ed21ea13cf76d2b34aa9c8bb9f2d14957ee46553a",
+    "impronta": "60caaa0d852e07be39473d69b43acf2e6657442c29b2202edc796614b4fe4289",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-anagrammi@js": {
@@ -3672,35 +3672,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-anagrammi@csharp": {
-    "impronta": "b1db2193fcb4a6b6f408c38f76fa51f0bd5e42ab4e571119ba20d86872b286b7",
+    "impronta": "40ecddcc50a2560b0ea59b64e395ef75f4e53a7bf44604da49cd9a3eea997107",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-anagrammi@java": {
-    "impronta": "bf91276c72ff55e1d77d9ae05e4b620f73119de51a7a78113208a3f388054407",
+    "impronta": "3b70d58a4643ada965ecc781a8b349fb08b663af0fb3648316d04c32e26b7ed9",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-anagrammi@rust": {
-    "impronta": "b13bcb114da047ed23769954fb2b196cc3df194fb2777c0facb902d5fd2e3e2e",
+    "impronta": "67a1b00c1a43b5887c5d818fa1cdc666c0c392a388767c3ab57e7ee94cf457e5",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-anagrammi@go": {
-    "impronta": "f3fa65949828b5f16f0145b06f894814efed304cc7916d015b93fd583055e92b",
+    "impronta": "169f25b3a7b8ec710d5e07d9c72ebc86551510dcb93fd96f181a9f1a053ee0c3",
     "stato": "eseguito",
     "uscita": "si\nno",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.stringa-inverti-parole@js": {
@@ -4072,35 +4072,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.numero-mcd-mcm@csharp": {
-    "impronta": "9bdf470889fa39724d946fc70464b908e043f14ccd5b092f60cfa2a39332e2a8",
+    "impronta": "793203d0ccecd56621e7066ed568075e6b221d8fd8375df0b842437ea0083d99",
     "stato": "eseguito",
     "uscita": "mcd 12\nmcm 252",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-mcd-mcm@java": {
-    "impronta": "c3834353f8617b7f072d298067c95eb49071a869e715c5e725a292a7ce0961d8",
+    "impronta": "00ab8b774a0a5d927c2e4819df45399e99462beac2c7de25c2f887d3898df19e",
     "stato": "eseguito",
     "uscita": "mcd 12\nmcm 252",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-mcd-mcm@rust": {
-    "impronta": "c9e372113aec7cb5de924db2385255e5d9394fa0e7ce8fc48bb72f4ba43f076d",
+    "impronta": "66c9ff15eb4ad00326f678ad87fe0d328776edbe787f169c5747eec5c5883b33",
     "stato": "eseguito",
     "uscita": "mcd 12\nmcm 252",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-mcd-mcm@go": {
-    "impronta": "8e95d208abdc121c8b97acecba68d5ed692820331640ba636a7528d3090b63c3",
+    "impronta": "7f7a042196dd2ee01e1742cff5afd4e872a496e034fc9665af35d87b6d951f3f",
     "stato": "eseguito",
     "uscita": "mcd 12\nmcm 252",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-primo@js": {
@@ -4160,35 +4160,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.numero-crivello@csharp": {
-    "impronta": "12ca7b98317266dd7703c20cb5efd8e009f7e2b392002185f96f67f335ddf97a",
+    "impronta": "e57f764773668a57ff78573dda50d01521a94fda58cf1ab60bd8b56208a907a7",
     "stato": "eseguito",
     "uscita": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47\n15 primi",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-crivello@java": {
-    "impronta": "a54e12565512ad8f62f4ca362134a0f3bad84a8bd70c8c5fd842ac20aca67f70",
+    "impronta": "fc9b7a3e5725a433a717838c6ca5844c6917d2349199dbc269ec2d0c3519bd97",
     "stato": "eseguito",
     "uscita": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47\n15 primi",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-crivello@rust": {
-    "impronta": "7e9d60dc6d4242179e307b78822d0481f3bc8e79f4a13045065fda3fa63ec330",
+    "impronta": "7208d539cf7bc47890e834edb444dc424afe03ca9347a55505cc25b660203518",
     "stato": "eseguito",
     "uscita": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47\n15 primi",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-crivello@go": {
-    "impronta": "ffeb6245d1abb6c45b3f5960f2f6ab20f7056c248bb8e2bf49b86d5a27ec8d3e",
+    "impronta": "bedd92faef02ef26d0339aa5411199f90893c6840f7e2adfde1d5882f59ff578",
     "stato": "eseguito",
     "uscita": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47\n15 primi",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-fattorizzazione@js": {
@@ -4272,35 +4272,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.numero-potenza-modulare@csharp": {
-    "impronta": "2da5681e75e0609e3c933e7d7f42182eed0abf2ad9ebd572af520b96b8695d4a",
+    "impronta": "3b8a9707499591931e3f73e465979515157c589d4ce8338ad4023de23cf85ba5",
     "stato": "eseguito",
     "uscita": "445\n688423210",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-potenza-modulare@java": {
-    "impronta": "af093288304ee56891ae5403dd99b8f8013c0a0819dac1b35ee88055b17095e1",
+    "impronta": "eacab5d8ac52633d127f3af7fae3d765794a6b893c5b5a47f0b44af9289b02a2",
     "stato": "eseguito",
     "uscita": "445\n688423210",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-potenza-modulare@rust": {
-    "impronta": "bd6780c5ca78b0fe99656dc89a1f241120b04dcd1790bf93cf514718f7a2622c",
+    "impronta": "1dc07222a171458517926e4d0381ae2f7b99051dd45494e5aafe036710605e74",
     "stato": "eseguito",
     "uscita": "445\n688423210",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-potenza-modulare@go": {
-    "impronta": "f990ac8b39467b015bd30dfff357320074f52ebc5e21663384538069825a12e9",
+    "impronta": "31611e0dbd9d62309af82c274cb4ca8ad508bbba43b4885ae7b6cafe6104c8ef",
     "stato": "eseguito",
     "uscita": "445\n688423210",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.numero-in-base@js": {
@@ -4552,35 +4552,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.casuale-fisher-yates@csharp": {
-    "impronta": "bea856cfcf4a8231a3d2ab5000bebb81ff88506972a6682766afdc72975f75fa",
+    "impronta": "b4e29fcaa98395519ca2259c19efc926ca658f757a61f06be3a35bbb82099355",
     "stato": "eseguito",
     "uscita": "5 6 8 4 7 3 1 2",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.casuale-fisher-yates@java": {
-    "impronta": "a8945a830681a4bfc4f03cdaecfcf9754e7ab0227bbcf45c36495522919a2f97",
+    "impronta": "76f93b0ac3ac31331c10d2db6c257687e0178100c3bff4132730838aae693539",
     "stato": "eseguito",
     "uscita": "5 6 8 4 7 3 1 2",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.casuale-fisher-yates@rust": {
-    "impronta": "d9be01bb112e3d0e7093796bedc03b82fb00334fab5b27bdeff3f5a3dbefc2d4",
+    "impronta": "bd3c99d1dec46e8c3263dce90b0062e26a1b2ddbcab9fa15c02cd55817831f6b",
     "stato": "eseguito",
     "uscita": "5 6 8 4 7 3 1 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.casuale-fisher-yates@go": {
-    "impronta": "9bb4903bfa30ed65efcfac055e44bef4abca3827811e6f4bf9a2b1b54947f1c7",
+    "impronta": "f3a1c730aa026a474dcba6da712fae1cf395327deb94d5ab96a2db63c4683bba",
     "stato": "eseguito",
     "uscita": "5 6 8 4 7 3 1 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.casuale-campione@js": {
@@ -4832,35 +4832,35 @@
     "quando": "2026-12-05"
   },
   "algoritmi.bit-conta-uni@csharp": {
-    "impronta": "41020709508e939cd90a313ca74feb5030f66447cca8ec1e7c47da81f93e2b50",
+    "impronta": "0990e0767f71fc85294c110ffd2f5ca71222165a889444e30b1f355439b36f5a",
     "stato": "eseguito",
     "uscita": "0 4 8 10 1",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "algoritmi.bit-conta-uni@java": {
-    "impronta": "b36f2fe4335c78c9c5d78ff79d52bea52090108b4f6557bf03e2364a5775945d",
+    "impronta": "6e6d6857dba45ccb69728ddf3418a8d044c0a48f3436b30eec496dd39e98ec7b",
     "stato": "eseguito",
     "uscita": "0 4 8 10 1",
     "strumento": "Java 25.0.5.1",
-    "adattatore": "java/1",
+    "adattatore": "java/2",
     "quando": "2026-12-05"
   },
   "algoritmi.bit-conta-uni@rust": {
-    "impronta": "2dddbfd44c57ab0f415573418a8828e5510f6ed68f65e702c910dff629f5b097",
+    "impronta": "1b61c51860e81efd5d7546024f1de3e96cebff6879e8c6b94bf4850f43ff31f1",
     "stato": "eseguito",
     "uscita": "0 4 8 10 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "algoritmi.bit-conta-uni@go": {
-    "impronta": "8d07492bd3119e490222d7e4de442bdcfd3e99e736de52571396dda7d80aab4b",
+    "impronta": "fcb86ededa501edc3a0b7843680c3d68c808f86ca8fbf048d8c9c357bc3fa82d",
     "stato": "eseguito",
     "uscita": "0 4 8 10 1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "algoritmi.bit-potenza-di-due@js": {

@@ -1,0 +1,1146 @@
+{
+  "office.py-docx-ricetta-lettere": {
+    "impronta": "cbcdf50baae9088a9d8ab8e7930296f461ff162d5a8b6559a5d3131aa4890700",
+    "stato": "eseguito",
+    "uscita": "Gentile Marco Conti,\nti scriviamo al numero 333 000 0102 per confermare l’appuntamento.",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-ricetta-report": {
+    "impronta": "ffab3a8474df4f683e71547343345b96f6289a32b59d8a035207341fbcd5ce3c",
+    "stato": "eseguito",
+    "uscita": "6 righe, 1 immagine",
+    "strumento": "Python 3.13.17 + matplotlib 3.11.2 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-ricetta-gruppi": {
+    "impronta": "045ca1c846b3e04e2051dd4ed83374785d3bbd37ab3310130ff2224a72fb89e1",
+    "stato": "eseguito",
+    "uscita": "La rubrica\nFamiglia\nAmici\nLavoro",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-ricetta-report": {
+    "impronta": "5a521ec39b3064e01fa3a379f6956a4388fd91681b961201e732f3702b66c31b",
+    "stato": "eseguito",
+    "uscita": "4 righe",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-ricetta-csv": {
+    "impronta": "7a099472c5bf7a25c2ac22bd8490d90e587ede283f4789b9312062db9bc42c27",
+    "stato": "eseguito",
+    "uscita": "9 righe\nAnna Bianchi,333 000 0101,anna@example.com,Roma",
+    "avvisi": "voce.cs(10,15): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-ricetta-report": {
+    "impronta": "edb68121cb4dc004b71d20a4f2d29880901745a55b90cc49a0162e7f2b962f8d",
+    "stato": "eseguito",
+    "uscita": "4 righe, 1 immagine",
+    "avvisi": "riga 24: warning: [deprecation] addPicture(InputStream,int,String,int,int) in XWPFRun has been deprecated\n        doc.createParagraph().createRun().addPicture(\n                                         ^\n1 warning\n2026-12-05T21:25:41.145193600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-crea": {
+    "impronta": "fd2abcfedf1c1ca403ddbf5825a48e8a1286e857ab1a2104797d39db1826ae8f",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-titolo": {
+    "impronta": "0c37b5655fcd4426287a22872f7e3e48c06665712fdd4f12d4d33f0f2f3183b9",
+    "stato": "eseguito",
+    "uscita": "Title | Heading 1",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-paragrafo": {
+    "impronta": "1afda4b0a55afbed2a5d0a451090b97287d4333de42c125c270f21a015e19924",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi lavora a Roma. Telefono: 333 000 0101.",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-run-formato": {
+    "impronta": "a63608cd725b7f178b835234d7326d70146bf02e15616e67c492fd2bfce112f7",
+    "stato": "eseguito",
+    "uscita": "[('Nome: ', None), ('Anna Bianchi', True)]",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-font": {
+    "impronta": "a348d726ca12d241752708b04045556847fb8c41fdf714415dd1622e96462aa4",
+    "stato": "eseguito",
+    "uscita": "18.0 C00000",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-evidenzia": {
+    "impronta": "3f9df920fc09a4436ae8ae42c33413ed3e1c2101e8f264dd900fab4a5b5ee162",
+    "stato": "eseguito",
+    "uscita": "[None, True, None] YELLOW",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-allinea": {
+    "impronta": "729fb7e8d86b350d5b00750f7b80a63c1bce9a96f5667ef691667484fcb0c883",
+    "stato": "eseguito",
+    "uscita": "CENTER (1)",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-spaziatura": {
+    "impronta": "12d5ed2cda6fa10a9c90d0abf14a44063c39182f4a396ffb0dbbd53f5ad6258a",
+    "stato": "eseguito",
+    "uscita": "12.0 1.0",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-a-capo": {
+    "impronta": "40d9a3f642e62a371d651d039cc2c0210de74f648e1c1a9c264bbf40ea27ecbf",
+    "stato": "eseguito",
+    "uscita": "['Anna Bianchi', 'Via Roma 1\\tRoma']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-elenco": {
+    "impronta": "6afd5b91adfab8ef45cb9c28eabdc911b9a14098c626049bd6eaa7f3437831b7",
+    "stato": "eseguito",
+    "uscita": "['List Bullet', 'List Bullet', 'List Bullet', 'List Number']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-tabella": {
+    "impronta": "3637b086dbb15dc9d1294f8c4c3be92cd60fc8a99d103a3702527ea2eb5a55ca",
+    "stato": "eseguito",
+    "uscita": "2 2",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-tabella-dati": {
+    "impronta": "5586ddca0d241052097d97b220ff6f3d702e79d1b64887c10a654dad8c52e81d",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-celle-unisci": {
+    "impronta": "4613d7d020ceb4f5b8f0bf4bf852290629ca16b4e43b9800d92bff9b2f5ca8b5",
+    "stato": "eseguito",
+    "uscita": "3 Chiamate di maggio",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-cella-sfondo": {
+    "impronta": "662da1cb839f227ba833d0b52db73069bf7a10aec25279214a9ec7446b4d01d5",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-tabella-larghezza": {
+    "impronta": "154cca88ba382288245b0b8acd7b2caad35356f0af6a3d31a477bf9d27f6b7c9",
+    "stato": "eseguito",
+    "uscita": "8.0",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-immagine": {
+    "impronta": "c108d68f88953939428541dc0e927687a5e54afacc47f87a17e2cfe1ef2a1609",
+    "stato": "eseguito",
+    "uscita": "4 4",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-immagine-memoria": {
+    "impronta": "695e081335e151c070111c94a6a4fe2d23e5e558e1782b4ce6d64e5fb4304250",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + docx 1.2.0 + PIL 13.0.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-interruzione-pagina": {
+    "impronta": "ba1aec9f59d603e9b960f7cf384836dfc620c6aede93e2b863b4f47e0a51788e",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-margini": {
+    "impronta": "b73509f125f4a2687d8fc401e4c92f8977bf277358c52e53cd8d8e4bd8248eb0",
+    "stato": "eseguito",
+    "uscita": "LANDSCAPE (1) 29.7",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-intestazione": {
+    "impronta": "a3aeda473dd4d543eac64b5239280c74e1c13583104a48c851cdaef0626b53b9",
+    "stato": "eseguito",
+    "uscita": "Rubrica del Prontuario",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-numero-pagina": {
+    "impronta": "9e32f7b22eff58106b3c1aa5b985f0730da72ae031f75ac103e355f8f3a42bfd",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-stile-nuovo": {
+    "impronta": "ef5255ee3a46ee8391d7f99fb556ddd4a57c726cb30e811fe9043cad7ddd7462",
+    "stato": "eseguito",
+    "uscita": "Avviso",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-stile-normale": {
+    "impronta": "856bcb435dda3305aeb1f7f62d701c2d8106f3b38bc9b8f6b4c795f3f4c55312",
+    "stato": "eseguito",
+    "uscita": "Arial 11.0",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-collegamento": {
+    "impronta": "394c58585c1b2c548ae0eb1953653298bbf00c8cf647f095ea487290a1468be4",
+    "stato": "eseguito",
+    "uscita": "Sito: example.com",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-proprieta": {
+    "impronta": "466f76a2b78df2f2602c7d036a80ed0c9fcb56ea353d76fa2acc8013793abb98",
+    "stato": "eseguito",
+    "uscita": "Rubrica - Prontuario Pratico",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-salva-memoria": {
+    "impronta": "f92cdda4a434e98b5b7e101191dbba821571950160b6167aed542d46cf68587a",
+    "stato": "eseguito",
+    "uscita": "b'PK' True",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-apri": {
+    "impronta": "06bd0e2e86bb9a305663aaf65271376295d4cb3ee6185aa2ab30ab5953c0e94b",
+    "stato": "eseguito",
+    "uscita": "8 1 1",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-leggi-testo": {
+    "impronta": "2df464957c684d59f5d33eabef887f157323c3d6910a0c1e942f7047455097d0",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova\n8 righe",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-leggi-run": {
+    "impronta": "62e888ec2fca29a1f484409990dead07e0dbda0dbc0f1005e7bf5b5468a2239a",
+    "stato": "eseguito",
+    "uscita": "Title | Rubrica di prova\nNormal | La rubrica del Pront\nHeading 1 | Contatti\n['otto contatti']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-leggi-tabella": {
+    "impronta": "e4601a83f8909fdb1c0da38217f1384ed9fdc02d8ad0a2745056462c9605dce9",
+    "stato": "eseguito",
+    "uscita": "['Nome', 'Telefono', 'Email', 'Città']\n['Anna Bianchi', '333 000 0101', 'anna@example.com', 'Roma']\n['Marco Conti', '333 000 0102', 'marco@example.com', 'Milano']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-tabella-dizionari": {
+    "impronta": "1fcf600d0e0249eb8e3c8dd9030a7544df56ff90513da37ac22f486f7820d5ab",
+    "stato": "eseguito",
+    "uscita": "8 Anna Bianchi Roma",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-ordine-corpo": {
+    "impronta": "12ece250fbbba390c325d3791494a3a0b7f9f82c1858c03c054a81ba735fd88a",
+    "stato": "eseguito",
+    "uscita": "['Paragraph', 'Paragraph', 'Paragraph', 'Table', 'Paragraph']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-proprieta-leggi": {
+    "impronta": "2c95fee1ee3510748577c55c0f6e97624bccfbafaac2fdaf2631e7d6748c2460",
+    "stato": "eseguito",
+    "uscita": "Rubrica - Prontuario Pratico\n2027",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-sostituisci": {
+    "impronta": "83bc6f8c83bc95b08917f9a4a5707c69a838941aed59f49b38f159def5192881",
+    "stato": "eseguito",
+    "uscita": "Agenda di prova",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-sostituisci-run": {
+    "impronta": "58814630e2253404bd9686a11f74582231f7a734309a7755e3f356d527653a28",
+    "stato": "eseguito",
+    "uscita": "[('La rubrica del Cerebro contiene ', None), ('8 contatti', True), (' divisi in tre gruppi: Famiglia, Amici e Lavoro.', None)]",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-da-modello": {
+    "impronta": "35703a848ec8d8a83d36ad82bfd3ac20c36a1824adc796189c8985b089cf67e0",
+    "stato": "eseguito",
+    "uscita": "2 tabelle",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-modello": {
+    "impronta": "f422033b3d81e1af8a2ad3edc8ed2480a1abda3a9df7847c0a39bf7794087716",
+    "stato": "eseguito",
+    "uscita": "Gentile Anna Bianchi, il tuo numero è 333 000 0101.",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-sostituisci-ovunque": {
+    "impronta": "1d3d37575faf74d4a0355da915e24534eec4bae9573ae59183eb5d7483f7cec8",
+    "stato": "eseguito",
+    "uscita": "['Anno 2027', 'Rubrica 2027']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-modello-righe": {
+    "impronta": "e5907d6250fe0387b1621eaa6df38d3af0a2a4a53e885d2f7b159eb11dffd821",
+    "stato": "eseguito",
+    "uscita": "[['Anna Bianchi', 'Roma'], ['Marco Conti', 'Milano']]",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-elimina-paragrafo": {
+    "impronta": "4522d6c9ed73976c013861f5b6885e7cc870f11f6090a39978c4fd6727aff39a",
+    "stato": "eseguito",
+    "uscita": "7 2027-06-10: Anna Bianchi, 7 minuti",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-inserisci-prima": {
+    "impronta": "d41eaedef06ba06bd8c1c5e9e249fe855cee6ca69d0095f1936c800a8a5397b7",
+    "stato": "eseguito",
+    "uscita": "['Totale: 78 minuti', 'Chiamate', '2027-05-03: Anna Bianchi, 12 minuti']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-immagini-estrai": {
+    "impronta": "d2f3afe68a56a13ca32f9fb68cbad1d62a150a2701b54178c5d47c7bf135ab1c",
+    "stato": "eseguito",
+    "uscita": "estratta.png True",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-commento": {
+    "impronta": "507d64e2d5ff04c771d8d8c9f414e82d070e247c4ad85b68ad5ce02397f24dab",
+    "stato": "eseguito",
+    "uscita": "[('Anna', 'Controlla il prefisso')]",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-crea": {
+    "impronta": "1dc540e6408c2d1393036cab0aa7ec7305d7eb4ace601314b0da6590bb6333f5",
+    "stato": "eseguito",
+    "uscita": "PK",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-titolo": {
+    "impronta": "c23547056676df9f00045a25fdf4729791d2a564d09c37507902384dc1135127",
+    "stato": "eseguito",
+    "uscita": "<h1>Contatti</h1>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-paragrafo": {
+    "impronta": "e91079cdfee3c564e6f4c61b880c2234492318f79819a17c98f43c05272903e9",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi lavora a Roma. Telefono: 333 000 0101.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-formato": {
+    "impronta": "01e7251ac44d1323f43521f2dd2b3e63dcec71647e9dda044e0354cdf9745469",
+    "stato": "eseguito",
+    "uscita": "<p><strong><em>Attenzione</em></strong></p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-allinea": {
+    "impronta": "e3a1e25f68aafdf5f0a09dd61b31303f92a042fa7e1b70cc5ddea92eaf4fc754",
+    "stato": "eseguito",
+    "uscita": "Rubrica 2027",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-elenco": {
+    "impronta": "ea6e04d2dfff12a8463f5813a239670fdd298ffbcf897c948dcc6dadbb4207d3",
+    "stato": "eseguito",
+    "uscita": "<ol><li>Apri la rubrica</li></ol><ul><li>Chiama Anna</li></ul>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-tabella": {
+    "impronta": "a09dbb19d163a783160f643c3452c5cb9f2748a2e28f3ee0c68ea7fa4ad31d44",
+    "stato": "eseguito",
+    "uscita": "<table><tr><td><p>Nome</p></td><td><p>Città</p></td></tr></table>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-tabella-dati": {
+    "impronta": "3c119f36a2fd34b3fc1e6f332585e690648538005e05c6ec2975071663a094af",
+    "stato": "eseguito",
+    "uscita": "Nome | Città | Anna Bianchi | Roma | Marco Conti | Milano",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-immagine": {
+    "impronta": "dfc503f1d8339ff9ba603324176d230d75fc93fc10115e548c8132bd7afba53e",
+    "stato": "eseguito",
+    "uscita": "<p><img src=\"data:image/png;bas",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-interruzione": {
+    "impronta": "5b9023296dba234fd14c1a4e274656fa127c9b4f24797b530fdd453dc2ffcdcd",
+    "stato": "eseguito",
+    "uscita": "Prima pagina\n\nSeconda pagina",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-pagina": {
+    "impronta": "e99719ca0f8657a96c27648769fe309b2589c893e93712622cb5e5496c5d7c25",
+    "stato": "eseguito",
+    "uscita": "word/document.xml",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-intestazione": {
+    "impronta": "55e6a9667c1da5184efa1e122a6d66b1e023d23ddf3984b86efbca33f8d4ffe5",
+    "stato": "eseguito",
+    "uscita": "[ 'word/header1.xml', 'word/footer1.xml' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-stile": {
+    "impronta": "972b0e1021c9ab521262bec254a0ab855ecea3ec53f0dff51767e24003ec8328",
+    "stato": "eseguito",
+    "uscita": "Chiudi la porta",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-carattere-base": {
+    "impronta": "f0b24be26e972c472cb96c62368f985e9a37a232f4b040b71aa5d3dbdf0a1b2e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-collegamento": {
+    "impronta": "72def1eabf0d49a410b8ee388629c58efc7c970c32c0569a4535e0f2a92ea023",
+    "stato": "eseguito",
+    "uscita": "<p>Sito: <a href=\"https://example.com\">example.com</a></p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-patch": {
+    "impronta": "5dcd8cf5f1e68b3161d83e671d3a3ff09f371b50b9b588b805bf46f08966debc",
+    "stato": "eseguito",
+    "uscita": "Gentile Anna Bianchi, il tuo numero è 333 000 0101.",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-docx-proprieta": {
+    "impronta": "5e87b7d785c5ae055cc9af7c3beb12c1343ab6c6b25cf025df28fa692c84ed0b",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-testo": {
+    "impronta": "5673c79afdd59e3856266f416d03a9933c68f3371275c1aa84c03ae988d11c16",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova\ntrue 0 avvisi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-html": {
+    "impronta": "985c90f64470bbc6047b28d86661397e39c6538ff982c4b3b71083728da9b7ae",
+    "stato": "eseguito",
+    "uscita": "<p>Rubrica di prova</p><p>La rubrica del Prontuario Pratico contiene <strong>otto contatti</strong> divisi in tre gruppi\n<p><em>Documento generato per le prove degli esempi.</em></p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-stylemap": {
+    "impronta": "7e073103d10f4ef8497e019439243d9d27d79a4e80f2f88d2d747c758ec77651",
+    "stato": "eseguito",
+    "uscita": "<h1 class=\"titolo\">Rubrica di prova</h1>\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-messaggi": {
+    "impronta": "d80306d2f3466f6df1194f226b24211dbb6e40afe2ba97b06292083f6d4eb7d4",
+    "stato": "eseguito",
+    "uscita": "warning - Unrecognised paragraph style: 'Title' (Style ID: Title)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-titoli": {
+    "impronta": "271f002be19f140e6b5f5edb4028e4da066aa31f853a7cc3c4f4838a1cde6bd3",
+    "stato": "eseguito",
+    "uscita": "[ 'Contatti', 'Chiamate' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-tabella": {
+    "impronta": "f984c357a97a8cf0b89ef7ea2a3e23c925d5d7931d1adde2437a2b2cf305be63",
+    "stato": "eseguito",
+    "uscita": "9 [ 'Anna Bianchi', '333 000 0101', 'anna@example.com', 'Roma' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-mammoth-immagini": {
+    "impronta": "9f1c2eca7587375bc157e262662126a882dc937f0670d6921d119a2ce50e34d3",
+    "stato": "eseguito",
+    "uscita": "<p><img src=\"immagine.png\" /></p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-crea": {
+    "impronta": "a2fb2d5cd600ec034379b5f8286645f1faef266ebe8f9d0566a001da076bb783",
+    "stato": "eseguito",
+    "uscita": "Ciao dal Prontuario",
+    "avvisi": "voce.cs(13,19): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-apri": {
+    "impronta": "ff7972501a575ecde6d18842b2cd520fa09412f5ac961fbe81bb58f753627a0b",
+    "stato": "eseguito",
+    "uscita": "8 paragrafi, 1 tabella",
+    "avvisi": "voce.cs(7,13): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-leggi": {
+    "impronta": "62500ce0b5df0b1a8c35f7d6a4edc089ef1d7708765edda22411b1ae4411c4d0",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova\nTitle: 1\n-: 2\nHeading1: 2\nListBullet: 3",
+    "avvisi": "voce.cs(7,17): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-leggi-tabella": {
+    "impronta": "a7ad688d93ae886afb24b3e09a0edba38ff9b8afd0dedb9d6057d1a80c46d4f8",
+    "stato": "eseguito",
+    "uscita": "Nome | Telefono | Email | Città\nAnna Bianchi | 333 000 0101 | anna@example.com | Roma\nMarco Conti | 333 000 0102 | marco@example.com | Milano",
+    "avvisi": "voce.cs(7,15): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-titolo": {
+    "impronta": "b5b3cd119cc6ee68e0df1406fadc78e1fad312008e4cd86f49683835b26d4998",
+    "stato": "eseguito",
+    "uscita": "Appendice",
+    "avvisi": "voce.cs(8,13): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-formato": {
+    "impronta": "b8702f099fe3b0e37930b270604871e5ef52f6cdb8c4c1363843ceddbba35651",
+    "stato": "eseguito",
+    "uscita": "Nome: Anna Bianchi (2 run)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-allinea": {
+    "impronta": "41da5f1ce07901ec3e9c0c277ec8928d6231f31f0fd1b282198fe8b24fe9ff11",
+    "stato": "eseguito",
+    "uscita": "center",
+    "avvisi": "voce.cs(10,19): warning CS8604: Possible null reference argument for parameter 'value' in 'EnumValue<JustificationValues>.implicit operator string?(EnumValue<JustificationValues> value)'.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-elenco": {
+    "impronta": "aa682a1bc78b662b22549f965c0fa0a9d0e87ce66329014531973f57065dd1c8",
+    "stato": "eseguito",
+    "uscita": "4",
+    "avvisi": "voce.cs(8,13): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-tabella": {
+    "impronta": "39c484e9405c644485a6e04e622490d9fe34dd29508a49cab450d1ce2bb70cec",
+    "stato": "eseguito",
+    "uscita": "2",
+    "avvisi": "voce.cs(13,1): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-interruzione": {
+    "impronta": "d523e9c3c44c3d0a1abf236705bb44be2a372a43c62cf2b6875ebb66a2a1b62b",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-margini": {
+    "impronta": "9a59a428df68592cc8a46fba539b24557b70f3340340b0bba6c167c36ab43ca0",
+    "stato": "eseguito",
+    "uscita": "landscape",
+    "avvisi": "voce.cs(9,19): warning CS8604: Possible null reference argument for parameter 'value' in 'EnumValue<PageOrientationValues>.implicit operator string?(EnumValue<PageOrientationValues> value)'.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-intestazione": {
+    "impronta": "19f50621875782921e52d3bd4413e6f742df1682edf2cb63b1828f53c6a74daf",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-stile": {
+    "impronta": "e5d30755d3e79f8f36c75c4287f2d61a1a99cef79778da9e02fe875884c72ac5",
+    "stato": "eseguito",
+    "uscita": "Avviso",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-sostituisci": {
+    "impronta": "6edac02690bdb50067438063bbac2156ca77b5ca3a3fd4165a90fd896752851f",
+    "stato": "eseguito",
+    "uscita": "Agenda di prova",
+    "avvisi": "voce.cs(8,13): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-word-immagine": {
+    "impronta": "845b7b9d7b598628397a075b428d2e78a5dbff69559b5d0d5967c6a0c4f4a7ce",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-crea": {
+    "impronta": "c7455e8a79167b30d0aa47a94f7892dea87b0190bd540d9cb58eb9b269d5aad3",
+    "stato": "eseguito",
+    "uscita": "Ciao dal Prontuario",
+    "avvisi": "2026-12-05T21:25:40.728553400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-apri": {
+    "impronta": "1420f047caa393d14ad5d3b708fb5b393021a8b2c44f7dc857d5c179ce08515d",
+    "stato": "eseguito",
+    "uscita": "8 paragrafi, 1 tabella",
+    "avvisi": "2026-12-05T21:25:42.101036600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-leggi": {
+    "impronta": "001fc181347d70c36329e2f4954f0df52d3f4b396068e84e007c7baaa8a9873b",
+    "stato": "eseguito",
+    "uscita": "Title | Rubrica di prova\nHeading1 | Contatti\nHeading1 | Chiamate",
+    "avvisi": "2026-12-05T21:25:42.851550800Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-leggi-tabella": {
+    "impronta": "4e461398f089a82523c27a0eb6eedd4f5c63090747acd85f9199c57a2fe5c290",
+    "stato": "eseguito",
+    "uscita": "Nome | Telefono | Email | Città\nAnna Bianchi | 333 000 0101 | anna@example.com | Roma\nMarco Conti | 333 000 0102 | marco@example.com | Milano",
+    "avvisi": "2026-12-05T21:25:42.458040600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-titolo": {
+    "impronta": "955e6e57ebdd1107f7260bd9fb838240700f84cf14a4bb60a64fa5afb7e8123c",
+    "stato": "eseguito",
+    "uscita": "Heading1 | Appendice",
+    "avvisi": "2026-12-05T21:25:43.439122400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-formato": {
+    "impronta": "95ce35f7227592e68252342e6a40fc40b213d94c043eb94f495377a88bd84680",
+    "stato": "eseguito",
+    "uscita": "true C00000 14",
+    "avvisi": "riga 12: warning: [deprecation] getFontSize() in XWPFRun has been deprecated\n    System.out.println(run.isBold() + \" \" + run.getColor() + \" \" + run.getFontSize());\n                                                                      ^\n1 warning\n2026-12-05T21:25:44.617640500Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-allinea": {
+    "impronta": "cacd39c6ed1ebbd78d6512657d43ce7c8d4e5871e50e7dcff78f5958f4b0242c",
+    "stato": "eseguito",
+    "uscita": "CENTER",
+    "avvisi": "2026-12-05T21:25:45.140484600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-tabella": {
+    "impronta": "32779f56bf952bdc51e3994ae67abe2d489f40d93ab3bb74a1f8b7c0b81e25e8",
+    "stato": "eseguito",
+    "uscita": "2 righe",
+    "avvisi": "2026-12-05T21:25:44.739747300Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-immagine": {
+    "impronta": "f30558e2607a7331dad0a3e44776d8240881615147442c25ff3ac54303352d53",
+    "stato": "eseguito",
+    "uscita": "1",
+    "avvisi": "riga 6: warning: [deprecation] addPicture(InputStream,int,String,int,int) in XWPFRun has been deprecated\n    doc.createParagraph().createRun().addPicture(\n                                     ^\n1 warning\n2026-12-05T21:25:44.851771700Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-interruzione": {
+    "impronta": "5f604512c649171eb98694f567e679a57b8e6578086459d6748b0227a8ce0020",
+    "stato": "eseguito",
+    "uscita": "1",
+    "avvisi": "2026-12-05T21:25:45.039627600Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-intestazione": {
+    "impronta": "f92e22497eaff3265c2c5629f8c94ba91c5bb4054b662384f969cf30c6fa6b47",
+    "stato": "eseguito",
+    "uscita": "Rubrica del Prontuario",
+    "avvisi": "2026-12-05T21:25:46.291917100Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-sostituisci": {
+    "impronta": "d85c0d35f16499e1007eaf36ef86fedde3c9524d10283ac50bfb4dc155a1c4b2",
+    "stato": "eseguito",
+    "uscita": "Agenda di prova",
+    "avvisi": "2026-12-05T21:25:46.525700Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xwpf-proprieta": {
+    "impronta": "ad76f3329b2dab962b889b369b2e11a58148575d24bc2056f75c5b4c0fe5a9a6",
+    "stato": "eseguito",
+    "uscita": "Rubrica - Prontuario Pratico",
+    "avvisi": "2026-12-05T21:25:45.482483700Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-crea": {
+    "impronta": "867d5f6c3a2978ead318ba9b6782a0616256aa7f82c1a084c0e5f9d8f860c86e",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-apri": {
+    "impronta": "bc3cd05fea3866caed9399af7a7a5f02aa126b514cb2e7a42ddba60c64456294",
+    "stato": "eseguito",
+    "uscita": "Title Slide | Rubrica di prova\nTitle and Content | I gruppi\nTitle Only | Contatti",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-layout": {
+    "impronta": "4c0543a5dda1bc80838c1981c04759957e2b359cc2b79e3cd94fda7c10356104",
+    "stato": "eseguito",
+    "uscita": "0 Title Slide\n1 Title and Content\n2 Section Header\n3 Two Content\n4 Comparison\n5 Title Only\n6 Blank\n7 Content with Caption\n8 Picture with Caption\n9 Title and Vertical Text\n10 Vertical Title and Text\n[0, 1, 10, 11, 12]",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-diapositiva": {
+    "impronta": "4364113b9e3a50b81d7e4ef955ca71cb551b4930570a33a8de5df40be0bd2ae7",
+    "stato": "eseguito",
+    "uscita": "['Famiglia', 'Amici', 'Lavoro']",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-testo": {
+    "impronta": "9701ecad0755435c950ede3273fddd8dfaa795c7641d96feb447fecc163b8841",
+    "stato": "eseguito",
+    "uscita": "Chiamare Anna entro venerdì 2",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-formato": {
+    "impronta": "71898797d42e7db062b5e94bf98f91f43196546beca0a001c74ce095afc9de43",
+    "stato": "eseguito",
+    "uscita": "28.0 CENTER (2)",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-immagine": {
+    "impronta": "73203ddaa184d78b632bc94602a81aa24799e066e0f4666a48d5397d0c0e1cd0",
+    "stato": "eseguito",
+    "uscita": "PICTURE (13) 5",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-tabella": {
+    "impronta": "f4b50bcf98fba98bdd007bfb4ddbf70b34ccd40b92ba5573702767368408a6fd",
+    "stato": "eseguito",
+    "uscita": "3 Milano",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-grafico": {
+    "impronta": "b4e7f9e73d30d4c7be533c2ccfa0edc8438585629c913e22c5fd98584f2d8773",
+    "stato": "eseguito",
+    "uscita": "COLUMN_CLUSTERED (51) ['Famiglia', 'Amici', 'Lavoro']",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-forma": {
+    "impronta": "19289a40e86f8f2046bd95f03da5e4a520b12f8f06d142154f4478729dad7543",
+    "stato": "eseguito",
+    "uscita": "1F3864 Famiglia",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-sfondo": {
+    "impronta": "d7eb1d10f76529998427a684080f1a6ddd702db5cc354df7e37629a995ccf2a9",
+    "stato": "eseguito",
+    "uscita": "F2F2F2",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-dimensione": {
+    "impronta": "2d0c6128210ffcc22fc32db7b05862ee1908b7553ae87d6d28b1f691e712fcdb",
+    "stato": "eseguito",
+    "uscita": "33.9 19.1",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-note": {
+    "impronta": "0e6c4cd2e312692e1a0c46df4264a9ca54540e25e8289f0c3d6d8fadb0d99e25",
+    "stato": "eseguito",
+    "uscita": "True - Tre gruppi: Famiglia, Amici, Lavoro.\nTrue",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-leggi": {
+    "impronta": "92e274e005f1a322d693306cc9c75b911847ed7c955fd06cda3544faf8a6fcac",
+    "stato": "eseguito",
+    "uscita": "1 Title 1 | Rubrica di prova\n1 Subtitle 2 | Prontuario Pratico\n2 Title 1 | I gruppi\n2 Content Placeholder 2 | Famiglia / Amici / Lavoro\n3 Title 1 | Contatti",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-leggi-tabella": {
+    "impronta": "4d2d8cc4a1485b3c0fc596ff9fd6476f3e1f4da7c4278b721f439acf28d9dd11",
+    "stato": "eseguito",
+    "uscita": "['Nome', 'Telefono', 'Città']\n['Anna Bianchi', '333 000 0101', 'Roma']\n['Marco Conti', '333 000 0102', 'Milano']",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-sostituisci": {
+    "impronta": "56e5766cf0d835777797ff9357780ed62652b695323526b49676d3d6078b91f3",
+    "stato": "eseguito",
+    "uscita": "['Parenti', 'Amici', 'Lavoro']",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-pptx-elimina-diapositiva": {
+    "impronta": "f28aec14d8a7a565051a8105cfa7a71102a7d5cd52428d1570d5bfd3e1850147",
+    "stato": "eseguito",
+    "uscita": "2 I gruppi",
+    "strumento": "Python 3.13.17 + pptx 1.0.2",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-crea": {
+    "impronta": "b5123718d0583c0fc5e93962e80df260086c1b132484b191d0bb561b094bba6d",
+    "stato": "eseguito",
+    "uscita": "2 diapositive",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-testo": {
+    "impronta": "9baf0654fea1b94e8b8f646bb4cc9e976d3310eb25e4ac48502c468ca9661e66",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-elenco": {
+    "impronta": "5b3c4d8143feb30be8695d94e58b511254f46af98bb03c413ce71bd74b9f74a9",
+    "stato": "eseguito",
+    "uscita": "3 punti",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-formato": {
+    "impronta": "9343d0233059b7b5ffc87cce0a8224db8c769507e812b845a637ce811e979847",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-immagine": {
+    "impronta": "fa9809f274e9785c0db2b3194aa95ec6470fbfffdfa910364a34a9db94cf2580",
+    "stato": "eseguito",
+    "uscita": "1 immagine",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-tabella": {
+    "impronta": "a2bc0bd2708fb841797768a4a66a7288c9f6931994c50b77d39a00a6d4359094",
+    "stato": "eseguito",
+    "uscita": "3 righe",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-grafico": {
+    "impronta": "60a61e8229bece72d5669e8a7598435ec93e455ae32011b9aca291c418d2b164",
+    "stato": "eseguito",
+    "uscita": "1 grafico",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-forma": {
+    "impronta": "338cc3bb54e8883adc7a540b9a718ce849bb6ecc9fcbfd6d898112e29b089fe1",
+    "stato": "eseguito",
+    "uscita": "roundRect",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-note": {
+    "impronta": "7c23034e7963e637d82e281112d756342d76a41371fa647c6edece7322394bd1",
+    "stato": "eseguito",
+    "uscita": "1 pagina di note",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.js-pptx-sfondo": {
+    "impronta": "186190ec85e5e1500e514acefb14f96f0df824072bc41ff3273a3d95795c166c",
+    "stato": "eseguito",
+    "uscita": "screen4x3 9144000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "office.cs-pptx-apri": {
+    "impronta": "1ea280994305e097d583b02faa117030cbcabe13cb942e774a80145aad0d7c6e",
+    "stato": "eseguito",
+    "uscita": "3 diapositive\n3",
+    "avvisi": "voce.cs(8,19): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-pptx-leggi": {
+    "impronta": "44467d0543fef4260d7d6b922269ab5d67987063f96449b6dcfd1557b2b24a7c",
+    "stato": "eseguito",
+    "uscita": "Rubrica di prova / Prontuario Pratico\nI gruppi / Famiglia / Amici\nContatti / Nome / Telefono",
+    "avvisi": "voce.cs(9,17): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-pptx-crea": {
+    "impronta": "3f58123527f2ba5e8df7fedfe692743c922e91c7e8ad417a60eef56c836e0fca",
+    "stato": "eseguito",
+    "uscita": "Agenda 2027",
+    "avvisi": "voce.cs(10,5): warning CS8602: Dereference of a possibly null reference.\nvoce.cs(14,19): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.cs-pptx-testo": {
+    "impronta": "225766829e209cb7c68850f42e0c9b7f157ea30e2a84c30d60ee513396adaf52",
+    "stato": "eseguito",
+    "uscita": "1",
+    "avvisi": "voce.cs(10,27): warning CS8602: Dereference of a possibly null reference.\nvoce.cs(14,67): warning CS8602: Dereference of a possibly null reference.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/3",
+    "quando": "2026-12-05"
+  },
+  "office.java-xslf-crea": {
+    "impronta": "c0aa588b5f3c521fbfed4fb5a57ebd946f499a75ae9ced8f37f34e8086cd9c0c",
+    "stato": "eseguito",
+    "uscita": "1 diapositiva",
+    "avvisi": "2026-12-05T21:25:46.410131400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xslf-apri": {
+    "impronta": "c502239f9ecde2bb7369a4a5d411b5c6468c71f577edc144856cad05b3a7b307",
+    "stato": "eseguito",
+    "uscita": "1 Title Slide\n2 Title and Content\n3 Title Only",
+    "avvisi": "2026-12-05T21:25:46.598181400Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xslf-leggi": {
+    "impronta": "0a3505c9d1f2a5200b9d628555e6c4e0705e55a9391eb4e7ad6a7ceb426e32a7",
+    "stato": "eseguito",
+    "uscita": "Title 1 | I gruppi\nContent Placeholder 2 | Famiglia / Amici / Lavoro",
+    "avvisi": "2026-12-05T21:25:46.721180700Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.java-xslf-immagine": {
+    "impronta": "0a5c8fddcf4f4bdf72786028d378cb09e1b800e791aceaad6734afac0e33f660",
+    "stato": "eseguito",
+    "uscita": "1 immagine",
+    "avvisi": "2026-12-05T21:25:46.937807500Z main ERROR Log4j API could not find a logging provider.",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/2",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-aggiorna-campi": {
+    "impronta": "f3d667bf21bc03d21e268003f5f08b180f58c75895f4f71f4c29800cbfba843b",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-stile-inesistente": {
+    "impronta": "f5c4e10374f6d8077512765eb94deef5b14028e2a89b7d76305ae3d14a42d179",
+    "stato": "eseguito",
+    "uscita": "\"no style with name 'Titolo 1'\"\n['Heading 1', 'Heading 2', 'Heading 3']",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "office.py-docx-doc-vecchio": {
+    "impronta": "0df5f46c6f1eb005e13645864c85826aa9634c55926d42fb6880256bb9485e41",
+    "stato": "eseguito",
+    "uscita": "non è un .docx: Package not found at 'vecchio.doc'",
+    "strumento": "Python 3.13.17 + docx 1.2.0",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

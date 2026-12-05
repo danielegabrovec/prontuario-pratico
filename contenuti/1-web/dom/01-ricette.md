@@ -69,7 +69,7 @@ console.log(visibili.map((voce) => voce.textContent).join(', '))
 Anna Bianchi, Giulia Amato
 ```
 
-## Tema scuro con salvataggio {#ricetta-tema-scuro}
+## Creare un tema chiaro e scuro con salvataggio {#ricetta-tema-scuro}
 tipo: ricetta
 cosa: Un pulsante alterna tema chiaro e scuro con una classe sulla pagina e ricorda la scelta in `localStorage`.
 cerca: dark mode tema scuro chiaro preferenza salvare classList toggle
@@ -134,7 +134,7 @@ scuro scuro
 true chiaro
 ```
 
-## Finestra modale di conferma {#ricetta-modale}
+## Creare una finestra modale di conferma {#ricetta-modale}
 tipo: ricetta
 cosa: Una finestra modale con `<dialog>`: si apre con `showModal`, si chiude con un pulsante e restituisce la scelta.
 cerca: modal dialog popup conferma showModal returnValue overlay
@@ -203,7 +203,7 @@ Aperta: true
 Scelta: elimina
 ```
 
-## Schede con una sola scheda attiva {#ricetta-schede}
+## Creare schede con un solo pannello visibile {#ricetta-schede}
 tipo: ricetta
 cosa: Un gruppo di pulsanti mostra un solo pannello alla volta e segna la scheda attiva con `aria-pressed`.
 cerca: tab schede pannelli tabs attiva nascondere aria
@@ -270,7 +270,7 @@ console.log(document.querySelector('#due').hidden, document.querySelector('#uno'
 false true
 ```
 
-## Contatore con più e meno {#ricetta-contatore}
+## Creare un contatore con più e meno {#ricetta-contatore}
 tipo: ricetta
 cosa: Due pulsanti cambiano un numero mostrato nella pagina: lo stato sta in una variabile, la pagina lo riflette.
 cerca: counter incrementa decrementa pulsanti numero stato click
@@ -442,7 +442,7 @@ console.log(`${elenco.children.length}: ${[...elenco.children].map((li) => li.te
 2: Anna (Roma), Marco (Milano)
 ```
 
-## Lista di cose da fare {#ricetta-todo}
+## Creare una lista di cose da fare {#ricetta-todo}
 tipo: ricetta
 cosa: Aggiungi voci da un form e rimuovile con un solo ascoltatore sulla lista, anche per quelle create dopo.
 cerca: todo lista attività aggiungere eliminare form delegazione
@@ -865,7 +865,7 @@ console.log([...corpo.rows].map((riga) => riga.cells[0].textContent).join(', '))
 Anna, Davide, Marco
 ```
 
-## Grafico a barre su canvas {#ricetta-grafico-barre}
+## Disegnare un grafico a barre su canvas {#ricetta-grafico-barre}
 tipo: ricetta
 cosa: Disegna un grafico a barre con `fillRect`, scalando i valori sull’altezza del canvas.
 cerca: grafico chart barre canvas fillRect istogramma dati

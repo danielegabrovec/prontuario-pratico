@@ -89,7 +89,7 @@ export default function App() {
 sintassi: <Contesto value={{ dato, funzione }}>
 cosa: Lo stato sta nel componente che fa da Provider; nel valore metti sia il dato sia la funzione per cambiarlo.
 cerca: contesto stato useState dati funzioni azioni provider condividere modificare
-livello: medio
+livello: base
 vedi: react.contesto-memo
 
 ```jsx
@@ -112,7 +112,7 @@ export default function App() {
 sintassi: function useTema() { return useContext(TemaContesto) }
 cosa: Un hook `useTema` nasconde `useContext` e può avvisare, con un errore chiaro, se manca il Provider.
 cerca: custom hook useTema errore Provider mancante wrapper contesto incapsulare
-livello: medio
+livello: base
 
 Così gli altri file non importano il contesto, solo l’hook.
 
@@ -176,7 +176,7 @@ export default function App() {
 sintassi: const valore = useMemo(() => ({ … }), [dipendenze])
 cosa: Un oggetto scritto nel `value` è nuovo a ogni disegno: con `useMemo` i componenti che leggono il contesto non si ridisegnano senza motivo.
 cerca: useMemo valore stabile render inutili oggetto nuovo prestazioni Provider consumatori
-livello: avanzato
+livello: medio
 
 Con il compilatore di React la memoizzazione manuale spesso non serve.
 
@@ -200,7 +200,8 @@ export default function App() {
 ## Separare i dati dalle azioni {#contesto-separato}
 cosa: Con un contesto per i dati e uno per le funzioni, chi usa solo le funzioni non si ridisegna quando i dati cambiano.
 cerca: contesto dati azioni dispatch separare render inutili split ottimizzare
-livello: avanzato
+livello: medio
+vedi: react.reducer-contesto
 
 Le funzioni nel contesto delle azioni devono restare identiche: crea l’oggetto con `useMemo` e dipendenze vuote.
 
@@ -225,7 +226,7 @@ export default function App() {
 sintassi: const valore = use(Contesto)
 cosa: `use` legge un contesto come `useContext`, ma si può chiamare dopo un `return` anticipato o dentro una condizione.
 cerca: use hook condizionale contesto React 19 dopo return if leggere
-livello: avanzato
+livello: medio
 da: React 19
 
 `useContext` non può stare dopo un `return` o in un `if`.
@@ -298,4 +299,32 @@ import { createContext } from 'react'
 
 export const TemaContesto = createContext('chiaro')
 TemaContesto.displayName = 'Tema'
+```
+
+## Cambiare la lingua con un contesto {#contesto-lingua}
+sintassi: const { lingua, cambia } = useContext(Lingua)
+cosa: I testi stanno in un dizionario per lingua; il contesto tiene la lingua scelta e la funzione per cambiarla, così ogni componente legge il testo giusto senza props.
+cerca: lingua traduzione i18n internazionalizzazione multilingua locale dizionario testi it en cambia lingua
+livello: medio
+prova: esegui
+vedi: react.contesto-stato, react.contesto-hook
+
+Per un’app grande esistono librerie come `react-i18next`; per poche lingue questo schema è sufficiente.
+
+```jsx
+import { createContext, useContext, useState } from 'react'
+
+const testi = { it: 'Ciao Anna', en: 'Hello Anna' }
+const Lingua = createContext('it')
+const Saluto = () => <p>{testi[useContext(Lingua)]}</p>
+
+export default function App() {
+  const [lingua, setLingua] = useState('it')
+  return (
+    <Lingua value={lingua}>
+      <Saluto />
+      <button onClick={() => setLingua(lingua === 'it' ? 'en' : 'it')}>{lingua}</button>
+    </Lingua>
+  )
+}
 ```

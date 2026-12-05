@@ -1,0 +1,26 @@
+[package]
+name = "prove-db"
+version = "0.0.0"
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+# Catalogo dbcodice (Rust): sqlx (SQLite, PostgreSQL, MySQL), SeaORM, tokio-postgres, postgres,
+# MongoDB e Redis (questi ultimi due si compilano soltanto).
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+tokio.workspace = true
+futures.workspace = true
+tempfile.workspace = true
+sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite", "postgres", "mysql", "chrono", "uuid", "json", "migrate", "macros"] }
+sea-orm = { version = "2", features = ["sqlx-sqlite", "sqlx-postgres", "runtime-tokio-native-tls", "macros", "with-chrono", "with-json", "with-uuid"] }
+tokio-postgres = { version = "0.7", features = ["with-chrono-0_4", "with-serde_json-1", "with-uuid-1"] }
+postgres = "0.19"
+mongodb = "3"

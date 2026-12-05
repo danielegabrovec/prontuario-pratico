@@ -9,7 +9,7 @@ sintassi: emettitore.on('nome', funzione) · emettitore.emit('nome', …dati)
 cosa: `on` registra una funzione che parte ogni volta che `emit` lancia l’evento con quel nome; i dati extra arrivano come argomenti.
 cerca: EventEmitter on emit evento listener ascoltatore observer publish subscribe
 livello: base
-vedi: node.emitter-once, node.emitter-classe
+vedi: node.emitter-once, node.emitter-classe, js.pattern-emitter-node
 
 ```js
 import { EventEmitter } from 'node:events'
@@ -123,7 +123,7 @@ ciao
 false 0
 ```
 
-## Una classe che emette eventi {#emitter-classe}
+## Far emettere eventi a una classe {#emitter-classe}
 sintassi: class Nome extends EventEmitter
 cosa: Estendere `EventEmitter` permette a un oggetto di avvisare gli altri quando cambia qualcosa.
 cerca: extends classe oggetto emitter eventi custom osservatore notifica ereditare
@@ -234,6 +234,7 @@ console.log((await readFile('registro.txt', 'utf8')).split('\n').length - 1, 'ri
 sintassi: createReadStream(percorso, { encoding, highWaterMark })
 cosa: Legge il file un blocco alla volta senza caricarlo tutto in memoria; `highWaterMark` è la dimensione del blocco in byte.
 cerca: createReadStream blocchi chunk highWaterMark leggere grande file stream encoding
+concetto: file.leggi-blocchi
 livello: medio
 vedi: node.leggi-righe
 

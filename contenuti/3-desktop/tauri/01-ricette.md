@@ -4,7 +4,7 @@ titolo: Ricette pronte
 intro: Compiti completi di un’app Tauri: comandi, impostazioni, progressi, stato, finestre, menu, database ed esportazione.
 ---
 
-## Comando Rust chiamato dalla pagina con risultato {#ricetta-comando}
+## Chiamare un comando Rust e ricevere un risultato {#ricetta-comando}
 tipo: ricetta
 cosa: Un comando Rust calcola le statistiche della rubrica e la pagina le riceve come oggetto tipizzato.
 cerca: invoke comando risultato struct serde statistiche frontend backend esempio completo
@@ -290,7 +290,7 @@ pub fn run() {
 }
 ```
 
-## Rubrica in memoria con stato condiviso {#ricetta-rubrica-stato}
+## Tenere una rubrica in memoria con lo stato {#ricetta-rubrica-stato}
 tipo: ricetta
 cosa: Tre comandi (elenca, aggiungi, elimina) condividono una rubrica protetta da un `Mutex`.
 cerca: Mutex State manage rubrica crud elenco aggiungi elimina memoria stato condiviso contatti
@@ -381,7 +381,7 @@ pub fn run() {
 }
 ```
 
-## Database SQLite con il plugin sql {#ricetta-sqlite}
+## Usare un database SQLite con il plugin sql {#ricetta-sqlite}
 tipo: ricetta
 cosa: Lo schema nasce con una migrazione nel Rust e la pagina inserisce e legge i contatti con SQL.
 cerca: sqlite plugin-sql migrazioni database locale contatti insert select persistenza dati
@@ -450,7 +450,7 @@ pub fn run() {
 }
 ```
 
-## Finestra secondaria con i dettagli di un contatto {#ricetta-finestra-dettaglio}
+## Aprire una finestra secondaria con i dettagli {#ricetta-finestra-dettaglio}
 tipo: ricetta
 cosa: Un comando apre una seconda finestra con i dettagli; se esiste già, la porta in primo piano e le manda il nuovo contatto.
 cerca: finestra secondaria dettaglio WebviewWindowBuilder emit_to get_webview_window query string label
@@ -515,7 +515,7 @@ pub fn run() {
 }
 ```
 
-## Menu dell’app che manda azioni alla pagina {#ricetta-menu-azioni}
+## Mandare le azioni del menu alla pagina {#ricetta-menu-azioni}
 tipo: ricetta
 cosa: Il menu File ha «Nuovo contatto» ed «Esporta CSV»: un clic manda alla pagina un evento con il nome dell’azione.
 cerca: menu applicazione on_menu_event emit azioni File Modifica SubmenuBuilder listen evento menu
@@ -587,7 +587,7 @@ pub fn run() {
 }
 ```
 
-## App che resta attiva nella tray alla chiusura {#ricetta-tray}
+## Tenere l’app attiva nella tray alla chiusura {#ricetta-tray}
 tipo: ricetta
 cosa: Chiudendo la finestra l’app si nasconde; dalla icona nella tray si riapre o si esce.
 cerca: tray nascondere chiusura finestra icona area notifica esci riapri prevent_close sfondo background
@@ -663,7 +663,7 @@ pub fn run() {
 }
 ```
 
-## Errori tipizzati dal comando alla pagina {#ricetta-errori}
+## Mandare alla pagina errori tipizzati {#ricetta-errori}
 tipo: ricetta
 cosa: Un enum di errori serializzato come oggetto `{ tipo, dettaglio }` permette alla pagina di distinguere i casi senza leggere il testo.
 cerca: errori enum thiserror serde tag content catch tipo dettaglio discriminated union validazione
@@ -820,7 +820,7 @@ pub fn run() {
 }
 ```
 
-## Ricerca con risultati inviati su un canale {#ricetta-canale-ricerca}
+## Inviare i risultati di una ricerca su un canale {#ricetta-canale-ricerca}
 tipo: ricetta
 cosa: Il comando manda alla pagina ogni contatto trovato appena lo trova e un messaggio finale con il totale.
 cerca: Channel ricerca streaming risultati progressivi enum tag content onmessage ipc invio continuo
@@ -901,8 +901,9 @@ pub fn run() {
 tipo: ricetta
 cosa: Se l’utente lancia l’app una seconda volta, la nuova copia si chiude e la finestra già aperta viene portata in primo piano.
 cerca: single-instance istanza singola plugin seconda copia avvio doppio set_focus argomenti duplicato
+concetto: web.istanza-unica
 livello: medio
-vedi: tauri.plugin-registrare, tauri.finestra-trova
+vedi: tauri.plugin-registrare, tauri.finestra-trova, electron.ricetta-istanza-unica
 
 ### 1. Aggiungere il plugin
 cosa: Il plugin è solo per desktop.

@@ -144,7 +144,7 @@ cosa: `queue.Queue` è una coda sicura tra thread: uno inserisce con `put`, l’
 cerca: queue coda produttore consumatore canale messaggi thread put get
 concetto: asincrono.canale
 livello: medio
-vedi: py.asyncio-queue
+vedi: py.asyncio-queue, py.thread-priorityqueue
 
 Un valore speciale come `None` segnala al consumatore che il lavoro è finito.
 
@@ -249,7 +249,7 @@ cosa: `gather` le fa girare in contemporanea e restituisce la lista dei risultat
 cerca: gather insieme parallelo concorrenza attendere tutte coroutine risultati lista
 concetto: asincrono.attendi-tutte
 livello: base
-vedi: py.asyncio-gather-errori, py.asyncio-taskgroup
+vedi: py.asyncio-gather-errori, py.asyncio-taskgroup, py.asyncio-as-completed
 
 ```python
 import asyncio
@@ -420,6 +420,7 @@ cosa: `cancel()` chiede al task di fermarsi: dentro di lui scatta `CancelledErro
 cerca: cancel annullare task CancelledError interrompere fermare coroutine
 concetto: asincrono.annulla
 livello: avanzato
+vedi: py.asyncio-task-esito
 
 `CancelledError` non deriva da `Exception`: un `except Exception` non lo ferma, come è giusto.
 
@@ -470,7 +471,7 @@ fatto
 ## Capire il GIL e i thread liberi di Python 3.13 {#gil-nota}
 sintassi: sys._is_gil_enabled()
 cosa: Il GIL fa eseguire un solo thread alla volta il codice Python; Python 3.13 offre una build sperimentale senza GIL, con la quale i thread possono usare più core.
-cerca: gil global interpreter lock free-threading no-gil thread core pep 703
+cerca: gil global interpreter lock free-threading no-gil thread core pep 703 python3.13t _is_gil_enabled
 livello: avanzato
 da: Python 3.13
 uscita: varia

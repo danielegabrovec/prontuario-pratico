@@ -29,6 +29,14 @@
 //   slint     rust          → slint.mjs    (cargo, pacchetto prove-slint, piattaforma senza finestre)
 //   pyside, tkinter: python.mjs con il preludio senza finestre · aspnet: csharp.mjs
 //
+// Ondata 7 (regole per gli autori: _lavoro/PROVE-DOCUMENTI.md): cataloghi multilingua pdf, excel, office,
+//   xml, immagini, archivi, md (File e documenti), numpy, pandas, pytorch (Dati e IA) e dbcodice: nessun
+//   adattatore nuovo, ma gli adattatori python, js, ts, csharp, java, go, rust, bash, powershell, c e cpp
+//   copiano i file campione (prova-ambiente/campioni) nella cartella dell'esempio, hanno le librerie locali
+//   (venv Python, npm, NuGet in prova-ambiente/nuget, jar in java/lib, modulo Go, crate in rust-doc) e,
+//   se il codice nomina DATABASE_URL, MARIADB_* o MONGODB_URI, ricevono il server (database.mjs).
+//   `markdown` e gli altri linguaggi senza adattatore restano «doc».
+//
 // (*) va nel browser un esempio js del catalogo dom, oppure con un blocco `html prepara` o
 //     `css prepara`, oppure che usa document, window, localStorage, sessionStorage,
 //     indexedDB, customElements, HTMLElement, requestAnimationFrame o alert (commenti esclusi).

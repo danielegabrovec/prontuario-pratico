@@ -4,7 +4,7 @@ titolo: File e cartelle
 intro: Leggere e scrivere con fstream, e gestire file, cartelle e percorsi con std::filesystem.
 ---
 
-## Scrivere un file di testo {#file-scrivi}
+## Scrivere un file {#file-scrivi}
 sintassi: std::ofstream f("nome.txt"); f << testo;
 cosa: `std::ofstream` apre il file in scrittura e lo svuota se esiste già. Si scrive con `<<` come su `cout` e il file si chiude da solo alla fine dello scope.
 cerca: ofstream fstream scrivere salvare file testo sovrascrivere flusso output
@@ -31,7 +31,7 @@ std::println("primo contatto: {}", riga);
 primo contatto: Anna Bianchi
 ```
 
-## Leggere un file intero in una stringa {#file-leggi-tutto}
+## Leggere un file intero {#file-leggi-tutto}
 sintassi: std::string testo{std::istreambuf_iterator<char>(f), {}};
 cosa: Costruire la stringa da una coppia di iteratori sul buffer legge l’intero file in un colpo solo. In alternativa copi `f.rdbuf()` in uno `std::stringstream`.
 cerca: leggere file intero stringa ifstream istreambuf_iterator rdbuf stringstream contenuto
@@ -132,7 +132,7 @@ if (!f.is_open()) {
 impossibile aprire manca.txt
 ```
 
-## Scrivere dati binari {#file-scrivi-binario}
+## Scrivere un file binario {#file-scrivi-binario}
 sintassi: std::ofstream f(nome, std::ios::binary); f.write(const char*, byte);
 cosa: Con `std::ios::binary` e `write` copi byte grezzi, senza conversioni. Il formato dipende dalla macchina: va bene per tipi semplici, non per oggetti con puntatori.
 cerca: binario write ios::binary byte grezzi reinterpret_cast scrivere struttura dati file
@@ -156,7 +156,7 @@ std::println("{} byte", std::filesystem::file_size("dati.bin"));
 16 byte
 ```
 
-## Leggere dati binari {#file-leggi-binario}
+## Leggere un file binario {#file-leggi-binario}
 sintassi: f.read(char*, byte);
 cosa: `read` riempie un buffer con i byte del file. Dimensiona prima il contenitore e controlla `f.gcount()` se non sai quanti byte aspettarti.
 cerca: binario read ios::binary byte buffer vector leggere dati grezzi gcount
@@ -239,7 +239,7 @@ true
 false
 ```
 
-## Leggere la dimensione di un file {#fs-dimensione}
+## Conoscere la dimensione di un file {#fs-dimensione}
 sintassi: std::filesystem::file_size(percorso)
 cosa: Restituisce i byte del file come `std::uintmax_t`. Se il file non esiste lancia `filesystem_error`, a meno che tu passi anche un `std::error_code`.
 cerca: file_size dimensione byte grandezza file filesystem peso
@@ -314,7 +314,7 @@ std::println("{}", fs::file_size("b.txt"));
 
 ## Spostare o rinominare un file {#fs-sposta}
 sintassi: std::filesystem::rename(vecchio, nuovo)
-cosa: Rinomina o sposta un file o una cartella, nello stesso volume. Sostituisce la destinazione se esiste già un file con quel nome.
+cosa: Rinomina o sposta un file o una cartella, nello stesso volume. Se la destinazione è un file che esiste già, lo sostituisce.
 cerca: rename rinominare spostare file move filesystem nome cambiare
 concetto: file.sposta
 livello: base
@@ -520,7 +520,7 @@ std::println("{}", testi);
 {"a.txt", "c.txt"}
 ```
 
-## Unire parti di un percorso {#fs-percorso-unisci}
+## Unire le parti di un percorso {#fs-percorso-unisci}
 sintassi: std::filesystem::path(cartella) / "file.txt"
 cosa: L’operatore `/` unisce i pezzi con il separatore giusto del sistema. `generic_string()` restituisce il percorso sempre con `/`.
 cerca: path operatore slash unire percorso separatore concatenare cartella generic_string
@@ -592,7 +592,7 @@ std::println("{}", p.lexically_normal().generic_string());
 dati/2025/rubrica.csv
 ```
 
-## Cambiare la cartella di lavoro {#fs-cartella-corrente}
+## Conoscere e cambiare la cartella corrente {#fs-cartella-corrente}
 sintassi: std::filesystem::current_path() · current_path(nuova)
 cosa: Senza argomenti restituisce la cartella di lavoro corrente; con un argomento la cambia per tutto il processo. I percorsi relativi partono da lì.
 cerca: current_path cwd cartella corrente lavoro chdir directory di lavoro percorso relativo
@@ -617,7 +617,7 @@ lavoro
 true
 ```
 
-## Trovare la cartella temporanea {#fs-temporaneo}
+## Trovare la cartella temporanea del sistema {#fs-temporaneo}
 sintassi: std::filesystem::temp_directory_path()
 cosa: Restituisce la cartella dei file temporanei del sistema, dove puoi creare file di lavoro senza sporcare il progetto.
 cerca: temp_directory_path temporanea tmp temp cartella sistema file temporaneo

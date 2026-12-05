@@ -143,7 +143,7 @@ console.log(prima, dopo, prima === dopo)
 sintassi: return { ...stato, [azione.campo]: azione.valore }
 cosa: Per un modulo con più campi serve un’azione sola: copia lo stato e sostituisci il campo indicato dal nome.
 cerca: oggetto campo computed property nome dinamico modulo form spread
-livello: medio
+livello: base
 prova: esegui
 vedi: react.form-un-solo-stato
 
@@ -305,7 +305,7 @@ export default function App() {
 sintassi: useEffect(() => { … }, [invia])
 cosa: La funzione `invia` ha sempre la stessa identità: puoi metterla fra le dipendenze di un effetto senza farlo ripartire a ogni disegno.
 cerca: dispatch stabile identità dipendenze effetto useEffect exhaustive-deps timer
-livello: avanzato
+livello: medio
 prova: esegui
 
 ```jsx
@@ -327,7 +327,7 @@ export default function Tic() {
 sintassi: useReducer(riduci, iniziale)
 cosa: Scegli `useReducer` quando più valori cambiano insieme (caricamento, dati, errore) e vuoi tutte le transizioni in un solo punto.
 cerca: useState o useReducer scelta stato complesso transizioni macchina a stati caricamento
-livello: medio
+livello: base
 prova: esegui
 vedi: react.reducer-base
 
@@ -359,7 +359,7 @@ true
 sintassi: const [stato, invia] = useImmerReducer(riduci, iniziale)
 cosa: Con la libreria `use-immer` il reducer può «modificare» una bozza dello stato; immer produce la copia nuova al posto tuo.
 cerca: immer use-immer useImmerReducer bozza draft mutare annidato libreria
-livello: avanzato
+livello: medio
 
 Serve solo con stati molto annidati: senza la libreria il codice resta uguale, ma con le copie scritte a mano. Installa con `npm install immer use-immer`.
 

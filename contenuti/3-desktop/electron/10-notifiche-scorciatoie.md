@@ -10,7 +10,7 @@ cosa: Fa comparire una notifica nel centro notifiche del sistema operativo, anch
 cerca: Notification notifica sistema toast avviso body title show isSupported centro notifiche
 concetto: web.notifica
 livello: base
-vedi: electron.notifica-click
+vedi: electron.notifica-click, tauri.notifica-ts
 
 Dal processo principale usa il modulo `Notification` di Electron; `Notification.isSupported()` dice se il sistema le gestisce.
 
@@ -56,6 +56,7 @@ app.whenReady().then(() => {
 sintassi: new Notification(titolo, { body })
 cosa: La pagina può usare la Web Notification API standard; Electron la mostra come notifica di sistema.
 cerca: Notification web API renderer requestPermission pagina browser notifica html onclick
+concetto: web.notifica
 livello: base
 vedi: electron.notifica-mostra
 
@@ -76,7 +77,7 @@ cosa: Collega una combinazione di tasti che funziona anche quando l’app non ha
 cerca: globalShortcut register scorciatoia globale hotkey tasti sistema isRegistered focus background
 concetto: web.scorciatoia-globale
 livello: medio
-vedi: electron.shortcut-unregister, electron.accelerator
+vedi: electron.shortcut-unregister, electron.accelerator, tauri.scorciatoia-ts
 
 Funziona solo dopo `whenReady`. Un’altra app può avere già preso quella combinazione: controlla il valore restituito.
 
@@ -182,6 +183,7 @@ app.whenReady().then(() => {
 sintassi: nativeTheme.shouldUseDarkColors
 cosa: Dice se il sistema usa il tema scuro; l’evento `updated` avvisa quando l’utente lo cambia.
 cerca: nativeTheme dark mode tema scuro chiaro themeSource shouldUseDarkColors prefers-color-scheme sistema
+concetto: web.tema-scuro
 livello: medio
 vedi: electron.ricetta-tema, dom.tema-sistema
 
@@ -196,5 +198,123 @@ app.whenReady().then(() => {
   nativeTheme.on('updated', () => {
     console.log('Il tema è cambiato')
   })
+})
+```
+
+## Aggiungere pulsanti a una notifica {#notifica-azioni}
+sintassi: new Notification({ actions: [{ type: 'button', text }] })
+cosa: La notifica può avere pulsanti (per esempio «Rispondi» o «Posticipa»); l’evento `action` dice quale è stato premuto con `actionIndex`.
+cerca: Notification actions button pulsanti notifica azione actionIndex closeButtonText icon posticipa
+livello: base
+vedi: electron.notifica-click
+
+I pulsanti compaiono su macOS e Windows. Su Linux dipendono dal server delle notifiche: non contarci per funzioni essenziali.
+
+```js
+// main.js
+const { app, Notification } = require('electron')
+
+app.whenReady().then(() => {
+  const notifica = new Notification({
+    title: 'Compleanno',
+    body: 'Anna Bianchi compie gli anni oggi',
+    actions: [{ type: 'button', text: 'Scrivi un messaggio' }, { type: 'button', text: 'Più tardi' }],
+  })
+  notifica.on('action', (dettagli) => console.log('Premuto il pulsante', dettagli.actionIndex))
+  notifica.show()
+})
+```
+
+## Rispondere dalla notifica {#notifica-risposta}
+sintassi: new Notification({ hasReply: true, replyPlaceholder })
+cosa: Con `hasReply` la notifica ha un campo di testo: quello che l’utente scrive arriva all’evento `reply`, come in un’app di messaggi.
+cerca: Notification hasReply replyPlaceholder reply risposta rapida campo testo chat messaggio inline macos
+livello: medio
+vedi: electron.notifica-azioni
+
+La risposta in linea è supportata su macOS. Altrove l’evento `reply` non arriva: apri la finestra come ripiego.
+
+```js
+// main.js
+const { app, Notification } = require('electron')
+
+app.whenReady().then(() => {
+  const notifica = new Notification({
+    title: 'Marco Conti',
+    body: 'Ci vediamo domani?',
+    hasReply: true,
+    replyPlaceholder: 'Scrivi una risposta',
+  })
+  notifica.on('reply', (dettagli) => console.log('Risposta:', dettagli.reply))
+  notifica.show()
+})
+```
+
+## Rendere una notifica silenziosa o urgente {#notifica-silenziosa}
+sintassi: new Notification({ silent, urgency, timeoutType })
+cosa: `silent` toglie il suono; `urgency` (`low`, `normal`, `critical`) cambia l’importanza su Linux; `timeoutType: 'never'` la lascia visibile finché non la chiudi.
+cerca: Notification silent urgency critical low timeoutType never sound suono silenziosa persistente importanza
+livello: base
+vedi: electron.notifica-mostra
+
+Non abusare di `critical` e `never`: le notifiche che non si possono ignorare spingono l’utente a disinstallare l’app.
+
+```js
+// main.js
+const { app, Notification } = require('electron')
+
+app.whenReady().then(() => {
+  new Notification({ title: 'Sincronizzato', body: '8 contatti aggiornati', silent: true }).show()
+  new Notification({
+    title: 'Batteria quasi scarica',
+    body: 'Salva il lavoro',
+    urgency: 'critical',
+    timeoutType: 'never',
+  }).show()
+})
+```
+
+## Chiudere una notifica e sapere perché si è chiusa {#notifica-chiusura}
+sintassi: notifica.close() / notifica.on('close', (dettagli) => …)
+cosa: `close()` ritira una notifica ancora visibile; l’evento `close` spiega il motivo: `userCanceled`, `timedOut` o `applicationHidden`.
+cerca: Notification close evento chiusa motivo reason userCanceled timedOut ritirare rimuovere id sostituire
+livello: medio
+vedi: electron.notifica-click
+
+Un `id` uguale sostituisce la notifica precedente invece di impilarne una nuova: comodo per avanzamenti e contatori.
+
+```js
+// main.js
+const { app, Notification } = require('electron')
+
+app.whenReady().then(() => {
+  const notifica = new Notification({ id: 'sync', title: 'Sincronizzazione', body: 'In corso…' })
+  notifica.on('close', (dettagli) => console.log('Chiusa, motivo:', dettagli.reason))
+  notifica.show()
+  setTimeout(() => notifica.close(), 4000)
+})
+```
+
+## Registrare più scorciatoie globali insieme {#global-shortcut-piu}
+sintassi: globalShortcut.registerAll([accelerator, …], funzione)
+cosa: Collega la stessa azione a più combinazioni; `unregister` ne toglie una e `isRegistered` controlla se è attiva.
+cerca: globalShortcut registerAll unregister isRegistered più combinazioni alias scorciatoie multiple tastiera media
+concetto: web.scorciatoia-globale
+livello: medio
+vedi: electron.global-shortcut, electron.shortcut-unregister
+
+Per aggiornare una scorciatoia (per esempio dalle impostazioni) togli la vecchia con `unregister` e registra la nuova.
+
+```js
+// main.js
+const { app, globalShortcut } = require('electron')
+
+app.whenReady().then(() => {
+  globalShortcut.registerAll(['CommandOrControl+Shift+K', 'F10'], () => {
+    console.log('Ricerca rapida')
+  })
+  console.log(globalShortcut.isRegistered('F10'))
+  globalShortcut.unregister('F10')
+  console.log(globalShortcut.isRegistered('F10'))
 })
 ```

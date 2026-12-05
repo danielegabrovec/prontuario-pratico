@@ -1,6 +1,6 @@
 ---
 catalogo: formati
-titolo: YAML, TOML e XML
+titolo: YAML, TOML, XML e INI
 descrizione: I formati di testo per configurazioni e dati oltre a JSON, con INI, .env e CSV.
 ---
 

@@ -266,7 +266,7 @@
   "compilatori.librerie-ordine": {
     "impronta": "a547a180aa8a7b04c13f07725ef5e9846df902c32223bc8a67dac6a63c6e7da9",
     "stato": "eseguito",
-    "uscita": "C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: <temp>\\cc8YpAvH.o:main.c:(.text+0x18): undefined reference to `somma'\ncollect2.exe: error: ld returned 1 exit status\nC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: <temp>\\cc8YpAvH.o:main.c:(.text+0x18): undefined reference to `somma'\ncollect2.exe: error: ld returned 1 exit status\n(codice di uscita 1)",
+    "uscita": "C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: <temp>\\ccETrzLv.o:main.c:(.text+0x18): undefined reference to `somma'\ncollect2.exe: error: ld returned 1 exit status\nC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: <temp>\\ccETrzLv.o:main.c:(.text+0x18): undefined reference to `somma'\ncollect2.exe: error: ld returned 1 exit status\n(codice di uscita 1)",
     "strumento": "Bash 5.3.15 (Git for Windows)",
     "adattatore": "bash/1",
     "quando": "2026-12-05"
@@ -306,7 +306,7 @@
   "compilatori.gdb-batch": {
     "impronta": "5f69ddf2ff7e66b394c990a3654d493acd64168e4f00c8c42501854701c54e5c",
     "stato": "eseguito",
-    "uscita": "Breakpoint 1 at 0x1400014e7: file dbg.c, line 4.\n[New Thread 38932.0x5e48 (id 2)]\n\nThread 1 hit Breakpoint 1, quadrato (n=1) at dbg.c:4\n4\t    return n * n;\n#0  quadrato (n=1) at dbg.c:4\n#1  0x00007ff6922e1516 in main () at dbg.c:10",
+    "uscita": "Breakpoint 1 at 0x1400014e7: file dbg.c, line 4.\n[New Thread 8860.0x7fa0 (id 2)]\n\nThread 1 hit Breakpoint 1, quadrato (n=1) at dbg.c:4\n4\t    return n * n;\n#0  quadrato (n=1) at dbg.c:4\n#1  0x00007ff73cdf1516 in main () at dbg.c:10",
     "strumento": "Bash 5.3.15 (Git for Windows)",
     "adattatore": "bash/1",
     "quando": "2026-12-05"

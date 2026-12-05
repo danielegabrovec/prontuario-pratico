@@ -4,7 +4,7 @@ titolo: Funzioni
 intro: Tipi dei parametri e del ritorno, facoltativi, rest, tipi di funzione, overload e this.
 ---
 
-## Tipi dei parametri e del ritorno {#tipi-parametri-ritorno}
+## Annotare parametri e ritorno di una funzione {#tipi-parametri-ritorno}
 sintassi: function nome(parametro: tipo): tipoRitorno { … }
 cosa: Ogni parametro ha il suo tipo e dopo le parentesi scrivi quello del valore restituito.
 cerca: function funzione parametri tipo ritorno firma annotare definire
@@ -46,7 +46,7 @@ console.log(risultato)
 16
 ```
 
-## Parametro facoltativo {#parametro-facoltativo}
+## Rendere facoltativo un parametro {#parametro-facoltativo}
 sintassi: function f(a: tipo, b?: tipo)
 cosa: Il punto interrogativo permette di omettere l’argomento; dentro la funzione il suo tipo include `undefined`.
 cerca: optional parameter facoltativo opzionale parametro ? argomento omesso
@@ -67,7 +67,7 @@ console.log(saluta('Rossi', 'Dott.'), saluta('Anna'))
 Dott. Rossi Anna
 ```
 
-## Parametro con valore predefinito {#parametro-predefinito}
+## Dare un valore predefinito a un parametro {#parametro-predefinito}
 sintassi: function f(a: tipo, b = valore)
 cosa: Un valore predefinito rende il parametro facoltativo e ne fa dedurre il tipo senza annotazione.
 cerca: default parameter valore predefinito parametro default argomento omesso
@@ -87,7 +87,7 @@ console.log(potenza(5), potenza(2, 10))
 25 1024
 ```
 
-## Numero variabile di argomenti {#parametri-rest}
+## Accettare un numero variabile di argomenti {#parametri-rest}
 sintassi: function f(...nome: tipo[])
 cosa: Un parametro rest raccoglie tutti gli argomenti rimasti in un array: il suo tipo è sempre un array.
 cerca: rest parameters ...args variadic numero variabile argomenti array spread
@@ -129,7 +129,7 @@ console.log(somma(3, 4), prodotto(3, 4))
 7 12
 ```
 
-## Funzione freccia tipizzata {#freccia-tipata}
+## Tipizzare una funzione freccia {#freccia-tipata}
 sintassi: const nome = (parametro: tipo): tipoRitorno => espressione
 cosa: Nelle frecce annoti i parametri tra parentesi; il tipo di ritorno si scrive prima della freccia.
 cerca: arrow function freccia tipizzata lambda annotare parametri ritorno anonima
@@ -171,12 +171,12 @@ perOgni(['Anna', 'Marco'], (nome, i) => console.log(i, nome))
 1 Marco
 ```
 
-## Un oggetto come parametro {#oggetto-parametri}
+## Passare le opzioni come un solo oggetto {#oggetto-parametri}
 sintassi: function f({ a, b = valore }: { a: tipo; b?: tipo })
 cosa: Con un solo parametro oggetto, destrutturato, le chiamate diventano leggibili e l’ordine non conta.
 cerca: parametri nominati named arguments oggetto opzioni destrutturazione parametro
 concetto: funzione.parametri-nominati
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.ricetta-funzione-opzioni, ts.destrutturare-tipi
 
@@ -214,12 +214,12 @@ console.log(quoziente, resto)
 3 2
 ```
 
-## Overload: più firme per una funzione {#overload}
+## Scrivere un overload: più firme per una funzione {#overload}
 sintassi: function f(a: A): X · function f(a: B): Y · function f(a: A | B): X | Y { … }
 cosa: Le firme sopra l’implementazione descrivono i modi ammessi di chiamarla; il ritorno dipende dall’argomento.
 cerca: overload sovraccarico più firme signature funzione polimorfa tipo ritorno diverso
 concetto: funzione.sovraccarico
-livello: avanzato
+livello: medio
 prova: esegui
 vedi: ts.tipi-parametri-ritorno, ts.unione
 
@@ -244,7 +244,7 @@ console.log(uno, molti)
 sintassi: function f(this: Tipo, parametro: tipo)
 cosa: Un finto primo parametro chiamato `this` dichiara su quale oggetto la funzione può essere chiamata; sparisce a runtime.
 cerca: this parametro tipo this contesto call apply bind noImplicitThis metodo
-livello: avanzato
+livello: medio
 prova: esegui
 vedi: ts.metodi-interfaccia
 
@@ -261,7 +261,7 @@ console.log(presenta.call(anna, 'Ciao'))
 Ciao, sono Anna
 ```
 
-## Callback che ignorano il valore restituito {#void-callback}
+## Capire le callback che ignorano il ritorno {#void-callback}
 sintassi: type Azione = () => void
 cosa: Una funzione con ritorno `void` può essere sostituita da una che restituisce qualcosa: il valore viene ignorato.
 cerca: void callback ritorno ignorato assegnabilità funzione che restituisce valore forEach
@@ -283,7 +283,7 @@ console.log(numeri)
 [ 1 ]
 ```
 
-## Funzione con proprietà: firma di chiamata {#firma-chiamata}
+## Descrivere una funzione con proprietà {#firma-chiamata}
 sintassi: interface F { (parametro: tipo): tipoRitorno; proprieta: tipo }
 cosa: Un’interfaccia con una firma di chiamata descrive un oggetto che si può invocare e che ha anche altre proprietà.
 cerca: call signature firma chiamata funzione con proprietà callable interfaccia invocabile
@@ -313,7 +313,7 @@ console.log(c())
 1
 ```
 
-## Funzione asincrona e Promise {#async-promise}
+## Tipizzare una funzione async con Promise {#async-promise}
 sintassi: async function f(): Promise<tipo>
 cosa: Una funzione `async` restituisce sempre una `Promise`: nel tipo scrivi il valore che la promessa produce.
 cerca: async await Promise ritorno funzione asincrona promessa tipo risultato
@@ -335,7 +335,7 @@ carica(7).then((testo) => console.log(testo))
 contatto 7
 ```
 
-## Argomenti come tupla {#parametri-tupla}
+## Tipizzare gli argomenti come tupla {#parametri-tupla}
 sintassi: function f(...args: [a: tipo, b: tipo])
 cosa: Un parametro rest con tipo tupla dà a ogni argomento il proprio tipo e un nome documentato.
 cerca: rest tupla argomenti tipizzati labeled tuple parametri fissi spread
@@ -357,7 +357,7 @@ console.log(descrivi('Anna', 34))
 Anna (34)
 ```
 
-## Funzione ricorsiva {#ricorsione-tipata}
+## Scrivere una funzione ricorsiva {#ricorsione-tipata}
 sintassi: function f(n: tipo): tipo { … f(n - 1) … }
 cosa: In una funzione che richiama se stessa scrivi il tipo di ritorno: il compilatore non sempre riesce a dedurlo.
 cerca: ricorsione ricorsiva fattoriale richiama se stessa tipo ritorno implicito any
@@ -379,7 +379,7 @@ console.log(fattoriale(5))
 120
 ```
 
-## Errore: argomenti sbagliati {#argomenti-sbagliati}
+## Capire l’errore sugli argomenti sbagliati {#argomenti-sbagliati}
 sintassi: f(argomento1, argomento2)
 cosa: Il compilatore controlla sia il numero sia il tipo degli argomenti rispetto ai parametri dichiarati.
 cerca: errore argomenti numero sbagliato TS2554 TS2345 tipo non assegnabile chiamata funzione
@@ -397,11 +397,11 @@ somma(1)
 somma('1', 2)
 ```
 
-## Callback facoltativa {#callback-facoltativa}
+## Rendere facoltativa una callback {#callback-facoltativa}
 sintassi: callback?: (valore: tipo) => void
 cosa: Una callback può essere omessa: la chiami con `?.()` così non fa nulla se manca.
 cerca: callback opzionale facoltativa optional call ?.() funzione facoltativa evento
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.callback, ts.parametro-facoltativo
 
@@ -418,7 +418,7 @@ carica('vuoto')
 caricato rubrica
 ```
 
-## Funzione che restituisce una funzione {#funzione-restituita}
+## Restituire una funzione da una funzione {#funzione-restituita}
 sintassi: function f(a: tipo): (b: tipo) => tipoRitorno
 cosa: Il ritorno è un tipo di funzione: la funzione interna ricorda i parametri della esterna.
 cerca: closure chiusura funzione che restituisce funzione currying fabbrica tipo ritorno

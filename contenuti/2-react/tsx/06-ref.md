@@ -57,7 +57,7 @@ export default function Ricerca() {
 sintassi: useRef<number | undefined>(undefined)
 cosa: Per conservare un valore che non deve ridisegnare (l’id di un timer, il valore precedente) dichiara il tipo con `| undefined` e passa `undefined` come iniziale.
 cerca: useRef valore mutabile timer id undefined setInterval tipo number conservare
-livello: medio
+livello: base
 prova: esegui
 vedi: react.ref-valore
 
@@ -98,11 +98,11 @@ export default function Totale() {
 }
 ```
 
-## Passare un ref a un componente figlio {#ref-come-prop}
+## Tipo della prop ref di un componente {#ref-come-prop}
 sintassi: function Casella({ ref }: { ref?: Ref<HTMLInputElement> })
 cosa: In React 19 `ref` è una prop normale per i componenti funzione: la dichiari con il tipo `Ref<Elemento>` e la giri al tag. `forwardRef` non serve più.
 cerca: ref prop Ref forwardRef React 19 passare ref figlio componente input tipo
-livello: medio
+livello: base
 prova: esegui
 vedi: react.ref-come-prop
 da: React 19
@@ -149,7 +149,7 @@ export default function App() {
 }
 ```
 
-## Esporre al genitore solo alcuni metodi {#ref-handle}
+## Tipizzare i metodi di useImperativeHandle {#ref-handle}
 sintassi: useImperativeHandle(ref, () => ({ metodo }))
 cosa: Descrivi i comandi con un `type` e usalo come tipo del ref: il genitore vede solo quei metodi, non l’intero elemento.
 cerca: useImperativeHandle ref metodi esposti comandi interfaccia tipo genitore figlio api
@@ -176,7 +176,7 @@ export default function App() {
 }
 ```
 
-## Un ref per ogni elemento di un elenco {#ref-lista}
+## Tipizzare i ref di un elenco con una Map {#ref-lista}
 sintassi: useRef(new Map<number, HTMLLIElement>())
 cosa: Tieni in una `Map` un elemento per ogni id e riempila con un ref callback: poi leggi `righe.current.get(id)` per scorrere o dare il focus a una riga.
 cerca: ref lista map elementi callback scrollIntoView riga per id tipo Map
@@ -234,7 +234,7 @@ export default function Tipi() {
 sintassi: ref={(el) => el?.focus()}
 cosa: Il ref può essere una funzione che riceve l’elemento (o `null`): il parametro è tipizzato dal tag e non va annotato.
 cerca: ref callback funzione elemento focus montaggio autofocus callback ref tipo parametro
-livello: medio
+livello: base
 prova: esegui
 vedi: react.ref-callback
 
@@ -243,5 +243,29 @@ In React 19 la funzione può restituire un’altra funzione di pulizia, chiamata
 ```tsx
 export default function Campo() {
   return <input ref={(el) => el?.focus()} placeholder="Cerca contatto" />
+}
+```
+
+## Ref, RefObject e RefCallback: quale tipo scegliere {#tipi-ref-quale}
+sintassi: Ref<T> = RefCallback<T> | RefObject<T | null> | null
+cosa: `Ref<T>` è l’unione di tutto ciò che si può passare a `ref`: un oggetto di `useRef`, una funzione o `null`. Una prop `ref` di un tuo componente si tipizza con `Ref<Elemento>`.
+cerca: Ref RefObject RefCallback ForwardedRef tipo ref unione differenza useRef funzione oggetto
+livello: medio
+prova: compila
+vedi: tsx.ref-come-prop, tsx.ref-callback
+
+`RefObject<T>` è solo l’oggetto con `current`; `RefCallback<T>` solo la funzione. Per una prop usa `Ref<T>`, così il genitore sceglie.
+
+```tsx
+import { useRef, type Ref, type RefCallback } from 'react'
+
+function Campo({ ref }: { ref?: Ref<HTMLInputElement> }) {
+  return <input ref={ref} aria-label="Nome" />
+}
+
+export default function Pagina() {
+  const oggetto = useRef<HTMLInputElement>(null)
+  const funzione: RefCallback<HTMLInputElement> = (el) => el?.focus()
+  return <><Campo ref={oggetto} /><Campo ref={funzione} /></>
 }
 ```

@@ -1,106 +1,106 @@
 {
   "tokio.ric-richieste-parallele": {
-    "impronta": "bae73b82c02673e0c85f6fa8588996cd9ade6437b75153185c8307210414e539",
+    "impronta": "0412dc21b50a9cb80bccd933ebd73f1fb6768e827e25ab3d705ad0b8480f15ff",
     "stato": "eseguito",
     "uscita": "a.example.com: 1300 byte\nb.example.com: 1300 byte\nc.example.com: 1300 byte\npiù veloce che in fila: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-timeout-operazione": {
-    "impronta": "97f1499058ed590989c13ad9c9687d2692f5f9c219f85fa8e8b30194a47a54d9",
+    "impronta": "b847c3a251c4878c090ef6480f003e88da34b88898cd3f93cf123069203ae8a0",
     "stato": "eseguito",
     "uscita": "Anna Bianchi: anna@example.com\nerrore: Luca Ferri non trovato\nSara Bruni: tempo scaduto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-lavoratori-canale": {
-    "impronta": "7211f789afcfe14a53ecb2fabd4bf53e538124747a2720505372f15c65fa0ab0",
+    "impronta": "4db074163d390ca23e620edbd6be87178fc9685dbfffd19cf75613418ab249c8",
     "stato": "eseguito",
     "uscita": "[(1, 1), (2, 4), (3, 9), (4, 16), (5, 25), (6, 36)]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-server-eco": {
-    "impronta": "02defe15bc92eecbb60af36c45c4bbf2c876a68d532f17b2c2ea518d31c9238c",
+    "impronta": "21fd833a01a45bc33685d20918f215603980b9b54d134b0bcd27df93f78e869b",
     "stato": "eseguito",
     "uscita": "eco: ciao\neco: Anna Bianchi",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-leggi-file-async": {
-    "impronta": "542bc134dd74f316a8c299027cd1a05b3815283e672cc9d88beee3b6ca979941",
+    "impronta": "458eefd41127b8de625aec7a48d782b1ebde9a297b0bc9f104c9d792df79af41",
     "stato": "eseguito",
     "uscita": "righe: 4, parole: 8",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-ctrl-c": {
-    "impronta": "7ba371200b1211ef58212b111f17563bb881c1db410177b106367ce4eb3b2b77",
+    "impronta": "3ac5bc81ade4dd60fdb7d91b22c7cbfda1b76cecffa46bdf853812a21435acad",
     "stato": "eseguito",
     "uscita": "tempo di prova finito\nlavoratori chiusi: [1, 2]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-limita-concorrenza": {
-    "impronta": "c3c8b757376b717eaa4ac60014f461fcdfad045bb93724926536b4ed6f20ad08",
+    "impronta": "0c4b600e8413a56aab6ee6972a8250c6fc2e08d6f56c8601b78eefec17e3be70",
     "stato": "eseguito",
     "uscita": "lavori completati: 10\nmai più di 3 insieme: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-riprova-backoff": {
-    "impronta": "e47745f70071a4bb7f83d81594941bfe9aaac6026664ca115cebe87e7b875901",
+    "impronta": "5f38878092ef31cdf688b874356c53b346e729a102381e9b3d3cb156ac678c7f",
     "stato": "eseguito",
     "uscita": "tentativo 1 fallito, riprovo tra 10 ms\ntentativo 2 fallito, riprovo tra 20 ms\nOk(\"riuscito\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-mappa-condivisa": {
-    "impronta": "5ebbb66708f067b980ef2e794a60fa18ad189835e7b69e362bbab9d368a15ecb",
+    "impronta": "2951c11c5b604d45937593e291695ee4dc4c57db48d2611f09f17a22ee776ef7",
     "stato": "eseguito",
     "uscita": "[(\"async\", 3), (\"rust\", 3), (\"tokio\", 2)]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-mini-http": {
-    "impronta": "f3bead21bf156f26b892b8ad32fdf250d27cea5039781d5d8dfb1a0bc1b71e8f",
+    "impronta": "1ad30635416b3d5ea5e2d132404190c97f365727a5d7e4c1f3483e08192f84f6",
     "stato": "eseguito",
     "uscita": "HTTP/1.1 200 OK\nContent-Length: 22\nConnection: close\n\nHai chiesto /contatti",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-calcolo-blocking": {
-    "impronta": "1dda17b09b4caa1033c60c0fac9ab1a84dde17c381d3547b12285d2c2bb9e128",
+    "impronta": "2285985f20a22b7069b6e084a88b6fe8bb564ee7d45906614e73bea4174eba89",
     "stato": "eseguito",
     "uscita": "risultato: 500500\nil runtime è rimasto attivo: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-task-panico": {
-    "impronta": "41c973b91e3e70b3a54e66b1f4cb4c2fe2a08988dff8bd8bec441b8571cc5edb",
+    "impronta": "6cccf686aa687e69d777a852c5f525b2cefa2b8ee39054df5de8521603e18b96",
     "stato": "eseguito",
     "uscita": "task 0: 20\ntask 1: panico\ntask 2: 50",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.ric-pipeline": {
-    "impronta": "634cae38895edf3952ee3706fc6ca4c270b3d5772f973f2587e430523dc745d9",
+    "impronta": "fd01d33ceee0e690a222e13feeeb21ed1f34127613179269353b09f0144340b0",
     "stato": "eseguito",
     "uscita": "n.1 n.4 n.9 n.16 n.25",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.cargo-toml": {
@@ -111,808 +111,808 @@
     "quando": "2026-12-05"
   },
   "tokio.main-macro": {
-    "impronta": "4496b905855bc7fd30708f0c48106cf0b5c909a07b32d3dee4e7f99402335cf5",
+    "impronta": "03eb530f79bc84ccb9ca8854839cfc0ffe403a4c1f2969e38ebc592599003261",
     "stato": "eseguito",
     "uscita": "dentro il runtime",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.flavor-un-thread": {
-    "impronta": "c166f579f48d00839941b9bb7ff462ce99ea399a66a451de8dd1644476e9a061",
+    "impronta": "9d0502bfc2ef5a650b07725be763d80c1b551423d956743b6dc203c987432584",
     "stato": "eseguito",
     "uscita": "stesso thread: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.flavor-multi-thread": {
-    "impronta": "fd4efa7c9ee6782c8c2b47a887ab39f6b7c61ecbd564c80029f7b3a4dbdf5c7f",
+    "impronta": "cfad2910da6f04a62ee70186160f2ec6e7771b54511f8ce92378997364f83475",
     "stato": "eseguito",
     "uscita": "thread del runtime: 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.runtime-block-on": {
-    "impronta": "70bd1ca505fb9306ff0c37673478d99c8d238c688836904eb04b092242b0c112",
+    "impronta": "bb738399452ef82f0f5eff89d05a8f06bceaa6ae0273c32aa5fbba2d00d95f55",
     "stato": "eseguito",
     "uscita": "42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.runtime-builder": {
-    "impronta": "75f48cdaf59ced97c516ef9ad97dd4a1f6c0de1c2623c13b0c1366ca08429f06",
+    "impronta": "ffbe4417297b1254f8936e3fcbccee588388de6ff6e83960fc8a5ca8099cc4e6",
     "stato": "eseguito",
     "uscita": "runtime su misura",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.async-fn-await": {
-    "impronta": "4d2c69eab3aa96e788c8dcbf9ae22f3be83be1ceec78ac061c73298dc7e5f777",
+    "impronta": "7d6c1d43634c05c079689aba70b4dab12b3b4e278aedada6dfe38dfad40ad78a",
     "stato": "eseguito",
     "uscita": "Ciao Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.futuro-pigro": {
-    "impronta": "71fe53c912b836ffc6b1e68ddd53cbe5ba4bdbbfad06c6608e7335534f2ebd04",
+    "impronta": "e810256d35167f3839164c85a58c68c66d79854c0b0c3b511046267c29986a10",
     "stato": "eseguito",
     "uscita": "creato, non ancora eseguito\ncalcolo\nrisultato 7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.main-result": {
-    "impronta": "03b7a284fa766c6d8f3d1d864349e1207384003968c11351804b56afdefe19e8",
+    "impronta": "534b30f8a08e9b777405783d63a68c8692a2079a17ab07de57e7e90e47c905ca",
     "stato": "eseguito",
     "uscita": "numero: 42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-spawn": {
-    "impronta": "8eccf46fd80a03430f3e0a1a7342022fef54cebdae3bd28d435189100c4406ad",
+    "impronta": "8f38212495ca68178018fb3708f4d1205d5aeddccbd43d821566c250931ce39d",
     "stato": "eseguito",
     "uscita": "main continua\ntask finito",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-risultato": {
-    "impronta": "07a529ffea68c49aead5a4649b9c58f2566d865e70621c018ecf1896ddb22e00",
+    "impronta": "f6dc39301360d3a685737d5749be57867b64cec1182356b934a80f38307e72d1",
     "stato": "eseguito",
     "uscita": "lunghezza 12",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-molti": {
-    "impronta": "c9b6015a6f05755a90b94c5169cc90b42db8e5358e2ed51fbea4b5121e28ab61",
+    "impronta": "9a85dae0f33bc90856465defcf204ab81c22da8fe838edcad062f55fe4a1bbd8",
     "stato": "eseguito",
     "uscita": "10\n20\n30",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-move": {
-    "impronta": "2ffd6756d47e9b64beaf1281fa8e3268de44ae8cf73cb388b8cbea51bd92d99b",
+    "impronta": "bf3ae6e0b9ceb8cc27ff1c80545febf30e0bea85c11637cdaec6bbba3b2d3e94",
     "stato": "eseguito",
     "uscita": "Marco Conti e 2 contatti\n2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.joinset-ordine": {
-    "impronta": "c6427e250e9abe81c64335a5231a6e8140c3bd4232cef41633dbefd31d2cc010",
+    "impronta": "59ab272954ef55f5924c81599d63c0c870b7ec56a523ba435525a7d9a97e7570",
     "stato": "eseguito",
     "uscita": "veloce\nmedio\nlento",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.joinset-annulla": {
-    "impronta": "edcd7818620b5d6b2d304ee8e0d836757dadbaca11384db54c5e5e6e5d3f1872",
+    "impronta": "2fc41911e73ce6d22c94f8c8981b71e95011aa7bd0713f07cceb3b968e3a2b15",
     "stato": "eseguito",
     "uscita": "in corso: 3\ndopo shutdown: 0",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-abort": {
-    "impronta": "c405a0066a51ac04df7518e5922b8fc73afeeb5c0c535d6f944cddf1e6d9c36b",
+    "impronta": "2d7550adb2568b5cafd12fa7a77b5e8e0f0cce7be48e53b58ab08e43d3f883bb",
     "stato": "eseguito",
     "uscita": "annullato: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-finito": {
-    "impronta": "0cbf4dd2b2bb77f260d597be8a1d9b355c9e3a8d5cc12c2f1c3f284f261033b9",
+    "impronta": "392c43cc447a9f3a23e5c25db0d19049c6463647edf83bd001a1758f065e11fe",
     "stato": "eseguito",
     "uscita": "subito: false\ndopo: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spawn-blocking": {
-    "impronta": "9aee5b8a75e3ce4040b31f308111f9a3c7ee42b436c60e393de927fc2cc6941b",
+    "impronta": "e8d4f8b0294bebf1712f96b2b12322798b27c78ec2c4d99761b8f0a717c8673a",
     "stato": "eseguito",
     "uscita": "500000500000",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-panico": {
-    "impronta": "bd9e0ad48ffece02f7d8c940a9995bf34597c822f4c04057472ddad1f03ea5fa",
+    "impronta": "f0adaa29a1a397c15d28bfe69f0ca1bdd0e998073d193d3f5d7c406cbfc1bbda",
     "stato": "eseguito",
     "uscita": "panico: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-locale": {
-    "impronta": "1bd95ff4f0572438a0b7124862f528244727b579c296529217630859135fd347",
+    "impronta": "b3f24d3e8398016976c6b52852362bf3e904d02d72996da62f071c1f14f9abd5",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.task-yield": {
-    "impronta": "575a0539bd2ebc66fc68c02faadf25a0c9cd4052fbe6edad6ff86924ebce4344",
+    "impronta": "d41a1fb09b1399f4405f33b0f9be512e8900ed0985414025f5ed3744b9e11af2",
     "stato": "eseguito",
     "uscita": "prima\naltro task\ndopo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.handle-da-thread": {
-    "impronta": "984a8d07d8939689364a0e5db0c00bcc826e45201be166a23b57fb307d37ec79",
+    "impronta": "142e3a811a2b0e7353189af3dfc669e80a47b352d9d8c058c82a99583926da28",
     "stato": "eseguito",
     "uscita": "lanciato da un thread normale",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-sleep": {
-    "impronta": "b78da1688f99b7f7ba98a739ecc50f5496c0f27f7190f56c75665afbe3d9f41c",
+    "impronta": "554313e3cf53fd986a960658e9a7e2c83bf29e359237d836d8bfbecf58f11124",
     "stato": "eseguito",
     "uscita": "passati almeno 50 ms: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-timeout": {
-    "impronta": "c7066745409cbb5b5bc194553ff0406603ec9650a8e6b069e291d5a992cdbb3c",
+    "impronta": "3ea2cf2e67b0dbc6b801a042d4c0979d81e76b4484b495acf0a5b11a71258e30",
     "stato": "eseguito",
     "uscita": "tempo scaduto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-timeout-result": {
-    "impronta": "b4f225fd1201c5d268b11ac161649549e0ba43b826343767f3238355a279c5f6",
+    "impronta": "18daed75192846d58a36038cfb33944056f6457c3d83617c65f394a98e6520ce",
     "stato": "eseguito",
     "uscita": "Anna Bianchi",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-interval": {
-    "impronta": "bfb939514c696d9a6210873580a429b4791e1fab8ce997cd2e27180bfc01b63e",
+    "impronta": "05d5a751f56c924aaeb8486fabb68a03ba50f610371c71b6d509e845c62568db",
     "stato": "eseguito",
     "uscita": "tick 1\ntick 2\ntick 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-interval-at": {
-    "impronta": "261e16d1340f7e38015f8bce2dadd08aecfa412dd2d031a978baa831d75c6170",
+    "impronta": "101967af7bb9ff5fdc5f54435cf605bb7d307ad93993927c939ada69ea49827a",
     "stato": "eseguito",
     "uscita": "primo scatto dopo 60 ms: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-scatti-persi": {
-    "impronta": "38bb505f1e280af5484eb9787a8efc93ce7e4dd9197375b06397c615e0fd7ccc",
+    "impronta": "1673080ac56201358ffad269ac562b83f42b88f2d21791487e3fe16982d21249",
     "stato": "eseguito",
     "uscita": "predefinito: Burst\nscelto: Skip",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-instant": {
-    "impronta": "59276a4e274ddabae8c2734f285d50b1933f826bbc8dc06c7b1b8815d21c0a94",
+    "impronta": "e318a518f67d7fcbf40e292df00f81cace883919c030739e322e0c2799d9f855",
     "stato": "eseguito",
     "uscita": "almeno 40 ms: true\nmeno di 2 s: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-sleep-until": {
-    "impronta": "63f767833c5f434ee2dca36499dbc6700c527396e4586cf7dec5b90b47187078",
+    "impronta": "92c8ac9c7f1738718f97f1896269ec879daa8cd94ddd839fb0cdc962abff98ba",
     "stato": "eseguito",
     "uscita": "scadenza raggiunta: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.tempo-reset": {
-    "impronta": "9c92b1efb9c506916c365f2f35b6f3f84407cd64dbf99fd7d8d96758ef52830f",
+    "impronta": "01473406f178eff6ba93374f0950cdca2b0d82302288e9a9d372d0434ce1cd71",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-mpsc": {
-    "impronta": "f6b6e2fa69a0f8b258f82f4f35dffdc2ad1111d0f175d93b11ce554739e40d4a",
+    "impronta": "1490ab233b857b7f9c4c5187dd21d68b91e094e8c43efc64a15eeed21e5a5da5",
     "stato": "eseguito",
     "uscita": "ricevuto 1\nricevuto 2\nricevuto 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-chiusura": {
-    "impronta": "7ddd3a46ab30aa493973cc576761318b5dcec4fd4525bc753f0047217b2af616",
+    "impronta": "8d1a1408cbf35306d6b852f8e8b2c0cb81924623c4a9b2b3e9b69054b2704c43",
     "stato": "eseguito",
     "uscita": "Some(1)\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-piu-produttori": {
-    "impronta": "7d7ea4b046432b701a4a298f09bfef874bd8532714e2bab49f877dac4a779918",
+    "impronta": "07fd8631e51f6de9a74a2d166dec4df89e26b1ad3ae046619fd324a83cb1e378",
     "stato": "eseguito",
     "uscita": "somma 60",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-try-send": {
-    "impronta": "ac6a629109a8f537acb74826f8becc6a133782a1fd40d4337e0321e6faa2589a",
+    "impronta": "dd34e6ba78b55802de8727b52cafcedfb348804bc99f4ddb2c402fffba2d5268",
     "stato": "eseguito",
     "uscita": "primo: Ok(())\npieno, scartato b",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-unbounded": {
-    "impronta": "83620a53b050c09c641c31efdda322d5816d03451ae6a3628b28fbb4fb7f57cf",
+    "impronta": "4f0b7ec772f9b58d662188dff624060c99722837e915e3918d915aae1edd7a6a",
     "stato": "eseguito",
     "uscita": "Anna\nMarco",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-ricevitore-chiuso": {
-    "impronta": "5992a510a55faa0c8e237d548e0b64e88a176a102b3fa07266cb1a449d73a7b5",
+    "impronta": "7cea9e3a660443aa30d11dc911468788b31af6b8dba5a7edbea22f7546c3a13b",
     "stato": "eseguito",
     "uscita": "chiuso: true\nvalore restituito: 5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-blocking-send": {
-    "impronta": "436f9f300222899f92a8ddf71f7b08c62daaa9484dc708ca83719fc3946a8482",
+    "impronta": "d07f00fb86266869b79084aa70b79ea90c8fa6c80380ecbdcabc46e65090b5c3",
     "stato": "eseguito",
     "uscita": "1 2 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-oneshot": {
-    "impronta": "e77da23907c24c990da077fc37717867383cc2f7eb67bfe93c21c78e52197d02",
+    "impronta": "a36a47596f70347bbcfa1fad6a0d41fb74ed798ca7c35733524652d6c3e492f1",
     "stato": "eseguito",
     "uscita": "elaborato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-richiesta-risposta": {
-    "impronta": "79bb3a5eb67285689fc83e5abed9f02f6335994ef920061ccc1ee6aace0cbea9",
+    "impronta": "c9c34f500f86451485ca9c0b82a95d80674f88bcd1f5074b99c2104e71212619",
     "stato": "eseguito",
     "uscita": "42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-broadcast": {
-    "impronta": "3768356e2855a66a85feea6014efa6ceeac4be80c1f05f8c5362cede7299c711",
+    "impronta": "36085321218f0532167f3b2a6e518b7fb7d1ef19e29b7a8f69a61f999b257e2b",
     "stato": "eseguito",
     "uscita": "primo: Ciao a tutti\nsecondo: Ciao a tutti",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-broadcast-lagged": {
-    "impronta": "214636eafda3e8d349054971ca3b249052eb456576d62e6b98a4dd188c9067fe",
+    "impronta": "979595235bb94eb9021f11ac0d09a16254cb61f500f5cc7d899187e397718ffa",
     "stato": "eseguito",
     "uscita": "Err(Lagged(2))\nOk(3)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-watch": {
-    "impronta": "88faa799c90bf0ad18ea9f476b5cd75ce49c9a249b25637b8655e9c6d2d92549",
+    "impronta": "2382d18273df38bd47e8dc12fa9c46370260fcdb17b5935b55bf4b44e6e0ef43",
     "stato": "eseguito",
     "uscita": "ultimo: finito\ncambiato: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.canale-watch-changed": {
-    "impronta": "a93cf8555a80cc51fc8a7b98f5fdbc0035c489907c1611ebff22d2f5a2e1e7bf",
+    "impronta": "2a906b080d900d39c45518aa088aac833b97cf7d19a65e80813d54731fdbefc1",
     "stato": "eseguito",
     "uscita": "valore 1\nvalore 2\nvalore 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.mutex-tokio": {
-    "impronta": "7c1688280d0e90e9404fdeacd150c7dd77f132594b83184108cb38f6427d9982",
+    "impronta": "f802db74a564e9d0b9601b4f4ff2f427e61a2f8741962fd3759746bdb40f13d7",
     "stato": "eseguito",
     "uscita": "10",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.mutex-std": {
-    "impronta": "3b3bb5784d4872addc124e7132766b1edef816943aaa2bdb24290cbc100c306d",
+    "impronta": "b34a6a8cb906430077936572481a27d7ad932364ea0b35b3b313063a83d44935",
     "stato": "eseguito",
     "uscita": "[\"Anna\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.mutex-try-lock": {
-    "impronta": "1746df11ec29439b906aca8459679bd06827957158bc34f58d1c66b77352441c",
+    "impronta": "e7365b29e001528162254f37df8c41c522a32467facfa6bfbecfc4d8f67222a0",
     "stato": "eseguito",
     "uscita": "occupato: true\nlibero: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rwlock": {
-    "impronta": "0118127ac1cb9459f5a439dcabbfea3898aa51db1e16996e37c7c66b6577e62d",
+    "impronta": "18407d36d03758ffb98a4b82c31057fb49227bb6636d8cbfa77a3a7ff15da978",
     "stato": "eseguito",
     "uscita": "due lettori: 1 1\n[\"Anna\", \"Marco\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.semaforo": {
-    "impronta": "8d0fe30a755908043acf7d4f893fc4a70f0a733f165d527df273e5f71a519c40",
+    "impronta": "a449835afca41fd9dad717327d267974935c710f3c39b1a0a5f5500909870119",
     "stato": "eseguito",
     "uscita": "liberi: 2\ndopo acquire: 1\ndopo drop: 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.semaforo-owned": {
-    "impronta": "6cc4bf2614488deb4bb8af41c0998b6382532143232fbf506e093d72681e2e08",
+    "impronta": "1b313d38642af6e01f025b0b1dcef538d503c66000cc30cb7a53246eefa2b33b",
     "stato": "eseguito",
     "uscita": "task con permesso\nliberi: 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.semaforo-try": {
-    "impronta": "bed24ef216fe2c04ea97be38e639accfa8d9a1be164150e08d6d91b18b3e2890",
+    "impronta": "a2916f58f1f5ff9720b40020f0b52d1816a2fcf12bd267f301ffcb0a4c01945b",
     "stato": "eseguito",
     "uscita": "rifiutato: NoPermits",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.notify": {
-    "impronta": "020b764bb1f71dc0ba15877ec319c28adfaa04ecd9790b210af24fe024e09222",
+    "impronta": "c67178981c726aceda17f5a19d38f195dce8ffcfcdbf7c8cfb0d74e2b5c77243",
     "stato": "eseguito",
     "uscita": "notifico\nsvegliato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.notify-memoria": {
-    "impronta": "e08e8ab0fdbc42b61ac83b819c98b6d91f96ca36bda0556879b19b2fc640be5e",
+    "impronta": "23a0f809acab59d8e272603d67565cccdce2bfe6a97a9b8d4957a050cf071675",
     "stato": "eseguito",
     "uscita": "notifica già ricevuta",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.barriera": {
-    "impronta": "dd1421f73fd2974d28af995be7d4619d9b94268587cf2ad8500ebacb903d89fe",
+    "impronta": "f0d8d1e660bdba78c03278360a662e9fc40db765708ffdb335aba3faf7b94085",
     "stato": "eseguito",
     "uscita": "leader: 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.arc-condiviso": {
-    "impronta": "43852dfb02ceeca47a7c00cc7ba7fde0a52f966a9aebab329fd0347bfa51d3fe",
+    "impronta": "dbf1a8ce0214cedfb1ad8efb9e1ed5289bc2c8d3e4f83b859d463945036d706b",
     "stato": "eseguito",
     "uscita": "riferimenti: 1\nriferimenti: 2\n2 contatti, riferimenti: 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.once-cell": {
-    "impronta": "ec383ae58b421fc1232e366239027a0398ecd35e1ac2d26850c3a4e64624ef17",
+    "impronta": "c968710931b3e55d49d3029e01f2efb8a77c4e63ecb3cbcb1692cb47f9e4d154",
     "stato": "eseguito",
     "uscita": "it-IT\nvalore presente: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.contatore-atomico": {
-    "impronta": "b655165642b03e30046d82f8e165906eac8e13badf9d7e51010e77a0ad7967be",
+    "impronta": "904ff1cb3f71d9156a7ea23aedbc68660cebf16ba8ca35157de25661be8cfb86",
     "stato": "eseguito",
     "uscita": "10",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-base": {
-    "impronta": "7326801638a1b65f77b3db6015bdd897adb1fecb5334feb77967028d802293ce",
+    "impronta": "7f9ecad5e75844f5ed307efb3d4a0dd0d1931741a21088b526a42c4355570546",
     "stato": "eseguito",
     "uscita": "vince il primo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-valore": {
-    "impronta": "8ca34dbf571467fafab7840f84fa9038d05f8d6b2ed51865ac07061237165885",
+    "impronta": "c60c29e00ba76565bd39ac0e2d89a3bea6ed9010184006dbdb0a17bffb01d1dc",
     "stato": "eseguito",
     "uscita": "Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-biased": {
-    "impronta": "28a05e05ad1879324d53fc32dff37336ba0fa7dddb37e64539ff7d8100eb3d62",
+    "impronta": "db2aa6996b5caa1a95278bb4156deaff669983645e20b33f40906878579246c1",
     "stato": "eseguito",
     "uscita": "primo ramo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-cancellazione": {
-    "impronta": "4e4ce2e9f154a56827eff88757d3a2e88a39af00cb2194781b88447157aa1843",
+    "impronta": "0d4e4095ad8933e377a48f20f82e51b133843a7e0dea5ea3a76138b44a79d663",
     "stato": "eseguito",
     "uscita": "tempo scaduto\nil lavoro non è mai finito",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-ciclo": {
-    "impronta": "33000eb78ef2b9e7c5564951b374f861bd6c058d1639f1b565563f0ff21fa5f2",
+    "impronta": "7162865fc899982df0313e0c4ed6226b6ade73c0e22d0caa99eaee52aa367504",
     "stato": "eseguito",
     "uscita": "messaggio uno\nmessaggio due\ntempo finito",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-else": {
-    "impronta": "423da51a4707d4af5f81d9a2a1271b8bf719ac8f0e160bb50d69b928825a6e02",
+    "impronta": "7a718559ee570e5da29202ccc989545dd2de6738e0d3b9e4592b413eda431114",
     "stato": "eseguito",
     "uscita": "ricevuto 1\ncanale chiuso",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.select-condizione": {
-    "impronta": "c2a1ac6c0a54b34999519c2a9977c6fb18683b2fca80580d8ec04eb2cf56f42e",
+    "impronta": "7f1f4491332405817aa4462e8146a63ac665ad5f0cabfb5f3422e4b16c499299",
     "stato": "eseguito",
     "uscita": "secondo ramo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.join-macro": {
-    "impronta": "6f76af8dbcdcc722c4b5873094e5d08e8f5879cbd80cd283ca2577a5996aed82",
+    "impronta": "5ee11ed07bfb5af65d1fc2fba7a1e8acbc74729f302f0a7217b97fb37a3d4199",
     "stato": "eseguito",
     "uscita": "Anna caricato; Marco caricato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.try-join": {
-    "impronta": "ffedc1f3a802020eedf879e3e5960f023c6ed119554897943cb67d1634ad5bf4",
+    "impronta": "307bc69b3bf96619e9be276235524527f0d0326c3f5faabe6b9281e265266b0c",
     "stato": "eseguito",
     "uscita": "errore: -2 non valido",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.join-all": {
-    "impronta": "c8666ba2469eda1e144c7bfa4b54fe43662de19b3cc2fdb96f990f525b687edb",
+    "impronta": "f115d9a9ae26556b0b85d3e189b159edd5a35cece0483932555ca901e5747ea9",
     "stato": "eseguito",
     "uscita": "[\"Ciao Anna\", \"Ciao Marco\", \"Ciao Giulia\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-leggi-tutto": {
-    "impronta": "a245bba5c6026eee995c33b69172baaa84ef171c1a7fedfe9b62a44f16c997b7",
+    "impronta": "fbbb23901a60925a7d5f5c9c541d5aa898704001761d8f59c4e3cc8ec172c14d",
     "stato": "eseguito",
     "uscita": "Anna Bianchi\nMarco Conti",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-scrivi": {
-    "impronta": "bbe5c025cca58ab31db1263c241c3175e773141dae3c1c9ff98e285dfd935276",
+    "impronta": "61d1b396aebc2f1ac4d51144344710452dd66d408619fc9e3ad8598e38f1d987",
     "stato": "eseguito",
     "uscita": "11 byte scritti",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-leggi-byte": {
-    "impronta": "ce7003d0a040eada79559d27e55b09a025fd0cdd9b6608d36e0d914dbb71c86d",
+    "impronta": "f07970b45c47ce305bcc2ca4b064b7e89fad4142871993a1df14a5ed9b10a469",
     "stato": "eseguito",
     "uscita": "[65, 110, 110, 97] = Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-file-write-all": {
-    "impronta": "c6fc9e55e50aed6fc0434315a3086f005374949dad2c8a370a9647f0a7b932c8",
+    "impronta": "47aab03c545f3ef4f71f31aed01d94e19b877e6a94182a46f13e50ed03d20196",
     "stato": "eseguito",
     "uscita": "Ciao Marco",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-file-leggi": {
-    "impronta": "3a1e0ba450ee1a91810e025227825e103b9df8a9b646f6b423a1a3c3d92c2a23",
+    "impronta": "21009ad679b82fbe5c5d765535a5cd940b421129d3ce378d3f1094e3dd50d3ec",
     "stato": "eseguito",
     "uscita": "Ciao Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-leggi-blocchi": {
-    "impronta": "84a20e711a9f383d5dd354a79566ffea6953f750e5237bfd9a1ce5f4f360fb8f",
+    "impronta": "ed3433ad569d7b07bfd16b11c0276a2675f1116982ac5a5ea3dab0bd5e4463e5",
     "stato": "eseguito",
     "uscita": "\"Ciao\"\n\" Ann\"\n\"a\"",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-righe": {
-    "impronta": "9cbd7b1fc6f253ba5b1666d3fb6fd5954d3dc814e3900cf2f06cceb971b42f28",
+    "impronta": "9e854b0fbab7ce033ed7641d2a0ffda9b44da9d2cd4ada76f63e2d3b56dfdd0a",
     "stato": "eseguito",
     "uscita": "Anna Bianchi\nMarco Conti\nGiulia Amato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-aggiungi": {
-    "impronta": "fc9c21fdb16e45c93b1ddb74037dc1c029810b2d20663c16030c3644e9eb7845",
+    "impronta": "2a2baaac75866a8ae30f463ad6dc3e48619cf454c768fd4cd87ab1199fcddc6e",
     "stato": "eseguito",
     "uscita": "avvio\nfine",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-copia": {
-    "impronta": "8c2ddf493bb662c6ecce16a9bda6b60d5b8a7ccb77497bdddfdf817958b5eddf",
+    "impronta": "cf30ea7fc0d95c33d0543124750df5dd6a1cfa659cf5a7bbc92c071f6ed7c970",
     "stato": "eseguito",
     "uscita": "11 byte copiati\nElena Costa",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-copy-flusso": {
-    "impronta": "ba0e7492fe9940c5751687e04c719f72fe0e81107a7ca65b5f9c18302b97ad68",
+    "impronta": "d16e10f197792d284a17159e238cded66124c717615d2898426f34424bfbe74a",
     "stato": "eseguito",
     "uscita": "Davide Marini\n14 byte",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-elenca-cartella": {
-    "impronta": "0779fecfea212bdc72308d39b91c8e8adaa81699c45d6b761677ba8eb706674a",
+    "impronta": "2101e1b10052878e5ce025b29ff5386f1a4801e7d121e29cf30ab649fad24ecd",
     "stato": "eseguito",
     "uscita": "2 file",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-metadati": {
-    "impronta": "520d9254d60577c27a1715fc8cdf87ff3b6e50d9417b884ad68eaca7dcde5121",
+    "impronta": "c09ce3249418a6fb2fa4236e40161d410c5f7b19cf7612be48365192d396e7cc",
     "stato": "eseguito",
     "uscita": "dati.txt esiste: true\nmanca.txt esiste: false\ndimensione: 11",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-elimina": {
-    "impronta": "64ecc9561338d6e875974dce32518b9b104a6832ee1f79203894fc3ab737033b",
+    "impronta": "8a89f04085c4b91529240d60e6b93ad77929169733501dc659f7c6aec9be7657",
     "stato": "eseguito",
     "uscita": "esiste ancora: false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.io-stdin": {
-    "impronta": "a97f5f19143e6ec0fe0445bce91d279a0878c1bbfd5455a2af43cd7f93849123",
+    "impronta": "6a059da725840baeba946387be7640d08b8206a25825ccc3f00a99d3b6641eed",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-bind": {
-    "impronta": "45c2844ec7c49f014dd0603d6ea6f1eb405f373feb899194b247346492105a98",
+    "impronta": "5fe7b068a594134a7c81ee62f9d41276b5ff23ac6f8f85bd62743854a62ac77a",
     "stato": "eseguito",
     "uscita": "indirizzo: 127.0.0.1\nporta assegnata: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-connect": {
-    "impronta": "bd78e9b6a12169f640d3064f699e97805dd3fa8676e70589a1b9dac280835942",
+    "impronta": "77317cd863cdd7c39f43d249e01079e0565e1e644c15717432bb1edea3a92388",
     "stato": "eseguito",
     "uscita": "Benvenuta Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-accept-ciclo": {
-    "impronta": "987d3dd4973bc1fda13cd903f0bd3de4994b979d7a94c9f0a2bb871211ff6adb",
+    "impronta": "b24f7cda90dac93b26d9b9ea4d2daef82dd0f2d2c64b69bc83d91be2e247bc61",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-leggi-scrivi": {
-    "impronta": "2f164019493d968250aa9f82aeb8512bd13b73229787b4208636a7846db44726",
+    "impronta": "49d9eff4c087b722848ccb44e0fcc52b906397ec66ba5e57e40a0950db7bdd60",
     "stato": "eseguito",
     "uscita": "ping",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-righe": {
-    "impronta": "52741d6571e2725327389964436b8aaa9e468bfe866ed70292f3d58a39fdf580",
+    "impronta": "04ee6e78c7f62146994d2a0f6a96f1c2a9e10edf87c8829f9220f1a3de74e2ce",
     "stato": "eseguito",
     "uscita": "Anna\nMarco",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-split": {
-    "impronta": "46a66f18d93bbc8b9d2094b08199c9ddae05c08cdff990c5b94023452b7de313",
+    "impronta": "30a2e060486bece97e29c1da397f22137720ce097207bc7c026321a58d47a2f4",
     "stato": "eseguito",
     "uscita": "dal task",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-shutdown": {
-    "impronta": "e5e90ae8b3d2c3b469d1cffda6cec8271276a3d6a1d9e93c4fbf202baec5989e",
+    "impronta": "0c270b8e860906985aae1399bc7df08ff53dc33fc33b7d0f79f4d36952c6e007",
     "stato": "eseguito",
     "uscita": "12 byte",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-lunghezza": {
-    "impronta": "4bf3570e2f473025f537dcc18b2b6c576ca85b1e2506f6c513c44bdc2a0f0df3",
+    "impronta": "d5f6979bf7165e01e571b37ad222e75f8e724042376e4c0f9d37b9521e16dca4",
     "stato": "eseguito",
     "uscita": "Marco",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-udp": {
-    "impronta": "f084992f252c5ba82be7a5428731f0c0f4a9dc90d8300bc85f63ca61a7c4cdbd",
+    "impronta": "7a1090665aa030fc173885cf46bdc17b319dbda0c7407ab3347c7c4a167962d5",
     "stato": "eseguito",
     "uscita": "ciao via UDP\nmittente riconosciuto: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.rete-rifiutata": {
-    "impronta": "5a700af8f51e23188780a96eeca1f71ec1dc0832d0cbd095d31d444b7ee8404a",
+    "impronta": "55b9b1cd15fe7dea964731d1272e16a1b5054e17f3451f170636a561d8ee4c06",
     "stato": "eseguito",
     "uscita": "errore: ConnectionRefused",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.processo-output": {
-    "impronta": "c03427115e86efcaea84840b547ec27dfffea94791a3e870b3e70cc7b4977cd3",
+    "impronta": "f2252f89dad338cab20f957d20a0e0d54a387cbbf7db31dddcef393acd0331a5",
     "stato": "eseguito",
     "uscita": "riuscito: true\ninizia con rustc: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.processo-codice": {
-    "impronta": "d45fa7298d9adbe2b69f3248321cdc927c1980f61aba039ef1677b0fbaedf5da",
+    "impronta": "82eee11242075e94c5395efa9604c1346c8f7b61a4420807e008ae10bb03bbab",
     "stato": "eseguito",
     "uscita": "codice: Some(1), successo: false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.processo-righe": {
-    "impronta": "e2f20e4527f4ba543cb4da59f9c6bb896605913bd731f0d7e68b810ff8433824",
+    "impronta": "388723e00449268d0492141987b4a4faa404362d66aa7937a1de70a9179c7ed1",
     "stato": "eseguito",
     "uscita": "Some(true)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.processo-stdin": {
-    "impronta": "68496a816d78329347a8a710e3a02104f40669aa97e8f3a71a25c3ad1756cbba",
+    "impronta": "477c9bb7bf2ba1c76156f0c482ccc9df0cb9db77193459a9b1ea9e550b1c0e4e",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Giulia\", \"Marco\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.processo-kill": {
-    "impronta": "d45b7449c91f90edf6e4dfea8b03fe11bd6fe261dc2c63ec9067200dd1b66d0b",
+    "impronta": "4600fe98958a2046fe48d12d26ffcc950fe883d9def1e8d90cd3c0b4a3e51f61",
     "stato": "eseguito",
     "uscita": "terminato con successo: false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spegni-ctrl-c": {
-    "impronta": "5bd61b805a01524c11ed4f438466b3b51abcdc54bf90398c0891b86441b1edc3",
+    "impronta": "dab072b7ef984c348193e755e6f9414341c38eacf0d7c1230a8c91bba547ba9d",
     "stato": "eseguito",
     "uscita": "nessun Ctrl+C",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spegni-sigterm": {
-    "impronta": "d6772a94b06d53deb1fc7dd1ac3229f63a6bc22f12be4db85ede8cddbd5c8113",
+    "impronta": "d39f14f6bbee488b0d8021b8bf15a95bd6512b799eccf81a5b8c0e678bcc0fb4",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spegni-watch": {
-    "impronta": "a143872e098007e413f5f5e07d9929bbb9407ce8e01d042e9a33af128d6ebbcd",
+    "impronta": "984c27e2aa161eca22674313cade9dfce01ccc31a8a36fc6e3652003c44e0846",
     "stato": "eseguito",
     "uscita": "task chiusi: 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spegni-token": {
-    "impronta": "c7cff251581717651a7dc67eb3f01637524857576d375379bc049aae75939aca",
+    "impronta": "1ee64f55f5ca79c8a1cc14a922f025b1472d3d076a51a5a3fe4fc38a7c25ec3f",
     "stato": "eseguito",
     "uscita": "fermato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spegni-token-figlio": {
-    "impronta": "e0267b5008845f4954b2ae5dcb70dd5970bfb6562bc1bd8a736da31db3d2d93d",
+    "impronta": "8ef3c95ef90baf613b898a3bd7a40df28802add7f1c479f49fb18dedb4a61a13",
     "stato": "eseguito",
     "uscita": "padre annullato: false\nfiglio annullato: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.spegni-limite": {
-    "impronta": "2550dba4ba269338334b7dc7a5465163c726288a9974bef781e325db1664508a",
+    "impronta": "18b6a088fed0cd2ed8f5c77d154982d02eaeb73831dfc07d6a3e6e75073a6a8a",
     "stato": "eseguito",
     "uscita": "chiusura forzata\ntask rimasti: 0",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.test-cargo-toml": {
@@ -923,45 +923,45 @@
     "quando": "2026-12-05"
   },
   "tokio.test-base": {
-    "impronta": "38a9a3b109264c5f631f170f8100eac4b75b609489f786da3a1e5ad8e2a1af35",
+    "impronta": "4533bbfd24872010982ff91c97da6df3cc0a56abad40aa3f0ab7cef67e5fdcfe",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.test-start-paused": {
-    "impronta": "2efd076755a2ba66e7a0056443a0843ece9081add6f96495bb503c3e6fac0654",
+    "impronta": "d9f5af51271355aac8c0beebc7b413a67d9505b6e82230704eb80e8fa736c3a2",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.test-timeout": {
-    "impronta": "a00a07d2ca388559d7b6b7e69115596bb29cfa915df03274779348eeb3787fca",
+    "impronta": "5e00183f913944daf2b3e9a67b5913872f8aeac103d1a4a9a6701314733d5fc1",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.test-advance": {
-    "impronta": "be827303c87d7faa6533f8487b7cb2805645f5b5c8361cc064403e835d9bcced",
+    "impronta": "e42a69dfbb7c4d9566f615a6ddc2610970f38d5c45b2ad50a37d86a1c1f146f6",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.test-canale": {
-    "impronta": "f085bd7b7bdd67aa572b4f960dff8fff895f035990a482390e07c21494644cfd",
+    "impronta": "0f3959586f786e58bbed0daeb22a1cb57c1289c0a34d08331251c625394600cd",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "tokio.test-result-flavor": {
-    "impronta": "1a05ee4e275fe9fb320a0bc93fce9f8a750f9d36c779c0549bd653fc7c8635f4",
+    "impronta": "462fb77b4f9b65991f39a02c13bb49d1d41c90e21924134a7746cf4db807d5ac",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   }
 }

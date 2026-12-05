@@ -156,6 +156,7 @@ true true
 sintassi: location.assign(url) / location.replace(url) / location.reload()
 cosa: `assign` carica un’altra pagina e la aggiunge alla cronologia; `replace` la sostituisce (il tasto indietro non torna); `reload` ricarica.
 cerca: location assign replace reload redirect cambiare pagina navigare ricaricare href
+concetto: web.naviga-codice
 livello: base
 prova: fermo
 vedi: dom.history-push-state

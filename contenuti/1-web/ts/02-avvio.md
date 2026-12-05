@@ -13,7 +13,7 @@ livello: base
 prova: fermo
 vedi: ts.tsc-init, ts.tsc-versione
 
-Installarlo nel progetto, e non globale, garantisce che tutti usino la stessa versione.
+Installarlo nel progetto, e non globale, garantisce che tutti usino la stessa versione. La 7 è il compilatore nativo: `require('typescript')` espone solo la versione, quindi gli strumenti che usano la vecchia API JavaScript non la trovano.
 
 ```bash
 npm install --save-dev typescript
@@ -33,14 +33,14 @@ npx tsc --version
 
 ## Creare il file tsconfig.json {#tsc-init}
 sintassi: npx tsc --init
-cosa: Genera un `tsconfig.json` iniziale nella cartella corrente, con le opzioni principali già elencate.
-cerca: init tsconfig creare configurazione progetto nuovo file iniziale
+cosa: Genera un `tsconfig.json` nella cartella corrente, con le impostazioni consigliate da TypeScript 7 già scritte (`strict`, `verbatimModuleSyntax`, `types` vuoto).
+cerca: init tsconfig creare configurazione progetto nuovo file iniziale TS5054
 concetto: build.configurazione
 livello: base
 prova: fermo
-vedi: ts.tsconfig-minimo
+vedi: ts.tsconfig-minimo, ts.types-opzione
 
-Se il file esiste già, il comando non lo sovrascrive.
+Se il file esiste già dà TS5054 e non lo sovrascrive. Con `types: []` aggiungi `node` all’elenco se usi le API di Node.
 
 ```bash
 npx tsc --init
@@ -52,9 +52,9 @@ cosa: Poche opzioni bastano per un progetto che Node esegue: modulo moderno, con
 cerca: tsconfig compilerOptions target module nodenext include configurazione esempio
 livello: base
 prova: sintassi
-vedi: ts.tsc-controlla, ts.tsc-strict
+vedi: ts.tsc-controlla, ts.tsc-strict, ts.tsconfig-node-base
 
-`noEmit` lascia il compito di eseguire il codice a Node o a un altro strumento: `tsc` si limita a controllare.
+`noEmit` lascia il compito di eseguire il codice a Node o a un altro strumento: `tsc` si limita a controllare. Per le API di Node aggiungi `"types": ["node"]`.
 
 ```json
 {
@@ -87,13 +87,13 @@ npx tsc --noEmit
 ## Compilare un solo file {#tsc-compila-file}
 sintassi: npx tsc file.ts
 cosa: Compila quel file in JavaScript accanto all’originale, con le opzioni predefinite.
-cerca: compilare singolo file js output genera app.ts senza tsconfig
+cerca: compilare singolo file js output genera app.ts senza tsconfig TS5112 ignoreConfig
 concetto: build.compila
 livello: base
 prova: fermo
-vedi: ts.tsc-progetto
+vedi: ts.tsc-progetto, ts.ts5112-config-ignorato
 
-Quando passi dei file a `tsc`, il `tsconfig.json` viene ignorato: per usarlo scrivi `tsc` da solo oppure `tsc -p`.
+Se nella cartella c’è un `tsconfig.json`, TypeScript 7 rifiuta di partire (TS5112): aggiungi `--ignoreConfig` oppure usa `tsc -p` per compilare il progetto.
 
 ```bash
 npx tsc app.ts
@@ -104,7 +104,7 @@ sintassi: npx tsc -p percorso/tsconfig.json
 cosa: Compila tutti i file indicati dalla configurazione; con `-p` scegli quale file di configurazione usare.
 cerca: project -p tsconfig compilare progetto outDir build alternativo
 concetto: build.compila
-livello: medio
+livello: base
 prova: fermo
 vedi: ts.tsc-controlla
 
@@ -121,7 +121,7 @@ livello: base
 prova: sintassi
 vedi: ts.noimplicitany, ts.null-undefined
 
-Per un progetto nuovo scrivi `"strict": true` nel `tsconfig.json` e non pensarci più.
+In TypeScript 7 `strict` è già acceso di default: per spegnerlo scrivi `"strict": false`. Scrivere `"strict": true` rende la scelta esplicita.
 
 ```bash
 npx tsc --noEmit --strict
@@ -131,6 +131,7 @@ npx tsc --noEmit --strict
 sintassi: npx tsc --noEmit --watch
 cosa: Resta in ascolto e rilancia il controllo dei tipi ogni volta che salvi un file.
 cerca: watch osserva ricompila automatico salvataggio sviluppo continuo -w
+concetto: build.osserva
 livello: base
 prova: fermo
 vedi: ts.tsc-controlla
@@ -202,4 +203,19 @@ Attivala se esegui i file `.ts` direttamente con Node.
     "noEmit": true
   }
 }
+```
+
+## Controllare i tipi con più thread {#tsc-checkers}
+sintassi: npx tsc --noEmit --checkers 4
+cosa: TypeScript 7 controlla i tipi in parallelo: `--checkers` sceglie i thread per progetto, `--singleThreaded` li spegne, `--builders` limita i progetti di `tsc -b` costruiti insieme.
+cerca: checkers singleThreaded builders thread parallelo prestazioni CPU memoria CI veloce
+livello: medio
+prova: sintassi
+da: TypeScript 7
+vedi: ts.tsc-controlla, ts.references
+
+Cambiano la velocità e la memoria usata, non gli errori trovati: in una CI con poca CPU prova `--singleThreaded`.
+
+```bash
+npx tsc --noEmit --checkers 4
 ```

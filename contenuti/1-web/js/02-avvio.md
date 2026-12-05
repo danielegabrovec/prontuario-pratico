@@ -94,6 +94,7 @@ fatto
 sintassi: console.time(etichetta) … console.timeEnd(etichetta)
 cosa: Avvia un cronometro con un nome e lo ferma stampando i millisecondi trascorsi.
 cerca: cronometro durata tempo misurare timeEnd benchmark
+concetto: debug.misura-pezzo
 livello: base
 uscita: varia
 vedi: js.misura-tempo
@@ -228,7 +229,7 @@ Nel browser trovi la stessa cosa nella scheda Console degli strumenti per svilup
 node
 ```
 
-## Leggere gli argomenti del programma {#argomenti-script}
+## Leggere gli argomenti con process.argv {#argomenti-script}
 sintassi: process.argv.slice(2)
 cosa: Restituisce l’elenco degli argomenti scritti dopo il nome del file. I primi due elementi di `process.argv` sono Node e il file.
 cerca: argv parametri riga di comando command line process cli
@@ -269,13 +270,13 @@ try {
 ReferenceError
 ```
 
-## Il punto e virgola automatico {#punto-virgola-auto}
+## Capire il punto e virgola automatico {#punto-virgola-auto}
 sintassi: return⏎valore
 cosa: JavaScript inserisce da solo il punto e virgola a fine riga in certi casi. Il più insidioso: un `return` seguito da un a capo restituisce `undefined`.
-cerca: asi semicolon punto e virgola a capo return undefined trappola
+cerca: asi semicolon punto e virgola a capo return undefined trappola oggetto graffa
 livello: medio
 
-Senza punto e virgola, una riga che comincia con `(` o `[` si unisce alla precedente: in quel caso anteponi `;`.
+Per restituire un oggetto apri la graffa sulla stessa riga del `return`. Senza punto e virgola, una riga che comincia con `(` o `[` si unisce alla precedente: in quel caso anteponi `;`.
 
 ```js
 function somma(a, b) {
@@ -287,4 +288,135 @@ console.log(somma(1, 2))
 
 ```uscita
 undefined
+```
+
+## Aprire la console del browser {#avvio-console-browser}
+sintassi: F12 · Ctrl+Maiusc+J · Cmd+Opt+J
+cosa: Gli strumenti per sviluppatori mostrano nella scheda Console i messaggi di `console.log` e gli errori, e permettono di scrivere JavaScript da eseguire nella pagina.
+cerca: console browser F12 strumenti sviluppatore DevTools aprire console Chrome Firefox log errori
+concetto: avvio.interattivo
+livello: base
+vedi: js.console-log, js.repl-node
+
+```html
+<script>
+  console.log('messaggio normale')
+  console.info('informazione')
+  console.debug('dettaglio')
+</script>
+```
+
+```uscita
+messaggio normale
+informazione
+dettaglio
+```
+
+## Mettere lo script al posto giusto nella pagina {#avvio-script-posizione}
+sintassi: <script> in fondo al body · <script defer> · <script type="module">
+cosa: Uno script classico gira appena il browser lo incontra: gli elementi scritti dopo non esistono ancora. Mettilo in fondo al `body` o usa `defer` o `type="module"`, che aspettano la pagina.
+cerca: script posizione body head DOM non pronto null querySelector defer fine pagina
+livello: base
+vedi: js.avvio-ordine-script, js.modulo-browser
+
+```html
+<script>console.log('in testa:', document.querySelector('#titolo'))</script>
+<h1 id="titolo">Rubrica</h1>
+<script>console.log('in fondo:', document.querySelector('#titolo').textContent)</script>
+```
+
+```uscita
+in testa: null
+in fondo: Rubrica
+```
+
+## Scegliere tra script classico, defer e modulo {#avvio-ordine-script}
+sintassi: <script defer src="…"> · <script type="module">
+cosa: Gli script classici partono subito e bloccano la pagina. Quelli con `defer` e i moduli partono dopo la lettura del documento, nell’ordine in cui compaiono, e prima di `DOMContentLoaded`.
+cerca: defer async module ordine esecuzione script DOMContentLoaded classico differito caricamento pagina
+livello: medio
+vedi: js.avvio-script-posizione, js.modulo-browser
+
+```js prepara
+// file: differito.js
+console.log('defer')
+```
+
+```html
+<script defer src="differito.js"></script>
+<script>console.log('classico')</script>
+<script type="module">console.log('modulo')</script>
+<script>document.addEventListener('DOMContentLoaded', () => console.log('DOMContentLoaded'))</script>
+```
+
+```uscita
+classico
+defer
+modulo
+DOMContentLoaded
+```
+
+## Importare un file JavaScript da una pagina {#avvio-modulo-import}
+sintassi: import { nome } from './file.js'
+cosa: Dentro un `<script type="module">` puoi importare altri file con un percorso relativo che include l’estensione. Il file va servito da un server, non aperto con `file://`.
+cerca: import modulo pagina script type module percorso relativo estensione file browser
+livello: base
+vedi: js.modulo-browser, js.import-estensione
+
+```js prepara
+// file: utilita.js
+export const doppio = (n) => n * 2
+```
+
+```html
+<script type="module">
+  import { doppio } from './utilita.js'
+  console.log(doppio(21))
+</script>
+```
+
+```uscita
+42
+```
+
+## Importare per nome con una import map {#avvio-importmap}
+sintassi: <script type="importmap">{ "imports": { "nome": "./file.js" } }</script>
+cosa: Una import map associa un nome a un indirizzo, così nel browser scrivi `import … from 'nome'` come in Node, senza percorsi lunghi. Va messa prima degli script che la usano.
+cerca: importmap import map nome modulo browser bare specifier CDN senza bundler
+livello: avanzato
+vedi: js.avvio-modulo-import, js.import-dinamico
+
+```js prepara
+// file: saluto.js
+export const saluta = (nome) => `Ciao ${nome}`
+```
+
+```html
+<script type="importmap">
+  { "imports": { "saluto": "./saluto.js" } }
+</script>
+<script type="module">
+  import { saluta } from 'saluto'
+  console.log(saluta('Anna'))
+</script>
+```
+
+```uscita
+Ciao Anna
+```
+
+## Capire se il codice gira in Node o nel browser {#avvio-ambiente}
+sintassi: typeof process !== 'undefined' && process.versions?.node
+cosa: `process` esiste in Node ma non nel browser, `window` e `document` il contrario. Il controllo con `typeof` non lancia errori e permette di scrivere codice valido in entrambi.
+cerca: node browser ambiente rilevare isNode process window typeof codice universale isomorfo
+livello: medio
+vedi: js.typeof-non-dichiarata, js.global-this
+
+```js
+const inNode = typeof process !== 'undefined' && Boolean(process.versions?.node)
+console.log(inNode ? `Node ${process.versions.node.split('.')[0]}` : 'browser')
+```
+
+```uscita
+Node 24
 ```

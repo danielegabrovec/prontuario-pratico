@@ -9,7 +9,7 @@ workspace = true
 
 # Voci del catalogo tauri: si compilano (non si eseguono: aprirebbero una finestra).
 [dependencies]
-tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri = { version = "2", features = ["tray-icon", "image-png", "test"] }
 serde.workspace = true
 serde_json.workspace = true
 tokio.workspace = true
@@ -28,6 +28,15 @@ tauri-plugin-shell = "2"
 tauri-plugin-updater = "2"
 tauri-plugin-process = "2"
 tauri-plugin-single-instance = "2"
+# Ondata 7 (L91): altri plugin ufficiali per desktop.
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-window-state = "2"
+tauri-plugin-deep-link = "2"
+tauri-plugin-autostart = "2"
+tauri-plugin-log = "2"
+tauri-plugin-positioner = { version = "2", features = ["tray-icon"] }
+log = "0.4"
 # Anche fra le dipendenze normali, per le voci che mostrano un build.rs (AppManifest…).
 tauri-build = { version = "2", features = [] }
 

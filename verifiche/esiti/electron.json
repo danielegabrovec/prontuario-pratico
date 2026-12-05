@@ -160,6 +160,13 @@
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
   },
+  "electron.app-relaunch": {
+    "impronta": "9cd0b81164072a43d9fbca9a332b0d6b762cfd341f58cd3b862b4aad6392b093",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
   "electron.finestra-crea": {
     "impronta": "9ef3870e97c2044814653682085b58abb47f52c5b7e3b7d7855be3e704a4ad96",
     "stato": "compilato",
@@ -580,6 +587,13 @@
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
   },
+  "electron.about-panel": {
+    "impronta": "d9c9f523e9ced40fd0d530f8db05f6d2fc02c7d34adff4a7397b97af1eb3afbc",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
   "electron.dialog-apri": {
     "impronta": "95605b5e2f7bc3a3692678bce6603aecac3ee157534bc9854e8a6219c6627053",
     "stato": "compilato",
@@ -729,6 +743,13 @@
   },
   "electron.recent-document": {
     "impronta": "5c0e945af7b7e5abef8cddab01593d06647a0b6dab71aa4e2851977b3320c1ea",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.native-image": {
+    "impronta": "7e8863f93cdc4eae4d3b591242aee881a3d3bba191c62b65a43fd4308fa6acec",
     "stato": "compilato",
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
@@ -895,6 +916,41 @@
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
   },
+  "electron.notifica-azioni": {
+    "impronta": "4ffbae3c2c9a3232229a60481f6c04520d7f195af6003ea240d4f0d1ae655a11",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.notifica-risposta": {
+    "impronta": "a6f9ae2b40f7a0a5b1c3022258d2a4efed0c53bcf00be079eeb1a342ace236b0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.notifica-silenziosa": {
+    "impronta": "d6f46367736288a73c5cbeedc203391a3b975d5fb6ab52ed0a451c632ab9c82d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.notifica-chiusura": {
+    "impronta": "71b0f43f44099908176ee97c8465d3a665e41cf827a3ef6e5253b596b5258429",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.global-shortcut-piu": {
+    "impronta": "58a910fd48e75f55c83f5ef143fefb1c4f558f1d3f2164322aa42694f6198e6d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
   "electron.forge-config": {
     "impronta": "f2a278a5a76005f90db78d331d16dfe78cd9a8113ce634dc2b65f2b2c7625f1d",
     "stato": "compilato",
@@ -932,6 +988,811 @@
   },
   "electron.asar-risorse": {
     "impronta": "3137d7e0b40336228587a84d5d34f95a97e10a5468fb52d12ab356ccb59960f6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-eventi-caricamento": {
+    "impronta": "0a8ed34cd37f2de80adcc1cabd33a74546be6ab87604151ffc058daf11367bca",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-did-fail-load": {
+    "impronta": "f7d06a4349d960f6703700c27cd3f14d6fd915bdce905165fd9801aea57bf624",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-titolo-url": {
+    "impronta": "1227bda46f3c09b5a7f8adef2dd62349037e53c46fbc55c82950b2e3ed321482",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-did-navigate": {
+    "impronta": "9472e0519a0306e968727543e382484256ed821c1e5f88b81f4604d5fd5f2aa2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-cronologia": {
+    "impronta": "24bd1f5e71c40f44d5bff7a03a444cba134d738a590c01467bf926bad6e9e95a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-trova": {
+    "impronta": "bbe788f0157921eb9a14f6f51d35f9a52568c1914bcc99b48e7e2d42cd25c51b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-cattura": {
+    "impronta": "cc3724e90855dba0148482dca21f87e6b5aa58b520ecbc927ce5bb52a56139dc",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-insert-css": {
+    "impronta": "0cf55de401f9c00a53f26c8d83a11c96e674bed02694a65077131dc653614d9b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-user-agent": {
+    "impronta": "d625192855417cf7f76690b737d78440cfeae6385efe13cabb7f72560b9038f5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-console-message": {
+    "impronta": "e00d9e0ce803b1406d21368086e180c5efd58828951f9f43de5e7600f520e5cf",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-window-open-override": {
+    "impronta": "67da94901fc0ef0ddbad4209538d9a9bc223fa00720670f044cd849b09a44175",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.wc-will-frame-navigate": {
+    "impronta": "311da9bb82854eb3e198fd08e772da00d055f6cfbda0fa183413504bd7d0e90f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.background-throttling": {
+    "impronta": "0ba3d7914f7a98b679f831d0845bbce9bc0673314e9e62ac84412bc664dc2fa2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.basewindow": {
+    "impronta": "a65abe98dadd41ba4c7eebfb5759fa9924f7580e5293331fc579b4b55cafa9fd",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.view-webcontentsview": {
+    "impronta": "5e063fa8373a77668addd1bd80bed3f430689caaa2c6d4f206f798e93832ff74",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.view-bounds": {
+    "impronta": "349723b21f362adb0098d050f3242cca27d1569ee28f5f5e99ab66d4c1e4fb8a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.view-affiancate": {
+    "impronta": "6c91d7e4cd5245145979ee5265c0bb94916595d99e8139f528c2186362af0af1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.view-aggiungi-rimuovi": {
+    "impronta": "03fb8f4dc65357ffcbf1eb0c91594b5db95f2e5c23f70629ad36deefa66a5d0b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.view-visibile": {
+    "impronta": "67fb2dce8c9b51fc43801336fdb6c794c0189d4258253e931669211712bcd204",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.view-chiudi": {
+    "impronta": "07f56860360c67a9c4820fd8d0bf9800877a372e051eadbdbc7e7ac4ba51eaac",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.ricetta-schede": {
+    "impronta": "10a9fa94414ac4794e423278b48d97c5855d03116193a39559870ca920f1c9c6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.webview-tag": {
+    "impronta": "d6a4d744962226e326b997d982b6406a9157ee1574f78468319250d40a8d0f91",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.session-partition": {
+    "impronta": "085bd8da0fa9dacb4d64c72f599a40606882546ab76aaea98f2be524b70c5fb6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.cookie-leggi": {
+    "impronta": "f66db9344aafe891fa45a85fa2d9dc01fc885da49f02b00873f9482eb6cec7f9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.cookie-scrivi": {
+    "impronta": "a9eb1d3980aabe4057f1a53942570a11ed3c46bdbe303b7e51047fcdd5c4288f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.cookie-elimina": {
+    "impronta": "94dde510cad5f96f1d87641a0abae82dccabec6ea534e203da0431c533240f46",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.cookie-changed": {
+    "impronta": "8280cee66c04b8d2584f11d70e786a0793e61f98d3bdbbd1b3bd2a8c9df4b57a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.session-cache": {
+    "impronta": "e23337868b3b3d3c368fa75db18b91955b86890cfc2c80044d55b99e124532c0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.session-clear-storage": {
+    "impronta": "87948f5cff7548dad05b1d6ec7955b2c47372b48b766698bb6e3c728977256fd",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.session-proxy": {
+    "impronta": "2546da76f8f8db20e3dab4763539e844b68bba15d1849f517df099db8eaa2132",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.webrequest-header": {
+    "impronta": "2ba26a9d20e54a876ec9a2de4e5302bb351c76d28b24339e43a528158ff30be0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.webrequest-blocca": {
+    "impronta": "f226970cc6daf732e6e148eac4194e4ae1fafd8744fc8c57f28dc06600de16b3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.permission-check": {
+    "impronta": "d88f26a7fb7cd3375ad985701aa2e86d81344a6ed98eb952801ff7a82c3b498f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.display-media": {
+    "impronta": "5971c4e0a19e68ab27052193c74f7568e3899907f50612108030efe4684b0f56",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.download-dialogo": {
+    "impronta": "b9f3f1eee6047b17c4473d4c6dd72e58248e88a01ed18e9e818161309e7bcc14",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.download-controllo": {
+    "impronta": "1f7534835c19b63d30a64ca4eefa4d22d28689526935ef1803df043b323e6810",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.download-info": {
+    "impronta": "0420d936d30c86c17d2ec00fb66ad98582be58b178850f923a334218b24e1dc5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.download-blocca": {
+    "impronta": "23acb37faf0dc4b65e216bb3cc5d29fb7786ad45ac855dd3a187aec3499a4807",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.stampa-dialogo": {
+    "impronta": "ee4cdcfb6922957b4aa969c197c91c83426a79260e936db322b6091c5b69dfe0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.stampa-silenziosa": {
+    "impronta": "32df274912ba20f156228edb9e28bcf2ff5bffc873621f431f475fb04a2c9eb6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.pdf-opzioni": {
+    "impronta": "3b9cc4bd958a79efe7997f49dae57ebcd391151716abf2b0b89d58e163289878",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.pdf-intestazione": {
+    "impronta": "3140ecb9cfd4fa8fb6383fa61cfbb397cef0e54308441642e46c099e6634e495",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.pdf-css-page": {
+    "impronta": "bbdc38c68c57acef838a7b78d7a3bc54e053d8cfc8c8ac966fefedc88358fcc9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.pdf-da-html": {
+    "impronta": "2628021a09f4e04f600674bbaed6e5676ca380e594f9f5a9fb5e49494fbe2b5e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.protocollo-default": {
+    "impronta": "a5483720c3871f32c70662adfce198f248901d203e218ab8afe54a52bac765f3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.protocollo-dev": {
+    "impronta": "076acca399904c92752906719a87a7403d38dfa76b1e04f86cd58729c7d2d41b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.deep-link-windows": {
+    "impronta": "97eb5b32395aa66258badc0c89f36b7f09be8dcc2797212e9f97da1d687d1720",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.deep-link-mac": {
+    "impronta": "7cf3c1ded408a899d7eede2abb2b51b297a1e532e0d526cfd76d12c8c9b97416",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.deep-link-valida": {
+    "impronta": "9853b6bb4fe1965d548e9706d461112fc04aecafeee05b9f32826d1bef109472",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.open-file": {
+    "impronta": "79fbd19dc07f8f7da23dfcf3d66cc1bc511587f909109b71bf974eee971f32b3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.riga-comando": {
+    "impronta": "1334642f0685fadb60777cffd8b47b2a2e97746cb3f53f330aa78ef30a131ebf",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.schema-privilegi": {
+    "impronta": "ba2022a010ffa6d09eb373e57ef5d6b9e6b80f81d990871140d0913afdfa013a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.protocol-handle-json": {
+    "impronta": "e4e496df9f0f7f4dcc24893c1175e322df635842df2a673d8b86413155eff18a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.protocol-proxy": {
+    "impronta": "14830f2127d0019ebee5e8f64c79b874e27e53fee06ee8b3b346edeb93b2e045",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.screen-elenco": {
+    "impronta": "5ab278c704088571a979a19fa8c8a68d144666853ea9c7dee17d53ca929993bc",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.screen-principale": {
+    "impronta": "8e3d93fab261f146c4fc490590f373410b2a358a78578e23ec78a413ce05dda2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.screen-cursore": {
+    "impronta": "9b1ddbc5f3b11d81424378041c2c3e1ce73f27d51f16c77f9d111d87312cb7e8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.screen-eventi": {
+    "impronta": "67507c93a153d94eb0dc9c0b8b359e70fb0ece239f2d651ca842840c878ff1a2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.power-blocker": {
+    "impronta": "0fc27ab3498539f4f29524eb8caff6372ba377f852c6e2a76ed943b97648f82f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.power-idle": {
+    "impronta": "c08726724533acf0a42b094bebd968a0203dd088d4f5a9ea8b54a356e86b550d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.theme-source": {
+    "impronta": "43df47208a60b22f5e41c5ba4786f13940c635527bd2af52be3b02d1681139aa",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.info-sistema": {
+    "impronta": "317c8d7accd66702bfc4d787c1abf5290718c4a8e287fe50ec80f2f26d9060c8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.lingua-sistema": {
+    "impronta": "dfb633f78e1d049df944e8e46fcb90c3eab1a0955b8845cf9cd90467ac48e799",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.set-path": {
+    "impronta": "a050433b445b8ac154344432c8397b80ecbe9fd0dd2c7ec8b7bca35a6e64dc53",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.media-access": {
+    "impronta": "909d60f774e7da60f6e9d158a0bf8a1e8a0f3de85f4abde67b9e7fb09d692ad3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.disabilita-gpu": {
+    "impronta": "0cbdbca363c81639c09490b439bf7ebd7a15cde8e2bb36a16c28ab5081068b8b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.badge-conteggio": {
+    "impronta": "85adf3154bd92257dcfabc64a7e1a5dafa078451acc8269975f472faf06936b5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.progress-bar": {
+    "impronta": "908c7599bde75cca50b0d0c43990c6bfb66568c97f12feacdc836f10402e8a4c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.progress-modalita": {
+    "impronta": "776033c25481b5484285f057f2ff04af28f3d319290d53ded0912269496f6d0c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.overlay-icon": {
+    "impronta": "f8ad623ebed77c99019c7b30da922b8a204a384f8dc452ad25220300c26f1791",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.flash-frame": {
+    "impronta": "ba1b3a68352df8b499c7f7fc06cf39ee8824799018d1eb9600c5285efd179ce5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.jump-list": {
+    "impronta": "5cd543911542b19447618baf735a58d038d64242cb36528f57d23d3dd2fc1417",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.thumbar": {
+    "impronta": "5996d649db33a5c1dfe99a25d51cbd8d1125d4295340ca5cf2970e0ac010eade",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.dock-menu": {
+    "impronta": "b4a5ffa4a3aadd904444de6e59df675fb29d9dd8b3eae2f44f5297fd2b34c8c1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.finestra-vibrancy": {
+    "impronta": "7843dc716656b27899deb512f88de529beefb689a70b2e0f7b8941013f4f35b0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.finestra-trasparente": {
+    "impronta": "3da0e443c6bbcbf4cef04ff96995faf1b4acd1827666d82659e07c382f24fcb6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.click-through": {
+    "impronta": "6be6d2ccae4198a09eb63380ce4678fdb6649e2a099b337bd42fce04df36ad3e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.porta-utility": {
+    "impronta": "86e5ea0760e8fa90a0af29eb8361c02ed6b9c8e75845d461e0a752d08e0af38f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.porta-tra-finestre": {
+    "impronta": "4144ac69a836abd7e69e7982a1e996237e13289cbd1f69f7e082bf27765bfad9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.utility-stdio": {
+    "impronta": "17f513e211467cc67e5955db1187304974a82d723a53d577d57c7960097010e3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.utility-exit": {
+    "impronta": "1a64445e6e50193421c52882fdd7615b0bd152f09da8833b99a309e7fa47822b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.ipc-reply": {
+    "impronta": "a6d6dc82391354f6855abda0746f350cbada792cffa084f848a09577f5d1793f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.ipc-annulla": {
+    "impronta": "c042c55547047dac8b82fe16cb1af4f14bfde319f19b8fbc7e71efa99c3081c1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.ipc-progresso": {
+    "impronta": "900b897fa8eb33c11a681447b1749d51e9d88007baf1eea17698b099607b981b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.ipc-binari": {
+    "impronta": "9c670b3ae4ba8d65593080941046ece400769db853609191706b30f8d48b096c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.ipc-clone": {
+    "impronta": "bd6ea7ca9e931b6bdf4b20d73220528de8d95c62885e4b45a789234b96c1332e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.preload-annulla-iscrizione": {
+    "impronta": "eb6483ac5209b6ec24fb9448fdea915c0be11bf909d7827b270425f6c23a9f18",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.safe-storage": {
+    "impronta": "0f8f086d51e44b3abbb59b3cbca3cad160eb98826807a8848916a9d343eb43ea",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.safe-storage-token": {
+    "impronta": "37d4d12f777d45e05a900bc79222837f9b99dac5bad693a953a4d04a1c0c4cf4",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.web-contents-created": {
+    "impronta": "28e61b3fbfb5c23d4f006b6d442ecf7f16729fce83cea2198e5c635293a3dd99",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.enable-sandbox": {
+    "impronta": "01cc9d39347d82107804d3e1138959c8f6d05fcd89e6461e71bdcea2240ccead",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.will-attach-webview": {
+    "impronta": "bb8345735e24fd2b16a202cb4739374a775396089682369b94586f71ace52937",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.devtools-disattiva": {
+    "impronta": "6d0192027b6ca9099ef6a1956a4672031c484040219c3dcb0c31d480902a692c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.certificate-error": {
+    "impronta": "2909a9ec578dbf568952fdb83dd00e7bbdf72e1b301707a6e0bd3497f44b3cef",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.permessi-origine": {
+    "impronta": "2ba714a50976412437459e3bb80804ae5532e0f5f728a09dc2e753cc79444bc6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.percorso-sicuro": {
+    "impronta": "1354b0279edeaaeb5789b2ddf8d407ee4eb748999628f96e3630d6333ca09854",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.net-fetch": {
+    "impronta": "5397f5a03e60e94058f2506913f763f1da252aab681258d0af1fb4be4769b8ce",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.net-scarica-file": {
+    "impronta": "c8db384eb6d51cdfd61d8fd63751c2658707c7898fbad43a3670b1b5c3f2f519",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.verifica-hash": {
+    "impronta": "69ec08a8ee2aabe1f7ffa79a231f1c7efefd07ef99164ec42ba26d365a4b10ff",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.richiesta-via-main": {
+    "impronta": "78f15c319227a0d1d2364a67828f80e7732ae0a52fdd74d2ab86bb0b94c0a0d8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.server-locale": {
+    "impronta": "6e7fe31c013bbe2544d861091821847ea28825eb5e80cde2733f0f68b478a947",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.forge-config-completo": {
+    "impronta": "b3bd3c1b0575e8e60be5e5b226aeb371f80d460c4aea6879e850dda83c90d7d1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.updater-eventi": {
+    "impronta": "6e255982871771faff7e4710385833e9c67e9b65833794ba82f20a558a7712b9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.builder-publish": {
+    "impronta": "5e9cf0495c3ae7ff6f356ba83ff09b3eb0bb1ef5e61fc008571ace5269341666",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "electron.builder-files": {
+    "impronta": "47ab5fbefd5adc0b0d2a666c186a01e5147a4b00ac9bf34dc092bb949365e565",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "electron.builder-nsis": {
+    "impronta": "79d733277e391cef6c0047b14c39983389d64154cc17e19bcad1ac3f809ca529",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "electron.app-user-model-id": {
+    "impronta": "5d8029b40150ba6950db9d355017711e9af188cbb5c4d0d259e8fff9b5734a67",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.errori-non-gestiti": {
+    "impronta": "3bb41bb6287f374b58152c49dbfa9c17153295d81178d25e3673de2b57837667",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.log-file": {
+    "impronta": "2f49584f49e003d6136b52eff4adb3915ed82c62740a9e926c9b5d88006dfa38",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.devtools-modalita": {
+    "impronta": "85225836538a34907656d2e8df14cb3f98c923c452494cb2b726b65f3c5113d0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.crash-reporter": {
+    "impronta": "cef5adeb837d1e904580e60fcbcd0b6fba20a0246012f0df0017452e5f119c24",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.finestra-unresponsive": {
+    "impronta": "d86443fcbd0b694156fb6df89cafdc0a712cb75a685dd402d1d07b9ae3a9b390",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.debug-vscode": {
+    "impronta": "17d4cee2620c8b009020091da38ad2a42dea4a1871ab72631b99222b6697328d",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "electron.test-playwright": {
+    "impronta": "86090451660013bdc374a1547839be90a143472ba8bd2de70b625da02969810e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "electron.test-playwright-main": {
+    "impronta": "0e8d03dab623f754056c7b5afbe172d4719e3562a9a15ba7f16e3b43b2877002",
     "stato": "compilato",
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",

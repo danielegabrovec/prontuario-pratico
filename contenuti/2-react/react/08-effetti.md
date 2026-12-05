@@ -111,7 +111,7 @@ export default function Secondi() {
 sintassi: window.addEventListener('resize', funzione)
 cosa: Gli eventi di `window` e `document` non sono nel JSX: li colleghi nell’effetto e li scolleghi nella pulizia.
 cerca: resize addEventListener removeEventListener window document scroll ascoltatore larghezza
-livello: medio
+livello: base
 
 Passa a `removeEventListener` la stessa funzione che hai passato ad `addEventListener`.
 
@@ -156,6 +156,7 @@ cosa: Il titolo della scheda del browser è fuori da React: si aggiorna in un ef
 cerca: document.title titolo pagina scheda browser tab nome
 concetto: web.metadati
 livello: base
+vedi: react.meta-title
 
 ```jsx
 import { useEffect, useState } from 'react'
@@ -242,7 +243,7 @@ export default function Dettaglio({ id = 1 }) {
 sintassi: fetch(url, { signal }); controllo.abort()
 cosa: `abort` interrompe davvero la richiesta nella pulizia: risparmia rete e rende impossibile la risposta in ritardo.
 cerca: AbortController abort signal annullare fetch interrompere AbortError cancellare
-livello: medio
+livello: base
 
 La richiesta annullata fallisce con `AbortError`: non è un errore vero.
 
@@ -302,7 +303,7 @@ export default function Nome({ nome = 'Anna', cognome = 'Bianchi' }) {
 ## Quando non serve un effetto: reagire a un’azione {#effetto-gestore}
 cosa: Se qualcosa succede perché l’utente ha cliccato, fallo nel gestore dell’evento: non ricavarlo da un cambio di stato in un effetto.
 cerca: gestore evento invece di effetto POST salvare azione utente clic notifica
-livello: medio
+livello: base
 
 L’effetto serve per ciò che deve restare allineato mentre il componente è visibile.
 
@@ -322,7 +323,7 @@ export default function Preferito() {
 ## Avvisare il genitore nel gestore {#effetto-avvisa-genitore}
 cosa: Chiama la funzione del genitore nello stesso gestore che cambia lo stato, non in un effetto che osserva lo stato.
 cerca: notificare genitore callback onChange prop effetto doppio render catena
-livello: avanzato
+livello: medio
 
 ```jsx
 import { useState } from 'react'
@@ -364,7 +365,7 @@ export default function Connessione() {
 ## Oggetti e funzioni nelle dipendenze {#effetto-dipendenze-oggetti}
 cosa: Un oggetto o una funzione creati nel componente sono nuovi a ogni disegno: l’effetto riparte sempre. Crea l’oggetto dentro l’effetto.
 cerca: oggetto funzione dipendenza nuova riparte loop riferimento Maximum update depth exceeded
-livello: medio
+livello: base
 
 Metti nell’elenco i valori semplici (testo, numero), non l’oggetto che li contiene.
 
@@ -384,7 +385,7 @@ export default function Carica({ gruppo = 'Amici' }) {
 sintassi: const avvisa = useEffectEvent(() => …)
 cosa: `useEffectEvent` crea una funzione che vede sempre props e stato correnti, ma non va nell’elenco delle dipendenze.
 cerca: useEffectEvent effect event stale closure ultimo valore non riavviare dipendenza
-livello: avanzato
+livello: medio
 da: React 19.2
 
 Si chiama solo dentro un effetto, mai durante il disegno.
@@ -406,7 +407,7 @@ export default function Avviso({ stanza = 'Amici', tema = 'chiaro' }) {
 sintassi: useLayoutEffect(() => { … }, [dip])
 cosa: Come `useEffect`, ma parte subito dopo il disegno e prima che il browser lo mostri: serve per misurare un elemento senza sfarfallio.
 cerca: useLayoutEffect misurare altezza offsetHeight flicker sfarfallio DOM sincrono
-livello: avanzato
+livello: medio
 vedi: react.ref-misura
 
 ```jsx
@@ -426,7 +427,7 @@ export default function Misura() {
 sintassi: useSyncExternalStore(iscrivi, leggi, leggiServer)
 cosa: Per dati esterni che cambiano (connessione, dimensione, store) usa questo hook: tiene il componente allineato anche con i disegni concorrenti.
 cerca: useSyncExternalStore store esterno online offline subscribe snapshot navigator.onLine
-livello: avanzato
+livello: medio
 
 ```jsx
 import { useSyncExternalStore } from 'react'
@@ -443,5 +444,57 @@ function segui(avvisa) {
 export default function Rete() {
   const online = useSyncExternalStore(segui, () => navigator.onLine, () => true)
   return <p>{online ? 'Online' : 'Offline'}</p>
+}
+```
+
+## Dai metodi di una classe a useEffect {#classe-ciclo-vita}
+sintassi: componentDidMount · componentDidUpdate · componentWillUnmount → useEffect
+cosa: In una classe i tre momenti sono tre metodi; in una funzione serve un solo effetto: il corpo è il montaggio, la funzione restituita è lo smontaggio, le dipendenze sostituiscono l’aggiornamento.
+cerca: componentDidMount componentWillUnmount componentDidUpdate ciclo di vita lifecycle classe migrazione hook equivalente
+livello: medio
+prova: esegui
+vedi: react.effetto-pulizia, react.classe-componente
+
+Un effetto raggruppa codice e pulizia che nella classe stavano in metodi lontani tra loro.
+
+```jsx
+import { Component, useEffect, useState } from 'react'
+
+class ClasseOrologio extends Component {
+  state = { s: 0 }
+  componentDidMount() { this.id = setInterval(() => this.setState(({ s }) => ({ s: s + 1 })), 1000) }
+  componentWillUnmount() { clearInterval(this.id) }
+  render() { return <p>Classe: {this.state.s}</p> }
+}
+function FunzioneOrologio() {
+  const [s, setS] = useState(0)
+  useEffect(() => { const id = setInterval(() => setS((x) => x + 1), 1000); return () => clearInterval(id) }, [])
+  return <p>Funzione: {s}</p>
+}
+
+export default () => <><ClasseOrologio /><FunzioneOrologio /></>
+```
+
+## useInsertionEffect per iniettare stili {#effetto-insertion}
+sintassi: useInsertionEffect(() => { … }, [dipendenze])
+cosa: Parte prima che React modifichi il DOM: serve alle librerie di CSS-in-JS per inserire un tag `<style>` prima che gli altri effetti misurino la pagina. Nel codice normale non serve.
+cerca: useInsertionEffect css-in-js styled components emotion inserire stile prima layout effect
+livello: avanzato
+prova: esegui
+vedi: react.effetto-layout
+
+Non può aggiornare lo stato e non ha accesso ai ref: usalo solo per inserire stili.
+
+```jsx
+import { useInsertionEffect } from 'react'
+
+export default function Etichetta() {
+  useInsertionEffect(() => {
+    const stile = document.createElement('style')
+    stile.textContent = '.etichetta { color: darkblue }'
+    document.head.append(stile)
+    return () => stile.remove()
+  }, [])
+  return <span className="etichetta">Famiglia</span>
 }
 ```

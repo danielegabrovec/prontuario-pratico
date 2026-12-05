@@ -745,7 +745,7 @@ print(d)
 ## Unire due dizionari {#dizionario-merge}
 sintassi: a | b · {**a, **b}
 cosa: Crea un nuovo dizionario con le voci di entrambi; se una chiave è in tutti e due vince il valore di destra.
-cerca: unire merge combinare due dizionari operatore pipe spread sovrascrivere
+cerca: unire merge combinare due dizionari operatore pipe spread sovrascrivere unire due dict
 concetto: mappa.unisci
 livello: medio
 da: Python 3.9
@@ -1048,4 +1048,27 @@ print(conteggio.most_common(2))
 
 ```uscita
 [('Roma', 3), ('Milano', 2)]
+```
+
+## Trasporre una matrice {#lista-trasponi}
+sintassi: list(zip(*matrice))
+cosa: `zip(*matrice)` abbina gli elementi nella stessa posizione di ogni riga e restituisce la matrice trasposta, con righe e colonne scambiate.
+cerca: matrice trasposta transpose zip colonne righe lista di liste tabella
+concetto: lista.trasponi
+livello: medio
+vedi: py.ciclo-zip, py.fn-spacchetta
+
+Le righe devono avere la stessa lunghezza, altrimenti `zip` si ferma alla più corta. Per avere liste invece di tuple: `[list(c) for c in zip(*matrice)]`.
+
+```python
+voti = [[7, 8, 6],
+        [9, 5, 8]]
+colonne = list(zip(*voti))
+print(colonne)
+print([sum(colonna) / len(colonna) for colonna in colonne])
+```
+
+```uscita
+[(7, 9), (8, 5), (6, 8)]
+[8.0, 6.5, 7.0]
 ```

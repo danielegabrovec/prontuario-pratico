@@ -1,7 +1,7 @@
 ---
 catalogo: dom
-titolo: API del browser
-descrizione: Le API che il browser offre a JavaScript: DOM, eventi, form, rete, archiviazione, file, timer, osservatori, canvas e worker.
+titolo: DOM e API del browser
+descrizione: JavaScript nel browser: il DOM (selezionare, modificare, creare elementi, disegnare pagine intere solo con il DOM, componenti web), eventi, form, rete, archiviazione, file, animazioni, PWA, canvas e worker.
 ---
 
 ## Scheda

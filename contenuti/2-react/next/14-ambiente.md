@@ -4,7 +4,7 @@ titolo: Variabili d’ambiente
 intro: File .env, variabili pubbliche e private, tipi, controlli e uso fuori da Next.js.
 ---
 
-## Il file .env.local {#env-local}
+## Usare il file .env.local {#env-local}
 sintassi: NOME=valore
 cosa: Un file `.env.local` nella radice del progetto contiene le variabili d’ambiente della tua macchina: Next.js le carica da solo all’avvio.
 cerca: env dotenv .env.local variabili ambiente segreti chiavi configurazione file
@@ -37,7 +37,7 @@ export default function Stato() {
 }
 ```
 
-## Variabili visibili nel browser con NEXT_PUBLIC_ {#next-public}
+## Esporre variabili al browser con NEXT_PUBLIC_ {#next-public}
 sintassi: NEXT_PUBLIC_NOME
 cosa: Solo i nomi che iniziano con `NEXT_PUBLIC_` finiscono nel codice del browser; le altre variabili nei Client Component risultano `undefined`.
 cerca: NEXT_PUBLIC browser client pubblico variabile esposta inline build
@@ -55,7 +55,7 @@ export default function Intestazione() {
 }
 ```
 
-## L’ordine dei file .env {#env-ordine}
+## Capire l’ordine dei file .env {#env-ordine}
 cosa: Next.js legge più file e usa il primo valore trovato: le variabili del sistema, poi `.env.<NODE_ENV>.local`, `.env.local`, `.env.<NODE_ENV>` e `.env`.
 cerca: precedenza ordine env.development env.production env.local priorità sovrascrivere
 livello: medio
@@ -136,7 +136,7 @@ UTENTE=rubrica
 DATABASE_URL=postgres://${UTENTE}:segreto@localhost:5432/${UTENTE}
 ```
 
-## Variabili d’ambiente nel file di configurazione {#env-config}
+## Definire variabili in next.config {#env-config}
 sintassi: env: { NOME: 'valore' }
 cosa: La chiave `env` di `next.config.ts` definisce valori che finiscono nel codice del client come se fossero `NEXT_PUBLIC_`: adatta a costanti di build.
 cerca: next.config env chiave valori costanti build versione inline definire
@@ -217,4 +217,59 @@ Richiede la CLI `vercel` e un progetto già collegato con `vercel link`.
 
 ```bash
 npx vercel env pull .env.local
+```
+
+## Perché process.env[chiave] nel browser è undefined {#env-dinamico-browser}
+sintassi: process.env.NEXT_PUBLIC_NOME (nome scritto per intero)
+cosa: Next.js sostituisce `process.env.NEXT_PUBLIC_X` con il valore alla build, solo se il nome è scritto per intero: con `process.env[nome]` o la destrutturazione il browser riceve `undefined`.
+cerca: undefined NEXT_PUBLIC process.env dinamico destrutturazione inlining browser variabile non trovata
+livello: base
+vedi: next.next-public
+
+Lo stesso codice nel server funziona, perché lì `process.env` esiste davvero: l’errore compare solo nei Client Component.
+
+```tsx
+// app/Versione.tsx
+'use client'
+
+export default function Versione() {
+  const giusta = process.env.NEXT_PUBLIC_VERSIONE
+  const nome = 'NEXT_PUBLIC_VERSIONE'
+  const sbagliata = process.env[nome] // nel browser è undefined
+  return <p>{giusta} {sbagliata}</p>
+}
+```
+
+## Usare le variabili d’ambiente nei test {#env-test}
+sintassi: .env.test
+cosa: Con `NODE_ENV=test` Next.js carica `.env.test` e `.env`, ma non `.env.local`: i test danno gli stessi risultati su ogni computer.
+cerca: .env.test test jest vitest playwright NODE_ENV=test variabili test .env.local ignorato
+livello: medio
+prova: fermo
+
+Il file `.env.test` va nel repository, mentre `.env.test.local` va ignorato con gli altri `.env*.local`.
+
+```text
+.env              <- valori comuni (sempre)
+.env.test         <- solo con NODE_ENV=test
+.env.local        <- NON caricato nei test
+.env.test.local   <- segreti locali dei test (non nel repository)
+```
+
+## Centralizzare i segreti in un modulo server-only {#env-server-only}
+sintassi: import 'server-only' in lib/config.ts
+cosa: Un modulo che legge tutti i segreti con `process.env` e importa `server-only` fa fallire la build se qualcuno lo importa da un Client Component.
+cerca: config segreti server-only modulo env centralizzare database url chiavi sicurezza import
+livello: base
+vedi: next.server-only, next.env-valida
+
+```ts
+// lib/config.ts
+import 'server-only'
+
+export const config = {
+  databaseUrl: process.env.DATABASE_URL ?? '',
+  chiaveStripe: process.env.STRIPE_SECRET_KEY ?? '',
+  webhookSegreto: process.env.WEBHOOK_SEGRETO ?? '',
+}
 ```

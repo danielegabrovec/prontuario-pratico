@@ -211,6 +211,7 @@ sintassi: Decimal('0.10')
 cosa: `Decimal` calcola in base 10 senza gli errori dei `float`: crealo da un testo, non da un numero decimale, e arrotonda con `quantize`.
 cerca: decimal soldi denaro prezzi precisione quantize ROUND_HALF_UP contabilità valuta
 livello: medio
+vedi: py.decimal-iva, py.decimal-precisione
 
 `Decimal(0.1)` conserva già l’errore del `float`: scrivi `Decimal('0.1')`.
 
@@ -340,6 +341,7 @@ cerca: random choice sample choices estrarre sorteggio elemento casuale lista sc
 concetto: lista.elemento-casuale
 livello: base
 uscita: varia
+vedi: py.secrets-password
 
 ```python
 import random
@@ -697,4 +699,27 @@ print('Fatto')
 ```uscita
 Attendo...
 Fatto
+```
+
+## Sapere il numero della settimana {#data-settimana-iso}
+sintassi: data.isocalendar()  ·  data.strftime('%W')
+cosa: `isocalendar()` restituisce anno, numero della settimana ISO (da 1 a 53, la settimana inizia di lunedì) e giorno della settimana; `%W` e `%U` danno altri conteggi.
+cerca: settimana numero isocalendar iso week weeknumber calendario anno settimane
+livello: medio
+vedi: py.data-giorno-settimana
+
+L’anno ISO può differire da quello della data: il 1° gennaio può cadere nella settimana 52 o 53 dell’anno prima.
+
+```python
+from datetime import date
+
+d = date(2027, 5, 3)
+iso = d.isocalendar()
+print(iso.week, iso.weekday, iso.year)
+print(date(2027, 1, 1).isocalendar())
+```
+
+```uscita
+18 1 2027
+datetime.IsoCalendarDate(year=2026, week=53, weekday=5)
 ```

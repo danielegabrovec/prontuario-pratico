@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:element name="rubrica">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="gruppi">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="gruppo" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:simpleContent>
+                    <xs:extension base="xs:string">
+                      <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+                    </xs:extension>
+                  </xs:simpleContent>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="contatti">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="contatto" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="nome" type="xs:string"/>
+                    <xs:element name="cognome" type="xs:string"/>
+                    <xs:element name="telefono" type="xs:string"/>
+                    <xs:element name="email" type="xs:string" minOccurs="0"/>
+                    <xs:element name="citta" type="xs:string" minOccurs="0"/>
+                    <xs:element name="nato" type="xs:date" minOccurs="0"/>
+                  </xs:sequence>
+                  <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+                  <xs:attribute name="preferito" type="xs:boolean" use="required"/>
+                  <xs:attribute name="gruppo" type="xs:positiveInteger"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="versione" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

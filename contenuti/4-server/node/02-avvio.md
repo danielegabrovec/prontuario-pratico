@@ -79,7 +79,7 @@ node --env-file=.env app.mjs
 node --env-file=.env --env-file=.env.locale app.mjs
 ```
 
-## Modulo ES o CommonJS {#esm-o-cjs}
+## Scegliere tra modulo ES e CommonJS {#esm-o-cjs}
 sintassi: import … from '…' (ES) · require('…') (CommonJS)
 cosa: Un file `.mjs` è un modulo ES: usa `import`/`export`, non ha `require` e ha `import.meta`.
 cerca: esm commonjs cjs mjs require is not defined ES module scope ERR_REQUIRE_ESM
@@ -213,6 +213,7 @@ sintassi: node --permission --allow-fs-read=percorso file
 cosa: Con `--permission` il programma non può leggere, scrivere o avviare processi se non glielo consenti.
 cerca: permission sicurezza sandbox allow-fs-read allow-fs-write allow-child-process permessi
 livello: avanzato
+vedi: node.sec-permission-errore
 prova: sintassi
 
 Non è un isolamento completo: protegge da errori e da codice poco fidato, non da attacchi mirati.

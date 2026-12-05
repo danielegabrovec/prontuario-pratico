@@ -1,1291 +1,1595 @@
 {
   "go.ricetta-frequenza-parole": {
-    "impronta": "288b0bfded4d748b2176a5e6e332e5a52f67c65551e81e45a528f90588b8fac0",
+    "impronta": "643311ae03d17bb159dfea11a0253a512fe8dade603645b01766efa3b3aa5773",
     "stato": "eseguito",
     "uscita": "chiama   3\nanna     2\nmarco    2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ricetta-csv": {
-    "impronta": "87e55a2e3805e137092dc15e505254fedbdf8aea3c4a11f01f1e57765d81ffb5",
+    "impronta": "b9645a06d3f9b06977f568b5a481c31d040c558f155e727718407f501c670762",
     "stato": "eseguito",
     "uscita": "0: [\"nome\" \"email\"]\n1: [\"Anna Bianchi\" \"anna@example.com\"]\n2: [\"Marco, detto \\\"Marc\\\"\" \"marco@example.com\"]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ricetta-api-json": {
-    "impronta": "c59d9d3bb70353418901924826439b08bfc54a0c06e05c82957ed1826e8380bc",
+    "impronta": "f9b06afd5ff505dc2b06217af6cb9168d26968d712250ca3682db93a44de0c22",
     "stato": "eseguito",
     "uscita": "POST /contatti 201 {\"id\":1,\"nome\":\"Anna\",\"email\":\"anna@example.com\"}\nGET /contatti/1 200 {\"id\":1,\"nome\":\"Anna\",\"email\":\"anna@example.com\"}\nGET /contatti/9 404 contatto assente\nGET /contatti 200 [{\"id\":1,\"nome\":\"Anna\",\"email\":\"anna@example.com\"}]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ricetta-worker-pool": {
-    "impronta": "bae89be63374c83a6b82ed2a1fae5f4752fb9994238f34a3384344262829bdc0",
+    "impronta": "436e6e484ca629fb40806fafcd9210bdb7d239a5b1647c513a78528e97080f3e",
     "stato": "eseguito",
     "uscita": "1 1\n2 4\n3 9\n4 16\n5 25\n6 36\n7 49\n8 64",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ciao-mondo": {
-    "impronta": "0b3e66c8d76eca099d861b747522a3bb216e1dc91183b70f390e06ec8a6d31b8",
+    "impronta": "688379cdc0982ab6c7b7dabeed648aa80e135ba048b3fdbbccdc0a1e7785be62",
     "stato": "eseguito",
     "uscita": "Ciao, mondo\nHai 8 contatti",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.punto-ingresso": {
-    "impronta": "1bd7aff1cf1e78ef1ec4369ec8ba12486be975b17d480b40c5c44c9b78aca63a",
+    "impronta": "e941004e63afc359f18740d5a05666a0c3ca686ecef43c15fec5dce6fc277071",
     "stato": "eseguito",
     "uscita": "Ciao, ANNA",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.argomenti": {
-    "impronta": "c7d8771a92da6ab861aed5086f16eeaa9625d5ecb0936947443c01611de433e7",
+    "impronta": "a49351bed46ad4ec66925f8a432e5f97f25c6f276398cfbf7b78daecc3b8fe36",
     "stato": "eseguito",
     "uscita": "0 argomenti",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.flag": {
-    "impronta": "569959f06860149c21ecb78693bfa7dfb0034da3e06c491ea0bc8915b9c36365",
+    "impronta": "0b4db7975ae83cd368e9826e2f18c9e750f426eda24e90ce324f5ca25b3af2c7",
     "stato": "eseguito",
     "uscita": "Ciao, mondo",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.leggi-input": {
-    "impronta": "5e19a8cf109f254c8c17b41c74ed9611e3df410cc1fdd9db6c1bfa127b567f9f",
+    "impronta": "0a45102352acde231b11e5c34ee3d93252d6955263fc5812d475f042f40a00f8",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.stampa-errore": {
-    "impronta": "ffa9ff40039a25162638e2d8703af5e2f863edc4826f0a4dcb40e903c29d1b14",
+    "impronta": "57149dfaf1d598ecd0c9c2343feb0ebc942dd6978ab87b846ae49200bfdb89fd",
     "stato": "eseguito",
     "uscita": "risultato",
     "avvisi": "attenzione: file mancante",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.commento": {
-    "impronta": "f2d90d83751b791cb43299bfbf5b03024e97a5b5ea0e1357f5eb541d464d3a09",
+    "impronta": "d1af475ebdf87b329d784984b4254ba2a2275eac98d667274fe168d222bbf1e2",
     "stato": "eseguito",
     "uscita": "uno\ndue",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.doc-commento": {
-    "impronta": "42a8804685d516eafb8ca91aed4053a3a650669b217a25dee92ec4f08de408b8",
+    "impronta": "75d1b54ad22137c432795fdfa9e4b15cef5cdc8a1f8d4cdf3b6d304726296140",
     "stato": "eseguito",
     "uscita": "49",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.esci": {
-    "impronta": "0c54aa540b7a728314b1306e1a330564a394cd32fba56d8a162cb73229cc1954",
+    "impronta": "09140e254509186a31235e5d674074e9acab55585b795c37cdf097fbcd6f5174",
     "stato": "eseguito",
     "uscita": "file non trovato\nexit status 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.dichiara": {
-    "impronta": "95d4f108077763e552214a74eac3cec23e11234216645d8ce6282699cab9916a",
+    "impronta": "dd7445bdc7e95c81a45e46d1e855cf79bd1a4ef6b4ad8886bcef029bf0fd874c",
     "stato": "eseguito",
     "uscita": "Anna 34",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.tipo-inferito": {
-    "impronta": "0463d56d79272e1e9b03600145c39c55d520d3e61b7f94e27e6b1c28e07c239f",
+    "impronta": "9c806e18f67cbe03f7e685c4d1d3c2905cfe1c9d281bde0b5843aee0ed52d0e3",
     "stato": "eseguito",
     "uscita": "Roma 8 7.5",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.costante": {
-    "impronta": "83fa98b0ebf1b96ba1b6c3a93cc27d515b7312aec4526eaea15c50fafe79979e",
+    "impronta": "b27b7c72c364dc637db9876415aeddfe96d1541cacb4a7c02dc7b9889178d8a7",
     "stato": "eseguito",
     "uscita": "Rubrica 100 0.22",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.iota": {
-    "impronta": "ac236e511a72e7810bfe8a24e1f7e2a90853893459d745be3a220c57f67dd873",
+    "impronta": "e17f73363cfc05b55ea8422463c3cf2af50b8a1b0a3c12753852d6e8a61cd8c0",
     "stato": "eseguito",
     "uscita": "0 1 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.valore-zero": {
-    "impronta": "635d3ca27c1fe6ab272ae1ef5ecc31bc720c92f8a580809a0327b98fc1b85070",
+    "impronta": "c079bd609dd714c792464aca60cdd46f6f072ef095109549de72d36259c35a6f",
     "stato": "eseguito",
     "uscita": "0 \"\" false true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.tipo-di": {
-    "impronta": "d2f4bf27988b37885ab5c5f85fe9a5b767edd6b20cf7a434c37cffe907b72856",
+    "impronta": "02d98c0942f213dcbe19083706d57a572b35e844ce2f5ec58983b3876b59e8d4",
     "stato": "eseguito",
     "uscita": "int\nfloat64\nstring\n[]int",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.converti-tipo": {
-    "impronta": "9809e83ecaa0b5d08467e9401d9200eddfe502c17124bf7d66d9747de6e30835",
+    "impronta": "da7b6541e1cbd0a9518e71f2c9a2e1ec386aac560c5e17b17f6c5710c9388f00",
     "stato": "eseguito",
     "uscita": "3.5 3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.atoi": {
-    "impronta": "c3829b8963f7396a3f7ad6bd1456ab53d435a13ac4cb7afb3fd3e0c1d07fef3f",
+    "impronta": "e4e74afbd1fcd4d195e88a75ef21890ecbc33a8f439a5ab150ea6aedc30eb595",
     "stato": "eseguito",
     "uscita": "42 <nil>\nstrconv.Atoi: parsing \"4x2\": invalid syntax",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.itoa": {
-    "impronta": "3df05dc37b5f3db1c9b8953b0aa9e5aa0621b745764c0520ee0d5946b042bef1",
+    "impronta": "2f8c7ebc8237bc79340bc4697170933e8445c7c6d88f6e4f8d22521578d4ef25",
     "stato": "eseguito",
     "uscita": "2027-05 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.nil": {
-    "impronta": "457dade10081a7a888bc9e9629270fdce91db61bc15bd7e9e5d89b9d34311ff4",
+    "impronta": "f917808015596e2397470822ba970dde14a5c74b6672eb6df3a4bc3ec117fd4e",
     "stato": "eseguito",
     "uscita": "true\nanna@example.com",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.puntatori": {
-    "impronta": "bd1ab41a451ed53d1be20bc335c42ba1a7416bb64168b27a3724a8b4daa4d19f",
+    "impronta": "e9732f9491b71082fec8d93ab86bd19b5085b3f867ae261922dc21eae7266675",
     "stato": "eseguito",
     "uscita": "10",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.aritmetici": {
-    "impronta": "de1d5d380c205e291ea6b080645f81925d7924a0ecc3eb5c87cd3cb562e81706",
+    "impronta": "022439e6b1a885fcf859d682ceb14b3415beedd4c8e329e0a82f534d2eed4e75",
     "stato": "eseguito",
     "uscita": "9 5 14\n3 3.5",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.resto": {
-    "impronta": "40a6b8e2ad7ddbdbe5c7296921f48f2ca59a015e74b1521b287b077ff288a198",
+    "impronta": "b14a044ff5128629c5b1518421abfe16be929f5c4a1ef5a8043371245e607ccf",
     "stato": "eseguito",
     "uscita": "2 -2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.confronto": {
-    "impronta": "80e7b286155b629b5057ba1f4bd98f09062d8129866295efef3318f6fe151182",
+    "impronta": "3baf9d6328069266585331912a3504cf2b543448a55c83d44a972f4507d6c86e",
     "stato": "eseguito",
     "uscita": "true false false true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.logici": {
-    "impronta": "5dbbed151d4b5d07746ca24caf8b9d3c3f57cc9d149cb6896ab9305e3304ddea",
+    "impronta": "2ed0f4a48f543b1a128fd8fb50706591861f1dfecbc70e6f58e35f4c6f8fa2ae",
     "stato": "eseguito",
     "uscita": "false true false",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.bit": {
-    "impronta": "6e55f46454d3518f800e8ab1a53763f21679669f7b4ccfb9104f32063b2cab61",
+    "impronta": "3ebb5b6f3f4959a594abd005fb37f3dbdf561aa0733790bfcddee339fd161a7e",
     "stato": "eseguito",
     "uscita": "1000 1110 0110 0100\n8 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.incrementa": {
-    "impronta": "681cfa91eb2d8aca8f583f3e407c6f2195105eab4247e733645e316560ed31b7",
+    "impronta": "f6023a5f00faca5f9737bd8ab0fdb3d6408342737b31207f7804e2a074cbdfff",
     "stato": "eseguito",
     "uscita": "13",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ternario": {
-    "impronta": "985089ebd1e120a71427880370ddd62eb5196d771a8f41df2c6c1952cd808c41",
+    "impronta": "1c04db78fee5a29bc30fd440d7966e6aea07bca52d7cda76362fa7797fdc7e32",
     "stato": "eseguito",
     "uscita": "maggiorenne 18 20",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.uguaglianza-slice": {
-    "impronta": "c5b505f4c071f51c70c736b74be61e1d3112ec39c53477e1aad6cd344db99417",
+    "impronta": "f0baa8a4ce27050a469d5d8113df397c5d644332db9f0ffdd6a1f0b2ca9d622a",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.lunghezza": {
-    "impronta": "e987dceadbecc7f0c40609f373344004863e4345e145f35eaa270d6a639437ec",
+    "impronta": "f45b2eef37dd30bcfeaf6b759c801fc452a6e568142c819d1613333278e3c753",
     "stato": "eseguito",
     "uscita": "6 5",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.concatena": {
-    "impronta": "5eadf53adadcabdb2235b3db3a46630f1266ae0dea9999788faabbe1a162f356",
+    "impronta": "b893448081539cb4a6e8ca6d06f7b415b8b4d88e46bef17f9190ca15468b9ee6",
     "stato": "eseguito",
     "uscita": "Anna Bianchi!",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.builder": {
-    "impronta": "952dcf38c1f645b433672aa2fa24c069cb171966fe4bb09b3e08ff5fd407a187",
+    "impronta": "5f243119b808b7dec9066c665cb5f1606b8eec01eeb77b7f380b82a74220a8da",
     "stato": "eseguito",
     "uscita": "riga 1;riga 2;riga 3; 21",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.interpola": {
-    "impronta": "b43ad89583ac0cfbf766f0e18ee556a0c0da13edca64ab247e64b12f55b8c8a0",
+    "impronta": "2ea8163a37593640c3969b8c1dd492af397ef59d6213984ca5bad2b1aa405450",
     "stato": "eseguito",
     "uscita": "Anna ha chiamato per 12 minuti (20.0%)",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.maiuscolo": {
-    "impronta": "5ec26a56704cb8aa5291a59cd633cd1fb96e1dea85cb54bfb22053a725d67cf0",
+    "impronta": "c77155b3691b0787f5b8fe7a8b16235c3dcb2bd858d6627a31db02f3cbf4f266",
     "stato": "eseguito",
     "uscita": "ANNA BIANCHI\nanna bianchi",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.rimuovi-spazi": {
-    "impronta": "bdfced1d949666e92abda3ea5e2ea89898f719e5303a37b28f43c45a88b5faa2",
+    "impronta": "0ba8c3a1e636aaab8afefa78ac5a63ec2f7fb64a51cbc7b32f08e1a91e0688bb",
     "stato": "eseguito",
     "uscita": "[Roma]\nRoma",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.contiene": {
-    "impronta": "3b6df1fb8db6e1989bbe09e776fd735a0d86a15326f1d37994af4ef66f4cac5b",
+    "impronta": "d203db56d014a94b4e1dca72abba98187f07831935d37b4938dc01e9bcaadf2a",
     "stato": "eseguito",
     "uscita": "true false",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.inizia-con": {
-    "impronta": "32a4d456a67bd7890591c1acb0e7c0559c711c1768ab90794e228c2852e62a67",
+    "impronta": "cc8166073c1d835d751020e8885c434fda2f372b791c5a8d86b26c0a6e3b12e9",
     "stato": "eseguito",
     "uscita": "true true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.posizione": {
-    "impronta": "7543c2c426be5f1608b2279da0e3f5f5ff27320a315a42db4a0b73c2dc38942e",
+    "impronta": "f145d335493d87d959b989a2400a0494107f0b369d39b5f6b0e0d60e79b328d9",
     "stato": "eseguito",
     "uscita": "4 -1 12",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.sottostringa": {
-    "impronta": "9747ed73d1eabdda98e9aa4ade4fedc30da0d336976c9db12c474f3665519472",
+    "impronta": "ef72e2c13b4d0fa59e28cf94bca5b96a504dbe19d6c9c370ec38e7fe8b49523e",
     "stato": "eseguito",
     "uscita": "Roma Italia",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.carattere": {
-    "impronta": "7f30ab5b3c9c4e64bc53e611568fe32aeccf2bbbb13f8740398f2328a97f9025",
+    "impronta": "4b057d1e24f5c5132e874363f8c60b91afd5414be668f074715127c2b7f99895",
     "stato": "eseguito",
     "uscita": "à 99",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.dividi": {
-    "impronta": "7829a0cb3b6ef36545f4c359cb6c623b12bda31b4ec7de6e5615d0cc43c7c790",
+    "impronta": "f47dc5f5a22d7c4b824b8dabf6da21929eb7bf2bf98ba182dc484b11af80f7f7",
     "stato": "eseguito",
     "uscita": "3 Roma\n[uno due tre]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.taglia": {
-    "impronta": "9832c0c09437e5d6d23ff4126556fb4f76666e2bdb3ce120d68fa3354a7b8e03",
+    "impronta": "cd2c8395588ec5c98076a4c2907757d708e6ffabb122826629b538588ff2b40c",
     "stato": "eseguito",
     "uscita": "citta Roma true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.unisci-lista": {
-    "impronta": "ade50cb518029d8c5d25f22f01d24248c8e9ec8ac3ff1ca89c790f118d5acdb4",
+    "impronta": "bae758f097e9f3c0c4bb857cc3c620a827735c13818efd2c52cd103db52eb4e0",
     "stato": "eseguito",
     "uscita": "Anna, Marco, Giulia",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.sostituisci": {
-    "impronta": "f9e7f6bcc45bb7507e0edea4597713318a9a438694567a2479c7368b2508786d",
+    "impronta": "65690099d025f5b491ff10c78bc9e4087eca858b8717c207be62fb4cedafcc88",
     "stato": "eseguito",
     "uscita": "333-000-0101\n333 990 0101",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.inverti": {
-    "impronta": "1573ac3ea4930b2e9b20f763845802aeefd56609fc76894485f85a7cbbbb94dd",
+    "impronta": "46b148fa7f877d8c3c6c825a8d5dc49bca6a8e827ea6550dc13ae2d48e418cfc",
     "stato": "eseguito",
     "uscita": "ihcnaiB annA",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.multiriga": {
-    "impronta": "0fa774dda9bbf5688c52d6e1de52541099c034cb06de7cf44172d273ee0829dc",
+    "impronta": "198a0cd0db88ec0fb193d71f5c196780052fba6bf5b9327838e45da4375f2633",
     "stato": "eseguito",
     "uscita": "Prima riga\nseconda riga con \\n letterale",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.codifica": {
-    "impronta": "28e6bc04b9a773da24a8f8dfc7f2e21851c54b8d608dc02263e6807559c9d744",
+    "impronta": "d9bbf90e23abfdd9471901f9bc0f0fe887dccd4a44a46f0500c91ce81b674579",
     "stato": "eseguito",
     "uscita": "[67 105 97 111] Ci",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.arrotonda": {
-    "impronta": "bbbb620ba8f929a780e788002227826fbb760dc704417229b407c481cb6f06cf",
+    "impronta": "2d69aa6e1a3ca6c0c0f1f078614a20c99dcba8497ab5b4d033884af4af782d29",
     "stato": "eseguito",
     "uscita": "3 -3 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.giu-su": {
-    "impronta": "cb989a028530e1c7eeff8315324ed41711b9d9b3a8c441d750e50be27471ef12",
+    "impronta": "62c0396760c946d87fb7d8bf5ec63cd03ef079f7142de303e6ed43a30ce45bd1",
     "stato": "eseguito",
     "uscita": "2 3 -2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.decimali": {
-    "impronta": "91b324803bbe2a1d0f0477bc54294677671c9b502211546a7445ef6150e6ef08",
+    "impronta": "dbe534f5bd3c6f988add070584de02681f5db2b643d5f9e60f185d4001464352",
     "stato": "eseguito",
     "uscita": "3.14\n3.14",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.assoluto": {
-    "impronta": "eb6db344cc96302fd98e7749dce8fc20df5637d8486902755c5a5a88a8f16dd5",
+    "impronta": "4d043b7df3633b6e75b3127b03685049687fcf50ec8fe91a509fc6b3a29eab40",
     "stato": "eseguito",
     "uscita": "4.5\n7",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.min-max": {
-    "impronta": "59862f7e3a9bb667aa90d78a3924597e1b36951533f968f6691926471b5b998f",
+    "impronta": "ecdbdfa47fadfa403ca69f50b363c6ac74c150a3949fcd499c35192e2220220a",
     "stato": "eseguito",
     "uscita": "2 9\n2.5 b",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.radice-potenza": {
-    "impronta": "672adf32f9ff6999bdf93ca96d9f2f7ca55a69c711f566967513d46e7a6eaaa1",
+    "impronta": "90f9acff474287a94b5d71a2d502ff864dbec4a45239e2ddf723fb5452bbd468",
     "stato": "eseguito",
     "uscita": "9 1024",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.casuale": {
-    "impronta": "fff3c225283a75d9b7c109e4bed02ec1237289537791f4346a7db9e894f3630a",
+    "impronta": "aea841d550958ac0438ca131570e8dc8074695fd3ae713aa93b48469f565d894",
     "stato": "eseguito",
-    "uscita": "true 5",
+    "uscita": "true 6",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.adesso": {
-    "impronta": "7544330f87909e5f299133eaa4b0bd347a4563526416c3790acca114a3f7a03c",
+    "impronta": "72e4df9b53a675931293a9678ac2f6666ae089d0f1ae75af2b468fa3bedc6849",
     "stato": "eseguito",
-    "uscita": "2026-12-05 18:42",
+    "uscita": "2026-12-05 22:26",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.crea": {
-    "impronta": "4179079452d7ad8b1198185aa3075be30668b82da9890a65cf64ba47cbc21d86",
+    "impronta": "20b9fcbb1711b9a8f45a120f30885a02df295b3a378d00a5b751e6129fcebc2a",
     "stato": "eseguito",
     "uscita": "1990 May 12",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.formatta": {
-    "impronta": "fe06cb73dc2cb94589c9c1a8d4a20ce501f6faf3aeb5c24d62da6a92974b8f82",
+    "impronta": "54f6cd1ea1721b720180a304f1737d7032216c8f5738d33b16e3bf5b0f9e6328",
     "stato": "eseguito",
     "uscita": "10/06/2027 14:30\n2027-06-10",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.leggi": {
-    "impronta": "911bb856f19eaf2cea2c4cb07411302437942a067d440f2fdaa5394103b6571a",
+    "impronta": "d5651e239597c83ca68f91e41bf032b74c64d94c925005733474e59c3c76237d",
     "stato": "eseguito",
     "uscita": "1990-05-12 <nil>\ntrue",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.aggiungi": {
-    "impronta": "6cf8da9af9e92bae5c51fcfb4f033edbae71a4b304688b1823a9508172ec34ff",
+    "impronta": "ce72c5d9fe8754d1b35895bf4960b7e442fbd1dbfdbce2a7579b92858fb71e4d",
     "stato": "eseguito",
     "uscita": "2027-03-02\n2027-02-01 12:00:00",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.differenza": {
-    "impronta": "4fd0b2741c61e99b74ab1dce66afe30785338800e2157fcceaa23448f77b6a6f",
+    "impronta": "2716a7549a9a4951914f0622839fe369b7d7879c18ede8578c6fd34706f5c484",
     "stato": "eseguito",
     "uscita": "38 true false",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.giorno-settimana": {
-    "impronta": "3f353bbf347c2036bfd0b5c57100f2e496fa66f3bc25a262b2ea68e434243426",
+    "impronta": "e7924da1ea730a034b35c41a088d4292a9c756b29a9b578a5c085ebe88a69260",
     "stato": "eseguito",
     "uscita": "Thursday 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.timestamp": {
-    "impronta": "7df106d8007b338ce21ba2bfe41e114818ac7e01a2dffd7ef3b96f732bd4a25a",
+    "impronta": "e04728d3f4740989d460810098a1192c4e08af8629f7d4519e99d7c22dd96f09",
     "stato": "eseguito",
     "uscita": "1798761600\n2027-01-01T00:00:00Z",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.misura-tempo": {
-    "impronta": "274cc496f47a26895fd0bc7ce7901b680d59b806b2f77352bd465960be47000d",
+    "impronta": "3a85eabce463c21c918ceaa600f4bf6c85e0499b29e15079f806a3969eab8d69",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.pausa": {
-    "impronta": "f4c8b65891c383b8b44418e235a36b3ad1e85847fd8d88848abc824cdb6710bf",
+    "impronta": "0851650adb81daabefb521b22a286f5d09cb96ecfdc9087e0e5f2b282e0a0585",
     "stato": "eseguito",
     "uscita": "attendo\nfatto",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.se-altrimenti": {
-    "impronta": "dee3e266926389ec6818a39d9f7e878301727f73b5f466d4e5a8b61fa1dcd7ee",
+    "impronta": "4d56f55401560d8de010185768fb90310bae53755e32c7a587b361ffe74cda4e",
     "stato": "eseguito",
     "uscita": "minorenne",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.catena": {
-    "impronta": "1daa9b7e3a59e970184def6b0094af8b1299e52c40dc4ca220cc9f616d63421b",
+    "impronta": "65a57e7900f4ce65384c9c62a9a0a9f155267d29b444dbadc6c438f852b168f4",
     "stato": "eseguito",
     "uscita": "buono",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.se-init": {
-    "impronta": "3d08645e9d127302edd24af4bec202ac9b3ea3791e932c8d433b270f12e242ac",
+    "impronta": "6332d477bf3e3cfc4b54fb609ddf677126af5c50b237807d4912f5c13c71ee21",
     "stato": "eseguito",
     "uscita": "numero 12",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.switch": {
-    "impronta": "51810bbc05cd40d8351a9b0a2ba4ef6d739f9abb4fc7fb169df7a1c79af62374",
+    "impronta": "efb06d3b351f8e4c61b7ad05047d1f5f0cdbc28f43c97eac0dda260507869ee0",
     "stato": "eseguito",
     "uscita": "riposo",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.switch-tipo": {
-    "impronta": "7dcd4de11c0dd30ef49bf44aaa799b88fa5b2b41a81d2fe8117bc0bfa91320b8",
+    "impronta": "93a4909868e007dfaee7dec0219bad52a028823e8b4796a89aeaeb54679cb59a",
     "stato": "eseguito",
     "uscita": "intero 5 testo Anna altro",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.qualcuno": {
-    "impronta": "a683274f7727881280e03d0f157957f5dcc827b3d8774d0c427bb066ae0d6855",
+    "impronta": "968c30383bac20afa2cabdfdc314884a08ab5992c7e93f47c3e9adec24b772e6",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.per": {
-    "impronta": "fd7d501bed1ea871f2089b110979e7559bcd7bf3db53dd8ded16153774be328c",
+    "impronta": "2084336efb3fe5d25219ea2f54ff25370bc4cf030b37f3da453c5a2fc700c4df",
     "stato": "eseguito",
     "uscita": "giro 0\ngiro 1\ngiro 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.finche": {
-    "impronta": "45c0823aec7e23216481fd01e2f0b5d70cc3f69526a55bae52d8f1fb17e6931e",
+    "impronta": "24843e3ca26432d7a3c33284139172a80c4e2c2a2dfc85baf24c772e62659518",
     "stato": "eseguito",
     "uscita": "6",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.per-ogni": {
-    "impronta": "2cb44451bdaa8f214be753c1f59f7c32aa107513a701c8d8833403096bfc6b9d",
+    "impronta": "38dd2a5ba2c7d7136aafe3efe04db4af1cbe2560d0adf6a987e96e8239eec417",
     "stato": "eseguito",
     "uscita": "Anna\nMarco\nGiulia",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.per-indice": {
-    "impronta": "c0996f2ce4b9b265d0280e1cedd9eaf8bd3a2fce2cd269427954df66b2a9d861",
+    "impronta": "2fcdb9b11ba0759a34156d17daf58ccced9d9eebde5bf199e5f7446a7aee17f3",
     "stato": "eseguito",
     "uscita": "1 Anna\n2 Marco\n3 Giulia",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.interrompi": {
-    "impronta": "d0fc2ab3685a28839f1c7434354877594ac836ed5624022cccf4da998edea4ac",
+    "impronta": "ffb2d4c92ff1b13c2fe495b2f2f9fe4b2d0379457bb5fc948cea9bd094fa56e5",
     "stato": "eseguito",
     "uscita": "primo quadrato oltre 50: 64",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.continua": {
-    "impronta": "97775db6a8202689f3bb3f8a18b2a02e442796b6bcd8375701c980180c88d4a5",
+    "impronta": "fc1eb58c12ce994ec36261d165a223c88c36a6a77707436ead5a8dfbf1e12db0",
     "stato": "eseguito",
     "uscita": "1\n3\n5",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.etichetta": {
-    "impronta": "22f3082cb7c547433def556180945a0251a64d9b87018d95dae2e2f0327bb187",
+    "impronta": "b44629130bdca23fdfff492ae979296d695e77b85c88104cb6c088e5a0baf907",
     "stato": "eseguito",
     "uscita": "1 1\n1 2\n1 3\n2 1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.definisci": {
-    "impronta": "0f67fb683ac8fda7f1412d1b6348e858cddc1fc258ab9d8e8a97b515f5f3ad95",
+    "impronta": "c98e8e8216a4af7184e9729c6e2ffdf2b5ae5cfa05d73e1ea7b58cd0f3eb36b4",
     "stato": "eseguito",
     "uscita": "12",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.restituisci-piu": {
-    "impronta": "b56e8372fbc410207e6868bc9554d8386a7b122e022db58e4b3e22865d716dbf",
+    "impronta": "d1340da93fe641ff089d9aa57a6bcda29a727fdbca446a6586aa03b165d7f635",
     "stato": "eseguito",
     "uscita": "3 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.variadica": {
-    "impronta": "32934714b348b88e47a4bc236593b33a0243adbf01274bf56a891d50a6517157",
+    "impronta": "f3fe0d0e21c01cc1cb3437439e28358c27cd9a440166a2cabe8daac5cbd76684",
     "stato": "eseguito",
     "uscita": "6 9",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.predefinito": {
-    "impronta": "8042c306250bc6b537a31d6f045b47c4db532c032ae6588cb03256feb3785622",
+    "impronta": "e545514ff8011b75c2f76be18f4a069b364e17bb2df73a735c55fa68618d918b",
     "stato": "eseguito",
     "uscita": "Ciao, Anna Ciao, ospite",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.anonima": {
-    "impronta": "f853feacd1203bed7a919a7f10926e114153a7e4c094a9e5963d4f3b8ff3173b",
+    "impronta": "e25edf8313cf79163795dff23a341d7e37ca116bf5c371d27991fa59bd87d362",
     "stato": "eseguito",
     "uscita": "36\nsubito",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.chiusura": {
-    "impronta": "b18a495489cb03efb3e19d2deb447413f3d7f9894280d9c13516a4dae620d74d",
+    "impronta": "545cbe30ded5064ebe4ee8aa287cb2de41cbd559f983267a95bda35bdf002646",
     "stato": "eseguito",
     "uscita": "1 2 3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.passa-funzione": {
-    "impronta": "5ec0f3acaa65e0880e02c3f8e1b8303c6094c54e6c2dda4a7b31a194a549c71d",
+    "impronta": "0e7d9a2b822cae4684255e3700a23461ea4d0c00d33f5b970fe976b729951485",
     "stato": "eseguito",
     "uscita": "[10 20 30]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ricorsione": {
-    "impronta": "d9694a971c4bf46f679f3edd9ae5701654cdf66b8ec48775ad0e11631bca5b9f",
+    "impronta": "fbf9f9f054e74c88b22ddff2c974c8d7dee253d18698aff389ccbee03305b372",
     "stato": "eseguito",
     "uscita": "120",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.slice-crea": {
-    "impronta": "e4d555e55dd3626bf38335a7d059fd36574cd0987db32e58376f7bff7dc612b7",
+    "impronta": "5d108f4692bc4c2c3471e8d55cc863f770acd329e6f2207740c0d34ef6adbe78",
     "stato": "eseguito",
     "uscita": "3 0 10",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.slice-aggiungi": {
-    "impronta": "956051cf4a228df21e38d91b4e0ee8c9d2f4203519ff0e54b6dec78982ad5145",
+    "impronta": "62e3c345e9e03b8414c5c74106ef26f1790c1cd9d0165f2097e91f9a76cbc805",
     "stato": "eseguito",
     "uscita": "[Anna Marco Giulia Luca] 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.slice-leggi": {
-    "impronta": "92f20f4e2ae55a904549f3bcdd3b7bcbbd024e6c5ab6770dc51698cdba31587b",
+    "impronta": "6a4eb169e4eed577c41e2acd9034d69ccd2ccdeebfe37833ca1262151a55f276",
     "stato": "eseguito",
     "uscita": "Anna Giulia [Anna Paolo Giulia]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.inserisci": {
-    "impronta": "278922b0029f3fa19d496afae2a09de0baf9110ca96b6d6c6f87dc32a3ba503b",
+    "impronta": "690b594d18d2d2eeaa94e9dc01bd1a60396059c81dc4b8037bb9977fb2ff60ee",
     "stato": "eseguito",
     "uscita": "[Anna Marco Giulia]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.rimuovi": {
-    "impronta": "3ca5c0bd1161a6ca01a06e1881d67612564fe872218a5b8f4afaff0462a80f5c",
+    "impronta": "1e0af117d41ecce322a60e7753131b94d84ae56bfc560a67b8dd570e208907cd",
     "stato": "eseguito",
     "uscita": "[Anna Giulia]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.slice-contiene": {
-    "impronta": "b6419fe365d24c8c9866f0d3eac76eed091a7a78b226573c3c80e92f49e36fd9",
+    "impronta": "6556c34578c4487fab65b2b18809e200c13766852c2996dc5c512b5d0434804b",
     "stato": "eseguito",
     "uscita": "true 2 -1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.filtra": {
-    "impronta": "e973d92de4b2e87c1708b98e2e5dcf149bf00694ed9c14ba30efa4bdcd03857e",
+    "impronta": "91c941fb2c4636f9b9999b7e9dced573c1d0525353c58ba0b988733edbcf25a1",
     "stato": "eseguito",
     "uscita": "[12 7 25]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ordina": {
-    "impronta": "1211ff65017a25c19be384ca4154355040f38fecf8981ca5c02119dae421cce3",
+    "impronta": "7c9706fb06075587f0ca91f18ca97b3c9d039e91fbc2a105f1d79606b2fd0573",
     "stato": "eseguito",
     "uscita": "[1 2 5 9]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.ordina-per": {
-    "impronta": "9186197469e40d8fbc5ca92ed12f589290a013435370484cdde6a865e5ce2366",
+    "impronta": "8b4a1a19eaa583463d2e9612120228b7d89ed7cd2cfb4c396a4886f718b50d64",
     "stato": "eseguito",
     "uscita": "[anna Giulia Marco]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.fetta": {
-    "impronta": "736317c467cf6c4c08aa3603072e9abac35b016e8fe6b889aaf898acae395a2e",
+    "impronta": "357ea33405b39e61a9ed3d291db10d68ae2aa9b6d7a3b3356053df32d7e8b6d1",
     "stato": "eseguito",
     "uscita": "[99 30 40] [10 99 30 40 50]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.copia": {
-    "impronta": "8a1ad55952e9979192b408864152af1a1ec281c0874c70966f976ddad954e2fc",
+    "impronta": "77f308ad70b115b93f1b528cc8d2302e07ea767abc876be5d408992d9fb1fd20",
     "stato": "eseguito",
     "uscita": "[1 2 3] [99 2 3]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.unici": {
-    "impronta": "a697abb20e4c289f028540bb0f98163733d30237c115e1621b37a8551d9b779d",
+    "impronta": "87721bc511b45594eec813894e4cb136c037d2ed68a7fa11a944f5af8cf97a23",
     "stato": "eseguito",
     "uscita": "[1 2 3]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.massimo": {
-    "impronta": "ecc269a9e6a05bbaa7bd2b651843e546737b35100348e4f34f8f510415ef0b5e",
+    "impronta": "50c04d7a97b4ad9a3cd335609c4d3100f42066f7257ed29ea771bce363d02a3b",
     "stato": "eseguito",
     "uscita": "25 4",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mappa-crea": {
-    "impronta": "06b187204a324f75096e050bc4be486a285820634768eda1708d5e5a0a3b254e",
+    "impronta": "44c2858c23b03325b89eb5906c2e7b51b6acf480b1262d02cf01922f53e7021a",
     "stato": "eseguito",
     "uscita": "2 map[Luca:29]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mappa-leggi": {
-    "impronta": "6612fab2282326248dfe9ef6c8c140a7ce3118d689629e9408ff9a63ec49af85",
+    "impronta": "ce85ac7e3eefcded9ddc72d8ff8b6112fc37a3da1b13d86c3f1eeedb4332c25e",
     "stato": "eseguito",
     "uscita": "34 0",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mappa-esiste": {
-    "impronta": "b04ac9412f2d9bbd3db9f8b2032399acce8231f45e427c6ee08e48b004b85e55",
+    "impronta": "d0baa508316037c459d6011bb267054431c7d4307f5b3c6f258f2a313485a295",
     "stato": "eseguito",
     "uscita": "0 false\ntrovata",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mappa-rimuovi": {
-    "impronta": "43634514e823e666241fb7f4609913a3539720766084ed119cae454bd0b94160",
+    "impronta": "ac522e692c1f3c09845979369e0a6b54f4e47c03b24adc275ad1b1fdfc3ca2fe",
     "stato": "eseguito",
     "uscita": "map[Anna:34] 1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mappa-ordinata": {
-    "impronta": "acab751de413db952956e30334bb829d5ca23f179dc79b77d719e9ae9f0afb07",
+    "impronta": "e722ace993e6de1275b778fb143c7b9082ccccf21265b1a874f468f01cc4b532",
     "stato": "eseguito",
     "uscita": "Anna 34\nGiulia 27\nMarco 41",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mappa-conta": {
-    "impronta": "d02249e3c041df01349c3f93b3fbf98262b4402d643ebe0bcdfb08757771e344",
+    "impronta": "ac011423600c4bd20df7bc19d4d6bb6d42b64ce494c43f12536ed3da12198756",
     "stato": "eseguito",
     "uscita": "map[Milano:1 Napoli:1 Roma:3]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.insieme": {
-    "impronta": "8be4796fde3bd2f340a5303ae82787b7eab5b7bb6554465fc00ca4b6050de19d",
+    "impronta": "1605ea42a74a05cc19361bc3ad657f4d1f62aa2fe9e77811b9857a2b4e2f41a7",
     "stato": "eseguito",
     "uscita": "2 true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.struct": {
-    "impronta": "d3b480ea733e6ac87125c5f34f43a1f747b8290e8ecfd3d8e415baccffcc7f07",
+    "impronta": "8a74481d8978e9a9538a9dc3e8a994e0a31e39044badca54a96e6a69d2e37020",
     "stato": "eseguito",
     "uscita": "Anna 34 {Anna anna@example.com 34}",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.metodo": {
-    "impronta": "7e43c95852b5e49efcb3381099a56f21892c3c61acb948cf0f5c821e346c809a",
+    "impronta": "7ddb095a555658efd71f9c4dd1c79372a6a6bbcc6038167710aecbc41a073a93",
     "stato": "eseguito",
     "uscita": "Anna Bianchi",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.metodo-puntatore": {
-    "impronta": "4340647e05124aa08d6a2ed319608dfc63003e58f116f96e0f35ec53af8c9e5b",
+    "impronta": "dc69c3b2dc0c4f1c92d49c5174a5e11ac7021d78ef8718aba57eaeadec76c5fb",
     "stato": "eseguito",
     "uscita": "[Anna Marco]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.costruttore": {
-    "impronta": "a1c38d58d92fadd624aa8310a09608435abcfd1b47eb7f5f3bc07274c1faea07",
+    "impronta": "e2c5e4e963bbe60904454b87c65f90d1786a945af01765d4d30f3e3b34c46940",
     "stato": "eseguito",
     "uscita": "{anna anna@example.com}",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.embedding": {
-    "impronta": "9ff92d46a9e1aa192f955fb5b54a3cb7b24f090c2c5a4d4735a9024c204b58cf",
+    "impronta": "00df66a73048d1a8e3e7833b462704c3083c5f8a1dec5a03cb7d743777a12a14",
     "stato": "eseguito",
     "uscita": "Ciao, Anna Anna",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.stringer": {
-    "impronta": "c52fbd6d0dfb489c3e6c79598367cd50100dfa22423c70c467bbf8a96cb75d62",
+    "impronta": "eb6d131ec01bb5bd5319f690c659e86a5a6d562f6fb17287dc130d31bab517ac",
     "stato": "eseguito",
     "uscita": "Anna (333 000 0101)",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.interfaccia": {
-    "impronta": "1b3a180a4d6f5b20557db794822e9e381aafe4494b0e4b2b8f9e550e10ecc958",
+    "impronta": "7643489fefb40dcf67a656cf3a4b9082304a97f0b4f06fc9877dfd189cd9731e",
     "stato": "eseguito",
     "uscita": "contatto Anna",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.implementa": {
-    "impronta": "41955a94c8977bfa92513d8672ff7b639cfcf9843d13b10f5c69932c3427e675",
+    "impronta": "b4fc20653941541b221079111a3f61d4ae45c5ac2d9049c655bfd46bbc1f500e",
     "stato": "eseguito",
     "uscita": "333 000 0101\ncentralino 12",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.tipo-asserzione": {
-    "impronta": "48129590846b20740a405b3f994aa07d9e43ef60d76cd8f2fc281deeac213be8",
+    "impronta": "31cfe2977322d9385cfffe1e1d4af0de35871914d3a82e958e6fff29be049065",
     "stato": "eseguito",
     "uscita": "Anna true 0 false",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.generica": {
-    "impronta": "4690315c0d7191f4c123d19e5c4b664f54f04da84b7196fb133804431c6c7b8b",
+    "impronta": "66df79e916c367466f49f9876bbb608412ee05d18dc7619c205c5e474b982f81",
     "stato": "eseguito",
     "uscita": "Anna 7",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.tipo-generico": {
-    "impronta": "d857c46faa1114960603dd2e3be8469dedce6be22b6c6e3992cb66f7f6ead41f",
+    "impronta": "f1ef4933058957be4d00690201d567eb83a41cfc44f31d9c8245570b5521bc4b",
     "stato": "eseguito",
     "uscita": "Marco Anna",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.vincolo": {
-    "impronta": "9d00c219775b88c28542056dd2dd208fa0bc9fc57b2df0af172ea13ab482169d",
+    "impronta": "cc99803a9e1e60e22a2fd1657568e0d63c183071303a58b4e629ae24183f42c8",
     "stato": "eseguito",
     "uscita": "6 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.restituisci": {
-    "impronta": "aeea31953811f28c7b2cebcbefc471c662b8a485c039e41eaff4c7947697e5b7",
+    "impronta": "f3c2b7ff72564a828b442df82dc975a53a45818c2d8a88ce0bce718df1bc80fe",
     "stato": "eseguito",
     "uscita": "errore: divisione per zero",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.propaga": {
-    "impronta": "a7a55151f0551c4618ecc54821b27a17e44dd653fda4be0cb15306c9e322c233",
+    "impronta": "83f8651905e8fc277de5fdbe24943ac29608a606ee477d177ce2509b4cc3f614",
     "stato": "eseguito",
     "uscita": "valore non valido: strconv.Atoi: parsing \"abc\": invalid syntax",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.is": {
-    "impronta": "b3e23f8445be891959d7b1b1629e7e2dccfb796318a5c822a8d043dfa6aced62",
+    "impronta": "d011af4de8011bff28cc5b1c014c1c08c408d28d47493c257e4242927c8fcd32",
     "stato": "eseguito",
     "uscita": "cerca Luca: contatto assente true",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.personalizzato": {
-    "impronta": "aacf9b95f1b184abfd8c9deebc928c88625c48a2f4dbcdaa3554a8689e510cd4",
+    "impronta": "b9d2128d0819c15a1fa8c9368ca115b44f75fe20a9b7c1e99163912aea14e041",
     "stato": "eseguito",
     "uscita": "true email",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.panic": {
-    "impronta": "6ef8cfe381f794983ed640bc4f0cf9e9038535527192c9d215de0bad4c0111ec",
+    "impronta": "22ea217d412fec7180ebe3cecd55e5fe891c7e91dd65ce2815395fdc3fda2121",
     "stato": "eseguito",
-    "uscita": "ok 3\npanic: n negativo\n\ngoroutine 1 [running]:\nmain.controlla(0x3740d94b4000?)\n\t<tmp>/voce.go:5 +0x8e\nmain.main()\n\t<tmp>/voce.go:11 +0x25",
+    "uscita": "ok 3\npanic: n negativo\n\ngoroutine 1 [running]:\nmain.controlla(0x8cd0551c000?)\n\t<tmp>/voce.go:5 +0x8e\nmain.main()\n\t<tmp>/voce.go:11 +0x25",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.recover": {
-    "impronta": "346c0e9796e304322eaa3a08f85ef52c390f19afd8432ec482aec3f3e0eeb5d4",
+    "impronta": "19b558521925d03f00a30ebb27cf6921076b523be41d32f5902395d11e142597",
     "stato": "eseguito",
     "uscita": "recuperato: guasto\nil programma continua",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.defer": {
-    "impronta": "20a3abf0fedbf415fa34e81a8c5d209059cd71eaf8c6302d3569a510f3891cea",
+    "impronta": "9b9fef6934f36ddef501edd642d00647313d6a23dc8a2be5421c5c3324de4298",
     "stato": "eseguito",
     "uscita": "lavoro\npulizia 2\npulizia 1",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.importa": {
-    "impronta": "8d8b032b0cc3bee605c99fa2c51201312bced3ce0ae46d5b0df14c93a01bc399",
+    "impronta": "f3b555a4dfc69a705825e2eb7c5ac4d021eee995696c3378752323b5b8bd6e27",
     "stato": "eseguito",
     "uscita": "abab 0",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.importa-alias": {
-    "impronta": "9449b5f7ca1819727bc2a987cb07ff574fcf39ae604864e80f2f10315dd76dc0",
+    "impronta": "daf088c269437221e1366324f7eb2af6bb1fd66b910197aa603c4d031cce5b51",
     "stato": "eseguito",
     "uscita": "ANNA",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.file-leggi-tutto": {
-    "impronta": "361a5a486fe04d7df55065646d56a45149f652317ea1eb9fbe92eda6fce69864",
+    "impronta": "4ac90623acad87aca5519abac28ec14e5ec4e0f5f9e1fa966994444880642465",
     "stato": "eseguito",
     "uscita": "Chiamare Anna",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.file-scrivi": {
-    "impronta": "9f19427ede27cfaad4390848dbdea46993be799ae7b87b63e0df7c21f8151847",
+    "impronta": "0b2879be9588a35f219909c6881d60d76e94645c6cd0d6382051a050cdd224f9",
     "stato": "eseguito",
     "uscita": "<nil>\nAnna\nMarco",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.file-leggi-righe": {
-    "impronta": "71ec5924165ab74d0b1272828e1df1c1b83775c4eb3c9c9b50eff0978f089c00",
+    "impronta": "50ad52cc89541cd5ff0eba80e75768bbf88a9229b56a6a9681954cd040827d21",
     "stato": "eseguito",
     "uscita": "Anna\nMarco\nGiulia",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.file-aggiungi": {
-    "impronta": "7eec0ee4448c7a6f23cf7e90431edb0da63842b46d4743f23e00050b3ee91987",
+    "impronta": "74fd75c8f01e7073c685399843f95020d9149d172c1aee853902ba5af728a92b",
     "stato": "eseguito",
     "uscita": "prima riga\nseconda riga",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.file-esiste": {
-    "impronta": "383a9d589a9f7026cc062d42d41b53f4064e1a974bde1e109195e20d9efa8ab4",
+    "impronta": "7cf9c3de9d845a4c4cea19738c7c2bf50e5c9aac314f8ed870b7634c7a6831bb",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.file-leggi-binario": {
+    "impronta": "a7779e57ebfe624ff78528cd9ea0a77fdef90d0954dbcd3717477e5aaa1a95c0",
+    "stato": "eseguito",
+    "uscita": "7 byte\n89504e47 \"PNG\"",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.cartella-crea": {
-    "impronta": "ed5784df8365e42a9511e0cf560ef4a3ad68d213be626007f3c1b5c80d49ae74",
+    "impronta": "e567ef7babca6e73d36da5cf3abbfd6a9cd08ed8b89e080f868387c550c76505",
     "stato": "eseguito",
     "uscita": "<nil>\ntrue",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.cartella-mkdir": {
+    "impronta": "fda549f4364bb257f688c84bb896af09a64f8e436cd79cd323bf81245bca38a7",
+    "stato": "eseguito",
+    "uscita": "<nil>\ntrue\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.cartella-elenca": {
-    "impronta": "4c1e82a3ef9bc374c7216e60825a0fefbc9b217522d88454431ff3b855885b3f",
+    "impronta": "ebf6e29db9e149412bae47dd2a08a5634e030e81febe9eac6cd4e010b5297b11",
     "stato": "eseguito",
     "uscita": "archivio true\ndue.txt false\nuno.txt false",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.cartella-visita": {
-    "impronta": "78fe6fb92e04095c08b4715a93bd723e921c996ed521017f19207547fea2b99a",
+    "impronta": "a5b3a04fd231801619b0e271d6594ce0b53fa4815295713430c0fda2d0271eb7",
     "stato": "eseguito",
     "uscita": "docs/archivio/due.txt\ndocs/uno.txt",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.percorso-unisci": {
-    "impronta": "8f19b6dd7197e4bf498c1d372909cff90af8ba735f976ba81182886aff79ad47",
+    "impronta": "c03b371e7cd85a82a086720332ad75d7963dc16ce659cd9bb834c75b74f031e3",
     "stato": "eseguito",
-    "uscita": "dati/2027/rubrica.csv\nrubrica.csv .csv dati/2027",
+    "uscita": "dati/2027/rubrica.csv\ndati/nota.txt",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.goroutine": {
-    "impronta": "6be0da75ee32c9cf4aa17d466215c9cf6847a5aa749317ef0c9fafc637439b63",
+    "impronta": "fc97fe1b8155ad59875d97f1409324f1e3dd0993bc099bfa6f05714b00828dbe",
     "stato": "eseguito",
     "uscita": "calcolo finito",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.waitgroup": {
-    "impronta": "83d194ceaeab8a08541183aab1cc273b047a684c91a2e8088b72569f314f7a8f",
+    "impronta": "9eea0064121d74961fd401ffe38cba59fb59eb7f3acd41d1be7621522694481d",
     "stato": "eseguito",
     "uscita": "[0 1 4 9]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.canale": {
-    "impronta": "851bd18419b9ee8a96995670b4937bf238da9350831c1bb9f106b2c8a56e2afd",
+    "impronta": "36136d2f28a1d40974957b9ab4ffaeae8691c10a11efe4b373ec7d1323067488",
     "stato": "eseguito",
     "uscita": "Anna\nMarco\nGiulia",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.canale-buffer": {
-    "impronta": "d50ed419ccbe33d2e2ad9381feaf75a27f05df04ca80677aeceab1a295ad5e33",
+    "impronta": "88d4be41fd6c5ae5a43d59ff2faa291c8f564da28b33d923353a1eb68f86ee9a",
     "stato": "eseguito",
     "uscita": "2 2\n1 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.select": {
-    "impronta": "3fc78404dddb05761a07c11ed366fa2052c44e98a54a2245ef4f4e224f76f3d7",
+    "impronta": "c5552cc4605830f45470186c701f68ed7aac1db99d17df78b130d0a773755f66",
     "stato": "eseguito",
     "uscita": "scaduto",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.mutex": {
-    "impronta": "933ad039197a52da26c067be419f7d6d2341fb61f4c281879f12d2f206c98356",
+    "impronta": "be3c5ef53d11d5120f8a3ab260267ebe4991c652cb4fdaa9236b32a9229b8d10",
     "stato": "eseguito",
     "uscita": "100",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.context-timeout": {
-    "impronta": "029ba1fe760f596adf6f6307591da0cd2feeb5bc0271d4fde0ca523daed18df8",
+    "impronta": "8ee4c6c98b5ef01d093a58166297e2859eaf014a83c4f9ed27d45c8de9ff1db1",
     "stato": "eseguito",
     "uscita": "interrotto: context deadline exceeded",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.context-cancel": {
-    "impronta": "30109135348a7e5f72cb9b6afca4f8d458babcff5dfd21cd7691ab34ac73ccdc",
+    "impronta": "14fe1957769525816def73066eaa037ca8c1f4258d1d49155defc2c47bf74ea7",
     "stato": "eseguito",
     "uscita": "lavoratore fermato: context canceled",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.server": {
-    "impronta": "69a6712cac5e553b375f29ef731e96d287a6007cdd92c9ae1d5680d0c9d044ea",
+    "impronta": "fe370a2322619f3585ff4f5f8291653a78ac9735e7e7570064c7e54a63ee4c55",
     "stato": "eseguito",
     "uscita": "200 Ciao dal server",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.rotta-parametro": {
-    "impronta": "a94f6f30f6b8dc7af3a7236a3cf1714b5b70fe1a8e8d815058ef4c6e0f9e0c22",
+    "impronta": "26d2553fdf53f025f6ea57ccd04e10cfad3fbd47f746f726d7c6d968864e433b",
     "stato": "eseguito",
     "uscita": "contatto 7",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.json-marshal": {
-    "impronta": "fbdcc70514ddf20078985826abc0fb2bccf567f6c2bdf531b2b95f821ce0435e",
+    "impronta": "197f2f628d091e312cbb94e049a850a0857bf5943ed8e89e8f491d6a50c29dc1",
     "stato": "eseguito",
     "uscita": "{\"nome\":\"Anna\"} <nil>",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.json-unmarshal": {
-    "impronta": "6b65fec1590c9f420b4c2e8ec9dfc9f69f5803298e0c23e8add7c817fdfb1569",
+    "impronta": "e2b50d2abf15969a80d5329df97092fe9db94b92bbfcabc2f1ecdb12bf785e97",
     "stato": "eseguito",
     "uscita": "Anna [Famiglia Amici] <nil>",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.db-apri": {
-    "impronta": "8ccb39e877baa6fcb5c1388fae92fcbba0a10af835a1c5c77f41cd6cd5cc4fda",
+    "impronta": "55a39851f302baa134963b700701e6c7dc0f7cd735e4017cf4c4e3a4f5a5501e",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.db-riga": {
-    "impronta": "94860d4182b18c1d8cb0d6615c8821aaa1c2a27ef107a9bd751222cf45bf21bc",
+    "impronta": "4fc58f259d970198b463d613ad9d1942188621665b3cd5a911c1449af303397c",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.db-righe": {
-    "impronta": "926ee87140b0f13238e6956fa78e9679711de703777d7ac3251000ae8e095e80",
+    "impronta": "d6c6acbb7fea69f82724fabc4594334f9bfbde5aa8949acedbbec35f7e7bd393",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.db-transazione": {
-    "impronta": "1c57b627a9882bd4e6f27d65b4377e033643836ae84c415d4c222a46f6fe3aa1",
+    "impronta": "cb516670b6fbdacd121cca81b26c3e26fc4b9fd71c67d4c7160f96e05e2f9876",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.test-crea": {
-    "impronta": "0bf0803749ebb181427e5e93ac7b221be09a00aca04b00317b1befacc84c0434",
+    "impronta": "b590b18cf4f2ef528cfffca599b7822348a9efe885216e3ea125e74492d91e8b",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.test-tabella": {
-    "impronta": "6b5e0d2e0f143e980f96e75f3a2a47f146532427ef27a3fd3b3e68863c520201",
+    "impronta": "1ed318ee1ec490010ca6c6b60de32ad9a4655ed2133d20445c003355577a7db9",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.test-benchmark": {
-    "impronta": "3fb9797b0067044ff85864d997b55281e64c662cb20931b2dc2f85e118d36dec",
+    "impronta": "1b31fdae2bffd6d5bf69cd2619a58cfcb9b0ddc4171dc91d79469b810b1bc331",
     "stato": "compilato",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.debug-verbi": {
-    "impronta": "d78dd7acf2dd0ce45120c33d7f4655cf6e0f1a7e319fa5177b46a6bf87f7a24a",
+    "impronta": "92a656efd82d33b32346c519cae8d6068f35584ad58c971fb6880ce033cc062d",
     "stato": "eseguito",
     "uscita": "{Anna 34}\n{Nome:Anna Eta:34}\nmain.Contatto{Nome:\"Anna\", Eta:34}\nmain.Contatto",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.debug-slog": {
-    "impronta": "d6cc3296e3bf095466675cee410dd2e9cb9db333c2c66661a52b05cd060abdaa",
+    "impronta": "010f24187c74446ef31f2c31f96739dc245c8de564c89ae257b3d434798f969e",
     "stato": "eseguito",
     "uscita": "level=INFO msg=\"contatto creato\" nome=Anna id=1\nlevel=WARN msg=\"email mancante\" id=8",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.range-intero": {
-    "impronta": "615e52831e497b71567206c0ce45c9f7eb7967ebecaf5d012552f3b23adf82df",
+    "impronta": "5f08950a8e0b3264839401319c62e7b32d3dac79b75a052b5912682076599154",
     "stato": "eseguito",
     "uscita": "giro 0\ngiro 1\ngiro 2",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.iteratore": {
-    "impronta": "3e7c804c84f3df4dcddc098f5edca93e6c020034a2b95fc058604a5adce57837",
+    "impronta": "bafbb789a30194b85a0f60687ff525bb27657437b22f6ce8df938108cf98fa0a",
     "stato": "eseguito",
     "uscita": "1\n2\n3",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   },
   "go.righe-iteratore": {
-    "impronta": "64cb35d7ced5c8897f0d40c759223c8ef3b9933118061dd52ce9bf18a96863d0",
+    "impronta": "48bf226d4d8602126309be7464ea9cf517fe8095f5d57789eebfc6ed965ab414",
     "stato": "eseguito",
     "uscita": "\"Anna\\n\"\n\"Marco\\n\"\n[a b c]",
     "strumento": "Go 1.27.4",
-    "adattatore": "go/1",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-stdin-righe": {
+    "impronta": "90ef70705f81bfd187c86ae3f195388c7128b13de47e7b4aea569e533ab856b8",
+    "stato": "eseguito",
+    "uscita": "1: Anna\n2: Marco\n3: Giulia\n3 righe",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-stdin-parole": {
+    "impronta": "e966b2cacd40df370be40101f15f29ff585f58b369ec5549d256da870223e5c5",
+    "stato": "eseguito",
+    "uscita": "somma 59",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-stdin-tutto": {
+    "impronta": "2933bcca6ccddca7c00ece94264db3227c21fc319602e22099600f4c6c77e249",
+    "stato": "eseguito",
+    "uscita": "2 righe, 3 parole",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-readstring": {
+    "impronta": "1e0308e5e87a0ce7be930c07281cd080f53f2c6f8d15475117a97929fb636fb1",
+    "stato": "eseguito",
+    "uscita": "\"uno\\n\"\n\"due\"",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-scanner-buffer": {
+    "impronta": "f355a354b0d12e338da9fda4c603b834a1cb09aeab6f680b9f57f4156d6071e3",
+    "stato": "eseguito",
+    "uscita": "false bufio.Scanner: token too long\n70000\n4",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-strings-reader": {
+    "impronta": "ae8e1391f451023e015563930ce229bd37e50edcac9fbc811570f78c22955bcd",
+    "stato": "eseguito",
+    "uscita": "riga: uno\nriga: due",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-fmt-larghezza": {
+    "impronta": "fd588b7e33cb14afe8a8d86b5cf16e2a11ef5a8060663d69798305861a2c8362",
+    "stato": "eseguito",
+    "uscita": "|Anna    |   34|\n|   Marco|00041|\n|    3.14|2.5     |\n|ff|FF|00000101|",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-sscanf": {
+    "impronta": "6172b2979fa2dcb9ac2f0479a5e535e904e1a8f986895aec853f17bf4031f870",
+    "stato": "eseguito",
+    "uscita": "2 <nil> Anna 34\n30",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-fprintf-writer": {
+    "impronta": "078aa3a3d62487357ace24454fc9a279c686ec399daf79ef5aef540f36388398",
+    "stato": "eseguito",
+    "uscita": "su stdout: Anna ha 34 anni\n15 caratteri",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-bufio-writer": {
+    "impronta": "db2f8f56fb6a4a1a07c65b4507c44d40b220a798661bf1b232deaa87e2d68c9b",
+    "stato": "eseguito",
+    "uscita": "prima di Flush: 0\ndopo Flush: 7",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-seek": {
+    "impronta": "8dd3ba73f3d4845fde4a1e1f3121cfc9e963dfbe7f84d363b27bb0c9c5f35868",
+    "stato": "eseguito",
+    "uscita": "4\n9",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-stat": {
+    "impronta": "f6037ddfe241cf240d0c4c12617d4b4d54a0df05ce2291ab5b52965f99cb3b4b",
+    "stato": "eseguito",
+    "uscita": "nota.txt 10 false\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-data-modifica": {
+    "impronta": "92de3a7ebc78284c6a8ebd06c3751bc230ae83a2b650b9b853e41a802c675c0f",
+    "stato": "eseguito",
+    "uscita": "2027-01-15 10:30\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-excl": {
+    "impronta": "20c7b378e294910090f2cfbfe029dc8f7883882eef310a0c832b6fa2e8dc223f",
+    "stato": "eseguito",
+    "uscita": "creato\nesiste già",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-remove": {
+    "impronta": "3deeb128201a915924dade3019ead6c75a900de7895ece06c90e39334bf55c43",
+    "stato": "eseguito",
+    "uscita": "<nil>\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-rename": {
+    "impronta": "dfd7d9694479ac53c7b1551cf977a56769ef6cf7f59332150e7e40cd23c0d481",
+    "stato": "eseguito",
+    "uscita": "<nil>\ntrue\nuno",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-copia-file": {
+    "impronta": "cf1b7f31cdcfd6c927cc4f031238dfd404b39517da3a037bae96f7de0acfd2c1",
+    "stato": "eseguito",
+    "uscita": "10 <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-blocchi": {
+    "impronta": "c2510acafd8394f2c6c10b5ccf7429c02316668dea14313bb23eab02f499ee5c",
+    "stato": "eseguito",
+    "uscita": "blocco di 10 byte\nblocco di 10 byte\nblocco di 5 byte",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-hash": {
+    "impronta": "9a66593307292756532333f7200aef7332da23f82846e0c4278ecf88fb7496a5",
+    "stato": "eseguito",
+    "uscita": "6c872dc19c4b6dc9",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-binario": {
+    "impronta": "abfe54c6e94f3065be360518e1d95ea43bd3dc5f3c71899d7081f5237b31b85a",
+    "stato": "eseguito",
+    "uscita": "12 byte\n[1 500 70000]",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-numero-byte": {
+    "impronta": "857121c1117a3666158c2daaa5e5807b6af3ba494e6b674901690e2d70d302d6",
+    "stato": "eseguito",
+    "uscita": "12 34 56 78\n0x12345678\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-hexdump": {
+    "impronta": "64405418adbe7c05d16043a612a30607b91b6d885f2c205ab7412a0125e1d853",
+    "stato": "eseguito",
+    "uscita": "00000000  43 69 61 6f 00 ff                                 |Ciao..|\n4369616f00ff",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-chmod": {
+    "impronta": "6eb8ef820d903d864688b9bf6e998178aff357da91de00647f1384e0619566e8",
+    "stato": "eseguito",
+    "uscita": "true\n<nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-atomico": {
+    "impronta": "048003c6cb5f84ec68b9cf6c4ad94b440b3e29536c9ea7d33bb67678afb4dea8",
+    "stato": "eseguito",
+    "uscita": "versione 2 <nil>",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-createtemp": {
+    "impronta": "21ac7a1f0eb7d427948034f1f91d56875903e0dda11eb31540e394f2348c6b65",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-errori-fs": {
+    "impronta": "48438f24f930f002689572547f4480f5669adfa3bd2e3b22932b636794ecd5a0",
+    "stato": "eseguito",
+    "uscita": "true\nopen manca.txt",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-embed": {
+    "impronta": "4933da78a45f2d9a1514f3013d223cbde9b17514080a24aad3b0a9eb716fb07d",
+    "stato": "eseguito",
+    "uscita": "Ciao dal file incorporato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-getwd": {
+    "impronta": "6e0df7009940cc2ff9775ead968d802e524f03da7026685989ecd47610a4b109",
+    "stato": "eseguito",
+    "uscita": "sotto",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-glob": {
+    "impronta": "5b23d299d07f461c584d7452b24e8c0d3ab99eb9dbdcb7f5b46e51cf07894655",
+    "stato": "eseguito",
+    "uscita": "a.txt\nb.txt",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-removeall": {
+    "impronta": "c9290618d272ed8376b3e3789c0355fd884bffdea2da0926c9efc0f06a4786d5",
+    "stato": "eseguito",
+    "uscita": "true\n<nil>\ntrue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-copyfs": {
+    "impronta": "dfb220a94cd4f181aa1c800175606288baca20ed43212ac91423e7e0bc83f986",
+    "stato": "eseguito",
+    "uscita": "<nil>\ndue",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-dimensione-cartella": {
+    "impronta": "7cd8d267d05ff088bf9257c38c4dcc2a9f360aa862b780e732fb5688a16cf393",
+    "stato": "eseguito",
+    "uscita": "150 byte",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-cartella-esiste": {
+    "impronta": "142554722b56972c9fb6fcabf2058784cd5890e98b4c3b9b6421aa10de1c5920",
+    "stato": "eseguito",
+    "uscita": "dati true\nnota.txt false\nmanca false",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-percorso-estensione": {
+    "impronta": "d41346789ba9ebe7b00dd1307ad89fdd46645a7875b0ab6489ee8325c6c50de5",
+    "stato": "eseguito",
+    "uscita": ".csv\nrubrica\n\"\"",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-percorso-scomponi": {
+    "impronta": "2c79d64eae9b911c496bcbc00eb4bbe60ff6c25f56e214ffa5f5997b786460d1",
+    "stato": "eseguito",
+    "uscita": "rubrica.csv\n.csv\narchivio/2027\narchivio/2027/ rubrica.csv",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
+    "quando": "2026-12-05"
+  },
+  "go.io-percorso-assoluto": {
+    "impronta": "c60042cf4fcb9f06afe741c2672f35e88f30164e7f1670e31412ab8cae1dfac8",
+    "stato": "eseguito",
+    "uscita": "false true\nnota.txt true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/2",
     "quando": "2026-12-05"
   }
 }

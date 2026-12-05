@@ -106,7 +106,7 @@
   "mysql.client-show-databases": {
     "impronta": "1a8c9f73f04c05ea4846e378d8c301cb93bba06944d280b237be156e5a938c5c",
     "stato": "eseguito",
-    "uscita": "Database\nagenda\ninformation_schema\nlavoro_1\nlavoro_2\nlavoro_3\nlavoro_4\nlavoro_5\nlavoro_6\nmysql\nperformance_schema\nsys\ntest",
+    "uscita": "Database\ninformation_schema\nlavoro_1\nlavoro_10\nlavoro_11\nlavoro_12\nlavoro_13\nlavoro_14\nlavoro_15\nlavoro_2\nlavoro_3\nlavoro_4\nlavoro_5\nlavoro_6\nlavoro_7\nlavoro_8\nlavoro_9\nmysql\nperformance_schema\nsys\ntest",
     "strumento": "MariaDB 12.3.3",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
@@ -114,7 +114,7 @@
   "mysql.client-show-tables": {
     "impronta": "69f931ec528de2bd8430d1ce59084cb69327b2c7c3bc641b9f72d657b1e0d978",
     "stato": "eseguito",
-    "uscita": "Tables_in_lavoro_6\nchiamate\ncontatti\ngruppi",
+    "uscita": "Tables_in_lavoro_15\nchiamate\ncontatti\ngruppi",
     "strumento": "MariaDB 12.3.3",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
@@ -362,7 +362,7 @@
   "mysql.motore-chiavi-esterne": {
     "impronta": "fe5e1cef64cf074023372b7e6425f1fd364702c1eab19fc3cebc6716c8005cdf",
     "stato": "eseguito",
-    "uscita": "Cannot add or update a child row: a foreign key constraint fails (`lavoro_5`.`contatti`, CONSTRAINT `1` FOREIGN KEY (`gruppo_id`) REFERENCES `gruppi` (`id`))",
+    "uscita": "Cannot add or update a child row: a foreign key constraint fails (`lavoro_6`.`contatti`, CONSTRAINT `1` FOREIGN KEY (`gruppo_id`) REFERENCES `gruppi` (`id`))",
     "strumento": "MariaDB 12.3.3",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
@@ -490,7 +490,7 @@
   "mysql.now-curdate": {
     "impronta": "cd28ae69eeebc5e26ee7fec3328af21d610d0eb3459d7d69576a7143c5bcb8b7",
     "stato": "eseguito",
-    "uscita": "adesso              | oggi       | ora\n2026-12-05 18:43:13 | 2026-12-05 | 18:43:13",
+    "uscita": "adesso              | oggi       | ora\n2026-12-05 22:27:10 | 2026-12-05 | 22:27:10",
     "strumento": "MariaDB 12.3.3",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
@@ -666,7 +666,7 @@
   "mysql.analyze-table": {
     "impronta": "49fda1081009ed909d3eba833c2b99d50a2d2b0483057637d91d1e85568a5c0d",
     "stato": "eseguito",
-    "uscita": "Table             | Op      | Msg_type | Msg_text\nlavoro_3.contatti | analyze | status   | OK",
+    "uscita": "Table              | Op      | Msg_type | Msg_text\nlavoro_14.contatti | analyze | status   | OK",
     "strumento": "MariaDB 12.3.3",
     "adattatore": "sql/1",
     "quando": "2026-12-05"

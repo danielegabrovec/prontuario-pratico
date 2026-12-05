@@ -8,7 +8,8 @@ intro: Le cose che si tipizzano più spesso, ognuna completa e da copiare.
 tipo: ricetta
 cosa: Descrivi la forma dei dati, leggi il testo come `unknown` e controllalo con una guardia prima di usarlo.
 cerca: json parse api fetch risposta server dati esterni validare unknown guardia
-livello: medio
+concetto: json.in-tipo
+livello: base
 prova: esegui
 vedi: ts.guardia-tipo, ts.unknown
 
@@ -324,7 +325,7 @@ sospeso non è uno stato valido
 tipo: ricetta
 cosa: `keyof typeof` trasforma le chiavi di un oggetto in un tipo unione, così una funzione accetta solo nomi che esistono.
 cerca: keyof typeof chiavi proprietà oggetto Object.keys nomi validi
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.keyof, ts.tipo-da-valore
 
@@ -647,7 +648,7 @@ da 2 a 9
 tipo: ricetta
 cosa: Una funzione `async` dichiara il valore finale con `Promise<T>`; chi la chiama con `await` riceve direttamente `T`.
 cerca: async await promise asincrona risultato attendere setTimeout
-livello: medio
+livello: base
 prova: esegui
 concetto: asincrono.async-await
 vedi: ts.async-promise
@@ -704,6 +705,7 @@ non trovato
 tipo: ricetta
 cosa: Una mappa di eventi con i relativi dati: `su` ed `emetti` accettano solo nomi di evento esistenti e i dati giusti.
 cerca: event emitter eventi ascoltatori observer pubblica sottoscrivi generici
+concetto: oggetto.osservatore
 livello: avanzato
 prova: esegui
 vedi: ts.generico-funzione, ts.chiave-generica

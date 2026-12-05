@@ -8,6 +8,7 @@ intro: Media query da JavaScript, posizione, notifiche, visibilità della scheda
 sintassi: window.matchMedia(queryCss).matches
 cosa: Valuta una media query CSS e dice se vale ora: larghezza dello schermo, orientamento, preferenze dell’utente.
 cerca: matchMedia media query responsive larghezza orientamento breakpoint css matches
+concetto: web.media-query
 livello: base
 vedi: dom.match-media-cambio, dom.tema-sistema
 ex: pl:web-integrazione/web-rif-interfaccia-e-css-dal-dom#8
@@ -220,4 +221,21 @@ Il blocco viene rilasciato quando la scheda va in secondo piano: richiedilo di n
 const blocco = await navigator.wakeLock.request('screen')
 console.log(blocco.released)
 await blocco.release()
+```
+
+## Aprire una finestra o una scheda dal codice {#window-open}
+sintassi: window.open(indirizzo, destinazione, caratteristiche)
+cosa: Apre una nuova scheda o una finestra con le misure date e restituisce il suo oggetto `window`, oppure `null` se il browser blocca il popup.
+cerca: window.open popup nuova finestra nuova scheda blocco popup opener close finestra secondaria
+concetto: web.finestra
+livello: medio
+uscita: varia
+vedi: dom.link-esterno, dom.post-message-iframe
+
+Si apre solo in risposta a un click dell’utente: fuori da un gesto il blocco popup la impedisce. Con `noopener` il risultato è sempre `null`.
+
+```js
+const finestra = window.open('about:blank', '_blank', 'popup,width=400,height=300')
+console.log(finestra ? 'aperta' : 'bloccata dal browser')
+finestra?.close()
 ```

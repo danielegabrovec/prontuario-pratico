@@ -1490,7 +1490,7 @@
   "ps.adesso": {
     "impronta": "559135def66c9e3995f8636b93760f575d7cd47cc885453ccde0d43b59ad6a16",
     "stato": "eseguito",
-    "uscita": "2026-12-05 18:43\n2026",
+    "uscita": "2026-12-05 22:27\n2026",
     "strumento": "PowerShell 7.7.0",
     "adattatore": "powershell/1",
     "quando": "2026-12-05"
@@ -1649,7 +1649,7 @@
   "ps.get-psdrive": {
     "impronta": "f7e3896285269f67cb485da4709471d6a49154ca0a9cb7e0ed3a1ca3fdc30b50",
     "stato": "eseguito",
-    "uscita": "Name LiberoGB\n---- --------\nC     1692,00\nG     1608,00\nTemp  1692,00",
+    "uscita": "Name LiberoGB\n---- --------\nC     1730,00\nG     1644,00\nTemp  1730,00",
     "strumento": "PowerShell 7.7.0",
     "adattatore": "powershell/1",
     "quando": "2026-12-05"

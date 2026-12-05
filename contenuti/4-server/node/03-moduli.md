@@ -165,13 +165,13 @@ console.log(numero + 1)
 43
 ```
 
-## Percorso del modulo e della sua cartella {#import-meta-dirname}
+## Sapere dove si trova il file del modulo {#import-meta-dirname}
 sintassi: import.meta.dirname · import.meta.filename
 cosa: Danno il percorso assoluto del file e della cartella che lo contiene, al posto di `__dirname` e `__filename`.
 cerca: dirname filename __dirname __filename import.meta posizione file percorso assoluto
 livello: base
 da: Node 20.11
-vedi: node.import-meta-url
+vedi: node.import-meta-url, js.import-meta
 
 Valgono solo per file locali; per un modulo caricato da un URL diverso sono `undefined`.
 
@@ -212,7 +212,7 @@ sintassi: createRequire(import.meta.url)
 cosa: Crea una funzione `require` anche dentro un modulo ES, per caricare file CommonJS o `.json`.
 cerca: createRequire require esm commonjs cjs compatibilità node:module ERR_REQUIRE_ESM
 livello: medio
-vedi: node.import-da-cjs
+vedi: node.import-da-cjs, js.commonjs-esm
 
 Dalle versioni recenti `require()` può caricare anche moduli ES senza `await` top-level, ma `createRequire` serve ancora per ottenere la funzione.
 
@@ -233,7 +233,7 @@ sintassi: import valore from './file.cjs'
 cosa: L’import predefinito di un file CommonJS è il suo `module.exports`; i nomi tra graffe funzionano solo a volte.
 cerca: cjs commonjs interoperabilità module.exports default import esm pacchetto vecchio
 livello: medio
-vedi: node.require-esm
+vedi: node.require-esm, js.commonjs-esm
 
 ```js
 import { writeFile } from 'node:fs/promises'

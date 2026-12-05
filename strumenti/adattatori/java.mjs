@@ -5,9 +5,17 @@
 //   statiche dopo main. I numeri di riga degli errori vengono riportati a quelli dell’esempio.
 //   prepara java → tipi in più in fondo al file; altri blocchi → file o comandi.
 //   compila / sintassi → javac (il file prende il nome della classe pubblica).
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { TIMEOUT_PRIMA, ambienteFigli, chiedi, esegui, esitoProcesso, inParallelo, nuovaCartella, preparaCartella, rimuovi, righeUtili, separaDichiarazioni } from './comune.mjs'
+import { CATALOGHI_CON_CAMPIONI, TIMEOUT_PRIMA, ambiente, ambienteFigli, chiedi, copiaCampioni, esegui, esitoProcesso, inParallelo, nuovaCartella, preparaCartella, rimuovi, righeUtili, separaDichiarazioni } from './comune.mjs'
+import { chiudiDatabase, prendiDatabase, rubricaSeServe } from './database.mjs'
+
+// Librerie dei cataloghi «File e documenti», «Dati» e «Database dal codice» (POI, PDFBox, JDBC,
+// Hibernate, Jackson…): i jar stanno in prova-ambiente/java/lib (pom.xml) e vanno nel class path
+// SOLO per quei cataloghi; gli altri esempi girano come prima.
+const LIB = join(ambiente, 'java', 'lib')
+const conLibrerie = (el) => CATALOGHI_CON_CAMPIONI.has(el.catalogo) && existsSync(LIB)
+const classPath = (el) => (conLibrerie(el) ? ['-cp', join(LIB, '*'), '--enable-native-access=ALL-UNNAMED', '-Dorg.jboss.logging.provider=slf4j'] : [])
 
 const MAIN = /\bvoid\s+main\s*\(/
 const IMPORT = /^\s*import\s+(?:static\s+|module\s+)?[\w.*]+\s*;\s*$/
@@ -52,7 +60,7 @@ let versione
 
 export default {
   nome: 'java',
-  versione: '1',
+  versione: '2', // 2: jar di prova-ambiente/java/lib per i cataloghi di documenti, dati e database; file campione e server
   async strumento() {
     versione ??= `Java ${/version "([^"]+)"/.exec(chiedi('java', ['-version']))?.[1] ?? '?'}`
     return versione
@@ -60,26 +68,35 @@ export default {
   async prova(elementi, ctx) {
     return inParallelo(elementi, ctx.paralleli, async (el) => {
       const dir = nuovaCartella(el.chiave)
+      let db = null
       try {
-        const env = ambienteFigli({ JAVA_TOOL_OPTIONS: undefined, _JAVA_OPTIONS: undefined })
+        const sorgenti = [el.testo, ...el.prepara.filter((p) => p.lingua === 'java').map((p) => p.testo)].join('\n')
+        if (el.prova === 'esegui') db = await prendiDatabase(sorgenti)
+        const env = ambienteFigli({ JAVA_TOOL_OPTIONS: undefined, _JAVA_OPTIONS: undefined, ...(db?.env ?? {}) })
+        copiaCampioni(el, dir)
         const prep = await preparaCartella(dir, el.prepara, 'java', { env })
         if (prep.errore) return { ok: false, livello: 'eseguito', errore: prep.errore }
+        await rubricaSeServe(dir, sorgenti)
         const { codice, mappa, classe } = avvolgiJava(el.testo, prep.stessi)
         const file = `${classe}.java`
         writeFileSync(join(dir, file), `${codice}\n`)
         const sistema = (t) => rimappa(t, file, mappa)
         if (el.prova !== 'esegui') {
           mkdirSync(join(dir, 'classi'))
-          const r = await esegui('javac', ['-encoding', 'UTF-8', '-Xlint:all', '-d', 'classi', file], { cwd: dir, env, timeout: TIMEOUT_PRIMA })
+          const r = await esegui('javac', ['-encoding', 'UTF-8', '-Xlint:all', ...(conLibrerie(el) ? ['-cp', join(LIB, '*')] : []), '-d', 'classi', file], { cwd: dir, env, timeout: TIMEOUT_PRIMA })
           const e = esitoProcesso(r, { livello: el.prova === 'compila' ? 'compilato' : 'sintassi', percorsi: [dir], uscita: false, errore: (x) => righeUtili(sistema(x), /error|errore/) })
           return { ...e, avvisi: e.avvisi && sistema(e.avvisi), ms: r.ms }
         }
-        const r = await esegui('java', ['-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8', file], { cwd: dir, env })
+        const r = await esegui('java', ['-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8', ...classPath(el), file], { cwd: dir, env })
         const e = esitoProcesso(r, { percorsi: [dir], errore: (x) => righeUtili(sistema(x).split('\n').filter((l) => !/^\s+at (java|jdk)\./.test(l)).join('\n'), /error|Exception|Error/, 3) })
         return { ...e, avvisi: e.avvisi && sistema(e.avvisi), ms: r.ms }
       } finally {
+        db?.rilascia()
         if (!ctx.tieni) rimuovi(dir)
       }
     })
+  },
+  async chiudi() {
+    await chiudiDatabase()
   },
 }

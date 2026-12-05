@@ -8,6 +8,7 @@ intro: Convertire e arrotondare numeri, usare Math, formattare con Intl e lavora
 sintassi: Number.isNaN(valore) · Number.isFinite(valore)
 cosa: `Number.isNaN` è vero solo per il valore `NaN`; `Number.isFinite` solo per numeri veri e non infiniti. Le versioni globali `isNaN` e `isFinite` convertono prima e confondono.
 cerca: nan not a number finito validità controllo isNaN isFinite numero
+concetto: numero.valido
 livello: base
 vedi: js.testo-in-numero, js.infinity-nan
 ex: rp:js/4#3
@@ -144,7 +145,7 @@ console.log(Math.ceil(7.1), Math.ceil(-1.5), Math.ceil(23 / 10))
 8 -1 3
 ```
 
-## Valore assoluto di un numero {#math-abs}
+## Calcolare il valore assoluto {#math-abs}
 sintassi: Math.abs(numero)
 cosa: Toglie il segno: serve per misurare una distanza tra due valori senza sapere quale sia il più grande.
 cerca: assoluto modulo segno distanza differenza abs positivo
@@ -260,7 +261,7 @@ console.log(x >= 0 && x < 1)
 true
 ```
 
-## Perché 0.1 + 0.2 non fa 0.3 {#precisione-decimali}
+## Capire perché 0.1 + 0.2 non fa 0.3 {#precisione-decimali}
 sintassi: Math.abs(a - b) < Number.EPSILON
 cosa: I decimali sono memorizzati in binario e molti non sono esatti. Per confrontarli usa una tolleranza; per gli importi lavora in centesimi interi.
 cerca: precisione virgola mobile floating point errore decimali 0.1 + 0.2 epsilon soldi
@@ -279,7 +280,7 @@ true
 0.30
 ```
 
-## Infinito, NaN e divisione per zero {#infinity-nan}
+## Gestire infinito, NaN e divisione per zero {#infinity-nan}
 sintassi: 1 / 0 → Infinity · 0 / 0 → NaN
 cosa: In JavaScript dividere per zero non lancia errori: dà `Infinity`, `-Infinity` oppure `NaN`. Il massimo intero esatto è `Number.MAX_SAFE_INTEGER`.
 cerca: infinity nan divisione per zero limiti MAX_SAFE_INTEGER overflow
@@ -300,7 +301,9 @@ Infinity -Infinity NaN NaN
 sintassi: new Intl.NumberFormat(lingua, opzioni).format(numero)
 cosa: Scrive il numero con separatori e decimali della lingua scelta e con le cifre decimali che indichi.
 cerca: formattare numero migliaia separatore decimali Intl NumberFormat toLocaleString locale
+concetto: numero.formatta
 livello: base
+vedi: js.intl-tolocalestring, js.intl-valuta
 ex: pl:javascript/js-dom-form-url#5
 
 In italiano i numeri di quattro cifre non hanno il punto delle migliaia: `1234,50`, ma `12.345,50`.
@@ -341,6 +344,7 @@ console.log(`${((12 / 48) * 100).toFixed(0)}%`)
 sintassi: elenco.reduce((somma, n) => somma + n, 0) / elenco.length
 cosa: Somma gli elementi e divide per quanti sono. Con un elenco vuoto il risultato è `NaN`: controlla prima la lunghezza.
 cerca: media aritmetica average mean somma divisione voti
+concetto: numero.media
 livello: base
 
 ```js
@@ -509,7 +513,7 @@ cosa: Formatta una data nella lingua scelta, con stili predefiniti (`full`, `lon
 cerca: formattare data ora Intl DateTimeFormat dateStyle timeStyle locale fuso
 concetto: data.formatta
 livello: base
-vedi: js.data-italiana
+vedi: js.data-italiana, js.intl-date-campi, js.intl-range
 ex: pl:javascript/js-dom-form-url#6
 
 ```js
@@ -550,6 +554,7 @@ console.log(new Date(0).toISOString())
 sintassi: anni compiuti = differenza degli anni, meno uno se il compleanno non è arrivato
 cosa: Sottrai gli anni e correggi di uno se nell’anno corrente il compleanno non è ancora passato.
 cerca: età compleanno anni compiuti data di nascita calcolare anni
+concetto: data.eta
 livello: medio
 ex: rp:js/10#7
 
@@ -573,6 +578,7 @@ console.log(eta(annaNata, new Date(2027, 4, 12)))
 sintassi: new Date(anno, mese, 0).getDate()
 cosa: Il giorno 0 di un mese è l’ultimo del mese precedente: con `mese` contato da 1 (febbraio = 2) ottieni l’ultimo giorno di quel mese.
 cerca: ultimo giorno del mese giorni nel mese bisestile febbraio calendario
+concetto: data.ultimo-giorno-mese
 livello: medio
 
 ```js
@@ -588,6 +594,7 @@ console.log(giorniNelMese(2028, 2), giorniNelMese(2027, 2), giorniNelMese(2027, 
 sintassi: data.toLocaleTimeString(lingua, { timeZone: 'Europe/Rome' })
 cosa: L’opzione `timeZone` accetta i nomi IANA dei fusi e tiene conto dell’ora legale: lo stesso istante si legge diversamente in ogni città.
 cerca: fuso orario timezone ora legale città conversione UTC IANA
+concetto: data.fuso-orario
 livello: medio
 
 ```js
@@ -622,4 +629,139 @@ console.log(testo)
 
 ```uscita
 2027-05-02
+```
+
+## Usare PI e le funzioni trigonometriche {#math-trigonometria}
+sintassi: Math.sin(radianti) · Math.cos(radianti) · Math.atan2(y, x) · Math.PI
+cosa: Le funzioni trigonometriche di `Math` lavorano in radianti, non in gradi: per i gradi moltiplica per `PI / 180`. `Math.atan2(y, x)` restituisce l’angolo di un punto rispetto all’asse x.
+cerca: seno coseno tangente sin cos tan atan2 PI gradi radianti angolo trigonometria
+concetto: numero.trigonometria
+livello: medio
+vedi: js.math-hypot, js.math-pow
+
+```js
+const gradiInRadianti = (gradi) => (gradi * Math.PI) / 180
+console.log(Math.PI.toFixed(4))
+console.log(Math.sin(gradiInRadianti(90)))
+console.log(Math.cos(gradiInRadianti(60)).toFixed(2))
+console.log(Math.atan2(1, 1) * (180 / Math.PI))
+```
+
+```uscita
+3.1416
+1
+0.50
+45
+```
+
+## Calcolare logaritmi ed esponenziali {#math-logaritmi}
+sintassi: Math.log(x) · Math.log10(x) · Math.log2(x) · Math.exp(x)
+cosa: `Math.log` è il logaritmo naturale; `log10` e `log2` usano base 10 e 2; `exp` è la funzione inversa di `log`. Con `log10` si conta anche quante cifre ha un numero.
+cerca: logaritmo log log10 log2 exp esponenziale naturale base cifre numero Math.E
+concetto: numero.logaritmo
+livello: medio
+vedi: js.math-pow, js.math-sqrt
+
+```js
+console.log(Math.log(Math.E), Math.log10(1000), Math.log2(8))
+console.log(Math.exp(0), Math.exp(1) === Math.E)
+console.log(Math.floor(Math.log10(12345)) + 1)
+```
+
+```uscita
+1 3 3
+1 true
+5
+```
+
+## Calcolare la distanza tra due punti {#math-hypot}
+sintassi: Math.hypot(a, b, …)
+cosa: `Math.hypot` restituisce la radice della somma dei quadrati: con due valori è il teorema di Pitagora, e funziona anche con più dimensioni. Evita gli overflow dei quadrati intermedi.
+cerca: hypot distanza punti Pitagora ipotenusa radice somma quadrati lunghezza vettore
+concetto: numero.distanza
+livello: medio
+vedi: js.math-sqrt, js.math-trigonometria
+
+```js
+const distanza = (a, b) => Math.hypot(b.x - a.x, b.y - a.y)
+console.log(distanza({ x: 0, y: 0 }, { x: 3, y: 4 }))
+console.log(Math.hypot(1, 2, 2))
+```
+
+```uscita
+5
+3
+```
+
+## Portare una data a mezzanotte {#data-mezzanotte}
+sintassi: data.setHours(0, 0, 0, 0)
+cosa: Azzera ore, minuti, secondi e millisecondi nell’ora locale: serve per confrontare solo il giorno o per trovare l’inizio della giornata. Lavora su una copia per non modificare la data originale.
+cerca: mezzanotte inizio giornata azzerare ore setHours stesso giorno confrontare solo data toDateString
+concetto: data.inizio-giorno
+livello: medio
+vedi: js.data-confronta, js.data-aggiungi-giorni
+
+```js
+const adesso = new Date(2027, 4, 12, 15, 45, 30)
+const inizioGiorno = new Date(adesso)
+inizioGiorno.setHours(0, 0, 0, 0)
+console.log(inizioGiorno.getHours(), inizioGiorno.getMinutes(), inizioGiorno.getDate())
+const stessoGiorno = (a, b) => a.toDateString() === b.toDateString()
+console.log(stessoGiorno(adesso, inizioGiorno), stessoGiorno(adesso, new Date(2027, 4, 13)))
+```
+
+```uscita
+0 0 12
+true false
+```
+
+## Aggiungere mesi a una data {#data-aggiungi-mesi}
+sintassi: data.setMonth(data.getMonth() + mesi)
+cosa: `setMonth` da solo sbaglia a fine mese: il 31 gennaio più un mese diventa il 3 marzo. Si parte dal giorno 1, si cambia il mese e si rimette il giorno, ridotto all’ultimo del mese se serve.
+cerca: aggiungere mesi anni setMonth fine mese 31 gennaio data futura scadenza abbonamento
+concetto: data.aggiungi-mesi
+livello: medio
+vedi: js.data-aggiungi-giorni, js.giorni-nel-mese
+
+```js
+function aggiungiMesi(data, mesi) {
+  const risultato = new Date(data)
+  const giorno = risultato.getDate()
+  risultato.setDate(1)
+  risultato.setMonth(risultato.getMonth() + mesi)
+  const ultimo = new Date(risultato.getFullYear(), risultato.getMonth() + 1, 0).getDate()
+  risultato.setDate(Math.min(giorno, ultimo))
+  return risultato
+}
+console.log(aggiungiMesi(new Date(2027, 0, 31), 1).toLocaleDateString('it-IT'))
+console.log(aggiungiMesi(new Date(2027, 10, 15), 3).toLocaleDateString('it-IT'))
+```
+
+```uscita
+28/02/2027
+15/02/2028
+```
+
+## Scrivere una durata come ore:minuti:secondi {#tempo-ore-minuti-secondi}
+sintassi: [ore, minuti, secondi].map((n) => String(n).padStart(2, '0')).join(':')
+cosa: Divide i secondi totali in ore, minuti e secondi con `Math.floor` e `%`, poi aggiunge gli zeri iniziali: per cronometri, timer e durate di un video.
+cerca: durata secondi ore minuti hh:mm:ss cronometro timer formattare tempo trascorso padStart
+concetto: data.formatta-durata
+livello: base
+vedi: js.pad-start, js.intl-duration-format
+
+```js
+function durata(secondiTotali) {
+  const ore = Math.floor(secondiTotali / 3600)
+  const minuti = Math.floor((secondiTotali % 3600) / 60)
+  const secondi = secondiTotali % 60
+  return [ore, minuti, secondi].map((n) => String(n).padStart(2, '0')).join(':')
+}
+console.log(durata(3725))
+console.log(durata(59))
+```
+
+```uscita
+01:02:05
+00:00:59
 ```

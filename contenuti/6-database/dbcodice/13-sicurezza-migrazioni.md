@@ -1,7 +1,7 @@
 ---
 argomento: sicurezza-migrazioni
-titolo: Sicurezza, migrazioni e risorse
-intro: Le regole che valgono in ogni linguaggio: parametri contro la SQL injection, segreti fuori dal codice, schema versionato, pool e risorse sempre rilasciate. Gli esempi usano node:sqlite e pg.
+titolo: Sicurezza, migrazioni e risorse (esempi in Node)
+intro: Le regole che valgono in ogni linguaggio: parametri contro la SQL injection, segreti fuori dal codice, schema versionato e connessioni sempre rilasciate. Gli esempi usano Node con node:sqlite e pg.
 ---
 
 ## Vedere come funziona la SQL injection {#sicurezza-injection}
@@ -103,6 +103,7 @@ citta; DROP TABLE contatti -> ORDER BY nome
 sintassi: `IN (${ids.map(() => '?').join(', ')})` + .all(...ids)
 cosa: Per un elenco di valori di lunghezza variabile si compone solo la fila di `?`, uno per valore, e i valori veri passano come parametri.
 cerca: in lista valori multipli segnaposto dinamici array where map join parametri elenco
+concetto: dbcodice.lista-in
 livello: medio
 vedi: dbcodice.node-pg-any, dbcodice.sicurezza-parametri
 
@@ -205,37 +206,11 @@ console.log(db.prepare('PRAGMA user_version').get().user_version, 'migrazioni ap
 3 migrazioni applicate
 ```
 
-## Limitare le connessioni del pool {#sicurezza-pool}
-sintassi: new pg.Pool({ max: n })
-cosa: Ogni connessione costa memoria sul server, che ne accetta un numero limitato. Con `max` il pool apre al massimo `n` connessioni e le richieste in più aspettano il loro turno.
-cerca: pool max connessioni limite server too many connections code attesa coda parallelo
-livello: avanzato
-vedi: dbcodice.node-pg-pool, dbcodice.go-pool
-
-Regola pratica: poche connessioni (5–10) per processo. Più processi moltiplicano il totale: tienine conto.
-
-```js
-import pg from 'pg'
-
-const db = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 2 })
-let massimo = 0
-await Promise.all([1, 2, 3, 4, 5].map(async () => {
-  await db.query('SELECT pg_sleep(0.05)')
-  massimo = Math.max(massimo, db.totalCount)
-}))
-console.log('connessioni aperte al massimo:', massimo)
-await db.end()
-```
-
-```uscita
-connessioni aperte al massimo: 2
-```
-
-## Rilasciare la connessione anche dopo un errore {#sicurezza-chiudere}
+## Rilasciare al pool la connessione dopo un errore {#sicurezza-chiudere}
 sintassi: const uno = await db.connect(); try { … } finally { uno.release() }
-cosa: Una connessione presa dal pool e non restituita resta occupata per sempre: dopo poche richieste il pool è esaurito. `finally` la restituisce sempre, anche se la query fallisce.
-cerca: release finally connessione pool leak esaurito risorse chiudere errore client connect
-livello: avanzato
+cosa: Una connessione presa dal pool di `pg` e non restituita resta occupata per sempre: dopo poche richieste il pool è esaurito. `finally` la restituisce sempre, anche se la query fallisce.
+cerca: release finally connessione pool leak esaurito chiudere errore connect too many connections
+livello: medio
 vedi: dbcodice.node-pg-transazione, dbcodice.java-chiudi
 
 Stessa idea negli altri linguaggi: `try`/`finally` in Node, `with` in Python, `using` in C#, `try` con risorse in Java, `defer` in Go.

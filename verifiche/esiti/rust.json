@@ -1,2331 +1,2331 @@
 {
   "rust.ricetta-leggi-numero": {
-    "impronta": "783933a74fcecd453b853945aad23294c21323736fab435050ea271781308a9c",
+    "impronta": "a2bf3509535863392826ba56a21e17867ec63b550c0c0347b9b17f3dd0d77cc1",
     "stato": "eseguito",
     "uscita": "\"42\" -> 42\n\"  -7 \" -> -7\n\"3.5\" -> errore: «3.5» non è un numero valido (invalid digit found in string)\n\"\" -> errore: testo vuoto\n\"99999999999\" -> errore: «99999999999» non è un numero valido (number too large to fit in target type)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-numero-tastiera": {
-    "impronta": "0b7b28371fb7dccbd7f57fc6a2cd217308621979206b74f5f7ac0d7ae985da76",
+    "impronta": "946501c28a5d9efe6c76b070e4a8d645a4261f50be72ba030935b59832745ca9",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-conta-parole": {
-    "impronta": "f3b536449aaac0830897cbefcbc248a4166102c22c489882e635ce4556584986",
+    "impronta": "5541ee89a0eeaca1ac7d5b1ca902044a1ef0fad88252924b6d6df7e0b0516d8e",
     "stato": "eseguito",
     "uscita": "il: 3\ne: 2\ncane: 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-ordina-struct": {
-    "impronta": "209b06c345cfe4bc7f9dc92b5a4d1294ddaab456237c5ee4ecb1315f218b831e",
+    "impronta": "9bf59d13c7ef32a9d5c88869d769ff1b2e889e8815e839cc44cde740f1364fc8",
     "stato": "eseguito",
     "uscita": "per cognome e nome:\n  Amato Giulia\n  Bianchi Anna\n  Conti Luca\n  Conti Marco\nper età decrescente:\n  Luca (45)\n  Marco (38)\n  Anna (34)\n  Giulia (26)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-doppioni": {
-    "impronta": "ddcbece7b1067b3c154d921c2e29805e919a4c85ad40445933cfdc41aeb62e46",
+    "impronta": "ebaea28969a98a527e3769af2a4d9c79b3e5add686bc93639ed5ac14d1bff4a6",
     "stato": "eseguito",
     "uscita": "mantenendo l’ordine: [\"Roma\", \"Milano\", \"Torino\"]\nordinate: [\"Milano\", \"Roma\", \"Torino\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-dividi-riga": {
-    "impronta": "a11ea913eff76cf5603b9e0e9bab667927f553b6ca19b65f1f1f7884a043f880",
+    "impronta": "b3445eeb34de796c075825e7b4fab8fc0818907191fd9cb5368cf8dd198271c8",
     "stato": "eseguito",
     "uscita": "Anna (34) Some(\"Roma\")\nMarco (41) None\nerrore: riga incompleta: \"Luca\"\nerrore: età non valida: \"x\"",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-tabella": {
-    "impronta": "e46ba95e938aa4be51e661a5d02cb9b26737263cfe2d0dcc8814d650319c0bff",
+    "impronta": "e980f2699e5a56480ee3f2f5a3d1cffe87613d2f0820af7f3f1bb43f2565f64b",
     "stato": "eseguito",
     "uscita": "Prodotto      Qtà   Prezzo\n--------------------------\nPane            3     1.20\nLatte          12     0.95\nOlio extra      1     7.50\nTotale               22.50",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-cerca-vec": {
-    "impronta": "56474124633d1042f6cd89ad69a29912e491c69a237563207d59b3c1a0d7236f",
+    "impronta": "75dcc18b22c1edbbd0b4858e754198401616c20a272670fa63f5446ac8834345",
     "stato": "eseguito",
     "uscita": "true\nSome(2)\nSome(\"Marco\")\n[\"Marco\", \"Sara\"]\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-raggruppa-citta": {
-    "impronta": "582c50c567ecd77fe0635bb919e308b9000026e3fb3b5234ed2aa4599742b8ee",
+    "impronta": "1b012f9abb7662188b111399aa885f5ed60647059a43fc99b8291e5a521fe393",
     "stato": "eseguito",
     "uscita": "Bologna (1): Elena\nMilano (2): Marco, Luca\nRoma (2): Anna, Davide",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-file-righe": {
-    "impronta": "a30448cbe5d345c6b4f9578d50a09e0abe732a81054acfbf21c4310d611e125b",
+    "impronta": "63aa0e5310599f372211e74cc0cea4d90af0a81da23cbede470754350789595a",
     "stato": "eseguito",
     "uscita": "1: Anna\n2: Marco\n4: Giulia",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-statistiche": {
-    "impronta": "b938fb3ca0c16285966722f3c2b3970a0461bcdb7ac75c4588cbb59e223da45e",
+    "impronta": "67277774bf7e4f894fafa7813814b65e05b6c502d0a8b15281f6fde7884b4af0",
     "stato": "eseguito",
     "uscita": "media 7.75, min 6.5, max 9\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-palindromo": {
-    "impronta": "5fca171efd3f09693801a405e1c9e1f0580d11f1bb052c4ec0fa89fba573b2ba",
+    "impronta": "b45cc49084197de317f6d0534cb693ca9f9950b8a866f77c2021f2ad14d04871",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-slug": {
-    "impronta": "8fd0a2d7e00de3ab50b5181e6cd292851b0c9cc6bf7097eea09144208a18cd2e",
+    "impronta": "e69739d8714c55dbc6398ed27e89cab35690ec9ee4a8b4bae9d6f7a08e56b7b4",
     "stato": "eseguito",
     "uscita": "il-libro-rust-pratico",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-fizzbuzz": {
-    "impronta": "471c4d04695a91352d065a67da3af9335efc3ad111488ba5c424e1b2f3e8cc78",
+    "impronta": "83187689a32839235ffcea905422641f3ec4ddc4ef56b8c3e451703c56884cc8",
     "stato": "eseguito",
     "uscita": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-conta-vocali": {
-    "impronta": "4a9d074d3742af9c91ad3ccfd49a86b63afd62ed4ea56db74a0b2230bb09adf5",
+    "impronta": "a3f31bf2811dd64ffcd3135d63e31dfa3a4e46e205d6d88086f4fd6964de5d0b",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-somma-testo": {
-    "impronta": "db07800bcfdaf631cbdf80efe19a2acf33eaf6f3f50799112a5e2f42f73c5d8c",
+    "impronta": "c05d7ad11befd77a01e14fff27ffc490e2fa5f2eaa44417e2ef7a7cb5dd523a6",
     "stato": "eseguito",
     "uscita": "60",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ricetta-somma-argomenti": {
-    "impronta": "2ba51182ab1c06ca84bc93273bf699151a4ba85f82abe64c917e31f4b63aad6f",
+    "impronta": "6264bd44a40ecdefd5673bfb0f05388e8656deb95f50307df5482c586206893d",
     "stato": "eseguito",
     "uscita": "uso: somma numero numero …",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.main-base": {
-    "impronta": "06c3cd1dd5cdb861da893746f8f668fc3e45647e80712639a1c04e548270f109",
+    "impronta": "b2a5fd9cdb1158715b3ab63f1b3d69ea6720c542d75b2fa954aff92713c0ccae",
     "stato": "eseguito",
     "uscita": "Avvio di rubrica",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.println": {
-    "impronta": "e3910e85069cfce7b3dbce48536cf51147fa2bab5e771ed878fef185af83b6a9",
+    "impronta": "6fe0d84f177535dbebe2514b69de4fb1bebf33f2138d597e7117048271c4ce12",
     "stato": "eseguito",
     "uscita": "Ciao, mondo!\nsenza a capo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.eprintln": {
-    "impronta": "5e502b455ba89efac2bb385659ec9b1b73534d1204ea6817181b28ced5fcd222",
+    "impronta": "c6396203c3f81a3c7daf49e5c3146471f3d197006217ab299687969705acf451",
     "stato": "eseguito",
     "uscita": "risultato: 42",
     "avvisi": "attenzione: file non trovato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.format-macro": {
-    "impronta": "1109059f39905d00aff70a57fdaf30fb2cf17f0b2d36846eee7cfa1adaf5932c",
+    "impronta": "7435ca084de1145c565f8ba74b1b859da47f7004515fd55a1804a72befb3b012",
     "stato": "eseguito",
     "uscita": "Ciao, Anna! Hai 3 messaggi",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.format-catturate": {
-    "impronta": "8f1353d577066c9616d020f8dff2dffce63a9f43d7fb5bea5680f44ec1caf978",
+    "impronta": "1d3cc14ed860fe86798c49c8d7a11ea0642f7d24e63d86caae772a797454ea40",
     "stato": "eseguito",
     "uscita": "Anna ha 34 anni\n\"Anna\"    34",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.format-argomenti": {
-    "impronta": "947593ed8d0eb3f655b3d5d42c9596322dfe55949d779602545895fd48af50ec",
+    "impronta": "3c84270c901e8528def98a7aa058243490df5d2d3bc23bdd48fdcd16d72a7515",
     "stato": "eseguito",
     "uscita": "latte e pane\nCiao, Anna! Ciao!",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.format-graffe": {
-    "impronta": "58d129070446f913b8acee9627ff56ae8a5de1db95a18454d636ec1ba422d31e",
+    "impronta": "4fa3f1368314ffef7da2388b6235a92ce767b4720976652e3bbb57406696b069",
     "stato": "eseguito",
     "uscita": "{} e {5}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.debug-stampa": {
-    "impronta": "992b054a1b623c73ee1b70f1c5766b32bd4a9fa412fbdc7c88052e344080f593",
+    "impronta": "dd0a9f7559f63f635268b5f6f1d784f4b19c50aff5713e2fd21fe279ac1d9ea0",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\"]\n(1, \"uno\") Some(5)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.debug-pretty": {
-    "impronta": "81edad9e1013f1dc2444edebf5063ac52844a56ecceb764af626b913f159be69",
+    "impronta": "44f80b0c98c18658f12a5cc22c0d0b7aa8915f9d3e6156e9c8e1f6436142494a",
     "stato": "eseguito",
     "uscita": "(\n    \"Anna\",\n    34,\n    [\n        1,\n        2,\n    ],\n)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.dbg-macro": {
-    "impronta": "97e13e576b618345ae5b40e22540c1bf1f2f7076d8151e83763221d26d3fad89",
+    "impronta": "fca79da744198f892396e7258d326ce0be8365e994e703c3fb29c3fd9079ec6f",
     "stato": "eseguito",
     "uscita": "7",
     "avvisi": "[voce.rs:3:14] a * 2 = 6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.commenti": {
-    "impronta": "0a451311f2b03238db21ad3711a43a274ac742fffe6cdeb1a5c9e2b2373161bf",
+    "impronta": "5f7adf5d776d7eb536f09ca622e67acafe709d4881b116d291871e36ed9e4c4c",
     "stato": "eseguito",
     "uscita": "5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.doc-commento": {
-    "impronta": "8842493b1634683fdbded8e20cb507df64bcc3f895a959ea70c3fd755c36ea4c",
+    "impronta": "7321a1748ae8c851d5230b7ec499e4010d4f85ac29ebbe8587788f7623064e64",
     "stato": "eseguito",
     "uscita": "5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.argomenti-programma": {
-    "impronta": "a4c86fd46ca56ac6b28bfdeea40ec1e086793f665859ac533a4e9051c5404a03",
+    "impronta": "0accb0d2bd97adbb7001c1170f270a6a19128b37ffaeb320741d03c4f4ffcc85",
     "stato": "eseguito",
     "uscita": "argomenti passati: 0\nCiao, mondo!",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.stdin-riga": {
-    "impronta": "f208f0b2dab0fc50f934e721e29b294fdbd71b09bbd1960c96e0118f5482325b",
+    "impronta": "0f497a4327228f50aa854f49fb6f0f0d61fde4997638acce76febc8c6bce1d2e",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.exitcode": {
-    "impronta": "4a846753f15eaf14c64a03d4f3fa824534152a776b0ef57fa633c04b8fee632b",
+    "impronta": "75459415e4f4f6aeb63c5d80545f49986ba13a7ae75887306b22dbbba95f1309",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.let-base": {
-    "impronta": "b2c2eab268d2c28f2283b177833850df3b0decada93ce8d2f6a0fd1456e3fc0e",
+    "impronta": "bff061eb9b9a55195401dacf4e85ced41afbfc0ed148446c14b1cc36670fdd06",
     "stato": "eseguito",
     "uscita": "Anna ha 34 anni",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.let-mut": {
-    "impronta": "eca4ae5deae38683143f6342638560a27844c39a45ba314024ea20c72258840c",
+    "impronta": "8f2edd42716a99f954cca74a19c7b568df426801337ed7b50963a55368bade86",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.shadowing": {
-    "impronta": "5b92e765ce898c2f1111c783cf6d8b1eca4695a12c5ba6f35cb72567db56af13",
+    "impronta": "b00bdb8d2961156adfe4742a0c855ba7bbdb43a62f7bf0175cbaf25f18ca2b2f",
     "stato": "eseguito",
     "uscita": "43",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.const-base": {
-    "impronta": "cdf8b3df4072b06713d5de72f820c0269a67449ae43ebd401a2769813cb869a3",
+    "impronta": "2fce81018fd41c190c19f1cc6d8b838c5a3851722cce028cb2dfad6c5493f14b",
     "stato": "eseguito",
     "uscita": "61.00 (max 100)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.static-globale": {
-    "impronta": "515db5a8c76208dd94b932671f0c47afa5d67e5da1cd0faec33089ca471833ab",
+    "impronta": "1a610e28c77d5592e817fbcb740f2a1b835e32c3ef84a52d526c7b997ca881aa",
     "stato": "eseguito",
     "uscita": "Rubrica",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tipi-interi": {
-    "impronta": "bdfcaea1813d10e3a5ffd7d572aebb23ba72306360620534e31e2de22b306248",
+    "impronta": "cfef06457947cdadcacc5b05b97c8ce82c1e8c7bb49407e9f3face14a2b28110",
     "stato": "eseguito",
     "uscita": "-5 255 10000000000\n2147483647 0",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tipi-scalari": {
-    "impronta": "efc44fb9e572ffba8c27f3469be0986fc1ed4979ea4fec66c616f52bca4e448f",
+    "impronta": "20553ea81e2b1ccf85842eb0b9375e68d2090a0190019a6edc8ffa3dec646ca0",
     "stato": "eseguito",
     "uscita": "9.99 0.1 true è\n4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tipo-inferito": {
-    "impronta": "7cea65c318370850bb623832deb039af92d0210e9da4e79028e22cf6758fd612",
+    "impronta": "bd3b8e26c74f9b12ba462a2d7395910db0cdd8a8f77098667a603b1c8a0d8f22",
     "stato": "eseguito",
     "uscita": "5 2.5 [7]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tipo-annotato": {
-    "impronta": "d25c5d2007e7ab358ae5bf130219c46db9fc830675a68979eb0bdda5fca20015",
+    "impronta": "c089ff486058dda9b7f80474982d5a96d4bea026eaf80afa668e8f346c56293e",
     "stato": "eseguito",
     "uscita": "5000000000 200 42 7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tipo-di": {
-    "impronta": "146e41cd21e21f81ab1db841b9cfadab14f72edea8abaa8751f514542aa76b2c",
+    "impronta": "cf778f03c1ea723dfe2f95bbcce44b738931ac5c277ab20c848b109cfb833b3b",
     "stato": "eseguito",
     "uscita": "i32\nf64\n&str",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.cast-as": {
-    "impronta": "100d7960c191ca8d2f6ea0c62458b9b5e83ae0cf9db4d3d34cbe36ff0f38d774",
+    "impronta": "a642f1c4d4cca7d990ec46c4ac75ed3b9f2c49fd5a3637355ede8a08c2c629dc",
     "stato": "eseguito",
     "uscita": "3 255 44 A",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.from-into": {
-    "impronta": "5422e89a9cbc6de8a74bab7a45d48c6c1bbb9e7eadf3a2e6b87eccfb6bd5261d",
+    "impronta": "9d3344edf686e787251af61fb62b051887e2e57308f070b97712d98339ac0473",
     "stato": "eseguito",
     "uscita": "200 200 ciao mondo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.try-from": {
-    "impronta": "9c1c7403c2ffdc75ce71ded9cde22c405453a8414aa365025314552ceb034bb4",
+    "impronta": "981070617df26efdc0922ad612a306d8caa48d338733d86ea5bed43b5ef7ef9f",
     "stato": "eseguito",
     "uscita": "true Ok(100)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.numero-in-testo": {
-    "impronta": "236efc358ad084ccb646c5df97afdbacd8c0bd87f97da3cbd19bbff0aa4356bf",
+    "impronta": "404a42a498380f5eacc34009c2c9c4a1c55329438f320607c68ab6c9897b941f",
     "stato": "eseguito",
     "uscita": "34 9.5 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tupla-base": {
-    "impronta": "ad2aec410303688c3bd7cc55025cf67b0e1ae24906224bcd82c2e03001125a9a",
+    "impronta": "cafeb69d340557b422d29f23fcfb880552dd4b1e5938931cbf0cb9e760871599",
     "stato": "eseguito",
     "uscita": "Anna 34\n(1, 2.5)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.destruttura": {
-    "impronta": "693f63f745b4a4787f3a4d44db1bf9ac29a8b0bb3be9485e7835ffe5c2d1bfbd",
+    "impronta": "7f2a85b263ab253a7b6fa525ee20dc35c9cbfc89b7a9e1c524aaa948d00fce49",
     "stato": "eseguito",
     "uscita": "Anna 34 1 4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.array-fisso": {
-    "impronta": "b1fb8912d6bc2b138087034221c687b61ee543b01a4e06a22fe03bea72f3e9b3",
+    "impronta": "0778be8f1a66e1dbf6e82dfe0c2da41640d37aa085bc4f02a58c8a5bcdd2ea18",
     "stato": "eseguito",
     "uscita": "3 [0, 0, 0, 0, 0] 28",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.limiti-tipi": {
-    "impronta": "f7b8b07ee1b93774d50ee84daecb4b843bcfd2f1874f4a102451802028d2140d",
+    "impronta": "ed2b620afb9066211669dda2dd13c726551a077d630832bd517b63922b52830b",
     "stato": "eseguito",
     "uscita": "-128 127\n4294967295 9223372036854775807\n1.7976931348623157e308",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.letterali-numerici": {
-    "impronta": "46b0da24577b48d04110dda185f668344e96914ca8c5d178bfa049b620391876",
+    "impronta": "8f7e696d016f6804bcaf86bcdd0064a4f553220723bc09644bb5d54a3d17640a",
     "stato": "eseguito",
     "uscita": "1000000 255 15 10 65",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.blocco-espressione": {
-    "impronta": "6cd3c0efeb39ccfb09c5483e1b4c2211abb20e3b6f09a3c317170e1eec804f79",
+    "impronta": "26dd7e91b599c4ddd6b07dbf1a56e11730ad0de403a99e8520ad0246a0d14ffd",
     "stato": "eseguito",
     "uscita": "1 20",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.tipo-unit": {
-    "impronta": "67a98324daf64c38822b3d733b5204bc1cd2de7e7a957b9983db42114f7d325e",
+    "impronta": "1df28b957c1d12c38817c773ab4b0cfb45be4a16aadbc458add86b9752333c82",
     "stato": "eseguito",
     "uscita": "ciao\n() ()",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.aritmetici": {
-    "impronta": "d70c9c00422475b1a77eb00bb5d8ea4139b7b66ad2589e8d0db2ff0381650ebe",
+    "impronta": "0667dbe522ef5a70050e648ddfcadd69d9a2c444178994185f52655ea18f7734",
     "stato": "eseguito",
     "uscita": "22 12 85 3\n3.4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.resto": {
-    "impronta": "67e7e589b724483248ddafc032ff449317da88730fe16bc99b1621c541020cd2",
+    "impronta": "2a146ce839a80fc9d73164acbf30fe6cb596f5b6f232dbc52fe74335e90882d7",
     "stato": "eseguito",
     "uscita": "2\n-1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.confronto": {
-    "impronta": "030d2eaa022520697f3747e58e91b5031a4d8fe44d0443b821f4b6ce89f16e67",
+    "impronta": "7a4cb5426a4c2515406a02b1170835fae25e80ae2049337c525f9926421f442c",
     "stato": "eseguito",
     "uscita": "false true true\ntrue\nLess",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.uguaglianza-contenuto": {
-    "impronta": "51b19b14ab7d051164a016cde9cd2f67a9ff7cf7881ec0ef68af7105666f3779",
+    "impronta": "0866ab25c2e7ef1ceb5f2dda98d16225bba3f50d744a6cd982745620e0dc2d95",
     "stato": "eseguito",
     "uscita": "true true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.logici": {
-    "impronta": "3e0d309af90cf5bddaa731c4f0210f3124c24eafd63ce0706c1e00fef4c41677",
+    "impronta": "97bf4586863f4b9ca0f48a94f7ff2866b9d22a5f33bbc1b87954b401beaaf806",
     "stato": "eseguito",
     "uscita": "false\ntrue\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.bit": {
-    "impronta": "5f2d648576534908736883b84a005b7c2d18cd1f92d3b8c73d1fbb323cfc9c24",
+    "impronta": "6fb0a71d790fcf8a28b08da8f6f41ee3284840d8679252a22df2c05152985878",
     "stato": "eseguito",
     "uscita": "1000 1110 0110\n11110011 48",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.incrementa": {
-    "impronta": "1d32088da441ad70a87b3528b66a2327ade2d77302a7e2d2faeba42bae12c2bb",
+    "impronta": "fe7a07a3850c56cc8b71cf1ac670f9f9b6ce41bb1076b9d01c44bcb38bdd7cac",
     "stato": "eseguito",
     "uscita": "16",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.checked-add": {
-    "impronta": "c196ccfbab976ec2bba3620e82df5d4bc608af86d6ed402b55480ff99ad16bdc",
+    "impronta": "0e7bd449550f1c8512927316f8e7ac153a7e1c5161e8e9cab043a23ca0cae888",
     "stato": "eseguito",
     "uscita": "Some(255)\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.wrapping-add": {
-    "impronta": "bcdc8484f80e9e8410afb5fef788a5b28ebc71bb59223039110f0d03c141adaf",
+    "impronta": "21ea54e0fca0d621264a259789eb6a95849a42dc0dc21911198b3226a901d9f5",
     "stato": "eseguito",
     "uscita": "4\n(4, true)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.saturating-add": {
-    "impronta": "ae07ae977306e0c8190b9343cc9429631cae6698444456554a0479090414dba5",
+    "impronta": "af81fab937b16966725cad09998625351909c9bbef5848178e8169a947bafa86",
     "stato": "eseguito",
     "uscita": "255\n0",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.overflow-panic": {
-    "impronta": "b39bb724ec8cf67c2509014bc0779a9c1b16aca65af85cfabc1f5ca385a6e452",
+    "impronta": "12bba3e257867b7b5ab56cc3f838f812079cda989a77478622eaca046731ff90",
     "stato": "eseguito",
-    "uscita": "thread 'main' (33396) panicked at voce.rs:2:9:\nattempt to add with overflow\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "thread 'main' (24976) panicked at voce.rs:2:9:\nattempt to add with overflow\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.intervalli": {
-    "impronta": "653724891c37061fb3663ba3ee29c5ae5a8da06fa29b47e170e687fe4ecbc037",
+    "impronta": "e378726fd309a55a3d9c146d5fddb565d57041f4c3bd6420be151903a70a2864",
     "stato": "eseguito",
     "uscita": "1..5 1..=5\n4 true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-vs-str": {
-    "impronta": "32ca8cef6cb3f292c4b953a85bbe47a5ac9fdc8ed305688b62372420d89c41b5",
+    "impronta": "987cd0207ee4c3da62fecaa86cab57afc4251a14c650f556cdfd912d0983874d",
     "stato": "eseguito",
     "uscita": "ciao ciao ciao",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-crea": {
-    "impronta": "d422aa4e65a145393a711f4d7289e56b332be990a2e0eb9bc30fbf0bb4cedada",
+    "impronta": "0c9a4845d642ab65e0435a25b892d10c85ef696d57ec6c20896a3300ea1b2234",
     "stato": "eseguito",
     "uscita": "[] Anna Marco Giulia",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-push": {
-    "impronta": "27f153a42a56708a786aba480d63dbf6dcb8a5fd13d70235a7f16441583dfd3c",
+    "impronta": "de5ac1c360123a75907687a519d0b7c7ef5accb82f1cb66c24ca061dcf49c78b",
     "stato": "eseguito",
     "uscita": "Ciao, mondo!",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-concatena": {
-    "impronta": "90ced09b9e67ac2ac6ecfcdfd2b20392ca6ac139a7db8cde959b3eaf74d88e9a",
+    "impronta": "47f7df244c83b3fcd3280a73f4ccac1b46231c46493d5fe08a6a9bb35ee3abbe",
     "stato": "eseguito",
     "uscita": "Ciao, Anna! Come stai?",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-len": {
-    "impronta": "a7cf723ed2a29ec74a4aebd0e4d829be5c540c1a00dc9b1bd74d6dc0825a16d7",
+    "impronta": "52b30363b2e837341b0915a64f1bb61bfb2af622828cc3ecf818e4f054b3f932",
     "stato": "eseguito",
     "uscita": "4 6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-chars-count": {
-    "impronta": "f09f57f676593bda2e29bfaaa08147fd7ad736688e4f1414610d853cb6aee7a2",
+    "impronta": "58f0ac06c3c96c5477820ea95eee55b8793e51eb744c19924456ba081a956bc7",
     "stato": "eseguito",
     "uscita": "6 byte, 5 caratteri",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-vuoto": {
-    "impronta": "31345027635b2b61e97096ba37dae626a3f06e21c6e8d95ab58274b69bf01155",
+    "impronta": "4feeb6fd39c7f8d9a545e6078da682f229e461c89c8fe10129e32a08f74a6696",
     "stato": "eseguito",
     "uscita": "true false\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-chars": {
-    "impronta": "e5e0aaa3e5a9dbc7b68e9fcbe0f04f21c52237677baa01331a200c4a5748f298",
+    "impronta": "271c4980b16ee51e195f32ce55aa887a365c9f0afa2ca3db1d489df16b981453",
     "stato": "eseguito",
     "uscita": "C-i-a-o-",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-bytes": {
-    "impronta": "1e270dcfa287fc6388fb2ff9e3671c29f9ff3ddc2d856b25670d2d75b99b943b",
+    "impronta": "fc937b19624360e522fc5791d0f555ca25f7b979ba6c00002ac7dc145808b81b",
     "stato": "eseguito",
     "uscita": "[65, 195, 168]\n41 c3 a8",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-char-indices": {
-    "impronta": "d49367d0dc9729b1787a7a2aaf138748302e1c2f8139b03c1f6f9768aa4b9c5b",
+    "impronta": "94d02e4b8f0ad3e90998bffb24684731ee5c50ff142409d978011d82e7203242",
     "stato": "eseguito",
     "uscita": "[(0, 'C'), (1, 'i'), (2, 't'), (3, 't'), (4, 'à')]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-split": {
-    "impronta": "2ad4198c3782b7a52a97063aaffce989f5f31854032e46648f9dc72b7b9103a7",
+    "impronta": "eafe3cfe0cf0d440f1c3068ce00d3ba631c30a321d6bffbf98250d05a80e369a",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\", \"Giulia\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-split-whitespace": {
-    "impronta": "9c9c11872b716d6066bfd508a8fc01285f5595c096fd71d38d8930ca9435f47e",
+    "impronta": "66d21629019aa1884ae0d671286c926d62b56a8c2ab2a0b3c42a2fcb7b43a89c",
     "stato": "eseguito",
     "uscita": "[\"il\", \"gatto\", \"dorme\"] 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-split-once": {
-    "impronta": "443f19cffeead7d1f7d85cadeb0492e6f763e7fc643f7df7398320c844a0769f",
+    "impronta": "7125392ad41b835df248bbc02eac7e6404c974038b082baad3883874aadce760",
     "stato": "eseguito",
     "uscita": "nome -> Anna\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-lines": {
-    "impronta": "681c89b0c9ec2058fe14c3be900141048cd2479f5b9ad9ad8c55bc2b596180e1",
+    "impronta": "9455a10d30a2a46247826871610a59f3ea6e30ce8fae9de2b0360c536c6d73a6",
     "stato": "eseguito",
     "uscita": "> uno\n> due\n> tre",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-trim": {
-    "impronta": "e0af574623627f9df8b3cc4676872d54a77b54ccd42cf6abb2fa89b83552790b",
+    "impronta": "30f461a714cbc16459bac01b1357111dd8aef13a5eccd294cf7bc34507399bab",
     "stato": "eseguito",
     "uscita": "[ciao mondo]\n[ciao mondo  ]\n[  ciao mondo]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-strip-prefix": {
-    "impronta": "b074e8df4a3e58fd89b69c19be579047953db34bde7a247fc7e02bc98676f4d7",
+    "impronta": "4024f7731b566330489bb9ea8ab60365da3636791d8dbe9b77a0502ee6bc0d32",
     "stato": "eseguito",
     "uscita": "Some(\"anna/\")\nNone\nok",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-replace": {
-    "impronta": "22162fdc77131ebedac26b9993a643e789e4031b9ac182588c8546aa9e1635d1",
+    "impronta": "05c7d24da1cdb82e31d5f0ec7f1f31a7a4ef4a6ec3d413781d03253e68cf7af7",
     "stato": "eseguito",
     "uscita": "tana dolce tana\ntana dolce casa",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-contains": {
-    "impronta": "a92fd98998307ebb5aa5197429bef5b48351d3af425d49d37e5fdca5a3b0c5eb",
+    "impronta": "f7baab700fadd28641e9884175dca5cff1b6d9ac228b88a5ca55bd06af0a4390",
     "stato": "eseguito",
     "uscita": "true\nfalse\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-starts-with": {
-    "impronta": "f3ea5557867216196b27a340cd3bfa40ebf9353de7d1decc058936a0a488ab77",
+    "impronta": "3f39b28b8f2a0352567c5af2f967b12afe8330c983becd6a5d7089d0e4d1fe20",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-ends-with": {
-    "impronta": "388f542c81ccf2195f72d0cb16aec83490b5a6af5148f9ee85633358e300bf7b",
+    "impronta": "0a7d0f77ade7be39013d33f507dc929e4b1d1413839da8c48479360f3687c0a1",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-find": {
-    "impronta": "7e2ccea9a69ab4969707c9c0dc286eca40e00544c15ea5e8f49493e2eb566de9",
+    "impronta": "01c2f06d67e76681240bec7b358146c2b275bfcbb999de3c165d195e9521bdf4",
     "stato": "eseguito",
     "uscita": "Some(0) Some(8)\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-maiuscolo": {
-    "impronta": "700587f22bbc4120b84993727d1c2f8f7d144c221c8c91399979319962d8e9fe",
+    "impronta": "869e903650153f071c2cf7db7bb82bb31a5e90b6ea3ceb4fe7832c40a2d9fbc4",
     "stato": "eseguito",
     "uscita": "STRASSE\nANNA",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-minuscolo": {
-    "impronta": "996c56c47aa39ba78b2c41962a9cbdae6cb04b7630c27a2d30c5ca020bca85c0",
+    "impronta": "4fd6e84135bff515aca2b0d38bf291df8d0a56c5f4fba8189dc23380d9ce11fa",
     "stato": "eseguito",
     "uscita": "ànna conti",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-confronto-ignora": {
-    "impronta": "7be36cfe5c12bf2fed453ffd2adee19fda9a6c53fe282c3155356e06a3a12022",
+    "impronta": "1f57ab091a1375357916052e353c1508dca4655a5aef96ec5a66f06e319c6479",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-parse": {
-    "impronta": "5d1d82d6757e28cfa743fc62e634015dccdc827b0e308ab5f17c54cdafeab423",
+    "impronta": "ac35dc3af8c8dbb8e5d452a66af081ae6bb642c907cef916045b8d2bcbabca4d",
     "stato": "eseguito",
     "uscita": "42 3.5\nErr(ParseIntError { kind: InvalidDigit })\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-slice-byte": {
-    "impronta": "876220e1a18fdb5bcc6a46ce79b278af531f8f116631a7d37132288ca98a2743",
+    "impronta": "b5eb6050179d6798de52b51a89b190fcfc56114f4188d4d54db6aea4ab343bd5",
     "stato": "eseguito",
     "uscita": "Buo\nngiorno",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-slice-utf8": {
-    "impronta": "f8a08e8f06b6028fa469ff8217d86886fdb97439291b5d02bd3d9c65fb17cab8",
+    "impronta": "af78e9fe2d1c7bf0b6e749846ccb1699f2e0b2245f4ace7da22029bca06366c5",
     "stato": "eseguito",
-    "uscita": "thread 'main' (37964) panicked at voce.rs:2:22:\nend byte index 5 is not a char boundary; it is inside 'à' (bytes 4..6 of string)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "thread 'main' (36148) panicked at voce.rs:2:22:\nend byte index 5 is not a char boundary; it is inside 'à' (bytes 4..6 of string)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-get": {
-    "impronta": "818bc0fa07a25932744669d824f32f6d6fd22c1e077e3c2662fbfc52b2c9de0e",
+    "impronta": "8accf0cc76975099434bc4c3cced7771b781c960af1f05de0e8e1f02a891dce5",
     "stato": "eseguito",
     "uscita": "Some(\"Citt\")\nNone\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-take-chars": {
-    "impronta": "cd88aaa577a0396c77c3ec90f4440d8607b35a9b2d9be23d930dd2d9430db8a4",
+    "impronta": "c3bcd666e195fc720b6305e9c4ce39ca26d8bee95b4130049b79994084c8ea94",
     "stato": "eseguito",
     "uscita": "Città|di Roma",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-nth": {
-    "impronta": "c32d2251fda0e70b7952fac600afb9ba539d5dd73af4d393570f651f0574ab88",
+    "impronta": "8504df7eec74698bb902642bc2a590525d671fbe7119d832b2c76f30b48549a0",
     "stato": "eseguito",
     "uscita": "Some('R') None\nSome('n')\nu",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-inverti": {
-    "impronta": "2e973ee16f93ca37bf4603063a3c464936f2f682570e70c5093f903e84d6d90a",
+    "impronta": "91ff97627a4c9f8bb2a680620ecd9eb041ca351ebe2b8f3d7a2a1ccf0490ec27",
     "stato": "eseguito",
     "uscita": "ihcnaiB annA",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-join": {
-    "impronta": "52803a16dafc637575705a224d07fc0d50ebfe218728a024d3673e02fb751992",
+    "impronta": "e8bf8db49fdec9afc0ef4a6049456456a56e4dc303bcf0c45a298ec4ea818f07",
     "stato": "eseguito",
     "uscita": "Anna, Marco, Giulia\n1-2-3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-repeat": {
-    "impronta": "b0b83dcc154b30049ae287e6011aa8370fbc6ffcc3e9e655d270f70537b29286",
+    "impronta": "a7db2c1d2f956ee93a555d3474e80a2aa0620a5f76253398bad507a6d2635e32",
     "stato": "eseguito",
     "uscita": "ababab\n------------",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-multiriga": {
-    "impronta": "a2997bf4b26c8fbeac4f17a1750152e2c0ea4f75fb521365c55f748f93810b5d",
+    "impronta": "f0fe282b8b8360c79597ba79e9a8747d8a9e9d57a771daba6a520657b5bc9f96",
     "stato": "eseguito",
     "uscita": "prima riga\nseconda riga\nuna sola riga\nC:\\cartella\\file\ndice \"ciao\"",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-riempi": {
-    "impronta": "fbb0a9435f68cc1b92356a78f568d77fc4922e5060bc19c0a2d9ab27a9212150",
+    "impronta": "f4b818f2a17e3544512fe03a3b6667110355e0aefdc81eb937f4b23f474653ed",
     "stato": "eseguito",
     "uscita": "[    Anna]\n[Anna    ]\n[  Anna  ]\n[******42]\n[0003.142]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-iniziale-maiuscola": {
-    "impronta": "c179aca2dbc74eb994c136388e234c86bc237b6d285959ab8f5e468d9b4f8119",
+    "impronta": "e9835c698b26c28bdcaf97895c839ac7baeb147701ce4702a301d8ecaf822aa9",
     "stato": "eseguito",
     "uscita": "Anna Èlia",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-matches": {
-    "impronta": "e54b4b20a88030323ccebb0a1786bafb8eb948854762f2a4e907f0675168224a",
+    "impronta": "3cff023bf8eebbf4565d89cb376d9b530468663fbd5dbc092f67c44b7f32cc57",
     "stato": "eseguito",
     "uscita": "2\n6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-accorcia": {
-    "impronta": "c2a3b21f74dd789bb211c495b7b8171d5e2244bda24bef3383854a5164f5e9d1",
+    "impronta": "30c47d82105fd925cb7da6853a3772c3cb1874e063b0f582d06e29e426615a45",
     "stato": "eseguito",
     "uscita": "Una descr…",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.char-metodi": {
-    "impronta": "615eb22695b2f4d89c467ddc422afb39d1cfc398db25515742557f712a289a8e",
+    "impronta": "bbf39e655e193f8c205d178ae6c89e3f48095c6e504bf9a5589da9a96fdb4d9b",
     "stato": "eseguito",
     "uscita": "true true\ntrue true\nSome(7)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.string-from-utf8": {
-    "impronta": "a6613dc75772bf705fe412523fbd6f06ba440e3eff708d085d8f9305bcf579d9",
+    "impronta": "494527687c57b8e7a68abd668fd6e517f711b9e3ba18c5d516f65d9eeab61228",
     "stato": "eseguito",
     "uscita": "Hiè\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-abs": {
-    "impronta": "ecfe0b5a914019038d884e7a9bb29db006023208d1b6586eaafcd182a9a936f5",
+    "impronta": "0303d2d501156cec629ee0e653af3e1c372444d341b4e35b370cb56ce8f17344",
     "stato": "eseguito",
     "uscita": "7 2.5\n7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-min-max": {
-    "impronta": "18e3966c95e7bde5fcc3332f4fcded912852d83659d0fd4d569c72b2840019c4",
+    "impronta": "c4499cc50df7a0c9a1a88b8e9ba19b35994da4b520e31cf4e3bb001baa1cd9fb",
     "stato": "eseguito",
     "uscita": "4 9\n7.5\n8",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-clamp": {
-    "impronta": "11c7f7a8949114b3600cb75238b04c36fd7ce73e6feabe91886bf5a0c3387116",
+    "impronta": "c468f691c860dd6a3a198a75205033b8eb76d036c2523651007e121d5325d3b4",
     "stato": "eseguito",
     "uscita": "10 0\n0.75",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-pow": {
-    "impronta": "97758611233bb40672c89462f4248896593a757044aea1185eace8594bfd7732",
+    "impronta": "4da3f79f26072365d0b98d4cfb2ced2de9b2d0c864c660988ad4b1d1580bd370",
     "stato": "eseguito",
     "uscita": "1024\n8\n3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-sqrt": {
-    "impronta": "a2e8bae64dedbab5577cbe247a4a826f8cf68facd0722d0c01d3c21f58c586ee",
+    "impronta": "ec2388b2c939625ce1f3bd86bf2bdc71ee1c501773cc9cb553dc5ba855e2ddf4",
     "stato": "eseguito",
     "uscita": "4\ntrue\n4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-round": {
-    "impronta": "8b7d2dad6543197dcb6980a7b0201a3e536f0af8d05911fbb6ec6e65d2a7a1a6",
+    "impronta": "2a1d097a94a04d28039c9e4e9ca53f41cea74f4a477a40355bd9cb8e9ef6e536",
     "stato": "eseguito",
     "uscita": "3 -3\n2\n2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-floor": {
-    "impronta": "dd57b73e637817bf394f3fa8b34ef27c841a8d1dfa2c298779527dac02effd8a",
+    "impronta": "8a99344286ec8b03547aa715f9bf04434d6e1c94470ddb178af2f1e9603eae2a",
     "stato": "eseguito",
     "uscita": "2 -3\n2 -2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-ceil": {
-    "impronta": "cbca3e6354fae1eb757c11601fe81b433a106a12cf0b3e6177dceb40e3d76fe7",
+    "impronta": "c40b99a6cb5cdc42d6ee305897b4b22bab804f46176fa70fe53587b1570a8f92",
     "stato": "eseguito",
     "uscita": "3 -2\n3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-decimali": {
-    "impronta": "281d51626957e9e4929813bbffbdfbdc6a08d8e68c9664e9cfafbf2708d7189d",
+    "impronta": "cc16ccb8262b41bca2fe787812d31044a53e616b3facaf37a387a76aad463c8b",
     "stato": "eseguito",
     "uscita": "3.14 3    3.142|\n1.2345e3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rem-euclid": {
-    "impronta": "655db06beffab71dddf574d9638cc5d3c1a5622a5fc6f278f0dabc34f6f30899",
+    "impronta": "7a7ae6dc0db891c14bff44e639cf46ff9424bcf86a88620e6624fab1dad705c6",
     "stato": "eseguito",
     "uscita": "-3 -1\n-4 1\n6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-div-zero": {
-    "impronta": "5795993720ef360f7cee460e0fb78ae4802a9383a69eb4f9512681b2b65dbb9c",
+    "impronta": "8d82788db3aab34a0fcd7640a92ef88350378957498d891a4f96ecc8b2403723",
     "stato": "eseguito",
     "uscita": "None\ninf true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.f64-confronto": {
-    "impronta": "0c05e17536bb091806165e8bb27602f6eb11ce794826baffb9175e9d0fead3d9",
+    "impronta": "70cb39b6d60457a24c6020ca1266985a75fcf7d0f45cb2cc75ad99fc4b4eb53e",
     "stato": "eseguito",
     "uscita": "false 0.30000000000000004\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.f64-total-cmp": {
-    "impronta": "2c663c83fee950b948124fb5f861684e835c7e7ee12062585f49ce154053ae13",
+    "impronta": "1e737ea97114ace07851e17e8c4b73e2b196f86fb535379001d4e875f0aab9c2",
     "stato": "eseguito",
     "uscita": "[-1.0, 0.0, 2.5, 9.75]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-pari": {
-    "impronta": "6a4d8ec63505a8378690b77f8e27b4a98fde4958560fa0284ce541ef855b6f34",
+    "impronta": "ab4cf609337b7f33c40ca6bf73f774e5892170e7f888e456f93d48cc1bc96117",
     "stato": "eseguito",
     "uscita": "4: pari\n7: dispari\n-2: pari",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-media": {
-    "impronta": "f0eaaa651c13734a691277f8f12fc5c53bc9446c17e1002c922badab25eb7648",
+    "impronta": "80c29c2c8729efa322861906b8c0b712f9ddf621587de7b99ad923eb8aa56663",
     "stato": "eseguito",
     "uscita": "7.75",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-valido": {
-    "impronta": "a2d7bf449ac7a8bd5589ec203dce21063fbf7a5b8f2f2d0dd17e1559967606b2",
+    "impronta": "f6d09c28aadad9626477db03b004bc783798cdc20095be4865e9fbb04bfd211c",
     "stato": "eseguito",
     "uscita": "\"42\": true\n\"-3.5\": true\n\"abc\": false\n\"\": false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.num-radix": {
-    "impronta": "16f5e0e8a8cadfd0d20c40aeca2ff8f50dd5a533e2ae9102fa049260b0e3bf79",
+    "impronta": "587b396cc8ce8eda52700d2c88ea935c63864ffdbdfde5485f7ab1378942de1a",
     "stato": "eseguito",
     "uscita": "ff FF 10 101\n0xff 0b00000101\nOk(255)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.time-instant": {
-    "impronta": "335e3cc49ad2e09c6abf22fa2cbc5f1fa86a41db69fcba54cdcf432754afdf73",
+    "impronta": "27f8b74a6d6a56248ffb7e7114aa3edce62f762a76d991bd9c70bef708ce2a3d",
     "stato": "eseguito",
     "uscita": "500000500000\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.time-duration": {
-    "impronta": "228d5b3033a432b4a7dc774c3dd24ec81abf298ba663134c7d432b8c4c35b865",
+    "impronta": "ad7dab4e0e65edbb3569e6ad2dfa0d679e6117d58cb15ba3e120d8a23b946b28",
     "stato": "eseguito",
     "uscita": "2 2500 2.5\n3.5s",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.time-unix": {
-    "impronta": "f52eeb17c78a977f53b3b9a39cff8c4f690a951d0abb7cd9a20f224e92ec1ccd",
+    "impronta": "da9bab525b563c33cad8a6c2ae72c347c176436c5bd57cb4eb93dcadf29fc66c",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.time-sleep": {
-    "impronta": "7a30a7ef1783c20925af3bb37aa41c58b39ccaa7bfe39640d7f9c387b64b30dd",
+    "impronta": "ead2c2fd45e1efa77d945c10db39fa81c9fa5da45380297ee75b5a522c325417",
     "stato": "eseguito",
     "uscita": "fatto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.if-base": {
-    "impronta": "eaf6bb003305658591e0f0ef1add4b91eb05c51794bffe2e15dc6dc9705a8db9",
+    "impronta": "3da032e3046ec2db77370fce2f5c27e04b602167daf571cfc4244b6023e0e4d5",
     "stato": "eseguito",
     "uscita": "maggiorenne",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.if-else": {
-    "impronta": "76cefbf5485c26a7b3cf044bbd80d85bd15612f0f4bfa6b4751d1c451979ae40",
+    "impronta": "3279b4fdf21a0f51c5bad41911e006085f5da56a3cc8a8edc21caea356c61c24",
     "stato": "eseguito",
     "uscita": "da ripetere",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.if-catena": {
-    "impronta": "4fae0bd9735f59786bd58c8572442fda4681db0ee150d2ea9380bef88b56ba4c",
+    "impronta": "efd47f7001021c8b00ef5f7dbf5797b138d13a6fb578f0bcba1db52f8d0a98d6",
     "stato": "eseguito",
     "uscita": "B",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.if-espressione": {
-    "impronta": "4b2a2ff0e4fc0503a60196e459112917fa7a6ce74d21df164e034ed4660504ff",
+    "impronta": "f4895edbb03e95cc387e280668fa12b4dad3af23491efd08264fa994ca67c179",
     "stato": "eseguito",
     "uscita": "adulto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.match-base": {
-    "impronta": "7f1cca4adbe1b4550d274b99753e2d5300c833d6f4730d04f00141219a81b751",
+    "impronta": "d099f14460151b5ff1d9bbd6067755eea4bba8257cd0dbc5974d8ca29258f290",
     "stato": "eseguito",
     "uscita": "mercoledì",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.match-range": {
-    "impronta": "b242cb68254e36f5525891a7600e5108b8013551b261097d7b9ff86fff7e5918",
+    "impronta": "c3a66771ea049f1b015a6d5e22c0087285ceead5077b9172f3761797bc3e8722",
     "stato": "eseguito",
     "uscita": "medio",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.match-guardia": {
-    "impronta": "a7a710eada65f1d8caef1c1894d9fa41ea800dbb6fe70b9d8a20a2d15d961741",
+    "impronta": "7702852c7695686fa6b53048f2620598b79addb05b9f0cdf21d92fa201509eca",
     "stato": "eseguito",
     "uscita": "gelo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.match-tupla": {
-    "impronta": "f7da583975543ac766db942888dc208cf69eae3e48dce9fd3cf4a6af4c013e33",
+    "impronta": "a1ab12c15cf4bcbfac742cb39f4c2d03747ed7b1577a86d7775bcba915fdf7c9",
     "stato": "eseguito",
     "uscita": "sull’asse x a 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.match-ordering": {
-    "impronta": "f64534a189341e47eaf2967c170b2727bbc7270f6f21e67cb91a794de13986fa",
+    "impronta": "24ee907b7fb7091b4e9d7f43d31f89a66dd2c3a199f23bbb4c5f29fc96615d28",
     "stato": "eseguito",
     "uscita": "minore",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.match-binding": {
-    "impronta": "4f34165264b5c808112b31712d1e94a369a139d0c90ebc90732a0344b3c5ebf6",
+    "impronta": "a9310028f392cfa8b56b02b4ff8a8495cd2fffdf90e6470d0b79326464f8cdd4",
     "stato": "eseguito",
     "uscita": "minorenne di 15 anni",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.if-let": {
-    "impronta": "b568eb691703157332ddeb72ddae10f1ca3c2bc89113210098223516ba37bb4f",
+    "impronta": "6803195452776ddd9bc9395206b79910bb5d53ed8d56cb1801d601a1480aa6ed",
     "stato": "eseguito",
     "uscita": "chiama 333 000 0101",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.let-else": {
-    "impronta": "286714a4f7f24ea5fb1e597767878af9b65aa0da130735a03949cd3316aca8df",
+    "impronta": "a29fccc670f7404a71018e4805c05cf75a6924a12981cb74851446b7e3053353",
     "stato": "eseguito",
     "uscita": "42 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.let-chain": {
-    "impronta": "361339a43197837e03710e9c39159b9bf032ecc5ecc1c6f90ccf5c103586e386",
+    "impronta": "f05f0f822af1b42c47c411e3efde3536dc13e8b494d77fa48459a032f803ce4b",
     "stato": "eseguito",
     "uscita": "maggiorenne (20)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.matches-macro": {
-    "impronta": "4e3b9b99af3b2e0f6a47d7dd91208e3b8478513f86951060434b78221bfef268",
+    "impronta": "b0f43617597d9e442cc09eebf6956defb05e647c475bf4aeba0a5f20e9c94b87",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.condizione-tutti": {
-    "impronta": "5e7d2eca69a140d512b05e4602b1b49b35c343fa65bce0d7db9522eccd202320",
+    "impronta": "5ad94f3f6a9b4b2cbd4a568be23e89ef35af6faff9d045f7b2025431e64cd22f",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.condizione-qualcuno": {
-    "impronta": "1fa2195b95699d859d9eb2b55a79aae266b43c44100dcae88889b6e1da3ec7df",
+    "impronta": "07ab312c1754347464930af7176d6eb65bc2dfd3a417df5208afd8eb99ccb4ca",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.option-is-some-and": {
-    "impronta": "96a27c45fc096b96e37d48736bd285ccbc868788b361d48d4543fcdc5de80bb7",
+    "impronta": "588ec70679e39bf2fe39051e303650ab9a3906b1430a21b7460fddd65d12025d",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.for-intervallo": {
-    "impronta": "69e58089b1168532220bf6a16b01355de30c2bb2d3c54af0f3f711146366d4f3",
+    "impronta": "753fcc436bf5493ada4242d00545973e31088734d523519d9156b81ab5fdeb08",
     "stato": "eseguito",
     "uscita": "giro 0\ngiro 1\ngiro 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.intervallo-sequenza": {
-    "impronta": "18593051e219b4acc3f711f5e64a74e2169a6065dc668f4994e666f1e495aecb",
+    "impronta": "662fbcd3a3ceaf2aabb1a91d426a10c4598c7c45d986b6a9390b8469ad27c056",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4, 5] [0, 2, 4, 6, 8] [3, 2, 1]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.for-elementi": {
-    "impronta": "7bce49791101476463247037f2d4dd7a8729785fa1852cef97259a965dfca3ef",
+    "impronta": "17b2244f918176999799382d7b147c46c17dad095a50f7c96a6f04a49db8183a",
     "stato": "eseguito",
     "uscita": "Ciao, Anna\nCiao, Marco\nCiao, Giulia\n3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.for-enumerate": {
-    "impronta": "d69f59cd85b3c8f2a76214b5a1cb86e9672466f091a137769aea013697fca22d",
+    "impronta": "38aed0780b52dc6c1735c36decae7a58221872bf41cc7f2dd82202bb6bd8c267",
     "stato": "eseguito",
     "uscita": "1: Anna\n2: Marco",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.for-zip": {
-    "impronta": "866c4dd4a00a0323cb599cf5b9063871badee0c42871d1d8528285e10e2135e6",
+    "impronta": "f066de4b1a37ee88f891bea44f1a5e471eb2226a5838076494396e1ae4468ba7",
     "stato": "eseguito",
     "uscita": "Anna abita a Roma\nMarco abita a Milano",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.while-base": {
-    "impronta": "6c6c728a8865f2853547b4705115a00696c1eea343b49907be424d69f360feda",
+    "impronta": "3fb9544ad0f66d9430dd2eeda8ecdef41877cf74a0c92c6b921ebbda13bd5659",
     "stato": "eseguito",
     "uscita": "128",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.loop-break-valore": {
-    "impronta": "79b8e91ae0257ed6510c0699311c9ca0529111a50194842a91ca5216148caa3a",
+    "impronta": "42a9521f090e8e6a1aecf6f325ff14efc466171f6a8bb40ddc9bebee768fd8bc",
     "stato": "eseguito",
     "uscita": "8",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.loop-almeno-una": {
-    "impronta": "f4676890b2e57d60be80c84376b9913372878d70764d5462de73e5dcbcf59d9b",
+    "impronta": "e99c3067986172244adc2ded190b8831874cf756e4effa9b2ca5ebb36824b045",
     "stato": "eseguito",
     "uscita": "passo con n = 10",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ciclo-break": {
-    "impronta": "e9f47711a248ab20456d9d3ad2d36dd793e60a37d16acfbd8ea5faa6fa7638a1",
+    "impronta": "6d1d8b1684f54de6d31d1dbea4ee6246013fdeeca680c7ef6075bdd99f17b20d",
     "stato": "eseguito",
     "uscita": "stop a 5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ciclo-continue": {
-    "impronta": "13049c2ddb75961e30e16a9a27960cd3de14c3196ab2814cba095247be0424ad",
+    "impronta": "c88ea4644556f6e51182d381182bae23e84f9998edf729d666758b31ea8353d9",
     "stato": "eseguito",
     "uscita": "dispari: 1\ndispari: 3\ndispari: 5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ciclo-etichetta": {
-    "impronta": "4846e54cbeef7b1b6bbbdddfb1c243d2787e957ca40e22bb8aeed0a43ad8c76a",
+    "impronta": "9496cce0a08d8fc84467dcfa7aeb92210762a622449e8071a291ade5550b8fed",
     "stato": "eseguito",
     "uscita": "trovato 2x2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.while-let": {
-    "impronta": "dce508b70709ab66faebe7455ea9620f8436f7510d63e3fe62480edd190e8481",
+    "impronta": "93d617ed1d8a0c9e956a4e8d645f1cc256d6afd693155342313275b65c8deefc",
     "stato": "eseguito",
     "uscita": "tolto 3\ntolto 2\ntolto 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-base": {
-    "impronta": "a9ec3f392b1506dedd062d7a75e6bc0a4756239ffc645c40b7ecf1949a97eb7d",
+    "impronta": "8d2a351a99fc2ea58f85124c993bcabc91b86b75b2ba25e8cca277efa811bcfc",
     "stato": "eseguito",
     "uscita": "Ciao, Anna!",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-ritorno": {
-    "impronta": "545ffe1dfad4775d9946719c8a3ad686e882e6170b6078103f873bb9d74a00ef",
+    "impronta": "07d69cbe5f31a6cee3e6e4800f5ac2763fea71d75b003742e42e32606ccdfb03",
     "stato": "eseguito",
     "uscita": "49 0",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-tupla": {
-    "impronta": "e2150d1a1d50388ee21e5b3ee626f739a4ae21767e22545bf691eccede1628a9",
+    "impronta": "0abc96eb279d9e0a41271eeec8be168823989adf9d2712069ee156c14cb4afbc",
     "stato": "eseguito",
     "uscita": "2 9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-riferimento": {
-    "impronta": "55242ca112b80b7528e18db52b895d2c5226310938133bd9a4fdbbbcd5072a74",
+    "impronta": "1ce91933b7d3cec790a67b2db9169a6dee55ed0483e8f75e5159a32b9b8b25bf",
     "stato": "eseguito",
     "uscita": "4\nrust è veloce",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-mut-riferimento": {
-    "impronta": "6f90764ab4e72e7dc751d575a4a03adc84f5c9c14dfdb51d6b87ccb1b2f2e5f6",
+    "impronta": "bbc9467522fbba024a0e44e2833518f6cd7071725d66df2da66255a0a9025815",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Giulia\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.closure-base": {
-    "impronta": "aab2a2d1bfd2d84fac8db081573801f44be23633011bc4d5d79af600ef730ba7",
+    "impronta": "db86f67aa0ef325eec8eaa652e66a1eef1b2d2b81a3b5faaac3481e39bff9c93",
     "stato": "eseguito",
     "uscita": "42 7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.closure-cattura": {
-    "impronta": "18b7b4f05cd137b1199c1b2b5900f539b068a55f85d41f4eadd50653f66358df",
+    "impronta": "bbc134fd83392627b8a5339db2b45c7fa182e5847f7e426249acf282302698b7",
     "stato": "eseguito",
     "uscita": "40.00\n2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.closure-move": {
-    "impronta": "b71bc8913e31009f3b16e5e5eda53c525d1781cf80df07f4be4e19c2bbeef0fd",
+    "impronta": "d76e35731d411a8b01a17c68179462d074fc9a03740295253ff73f752cd27677",
     "stato": "eseguito",
     "uscita": "Ciao, Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-parametro-funzione": {
-    "impronta": "441018250945c12b5aae66801603cbca225abea23fd794f260edd8d2ac97cba9",
+    "impronta": "dd2ee66b87bb0cc4ba85aac51016a32d5b5921c556005562d8996d727012a360",
     "stato": "eseguito",
     "uscita": "15\n6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-impl-fn": {
-    "impronta": "3b86c8c385488b0d688c8da29a52f9f0e7a7683612c8f0e4e0240468bfe6bef2",
+    "impronta": "f98e4796e70c824d48634f52a71b361727db732d147bfc43def324475254f22c",
     "stato": "eseguito",
     "uscita": "21",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-tipo": {
-    "impronta": "5e20b7cd3ed26bf011e2d16766917f486c4e8948de8febb2d10e710a2b3f28bc",
+    "impronta": "dde106034b00aa07feadd8be28fca74e1c31017d28d79d6ab5ea8edc2651804d",
     "stato": "eseguito",
     "uscita": "36",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-composizione": {
-    "impronta": "d7adf917a912171d43e62c1f34045891a7d54afbb6744f5808eedfc718f4e807",
+    "impronta": "58ce11397b3b9910c33a28ef946a2e1ba3c95ae056f7764e10f41cac58328467",
     "stato": "eseguito",
     "uscita": "11",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-predefiniti": {
-    "impronta": "b8ca1868937381d6428aa0e2dc6dccd0a2271591a9d2eeb7a3de70baa907e8f0",
+    "impronta": "2e8f96cd507e11941bb4a8f97a0dcc7f42ee3cc446396533a00101170a1153ff",
     "stato": "eseguito",
     "uscita": "Ciao, Anna!\nBuongiorno, Marco!",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-parametri-struct": {
-    "impronta": "a715dcd93e62d248c08025687c97330f87094f5203a4c8f61e781134a2ee7a24",
+    "impronta": "34487e7545ecdd8b46fe6ca1b9796c779ab9a357668ba2a28e00983884a9e083",
     "stato": "eseguito",
     "uscita": "ciao-ciao-ciao",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-slice-parametro": {
-    "impronta": "5e9976c1213dde90b121d43e25fc701560b277688854ccd3088c3110800fa234",
+    "impronta": "be9496978c4d550e645f3d74e73c6bb18709e8b3ab710cd51a72a792e206e801",
     "stato": "eseguito",
     "uscita": "6\n30",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fn-ricorsione": {
-    "impronta": "ffe51cb5fd44792d4095102e33888927c5da8a6e0826ad38673591242cf56739",
+    "impronta": "16a389fe895512978511d6ab79b15a167285d94f72b8e18423a051eeb631300a",
     "stato": "eseguito",
     "uscita": "3628800",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-crea": {
-    "impronta": "727aa9b1002a12ac0de2ef79fce4e111bb0e6b999404a26356bfdc2080eeacd5",
+    "impronta": "b0d407c4a8491ab38e60e96e449bc2f1ce76fdc73f2ce7b167d907dbad3699ab",
     "stato": "eseguito",
     "uscita": "[1, 2, 3] 0 [0, 0, 0, 0]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-len": {
-    "impronta": "2b979bf5be4f8ea4a8d464ff8f984861a6eda36f8fc3c83a1468430763e671cc",
+    "impronta": "ff17c954b637c2aa3a58ffe34ebed20847c28734fc79f392f0edfb91ed9d5eb8",
     "stato": "eseguito",
     "uscita": "2 false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-indice": {
-    "impronta": "87f647b2ff40448a9362578c5bdc21d976c7db3b15733a0679aea2ae705539d7",
+    "impronta": "3222e0c85af8457f0dd1cf3c9428ec4f6f7ac9f6f8478db2d33be950013eb538",
     "stato": "eseguito",
     "uscita": "20\nSome(30) None",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-ultimo": {
-    "impronta": "a14bd465bf1873e24107bf22d8b334fa8bcb81429c5902b85497296b1702d844",
+    "impronta": "598a31f47d60c332605fd7039a5087b0cf0bb066f1a7ffb3bb009f6add279e67",
     "stato": "eseguito",
     "uscita": "Some(10) Some(30)\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-modifica": {
-    "impronta": "0d07c3e7678951c57afbd82bbef1c7d392a7977eac55a666d4601b91f3037c12",
+    "impronta": "d6991af924e641ebb09ee3661add717b723c598be8658a9ef6aee4049e8cb04c",
     "stato": "eseguito",
     "uscita": "[99, 25, 30]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-push": {
-    "impronta": "af94703a234310265529ebb9ef9cde4451ec95ee3d1dcd5e1fa3d3e2bf42a107",
+    "impronta": "9274b1082bcd8b774fac44c687cd2b7e0f99418128c290444c35759e15ee23a2",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\", \"Giulia\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-insert": {
-    "impronta": "78975e72bd9fdfdda72d3b951c615ec4000900edf6d400f631ae04bede8a892e",
+    "impronta": "b890b74ce4ea9672ae02e938f11be3864463acd11925cf3abbf677b8700306aa",
     "stato": "eseguito",
     "uscita": "[0, 1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-pop": {
-    "impronta": "510627cbcaa8ae64e7a114aca7e6babb17621aceed70c5aee91f5fb2e1495bea",
+    "impronta": "ec9b1ce3f008e091dede9a76e528da93a59e7837d37d16f2e443e2eef55f28f6",
     "stato": "eseguito",
     "uscita": "Some(3)\n[1, 2]\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-remove": {
-    "impronta": "e7ab6af65000dee5ac56766988651be02a8d851018a1b1b7c439a552fb68333d",
+    "impronta": "2cda2d27fed7578698fc675a9352c83560846f2ba87eb0ab205b37ea6f27c106",
     "stato": "eseguito",
     "uscita": "b ['a', 'c', 'd']\na ['d', 'c']",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-retain": {
-    "impronta": "58dc7bce62680c1ac5cfc582e9d456e05fd290b814acb462f28ef200c5a7d7d2",
+    "impronta": "f116d3e014f93ff6b1d5098e7fa985ef01316d38704c34a75d9f7ad5a0567215",
     "stato": "eseguito",
     "uscita": "[1, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-extend": {
-    "impronta": "e234e74b98edbe823b6387c69621129bd1340b3f845ca50c71a04821e1d83779",
+    "impronta": "89b3ba522c88df2b1ff74dd7480b8d6a6f23e1b24d3b850f476133d98778bcf1",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4, 5] []",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-contains": {
-    "impronta": "93537cd8831031bc78c6079fe9579ff67669f214822d3be661a68945a60584b1",
+    "impronta": "5abb47c73e39ba232003511f2e83ef7ae4d92fa2b00de3c4dd5ca3514daa9f5a",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-position": {
-    "impronta": "ddb6131765af71264a5e0c262f5f90d1f744d41f8d6bb91d39a41bdbb9be642f",
+    "impronta": "ce210d844b9d165739a21daa5ff57c53415d4be77180309b94007b7ad75c9f5f",
     "stato": "eseguito",
     "uscita": "Some(1)\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-find": {
-    "impronta": "edbd0b488b682241ca4d3473bc07a80b3f0411a25d5f4c8c293aefc5bf5e2188",
+    "impronta": "a7323459ca1da02d205a74ef20ba0224a0ba9de535addcfa896e5118cbb224b9",
     "stato": "eseguito",
     "uscita": "Some(22)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-filter": {
-    "impronta": "db547151bee185e0204c1f0dad4e93e9e45e030e88c45cf6c935729b6ce37836",
+    "impronta": "d24040ecd304b6ca253bcc35dc11fa0a950f85cc0eeddb5ed7c1a1e8abbfc164",
     "stato": "eseguito",
     "uscita": "[2, 4, 6]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-map": {
-    "impronta": "ab8039112173b1c5d747bd6c526d8ad637af4d4ea5367ce1959479790b1273d4",
+    "impronta": "ec842e6564a6646822b2e598cde3c158e3d70308faf65f2f98d724c2b8d1016e",
     "stato": "eseguito",
     "uscita": "[\"ANNA\", \"MARCO\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-sum": {
-    "impronta": "63a90976d7c4f93ef85d67c33746af87976b42f5edd70427c616e2b92b69602f",
+    "impronta": "8c74c8ffc7f151ef0b6333b82afccef4b3e7d22902c1fde58a0232a5f53d4f12",
     "stato": "eseguito",
     "uscita": "12 60",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-fold": {
-    "impronta": "133580e44f946380967b652429c5157f5f2be6f83b4d156446207544f69655c7",
+    "impronta": "970c91abd61af5b05c57c59d6da7904b28bce6db24e13678d92ae25055c6dc8a",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-count": {
-    "impronta": "575f21e90caeb4b0ddbb83501587845ff06f224f758a34c42559e93fff6c1bda",
+    "impronta": "d3ac10de02dcf31c381e48a76a517a9bc32c98c0043c9e0e268b1bd56e673e41",
     "stato": "eseguito",
     "uscita": "3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-max": {
-    "impronta": "39fee27e44b740b2509bbbc5a8ef2ca81d3352ea109b25640bf566af8908c68a",
+    "impronta": "c1821ed2e2011c2603df1fb0baa718a391139d4a17740887fa0cc4bbc447e047",
     "stato": "eseguito",
     "uscita": "Some(9) Some(2)\nSome(\"Giulia\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-sort": {
-    "impronta": "354d12a3b29bfa790fef7501f9e8a4e983556e50ede128499391e12fc3c5798d",
+    "impronta": "78266faf3b647b381e966c4f4b92d7d49f75d0799df87762ccd3a099b31da904",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]\n[3, 2, 1]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-sort-by-key": {
-    "impronta": "d0f90f4cda1f7c67cb09227d0b9e5d66e1bba397246cac1abb6dc076605b605f",
+    "impronta": "d9a69e359e3d6fa388e9385a18d0b335aed252ea1da545ab73de5e315707f24f",
     "stato": "eseguito",
     "uscita": "[\"Zoe\", \"Marco\", \"Giulia\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-reverse": {
-    "impronta": "e1a0dc2d451437c6d7cafad8a2c3ef2da6b22f9a30d795c4d64e1283542262bf",
+    "impronta": "d4e0c14d5ab3c433b919d3b1c6bda20860100bcc4b4d9823b1a14fa884f2c5f1",
     "stato": "eseguito",
     "uscita": "[3, 2, 1]\n[1, 2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-slice": {
-    "impronta": "178fc4f08243b32ade5b2fc1362edfd5e6d5c4a1425b22193ad26ddde46c06b9",
+    "impronta": "3c298febaffd7148148c7884cdd50c5aad433bf8a159e8bf09f1a1453ac891f4",
     "stato": "eseguito",
     "uscita": "[20, 30] [10, 20] [40, 50]\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-clone": {
-    "impronta": "a438c588ca5a4d5fec6d8331a0e72e82d132044c20ebce254b1296072b0b3f61",
+    "impronta": "ab416deb81ef32692f3a99b2023be37aa40ab13fe5a85bcc74b48b0e24986f28",
     "stato": "eseguito",
     "uscita": "[1, 2, 3] [1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-dedup": {
-    "impronta": "efa43f4dc1032c7c41bc3e349a3b6d9b420343b808e0d80afb8251da3c81f625",
+    "impronta": "b1ead9e64a2aab2670559e80b1456d016067d3540ebe3c9677865fd0c85dce68",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-chunks": {
-    "impronta": "de347edd46d205f9716cf5858d35619925a884c59e2675729a15de5a6c2b6356",
+    "impronta": "728e20cc6fdc2d173c073eafaa5b442374b9fe89518618ff36eac59985068718",
     "stato": "eseguito",
     "uscita": "[1, 2]\n[3, 4]\n[5]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-windows": {
-    "impronta": "860a71e9ce2c0fbb4b184a10e0f644cd6998f86360591fcdb2e78f1e4525562b",
+    "impronta": "ed42dadf87b260b8017a15d0e1526e360e762110fe981469290c3a79439145a7",
     "stato": "eseguito",
     "uscita": "[6, 9, 12]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-clear": {
-    "impronta": "5771d08e702e3e873c6e993192aea8f224a3692538ec482738dbe04ef9c7dbb0",
+    "impronta": "70d2ccfc9e26858a79194b3a1714ed23f40e7d7a8b17178fc1914bf769fb2449",
     "stato": "eseguito",
     "uscita": "[1, 2] [3]\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-matrice": {
-    "impronta": "8d0ceb4e7cbfa5162c7829511007fba94f9e920dae3c49f24d62ffd015dd9104",
+    "impronta": "09c3b7a2c3df1286600919cfc21a68cee399f67a7de29b75e3886e695046128b",
     "stato": "eseguito",
     "uscita": "[[0, 0, 0], [0, 0, 7]]\n7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-iter-mut": {
-    "impronta": "b7141727bba3224d2adac110ee1b382512d7b555355899254227fa9e2b548e09",
+    "impronta": "ba91fdcb3ddae7c1a70e15788c561b13b3c0ab98488f7aaffde05dec63fa553a",
     "stato": "eseguito",
     "uscita": "[2, 4, 6]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-binary-search": {
-    "impronta": "dd0caadee47bf733fad3e49d6c80e20ab9efaaec7775663497034232ab8ae1c8",
+    "impronta": "74326c86a1314a8a745fc05f1e079abb2427e81907303f7c003eb3cc5cedd860",
     "stato": "eseguito",
     "uscita": "Ok(3) Err(2)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-collect": {
-    "impronta": "0235f2558c17c23602ce4476da0be9c478c0c822c6212c84a1476d17c2e3c715",
+    "impronta": "23990b5aef74a4b6efaea22358c4017e43178df3af4eb56f6f7fd30997d3f69d",
     "stato": "eseguito",
     "uscita": "2 333 [3, 3, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vec-raggruppa": {
-    "impronta": "8e097202b2c7ab785acd244ca1ca593402e49605a144d96ce8feaaa325cb7435",
+    "impronta": "cd780f559a1de0d86a35f37c4a1ab20e6e94dd13f96d28552054064a380b5652",
     "stato": "eseguito",
     "uscita": "{\"Milano\": [\"Marco\"], \"Roma\": [\"Anna\", \"Davide\"]}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.vecdeque-base": {
-    "impronta": "787761fdc4b311f92ceec7ff4e896cc8df5decaec62f80d0685b15d72f9d906a",
+    "impronta": "fbecf6de39bf4e97157d9d8da66990f67a7c890c9077e771e5afcde0fe935acb",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]\nSome(1) Some(3)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-crea": {
-    "impronta": "82a66d08ff990c9ec51c95d82f8b13b6ed9e1e37e253e51d57b4186591259ae6",
+    "impronta": "0aec324afe014d33b73a3ecefa95a483f87392b14da441a175101e1c840d3e6b",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-insert": {
-    "impronta": "b8ee3fd6c7fca68e93f286197bd8766205f6a07fa2ac1c11b1c4a10efe1821d3",
+    "impronta": "34b16a2550d6409d77dfdacdd6def3bb404aa0ccb8d688e6ec9b666af9009837",
     "stato": "eseguito",
     "uscita": "Some(33) Some(34)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-get": {
-    "impronta": "0422bd8c04e752d2967816b6d8cec4fd59765d52f034424680ca8f860cad31a1",
+    "impronta": "c6227fa98a08b13156a2fbab75bcbeb19274caf66c09dc2908f2c80bcffa1870",
     "stato": "eseguito",
     "uscita": "Some(\"333 000 0101\")\nNone\n333 000 0101",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-get-riserva": {
-    "impronta": "12c9c88fe8e956fb7f0746c092cc3f9db7cc8361330912a62008779a7a8afc57",
+    "impronta": "c240c09e23725184b29b92b9fa7c327655d3ccf87bd7db835b0592dfcae3f65e",
     "stato": "eseguito",
     "uscita": "sconosciuto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-contains-key": {
-    "impronta": "f843d3a76d1bef1a48b97cb44be132ec04c9d044ff90bbcf8aae973a77df003d",
+    "impronta": "66fa5564fa5aa61a90695f87436db0fb4a95b7799dab69d308a6089d5dc68a06",
     "stato": "eseguito",
     "uscita": "true\nfalse",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-remove": {
-    "impronta": "4f815b6c6a29debcdb668bf30990b9995dd8e3e1ea4a008ccc88b1d454f5bb70",
+    "impronta": "89d61c05419558aff9bd800a62e6d244297f076674b6be39f64d8fcbbaa2a2a6",
     "stato": "eseguito",
     "uscita": "Some(1) None\n1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-scorri": {
-    "impronta": "30d78678dd5c701ba7aceced1ccf5561a6060f8cd082398ecc807bb1c9254330",
+    "impronta": "2883dc135fb33f375c978920d00e06bbf388e37784a8c94cc306ac5afb604a30",
     "stato": "eseguito",
     "uscita": "Anna: 34\nMarco: 41",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-chiavi": {
-    "impronta": "9a5ce1a529c50d9c8627fedd6819d1ea38613676e493475293434607f0f052b7",
+    "impronta": "d3d732f84a5974f7e8a9470edc35590c23ddf38eec96d4bd243cc3fa226b03ef",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-valori": {
-    "impronta": "e15d062309bfcfd2855ebae0e79266dd76a715483d2a79ae0dd1a882733ed610",
+    "impronta": "08fcdc63165f2d1d6292697caf6cef6e85d77c9ea03378be782ccac56493998f",
     "stato": "eseguito",
     "uscita": "75",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-entry": {
-    "impronta": "a4cd0d917bf060007318e0b63e44a51631a24be74c9e580032f501d1f27fad15",
+    "impronta": "d057ea6a52da6493ec1a0b8ced4b34dae17543e60adaa39d44799b71debb7a7b",
     "stato": "eseguito",
     "uscita": "3 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-entry-default": {
-    "impronta": "41da690d5b23ad406dc16cb09e5fa166aeb701abc3ef247d4a1f4cf130b12098",
+    "impronta": "23ff52ebcdd73d863d0b7984b109556fe88534c27d286aae0ae39209ebb56cea",
     "stato": "eseguito",
     "uscita": "[\"Giulia\", \"Sara\"] [\"Marco\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-da-coppie": {
-    "impronta": "8c2486607bea44facc0c8797a67e4d8622c055d69b09698181d34e469769a80e",
+    "impronta": "95c2d6838870f87fc97dad54b85e48b5a6d4f1f15133a7c5bdc9aeb7f3012df7",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.map-extend": {
-    "impronta": "e70d4afacddb8fd0d457d4e0bfced620fae47fe27c417f9787179a924f498925",
+    "impronta": "ba088739fa78c8cfcd65c4c87c6dfd7e0d23a5101d99e5b6899967c6505766a8",
     "stato": "eseguito",
     "uscita": "[(\"x\", 1), (\"y\", 20), (\"z\", 30)]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.btreemap-base": {
-    "impronta": "a7b7dc0178ef192228751e60767ba43c1f5afb6227758bfdad138985488425a9",
+    "impronta": "28fd2702645874e543e8407c48a3ef9aefd0d09ee729aa06daa3ebd5a6cdcb00",
     "stato": "eseguito",
     "uscita": "{\"Anna\": 34, \"Giulia\": 26, \"Marco\": 41}\nSome((\"Anna\", 34))",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-crea": {
-    "impronta": "f785870b2e8701e939e19b56610de4143d71d948e7634339e7285cbbfff6dbad",
+    "impronta": "c1f9e9a2d8ce2b65d2cc20940f37867047f13059813708b0e4f63438e6226fac",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-contains": {
-    "impronta": "3ab21b84b81482cc911b36f9d378122ba066d82e1bac1837bf3e1f08d7521e5a",
+    "impronta": "e9e4f2b19ca192c23d0273fbf610ae50414b10f30e832a2b77c4c691002bbf2e",
     "stato": "eseguito",
     "uscita": "true false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-insert": {
-    "impronta": "58620be3f4a36d00d06caf5a6be2638fbaf20cf84065faec0348891cd25a649c",
+    "impronta": "c630ebcc62a24f10fbd1fd520a0d4512152ac298bd2ac98b480045c49b5400f4",
     "stato": "eseguito",
     "uscita": "true false\n1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-remove": {
-    "impronta": "a1bbc349416c34d76aa11ee418c0f1ae68311119d81ee9b44a32e4a9fbf3b19f",
+    "impronta": "da4513d54220cd523576928d7c94ddfae7b3fbc53213d8fe83f148e65b682e59",
     "stato": "eseguito",
     "uscita": "true false\n2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-unione": {
-    "impronta": "9e5b3c8f41a0edca9189f91de617f9274db63eca296a27ed3ffef5bc5d4d6df8",
+    "impronta": "47c064bbd09279857b7a675615c62e84ef20fccf11ab35a2357c466d06c10ad5",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-intersezione": {
-    "impronta": "7a255d8fb7e5aa690c96b670bbdabce3f67b2a329e004f048db20765f902f2f4",
+    "impronta": "57cc5d13e0e25e79b9c8ffc8279a2ab5f84624eef685178a50d20e808ec32024",
     "stato": "eseguito",
     "uscita": "[2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.set-differenza": {
-    "impronta": "f859bfc13fd8ce60e437f4d4d7041f11ef7f1842bc9055527fc9ac987407c0cf",
+    "impronta": "f0d116df3e1ba1c76eef073d17e780e8671419f9ae6c9296506f7f2fd35aab0a",
     "stato": "eseguito",
     "uscita": "[1]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-base": {
-    "impronta": "2d6bc38b596fe2befb7a1d42a2b6e7a4c10dff50a8ceac6cea704e7d518cf1dc",
+    "impronta": "0239f67c2874a17dce0bbea3887579d1f8c160ef0cb25cd5fbb2f5743b3c7b78",
     "stato": "eseguito",
     "uscita": "Anna 34",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-aggiorna": {
-    "impronta": "d5496c2d9d5611891f67934131c19a6e85ca3665393d2bedeb2ad61c591ed142",
+    "impronta": "e81bd43100dcb2e719d50c63c21b2bc8d91773052304031a96f25a6367f28f25",
     "stato": "eseguito",
     "uscita": "Contatto { nome: \"Marco\", citta: \"Roma\" }",
     "avvisi": "warning: fields `nome` and `citta` are never read\n --> voce.rs:3:5\n  |\n2 | struct Contatto {\n  |        -------- fields in this struct\n3 |     nome: String,\n  |     ^^^^\n4 |     citta: String,\n  |     ^^^^^\n  |\n  = note: `Contatto` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-tupla": {
-    "impronta": "2071f36c6b5de40bc87229540fa86e962216963e5564d5f98d0e103328df6faa",
+    "impronta": "c8651fa8ead2ca475ecd1555de85dbc547804d4eed9b4f4c0b529c5feafe66fc",
     "stato": "eseguito",
     "uscita": "3 4 2.5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-metodo": {
-    "impronta": "6068147379d0f71d0c89c67e59b9be7957b87608c4d039f7137f25b81435319c",
+    "impronta": "a91b0e850fdeea04741e483cb5c3a1623f4b94637ac4c3598544c6322c5e7560",
     "stato": "eseguito",
     "uscita": "16",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-metodo-mut": {
-    "impronta": "62704ca3bb99cafcf286ad527a3f83c712f8ac264c5332eddc8a28d1bced7897",
+    "impronta": "ae3aa77c339139419baf2cd031920e7eb1976f978e670998ebab468b0b88e733",
     "stato": "eseguito",
     "uscita": "11",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-new": {
-    "impronta": "39514c9e2900bf1933ba45b8589af33f5f51eb8642d30ee26e6d68a9a0bc02c8",
+    "impronta": "d25c6e326d5619f8732f00c8c78946a86eb14fc2d5898075f56ffed5036122be",
     "stato": "eseguito",
     "uscita": "Anna 34",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-associata": {
-    "impronta": "1e7f8ef73c539e89ce5cce7c48af8ee12f1ad34865c0636e38e91c02da7a721a",
+    "impronta": "fc0d344eeda01978cfaf299895be4871bb382772fd79724a3726628864f3aa60",
     "stato": "eseguito",
     "uscita": "100.0",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-privato": {
-    "impronta": "540e3122b447b887889415310a3f50e751bc453e699bc1d8bec57174606ea362",
+    "impronta": "e7c40705cb41a273d7e429b81db6296d9c4f29ea7f10a653c784cc215bad34df",
     "stato": "eseguito",
     "uscita": "error[E0616]: field `saldo` of struct `Conto` is private\n  --> voce.rs:14:42\n   |\n14 |     println!(\"{}\", conto::Conto::nuovo().saldo);\n   |                                          ^^^^^ private field",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.struct-composizione": {
-    "impronta": "69ee7170ce732d1314b6d6084e3495f641987925341c91fd594c50dc1c9a0258",
+    "impronta": "30d92d4764e4e9cd9c2d3c8ba7336338d41a44e2b513e2e466ccfe610cb7e03a",
     "stato": "eseguito",
     "uscita": "20 42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.enum-base": {
-    "impronta": "7a806c46b33f04a9ff52f04cb3e15b0116684cfb8fef43d227ca58ab273e193d",
+    "impronta": "acfd95d874d345b569576dc83930f4645dede47b698441ba6047a100e8e0db5f",
     "stato": "eseguito",
     "uscita": "Amici",
     "avvisi": "warning: variants `Famiglia` and `Lavoro` are never constructed\n --> voce.rs:3:5\n  |\n2 | enum Gruppo {\n  |      ------ variants in this enum\n3 |     Famiglia,\n  |     ^^^^^^^^\n4 |     Amici,\n5 |     Lavoro,\n  |     ^^^^^^\n  |\n  = note: `Gruppo` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.enum-discriminante": {
-    "impronta": "93d16f56ad547cc1a22d22f2740c6a6c189ab9010405a15eca7ae9ed363091ed",
+    "impronta": "89be9c8f76ea450aa9433d16eaeab9b8f0fd990ef135a7afd10d509388d29884",
     "stato": "eseguito",
     "uscita": "1 10 5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.enum-dati": {
-    "impronta": "b2ab5ef33b9cc38d086ebb0f10339f72573ca8ca507cdb8a273ece5eaf28f657",
+    "impronta": "f44964302d04c2a177f135616cf18808dfc64771a2638d3ee0b4578f0621cebb",
     "stato": "eseguito",
     "uscita": "Spedito(\"Roma\") Errore { codice: 7 } InAttesa",
     "avvisi": "warning: field `0` is never read\n --> voce.rs:4:13\n  |\n4 |     Spedito(String),\n  |     ------- ^^^^^^\n  |     |\n  |     field in this variant\n  |\n  = note: `Stato` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nhelp: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field\n  |\n4 -     Spedito(String),\n4 +     Spedito(()),\n  |\n\nwarning: field `codice` is never read\n --> voce.rs:5:14\n  |\n5 |     …",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.enum-match": {
-    "impronta": "4a2150f9c3014c7f0ba830fb8012cbb415758f2a11e731bf1c308a22a3704d68",
+    "impronta": "85ea5924a3c323bd3c5727db1bdf2b516692389ac0da66d66e11dc20d595101f",
     "stato": "eseguito",
     "uscita": "200 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.enum-impl": {
-    "impronta": "46845f5948e63a7c5c7407044c37e6749eaf4e03b4aeeb0d43138e167514b2a9",
+    "impronta": "944320abcca4af89f3f3b50e931c636ef01f1fee3a572a448b104cc75c615707",
     "stato": "eseguito",
     "uscita": "false\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.option-base": {
-    "impronta": "d1fac5b0016d4bce61eb6498e571f6aea0c889a7dc34835edd5cea12d6698e8b",
+    "impronta": "f9dbe69a2426b4511b4107763f6c19d2d199b2cc540e7403cc3d11d147c51ae6",
     "stato": "eseguito",
     "uscita": "Some(\"333 000 0101\") None",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.option-is-some": {
-    "impronta": "1f25fa3cb1550e2a121d938d08674c6052285fbbe0d67eff24714ade920abed5",
+    "impronta": "fe66c24a4ea6ac0c4f2415e57c66780eb5110381e5995d050c80a0329190db10",
     "stato": "eseguito",
     "uscita": "true false\nc’è Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.option-unwrap-or": {
-    "impronta": "c0632cf981b6c2aa0262b4a6dec1f8918315e63febba33d31f4e629c1783a624",
+    "impronta": "12ff2841ca795d1936f4cbf4b8e231772528db9cac4cbfe45a6f908be98246f0",
     "stato": "eseguito",
     "uscita": "18\n0\n30",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.option-map": {
-    "impronta": "7aaf0b3f76a6ca669acf3cfefeec3bd183cdb82f6360b28188811d2a22e65766",
+    "impronta": "c89239ba1b4fb5dfc1dd006cf8b652cf85d1219c1c8e755be0482732d6332548",
     "stato": "eseguito",
     "uscita": "Some(4) None\nANNA",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-definisci": {
-    "impronta": "60f29d4f391fa04b2f8795ae702b0af58fe657efd407550bcf9db9d87c9d41c1",
+    "impronta": "a5aa2081ea81b1fe1d7c15d9b627d447a775a16ae50697e24475f8ee524695e1",
     "stato": "eseguito",
     "uscita": "Ciao, sono Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-implementa": {
-    "impronta": "54221b6545e57c558b1fc70f6026f5c67c86b088937668188017ebbea037b2b8",
+    "impronta": "155e83ca4345591a4d8557b72e59ae91cb561fe04f76fa5faf6a38cf43139866",
     "stato": "eseguito",
     "uscita": "intero 42 / booleano true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-predefinito": {
-    "impronta": "6d8ec2b56e4035bff2bd7215a28cac611ffc0648679f8c32b7a5f1d57a05318c",
+    "impronta": "c86fff2759da7b9e032c3a86c7114e1e03bd26922d4d16a56250636c0832678e",
     "stato": "eseguito",
     "uscita": "Il gatto fa un verso",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.generico-funzione": {
-    "impronta": "571a7a48457013c0316761d8964a550da03bd197ffe661cace1b592807ca5d7e",
+    "impronta": "fbf6ffac7ad80ffcab026ec51384f417f5bc6c7a88ce5c945d1590541a61348d",
     "stato": "eseguito",
     "uscita": "9\npera\n2.5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.generico-struct": {
-    "impronta": "ddb5a045b195ea105d990629cce3d8579500ffab534d556e8247e4f744c2a69e",
+    "impronta": "8de322baf4e3030090308cfa194ddd1a8a056e17ef8fd3ba2704e9d205421639",
     "stato": "eseguito",
     "uscita": "Coppia { primo: 4, secondo: 7 } -> 7",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.generico-vincolo-where": {
-    "impronta": "8a4bcf4805e087ce3f0038dc6393ae073ec09ba0f1e5446f5a1589bacf641e0c",
+    "impronta": "6b552946ce949c8309487d6c711b4d7ee0c59fa140ade44ee01baf43a3464218",
     "stato": "eseguito",
     "uscita": "ciao / [1, 2]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.impl-trait-parametro": {
-    "impronta": "0f80f308ed7656681c54c2c1097a8cf3ee2dd506a37367745498390521f0ecc6",
+    "impronta": "f9e577436cb2c1576f732c8329c3e44f61af621f43eea1ec734db649b761073d",
     "stato": "eseguito",
     "uscita": "Attenzione: riunione alle 10\nAttenzione: 42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.impl-trait-ritorno": {
-    "impronta": "db4414ce2b7ce31aa2dcf28347202ecb143e03fc591643a5e7418e6c73d7d9d7",
+    "impronta": "e11a8cf115c5c486e56b4986694b02fa6a3b4b285a551256e4e0c80cb5832f41",
     "stato": "eseguito",
     "uscita": "21\n[0, 2, 4, 6, 8]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.dyn-box-vettore": {
-    "impronta": "48fbd4e7cc6ed74ce555a987ecd2da7d5da5242b789cac1520165da8511b6a4e",
+    "impronta": "361cd9417aa6fb1e16207465ef9c63c2d7ceb526a19532fb69f6fe4c674a2ba3",
     "stato": "eseguito",
     "uscita": "7\ntesto\n2.5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-tipo-associato": {
-    "impronta": "79c7d19285801a672695140cc2a9626e54a510fafae4b7cca54ebe4e04688028",
+    "impronta": "0beda8e97846d0bcb61d2faca8a587a0550fa96d35cb8874106eb29e625eb35d",
     "stato": "eseguito",
     "uscita": "21.5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-debug": {
-    "impronta": "01fe81411818bd83d2bfa70edecdb3cb2fe49489a5ecd351a63d25b533936ae7",
+    "impronta": "e71bfb61dfc77bb0df2811e9f23fd5354f4ee883d74b50ce7db875aea4845cd4",
     "stato": "eseguito",
     "uscita": "Contatto { nome: \"Anna\", eta: 36 }\nContatto {\n    nome: \"Anna\",\n    eta: 36,\n}",
     "avvisi": "warning: fields `nome` and `eta` are never read\n --> voce.rs:3:5\n  |\n2 | struct Contatto {\n  |        -------- fields in this struct\n3 |     nome: String,\n  |     ^^^^\n4 |     eta: u8,\n  |     ^^^\n  |\n  = note: `Contatto` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-clone": {
-    "impronta": "3d3b681327ac9472e23daa4ad82e6c515e15d3a64d3d553cc3295043a1225d88",
+    "impronta": "363382d68ff0825e870605ecb63cc9a0978bb96146690c32c3d5d15d29ed5adb",
     "stato": "eseguito",
     "uscita": "[\"Anna\"]\n[\"Anna\", \"Marco\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-copy": {
-    "impronta": "1006e254e237e5914df85053feb34009850f8783ae2e253fc04d315cf7d87725",
+    "impronta": "7cb6bc5ad6d87bdd4678a46b57ccd6b3c7eae6f9d14b95eefaf0e1c284d50135",
     "stato": "eseguito",
     "uscita": "Punto { x: 1, y: 2 } Punto { x: 1, y: 2 }",
     "avvisi": "warning: fields `x` and `y` are never read\n --> voce.rs:3:5\n  |\n2 | struct Punto {\n  |        ----- fields in this struct\n3 |     x: i32,\n  |     ^\n4 |     y: i32,\n  |     ^\n  |\n  = note: `Punto` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-partialeq": {
-    "impronta": "e7a08e7353972a7aaa78403ec5cdcea6c1e46366ec05f9bcbc21f5f1c0e91c2d",
+    "impronta": "1535011a31c8747e0929293dbc4048115063f681715b054ffb8321207b9de769",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-ord": {
-    "impronta": "288a281377e3ccb0f482a5a36eba0a5f3e4134f409f1b2895415ed12891acae5",
+    "impronta": "cff23b9575cb3eb67f6cb7b132e30b35016723cebfd46dc59728f4908f03d1a2",
     "stato": "eseguito",
     "uscita": "Versione { maggiore: 1, minore: 5 }\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-hash": {
-    "impronta": "6841e70eb3d3f660e2541e54c4b56f41008f2b58012f42e8b6a435ae89e1caf5",
+    "impronta": "a56ada449c19c2f907ebbeb02f05eddf9cf864ba46b3ab12785d520001c9326c",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-derive-default": {
-    "impronta": "3d5aec40cac4d8122bf6b77100a3719ed2a156babb4bc303b77b354bda2a50d9",
+    "impronta": "29661014cc05f71cc443c76700fec245659389cf3b8a63c3c49c3b5609952864",
     "stato": "eseguito",
     "uscita": "Opzioni { verboso: false, tentativi: 0, nome: \"\" }\nOpzioni { verboso: false, tentativi: 3, nome: \"\" }",
     "avvisi": "warning: fields `verboso`, `tentativi`, and `nome` are never read\n --> voce.rs:3:5\n  |\n2 | struct Opzioni {\n  |        ------- fields in this struct\n3 |     verboso: bool,\n  |     ^^^^^^^\n4 |     tentativi: u32,\n  |     ^^^^^^^^^\n5 |     nome: String,\n  |     ^^^^\n  |\n  = note: `Opzioni` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-display": {
-    "impronta": "26b69d8a03c845e4932c7cae347bd501c0f5935aaf89f7b2f0bc3eaf77476509",
+    "impronta": "b94b302d9aa86d39f74051f88d5659f4f79b8ea6b0dd786c8a6f139093a268ae",
     "stato": "eseguito",
     "uscita": "Anna (Roma)\n11",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.trait-from-into": {
-    "impronta": "9ab5eda141443ddb6d71070ba4a7e8f898095ebb32a29a8edf8dc6645a73f3f3",
+    "impronta": "57b68e25ed061db4ef2e178fc7ee546e1d81867a149354e4c71206043a5d5a92",
     "stato": "eseguito",
     "uscita": "212 32",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.panic-lancia": {
-    "impronta": "7fc81ad9ad0b631c96b79159b3f4040aa2b1833b9e5cae3566e052454ca48ea2",
+    "impronta": "18831154ead9a877702832d3e97c9e7ec0b15adcb93db8270cf6b87f1d3106c0",
     "stato": "eseguito",
-    "uscita": "10 / 2 = 5\nthread 'main' (24568) panicked at voce.rs:3:9:\ndivisione per zero: 10 / 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "10 / 2 = 5\nthread 'main' (38236) panicked at voce.rs:3:9:\ndivisione per zero: 10 / 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-restituisci": {
-    "impronta": "9cac77376d1bc564060cbc85d1b41b8efad96bbde9f93c81204a4886874c85fc",
+    "impronta": "c492adb5573d7c1cae8e04c033f353283c939045db6f117a46bc6ce0926ec0d0",
     "stato": "eseguito",
     "uscita": "Ok(4.0)\nErr(\"-4 è negativo\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-match": {
-    "impronta": "4771b68b04b36b541da20716bba2684bcef590d3688b7986cb4bfb0f8bee3d4e",
+    "impronta": "86e134c25a797750bc76227ceebe0546a3423190789a26889aca2d117852c1e5",
     "stato": "eseguito",
     "uscita": "36: età 36\nabc: errore (invalid digit found in string)\n300: errore (number too large to fit in target type)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-punto-domanda": {
-    "impronta": "593040a782617d04e98cc4d7cb199a4ba410a43d54676875ae3899d2676eec72",
+    "impronta": "7231c01483d7cec8d2b1bbd633b1de1d44f91a10c6628aa23aa8ded366911712",
     "stato": "eseguito",
     "uscita": "Ok(9)\nErr(ParseIntError { kind: InvalidDigit })",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-option-domanda": {
-    "impronta": "0da94be004fefbf409b900a7c96d1eb921653445e8af69f9deaee66a11b75aa4",
+    "impronta": "522ab1f772cdc9a7790ffb72ea45d947573e0a06500e89b43709673a7cc9a59a",
     "stato": "eseguito",
     "uscita": "Some('B')\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-unwrap-expect": {
-    "impronta": "b4cb932d1b1e6efe21a59eccbce2edf86255319fb24a5f98b4c2ec70a9b97a94",
+    "impronta": "3aca5b5950d536ec44a82597cd7f09e796f5a1679105fc66890cb08ba0fa5580",
     "stato": "eseguito",
-    "uscita": "porta 8080\nthread 'main' (33296) panicked at voce.rs:4:19:\nla porta deve essere un numero: ParseIntError { kind: InvalidDigit }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "porta 8080\nthread 'main' (25124) panicked at voce.rs:4:19:\nla porta deve essere un numero: ParseIntError { kind: InvalidDigit }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-unwrap-or": {
-    "impronta": "11d99b94849cc33770ae26d8547f48f4c02cba130b9f4f8810c3becc1b9d51e4",
+    "impronta": "47ce74b2debd0553bf323cef448a3a17e93b367d8cf78082e24aa5d2a05ef83c",
     "stato": "eseguito",
     "uscita": "errore: invalid digit found in string\n42 0 0 -1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-map-err": {
-    "impronta": "362814f4d1cd1a135cb2964d07dd4c796bcd54c4edee15022129afea892c4130",
+    "impronta": "86d6409e86cb4c0c1208dad8171877721ed09fc9c4c2baae4dbd2259e9fddf42",
     "stato": "eseguito",
     "uscita": "Ok(80)\nErr(\"porta grande non valida: invalid digit found in string\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-ok-or": {
-    "impronta": "697678371e33b701df4d732e7311e22eb96343d7a52a680509793dbd922d1042",
+    "impronta": "c04440572155fc3c874ad632a0b565147bf83e9db1634c90fbc7aaea7f82c18e",
     "stato": "eseguito",
     "uscita": "Ok(\"333 000 0102\")\nErr(\"Luca non è in rubrica\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-enum-errore": {
-    "impronta": "827136135971a2a922113b0146d30f07290c6482ba7c680b9b516d05cbecba92",
+    "impronta": "d02bd13a0b34295dc9fdad6b462f8e523eae2361b7fd5ee4819d27a52f98eed0",
     "stato": "eseguito",
     "uscita": "mancano 20 euro",
     "avvisi": "warning: variant `ContoChiuso` is never constructed\n --> voce.rs:4:5\n  |\n2 | enum ErroreConto {\n  |      ----------- variant in this enum\n3 |     SaldoInsufficiente(u32),\n4 |     ContoChiuso,\n  |     ^^^^^^^^^^^\n  |\n  = note: `ErroreConto` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-from-errore": {
-    "impronta": "19588b795cd6428f936fb4b1c963e81cc0459cb7679a80c6ccefafefcb0c69ee",
+    "impronta": "581a8831e99c60cc9c6da84d8087a3b472f3c2c6d7a6195b00aecc6875102cda",
     "stato": "eseguito",
     "uscita": "Ok(42) Err(Numero(ParseIntError { kind: InvalidDigit }))",
     "avvisi": "warning: field `0` is never read\n --> voce.rs:5:12\n  |\n5 |     Numero(ParseIntError),\n  |     ------ ^^^^^^^^^^^^^\n  |     |\n  |     field in this variant\n  |\n  = note: `Errore` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nhelp: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field\n  |\n6 -     Numero(ParseIntError),\n6 +     Numero(()),\n  |",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-box-dyn": {
-    "impronta": "45f2843715955c37554190ce4c5ceabee6e6aa1c1c15df5ea51660a043fb332f",
+    "impronta": "d4156becc90af5a1af0ba919b32d9cf7bccdcda2f5f1c19c130237060a4545d9",
     "stato": "eseguito",
     "uscita": "porta 8080\nError: ParseIntError { kind: PosOverflow }",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-source": {
-    "impronta": "a28871b513671dc1480f2603785f4220550e0802c05952b0205001013c7975f2",
+    "impronta": "5683891b04212d70350f4a013d52cc20982ee26d901bb146cd85d5403f662b5f",
     "stato": "eseguito",
     "uscita": "configurazione non valida <- invalid digit found in string",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-messaggio": {
-    "impronta": "676cdbbb454ad27b5a21a7ed4f513e38b4834de89e37bf558db2ae4069847a39",
+    "impronta": "b1bcea490883e33860b857f4dab6ad6e21ac093b8f548e984d0a293b97271532",
     "stato": "eseguito",
     "uscita": "invalid digit found in string\nParseIntError { kind: InvalidDigit }\n29",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-thiserror": {
-    "impronta": "b833c576d8c75c5df3d8c89bd7685573b4987a5828af5ab93fa1f025ec563276",
+    "impronta": "d08774e8db65d9f98035c7b6ead7c2e808ba3dbe142e5dd44d3b09a7ad5f7fdc",
     "stato": "eseguito",
     "uscita": "contatto Luca non trovato\nnumero non valido: invalid digit found in string",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.result-anyhow": {
-    "impronta": "65b466e301ee9545866a11b34a62f1c2fe4acb90138c101308e540aa24981635",
+    "impronta": "0d1ceb382ac7d8760de97294ef04059a5c241f1d042915a9c9e8cc9853a07764",
     "stato": "eseguito",
     "uscita": "Error: impossibile leggere rubrica-che-non-esiste.txt\n\nCaused by:\n    Impossibile trovare il file specificato. (os error 2)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.errore-drop": {
-    "impronta": "bf0d77c21666d1f5751b7affbcb9225bb555641b8b19e7d10a850d8d85cdedec",
+    "impronta": "c913fb28c6a290f357b42325f0ea4ce6538d6fbb12642d9c621fcd70ee9ec5a9",
     "stato": "eseguito",
     "uscita": "chiudo db\nErr(\"guasto\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.errore-catch-unwind": {
-    "impronta": "a536e0c11a39804ef0ed613271c08a1b18d4aac4176b5fbe8a0495ef6e8b0d8d",
+    "impronta": "29ec90c87dade7cd3fc6426ff9eacc7b96a1c22781937a5f2346f8967f26968d",
     "stato": "eseguito",
     "uscita": "panico catturato: true",
-    "avvisi": "thread 'main' (7024) panicked at voce.rs:6:6:\nindex out of bounds: the len is 0 but the index is 3\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "avvisi": "thread 'main' (36880) panicked at voce.rs:6:6:\nindex out of bounds: the len is 0 but the index is 3\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-inline": {
-    "impronta": "2527071f3e1d59d0786b34f072bd4be55e7ddbe9c00e23d0594655f598e82e3b",
+    "impronta": "0350582342b368f6583f9cf64809863941c67d876472b62f9616e667cee6d546",
     "stato": "eseguito",
     "uscita": "13.5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-pub": {
-    "impronta": "b7196981eaa971ad7a816952c0895f21caf6b4853b47029727d813564f9d2fa0",
+    "impronta": "122509091fbb8d0b6f9797a8f8c1dd4a6a51339722be2c1cda8c9e686c127c94",
     "stato": "eseguito",
     "uscita": "Anna",
     "avvisi": "warning: field `saldo` is never read\n --> voce.rs:4:9\n  |\n2 |     pub struct Conto {\n  |                ----- field in this struct\n3 |         pub titolare: String,\n4 |         saldo: i32,\n  |         ^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-use-percorso": {
-    "impronta": "fbb736efc5b4768e5dd77fb2b40f63bf66f1ad91bf69fb4e5321b17314d5c6b2",
+    "impronta": "ee852d2e2f139914fb920b489814a071b2756ce8a2517f9738bd15889948d0bd",
     "stato": "eseguito",
     "uscita": "Some(28)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-use-gruppo": {
-    "impronta": "e6bdd61117d1313179cece009160c1f176e07ba4d9980e471f1297d91ab08e31",
+    "impronta": "0ea8db1c1e68733abcf3990f49719c8e86b1038fac2bbb670b92abe2ad11da2d",
     "stato": "eseguito",
     "uscita": "{1}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-use-alias": {
-    "impronta": "069e7a0f159bf594a5221ffe86a4a3b18953a37dc8727ad9b794ec145e05cca9",
+    "impronta": "6a91951fdcc2b30ad2fbaecae97dd60a4615d208842760a7531be3979ffdbd3f",
     "stato": "eseguito",
     "uscita": "Ok(()) Ok(7) {\"Anna\": 3}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-super-crate": {
-    "impronta": "33e23de635c66f47764c724f9e6a9be40309e9d85bb8cd3ad1daf02a9d039188",
+    "impronta": "90fe413f9e6ab494a90e9a2400a624cebfd311a5996793d6a1c1f268d68e140a",
     "stato": "eseguito",
     "uscita": "-> Anna Bianchi",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-pub-use": {
-    "impronta": "768eb1bc02c1ebdfd3b91412a8cd3931a576df071a684a622d23bc535e6b864c",
+    "impronta": "6731a59387d2510ef4a1a4e5f821e3b0ef84ad6d8ce2629fa44bb57942d7acc6",
     "stato": "eseguito",
     "uscita": "42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-file": {
-    "impronta": "a4be65a3a94dfb3109f3197c831d91acf1b770841e4b11ec425a9c7bb6731259",
+    "impronta": "76a361daf827404c4a15cd555a47471dcd9e35fdbfb23c484b2942cf969c5c1c",
     "stato": "eseguito",
     "uscita": "Ciao Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.mod-cargo-toml": {
@@ -2350,404 +2350,516 @@
     "quando": "2026-12-05"
   },
   "rust.fs-leggi-tutto": {
-    "impronta": "3d4a5399903b6a0ace87f96f45d57e1078c1204bc51b41105b19d60480894e2f",
+    "impronta": "72931ec87d82dd67a4db3cc3e1d26da779e6b71bd2aa31342f9989691f29c6fd",
     "stato": "eseguito",
     "uscita": "Chiamare Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-leggi-righe": {
-    "impronta": "b3c9d8e1bfbff02acde4e3401b62cf631b9b29d7225c8ae02a0ac3f0fbdc80bc",
+    "impronta": "dbac444d20551de6e361695d78ead3868c93c6439c21606ac1208358f535df26",
     "stato": "eseguito",
     "uscita": "Anna\nMarco\nGiulia",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-scrivi": {
-    "impronta": "65509c6148be2511fffd0364e68e85fe56b9fd7c836b251d22e306aa30406df2",
+    "impronta": "c655bbc8ed0cea42c434b95dafd661c1c17fdd0cfd73a1f273e1737f542d3cca",
     "stato": "eseguito",
     "uscita": "Giulia",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-aggiungi": {
-    "impronta": "2e72bf5c6cce51c07a41bc000a8e377db8b528202e22ecb6b3f6968edaa2a5a7",
+    "impronta": "d9492207203b2abd0f523b9af9780fb0130f81051efccc31537a7d49cde0db48",
     "stato": "eseguito",
     "uscita": "avvio\noperazione 1\noperazione 2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-scrivi-buffer": {
-    "impronta": "b9e22764c0ff41fd6b79409dde94920c097973cbf932065aab8cbe8c3a258aa8",
+    "impronta": "1e460ee9fbfd28cc0a219932fd7380093614b8b0b7218083a63e34d7c2d86638",
     "stato": "eseguito",
     "uscita": "18 byte",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-binario": {
-    "impronta": "c2ed86c16990de864e54b257b3870be8127accd10e472d2da630dd1f18799b31",
+    "impronta": "66ec8567964679cc4dc311c7403ffcbe3069c15a6e265d3802bde2b9209d08c0",
     "stato": "eseguito",
     "uscita": "[0, 1, 2, 255] (4 byte)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-esiste": {
-    "impronta": "e1b42888e746729c85cba23ff9db2ce142f82c666a1b97131ab1fe5107642408",
+    "impronta": "ccc3523d74f3e88ffeb969cbdb2c32f1f3c33f0d7428abaa94211db11394887b",
     "stato": "eseguito",
     "uscita": "false\ntrue\ntrue\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-metadata": {
-    "impronta": "8f5697f255029d99389bb33254360f184cb922f90b7c588ec2f05fe3936e7b13",
+    "impronta": "4e84cfdcd23f339b53c06abbb7c7a5b76d59b30cfc70edaaf1b3d54594936028",
     "stato": "eseguito",
     "uscita": "13 byte\nfile: true, cartella: false\nsola lettura: false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-copia": {
-    "impronta": "e28460c463d7ac39313816d008aff05e743adbe1e520821caa66e64d9811c576",
+    "impronta": "291d956067b21df6f457d769cc7f2090093ef924d09945613da1666a20808b28",
     "stato": "eseguito",
     "uscita": "4 byte copiati\nAnna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-sposta": {
-    "impronta": "5946b268e165d6496c847d060f45136669bd42d8ddbebeaa03daceff3afa983d",
+    "impronta": "d4985aa2b043ea251235a2fbbe0598e90a71d3a032acb28c1ce6574b0860f744",
     "stato": "eseguito",
     "uscita": "false\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-elimina": {
-    "impronta": "07b428b6187ae19259de43a40e2b1e073a8b54875ffbd374909ae41dac84fdaf",
+    "impronta": "84b833436d72e94b2a7de7c5b05059964fbd984d1022ed54cdb722735a9c1604",
     "stato": "eseguito",
     "uscita": "false\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-crea-cartella": {
+    "impronta": "34e6835bf838e4aa6bc39f5266bcf2923d28d4bd8da7ceebad7f04b5e6feec5c",
+    "stato": "eseguito",
+    "uscita": "esiste già\ntrue",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-crea-cartelle": {
-    "impronta": "4ccfb72142aa6a91ad4fce0d68bd3524d89b20407a7c24f39ff4ec77a57b902e",
+    "impronta": "8c2ac60dc66d39ec75aac4ce570aa97e4d7d3594fadf01dcafddb38258d42038",
     "stato": "eseguito",
     "uscita": "true\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-cartella-esiste": {
+    "impronta": "c11152f992ea36e1a90ed7e2db2a887ec0a28ece60e54090d8446ad015b490b9",
+    "stato": "eseguito",
+    "uscita": "dati true\nnota.txt false\nmanca false",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-elenca": {
-    "impronta": "4164ac243c8970849db34e0c2711ca581b1b4f7418377e8b85c2252143ad6f46",
+    "impronta": "e63d99576379793a98e07d41c21efd4a828d4fe4f58c4742202554c8398aff12",
     "stato": "eseguito",
     "uscita": "[\"a.txt\", \"b.md\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-elenca-estensione": {
-    "impronta": "41f50649a2670c03c47aece5a67c69e7b18566bbfd933f61033bb8bcd814edae",
+    "impronta": "6cbcca366a55ddad97c8817696c1420cbf5d5ee9f7b39c5783a356c5d7a72fca",
     "stato": "eseguito",
     "uscita": "a.txt",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-visita": {
-    "impronta": "7722e8c54318814d9a7339b903bf3d9ff7e8e879e3a4b2b8114d71c1563b2735",
+    "impronta": "eb750f51713d147c46113186f2921fc33e2e9a1ee8824c90ac67befeece297d6",
     "stato": "eseguito",
     "uscita": "[\"a.txt\", \"b.txt\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-elimina-cartella": {
-    "impronta": "96580cf4b5581ce348027f80c030f3ba9b78c3b6f58d883c8c594ae4dd1ff18f",
+    "impronta": "95e7aeab7272d3970299d9495eb0a0045c2a9760c8fb8ab51491dda7dd06e8e6",
     "stato": "eseguito",
     "uscita": "false",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-percorso-unisci": {
-    "impronta": "018ecbcc175cc28b936d854edaa4ed3389dfa46113824f790fce82748472cd90",
+    "impronta": "65bcbd4829f98900eb41d0784dae21f3ebffdb305be321fd22fa1568e8608bac",
     "stato": "eseguito",
     "uscita": "dati/2027/rubrica.csv\ndati/archivio/vecchi.csv",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-percorso-parti": {
-    "impronta": "db3a04b60230e32ad1b2dec242fc2142347e47c53594cd59ee54fb67244473a5",
+    "impronta": "57f3ed7c13ff0055325750dd76e579eb7436c23e57ea0744e4e06962bb028773",
     "stato": "eseguito",
     "uscita": "\"rubrica.csv\"\n\"rubrica\"\n\"csv\"\n\"dati\"",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-errore-apertura": {
-    "impronta": "2c92e38e447dae33ae2dc2ccc3deeeacc8716f829054fcfa9fdf5407ef5faad5",
+    "impronta": "8bdeabc4b5a44149734455f655e69cc4d90793c79ebdb5e51ec10274b3e449df",
     "stato": "eseguito",
     "uscita": "il file non esiste",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.fs-cartella-corrente": {
-    "impronta": "57d42d7b0459f0ca9a93bc3b6a6354c192684433d4fe991903c44a5b002fcef4",
+    "impronta": "a36a65fe7b8d818571bba170f4b294932545752637356b038be9a77bd4994e02",
     "stato": "eseguito",
     "uscita": "<tmp>\n<temp>\\",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-crea-nuovo": {
+    "impronta": "01b65c0adb66919c7f9d2b582a0fea0bae3b12ba8429e8bd0ab0b858861eedaa",
+    "stato": "eseguito",
+    "uscita": "esiste già",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-data-modifica": {
+    "impronta": "34886297a65c838f5378c48314e16f7594bd776bb1b263c5922ac2e903eec231",
+    "stato": "eseguito",
+    "uscita": "1800000000",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-sola-lettura": {
+    "impronta": "549ffeedbb7be05582f7f9001e3f0edf5ed2e6fb71eccef72c1a92fa7987020e",
+    "stato": "eseguito",
+    "uscita": "sola lettura\noriginale",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-scrittura-atomica": {
+    "impronta": "9064ab190f3070e0603729c2f86c11ba92d97871e7312b97c1e724bc55f5d54a",
+    "stato": "eseguito",
+    "uscita": "versione 2\nfalse",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-canonico": {
+    "impronta": "bd523ad7493c23a21c933adc89e82994a5d6b4e3b34a940ba8aa6010923dcb58",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\ntrue",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-relativo": {
+    "impronta": "57f80bcdb231c3774576bb27ca09f4edd92272a846181a33d63321082bacdf4c",
+    "stato": "eseguito",
+    "uscita": "Ok(\"src/app.rs\")\ntrue\nfalse",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-estensione": {
+    "impronta": "d91ecfc6effa9868e490a7baafe050948226afd59615f9b55b2c0e85fa12b527",
+    "stato": "eseguito",
+    "uscita": "dati/report.txt\ndati/report\ndati/nuovo.md",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-cartella-utente": {
+    "impronta": "1ddb49210cb5dbab7b690bd230c6d5c72891baf2e4c67bf659a9f0d7ee352309",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-dimensione-cartella": {
+    "impronta": "d010953208bbfeef5d6c88699174e17090ba8f3b32ceffad4e39e1766c42ca8f",
+    "stato": "eseguito",
+    "uscita": "150 byte",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-copia-cartella": {
+    "impronta": "8398f08a1d0d4b1ee60816e45f07adc397354fd1f3f59701e10521c5c374a460",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-temporaneo": {
+    "impronta": "6796bc1b2d4586060c1252379751b0b182344b583375347b23c763dd7f47f9d8",
+    "stato": "eseguito",
+    "uscita": "provvisorio\nfalse",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.fs-elenca-tipo": {
+    "impronta": "48ad1e47adf16dd816d5ae067087bb3fdd86cb387714de76396b2fb7ae6be9f0",
+    "stato": "eseguito",
+    "uscita": "a.txt: file, 3 byte\nsotto: cartella",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-spawn": {
-    "impronta": "fda9349afb1d5a4c2e7de6e62b71f4aff6022bc7bde9959c408c13a5a9bac4a1",
+    "impronta": "0d40fdeb830868ce91d13a0e22642d356f6e94b52fc4376227fa7cf0bf18c33d",
     "stato": "eseguito",
     "uscita": "sono nel thread\nrisultato: 42",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-join": {
-    "impronta": "8c4e41b567b5998645861d2cfffc93c941739023ddb1e29f8316cf883aa7f625",
+    "impronta": "da4c995f979f99689e2cacd1dcd28d14a7b388ab247e841947a11baf3a2ea021",
     "stato": "eseguito",
     "uscita": "1\n4\n9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-move": {
-    "impronta": "540ffb203434cadc8aadee87b8a2b86f1023153ae1e8dd400ebfdc03666a31aa",
+    "impronta": "4244ecd0933ee6a2c698aef846a814f2d700cb22fe6bbbc7b4a01295b0ddf8f9",
     "stato": "eseguito",
     "uscita": "ciao Anna\nciao Marco\n2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-scope": {
-    "impronta": "32eeac6c1056c08621442aa6cd45a72dfe4e85dab9dc684c6c168e76812a0c79",
+    "impronta": "d7e7f506f3173706b151b2c0dee6cd8c887092a3455a272c925426596e6f3d1e",
     "stato": "eseguito",
     "uscita": "6 15",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-arc-mutex": {
-    "impronta": "dda1189d13b3f79a8983c93a6e4c934833b2030c8d21631ca83d1fa44a038ff5",
+    "impronta": "86191c0251a598f7c03f47d75572d683fdf6358e1ea906c456775fec8da91939",
     "stato": "eseguito",
     "uscita": "1000",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-rwlock": {
-    "impronta": "675cb60771ad7b0d2f269b38ae7544e065e1942a2fc5a3a8ef6486e98997c122",
+    "impronta": "6f2884d2c986adf8d244e10b5c9ebf51e3d4c87bc9e7075fd5d0db261fd2337d",
     "stato": "eseguito",
     "uscita": "v1 v1\nv2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-mpsc": {
-    "impronta": "5fb27bf53158764c052b213e01819a00123b9ce0d30b5e2b94c03b58595c7d71",
+    "impronta": "22d28c28ddb635450b41f3f5d60b9efd41bbd145e7ad150c32fb4e85129911f8",
     "stato": "eseguito",
     "uscita": "ricevuto 10\nricevuto 20\nricevuto 30",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-mpsc-produttori": {
-    "impronta": "7c5cd37bd39bbd242f6a43bdf4957ad6249be2f4d485f11f7d35a79664ffb0b7",
+    "impronta": "ee4f4ed384df9e3cb88d19c8dc408342595f8ab739eeb601cd064e430fba27dd",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-atomici": {
-    "impronta": "964c8b08a0e09b60f720f60b8c013b5a7e00fc70b4a69a94d2ba1b8bd45b9a51",
+    "impronta": "fc64fa71ae3afab4646c1056981249097d64943fdb450c856bd66e9a95096e93",
     "stato": "eseguito",
     "uscita": "400",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-send-sync": {
-    "impronta": "eff59e37f45ba0d6bb013056f5f0aa0bbfc61e46ff22947ef40f8578ed12130d",
+    "impronta": "af60aa8342dcaacb29d0af2f7376c94bb4e4f6e67c7ab2ba2d0975a35d46a5d6",
     "stato": "eseguito",
     "uscita": "error[E0277]: `Rc<i32>` cannot be sent between threads safely\n   --> voce.rs:5:23\n    |\n  5 | let m = thread::spawn(move || println!(\"{dato}\"));\n    |         ------------- -------^^^^^^^^^^^^^^^^^^^\n    |         |             |\n    |         |             `Rc<i32>` cannot be sent between threads safely\n    |         |             within this `{closure@voce.rs:5:23: 6:30}`\n    |         required by a bound introduced by this call\n    |\n    = help: within `{closure@voce.rs:5:23: 6:30}`, the trait `Send` is not implemented for `Rc<i32>`\nnote: required because `dato` is used within this closure…",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.thread-panico": {
-    "impronta": "aabbd70e38e27c02583da4e186a08723faf85a0e3b72edb09419f18c363e8435",
+    "impronta": "30f3fcc215db8a5140c923cc8ae6bd825e3a134098b7823b4502acc9d6582ea2",
     "stato": "eseguito",
     "uscita": "true",
-    "avvisi": "thread '<unnamed>' (35896) panicked at voce.rs:6:9:\nguasto nel thread\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "avvisi": "thread '<unnamed>' (24416) panicked at voce.rs:6:9:\nguasto nel thread\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.async-futuro-pigro": {
-    "impronta": "2176536981cbf8988c171eda5b721a7bd03a58e9a8c48aa91bedca458dba8915",
+    "impronta": "3f78e7738da19d4587199a6b02ccd078dcf5f40e46127b8e4b619dea4b9398fa",
     "stato": "eseguito",
     "uscita": "il futuro non ha fatto niente",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.async-tokio": {
-    "impronta": "9b1494487f5339ae1b6ce329d13ad180afe190adea782b64dd39c6a0f29acd11",
+    "impronta": "fb9a2ebfaff25ab09077d343a1c3d8a58385e638ea938af805e6fe1b428ee482",
     "stato": "eseguito",
     "uscita": "2 4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-tcp-ascolta": {
-    "impronta": "81e6f187050648f476ab64b4687a11a7a5ac4494b1baf56c7cfadfee51be55d1",
+    "impronta": "b83f4a3d762f26f09e6de1952e3a6f88a26c9ce790047cc819d76e64698d2ad7",
     "stato": "eseguito",
     "uscita": "ip 127.0.0.1\nporta assegnata: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-tcp-eco": {
-    "impronta": "9a05295c956dce547b7e3388d79221d46a3f71fe2371db4a971d522d1cdc201a",
+    "impronta": "5cf19e4c615e411791c4ed38b3358d42de58fa1c49e9f58cfc79c9af7a0c0850",
     "stato": "eseguito",
     "uscita": "benvenuto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-tcp-righe": {
-    "impronta": "99a7a6e925b3c4ec465acc7e404074475be1f66d39eec551561ba7edd3fdfd6d",
+    "impronta": "df12771e9ee9f96e369cc6d2055eeb247356d6ff53f158986a59b649ef0ba760",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-tcp-timeout": {
-    "impronta": "b8497a0c32ed539844260b35b29eedcde69a0a2939e2847394c8c1e82b2e32cf",
+    "impronta": "63dd86081f78fb6a93f19a55f22092ccced5d6f8e910dbe6a32f945f3b0daa8b",
     "stato": "eseguito",
     "uscita": "nessun dato entro il tempo massimo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-udp": {
-    "impronta": "1bf78b71e9d89543e8d21a50e26646b3de434f74a1e6e03ef99d290743853eea",
+    "impronta": "ceb04f245742399f1c2e14de342083c4beb83d85c8a80e88eec714b3f746acb9",
     "stato": "eseguito",
     "uscita": "ping",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-indirizzo": {
-    "impronta": "b9adeb056cb8d0a52259d41817f637b8e197ed00cb300d6b7fcb3aa8c5a9ff8a",
+    "impronta": "589ae826c14286936f551dc813c54e69cd24cf592a9f78846259ae8113e92e39",
     "stato": "eseguito",
     "uscita": "192.168.1.10 loopback: false\n127.0.0.1 8080\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rete-http-std": {
-    "impronta": "ad0a8c398b42582366de223ec8a5753d5fe9f4a965d3a86802feaeecf29cb296",
+    "impronta": "8c4e4b3fab657f620d7213aa002f7a48b8a0c294b5c0825bf2f76ea4ea462d3b",
     "stato": "eseguito",
     "uscita": "HTTP/1.1 200 OK",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-crea": {
-    "impronta": "6b1fdf333e5f1f8dfec3819677616ff699240998d08099524fdd4c0d6af7b002",
+    "impronta": "3bd17fc845390ea044e5b16551a4267cdd0a44da18db33e5c1539868285cf63f",
     "stato": "eseguito",
     "uscita": "5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-assert-vero": {
-    "impronta": "11348c0fe73f82cc25c38eb0edf75e41784a2b206a8a9a18236cd447898af3a4",
+    "impronta": "19dad98e8d052633b2d18f0c316df437778d1ee9401d554e4387d9fc31cbb6e2",
     "stato": "eseguito",
     "uscita": "asserzioni superate",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-assert-eq": {
-    "impronta": "87b0593a227e82ea05adcf19081e88d5d12d459fe2e2c138a8460027024fcc04",
+    "impronta": "8c423711ca7c67dbd475cfdab745cb3fe544f18ebd74cf8829c340416d0b1442",
     "stato": "eseguito",
-    "uscita": "thread 'main' (11220) panicked at voce.rs:3:1:\nassertion `left == right` failed: la lista non coincide\n  left: [2, 4, 6]\n right: [1, 2, 3]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "thread 'main' (36760) panicked at voce.rs:3:1:\nassertion `left == right` failed: la lista non coincide\n  left: [2, 4, 6]\n right: [1, 2, 3]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-should-panic": {
-    "impronta": "0f2f304841f9bc84ac1d8f377ee328a5d96d564982269f9cd0d9dbabf3efec34",
+    "impronta": "77f5d79bd7c84b6b94f7f92d384a8e773f9ef884cd552a7e07b08656eb486400",
     "stato": "eseguito",
     "uscita": "true",
-    "avvisi": "thread 'main' (38096) panicked at voce.rs:2:5:\ndivisione per zero\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "avvisi": "thread 'main' (35080) panicked at voce.rs:2:5:\ndivisione per zero\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-modulo": {
-    "impronta": "b9f6181f583c10076ffffecb37ed2a1c5a8c0f9e2e56c7d5583ce73b174554d5",
+    "impronta": "b7d69400ce9f3a6ec5495ec67a3d6d0f861a891536ce857a1a634bc96ee8af0d",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-result": {
-    "impronta": "ad277a08ecc354704810dac9fd53f0847b3e728f04ea5e72bf6cbcd9b5da6127",
+    "impronta": "9330c22af17c1b1f288dd968bc63b5ef5f4065c5612de959ae8db6a994fcc563",
     "stato": "eseguito",
     "uscita": "Ok(8080)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-parametrici": {
-    "impronta": "18925c0e0b80f8edcaed5ee025ea97fa7b60466c5d2f868174634b0b97409d7d",
+    "impronta": "ed7c1eec639a9c4f218df8e8eba1d896740de982f546e6a47530f01063929d85",
     "stato": "eseguito",
     "uscita": "true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-ignore": {
-    "impronta": "9962d81457c16efe1ac23fa75c2a898bb186a58d4fb0eb0b7c38ac61ddfca554",
+    "impronta": "801bbec91c34ad91503e230361242f15edceec98d4e23d6b266f8735a437839a",
     "stato": "compilato",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-asincrono": {
-    "impronta": "422ddec6d8305b75cf877e43fd1e577f97633d930f5e18021919d51372e97b14",
+    "impronta": "5798947ff813f2e35996950d9e39823fa74055a2de893babce2c3e91344a872d",
     "stato": "eseguito",
     "uscita": "8",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.test-doc": {
-    "impronta": "271e70a3918a59907c9c7dc04d2b60a5d87fffd50572e10606b5308f3f4d5131",
+    "impronta": "12d70d5d904ad6231e114f9894b36caec722f3da6f7654434bbc4e0b9f5e698c",
     "stato": "compilato",
     "avvisi": "warning: function `doppio` is never used\n --> voce.rs:6:8\n  |\n6 | pub fn doppio(x: i32) -> i32 {\n  |        ^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.debug-backtrace": {
@@ -2758,555 +2870,691 @@
     "quando": "2026-12-05"
   },
   "rust.debug-backtrace-codice": {
-    "impronta": "e16abf8b366acdc28842d9580666bb2af079b9f2d6cd4ee41b9e308f6427b587",
+    "impronta": "bb52af07efd0137022d8122fbc7ad8a0689566bb84d58ce3f76b7eb9423ba05a",
     "stato": "eseguito",
     "uscita": "traccia non vuota: true",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.debug-panic-hook": {
-    "impronta": "460dd52b87cad350ca62a4f2506cac29ff2730bb1576569a4fa684c1dd2c3e94",
+    "impronta": "b0ad444932ab73525b08e3e38c9c81e7f1daa43ccfd45dd103fecc40b1672c05",
     "stato": "eseguito",
     "uscita": "panico: guasto",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.debug-cfg": {
-    "impronta": "a82618f13f16aa9b2521620dbae039743bf84edf87dd935a41eaf5270c6d5960",
+    "impronta": "b06514f6ccb3d44d96811ed9a263ba8827c3fd92d2d8b28163c16b328d94b45e",
     "stato": "eseguito",
     "uscita": "build di sviluppo",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.debug-tempo": {
-    "impronta": "28e3ebeeeab20184638b63672f3ef66b99b818e64141ea68a355fd7e50e0f598",
+    "impronta": "d17ed6b8732dd30fd48936e379939f31b4a20b36bd2f0a7e606e9d4ffc97baeb",
     "stato": "eseguito",
-    "uscita": "somma: 6.0044ms\nrisultato 500000500000",
+    "uscita": "somma: 6.0525ms\nrisultato 500000500000",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-sposta": {
-    "impronta": "aedc83ed08eb8c330e031c9de674b8e19449c411a0a062bb63999b8f27b6dc8a",
+    "impronta": "9b6290490f6b4564098696bb209d4d819d7b87bbb710840a43fd37b022339b0b",
     "stato": "eseguito",
     "uscita": "ciao",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-sposta-errore": {
-    "impronta": "331dd86a3f7d602376bcd71408afc569b487b0c5af247ce70dfb203464090f92",
+    "impronta": "fdaae5c8062b2b0a8bd168239c59c10b931d7350c6e7bf1b26d950cb8b863f65",
     "stato": "eseguito",
     "uscita": "error[E0382]: borrow of moved value: `a`\n --> voce.rs:3:12\n  |\n1 | let a = String::from(\"ciao\");\n  |     - move occurs because `a` has type `String`, which does not implement the `Copy` trait\n2 | let b = a;\n  |         - value moved here\n3 | println!(\"{a} {b}\");\n  |            ^ value borrowed here after move\n  |\nhelp: consider cloning the value if the performance cost is acceptable\n  |\n2 | let b = a.clone();\n  |          ++++++++",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-copia": {
-    "impronta": "7e76857f724d079ad6a80e2aada30b6d509112e65fd3863199bf65e64354d98c",
+    "impronta": "6ce2e588cd51128457dbf63099264e1239eb542ba545f62b12330e94105c39c0",
     "stato": "eseguito",
     "uscita": "5 5\n(1, 2.5, 'a', true) (1, 2.5, 'a', true)",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-clone": {
-    "impronta": "0c22670d3207f79192649d9dbd0f24472ad82170e48a1afdbe8d91f4f725ed76",
+    "impronta": "30f18b44d98d5a22046b3b4bbbc2dcb9c66093abaeb8fdb65c2f2a7b2e86da6a",
     "stato": "eseguito",
     "uscita": "[1, 2, 3]\n[1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-funzione": {
-    "impronta": "ca0a085d7393b939d29e02614df8d24239557f12f7e5aefafaad33f6bbec8695",
+    "impronta": "c784fcaa1e5cc018ff5471e47fa87f11c79c08baf1151f45320636a271b9540e",
     "stato": "eseguito",
     "uscita": "uso Anna\n4",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-prestito": {
-    "impronta": "2563a66064141ad98e121387af5975eaa79139f4fbae5b7c11d65227fb94cbef",
+    "impronta": "70f0cc69ffb1ba5f4e63a047db2e4847585fe73fe9055ae4cd8ad0415ccdd5bd",
     "stato": "eseguito",
     "uscita": "4\nAnna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-prestito-mut": {
-    "impronta": "16b20782941a12fdaef77bde193d3fda026165a2e960646d1e99a2e7c59957e3",
+    "impronta": "1576ac8cf26daf3638191fd34fbce47692008928e385faee6b8cf07051fa9dfa",
     "stato": "eseguito",
     "uscita": "Anna, benvenuta",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-regole": {
-    "impronta": "771a977ab1a795b2d264dd985d8927965da743c4530cf2c66fd361b4ede2833c",
+    "impronta": "9960a569775325e06eff5b2fcec78b630ab19ecfd5e93faf6ed8e966177077ff",
     "stato": "eseguito",
     "uscita": "3 3\n[1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-errore-due-mut": {
-    "impronta": "34b886fc7d28793feaee8ef79e83c3a1564fa46f69677fcd37189e9f7fca45f5",
+    "impronta": "e27e08c5d2e473e1193ea9da4344fb4fc25d6eaadfb6c795581267e09bf53df7",
     "stato": "eseguito",
     "uscita": "error[E0499]: cannot borrow `testo` as mutable more than once at a time\n --> voce.rs:3:9\n  |\n2 | let a = &mut testo;\n  |         ---------- first mutable borrow occurs here\n3 | let b = &mut testo;\n  |         ^^^^^^^^^^ second mutable borrow occurs here\n4 | a.push('!');\n  | - first borrow later used here",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-errore-mut-e-ref": {
-    "impronta": "0992a6ae25601bff3fcad3e0948de32f70863a1082cb6f558fc0a27ba9c01cde",
+    "impronta": "6d616bfd8bcd5861da11879dce25ad311be1488b4f27f3f4bad3c987d2d3f1bf",
     "stato": "eseguito",
     "uscita": "error[E0502]: cannot borrow `v` as mutable because it is also borrowed as immutable\n --> voce.rs:3:1\n  |\n2 | let primo = &v[0];\n  |              - immutable borrow occurs here\n3 | v.push(4);\n  | ^^^^^^^^^ mutable borrow occurs here\n4 | println!(\"{primo}\");\n  |            ----- immutable borrow later used here",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-errore-immutabile": {
-    "impronta": "cada5d66506092f3fb2733176c541df6d3443318d44d705c4e84cc5f439f1788",
+    "impronta": "97cc1be13e34ecf13d80735cde92832ba4113acb13bac0659029cf9ee27904f4",
     "stato": "eseguito",
     "uscita": "error[E0384]: cannot assign twice to immutable variable `x`\n --> voce.rs:2:1\n  |\n1 | let x = 5;\n  |     - first assignment to `x`\n2 | x = 6;\n  | ^^^^^ cannot assign twice to immutable variable\n  |\nhelp: consider making this binding mutable\n  |\n1 | let mut x = 5;\n  |     +++",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-errore-spostare-vec": {
-    "impronta": "11222f46cdeaab56da025d599f2db5427727c71aa5b0d1e6896655768a14b9bc",
+    "impronta": "9c80d43fbdcbad8ef1b0ba41f8a2a78aa70288e13732603531e272ad87f08230",
     "stato": "eseguito",
     "uscita": "error[E0507]: cannot move out of index of `Vec<String>`\n --> voce.rs:2:13\n  |\n2 | let primo = nomi[0];\n  |             ^^^^^^^ move occurs because value has type `String`, which does not implement the `Copy` trait\n  |\nhelp: consider borrowing here\n  |\n2 | let primo = &nomi[0];\n  |             +\nhelp: consider cloning the value if the performance cost is acceptable\n  |\n2 | let primo = nomi[0].clone();\n  |                    ++++++++",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-errore-ciclo": {
-    "impronta": "0093a7d0ad7a30ef7232391b34e87c10758ed0efcec08c00ebf9347449734874",
+    "impronta": "999e557a6657b82fcb058a920336648d17604bfab221df3c40fbc1586f6f5327",
     "stato": "eseguito",
     "uscita": "error[E0382]: borrow of moved value: `nomi`\n   --> voce.rs:5:16\n    |\n  1 | let nomi = vec![String::from(\"Anna\"), String::from(\"Marco\")];\n    |     ---- move occurs because `nomi` has type `Vec<String>`, which does not implement the `Copy` trait\n  2 | for nome in nomi {\n    |             ---- `nomi` moved due to this implicit call to `.into_iter()`\n...\n  5 | println!(\"{}\", nomi.len());\n    |                ^^^^ value borrowed here after move\n    |\nnote: the `for` loop is desugared into a call to `std::iter::IntoIterator::into_iter`, which takes ownership of the receiver `self`, which moves `n…",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-slice": {
-    "impronta": "6a42a3fd9101e99b4ccb49933536df65ac2f411d08b36dca11e20867a8128f99",
+    "impronta": "b9b17ff2f3b0f9dde40da2e4fd0af7b1e9b918b9dbcadce82138402eb8cba7f3",
     "stato": "eseguito",
     "uscita": "Anna [20, 30, 40] 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.ownership-slice-funzione": {
-    "impronta": "8b0de4225a154314e4ee853018ecd0ba0d520855adb0c129ccd2ed4db77f3c07",
+    "impronta": "bd525d26348d5d732e1a2a55f7dec9464be00779a0c19790db32a89ed3228692",
     "stato": "eseguito",
     "uscita": "6 9 5",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-funzione": {
-    "impronta": "9c1f397cd0a44c2b308266e34ca0dd1aaa14f0786b8abef6af1101d7ddc245a3",
+    "impronta": "b23d1e96641586fef68f4c1f02d92247d7fa7a0ec2784693d58f0f4022bfb0e2",
     "stato": "eseguito",
     "uscita": "Bianchi",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-errore-mancante": {
-    "impronta": "577fc524147bf80592ca827d79d2b4b6c734bb55686f19c84a10ba167374e385",
+    "impronta": "b43f24890205e2f84fe2923b7b60a77ad6fabbd22ffd953a8d4a06f54374329d",
     "stato": "eseguito",
     "uscita": "error[E0106]: missing lifetime specifier\n --> voce.rs:1:38\n  |\n1 | fn il_piu_lungo(a: &str, b: &str) -> &str {\n  |                    ----     ----     ^ expected named lifetime parameter\n  |\n  = help: this function's return type contains a borrowed value, but the signature does not say whether it is borrowed from `a` or `b`\nhelp: consider introducing a named lifetime parameter\n  |\n1 | fn il_piu_lungo<'a>(a: &'a str, b: &'a str) -> &'a str {\n  |                ++++     ++          ++          ++",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-errore-dangling": {
-    "impronta": "299d8e8f87abb7b61e7d9bbbb31e7058c772a078a467eaf242ca99d2fc3567d1",
+    "impronta": "45bcf68f0241f1490e1b74ba17e770499c5d1f0d66f6c8732cbc6511ec2d6968",
     "stato": "eseguito",
     "uscita": "error[E0597]: `breve` does not live long enough\n --> voce.rs:4:17\n  |\n3 |     let breve = String::from(\"breve\");\n  |         ----- binding `breve` declared here\n4 |     risultato = &breve;\n  |                 ^^^^^^ borrowed value does not live long enough\n5 | }\n  | - `breve` dropped here while still borrowed\n6 | println!(\"{risultato}\");\n  |            --------- borrow later used here",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-errore-locale": {
-    "impronta": "d9aab0939e772fb218b8a296e682c71f05d5b787cee2205c9ae3d6ed76c59980",
+    "impronta": "6609a97ecef9639de008f5ba877715b5dec64c4787ec9e14a2408509d3ee1611",
     "stato": "eseguito",
     "uscita": "error[E0515]: cannot return reference to local variable `testo`\n --> voce.rs:3:5\n  |\n3 |     &testo\n  |     ^^^^^^ returns a reference to data owned by the current function",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-elisione": {
-    "impronta": "f1730a5630255b89fb61250ed74f82c96ee66a1d5000166ad39f651bad5d7d14",
+    "impronta": "a4ee525c154514c743b68be6635e83d025293ee84487382ce9ec3636c9e6a6eb",
     "stato": "eseguito",
     "uscita": "ciao",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-struct": {
-    "impronta": "c9d3febc49c9db335cc2f4458b89ddcaa9c4dda3fd9042d8b0c7ad8fd8a6adf1",
+    "impronta": "8acd6cfc4fdb924dced63b3acfecceb1d51a3feda7592de73e4a0d2595a66961",
     "stato": "eseguito",
     "uscita": "Rust è sicuro",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-metodo": {
-    "impronta": "3352bc4b6bb23bf3d51b3d48c3d2d497f0f1e4623ed92cd0be8bd47c556e7e89",
+    "impronta": "7ffb65f4ee5b2441c1b5f36fd970837e3742a04c9ff56aadda795ae47278095a",
     "stato": "eseguito",
     "uscita": "ciao",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-anonima": {
-    "impronta": "309f84a9cbb4fd045d9fd7981a8672bc5c70a41ff3366d42f6d00e9b520fdcf2",
+    "impronta": "9b555f3d892eb0950540b6a0c77686558eaef5826ef3b648b7e37ad953ce90c2",
     "stato": "eseguito",
     "uscita": "Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-static": {
-    "impronta": "7f4fc645524940d352e57a4502c114250b5036fe879d732e048d6076ecb12424",
+    "impronta": "76ad988c86d663001fa008a377a45c62fe03eaa10233134d823821057552b15b",
     "stato": "eseguito",
     "uscita": "ciao Rubrica testo nel binario",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.lifetime-piu": {
-    "impronta": "0eb52737b9e97fafe41c7f143fe01be0c4730f0d3823253588f2ee64aee2477c",
+    "impronta": "27f6a74ee2802ea0f88af02698805b264ee29afb8dfffc12ca2fb024e114af96",
     "stato": "eseguito",
     "uscita": "Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-tre-forme": {
-    "impronta": "494bed8550d06ec83c2676d8bee522e76fe92caaec1b21455a9f5373bfe243fd",
+    "impronta": "fa597142ea9a4b5913161bb86b2d0ecec3258e3918ee6f472a0cd85a348bc3b2",
     "stato": "eseguito",
     "uscita": "6 [\"10\", \"20\", \"30\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-pigro": {
-    "impronta": "3395483c583d6debcb297433d69d1b4850e74eaed0c4a9129188dcd370f4eb32",
+    "impronta": "2eead78a0a471851e86c2f03e93847d9e00daad26e499df83636be433527345e",
     "stato": "eseguito",
     "uscita": "nessuna stampa finora\nelaboro 1\nelaboro 2\nelaboro 3\n[2, 4, 6]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-filter-map": {
-    "impronta": "acf25be2bf66f08ddfe46eda7bde50833ec4f121922dbaf45a13da786a2974ac",
+    "impronta": "6491486aa9372a9372a807d25badebb554f3706dbeddf4dcd7dc9e980f80a841",
     "stato": "eseguito",
     "uscita": "[12, 7]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-take-salta": {
-    "impronta": "5b97475684829997f62ca7fdbfe41c8e4106d1cbc1f97d5658a15ebea9951276",
+    "impronta": "a31522ab4d9f7ac7ca63d0461fb7ab1fc4a320b74be1bcb04d25b31f3302cd59",
     "stato": "eseguito",
     "uscita": "[4, 5, 6, 7]\n[1, 2, 3]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-step-by": {
-    "impronta": "eec5c5d967f709660f7b7e1f868c77412e02b4e0743df253fd028d9d8b3d70e9",
+    "impronta": "29e66b14b97de6b5d90856421406079795286d43c792c66a2f1c735655e15b25",
     "stato": "eseguito",
     "uscita": "[0, 2, 4, 6, 8] [10, 5, 0]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-chain": {
-    "impronta": "bdffcde56fadff9ef91ef471b161b18d7f9e86585c5869c886cd88346806af0e",
+    "impronta": "3ca5bea2a4052febb582a71bb810145d4bc3245005cf901431a0eb85fa3d291c",
     "stato": "eseguito",
     "uscita": "[1, 2, 3, 4]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-flat-map": {
-    "impronta": "071b5efea3152da09e434807b6d2e3245d533f716ce821e0786cf461e0a239d3",
+    "impronta": "2f06ff747a7328ae081aa06b522fef7746c4625ffe1c8df79c5f25492754fc56",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\", \"Sara\"] ['a', 'b', 'c', 'd']",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-partition": {
-    "impronta": "b75c630b1de27040a4f8de68ddbf488b10742ccddcd7b95a3f6067cf560f701c",
+    "impronta": "74a7f4017acb8304e299a72fac7c9799f17242bc10375684cb8c8795bee172a4",
     "stato": "eseguito",
     "uscita": "[2, 4, 6] [1, 3, 5]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-unzip": {
-    "impronta": "2b74744d07d370277c051f989f14aa119548c61b19519e154a497b8afd9f283c",
+    "impronta": "abd960b4f682c4743ae5fde1da919991d7e9a17ec6150b8bb44b12e6b63f75f6",
     "stato": "eseguito",
     "uscita": "[\"Anna\", \"Marco\"] [36, 40]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-nth-last": {
-    "impronta": "8921a0101086859def870c2533d5c4db58ec6ab6e997954fb4561f1887e4081b",
+    "impronta": "4bcfcebd781a60b105f45e95697fbaab5e1dfcd47f0c4e7e7cdac14cc14e37db",
     "stato": "eseguito",
     "uscita": "Some(\"Giulia\")\nSome(\"Luca\")\nNone",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-peekable": {
-    "impronta": "6afcc98d54421aa9c171c69e2154c4dac433c42237d2fb8cd4bc824111975fe8",
+    "impronta": "8458d4a07d03b80f84f53d10c4e2991b4271446b923ba693154af078b080d847",
     "stato": "eseguito",
     "uscita": "123 resta Some('+')",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-max-by-key": {
-    "impronta": "b2b9e315c4b297f53d512514051c7743675b0ed04264afb061fdcc06f2e0b2bb",
+    "impronta": "92ad91db82cd44641879e8722006923a4fb296b88d79fa7fd24c15bc57df36cc",
     "stato": "eseguito",
     "uscita": "Some(\"Giulia\") Some(\"Anna\")",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-scan": {
-    "impronta": "f95f4f8f429103077904c8eb092347c7a6d7a13d0c097232aa6ee79490c05af6",
+    "impronta": "f7316a6cb7fcd0c9d180c5701472b53d8441874de5397daeb57d96785b97772f",
     "stato": "eseguito",
     "uscita": "[10, 30, 35, 50]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-inspect": {
-    "impronta": "f466eb9b49026bcef10cf2c80a6488f4e64f1783540369c688714e352e198690",
+    "impronta": "0a6374b704ff90afeef9d43e8dd29e51377694388642b17ca27e4ab9625952bc",
     "stato": "eseguito",
     "uscita": "entra 1\nentra 2\npassa 2\nentra 3\nentra 4\npassa 4\nsomma 6",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-from-fn": {
-    "impronta": "7af53654425d8398c98c09149cd13120d0abc9a067e38538a2b0b37caae1db42",
+    "impronta": "5c490018553816483bb26b0518feccb2ea7c4a6da6597b71da9270a5dc9dfd73",
     "stato": "eseguito",
     "uscita": "[0, 1, 1, 2, 3, 5, 8, 13]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-successors": {
-    "impronta": "dbce93b4163420a5d72dcfedd9bd671d7714f78831148536b9e86e62a55373a8",
+    "impronta": "8bb77e72b05889d4dad643ec4c901de3b40ba393653875923379c59215340fd0",
     "stato": "eseguito",
     "uscita": "[1, 10, 100, 1000, 10000, 100000, 1000000, 10000000, 100000000, 1000000000]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-box-dyn": {
-    "impronta": "79ed0d67d2c889f14dca4f0a728a6f6e44eb87659f0b0d839b0019bac3f84c37",
+    "impronta": "fefc97af68f2e0e91b4041e78a81412ee8a881417877735b4f33572640a6d46c",
     "stato": "eseguito",
     "uscita": "[0, 2, 4, 6, 8]\n[9, 8, 7]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-collect-stringa": {
-    "impronta": "a996ddb119812741c0347bca8726105554f357285e96d7229eef53c77e1b6022",
+    "impronta": "c633542ecfc31388fcbe23a500fd84d85ccc769842742d09e26479e443a1013e",
     "stato": "eseguito",
     "uscita": "Rust oaic Anna, Marco",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-collect-result": {
-    "impronta": "6fbfe9a69923a597ba66b0f7b12e17e09b4ff031eaf2fc310449830cad741571",
+    "impronta": "28750f8a48c7dd5f8bbfc27d5beab9d1b91aa3a2c49a33652ebc3bd5dd42ca9b",
     "stato": "eseguito",
     "uscita": "Ok([1, 2, 3])\nErr(ParseIntError { kind: InvalidDigit })",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-closure-fn": {
-    "impronta": "b75b1c24bfb6841b089d26cbf9ab46d82308a756c8cb0d228c807bc4321ff70a",
+    "impronta": "848359169dae62fbce4a6f9d2166282c9d1825aa52877fdfc7815cb9c7cce74f",
     "stato": "eseguito",
     "uscita": "15\n2 addio",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.iter-implementa": {
-    "impronta": "414028d876bcdac7b7605bbc5b9b955b0f7a5d4b398c26767d6c17646251b501",
+    "impronta": "ac40338751e7ea4f44eb5655162d87aab5f93e21fb526cbba93a29422436baee",
     "stato": "eseguito",
     "uscita": "[10, 20, 30, 40] / 100",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.box-valore": {
-    "impronta": "4778f9f36e27fe970241aade2ec35b78d4d3c20acd961089abe80ab2ea016a67",
+    "impronta": "644e10e154cd53a1ed8ec46df74e95fb813e8931e6852049f4359cc0c837eaea",
     "stato": "eseguito",
     "uscita": "43\n1000",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.box-ricorsivo": {
-    "impronta": "0ff94d7a7236363db98130ef95310a728557a6672b5954b673bf24be9e3fbf77",
+    "impronta": "ad55a05679a9a29d850eeaa5c59f93beb159266219608cb127435350d08fff5a",
     "stato": "eseguito",
     "uscita": "3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rc-condiviso": {
-    "impronta": "ec2644829bb0de9fee54cd5ffddafb02d61a3684b844b1dee475fef717a4b1a1",
+    "impronta": "0d5b380dfb5f5e81994c3e7d92d2a72d022db8cc064b0201b0e4e2b03c9aff9a",
     "stato": "eseguito",
     "uscita": "2\n3\n2 Anna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.refcell-mutabilita": {
-    "impronta": "d02681f0072dc4ab29dea187d181090d85d8d1038debdb870a60bc3855a65954",
+    "impronta": "a0bf241f14cc21ae33c8be03279de0f3a9df9a1760286ccf25b5ae164cb9e278",
     "stato": "eseguito",
     "uscita": "[1, 2, 3] 3",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.refcell-errore-runtime": {
-    "impronta": "aa8f3732d52ea33c17d542d1041123606e463dedf85ef4155a7d8d41f555494b",
+    "impronta": "1d77c4cf69a54a70871cb94b4a5bae301d75849d5c0b352f18f7132a373e08a4",
     "stato": "eseguito",
-    "uscita": "thread 'main' (1572) panicked at voce.rs:5:24:\nRefCell already borrowed\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "thread 'main' (376) panicked at voce.rs:5:24:\nRefCell already borrowed\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.rc-refcell": {
-    "impronta": "2dc05ede9bfc7aac40a93532d8c2f92b2c4d75267d448bc61917681806cbdf5a",
+    "impronta": "7dca7ccdb08685a90b0e71e301a87e35451cbe453f1d67df56a4a6013db42f4b",
     "stato": "eseguito",
     "uscita": "[\"pane\", \"latte\"]",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.weak-genitore": {
-    "impronta": "da5c3205b4cc048cbddf5b5a456993f7973335155eccfef5eb207bed4cf05b05",
+    "impronta": "3e3a5c9fc6a5598bf4f3b05057cb092f4428a6674d5276a5214ca6ad609848c7",
     "stato": "eseguito",
     "uscita": "Some(\"radice\")\n1 1",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.cow-str": {
-    "impronta": "09dea422f5204cdb50e472dec199ff807ff1cdea47819096d7299c8a273ec464",
+    "impronta": "a7040085099927baeb10ef8cbb46630b6979cbecd43c2a86e0fd28c420e0a8b5",
     "stato": "eseguito",
     "uscita": "ciao\nciao_mondo\ntrue",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.cell-contatore": {
-    "impronta": "22c3eac0f21a8d66dfaf13909135c705bf9e14e139394f1ff064ef77085df33a",
+    "impronta": "145d337c1d60c9eab829045dd902ad2857e6ba6e07f527d08f9181a11dc7ed81",
     "stato": "eseguito",
     "uscita": "2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.deref-implementa": {
-    "impronta": "09e98d3abfacad6005ab4fed7ad3cd9c16b55d1e7afa7ce467ff9f522f6dcb5d",
+    "impronta": "e943afff14dd6dfbf825ab09c076195f26f7a01ac0e8945a792b99e9f29f37bb",
     "stato": "eseguito",
     "uscita": "4 ciao",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-rules-base": {
-    "impronta": "e0e1bbe5a98e29d3fb2cea65f565bc6bdef7d3086c5657257c21ae26197dac43",
+    "impronta": "7e41dbf8332c4548e5357be519aeecbcc9501294c5f7b8e0a34bd7a762d0c0de",
     "stato": "eseguito",
     "uscita": "Ciao, Anna!\nCiao, 5!",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-rules-ripetizione": {
-    "impronta": "239cf65f77a8f14e23bf47a5824bd547b1e579593e45a449063b0342034b489b",
+    "impronta": "5ea4dd992474ad0fa14152b25e77e1d45cb38fc521c94790d11e242e43bd6712",
     "stato": "eseguito",
     "uscita": "9",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-rules-mappa": {
-    "impronta": "fe89813c0fdbd77c2926b299f6fda52b599276ee8a915b100d37b0df727f6eac",
+    "impronta": "7f9d20f0d2c3f37f237fb5bc148fa8398417b80b7a5630d3c6f834ed96b93534",
     "stato": "eseguito",
     "uscita": "24",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-write": {
-    "impronta": "5c812af31114d0e30003af489d43a3a8b540e67b9f2fab45bd442c3990dead91",
+    "impronta": "8bdece239b5d171806472d1e3c3d33d48e23b7f805e55cc6185feedbad78520b",
     "stato": "eseguito",
     "uscita": "1-2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-todo": {
-    "impronta": "a2b825f8d6f4ace7b173a597e11840d62ea1adb2a314d759ac1ad9c011e4aad0",
+    "impronta": "30044a004eedac44588a72a948d96aa17e042546e6f00e3c8b4f902237b4ddf5",
     "stato": "eseguito",
-    "uscita": "prima\nthread 'main' (30304) panicked at voce.rs:2:5:\nnot yet implemented: regole dello sconto per 100\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "uscita": "prima\nthread 'main' (11496) panicked at voce.rs:2:5:\nnot yet implemented: regole dello sconto per 100\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-unreachable": {
-    "impronta": "5764bc1a0abb6517e09b724ef5caa46a9bbcf8004c42f3729d8731c4e00cedc6",
+    "impronta": "a889b23cff6923e9cc588f041bab56afbf8750b404451d8e305952d0f63ba02a",
     "stato": "eseguito",
     "uscita": "mercoledì",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-include-str": {
-    "impronta": "4bbaaf9b2f1ce85ff669239ac2fcd9c3bc5309be825d3cd3dd350719e206e624",
+    "impronta": "1b85322b1461582581f69aa49522b56bff68725a1788a058b6a4dee4442535d3",
     "stato": "eseguito",
     "uscita": "2\nAnna",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-stringify": {
-    "impronta": "12f8ba674cbb1dc04f9eac13f46323549a01a6a8a1a51e54e6b203879eb7fd9f",
+    "impronta": "f5090b29ee9997301ca7da780def9c39011ddc736839c460338d209298a31f34",
     "stato": "eseguito",
     "uscita": "2 + 3 * 4 = 14\nversione 1.2",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   },
   "rust.macro-derive-serde": {
-    "impronta": "d43fcdda99f09541f0fdc8b473076a47c887245da07dcabbf91e7f1d3a573622",
+    "impronta": "5b562f619e02260ef711ec8407282b8e15e80e6f7a6565ce47c645ec192c2bbb",
     "stato": "eseguito",
     "uscita": "{\"nome\":\"Anna\",\"eta\":36}",
     "strumento": "Rust 1.100.0 (cargo)",
-    "adattatore": "rust/2",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-stdin-righe": {
+    "impronta": "2e78521bdb5bc11c4a7c943eeaba11f8e41f73c36c3a963ce8882384c393ba11",
+    "stato": "eseguito",
+    "uscita": "ciao Anna\nciao Marco\nciao Giulia",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-stdin-tutto": {
+    "impronta": "e06fc50c64ed55dae50c740679e5df87a1111ddf722d5c113ab0c196c276c851",
+    "stato": "eseguito",
+    "uscita": "2 righe\n3 parole",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-stdin-numeri": {
+    "impronta": "a1ca8df475fbbd0ba224d02f9da30ea30084cb48e3e63591e7c2af1b76362d05",
+    "stato": "eseguito",
+    "uscita": "7\n60 30",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-print-flush": {
+    "impronta": "0215a19c44fa3e8dd35057d6402e2af2631ae79ed436685daf892190d94f124d",
+    "stato": "eseguito",
+    "uscita": "Elaboro... fatto",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-stdout-buffer": {
+    "impronta": "0aab3617fdcc6dd487f0b85a6d472d743eb34037e5b79309290b1476fe13c376",
+    "stato": "eseguito",
+    "uscita": "riga 1\nriga 2\nriga 3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-seek": {
+    "impronta": "27adf2fce2839287defba8f1b5f38c1efc715315e3cebe5e7bd43190d65b8af9",
+    "stato": "eseguito",
+    "uscita": "E\nI\n9",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-letture-blocchi": {
+    "impronta": "79a528ea0227363ec6b0ed9a14522eefcf3fb97fc3c8b364385e712ad3dfee31",
+    "stato": "eseguito",
+    "uscita": "abcd\nefgh\nij",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-read-exact": {
+    "impronta": "b2239c6d5450109c349e0da77bca705b336a5e97a8ad851e689d77b1558c5f36",
+    "stato": "eseguito",
+    "uscita": "file troppo corto",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-byte-numeri": {
+    "impronta": "09fb8d3a8c1e905f40ba9bc7f3a914a37a44c799e3e0b98325700e6f0eef2514",
+    "stato": "eseguito",
+    "uscita": "7 1000 6",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-set-len": {
+    "impronta": "542e2ba8de48b6ffc05b25ea2862e10d65e27310f9faa2e4596ca72987e7d766",
+    "stato": "eseguito",
+    "uscita": "uno due\n0 byte",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-copy": {
+    "impronta": "19de336dea8a479bbe9870c2124d4cfb34d33ce3ef47533665352b3b9d781a8d",
+    "stato": "eseguito",
+    "uscita": "12 byte copiati",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-cursor": {
+    "impronta": "110093b4accff1eaf56aa8e7a593de8732c903fc892a88c5a0b64f5c9c329900",
+    "stato": "eseguito",
+    "uscita": "4 [0, 1, 2, 3]\n[1, 2]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-scrivi-stringa": {
+    "impronta": "c726d3bb6c6d907e4734eee64759115ebe48999f0056c39ed0e0a6b1ed17d7ec",
+    "stato": "eseguito",
+    "uscita": "\"uno\\ndue-2\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-errore-kind": {
+    "impronta": "29c15ec2a438f05cc1b512eac3b32eafe23dcae2f6eb9f49d22e63a2b1b9ade5",
+    "stato": "eseguito",
+    "uscita": "InvalidData: età non valida: abc\n42",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-ultime-righe": {
+    "impronta": "0ff9033fc1c58a65aa54764b444ddf62f14c547f8de5ebe8f91bb3e5abb0587c",
+    "stato": "eseguito",
+    "uscita": "[\"riga 8\", \"riga 9\", \"riga 10\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-codifica": {
+    "impronta": "c985513d69e3f1208cbf9a18c4a73f4595af34b8066ed6b59eab73ea48cde629",
+    "stato": "eseguito",
+    "uscita": "true\ncittà di Roma",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
+    "quando": "2026-12-05"
+  },
+  "rust.io-bom": {
+    "impronta": "5e9e472e5c25f9c0dd0dfeb43b45cc35fe5cee26718b1aaae11dd44e75e45865",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/3",
     "quando": "2026-12-05"
   }
 }

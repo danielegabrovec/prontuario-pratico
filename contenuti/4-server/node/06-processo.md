@@ -267,7 +267,7 @@ Premi ancora per uscire
 Ciao
 ```
 
-## Cartella di lavoro corrente {#cwd}
+## Sapere la cartella di lavoro corrente {#cwd}
 sintassi: process.cwd() · process.chdir(percorso)
 cosa: `cwd` dà la cartella da cui è stato lanciato il programma, base dei percorsi relativi; `chdir` la cambia.
 cerca: cwd chdir cartella corrente lavoro working directory pwd percorsi relativi
@@ -326,7 +326,7 @@ Promise.reject(new Error('rete assente'))
 Promessa rifiutata: rete assente
 ```
 
-## Informazioni sul processo e sul computer {#info-sistema}
+## Leggere pid, memoria e processori {#info-sistema}
 sintassi: process.pid · process.memoryUsage() · os.cpus() · os.totalmem()
 cosa: Numero del processo, memoria usata, processori e memoria totale: utili per diagnostica e log.
 cerca: pid memoryUsage os cpus totalmem hostname uptime risorse memoria diagnostica

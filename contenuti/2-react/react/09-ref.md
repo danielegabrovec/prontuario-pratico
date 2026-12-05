@@ -54,7 +54,7 @@ export default function Cerca() {
 sintassi: const conteggio = useRef(0)  ·  conteggio.current += 1
 cosa: Un ref conserva un valore tra un disegno e l’altro, ma cambiarlo non ridisegna il componente.
 cerca: useRef valore mutabile contatore silenzioso istanza variabile persistente senza render
-livello: medio
+livello: base
 
 Se il valore va mostrato nella pagina, deve stare nello stato.
 
@@ -98,7 +98,7 @@ export default function Clic() {
 sintassi: timer.current = setTimeout(…)  ·  clearTimeout(timer.current)
 cosa: L’identificatore di un timer serve per annullarlo ma non per disegnare: tienilo in un ref, non nello stato.
 cerca: setTimeout clearTimeout id timer annullare allarme ref interval fermare
-livello: medio
+livello: base
 
 ```jsx
 import { useRef, useState } from 'react'
@@ -167,7 +167,7 @@ export default function Fondo() {
 sintassi: ref={(el) => { mappa.set(chiave, el); return () => { mappa.delete(chiave) } }}
 cosa: Non puoi chiamare `useRef` dentro `map`: usa una funzione come ref che salva ogni elemento in una `Map`.
 cerca: lista di ref map ref multipli elenco callback ref array elementi Map
-livello: avanzato
+livello: medio
 da: React 19
 
 In React 19 la funzione ref può restituire una pulizia, eseguita quando l’elemento sparisce.
@@ -194,7 +194,7 @@ export default function Elenco() {
 sintassi: ref={(elemento) => { … }}
 cosa: Il ref può essere una funzione che React chiama quando l’elemento compare: utile per reagire subito all’arrivo dell’elemento.
 cerca: callback ref funzione ref useCallback elemento compare misura mount
-livello: avanzato
+livello: medio
 
 Avvolgila in `useCallback` per non farla richiamare a ogni disegno.
 
@@ -214,7 +214,7 @@ export default function Altezza() {
 sintassi: function Campo({ ref }) { … <input ref={ref} /> }
 cosa: In React 19 `ref` è una prop normale dei componenti funzione: il genitore la passa e il figlio la inoltra all’elemento.
 cerca: ref prop forwardRef figlio componente passare ref React 19 inoltrare
-livello: medio
+livello: base
 da: React 19
 vedi: tsx.ref-come-prop, react.ref-handle
 
@@ -242,7 +242,7 @@ export default function Modulo() {
 sintassi: useImperativeHandle(ref, () => ({ metodo }))
 cosa: Invece di dare al genitore l’intero elemento DOM, esponi solo i metodi che vuoi, con nomi tuoi.
 cerca: useImperativeHandle esporre metodi API imperativa ref genitore svuota focalizza
-livello: avanzato
+livello: medio
 
 Si usa di rado: prima prova con props e stato.
 
@@ -286,7 +286,7 @@ export default function Anteprima() {
 sintassi: elemento.current.contains(e.target)
 cosa: Un ascoltatore su `document` controlla con `contains` se il clic è dentro l’elemento; se no, chiude il menu.
 cerca: click outside fuori chiudere menu popup contains mousedown dropdown
-livello: medio
+livello: base
 
 ```jsx
 import { useEffect, useRef, useState } from 'react'

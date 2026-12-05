@@ -9,7 +9,7 @@ sintassi: <Suspense fallback={<Attesa />}>…</Suspense>
 cosa: Se un figlio non è pronto (dati con `use`, componente `lazy`), `Suspense` mostra il `fallback` al suo posto e il resto della pagina resta visibile.
 cerca: Suspense fallback attesa caricamento skeleton sospeso loading boundary
 concetto: web.caricamento
-livello: medio
+livello: base
 vedi: react.lazy-componente, react.use-promessa
 
 Il fallback sostituisce solo il contenuto dentro il `Suspense`, non l’intera pagina.
@@ -152,7 +152,7 @@ export default function App() {
 sintassi: const valore = use(promessa)
 cosa: `use(promessa)` restituisce il valore quando la promessa è risolta; finché non lo è, sospende il componente e il `Suspense` più vicino mostra il fallback.
 cerca: use promise React 19 promessa leggere valore sospende hook async
-livello: medio
+livello: base
 vedi: react.use-promessa-stabile, react.use-try
 
 Passa la promessa come prop o creala una volta sola: non crearla a ogni disegno.
@@ -177,7 +177,7 @@ export default function Gruppi() {
 sintassi: function leggi(url) { …cache.get(url) }
 cosa: Una promessa nuova a ogni disegno fa ripartire l’attesa all’infinito: una piccola `Map` restituisce sempre la stessa promessa per lo stesso indirizzo.
 cerca: cache promessa stabile Map use nuova ogni render loop infinito fetch memoria
-livello: avanzato
+livello: medio
 vedi: react.use-promessa
 
 Per un’app vera usa una libreria con cache (TanStack Query, SWR) o il caricamento del framework.
@@ -197,7 +197,7 @@ export function leggi(url) {
 sintassi: use(promessa)  ·  use(Contesto)
 cosa: `use` accetta una promessa o un contesto: nel secondo caso fa quello che fa `useContext`, ma con meno limiti sul punto in cui lo chiami.
 cerca: use promessa contesto useContext differenza hook leggere risorsa
-livello: avanzato
+livello: medio
 vedi: react.contesto-use
 
 ```jsx
@@ -256,7 +256,7 @@ export default function Elenco() {
 sintassi: startTransition(() => setPromessa(carica(…)))
 cosa: Se cambi la promessa dentro `startTransition`, React tiene la schermata vecchia finché la nuova non è pronta, invece di tornare al fallback.
 cerca: startTransition Suspense transizione fallback evitare nuova promessa aggiornare dati
-livello: avanzato
+livello: medio
 vedi: react.transizione-lista, react.suspense-base
 
 ```jsx

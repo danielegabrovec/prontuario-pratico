@@ -31,7 +31,7 @@ cerca: ipcMain.handle ricevere richiesta canale risposta invoke gestore async No
 concetto: web.comunicazione-nativa
 livello: base
 ex: pl:framework-web/fw-electron-htmx#3
-vedi: electron.ipc-invoke, electron.ipc-errori
+vedi: electron.ipc-invoke, electron.ipc-errori, tauri.comando-minimo
 
 Il valore restituito, anche da una funzione `async`, arriva alla pagina come Promise. Un canale può avere un solo `handle`.
 
@@ -53,7 +53,7 @@ cosa: Manda una richiesta al processo principale e restituisce una Promise con l
 cerca: ipcRenderer.invoke richiesta risposta promise await chiamare main preload canale
 concetto: web.comunicazione-nativa
 livello: base
-vedi: electron.ipc-handle, electron.context-bridge
+vedi: electron.ipc-handle, electron.context-bridge, tauri.invoke-ts
 
 Si usa nel preload, dentro una funzione esposta con `contextBridge`: la pagina non vede mai `ipcRenderer`.
 

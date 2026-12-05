@@ -212,7 +212,7 @@ Roma #note
 sintassi: fetch(url, { signal: AbortSignal.timeout(millisecondi) })
 cosa: Se il server non risponde entro il tempo indicato la richiesta viene interrotta con un errore `TimeoutError`.
 cerca: timeout AbortSignal.timeout tempo massimo attesa lenta server bloccato signal interrompere
-concetto: asincrono.timeout
+concetto: rete.timeout
 livello: medio
 vedi: node.fetch-annulla, dom.fetch-timeout
 
@@ -244,7 +244,7 @@ cosa: Un `AbortController` interrompe la richiesta quando vuoi tu, per esempio q
 cerca: abort AbortController annullare interrompere cancel signal richiesta AbortError
 concetto: asincrono.annulla
 livello: medio
-vedi: node.fetch-timeout
+vedi: node.fetch-timeout, js.abort-controller
 
 ```js
 import { createServer } from 'node:http'
@@ -352,7 +352,7 @@ server.close()
 4 byte salvati
 ```
 
-## Una richiesta GET con node:http {#http-get}
+## Fare una richiesta GET con node:http {#http-get}
 sintassi: http.get(url, (risposta) => {})
 cosa: Il modulo `node:http` è l’API di base per HTTP in Node, più vecchia di `fetch`: la risposta è uno stream da leggere a pezzi.
 cerca: http.get request callback risposta statusCode headers data end stream basso livello
@@ -381,7 +381,7 @@ const server = http.createServer((richiesta, risposta) => risposta.end('ciao')).
 200 ciao
 ```
 
-## Una richiesta POST con node:http {#http-richiesta}
+## Fare una richiesta POST con node:http {#http-richiesta}
 sintassi: http.request(url, { method, headers }, callback)
 cosa: `request` restituisce un oggetto da cui scrivi il corpo con `end(dati)`; la funzione riceve la risposta.
 cerca: http.request POST end write corpo headers method richiesta basso livello

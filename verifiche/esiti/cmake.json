@@ -769,7 +769,7 @@
   "cmake.test-esegui": {
     "impronta": "d0ccf94f00028c3b81737efb94fc088c2c7e538c5effcb5ed424f3cfa9634341",
     "stato": "eseguito",
-    "uscita": "Test project <tmp>/build\n    Start 1: somma\n1/1 Test #1: somma ............................   Passed    0.03 sec\n\n100% tests passed out of 1\n\nTotal Test time (real) =   0.04 sec",
+    "uscita": "Test project <tmp>/build\n    Start 1: somma\n1/1 Test #1: somma ............................   Passed    0.04 sec\n\n100% tests passed out of 1\n\nTotal Test time (real) =   0.06 sec",
     "strumento": "Bash 5.3.15 (Git for Windows)",
     "adattatore": "bash/1",
     "quando": "2026-12-05"

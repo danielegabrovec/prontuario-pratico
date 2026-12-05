@@ -358,7 +358,7 @@ CIAO RETE
 ## Chiamare un’API con requests {#requests-get}
 sintassi: requests.get(url, params={…}, timeout=secondi)
 cosa: `requests` è la libreria esterna più usata per l’HTTP: più semplice di `urllib`, con `.json()` e `raise_for_status()` pronti.
-cerca: requests get post api http libreria esterna pip raise_for_status json ModuleNotFoundError
+cerca: requests get api http libreria esterna pip raise_for_status json ModuleNotFoundError rest
 concetto: rete.get
 livello: base
 prova: fermo

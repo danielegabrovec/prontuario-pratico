@@ -118,7 +118,7 @@ export default function Gruppi() {
 sintassi: setCampi({ ...campi, [e.target.name]: e.target.value })
 cosa: Tieni tutti i campi in un oggetto e usa `name` come chiave: un solo gestore serve ogni campo.
 cerca: più campi oggetto name chiave computata un gestore stato unico modulo
-livello: medio
+livello: base
 vedi: react.stato-oggetto
 
 Le parentesi quadre `[e.target.name]` usano il valore di `name` come nome della chiave.
@@ -233,7 +233,7 @@ export default function Aggiungi() {
 sintassi: <input ref={campo} />  ·  campo.current.value
 cosa: Senza `value` il campo tiene il testo da solo: lo leggi solo quando serve, con un ref, ad esempio all’invio.
 cerca: uncontrolled ref current value input DOM leggere senza stato
-livello: medio
+livello: base
 vedi: react.ref-dom
 
 Va bene per moduli semplici; per validare mentre scrivi serve un campo controllato.
@@ -260,7 +260,7 @@ export default function Ricerca() {
 sintassi: new FormData(e.currentTarget)
 cosa: `FormData` raccoglie tutti i campi con un `name` in un colpo; `Object.fromEntries` li trasforma in un oggetto.
 cerca: FormData fromEntries campi name modulo oggetto raccogliere non controllati
-livello: medio
+livello: base
 
 Le caselle non spuntate non compaiono in `FormData`.
 
@@ -416,7 +416,7 @@ export default function Iscrizione() {
 sintassi: aria-invalid={…} aria-describedby={id}
 cosa: Collega il messaggio d’errore al campo con `aria-describedby` e segna il campo con `aria-invalid`.
 cerca: accessibilità aria-describedby aria-invalid errore screen reader messaggio campo
-livello: avanzato
+livello: medio
 
 ```jsx
 import { useId, useState } from 'react'
@@ -429,6 +429,33 @@ export default function Nome() {
     <>
       <input value={nome} onChange={(e) => setNome(e.target.value)} aria-invalid={Boolean(errore)} aria-describedby={idErrore} />
       <small id={idErrore}>{errore}</small>
+    </>
+  )
+}
+```
+
+## Scelta multipla con select multiple {#form-select-multiplo}
+sintassi: <select multiple value={array} onChange={…}>
+cosa: Con `multiple` il `value` della `select` è un array; nel gestore leggi le opzioni scelte con `e.target.selectedOptions` e le converti in un array di testi.
+cerca: select multiple selectedOptions più opzioni scelta multipla array value selezione
+livello: medio
+prova: esegui
+vedi: react.form-select, jsx.opzioni-map
+
+Passare un testo invece di un array a una `select multiple` fa comparire un avviso in console.
+
+```jsx
+import { useState } from 'react'
+
+export default function Gruppi() {
+  const [scelti, setScelti] = useState(['Amici'])
+  const cambia = (e) => setScelti(Array.from(e.target.selectedOptions, (o) => o.value))
+  return (
+    <>
+      <select multiple value={scelti} onChange={cambia} aria-label="Gruppi">
+        {['Famiglia', 'Amici', 'Lavoro'].map((g) => <option key={g}>{g}</option>)}
+      </select>
+      <p>{scelti.join(', ')}</p>
     </>
   )
 }

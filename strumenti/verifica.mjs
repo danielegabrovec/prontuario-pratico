@@ -274,7 +274,7 @@ await blocco('strutture', 'Ogni area, catalogo e argomento', async () => {
       const pr = document.querySelector('#principale')
       const r = { ...x, vuota: !!pr.querySelector('.vista-vuota'), h1: pr.querySelector('h1')?.textContent.trim() ?? '' }
       if (x.tipo === 'area') r.n = pr.querySelectorAll('.vista-area .carta-cat').length
-      else if (x.tipo === 'cat') { r.n = pr.querySelectorAll('.lista-argomenti > li').length; r.voci = pr.querySelector('.numeri b')?.textContent ?? '' }
+      else if (x.tipo === 'cat') { r.n = pr.querySelectorAll('.argomenti-cat > .lista-argomenti > li').length; r.voci = pr.querySelector('.numeri b')?.textContent ?? '' }
       else {
         r.n = pr.querySelectorAll('.vista-argomento tr.riga').length
         r.conteggio = pr.querySelector('.quante-viste')?.textContent ?? ''

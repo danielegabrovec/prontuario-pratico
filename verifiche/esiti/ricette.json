@@ -72,11 +72,11 @@
     "quando": "2026-12-05"
   },
   "ricette.dati-csharp-json": {
-    "impronta": "7588a76d8ff970171d8fed92c000c85335fe17ade8fec707ed7cf7d06653707d",
+    "impronta": "a1c2e017f32821d9b7e8fb5498760ba1e27b212e415c38dc9a52aa2334b4e1a4",
     "stato": "eseguito",
     "uscita": "All'avvio: 0 contatti\nRiaperta: 3 contatti, nuovo id 4\n  1 Anna Bianchi (Roma) *\n  2 Marco Conti (Bologna)\n  4 Sara Bruni (città sconosciuta)\nNel file: \"contatti\": [",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "ricette.dati-esporta-importa": {
@@ -104,11 +104,11 @@
     "quando": "2026-12-05"
   },
   "ricette.db-csharp-crud": {
-    "impronta": "c8c683e31d7d5fe5b8f3da3f75b92f0809f3c22cadda6e08799411f158ebd1f3",
+    "impronta": "771490341143f3dc2bc1824c17308e24255011af8c538d1521763ed28774196a",
     "stato": "eseguito",
     "uscita": "Nuovo id: 4\nId 2: Contatto { Id = 2, Nome = Marco, Cognome = Conti, Email = marco@example.com, Citta = Milano }\nA Milano: Marco, Luca\nAggiornati: 1\nEliminati: 1\nEmail già usata\n  2 Marco Conti marco@example.com Bologna\n  3 Luca Ferri luca@example.com Milano\n  4 Davide Marini (senza email) Roma",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "ricette.db-c-crud": {
@@ -208,11 +208,11 @@
     "quando": "2026-12-05"
   },
   "ricette.file-csv-report-cs": {
-    "impronta": "9886319a14c8b4eedd6ae4674b3097dcbf4e3bf0de1cc4b977fc9e74f176d260",
+    "impronta": "f7db6c37deca5c174a4a1f8ba262f8a98c08cdddcfcc5166067712a1b2463bc0",
     "stato": "eseguito",
     "uscita": "Lette 8 righe\nNota di Davide: Ufficio: via Roma 1, \"scala B\"\nValidi: 7, minuti: 78\n  Milano: 2 contatti, 31 minuti\n  Torino: 1 contatti, 25 minuti\n  Roma: 2 contatti, 19 minuti\n  Napoli: 1 contatti, 3 minuti\n  (nessuna): 1 contatti, 0 minuti\nScartata la riga 8: minuti non validi «n.d.»",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "ricette.file-unisci-log": {
@@ -336,11 +336,11 @@
     "quando": "2026-12-05"
   },
   "ricette.api-csharp-minimal": {
-    "impronta": "1a43960bf2e307111c08ca4bd470ad6f2ea5f3cdba8f5a5771b581d02a58692e",
+    "impronta": "72b3f3144925633916fcbeb8f30c0291ac66f2e973c86711a659fbd88fc1b1a7",
     "stato": "eseguito",
     "uscita": "GET /contatti?citta=Milano -> 200 [{\"id\":2,\"nome\":\"Marco\",\"citta\":\"Milano\"}]\nPOST /contatti -> 201 {\"id\":4,\"nome\":\"Luca\",\"citta\":\"Milano\"}\n  Location: /contatti/4\nGET /contatti/4 -> 200 {\"id\":4,\"nome\":\"Luca\",\"citta\":\"Milano\"}\nDELETE /contatti/3 -> 204\nGET /contatti/3 -> 404 {\"errore\":\"Contatto 3 inesistente\"}\nPOST /contatti -> 422 {\"errore\":\"Serve il nome\"}\nRimasti: Anna (Roma), Marco (Milano), Luca (Milano)",
     "strumento": ".NET SDK 10.0.404",
-    "adattatore": "csharp/2",
+    "adattatore": "csharp/3",
     "quando": "2026-12-05"
   },
   "ricette.api-errori-json": {
@@ -826,7 +826,7 @@
   "ricette.prestazioni-misura-js": {
     "impronta": "dc43e4bde752777b5cc572468d049296b5763b0d315bba9b4ddcb136fcf27e62",
     "stato": "eseguito",
-    "uscita": "array.includes: mediana 3.080 ms, trovati 1000\nset.has:        mediana 0.030 ms, trovati 1000\nil Set è più veloce: true",
+    "uscita": "array.includes: mediana 5.498 ms, trovati 1000\nset.has:        mediana 0.036 ms, trovati 1000\nil Set è più veloce: true",
     "strumento": "Node 24.22.3",
     "adattatore": "js/1",
     "quando": "2026-12-05"
@@ -834,7 +834,7 @@
   "ricette.prestazioni-misura-python": {
     "impronta": "8ae9258eb1cb42eb7d429f39e27dc75268b4155e79ae81ef60df464c93f26618",
     "stato": "eseguito",
-    "uscita": "concatenazione con +=:  64.1 µs\njoin:                   3.0 µs\nin lista: 15.470 µs, in set: 0.014 µs, il set è più veloce: True",
+    "uscita": "concatenazione con +=:  113.2 µs\njoin:                   3.8 µs\nin lista: 27.767 µs, in set: 0.027 µs, il set è più veloce: True",
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
@@ -922,7 +922,7 @@
   "ricette.progetto-typescript-node": {
     "impronta": "57700e24ead4c5c460986ae384289b3a11db3358254b9614963484135bcb800a",
     "stato": "eseguito",
-    "uscita": "✔ raggruppa i nomi per città (1.2911ms)\n✔ chi non ha città finisce in «sconosciuta» (0.0949ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5.3454",
+    "uscita": "✔ raggruppa i nomi per città (1.1317ms)\n✔ chi non ha città finisce in «sconosciuta» (0.1385ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 7.963",
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"

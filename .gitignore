@@ -23,3 +23,14 @@ desktop.ini
 Thumbs.db
 *.db
 .env
+
+# ondata 7: ambienti pesanti delle prove (si ricreano: vedi _lavoro/PROVE-DOCUMENTI.md)
+strumenti/prova-ambiente/python/.pip-cache/
+strumenti/prova-ambiente/rust-doc/target/
+strumenti/prova-ambiente/java/lib/
+strumenti/prova-ambiente/java/.m2/
+strumenti/prova-ambiente/nuget/
+strumenti/prova-ambiente/nuget-precarica/obj/
+strumenti/prova-ambiente/go-cache/
+strumenti/prova-ambiente/mongo-bin/
+strumenti/prova-ambiente/.tipi/

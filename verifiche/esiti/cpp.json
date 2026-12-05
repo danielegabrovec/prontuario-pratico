@@ -871,7 +871,7 @@
   "cpp.data-adesso": {
     "impronta": "61ac7064709cdb03c8851205729503721a283c6e7d71b784cc8379f9cb95fd7d",
     "stato": "eseguito",
-    "uscita": "oggi è 2026-12-05\nora UTC 17:40",
+    "uscita": "oggi è 2026-12-05\nora UTC 21:23",
     "strumento": "GCC 16.2.0",
     "adattatore": "cpp/1",
     "quando": "2026-12-05"
@@ -3102,6 +3102,262 @@
     "impronta": "21700630bec6ced5d8c35557e18054e67a98b9d7cd39bbac823974a0b71934e0",
     "stato": "eseguito",
     "uscita": "costruito\ncopia\nsposta\ncostruito",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-cin-righe": {
+    "impronta": "4acc67cb95beef18aabd454be88a146535516c44aa09b13c8a35d640844f1848",
+    "stato": "eseguito",
+    "uscita": "1: Anna\n2: Marco\n3: Giulia\n3 righe",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-cin-numeri": {
+    "impronta": "bff05284a4211e78c12113d484c456150a17fa372c0ac441896f6d9bbe8d59e5",
+    "stato": "eseguito",
+    "uscita": "6 numeri, somma 59",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-cin-tutto": {
+    "impronta": "e3cca9aad6c8083d916f7dca5251b406d812c96fb1e4547babb85df28df7fc59",
+    "stato": "eseguito",
+    "uscita": "12 caratteri, 3 parole",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-cin-errore": {
+    "impronta": "7a6e9b702a7d8e85e2d908c25f9a5934b018b25539d26dc1e25fcacb40cc4cbb",
+    "stato": "eseguito",
+    "uscita": "dato non valido, scartato\nletto 42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-cin-ws": {
+    "impronta": "272fa9dca52b7a4862b0714c3acbc8ba306a392e6d1b1903b8ba228c690da59f",
+    "stato": "eseguito",
+    "uscita": "42: Ciao mondo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-sync-stdio": {
+    "impronta": "c1424e169bbfcd6f6d8e6835e247cc12f2dc2efabfd9352b337c51c901f59212",
+    "stato": "eseguito",
+    "uscita": "21",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-csv-getline": {
+    "impronta": "8517e5f11d96eca99b73aadea43fbce81e1856ca8c9b2343400b07d2fd93771c",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi ha 34 anni\nMarco Conti ha 40 anni",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-stringstream": {
+    "impronta": "b1fc9f2b676a51a5d9eca7bb31d630ee9c4bbc378ff840a8bdbf191129f211a5",
+    "stato": "eseguito",
+    "uscita": "uno\ndue\n8 caratteri",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-istringstream": {
+    "impronta": "0cb4454fc48e3ce54390146764f2ff783bb5ea2b87794e1b92cef081989e50bb",
+    "stato": "eseguito",
+    "uscita": "Anna 34 1.72",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-setw": {
+    "impronta": "a6ec6cfa50d6f3e8867e400d8f1bf56537974d7a447a3a9e3e030c940c893c74",
+    "stato": "eseguito",
+    "uscita": "Anna       34\nMarco      41\n3.14\n00042",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-flush": {
+    "impronta": "63f0a7b69dbb6e9cac2fab7c324fe22c9b1110afa2db32692b3d6fa9659c30b1",
+    "stato": "eseguito",
+    "uscita": "prima: 0 byte\ndopo: 9 byte",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-stato-flusso": {
+    "impronta": "b1870770d309dad44d87502ed0d53c6089db38916a3010da0249768beea4544a",
+    "stato": "eseguito",
+    "uscita": "good=true fail=false eof=false\ngood=false fail=true eof=false",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-eccezioni-flusso": {
+    "impronta": "49e80519de91921bc0d2cf5544532d32274810c2e5eb2424c11ba0864a5400ac",
+    "stato": "eseguito",
+    "uscita": "apertura fallita",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-seekg-tellg": {
+    "impronta": "f108091172911d56ece39fd1ede0b527b5b391b4cf9a69544af7c5fcdc0362f5",
+    "stato": "eseguito",
+    "uscita": "4\n5\n9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fstream-aggiorna": {
+    "impronta": "60c11e746df49cb6932770b20ca0609a5566e693660f5021a1c3abd200329806",
+    "stato": "eseguito",
+    "uscita": "10 99 30",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-leggi-blocchi": {
+    "impronta": "3b87dcc617a0ad0db216a1b9cf59357bcf773eca19150280eb38f65b6297b2ea",
+    "stato": "eseguito",
+    "uscita": "blocco di 10 byte\nblocco di 10 byte\nblocco di 5 byte",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-redirect-cout": {
+    "impronta": "a70d32eb316ba1720632976833c00021c34d4e99296c390f14981e86ece028c8",
+    "stato": "eseguito",
+    "uscita": "scritto nel file",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-iteratori-flusso": {
+    "impronta": "3ae1331dbf2296261bc204bcb95d6f77722f89ebbccca6d10884b125314d5e3a",
+    "stato": "eseguito",
+    "uscita": "6 numeri, somma 108",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-byteswap": {
+    "impronta": "29b216e2b4394016bb321784b8787bf5eefa799b88b14fd17e21d40017de79ab",
+    "stato": "eseguito",
+    "uscita": "12 34 56 78",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-data": {
+    "impronta": "ad6231ce2f7f4349fce838925e3d52ec2d1a209522288b360d14f0f8db343374",
+    "stato": "eseguito",
+    "uscita": "24 ore prima",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-permessi": {
+    "impronta": "10b555da233cbe462387dda9d3c61cd822127e1f00e6e02681de25392762751f",
+    "stato": "eseguito",
+    "uscita": "sola lettura: true\nscrivibile: false\nscrivibile: true",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-spazio": {
+    "impronta": "351f27f85952bd7e1a0949fb9741fff68096f7e65d28b9fc4fda1521472fdae9",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\ntrue",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-cartella-esiste": {
+    "impronta": "402d64a08103cda5ab671cc4a39dfd255ac81c9595e3e69779ff77de51cdf3b5",
+    "stato": "eseguito",
+    "uscita": "dati true\nnota.txt false\nmanca false",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-dimensione-cartella": {
+    "impronta": "735bb6d0f3f40693ce6eb67b6bba875e27292699a73e8a22365d80b4865de652",
+    "stato": "eseguito",
+    "uscita": "150 byte",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-relativo": {
+    "impronta": "d3d9d0552b644329691c9700851446286856b6a460e86f2b6e14e780a78c0594",
+    "stato": "eseguito",
+    "uscita": "b/c.txt\n../b/c.txt",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-assoluto": {
+    "impronta": "93733a64db2832d63869cd8326d6db783816afb2c14f959d5ad0a86c40ae095a",
+    "stato": "eseguito",
+    "uscita": "false true\nnota.txt",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-estensione": {
+    "impronta": "3c977a557db0f5891191a517ff97f9c35d5d71e0c1d35fa5efe46c6322ac3527",
+    "stato": "eseguito",
+    "uscita": "dati/report.json\ndati/finale.txt\ndati/report",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-temp-nome": {
+    "impronta": "05a0c617468f093b27c6653167dce77b2eae914bf9d91deeb60b44179708334f",
+    "stato": "eseguito",
+    "uscita": "15 byte\nesiste ancora: false",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-atomico": {
+    "impronta": "bb38e050f52991d1adcfa216f4337e57df4b6b662b3f87c82113b1242a93e018",
+    "stato": "eseguito",
+    "uscita": "versione 2 false",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-tocca": {
+    "impronta": "97a5b5529532ffaf4c927821cfcf6bfe31a74defa66ebdfd754309aef8c59f8c",
+    "stato": "eseguito",
+    "uscita": "0 byte",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-noreplace": {
+    "impronta": "391c6d85140630ec8d0b0ac58293468acb9adfd970d5e666be497a99605b3e67",
+    "stato": "eseguito",
+    "uscita": "primo: creato\nsecondo: esiste già",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "cpp.io-fs-resize": {
+    "impronta": "380bdab65328daab7529ea7f989db04ca0f457edc445a098780bfe16155051b3",
+    "stato": "eseguito",
+    "uscita": "3\n5",
     "strumento": "GCC 16.2.0",
     "adattatore": "cpp/1",
     "quando": "2026-12-05"

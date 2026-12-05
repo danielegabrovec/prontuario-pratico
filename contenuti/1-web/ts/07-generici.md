@@ -50,7 +50,7 @@ console.log(testo, numero)
 ciao 5
 ```
 
-## Più parametri di tipo {#piu-parametri-tipo}
+## Usare più parametri di tipo {#piu-parametri-tipo}
 sintassi: function f<A, B>(a: A, b: B): [A, B]
 cosa: Una funzione generica può avere più segnaposto, ognuno dedotto in modo indipendente.
 cerca: più parametri tipo generics multipli A B coppia tuple generica <K, V>
@@ -75,7 +75,7 @@ sintassi: function trasforma<T, U>(elementi: T[], f: (e: T) => U): U[]
 cosa: `T` è il tipo degli elementi in ingresso e `U` quello dei risultati: il compilatore li ricava dalla callback.
 cerca: map generica trasformare array callback T U funzione ordine superiore
 concetto: lista.trasforma
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.callback
 
@@ -96,6 +96,7 @@ console.log(trasforma(['Anna', 'Marco'], (nome) => nome.length))
 sintassi: function filtra<T>(elementi: T[], condizione: (e: T) => boolean): T[]
 cosa: Restituisce un array dello stesso tipo di quello in ingresso, qualunque esso sia.
 cerca: filter generico filtra array condizione predicato T elementi
+concetto: lista.filtra
 livello: base
 prova: esegui
 vedi: ts.map-generica
@@ -116,7 +117,7 @@ sintassi: function f<T extends Tipo>(valore: T)
 cosa: Un vincolo dice che `T` deve essere almeno quel tipo: dentro la funzione puoi usarne le proprietà.
 cerca: constraint vincolo extends generics limitare tipi ammessi bound
 concetto: interfaccia.vincolo
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.vincolo-proprieta, ts.vincolo-violato
 
@@ -133,7 +134,7 @@ console.log(piuLungo('Anna', 'Giulia'), piuLungo([1, 2, 3], [4]))
 Giulia [ 1, 2, 3 ]
 ```
 
-## Vincolo su una proprietà {#vincolo-proprieta}
+## Vincolare un tipo generico a una proprietà {#vincolo-proprieta}
 sintassi: <T extends { id: number }>
 cosa: Chiede al tipo generico di avere certe proprietà ma ne conserva il tipo completo nel risultato.
 cerca: vincolo proprietà id generico trova per id oggetti con campo extends elenco
@@ -155,7 +156,7 @@ console.log(trovaPerId(contatti, 2)?.nome)
 Marco
 ```
 
-## Errore: il tipo non rispetta il vincolo {#vincolo-violato}
+## Capire l’errore sul vincolo non rispettato {#vincolo-violato}
 sintassi: funzione(argomento)
 cosa: Se l’argomento non soddisfa il vincolo di `T`, la chiamata non compila.
 cerca: errore vincolo generico non assegnabile constraint TS2345 extends violato
@@ -172,11 +173,11 @@ function piuLungo<T extends { length: number }>(a: T, b: T): T {
 piuLungo(10, 20)
 ```
 
-## Le chiavi di un tipo con keyof {#keyof}
+## Ricavare le chiavi di un tipo con keyof {#keyof}
 sintassi: keyof Tipo
 cosa: Produce l’unione dei nomi delle proprietà di un tipo, come tipi letterali di testo.
 cerca: keyof chiavi proprietà nomi unione tipo operatore key of
-livello: medio
+livello: base
 prova: esegui
 vedi: ts.chiave-generica, ts.ricetta-chiavi-oggetto
 
@@ -239,7 +240,7 @@ console.log(estrai(contatti, 'nome'), estrai(contatti, 'eta'))
 [ 'Anna', 'Marco' ] [ 34, 41 ]
 ```
 
-## Tipo di una proprietà con T[K] {#tipo-indicizzato}
+## Leggere il tipo di una proprietà con T[K] {#tipo-indicizzato}
 sintassi: Tipo['proprieta']
 cosa: Un tipo indicizzato legge il tipo di una proprietà; si può concatenare per le proprietà annidate.
 cerca: indexed access type tipo indicizzato T[K] proprietà tipo annidato lookup
@@ -263,7 +264,7 @@ console.log(citta)
 Roma
 ```
 
-## Il tipo degli elementi di un array {#indice-numero}
+## Ricavare il tipo degli elementi di un array {#indice-numero}
 sintassi: T[number]
 cosa: Indicizzare un array con `number` dà il tipo dei suoi elementi; con una tupla `as const` è l’unione dei valori.
 cerca: T[number] elemento array tipo elementi typeof indice numero unione valori
@@ -284,7 +285,7 @@ console.log(uno, due)
 mar lun
 ```
 
-## Tipo generico con valore predefinito {#generico-default}
+## Dare un valore predefinito al tipo generico {#generico-default}
 sintassi: interface Nome<T = tipo>
 cosa: Un parametro di tipo può avere un valore predefinito, usato quando non lo indichi tra le parentesi angolari.
 cerca: default generic parametro tipo predefinito <T = string> generico opzionale
@@ -306,7 +307,7 @@ console.log(testo.dati, numeri.dati)
 ok [ 1, 2 ]
 ```
 
-## Interfaccia generica {#interfaccia-generica}
+## Scrivere un’interfaccia generica {#interfaccia-generica}
 sintassi: interface Nome<T> { campo: T }
 cosa: Un’interfaccia con un parametro di tipo descrive strutture uguali che contengono dati diversi.
 cerca: interfaccia generica generic interface Scatola contenitore parametro tipo struttura
@@ -328,7 +329,7 @@ console.log(dolce.contenuto, numeri.contenuto.length)
 cornetto 3
 ```
 
-## Alias di tipo generico {#alias-generico}
+## Scrivere un alias di tipo generico {#alias-generico}
 sintassi: type Nome<T> = …
 cosa: Un alias con parametro di tipo costruisce tipi riutilizzabili: unioni, oggetti, funzioni.
 cerca: type alias generico Opzionale Nullable generic type alias parametro riuso
@@ -348,7 +349,7 @@ console.log(eta, nomi.totale)
 null 2
 ```
 
-## Un tipo risultato generico {#risultato-generico}
+## Scrivere un tipo risultato generico {#risultato-generico}
 sintassi: type Risultato<T, E = string> = { ok: true; valore: T } | { ok: false; errore: E }
 cosa: Un’unione discriminata con due parametri di tipo: uno per il valore e uno per l’errore, che per default è `string`.
 cerca: Result Either risultato generico ok errore unione discriminata generics esito
@@ -371,7 +372,7 @@ console.log(r.ok ? r.valore : r.errore, leggiEta('x'))
 34 { ok: false, errore: 'non è un numero' }
 ```
 
-## Un contenitore generico con vincolo {#archivio-generico}
+## Scrivere un contenitore generico con vincolo {#archivio-generico}
 sintassi: interface Archivio<T extends { id: number }>
 cosa: Un’interfaccia generica può avere un vincolo: l’archivio accetta solo elementi con un `id` numerico.
 cerca: repository archivio contenitore generico vincolo id interfaccia extends collezione
@@ -400,7 +401,7 @@ console.log(rubrica.trova(1)?.nome)
 Anna
 ```
 
-## Classe generica {#classe-generica}
+## Scrivere una classe generica {#classe-generica}
 sintassi: class Nome<T> { … }
 cosa: Una classe con parametro di tipo: ogni istanza decide il tipo dei dati che contiene alla creazione.
 cerca: classe generica class generic pila stack coda contenitore new Pila<T>
@@ -424,7 +425,7 @@ console.log(pila.togli(), pila.togli(), pila.togli())
 Marco Anna undefined
 ```
 
-## Funzione freccia generica {#freccia-generica}
+## Scrivere una funzione freccia generica {#freccia-generica}
 sintassi: const f = <T>(valore: T): T => valore
 cosa: Le parentesi angolari vanno prima dei parametri; nei file `.tsx` scrivi `<T,>` per non confonderle con un tag.
 cerca: arrow function generica freccia <T,> tsx generic arrow parentesi angolari
@@ -442,14 +443,14 @@ console.log(identita('ciao'), ultimo([1, 2, 3]))
 ciao 3
 ```
 
-## Promessa generica {#promise-generica}
+## Restituire una Promise generica {#promise-generica}
 sintassi: function f<T>(valore: T): Promise<T>
 cosa: Una funzione che restituisce `Promise<T>` conserva il tipo del valore anche dopo l’attesa.
 cerca: Promise generica asincrono setTimeout ritardo valore tipo T promessa
 concetto: asincrono.promessa
 livello: medio
 prova: esegui
-vedi: ts.async-promise
+vedi: ts.async-promise, ts.promise-tipo
 
 ```ts
 function dopo<T>(valore: T, millisecondi: number): Promise<T> {
@@ -526,7 +527,7 @@ console.log(primo)
 lun
 ```
 
-## Quando un generico non serve {#generico-inutile}
+## Capire quando un generico non serve {#generico-inutile}
 sintassi: function f<T extends tipo>(x: T)
 cosa: Se `T` compare una volta sola, la funzione generica non aggiunge niente a una con il tipo scritto direttamente.
 cerca: generico inutile semplificare parametro tipo usato una volta overengineering

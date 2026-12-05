@@ -24,7 +24,7 @@ print(nome, eta)
 Anna 35
 ```
 
-## Nomi validi e parole riservate {#variabile-nomi}
+## Scegliere nomi validi per le variabili {#variabile-nomi}
 sintassi: keyword.iskeyword(nome)
 cosa: Un nome contiene lettere, cifre e `_`, non inizia con una cifra e non può essere una parola riservata come `class` o `for`.
 cerca: identificatore nome valido keyword riservate sintassi errore SyntaxError
@@ -42,7 +42,7 @@ True False
 True
 ```
 
-## I tipi di base {#tipi-base}
+## Conoscere i tipi di base {#tipi-base}
 sintassi: int · float · str · bool · None · list · tuple · set · dict
 cosa: I valori più usati sono numeri interi e decimali, testi, vero/falso, il valore vuoto `None` e le quattro collezioni.
 cerca: tipi dati int float str bool NoneType list tuple set dict primitivi
@@ -57,7 +57,7 @@ print(*[type(v).__name__ for v in valori])
 int float str bool NoneType list tuple set dict
 ```
 
-## Tipizzazione dinamica ma forte {#tipizzazione-dinamica}
+## Capire la tipizzazione dinamica ma forte {#tipizzazione-dinamica}
 sintassi: nome = valore_di_un_altro_tipo
 cosa: Il tipo appartiene al valore, non al nome: puoi riassegnare tipi diversi, ma Python non mescola tipi incompatibili in silenzio.
 cerca: dinamica forte typing duck TypeError dynamic type riassegnare tipo
@@ -259,7 +259,7 @@ print(prezzo * (1 + IVA), MAX_TENTATIVI)
 122.0 3
 ```
 
-## Suggerimenti di tipo di base {#hint-base}
+## Aggiungere suggerimenti di tipo alle variabili {#hint-base}
 sintassi: nome: tipo = valore · def f(x: tipo) -> tipo
 cosa: Le annotazioni dichiarano il tipo atteso; documentano il codice e aiutano gli editor, ma a runtime Python non le controlla.
 cerca: type hints annotazioni typing mypy pyright tipo atteso return freccia

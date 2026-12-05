@@ -64,7 +64,7 @@ giro 2
 giro 3
 ```
 
-## Callback con errore per primo {#callback-errore}
+## Scrivere una callback con errore per primo {#callback-errore}
 sintassi: funzione(argomenti, (errore, risultato) => { … })
 cosa: Lo stile storico di Node: l’ultimo argomento è una callback il cui primo parametro è l’errore (o `null`) e il secondo il risultato. Controlla sempre l’errore per primo.
 cerca: callback errore primo node style error-first asincrono vecchio stile
@@ -91,6 +91,7 @@ non trovato undefined
 sintassi: promisify(funzioneConCallback)
 cosa: `util.promisify` converte una funzione in stile Node (errore per primo) in una che restituisce una Promise, così la usi con `await`.
 cerca: promisify util callback promise convertire await vecchia funzione node
+concetto: asincrono.callback-in-promessa
 livello: medio
 vedi: js.callback-errore, js.promise-crea
 
@@ -130,7 +131,7 @@ console.log(await attendi(10))
 atteso 10 ms
 ```
 
-## Promise già risolta o già rifiutata {#promise-resolve}
+## Creare una Promise già risolta o rifiutata {#promise-resolve}
 sintassi: Promise.resolve(valore) · Promise.reject(errore)
 cosa: Creano al volo una Promise già conclusa. `Promise.resolve` serve anche per trattare allo stesso modo valori normali e promesse.
 cerca: Promise.resolve Promise.reject valore pronto già risolta finta mock normalizzare
@@ -226,7 +227,7 @@ console.log(await saluta('Marco'))
 Ciao Marco
 ```
 
-## Operazioni una dopo l’altra {#await-sequenza}
+## Eseguire operazioni asincrone una dopo l’altra {#await-sequenza}
 sintassi: await a(); await b()
 cosa: Con più `await` di fila la seconda operazione parte quando finisce la prima. Corretto se la seconda dipende dalla prima; altrimenti spreca tempo.
 cerca: sequenza seriale await uno dopo altro ordine sequenziale lento
@@ -270,7 +271,7 @@ salvato Marco
 salvato Giulia
 ```
 
-## forEach non aspetta le funzioni async {#foreach-async}
+## Evitare forEach con le funzioni async {#foreach-async}
 sintassi: elenco.forEach(async (x) => …)  // da evitare
 cosa: `forEach` ignora la Promise restituita dalla callback: il codice dopo prosegue senza aspettare. Per aspettare usa `for…of` con `await` oppure `Promise.all(elenco.map(…))`.
 cerca: forEach async await non aspetta trappola gotcha map promise all ciclo
@@ -295,7 +296,7 @@ dentro 2
 ## Eseguire più operazioni in parallelo {#promise-all}
 sintassi: await Promise.all([promessa1, promessa2, …])
 cosa: Avvia tutto insieme e aspetta che tutte finiscano: restituisce i risultati nell’ordine dato. Se una sola fallisce, `Promise.all` si rifiuta subito.
-cerca: Promise.all parallelo insieme contemporanea aspettare tutte attendere risultati array
+cerca: Promise.all promise promesse parallelo insieme contemporanea aspettare tutte attendere risultati
 concetto: asincrono.attendi-tutte
 livello: base
 vedi: js.promise-all-settled, js.await-sequenza
@@ -318,6 +319,7 @@ finito A
 sintassi: await Promise.allSettled([promessa1, promessa2])
 cosa: Aspetta che tutte si concludano e restituisce per ciascuna `{ status, value }` oppure `{ status, reason }`. Non si rifiuta mai: serve quando vuoi sapere quali sono riuscite.
 cerca: Promise.allSettled fulfilled rejected esiti tutte risultato parziale fallite riuscite
+concetto: asincrono.attendi-esiti
 livello: medio
 vedi: js.promise-all
 ex: rp:js/12#3
@@ -340,6 +342,7 @@ no
 sintassi: await Promise.race([promessa1, promessa2])
 cosa: Si conclude, con successo o con errore, appena la prima Promise si conclude. Le altre continuano ma il loro risultato è ignorato.
 cerca: Promise.race prima corsa più veloce vince timeout gara
+concetto: asincrono.prima-che-finisce
 livello: medio
 vedi: js.promise-any, js.timeout-race
 
@@ -397,6 +400,7 @@ arrivato
 sintassi: for (tentativo…) { try { return await azione() } catch { await attesa } }
 cosa: Ripete un’operazione che può fallire, raddoppiando la pausa tra un tentativo e l’altro (backoff esponenziale). Dopo l’ultimo tentativo rilancia l’errore.
 cerca: retry riprovare tentativi backoff esponenziale attesa fallimento rete ripetere
+concetto: asincrono.riprova
 livello: avanzato
 vedi: js.timeout-abort, js.pausa-attesa
 
@@ -450,6 +454,7 @@ AbortError TimeoutError
 sintassi: const controllo = new AbortController() · controllo.abort()
 cosa: `abort()` attiva `controllo.signal`, da passare alle operazioni da poter annullare (`fetch`, timer, stream). Con `signal.aborted` e l’evento `abort` il tuo codice può reagire.
 cerca: AbortController abort signal annullare cancellare richiesta fetch evento aborted
+concetto: asincrono.annulla
 livello: medio
 vedi: js.timeout-abort, node.annulla-abort, dom.fetch-abort
 
@@ -469,7 +474,7 @@ annullato: AbortError
 true
 ```
 
-## Timeout con Promise.race {#timeout-race}
+## Fissare un timeout con Promise.race {#timeout-race}
 sintassi: Promise.race([operazione, rifiutoDopo(ms)])
 cosa: Mette in gara l’operazione contro una Promise che si rifiuta dopo un tempo. Funziona con qualunque Promise, ma l’operazione originale non viene fermata.
 cerca: timeout race scadenza tempo massimo promessa limite rifiuto dopo
@@ -493,12 +498,12 @@ try {
 timeout
 ```
 
-## Ordine di esecuzione: microtask e macrotask {#event-loop-ordine}
+## Prevedere l’ordine tra microtask e macrotask {#event-loop-ordine}
 sintassi: Promise.then / queueMicrotask → prima · setTimeout → dopo
 cosa: Prima gira tutto il codice sincrono, poi i microtask (callback delle Promise), poi i macrotask (timer, I/O). Anche `setTimeout(…, 0)` arriva dopo una `then`.
 cerca: event loop microtask macrotask ordine esecuzione coda setTimeout 0 promise then sincrono
 livello: medio
-vedi: js.queue-microtask, js.next-tick, dom.timeout-zero
+vedi: js.queue-microtask, js.next-tick, dom.timeout-zero, js.event-loop-timer-ordine, js.event-loop-then-await
 
 ```js
 console.log('1 sincrono')
@@ -534,7 +539,7 @@ promise
 queueMicrotask
 ```
 
-## process.nextTick rispetto alle Promise {#next-tick}
+## Confrontare process.nextTick e le Promise {#next-tick}
 sintassi: process.nextTick(funzione)
 cosa: In Node `nextTick` ha una coda propria, di solito prima delle Promise. In un modulo ES l’ordine si inverte: il modulo stesso gira dentro un microtask, quindi le Promise passano prima.
 cerca: nextTick process node ordine promise microtask esm commonjs timer differenza
@@ -559,6 +564,7 @@ timeout
 sintassi: n lavoratori che prendono il compito successivo da un elenco
 cosa: Con molti elementi `Promise.all` li avvia tutti insieme. Con un piccolo gruppo di «lavoratori» che pescano dal prossimo indice si tiene un massimo di operazioni attive.
 cerca: concorrenza limite pool parallelo massimo throttle coda lavoratori rate limit
+concetto: asincrono.semaforo
 livello: avanzato
 vedi: js.promise-all
 
@@ -604,4 +610,181 @@ worker.on('message', (risultato) => console.log('dal worker:', risultato))
 
 ```uscita
 dal worker: 42
+```
+
+## Eseguire i compiti asincroni uno alla volta {#async-coda}
+sintassi: coda = coda.then(compito)
+cosa: Concatenando ogni compito alla Promise precedente, i compiti partono uno dopo l’altro nell’ordine di arrivo, anche se sono async e durano tempi diversi.
+cerca: coda asincrona queue seriale uno alla volta sequenza promise then compiti mutex
+concetto: asincrono.coda
+livello: avanzato
+vedi: js.concorrenza-limitata, js.await-sequenza
+
+```js
+let coda = Promise.resolve()
+const accoda = (compito) => (coda = coda.then(compito))
+const attendi = (ms) => new Promise((risolvi) => setTimeout(risolvi, ms))
+accoda(async () => {
+  await attendi(20)
+  console.log('A')
+})
+accoda(async () => {
+  await attendi(5)
+  console.log('B')
+})
+await accoda(async () => console.log('C'))
+```
+
+```uscita
+A
+B
+C
+```
+
+## Attendere una condizione con limite di tentativi {#async-attesa-condizione}
+sintassi: await attendiFinche(() => condizione)
+cosa: Un ciclo controlla la condizione a intervalli e si ferma dopo un numero di tentativi: è un polling con tempo massimo, senza bloccare il resto del programma.
+cerca: polling attendere condizione waitFor tentativi timeout controllo periodico stato pronto asincrono
+concetto: asincrono.attendi-condizione
+livello: medio
+vedi: js.timeout-race, js.set-interval
+
+```js
+async function attendiFinche(condizione, ritardo = 10, tentativi = 20) {
+  for (let i = 0; i < tentativi; i++) {
+    if (condizione()) return true
+    await new Promise((risolvi) => setTimeout(risolvi, ritardo))
+  }
+  return false
+}
+let pronto = false
+setTimeout(() => { pronto = true }, 30)
+console.log(await attendiFinche(() => pronto))
+console.log(await attendiFinche(() => false, 5, 3))
+```
+
+```uscita
+true
+false
+```
+
+## Usare Promise.all con un oggetto {#async-tutti-oggetto}
+sintassi: await tutti({ nome: promessa, altro: promessa })
+cosa: `Promise.all` restituisce i risultati per posizione. Una piccola funzione che accetta un oggetto li restituisce per nome, così non devi ricordare l’ordine.
+cerca: Promise.all oggetto risultati per nome chiavi named parallelo fromEntries object promise all
+livello: avanzato
+vedi: js.promise-all, js.object-from-entries
+
+```js
+async function tutti(oggetto) {
+  const chiavi = Object.keys(oggetto)
+  const valori = await Promise.all(Object.values(oggetto))
+  return Object.fromEntries(chiavi.map((chiave, i) => [chiave, valori[i]]))
+}
+const risultato = await tutti({
+  utente: Promise.resolve('Anna'),
+  ordini: Promise.resolve([1, 2]),
+})
+console.log(risultato)
+```
+
+```uscita
+{ utente: 'Anna', ordini: [ 1, 2 ] }
+```
+
+## Capire cosa fa Promise.all dopo un errore {#async-all-continua}
+sintassi: Promise.all([a, b]) // rifiuta al primo errore
+cosa: `Promise.all` si rifiuta appena una promessa fallisce, ma le altre operazioni continuano a girare: non vengono annullate. Per annullarle serve un `AbortController`.
+cerca: Promise.all primo errore le altre continuano non annulla rifiuto operazioni abort
+livello: avanzato
+vedi: js.promise-all, js.abort-controller
+
+```js
+const attendi = (ms) => new Promise((risolvi) => setTimeout(risolvi, ms))
+const veloce = attendi(5).then(() => { throw new Error('fallita') })
+const lenta = attendi(20).then(() => console.log('la lenta finisce comunque'))
+try {
+  await Promise.all([veloce, lenta])
+} catch (errore) {
+  console.log(errore.message)
+}
+await lenta
+```
+
+```uscita
+fallita
+la lenta finisce comunque
+```
+
+## Fare una pausa che si può annullare {#async-pausa-annullabile}
+sintassi: await setTimeout(ms, valore, { signal })
+cosa: `setTimeout` di `node:timers/promises` restituisce una Promise e accetta un `signal`: con `abort()` la pausa termina con `AbortError`.
+cerca: timers promises setTimeout sleep signal AbortError pausa annullabile attesa interrompere ABORT_ERR
+concetto: asincrono.pausa-annullabile
+livello: medio
+vedi: js.abort-controller, js.pausa-attesa
+
+```js
+import { setTimeout as pausa } from 'node:timers/promises'
+const controllo = new AbortController()
+setTimeout(() => controllo.abort(), 10)
+try {
+  await pausa(1000, 'fatto', { signal: controllo.signal })
+} catch (errore) {
+  console.log(errore.name, errore.code)
+}
+console.log(await pausa(5, 'fatto'))
+```
+
+```uscita
+AbortError ABORT_ERR
+fatto
+```
+
+## Elaborare i risultati man mano che arrivano {#async-ordine-arrivo}
+sintassi: for await (const valore of inOrdineDiArrivo(promesse))
+cosa: Un generatore asincrono con `Promise.race` restituisce ogni risultato appena è pronto, nell’ordine di arrivo e non in quello della lista.
+cerca: ordine di arrivo Promise.race generatore asincrono for await risultati man mano
+livello: avanzato
+vedi: js.promise-race, js.generatore-async
+
+```js
+async function* inOrdineDiArrivo(promesse) {
+  const attese = new Map(promesse.map((p, i) => [i, p.then((valore) => [i, valore])]))
+  while (attese.size) {
+    const [i, valore] = await Promise.race(attese.values())
+    attese.delete(i)
+    yield valore
+  }
+}
+const dopo = (ms, valore) => new Promise((risolvi) => setTimeout(() => risolvi(valore), ms))
+for await (const valore of inOrdineDiArrivo([dopo(30, 'C'), dopo(10, 'A'), dopo(20, 'B')])) {
+  console.log(valore)
+}
+```
+
+```uscita
+A
+B
+C
+```
+
+## Applicare una funzione async a ogni elemento {#async-map-parallelo}
+sintassi: await Promise.all(elenco.map(async (elemento) => …))
+cosa: `map` con una funzione `async` restituisce un array di Promise; `Promise.all` le aspetta tutte insieme e restituisce i risultati nello stesso ordine dell’elenco, anche se finiscono in momenti diversi.
+cerca: map async Promise.all array promesse parallelo per ogni elemento attendere ciclo asincrono
+livello: medio
+vedi: js.promise-all, js.foreach-async, js.await-ciclo, js.concorrenza-limitata
+
+```js
+const leggiContatto = async (id) => {
+  await new Promise((ok) => setTimeout(ok, 10 * (4 - id)))
+  return { id, nome: `contatto ${id}` }
+}
+const contatti = await Promise.all([1, 2, 3].map((id) => leggiContatto(id)))
+console.log(contatti.map((contatto) => contatto.nome))
+```
+
+```uscita
+[ 'contatto 1', 'contatto 2', 'contatto 3' ]
 ```
