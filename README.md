@@ -12,6 +12,10 @@ Ogni voce è una riga di tabella: il nome, la sintassi, che cosa fa e un esempio
 
 ## Leggi il prontuario
 
+**Online**: apri **[prontuario-pratico.vercel.app](https://prontuario-pratico.vercel.app)**, dal computer o dal telefono.
+
+**Sul tuo computer**:
+
 1. Scarica **[manuale.html](https://github.com/danielegabrovec/prontuario-pratico/releases/latest/download/manuale.html)**.
 2. Aprilo con un doppio clic.
 
