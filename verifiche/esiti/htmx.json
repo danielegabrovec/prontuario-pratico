@@ -1,0 +1,649 @@
+{
+  "htmx.ricetta-ricerca-attiva": {
+    "impronta": "abb8ce160a222677d5fc0380221640692f35bef40d14fea1b47a034ace26b2f3",
+    "stato": "eseguito",
+    "uscita": "2 risultati",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-mostra-altri": {
+    "impronta": "1d6e1971d28de0e4e351543993b4de844109ff51d68318c3d4ca351de6824a81",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi, Marco Conti, Luca Ferri, Sara Bruni",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-modifica-in-linea": {
+    "impronta": "17494f2a65e9ac0c676dbd1d2c5149769a3a367ade2d8cff33628b0bc188f701",
+    "stato": "eseguito",
+    "uscita": "Anna Maria Bianchi",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-elimina-riga": {
+    "impronta": "6c04ad381b4542f9060b33e09abbae765f7ad374730a84df79164a4e1c8d9762",
+    "stato": "eseguito",
+    "uscita": "confirm: Eliminare Paolo Galli?\nrighe: 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-scroll-infinito": {
+    "impronta": "f2ce61a8ed63267da1f2a8ba41e6a1d546e977acdf77f9a36dac9655626711ce",
+    "stato": "eseguito",
+    "uscita": "righe: 5",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-modulo-validazione": {
+    "impronta": "04c143c8b899312b87d9b7b8143d49c22233f368fa1d9f432c6facc0ae6a5cd8",
+    "stato": "eseguito",
+    "uscita": "Scrivi un indirizzo email valido\ntrue\nFailed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-schede": {
+    "impronta": "c44bb35b38413cb5e5d2621b987e63f208dfa8673c19926ae2efb31b7264f697",
+    "stato": "eseguito",
+    "uscita": "Chiamate - 25 minuti il 11 giugno",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-aggiornamento-periodico": {
+    "impronta": "f72c35c97ff51227aad0b34cd4e87b3a57e562c4f4dae04b06255f39e3075a82",
+    "stato": "eseguito",
+    "uscita": "Importazione in corso…\nImportazione terminata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-aggiungi-riga": {
+    "impronta": "b06ac098cebe7fc8e09e4a9d9d84a131d4114a92473a386a8ebd7204f2e784d3",
+    "stato": "eseguito",
+    "uscita": "2 righe\ncampo: \"\"",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-selezione-a-cascata": {
+    "impronta": "a1c62a3d61cabe196a6568929ffa7e908e8099b374eac20612bcf3d35a27e506",
+    "stato": "eseguito",
+    "uscita": "4 opzioni",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-badge-oob": {
+    "impronta": "6836b997a08a8eba1045cb3f1c9c949873cdb765bd9dd0af35a3e963ab110682",
+    "stato": "eseguito",
+    "uscita": "preferiti: 3\npremuto: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ricetta-modale": {
+    "impronta": "d3ac125d4158a1170a4c9e5b2dad84472d10ab7eb33a950a7d2500e7956f858f",
+    "stato": "eseguito",
+    "uscita": "aperta: true\nEliminare Paolo Galli?",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.includi-file": {
+    "impronta": "8647af3f04b94e8ad2b0bfdf23118a687d48957726c57004311c2eaccd68f481",
+    "stato": "eseguito",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.verifica-versione": {
+    "impronta": "9c9d1b1df9df586eb9bdb425e5cedbbc56379569726c7b2615fe0403230fcd45",
+    "stato": "eseguito",
+    "uscita": "object\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.ipermedia": {
+    "impronta": "5922163fec9dfa37377305bbdd811dfe33bd73e83b711495194561d4d495c9f8",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.risposta-parziale": {
+    "impronta": "3a9471b72855f64ac0bcde8e44ff7dbcfed505679e82b25396ceb116a1e81e82",
+    "stato": "eseguito",
+    "uscita": "<li><strong>Anna Bianchi</strong> · 333 000 0101</li>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-get": {
+    "impronta": "5043eb9d801aa821d231b278355e01c4c19b8c0dc235fac25ef986ded7a702e5",
+    "stato": "eseguito",
+    "uscita": "<p>Marco Conti · 333 000 0102</p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-post": {
+    "impronta": "800fdc1ea0e7a43141f74d68eccc7e066ac30ebac8b2d85bccbdb17f57e0e1d7",
+    "stato": "eseguito",
+    "uscita": "<button aria-pressed=\"true\" hx-delete=\"/contatti/1/preferito\" hx-swap=\"outerHTML\">Preferito</button>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-put": {
+    "impronta": "25eac6878d845aa189aafe58b2d91aa12229c4745a549bb0ec1df554dbe784a2",
+    "stato": "eseguito",
+    "uscita": "<p>Giulia Amato aggiornata</p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-patch": {
+    "impronta": "95f8ec93b8a88a09de2152ad9645664122160064c3eb165a48011cef731f47d8",
+    "stato": "eseguito",
+    "uscita": "Telefono salvato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-delete": {
+    "impronta": "c64ae9a63a2044183a81ab5b7e3f1cefb3066a0c3e72e1f9be4b1e6c50a03faa",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-confirm": {
+    "impronta": "97aec6f3356b7032f52ada8ed4f6f81dc979f9971841943b9202e4c431197493",
+    "stato": "eseguito",
+    "uscita": "confirm: Eliminare Sara Bruni?\nrighe: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-headers": {
+    "impronta": "1b18544a7b35f8ab623bf5b8de9fc90e47053ea43502d987b7b539cf64d50e2b",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-sync": {
+    "impronta": "fe0485c5a297a3620b0a9b300b80cbca6eda9ca4be96952045cb8fcfac2c4965",
+    "stato": "eseguito",
+    "uscita": "richieste partite: 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-request": {
+    "impronta": "91dbfc968ddfd28a460faae5ffaa4b5668a5f0ae581f7cea693000c0e4e4dac3",
+    "stato": "eseguito",
+    "uscita": "3000",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-target": {
+    "impronta": "cb223d46e1b8ee3c6f2779f18c2169aed694760022b906c5a97ecdd975b5f690",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.target-this": {
+    "impronta": "acd46f356fdd4e0f3b6acb7e15a212571a5e9e326f19b4ff644f03fa77a71efb",
+    "stato": "eseguito",
+    "uscita": "<p>Amici: Giulia Amato, Sara Bruni</p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.target-closest": {
+    "impronta": "e1f82b8be112b9be1ca7b06ac4e230078f345d6c4d9af7b58d7ef41adda85967",
+    "stato": "eseguito",
+    "uscita": "<tr><td><input name=\"nome\" value=\"Anna Bianchi\" aria-label=\"Nome\"></td><td><button>Salva</button></td></tr>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.target-find": {
+    "impronta": "5b2b1de7a0c8e25363e18fb6c7cb1e15a4e7f1c0b4e54c7cd2f76a7d46bb136e",
+    "stato": "eseguito",
+    "uscita": "Nota salvata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.target-next": {
+    "impronta": "a1b3f4c79ab2d05268a4dc5e61e5e9292eb588a16cab68748fa49597ac124f5e",
+    "stato": "eseguito",
+    "uscita": "Vive a Torino",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-innerhtml": {
+    "impronta": "aa808086d3d34cd58e85082b4559e6f146b89916fd58f53275eecd884163210c",
+    "stato": "eseguito",
+    "uscita": "<section id=\"scheda\" class=\"vuota\">Davide Marini · Roma</section>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-outerhtml": {
+    "impronta": "21282ac142df64a7f27a88520763ba41e5c6824d22d217c5d003c4edc6dc35af",
+    "stato": "eseguito",
+    "uscita": "<p role=\"status\">Invito inviato a Marco</p>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-beforeend": {
+    "impronta": "100a26c273b9433d835701d2c86b6bc42b31cb4ba12e1022e122859dce8ef28d",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi, Elena Costa",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-delete": {
+    "impronta": "f425ed2f551bb1c7daeac73ab389b15375d092de018e9575cd57fcbceb63958a",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-none": {
+    "impronta": "1a9c03d895965705e392329597b750fd2d85ceec4216c3c852234212c1f30e5c",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-modificatori": {
+    "impronta": "4c9a3f7fc87145ef0b7233a17a46245f0ed6b9635d47cb7dc9bced18b0f5947f",
+    "stato": "eseguito",
+    "uscita": "inserito: Anna Bianchi",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.swap-scroll": {
+    "impronta": "3cb034ecd41305ad42ab3a6b1457a1471aba6cfbe9253016cbefd4d73fbcc2f0",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-select": {
+    "impronta": "168c9cc991b562c5297853972eb8b9149df9e99fb6134c327b2f9c1d5dc96580",
+    "stato": "eseguito",
+    "uscita": "<ul id=\"elenco\"><li>Anna Bianchi</li></ul>",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-evento": {
+    "impronta": "cc3d743e7fb048b3de42e132adf3a08dd972b4ad33361e7566a3205200db51a3",
+    "stato": "eseguito",
+    "uscita": "Scrivi il nome e premi Invio.",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-change": {
+    "impronta": "612f8810e75cc7c0a1285a3aa36c899ceec0146c4ff84d52d707e7c3dd4701a3",
+    "stato": "eseguito",
+    "uscita": "gruppo 2\n2 contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-keyup-delay": {
+    "impronta": "297219e1f030a37b43b853d195cd785148aecdc7b28a88422decc886587b0ae8",
+    "stato": "eseguito",
+    "uscita": "richieste: 1 - q = ann",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-load": {
+    "impronta": "bbca4d35baccbd825e79b13a4a311ddaea1dd0a3be5d234464970bb22cc4180d",
+    "stato": "eseguito",
+    "uscita": "2 chiamate",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-revealed": {
+    "impronta": "218c7c42be9c46f952e131f5657a7b46f1d7851bc639267621072b79dbf8211a",
+    "stato": "eseguito",
+    "uscita": "Bella serata, grazie!",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-every": {
+    "impronta": "a15b636f3d45b75027278f8b5a97f901b9f11a941ac2a5d3a8d8be738c1fff8b",
+    "stato": "eseguito",
+    "uscita": "Importazione terminata",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-from": {
+    "impronta": "6b6e638171f2589052e54baac01a743cbecb122c4e875cade53b2529c0d69df8",
+    "stato": "eseguito",
+    "uscita": "1\n2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-filtro": {
+    "impronta": "e16c6dc57a80e1209b69e0d1f3fe9c0f3ed36ffb4531b0afc0f201b5c9eb140b",
+    "stato": "eseguito",
+    "uscita": "richieste: 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.trigger-once-throttle": {
+    "impronta": "6bfb98974c54dffb3c6af841d783d0a88f77e9342e9d94fd5701be486d4a32af",
+    "stato": "eseguito",
+    "uscita": "richieste: 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.form-hx-post": {
+    "impronta": "3d1f82d67cf652c44f47ad1a81cdd9596634cace1c3dd9fca9c4b5eb9586fd56",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna Bianchi\",\"email\":\"anna@example.com\"}\nContatto salvato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-include": {
+    "impronta": "01dbd65381ea033c62bddc6f27ca4ce65f4a055e4cea8aa5081d085ff585caed",
+    "stato": "eseguito",
+    "uscita": "{\"citta\":\"Torino\",\"gruppo\":\"2\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-vals": {
+    "impronta": "fa7177f2e655e2d5855aa5fb26eee83baec4ea9c01af14535565c76fd652c002",
+    "stato": "eseguito",
+    "uscita": "{\"contatto_id\":\"3\",\"minuti\":\"25\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-vals-js": {
+    "impronta": "25a20c81a2d7c08c5e71354f358ee2e0384bde87a55c625b1c9aa07149089cbb",
+    "stato": "eseguito",
+    "uscita": "{\"lunghezza\":\"16\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-params": {
+    "impronta": "b94641fdb873400ecbcca221ae998a679c27f468e182aa927e37f90a864102f9",
+    "stato": "eseguito",
+    "uscita": "{\"email\":\"sara@example.com\",\"password\":\"segreta12\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.validazione-html5": {
+    "impronta": "862ef8988d757856818e5ecb5148c4fbed9eae8aa4b6031fa97f544abf1c5f62",
+    "stato": "eseguito",
+    "uscita": "richieste: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-validate": {
+    "impronta": "5004506808900207bf42e29389fe633e106e862ba456406f21195ca1b409c6fc",
+    "stato": "eseguito",
+    "uscita": "non valido: email\nrichieste: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-encoding": {
+    "impronta": "d93d2ce13215b3ea8324a74a1b7f6c7cdbc076c68db4f3434fc7d547b9fa1299",
+    "stato": "eseguito",
+    "uscita": "multipart: true",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-indicator": {
+    "impronta": "9a66f22f2119b3c2a317a80365b1eb01214057dea0707697373be04a8a5ef69e",
+    "stato": "eseguito",
+    "uscita": "durante: true\ndopo: false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.classe-htmx-request": {
+    "impronta": "6455c4994d7f9bdbffed3aff6c8b2912831294e6d01b20bc8ca105a850754481",
+    "stato": "eseguito",
+    "uscita": "0.5",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-disabled-elt": {
+    "impronta": "d4ebcd83d1d2b1fd8ea3b05d74e1043f5c4e87e3a140587cee815adab2ebf5a1",
+    "stato": "eseguito",
+    "uscita": "durante: true\ndopo: false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.aria-busy": {
+    "impronta": "b3478a4688982b84b9918734419bd92c65929048d930002e2f6802deaefac11b",
+    "stato": "eseguito",
+    "uscita": "durante: true\ndopo: false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-push-url": {
+    "impronta": "500e08efa6a9da3b3be03f3c8d0a4d7b551c3df7b9139709af0a3b8288d81e91",
+    "stato": "eseguito",
+    "uscita": "/gruppi/2",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-replace-url": {
+    "impronta": "3d4fcaa19197fe46902e9c267713866e3e49de2a229ed1d0af93ea9ebe49014b",
+    "stato": "eseguito",
+    "uscita": "/contatti?citta=Roma\nnuove voci: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-boost": {
+    "impronta": "2b4a60a3ce06f7b50339420a4afcba0dfc36f3e807657a0b4a03751f1c8c509b",
+    "stato": "eseguito",
+    "uscita": "Gruppi /gruppi",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-boost-form": {
+    "impronta": "8331ff56a1f825c6b61162f7eae418d868ff875481698ecfb955ad9c860b4dcb",
+    "stato": "eseguito",
+    "uscita": "/cerca?q=Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-history": {
+    "impronta": "eacdda76f6f374ff55d075826633ed8e2790851dcd93ea12e5e6f760a14a8b86",
+    "stato": "eseguito",
+    "uscita": "copie salvate: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.intestazione-hx-request": {
+    "impronta": "c24fa0f2efae53eb1f54340043943df99f9401d30951790e7bf3f806772b858f",
+    "stato": "eseguito",
+    "uscita": "true elenco carica",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-trigger-risposta": {
+    "impronta": "702ae6d789107adc4cb97720b7b9b18e999a590f8801e9558a2d453821117425",
+    "stato": "eseguito",
+    "uscita": "evento: contattoSalvato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-redirect": {
+    "impronta": "ba2c89e953a494531ffaf5120b08d8572cfafcc13e9a05400bf89929984b93eb",
+    "stato": "eseguito",
+    "uscita": "/rubrica",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-retarget-reswap": {
+    "impronta": "e4a154ec4bb1c6a3e7c8e6ee123898d1565b0ae125bf5c5369486cddf1e36627",
+    "stato": "eseguito",
+    "uscita": "errori: Il nome è obbligatorio\nelenco: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-swap-oob": {
+    "impronta": "714e69ad067275493749a2332b85a1096e905d7f85cca8d199bd94c28118b0ba",
+    "stato": "eseguito",
+    "uscita": "2 contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.stato-204-286": {
+    "impronta": "9c31f9d464149819e1e21d6f05d856cb4bab7a80ada76ca13dcf6afe546bda23",
+    "stato": "eseguito",
+    "uscita": "richieste: 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.errori-4xx-5xx": {
+    "impronta": "99136b7097fd67b61c624ebc7abb866cf72867634e366c96d7c41ccbf66b6ad5",
+    "stato": "eseguito",
+    "uscita": "errore 404\nscheda: \"\"\nFailed to load resource: the server responded with a status of 404 (Not Found)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.errore-422-swap": {
+    "impronta": "af1da5022408929db07cf420649736997d17af3c6963e53e0bc5f3b0f2b60c73",
+    "stato": "eseguito",
+    "uscita": "L’email non è valida\nFailed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-push-url-risposta": {
+    "impronta": "ead704c370ea5ff56a65b5be841d1079be405fd7fa7d208ce2052aa6ee37bb82",
+    "stato": "eseguito",
+    "uscita": "/contatti/9",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.evento-before-request": {
+    "impronta": "8c0c3326aed2f41bea3f1e231b62214f4a21a3a17109aae12e56de4a55c4f678",
+    "stato": "eseguito",
+    "uscita": "richiesta bloccata\nesito: \"\"",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.evento-after-swap": {
+    "impronta": "0d64f47a9510e4e2a83b3e6dbf2499c7ea6fcecbfd4a4ebe9547e3a89be87423",
+    "stato": "eseguito",
+    "uscita": "focus su: nome",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.evento-response-error": {
+    "impronta": "58a3bc7877f5f0907658c2b3429f1d94336bca61a29cccee5ad9ac2df6e1cf52",
+    "stato": "eseguito",
+    "uscita": "Errore 500: riprova più tardi\nFailed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.htmx-on": {
+    "impronta": "ce835547c9200593f2051355601a9837a1cbaa133c994b1d040d14b352c7bc2f",
+    "stato": "eseguito",
+    "uscita": "inserito in elenco",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.hx-on": {
+    "impronta": "4d1d1447dad805c5a5d741726f77c398b8d120f8028563d37e9f9d1721aefdb9",
+    "stato": "eseguito",
+    "uscita": "fatto: 200",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.htmx-ajax": {
+    "impronta": "bad41d82ce1bd8040c0be834fecc349be4f0ffbb90f1f2ea729740b7c207c625",
+    "stato": "eseguito",
+    "uscita": "2 contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.htmx-process": {
+    "impronta": "622f9dc653f3accc2569d9d2fb9047c823373094417c417b1a9faea88b5a33be",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  },
+  "htmx.htmx-config": {
+    "impronta": "cff9a349a135513f5d3b569b54adfebe88be2d72ba2f394184893aa1f5d7192b",
+    "stato": "eseguito",
+    "uscita": "2 contatti",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "htmx/1",
+    "quando": "2026-12-05"
+  }
+}

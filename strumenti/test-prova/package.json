@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Così `node --test strumenti/test-prova/` trova il file dei test (Node 24 tratta la cartella come un modulo).",
+  "main": "prova.test.mjs"
+}

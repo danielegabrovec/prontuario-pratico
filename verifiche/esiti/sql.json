@@ -1,0 +1,2074 @@
+{
+  "sql.ricetta-preferiti-alfabetico": {
+    "impronta": "55c5313d158f626f8f59a634e001ddd2a0c3a11fdbb2f4cf51d2a20a56eb89df",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nGiulia | Amato\nAnna   | Bianchi\nPaolo  | Galli",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-contatti-per-citta": {
+    "impronta": "a25aa866f361f2130f7187755c2f9260e088253c3fb3167d1c8bf30f903a8870",
+    "stato": "eseguito",
+    "uscita": "citta   | quanti\nMilano  | 2\nRoma    | 2\nBologna | 1\nNapoli  | 1\nTorino  | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-piu-minuti": {
+    "impronta": "12fb91b890fca3ab2f54bdf13544476974b486a77ffe834943a37efd853a2d42",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome | totale\nGiulia | Amato   | 25",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-inizio-nome": {
+    "impronta": "32aba4319d379cbc3979d8c7791ab391255d3cd5445fa61595260c8329b36140",
+    "stato": "eseguito",
+    "uscita": "nome  | cognome\nMarco | Conti",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-senza-email": {
+    "impronta": "c2b38068d172940682a5708dca64c86c7850ee38604616ec9ae27b1fdf540049",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-aggiorna-telefono": {
+    "impronta": "f58d3063ab659e98df74596de430802be8b39fc20db902b7a4b30a4282e7d6ca",
+    "stato": "eseguito",
+    "uscita": "nome | telefono\nSara | 333 000 0199",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-con-gruppo": {
+    "impronta": "3d3645e9746fbf725d549cfc5ea9082f80b8dfe5dd8be4e939446d1469df92f6",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome | gruppo\nAnna   | Bianchi | Famiglia\nMarco  | Conti   | Lavoro\nGiulia | Amato   | Amici\nLuca   | Ferri   | Lavoro\nSara   | Bruni   | Amici\nPaolo  | Galli   | Famiglia\nElena  | Costa   | Amici\nDavide | Marini  | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-senza-chiamate": {
+    "impronta": "e7ff90a7c926d48480a5d7bb32700a0b80d65fa6e37fcd988c5e22aacbe7a075",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nSara   | Bruni\nElena  | Costa\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-nomi-completi": {
+    "impronta": "e423335d7a68efa6c978c3fd13671eb36b9a7efa2078ceafc994fa94d699dfd3",
+    "stato": "eseguito",
+    "uscita": "nominativo\nAmato Giulia\nBianchi Anna\nBruni Sara\nConti Marco\nCosta Elena\nFerri Luca\nGalli Paolo\nMarini Davide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-ultime-chiamate": {
+    "impronta": "f9f0aaf916882f5bde3708f2becfce8dad5de927c544921789411d26ea43eacd",
+    "stato": "eseguito",
+    "uscita": "giorno     | contatto_id | minuti\n2027-07-02 | 4           | 9\n2027-07-01 | 2           | 18\n2027-06-12 | 6           | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-chiamate-giugno": {
+    "impronta": "a629e3dfa63dfcb772a158efa035e4b0dffc7671beed1ccf527b5343b05fdd9e",
+    "stato": "eseguito",
+    "uscita": "nome   | giorno     | minuti\nAnna   | 2027-06-10 | 7\nGiulia | 2027-06-11 | 25\nPaolo  | 2027-06-12 | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-nati-anni-novanta": {
+    "impronta": "11f154317d6f1018b133c3dc74484ebf809b42c68efac7e440332ae72297949b",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome | nato\nAnna   | Bianchi | 1990-05-12\nDavide | Marini  | 1993-04-08\nGiulia | Amato   | 1998-02-21",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-inserisci-id": {
+    "impronta": "5f47f7506691d1e50c9ba15980915c358dac008613bc2e91d272665c4a15372a",
+    "stato": "eseguito",
+    "uscita": "id | nome\n9  | Irene",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-elimina-contatto": {
+    "impronta": "017b89b500f91dc44898e1d4e7194f27c67fe0bdd1f0006a92b6285e5121667f",
+    "stato": "eseguito",
+    "uscita": "rimasti\n7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-gruppo-piu-persone": {
+    "impronta": "7cefae564abe24c7a5091ec35ebfc50a4c8b327200e67dbf45b6b8ed7246eb3e",
+    "stato": "eseguito",
+    "uscita": "nome     | persone\nAmici    | 3\nFamiglia | 2\nLavoro   | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.ricetta-pagina-contatti": {
+    "impronta": "e798d12e5e4a8becbb604767adb54e95be6f43ac617e95b0c72e5de93892356b",
+    "stato": "eseguito",
+    "uscita": "id | nome\n4  | Luca\n5  | Sara\n6  | Paolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-tabella": {
+    "impronta": "573178e05f08022315e8e95c331a214fb5e4245b4ba904630b3940e88c76e58c",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-chiave-primaria": {
+    "impronta": "99700765308c9465deefc80384df847aad6477355421011bad537c204df68205",
+    "stato": "eseguito",
+    "uscita": "id | nome\n3  | Giulia",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-chiave-esterna": {
+    "impronta": "eb2643f814a23eb13cdc57d173c86873e56e60a59b152691d99e70a9eeb2da28",
+    "stato": "eseguito",
+    "uscita": "id | nome  | gruppo_id\n1  | Anna  | 1\n2  | Marco | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-null": {
+    "impronta": "4b616e0c66af6fe605c88912d1c98f294394cb749e3775ed66e63636f9c6aab4",
+    "stato": "eseguito",
+    "uscita": "nome | citta\nSara | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-schema": {
+    "impronta": "93c089df091386128e6f67d1c4c3af3042d83ce70bdbe52c3033d912cfec0918",
+    "stato": "eseguito",
+    "uscita": "righe\n0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-ddl": {
+    "impronta": "b2c3ab1e058f7d9d78e73f8812ae872958d06c4578c2e67ad7a5a23466169021",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-dml": {
+    "impronta": "df3198724924154caa1a5eb8ec38c9a3d7094684597efc544e170eee6d2daac0",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.concetto-dql": {
+    "impronta": "92b69023f4bd7d055c012b693b4e121b6b5be524224abaff01fe07b68540726b",
+    "stato": "eseguito",
+    "uscita": "nome\nAmici\nFamiglia\nLavoro",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.create-table": {
+    "impronta": "e190eee1ad993baa506cc40fdf95fceaa326a114c82832fa0d79c7484b47827b",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | scuola",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.create-table-if-not-exists": {
+    "impronta": "975fa1353601a97f80527b91068a0f5c1c1ec8232303ad0e1cbad28a3e135f6c",
+    "stato": "eseguito",
+    "uscita": "righe\n0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.create-table-as": {
+    "impronta": "81dd58c951298aa3d4088182c84fc0c90e13bf3f39cc5bf8d6a383d8c90ae5e3",
+    "stato": "eseguito",
+    "uscita": "id | nome   | cognome\n1  | Anna   | Bianchi\n3  | Giulia | Amato\n6  | Paolo  | Galli",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.create-temp-table": {
+    "impronta": "5e37cf2e683f09f66eed1b425bbae1fea03ad6b2e8cb8013dffea61909ef857c",
+    "stato": "eseguito",
+    "uscita": "nome\nLuca\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.alter-add-column": {
+    "impronta": "b73a042935e8fc7a80e7eb2757dda25e981ad61dd685a2861ba84a47a3da4abf",
+    "stato": "eseguito",
+    "uscita": "id | nome     | colore\n1  | Famiglia | NULL\n2  | Amici    | NULL\n3  | Lavoro   | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.alter-add-column-default": {
+    "impronta": "c769dd0fca340c756ca4740d4fd8242646a93aea447c4ef010b2f93c1f0a6548",
+    "stato": "eseguito",
+    "uscita": "nome     | attivo\nFamiglia | 1\nAmici    | 1\nLavoro   | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.alter-rename-column": {
+    "impronta": "645beb68386fe2001983cf5f8d483f5bfb22becfe756a49e0ce8bea6d84edbd7",
+    "stato": "eseguito",
+    "uscita": "titolo\nFamiglia\nAmici\nLavoro",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.alter-rename-table": {
+    "impronta": "4662ee10254be4a9eae20fff71f5655a18484a229a2eace78ad6324c973b6c6e",
+    "stato": "eseguito",
+    "uscita": "righe\n3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.alter-drop-column": {
+    "impronta": "bc48fb3a041b6b5c170e476e9bf8f79719acddd07d5d67d0ace952dbd1149bc4",
+    "stato": "eseguito",
+    "uscita": "id | contatto_id | minuti\n1  | 1           | 12",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.drop-table": {
+    "impronta": "14be80fc587166abbadca2bf67f74193065fe149cedc67ae87494c5d97013731",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.drop-table-if-exists": {
+    "impronta": "247b9763acd38e659eb8c6addd0157529e7995fcae1f261d8ebcc7d1587c4af7",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.colonne-di-tabella": {
+    "impronta": "0431a3fff850d561fa047f60895b4808b84e5eddb2b2b042288adc4461b7e699",
+    "stato": "eseguito",
+    "uscita": "id | nome | cognome | telefono | email | citta | gruppo_id | preferito | nato\n(nessuna riga)",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.tipo-integer": {
+    "impronta": "d7f1b513226fc3f45d111d4e01b13cebde856600bd0531097b512b3813394352",
+    "stato": "eseguito",
+    "uscita": "giocatore | doppio\nAnna      | 80\nMarco     | 50",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.tipo-text": {
+    "impronta": "70ede6ae1e7d0d68fddde96a2c7c5183c7214ddf62c2b7280061769d064f6bbb",
+    "stato": "eseguito",
+    "uscita": "titolo | lunghezza\nSpesa  | 17",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.tipo-varchar": {
+    "impronta": "7f6b269479a7bf9c1ea613ba0b0724edf573b7507357c010626713b114655700",
+    "stato": "eseguito",
+    "uscita": "codice\nAB12",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.tipo-numeric": {
+    "impronta": "8ee14a52ca7dd8c2b1fa014342a79501f79e7e0ef6b012f751c2270d562469be",
+    "stato": "eseguito",
+    "uscita": "nome     | centesimi\nPenna    | 150\nQuaderno | 325",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.tipo-date": {
+    "impronta": "342c63dd4883411207204ab62a4aead2752a380603b68e656adf1e2c258e874e",
+    "stato": "eseguito",
+    "uscita": "nome          | giorno\nAssicurazione | 2027-01-20\nBolletta      | 2027-03-15",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.tipo-boolean": {
+    "impronta": "630effb857ac035d63bfd226945b840d71ec928076618781d25a483dfb34fb6e",
+    "stato": "eseguito",
+    "uscita": "titolo\nTelefonare",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-primary-key": {
+    "impronta": "2cd4abce06072b3a04af99fc2dd0e66aa6999fb782efc763e2e6a972df5294a9",
+    "stato": "eseguito",
+    "uscita": "SQLite: UNIQUE constraint failed: etichette.id\nPostgreSQL: duplicate key value violates unique constraint \"etichette_pkey\"\nKey (id)=(1) already exists.",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-primary-key-composta": {
+    "impronta": "d21fa0a7314ea8afa5d4d6a78b50f0360794344526109114f0a4b88c3b88f1dc",
+    "stato": "eseguito",
+    "uscita": "righe\n3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-not-null": {
+    "impronta": "28726461723c3f62f186012a41ad4927335e88bc966a7b975752669c6485709c",
+    "stato": "eseguito",
+    "uscita": "SQLite: NOT NULL constraint failed: contatti.nome\nPostgreSQL: null value in column \"nome\" of relation \"contatti\" violates not-null constraint\nFailing row contains (9, null, Rossi, null, null, Roma, null, f, null).",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-unique": {
+    "impronta": "ec52d3d8344b1e7601ef93e5532679731023fbd166164ffcace86dd6e53976c9",
+    "stato": "eseguito",
+    "uscita": "SQLite: UNIQUE constraint failed: utenti.email\nPostgreSQL: duplicate key value violates unique constraint \"utenti_email_key\"\nKey (email)=(anna@example.com) already exists.",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-default": {
+    "impronta": "55ec8fe05827c92f88180984ebb82d004505c85dfe54edbe969e7e7e0fa8dedd",
+    "stato": "eseguito",
+    "uscita": "id | stato\n1  | nuovo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-check": {
+    "impronta": "0b5f8cd55df864ff0a99d8bedce302eab264a8e4da09f59034dfb5be7e16eb9b",
+    "stato": "eseguito",
+    "uscita": "SQLite: CHECK constraint failed: voto BETWEEN 1 AND 10\nPostgreSQL: new row for relation \"voti\" violates check constraint \"voti_voto_check\"\nFailing row contains (2, 15).",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-foreign-key": {
+    "impronta": "8e8f04dcd3b575b48009adb1a038f17c6f919a4b6a6637d29b5842968eeb680e",
+    "stato": "eseguito",
+    "uscita": "testo                 | nome\nCompleanno a febbraio | Giulia",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vincolo-on-delete": {
+    "impronta": "5b69f3f811e9e590af69ddffacdb0a4a77bcd9c5cf859f5f91023b10f387a38f",
+    "stato": "eseguito",
+    "uscita": "note\n1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-colonne": {
+    "impronta": "ef4a227605f22273980b868888612d2963314eb546e125ca33336ffb6a0ee153",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro\n4  | Scuola",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-tutte-colonne": {
+    "impronta": "6ba2bbfe08dd5581d87194a1182947452ed2da608a63513dedf96b2c9ffede71",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro\n4  | Scuola",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-piu-righe": {
+    "impronta": "bd2eb2c82184a5152f4496da34d5de67a4cd543249022ec5e6aaeca480698a32",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro\n4  | Scuola\n5  | Sport",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-select": {
+    "impronta": "70536a21335cf55eee690cb0fe5e56558a402e32827dcbb2b03cc5d18451164a",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nAnna   | Bianchi\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-default": {
+    "impronta": "8e61a201c8a253f86e45eb12ad3272f41b4c380729454d7fe64b94c2a51bcba4",
+    "stato": "eseguito",
+    "uscita": "nome  | citta | preferito\nIrene | NULL  | no",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-default-values": {
+    "impronta": "be845e2f8c0462ade918d0dc15679884a11e4f4c0c1ae151124f7c14a0e1a897",
+    "stato": "eseguito",
+    "uscita": "tipo   | livello\navviso | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-returning": {
+    "impronta": "e47026e2bf3e096cfc64272e54c608011cd187611b6109fea96b5c2077f04f6d",
+    "stato": "eseguito",
+    "uscita": "id | nome\n4  | Scuola",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-apice": {
+    "impronta": "ab2f520798eb2ac1929b34a33524d93581a8e2475a1d196ed8e9c27beaa322e5",
+    "stato": "eseguito",
+    "uscita": "citta\nL'Aquila",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-do-nothing": {
+    "impronta": "b5fad7f29150092991b9e29b967e57f11dbbbc0b67675c8aea4aadd1399a4ad8",
+    "stato": "eseguito",
+    "uscita": "gruppi\n3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insert-upsert": {
+    "impronta": "e57c1d92d186de526257fd2f90df0ca6b1f32cc93108294a116daa662e37a458",
+    "stato": "eseguito",
+    "uscita": "id | nome\n3  | Colleghi",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-where": {
+    "impronta": "5e960015b267d4435676760a5d7127c75cae88759ca6aa2fbdebad6a2199abd1",
+    "stato": "eseguito",
+    "uscita": "nome | citta\nSara | Firenze",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-piu-colonne": {
+    "impronta": "68a8767bcae0bcc2811b5aaff24239bc365f6c7fb69f2bcbadbcbb6d4181d7a4",
+    "stato": "eseguito",
+    "uscita": "nome | citta | telefono\nSara | Roma  | 333 000 0199",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-calcolo": {
+    "impronta": "006d943173a9cb88f5bb750ad1bf6db3ca5735ebb8f1eab3709d0e2c9c0da08c",
+    "stato": "eseguito",
+    "uscita": "id | minuti\n2  | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-piu-righe": {
+    "impronta": "354aa069a1bfb04613a2f19c2aa4792b81337654a9fd7dd68ea67fda187d1518",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nLuca\nMarco\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-senza-where": {
+    "impronta": "53f46a3985a0551cf64e11b83aea030b57b839c4e6c5303436957ea0230dde52",
+    "stato": "eseguito",
+    "uscita": "citta\nRoma",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-sottoquery": {
+    "impronta": "be74a9ae8e0e87705b2e433b87f02e525390474f464e35e310849563c63cde7d",
+    "stato": "eseguito",
+    "uscita": "nome   | gruppo_id\nDavide | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.update-returning": {
+    "impronta": "30754df1c3f82f7cd8f66d8edde857d29fc72c3a84bfc45f4cefdff517d2e405",
+    "stato": "eseguito",
+    "uscita": "id | nome | citta\n5  | Sara | Firenze",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.delete-where": {
+    "impronta": "086e96326606c75c0cc0aa6a9134880e48d0ee3aaa039d05b7ac70720c7ba85b",
+    "stato": "eseguito",
+    "uscita": "rimaste\n5",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.delete-senza-where": {
+    "impronta": "f72a2ede7f6a3090e125438e30f4cb3e02443782bd64c1a94d5fe56752b01d20",
+    "stato": "eseguito",
+    "uscita": "rimaste\n0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.delete-sottoquery": {
+    "impronta": "1557f8041d89ffa5f3df8494aa503d5870eca439f7a2b24ed9a9442d77050177",
+    "stato": "eseguito",
+    "uscita": "rimasti\n5",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.delete-returning": {
+    "impronta": "9e8bdc2298bf7535494a1c32a77de3affe737b0603ac563a4099f735e3c3942f",
+    "stato": "eseguito",
+    "uscita": "id | minuti\n7  | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-colonne": {
+    "impronta": "bd9456cf0ec44e01f4f0be41774848c76eb83fb759d326a601b2356beff722fe",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nAnna   | Bianchi\nMarco  | Conti\nGiulia | Amato\nLuca   | Ferri\nSara   | Bruni\nPaolo  | Galli\nElena  | Costa\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-tutto": {
+    "impronta": "3bf80b30fca64ad08d92f8414b2e0d6666a97e2b5007d26a7b6a72a0931260c9",
+    "stato": "eseguito",
+    "uscita": "id | contatto_id | giorno     | minuti\n1  | 1           | 2027-05-03 | 12\n2  | 2           | 2027-05-04 | 4\n3  | 1           | 2027-06-10 | 7\n4  | 3           | 2027-06-11 | 25\n5  | 6           | 2027-06-12 | 3\n6  | 2           | 2027-07-01 | 18\n7  | 4           | 2027-07-02 | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-alias-colonna": {
+    "impronta": "da3a37d3f3b330235774ec2c5d2011f25f8304573b9c515bc958e2905d5e2ad2",
+    "stato": "eseguito",
+    "uscita": "prenome | famiglia\nAnna    | Bianchi",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-alias-tabella": {
+    "impronta": "df74fab01f9cf44ff79292e381a71beae1122af8b858aa1b3744ad8ad07f0fe1",
+    "stato": "eseguito",
+    "uscita": "nome  | citta\nAnna  | Roma\nMarco | Milano",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-alias-spazi": {
+    "impronta": "d56975729c841f0c6da1bb3dcc431e8595a8dd18e9d4d773e705b617f90c4350",
+    "stato": "eseguito",
+    "uscita": "nome di battesimo\nAnna",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-espressione": {
+    "impronta": "9ac5f5f62229c0276fa9796fd0345024dcc5ac511df4d00787a4a5a6ec5bbf44",
+    "stato": "eseguito",
+    "uscita": "id | minuti | secondi\n1  | 12     | 720\n2  | 4      | 240\n3  | 7      | 420",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-distinct": {
+    "impronta": "6ef2e1e428e60da006efc64cdcae655f4dc037207456aab5b7d12317db89def8",
+    "stato": "eseguito",
+    "uscita": "citta\nBologna\nMilano\nNapoli\nRoma\nTorino",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-distinct-colonne": {
+    "impronta": "b2e4672df94a528d9dc9b60f38b730534e9b274606499e69b318e10f3aef8b84",
+    "stato": "eseguito",
+    "uscita": "citta  | gruppo_id\nMilano | 3\nRoma   | 1\nRoma   | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-concatena": {
+    "impronta": "aeb19073e9e6ae5dd1478d0aeba07a04c3d41a4b85e0a1bb15119e55d4062dae",
+    "stato": "eseguito",
+    "uscita": "nominativo\nAnna Bianchi\nMarco Conti\nGiulia Amato",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-concatena-null": {
+    "impronta": "e15e45a25c7f327934ef5d977d47d74854e374c686f02f3a74b34bdfaeaacb8b",
+    "stato": "eseguito",
+    "uscita": "nome | riga\nLuca | Luca - Milano\nSara | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-senza-from": {
+    "impronta": "aff4b4183269965d4f1542f36037d9ffeada6e8a94aa2f15ca19721239e757d5",
+    "stato": "eseguito",
+    "uscita": "somma | saluto\n5     | ciao",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.select-commenti": {
+    "impronta": "32d9c096719804a5413ba757ed2f9fa154bb06f0fae2adc43a8d5568fcfd0fa4",
+    "stato": "eseguito",
+    "uscita": "nome\nAmici\nFamiglia\nLavoro",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-uguale": {
+    "impronta": "9038d857232fb692bb90dbff3259680db1b713603ec42f1b4a4671bdced5c933",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nAnna   | Bianchi\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-diverso": {
+    "impronta": "700551fbd1130456cd520776e8bcdffbf6411582505ffc73bc5e2e601c061e43",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nMarco  | Milano\nGiulia | Torino\nLuca   | Milano\nPaolo  | Napoli\nElena  | Bologna",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-numeri": {
+    "impronta": "b44a7b342b4be356bb86bc0517ae2ed7f6c312e3e9a303aff806dcdb65cff396",
+    "stato": "eseguito",
+    "uscita": "id | minuti\n1  | 12\n4  | 25\n6  | 18",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-and": {
+    "impronta": "8bace589bb259878ba07cac02b0ac3008753e8df69fef05d73232b3f1ef8287a",
+    "stato": "eseguito",
+    "uscita": "nome | cognome\nAnna | Bianchi",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-or": {
+    "impronta": "357e85dcb363c26cd4dba596b79d013872b2c7ec1a3d91baeb54febffa9916ff",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nAnna   | Roma\nPaolo  | Napoli\nDavide | Roma",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-not": {
+    "impronta": "780a8306ab1551ae4cc4050a9ae090be5ab6a287b952b2d8557ead48f2bf3dea",
+    "stato": "eseguito",
+    "uscita": "nome  | cognome\nSara  | Bruni\nElena | Costa",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-parentesi": {
+    "impronta": "5cd9bca90f20fc8b117c30427af0869f78829d81ecb1fdf2ca8d9ed6bde96357",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nMarco  | Milano\nLuca   | Milano\nDavide | Roma",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-in": {
+    "impronta": "3c104715301343ee073295460c9b3cdbefccb52de36a3bbc6fb790cbae650e52",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nAnna   | Roma\nGiulia | Torino\nPaolo  | Napoli\nDavide | Roma",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-not-in": {
+    "impronta": "231c29e950c8ec20551639dc7f68d69d65db367487a812f1c1c818e40a0b0b23",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nGiulia | Torino\nPaolo  | Napoli\nElena  | Bologna",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-between": {
+    "impronta": "f40a96b13027add65ee91a8f9a3d9b8dec36b03182ae68b2a8f01d8680d90678",
+    "stato": "eseguito",
+    "uscita": "id | minuti\n1  | 12\n3  | 7\n7  | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-like": {
+    "impronta": "6e1374a016fd6f1de20005de365d85d807e875c10c03fe9e0972b178e28fa890",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nLuca\nSara\nElena",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-like-underscore": {
+    "impronta": "ec1d255ec9c25c9f66458d4dd6cefad831d271eefb9d1b91de3dcd0e0525b671",
+    "stato": "eseguito",
+    "uscita": "nome\nMarco\nSara",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-is-null": {
+    "impronta": "b9bc3b4b2f5600beaff18d3a339b18602dd8f61797716f1bca6d0e88edcd325b",
+    "stato": "eseguito",
+    "uscita": "nome | cognome\nSara | Bruni",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-is-not-null": {
+    "impronta": "114fd25eebe40fd6b968fcf0b5443944e35f0d80cdc3650f8e5ec88bf1b50277",
+    "stato": "eseguito",
+    "uscita": "nome  | nato\nPaolo | 1965-12-01\nLuca  | 1979-07-30\nMarco | 1985-11-03",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-uguale-null": {
+    "impronta": "ada2f8d09984f48e9804bc76c5cf64e5feaaa6bcbe1afa9f38b12c6a5ad4c4d9",
+    "stato": "eseguito",
+    "uscita": "nome\n(nessuna riga)",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-date-confronto": {
+    "impronta": "c750b04ebbfe0f37934787aa44c5c73c69716a8e73c78f231e940a595ecd969a",
+    "stato": "eseguito",
+    "uscita": "nome  | nato\nPaolo | 1965-12-01\nLuca  | 1979-07-30",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.where-date-intervallo": {
+    "impronta": "e9d44658fee997537c070122d833924d2a270140ffd6cc3208671b5b77701c69",
+    "stato": "eseguito",
+    "uscita": "id | giorno\n1  | 2027-05-03\n2  | 2027-05-04\n3  | 2027-06-10",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-asc": {
+    "impronta": "307fc907cb8b5261b6ae73207312c33a9b5bff07ab012f99fd8f8645d9e508a3",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nGiulia | Amato\nAnna   | Bianchi\nSara   | Bruni\nMarco  | Conti\nElena  | Costa\nLuca   | Ferri\nPaolo  | Galli\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-desc": {
+    "impronta": "cff7076cc4e8f12829e5c9d4b4b4c40f36acf616d020d8604f536e232fb36302",
+    "stato": "eseguito",
+    "uscita": "nome   | nato\nElena  | 2001-09-15\nGiulia | 1998-02-21\nDavide | 1993-04-08\nAnna   | 1990-05-12\nMarco  | 1985-11-03\nLuca   | 1979-07-30\nPaolo  | 1965-12-01",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-piu-colonne": {
+    "impronta": "54a09fffd31aa3160aa963e76be4ecbf20e720a9b437285339e28d1f0b9e954f",
+    "stato": "eseguito",
+    "uscita": "citta   | cognome\nBologna | Costa\nMilano  | Conti\nMilano  | Ferri\nNapoli  | Galli\nRoma    | Bianchi\nRoma    | Marini\nTorino  | Amato",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-misto": {
+    "impronta": "e00c4da04a0958a2e4167981c5622b36bb5990f096e757af37a2a3b38ffc0258",
+    "stato": "eseguito",
+    "uscita": "nome   | gruppo_id\nPaolo  | 1\nAnna   | 1\nSara   | 2\nGiulia | 2\nElena  | 2\nMarco  | 3\nLuca   | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-alias": {
+    "impronta": "9f72f31c68456dfe23a02b030e196e855b7c6eafaa8fe8117df4888678cdef40",
+    "stato": "eseguito",
+    "uscita": "nome   | lunghezza\nDavide | 6\nGiulia | 6\nElena  | 5\nMarco  | 5\nPaolo  | 5\nAnna   | 4\nLuca   | 4\nSara   | 4",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-espressione": {
+    "impronta": "7f0945bec1ad5b0a09260d372d94de2c81c9d2c77c0fb237424f985dd3bfa1fa",
+    "stato": "eseguito",
+    "uscita": "cognome\nBianchi\nMarini\nAmato",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-posizione": {
+    "impronta": "cbce41d9148ed67681134bce3e347e43ae4d636d6dc37ead737f621faeb9938e",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nDavide | Marini\nPaolo  | Galli\nLuca   | Ferri",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.order-by-nulls": {
+    "impronta": "09eddf6d068ad1ce5fc57f5835be0152db37b59f315cc36d10aac562daf0097a",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nElena  | Bologna\nLuca   | Milano\nMarco  | Milano\nPaolo  | Napoli\nAnna   | Roma\nDavide | Roma\nGiulia | Torino\nSara   | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.limit-n": {
+    "impronta": "0c9262d850d4a99a4f0333fd70e6e6b5d3d2368298ef0d4b1ad282bcf21bb1c3",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nMarco\nGiulia",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.limit-offset": {
+    "impronta": "f17381c69a798ac97cdafa3fe5bb55039689bbd4c1c7a2f98ddae2146849e81c",
+    "stato": "eseguito",
+    "uscita": "id | nome\n7  | Elena\n8  | Davide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-upper": {
+    "impronta": "f4b4c9f0ab14e999558517bc6416a5e487070533764b98d1fd69279bbf7f4a0b",
+    "stato": "eseguito",
+    "uscita": "nome\nANNA\nMARCO\nGIULIA",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-lower": {
+    "impronta": "0f8391155cba137a6fa2c64011ec0a5ded3ef09e9f87da581389efb00d1ce272",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-length": {
+    "impronta": "5f479bcf1d0d0c5117784f140c05a5d3027855ef56e032823634f42e1bcfc950",
+    "stato": "eseguito",
+    "uscita": "nome   | lettere\nAnna   | 4\nMarco  | 5\nGiulia | 6",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-substr": {
+    "impronta": "4a77984994bd7d3987c3d5449dfd97953476fa7c24c30f91e0b7998b9e3d3cdd",
+    "stato": "eseguito",
+    "uscita": "nome   | sigla\nAnna   | Ann\nMarco  | Mar\nGiulia | Giu",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-substr-fine": {
+    "impronta": "be8b4c45854e8e8e7792762b1d8c022146a4d1f70c408514148d08839f580d64",
+    "stato": "eseguito",
+    "uscita": "nome  | interno\nAnna  | 0101\nMarco | 0102",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-trim": {
+    "impronta": "9650d960f9944a3178d843594b0fed7bdd0e0cd84f4dd8f5446801b4cc9c71fb",
+    "stato": "eseguito",
+    "uscita": "pulito | lettere\nciao   | 4",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-replace": {
+    "impronta": "0db4cc8cec50874c956a03805298d9fc16dbe44cdb2b902d076e1c4f73970906",
+    "stato": "eseguito",
+    "uscita": "telefono\n3330000101",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-coalesce": {
+    "impronta": "2fad3879a1e3c0f37c867ddc61cd0f30572a8dd1f55f8b2639400b50eb6b5b17",
+    "stato": "eseguito",
+    "uscita": "riga\nLuca - Milano\nSara - sconosciuta",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-round": {
+    "impronta": "d7ddda384c537c7f40b8cfe04d36a3c27a14af7f8c834ae9f06f1a708897080a",
+    "stato": "eseguito",
+    "uscita": "pi   | intero\n3.14 | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-round-colonne": {
+    "impronta": "1c0af1bf0821f7d3e014cbca30501f4f4e2cce77a4834e6f4268f3f10fe849db",
+    "stato": "eseguito",
+    "uscita": "minuti | ore\n12     | 0.2\n7      | 0.1\n25     | 0.4",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-abs": {
+    "impronta": "9a56b888fcb5df06a70a352c909d801c19adde21305f6eb91eaf2a95921b6aac",
+    "stato": "eseguito",
+    "uscita": "id | scarto | distanza\n1  | 2      | 2\n2  | -6     | 6\n3  | -3     | 3\n4  | 15     | 15",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-resto": {
+    "impronta": "6a084be42e808cb93578f2f8bffc86fdbb133fbd6c141ebaf17038fc3b50b6e3",
+    "stato": "eseguito",
+    "uscita": "id | resto\n1  | 0\n2  | 0\n3  | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-cast-testo": {
+    "impronta": "a4b157104e64422330c825b46d10fe77944b7ed24715eb5d11f738863a807d3d",
+    "stato": "eseguito",
+    "uscita": "durata\n12 min",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-cast-intero": {
+    "impronta": "d4ee46cb86083edab549e424df0cfd5bc26f573ebbf414b49763ec2e8ebd5658",
+    "stato": "eseguito",
+    "uscita": "totale\n50",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-current-date": {
+    "impronta": "c2316aa38ba8772c4a876ae5b0c1d0b78e1b228f111686211cd3b83294f9a980",
+    "stato": "eseguito",
+    "uscita": "gia_nati\n7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.funzione-concat": {
+    "impronta": "c38ef66bbbb7974a900e8ebf6aad8d06ebc73502d70aa5bd3543340e8149c0b3",
+    "stato": "eseguito",
+    "uscita": "riga\nLuca - Milano\nSara -",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-conta-righe": {
+    "impronta": "f208f1ce42349009d2cd435d164a28121467d6111ede4cba0d9da98f5f594116",
+    "stato": "eseguito",
+    "uscita": "totale\n8",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-conta-colonna": {
+    "impronta": "fd65f862ce58e8ab653541cc9c81a923a142501212fc5cfddacda560d00010a3",
+    "stato": "eseguito",
+    "uscita": "contatti | con_email | con_citta\n8        | 7         | 7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-conta-distinti": {
+    "impronta": "2ed320f8d9e208172a4a7382c0b2a5c68077f0d25deb750f19ea2717605c39d9",
+    "stato": "eseguito",
+    "uscita": "citta_diverse\n5",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-conta-mancanti": {
+    "impronta": "b86b3618deb7f57782c98479e7ec8b8cdb8ee4ff57a5e37a87f217b608d8734c",
+    "stato": "eseguito",
+    "uscita": "senza_email\n1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-somma": {
+    "impronta": "bc274e65cc305952cd4313d48da661d3255216dd405613dfed365f9e65ff1a9b",
+    "stato": "eseguito",
+    "uscita": "totale_minuti\n78",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-media": {
+    "impronta": "a57b244d52e0ae05f33b0a8b5101fe2801982bb9a4f2b4b88a7822e63f41b592",
+    "stato": "eseguito",
+    "uscita": "media\n11.14",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-minimo-massimo": {
+    "impronta": "7890c55e088bab6f71f3bc78c6430702ac5230c27ea749c17cf38c0efe6b16a5",
+    "stato": "eseguito",
+    "uscita": "corta | lunga\n3     | 25",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-minimo-data": {
+    "impronta": "c1fa19b31a3ac791f19b9655a4b25285c8b1df0569c09c341bd5f511ec8232ed",
+    "stato": "eseguito",
+    "uscita": "piu_vecchio | piu_giovane\n1965-12-01  | 2001-09-15",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-vuoto": {
+    "impronta": "38b3349ab874778996b1b0b76bb0c298bc7026924fb15d75bf95dc0a334c049e",
+    "stato": "eseguito",
+    "uscita": "n | totale\n0 | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-group-by": {
+    "impronta": "a25aa866f361f2130f7187755c2f9260e088253c3fb3167d1c8bf30f903a8870",
+    "stato": "eseguito",
+    "uscita": "citta   | quanti\nMilano  | 2\nRoma    | 2\nBologna | 1\nNapoli  | 1\nTorino  | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-group-by-null": {
+    "impronta": "1ebdcf5a9cd0fc719ab2efd0f6663dc2efba470614543e9af82b1309b63b2ad0",
+    "stato": "eseguito",
+    "uscita": "citta   | quanti\nBologna | 1\nMilano  | 2\nNapoli  | 1\nRoma    | 2\nTorino  | 1\nNULL    | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-group-by-piu-colonne": {
+    "impronta": "dd9122294cb70f83bab7cace4a68ad2aaf3fed8f591ff99d7ce745e99906d5e4",
+    "stato": "eseguito",
+    "uscita": "gruppo_id | citta   | quanti\n1         | Napoli  | 1\n1         | Roma    | 1\n2         | Bologna | 1\n2         | Torino  | 1\n3         | Milano  | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-somma-gruppo": {
+    "impronta": "840e1ff2b77519bb7d9d7519afec0447dc49f673ef17c11ae12e0b2b554847de",
+    "stato": "eseguito",
+    "uscita": "contatto_id | totale\n1           | 19\n2           | 22\n3           | 25\n4           | 9\n6           | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-per-mese": {
+    "impronta": "0621283aee27ff27e7c5d5365aa3efdfb10268ff5b378c631536c39a63559744",
+    "stato": "eseguito",
+    "uscita": "mese    | totale\n2027-05 | 16\n2027-06 | 35\n2027-07 | 27",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-having": {
+    "impronta": "1f8c62a6bbd5cad60e669739c768c2fb18d5a9cfcd7aa9a096da8f79e34d7f5b",
+    "stato": "eseguito",
+    "uscita": "contatto_id | chiamate\n1           | 2\n2           | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-where-having": {
+    "impronta": "6952b7e6634a2b78e9cd514246a36d1d1c2455210b27b4d9ee4c130a317ec297",
+    "stato": "eseguito",
+    "uscita": "contatto_id | totale\n2           | 18\n3           | 25",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-join-aggrega": {
+    "impronta": "e9d0e8dc6b04bb3c916e878e17ec792b9433be1daaf4f3d7d30648dcec501f07",
+    "stato": "eseguito",
+    "uscita": "nome   | totale\nGiulia | 25\nMarco  | 22\nAnna   | 19\nLuca   | 9\nPaolo  | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-filter": {
+    "impronta": "5d639d44f959841f2fc3256a7a412711972e94968b13bba9454e2bcabf3ba064",
+    "stato": "eseguito",
+    "uscita": "tutti | preferiti\n8     | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.agg-percentuale": {
+    "impronta": "8a834943ac66c6aeded0a4f1184fe974b94c5950d5cab2196c38116494b4ffd2",
+    "stato": "eseguito",
+    "uscita": "quota_anna\n24.36",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-interno": {
+    "impronta": "a6380b32f03cedd1fbda0c173321fed8e349fc6726997d3b0c9dc7417fd63fa5",
+    "stato": "eseguito",
+    "uscita": "nome   | minuti\nAnna   | 12\nMarco  | 4\nAnna   | 7\nGiulia | 25\nPaolo  | 3\nMarco  | 18\nLuca   | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-alias": {
+    "impronta": "f0fb20d46451e913b79ec28b384441a62b513d3cef5bbf505058a3b94ecfbd39",
+    "stato": "eseguito",
+    "uscita": "contatto | chiamata\n4        | 7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-sinistro": {
+    "impronta": "ee626c44a86e1d6c0188691d2913d8887b7c395a9b620e742080bea6033bde91",
+    "stato": "eseguito",
+    "uscita": "nome   | minuti\nGiulia | 25\nSara   | NULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-sinistro-conta": {
+    "impronta": "721165c61ea9eb9e60a8174ec2a9434d006b6ddf2372a5c4f98067d6e65fc3ad",
+    "stato": "eseguito",
+    "uscita": "nome   | chiamate\nAnna   | 2\nMarco  | 2\nGiulia | 1\nLuca   | 1\nSara   | 0\nPaolo  | 1\nElena  | 0\nDavide | 0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-sinistro-coalesce": {
+    "impronta": "7bcbe76b55072ee3d234e556acaee8ac734816bf0f174134b07ff4b88c0eff12",
+    "stato": "eseguito",
+    "uscita": "nome   | gruppo\nAnna   | Famiglia\nMarco  | Lavoro\nGiulia | Amici\nLuca   | Lavoro\nSara   | Amici\nPaolo  | Famiglia\nElena  | Amici\nDavide | nessuno",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-senza-corrispondenza": {
+    "impronta": "3891b44979c1a77f4e4c14d85330ba3b503e8b7d0324314c2e5783b90429e7dc",
+    "stato": "eseguito",
+    "uscita": "nome\nSara\nElena\nDavide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-on-condizione": {
+    "impronta": "eada602301f6e137851b9695d04a1f688d1708259d12c45eac805a611acc75e5",
+    "stato": "eseguito",
+    "uscita": "nome   | lunghe\nAnna   | 1\nMarco  | 1\nGiulia | 1\nLuca   | 0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-destro": {
+    "impronta": "87dfdfee1301f813f01308b5a9957dcfa1034df5fece682193f57aa51ae2c59a",
+    "stato": "eseguito",
+    "uscita": "chiamata | nome\nNULL     | Sara\n5        | Paolo\nNULL     | Elena\nNULL     | Davide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-completo": {
+    "impronta": "dbd54adc9876235d08bd38f508084aa9127a1a0a1e1e64a9a3d488908d2fbf3c",
+    "stato": "eseguito",
+    "uscita": "gruppo   | nome\nPalestra | NULL\nNULL     | Davide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-incrociato": {
+    "impronta": "acacc613ea199bba5e63c4b2f03cb6fad6edc93b0146757d14ea66f82b8d7c30",
+    "stato": "eseguito",
+    "uscita": "nome     | fascia\nFamiglia | mattina\nFamiglia | sera\nAmici    | mattina\nAmici    | sera\nLavoro   | mattina\nLavoro   | sera",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-self": {
+    "impronta": "66a16e43107b00a363439e797b070730c5815cb6ac407eeceb2c03f9145cc402",
+    "stato": "eseguito",
+    "uscita": "primo | secondo | citta\nAnna  | Davide  | Roma\nMarco | Luca    | Milano",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-self-confronto": {
+    "impronta": "e4905d56ae3faebaebaa7da93fbd90f16aa67488837d4821d37fa5099bb2685b",
+    "stato": "eseguito",
+    "uscita": "nome\nPaolo\nLuca\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-tre-tabelle": {
+    "impronta": "bdb19c202f8f57a5f625b96638fa17879bf88aedc8d6b47b34735fab90ed72f4",
+    "stato": "eseguito",
+    "uscita": "nome   | gruppo   | minuti\nAnna   | Famiglia | 12\nMarco  | Lavoro   | 4\nAnna   | Famiglia | 7\nGiulia | Amici    | 25\nPaolo  | Famiglia | 3\nMarco  | Lavoro   | 18\nLuca   | Lavoro   | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-distinct": {
+    "impronta": "557745868782265836e5708f63b689f449b8cfd571b9485d994313a31951580e",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nLuca\nMarco\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-using": {
+    "impronta": "5705ab5f2c9cf7a538f7d73eb0b947386c39ce622cbba9c96b667f0d320e866e",
+    "stato": "eseguito",
+    "uscita": "nome  | colore\nAnna  | blu\nMarco | verde",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-tabella-ponte": {
+    "impronta": "652c60f05bde4585d252532732a9d46194803d770320f64c46a3e376d3873733",
+    "stato": "eseguito",
+    "uscita": "nome\nAmici\nFamiglia",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.join-intervallo": {
+    "impronta": "c621d0c95a0f51255cd31e0b003729c5888f5fdb4a6711743198afd7d99f0987",
+    "stato": "eseguito",
+    "uscita": "fascia | quante\nbreve  | 2\nmedia  | 3\nlunga  | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-in": {
+    "impronta": "1deef7757f9da67ceb4b9f1773c56eda79a65a6fe4edc7b024ee88bb2eda968a",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nLuca\nMarco\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-in-gruppo": {
+    "impronta": "cd798f353d5d4e7e8b166825fe1fbfd8941d19371af9bb99ca870c48f7bcf9b8",
+    "stato": "eseguito",
+    "uscita": "nome\nLuca\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-not-in": {
+    "impronta": "ecacb6ffe6879f1c5c6c1c1705b2bfeecc5ee647cff177923933a5ed679b529d",
+    "stato": "eseguito",
+    "uscita": "nome\nSara\nElena\nDavide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-not-in-null": {
+    "impronta": "e3943cb8bf3cfe89e108850fc5a99a3f28adf39059ab001b9c77fe0431c94b6b",
+    "stato": "eseguito",
+    "uscita": "con_null | senza_null\n0        | 5",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-exists": {
+    "impronta": "b1a821effd0955e7f99e202176a50770a86423a33b01c1c10697fc4fd5f732f5",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nLuca\nMarco\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-not-exists": {
+    "impronta": "c5b9125e2ca4f29a35a98887f1c94648601bee73b5aaaec70c3c91a2ff423364",
+    "stato": "eseguito",
+    "uscita": "nome\nSara\nElena\nDavide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-exists-si-no": {
+    "impronta": "e0329a1e41fe15aa5f2dca9d080dba10c1932c43b33084f67723c35a1eae6074",
+    "stato": "eseguito",
+    "uscita": "ci_sono_romani\nsi",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-confronto-media": {
+    "impronta": "94f86305a05e44b816bb395644b961fa389c388359578728c829ee266f2b50d5",
+    "stato": "eseguito",
+    "uscita": "contatto_id | minuti\n1           | 12\n3           | 25\n2           | 18",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-minimo": {
+    "impronta": "d9a5c041e740fc0ba97656d6e0cbabef7573ce819be67cd84a833277234b7b25",
+    "stato": "eseguito",
+    "uscita": "nome\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-select": {
+    "impronta": "d5c5fa86cc3c279bdb934fc73f2c2e71a453f8cad190126c2500b50dd9fab868",
+    "stato": "eseguito",
+    "uscita": "id | minuti | totale\n1  | 12     | 78\n2  | 4      | 78\n3  | 7      | 78",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-correlata-select": {
+    "impronta": "bfd9fd77f6fbf13c4c4403eaf6e3acef7f8ccd437f7b1aca48330b13b459f1b7",
+    "stato": "eseguito",
+    "uscita": "nome   | chiamate\nAnna   | 2\nMarco  | 2\nGiulia | 1\nLuca   | 1\nSara   | 0\nPaolo  | 1\nElena  | 0\nDavide | 0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-correlata-where": {
+    "impronta": "7ce4bcb8a3ea5954813c0480974dd5e981f36d6f10c79808bb3765f20da000d0",
+    "stato": "eseguito",
+    "uscita": "id | contatto_id | minuti\n1  | 1           | 12\n6  | 2           | 18",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-ultima": {
+    "impronta": "e23633b68d51e9172220923e9ac47b1e5a64b504a9452763de0cd305184a224f",
+    "stato": "eseguito",
+    "uscita": "contatto_id | giorno     | minuti\n1           | 2027-06-10 | 7\n2           | 2027-07-01 | 18\n3           | 2027-06-11 | 25\n4           | 2027-07-02 | 9\n6           | 2027-06-12 | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-from": {
+    "impronta": "5d84d5916684d35808dcb8ea39f5992d9a861662807f1bd5f4c4255041f6bcfe",
+    "stato": "eseguito",
+    "uscita": "media_totali\n15.6",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-tutti": {
+    "impronta": "4f993d4cb91d2e6ffc3598432400c09947fd32adb7e1b43ea8e80a99c56976b9",
+    "stato": "eseguito",
+    "uscita": "nome\nPaolo\nLuca\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.sottoquery-coppia": {
+    "impronta": "38461f619cf2f81880537c78acf9604636e1e9d95f2c8c76e91cc25bc8527507",
+    "stato": "eseguito",
+    "uscita": "id | contatto_id | minuti\n1  | 1           | 12\n4  | 3           | 25\n5  | 6           | 3\n6  | 2           | 18\n7  | 4           | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-base": {
+    "impronta": "71e6ce42cfdda998504eb0da4dea47f2e1e71d260d17130dc63fdad3de06149c",
+    "stato": "eseguito",
+    "uscita": "nome   | minuti\nGiulia | 25\nMarco  | 22\nAnna   | 19\nLuca   | 9\nPaolo  | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-piu": {
+    "impronta": "dcdb98a7dc02e94b82a8184fc6993cd6a45a8ff64a618e644f7104fa7da530d4",
+    "stato": "eseguito",
+    "uscita": "contatto_id | minuti\n1           | 19\n2           | 22\n3           | 25",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-riuso": {
+    "impronta": "ab9aefdb9c22ec081f58df84bd98596400c5054f7f6b2033699383345413ccde",
+    "stato": "eseguito",
+    "uscita": "contatto_id | minuti | distanza_dal_primo\n1           | 19     | 6\n2           | 22     | 3\n3           | 25     | 0\n4           | 9      | 16\n6           | 3      | 22",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-aggregato": {
+    "impronta": "97dd91205120a4fe159021e11b292e40808fd339fb6c16cddceca4fc523a7813",
+    "stato": "eseguito",
+    "uscita": "media_totali\n15.6",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-colonne": {
+    "impronta": "1b50cbc71c587c4b0dee6a9725d993ffce1e00c9627278a3476d45cb74b34b58",
+    "stato": "eseguito",
+    "uscita": "anno | persona\n1965 | Paolo\n1979 | Luca\n1985 | Marco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-values": {
+    "impronta": "34dbb9452d26fae60781ba309ca0af5116e5a761fcc859eeb8f70708e2d0f817",
+    "stato": "eseguito",
+    "uscita": "nome | voto\nAnna | 8\nLuca | 7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-ricorsiva-numeri": {
+    "impronta": "34f42cb58e4e17a674a14135e5126cd097e428caa33a0b4ec3d8b58dfef032c3",
+    "stato": "eseguito",
+    "uscita": "n\n1\n2\n3\n4\n5",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-ricorsiva-fattoriale": {
+    "impronta": "330f48ef0bc5df68e021250a68d2627dc3bb6de687ad3b971769aaeb7878ce7c",
+    "stato": "eseguito",
+    "uscita": "n | fatt\n1 | 1\n2 | 2\n3 | 6\n4 | 24\n5 | 120\n6 | 720",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-buchi": {
+    "impronta": "ea811879b82648690cd819126d6df8a343c1c2aa82849e6f4892bfbd1dd5684f",
+    "stato": "eseguito",
+    "uscita": "n\n5\n7\n8",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-ricorsiva-gerarchia": {
+    "impronta": "47c16cb58f2f1f4f8aff44e87708293c70ac07d7e04d2a772c82ba0b022b33c2",
+    "stato": "eseguito",
+    "uscita": "nome    | livello\nAzienda | 0\nVendite | 1\nTecnico | 1\nItalia  | 2\nEstero  | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.cte-ricorsiva-percorso": {
+    "impronta": "d7980e67ddb2c9e2de013405f15044fe66f58dbdc202443ef536bd7542c10c32",
+    "stato": "eseguito",
+    "uscita": "percorso\nAzienda\nAzienda > Vendite\nAzienda > Tecnico\nAzienda > Vendite > Italia\nAzienda > Vendite > Estero",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-row-number": {
+    "impronta": "7f4b7036871f460120f6784acf36f7be245948d8ffb55fb57bbaefa0898ed17b",
+    "stato": "eseguito",
+    "uscita": "nome   | n\nAnna   | 1\nDavide | 2\nElena  | 3\nGiulia | 4\nLuca   | 5\nMarco  | 6\nPaolo  | 7\nSara   | 8",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-row-number-gruppo": {
+    "impronta": "7bdfad9dd22d46c7795876ce85df0be2ca09e85b344982a8de2dbdf52367352d",
+    "stato": "eseguito",
+    "uscita": "contatto_id | giorno     | n\n1           | 2027-05-03 | 1\n1           | 2027-06-10 | 2\n2           | 2027-05-04 | 1\n2           | 2027-07-01 | 2\n3           | 2027-06-11 | 1\n4           | 2027-07-02 | 1\n6           | 2027-06-12 | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-top-n": {
+    "impronta": "2d41a9f60b60a1d4ce6476007a9b318363dbbf7b51020533ac23be674c421636",
+    "stato": "eseguito",
+    "uscita": "contatto_id | minuti\n1           | 12\n2           | 18\n3           | 25\n4           | 9\n6           | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-rank": {
+    "impronta": "d53d433018a4cafcef44e5d7ef29ebdf4cc6af8742ce4aea4abea48322a3d9d7",
+    "stato": "eseguito",
+    "uscita": "nome  | punti | posto\nAnna  | 90    | 1\nLuca  | 85    | 2\nSara  | 85    | 2\nElena | 70    | 4",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-dense-rank": {
+    "impronta": "012b8bc6f66281340a6094de3a7f6f35a23e8e2cbb41afd3d8dac098c7b89ff0",
+    "stato": "eseguito",
+    "uscita": "nome  | punti | posto\nAnna  | 90    | 1\nLuca  | 85    | 2\nSara  | 85    | 2\nElena | 70    | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-confronto-posti": {
+    "impronta": "d1f4ce94b95d61eff061be6e51a3aa0cc7246c48b7987c768f62006eb7fd3b6c",
+    "stato": "eseguito",
+    "uscita": "nome  | riga | posto_rank | posto_denso\nAnna  | 1    | 1          | 1\nLuca  | 2    | 2          | 2\nSara  | 3    | 2          | 2\nElena | 4    | 4          | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-somma-totale": {
+    "impronta": "57cb0e2390c41bf42911924157cd83b513e878455bbec22cad6304ee1076c9b3",
+    "stato": "eseguito",
+    "uscita": "id | minuti | totale\n1  | 12     | 78\n2  | 4      | 78\n3  | 7      | 78\n4  | 25     | 78\n5  | 3      | 78\n6  | 18     | 78\n7  | 9      | 78",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-somma-gruppo": {
+    "impronta": "76d65db5eb27626d5e56e2017bd23b0bd3f4881e8de1f92d2113d1925bbbac1a",
+    "stato": "eseguito",
+    "uscita": "id | contatto_id | minuti | totale_contatto\n1  | 1           | 12     | 19\n2  | 2           | 4      | 22\n3  | 1           | 7      | 19\n4  | 3           | 25     | 25\n5  | 6           | 3      | 3\n6  | 2           | 18     | 22\n7  | 4           | 9      | 9",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-percentuale": {
+    "impronta": "c8f60fc7a60ab92d956c6bd088f0e72c35c839f98eb05e4b981c62aee5f1ee39",
+    "stato": "eseguito",
+    "uscita": "id | minuti | percentuale\n1  | 12     | 15.38\n2  | 4      | 5.13\n3  | 7      | 8.97\n4  | 25     | 32.05\n5  | 3      | 3.85\n6  | 18     | 23.08\n7  | 9      | 11.54",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-cumulativa": {
+    "impronta": "098b906bb003a037f3001b3feb647566f2b5afafaff6a42f7dba929654a044e4",
+    "stato": "eseguito",
+    "uscita": "id | minuti | finora\n1  | 12     | 12\n2  | 4      | 16\n3  | 7      | 23\n4  | 25     | 48\n5  | 3      | 51\n6  | 18     | 69\n7  | 9      | 78",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-cumulativa-gruppo": {
+    "impronta": "13b190c9260a8d7fd66fa973912da66e7e9f43ba4456d1822c16e29080df7ce2",
+    "stato": "eseguito",
+    "uscita": "contatto_id | giorno     | minuti | cumulativo\n1           | 2027-05-03 | 12     | 12\n1           | 2027-06-10 | 7      | 19\n2           | 2027-05-04 | 4      | 4\n2           | 2027-07-01 | 18     | 22\n3           | 2027-06-11 | 25     | 25\n4           | 2027-07-02 | 9      | 9\n6           | 2027-06-12 | 3      | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-lag": {
+    "impronta": "2be55657791315501d7d4e4f619b2c7ce74cd20909fd0d615d472f3b0cc3aa13",
+    "stato": "eseguito",
+    "uscita": "id | minuti | precedente\n1  | 12     | NULL\n2  | 4      | 12\n3  | 7      | 4\n4  | 25     | 7\n5  | 3      | 25\n6  | 18     | 3\n7  | 9      | 18",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-lead": {
+    "impronta": "f9164c4e3c5a752e086545c6cb31b7bc7a8c0cf258ed8f52b511f00cdca80cbf",
+    "stato": "eseguito",
+    "uscita": "id | minuti | successiva\n1  | 12     | 4\n2  | 4      | 7\n3  | 7      | 25\n4  | 25     | 3\n5  | 3      | 18\n6  | 18     | 9\n7  | 9      | 0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-somma-mobile": {
+    "impronta": "e9d0e5b6523c9840132493e2ddd0e4c13f194535ab281cafe349538c0a1f4870",
+    "stato": "eseguito",
+    "uscita": "id | minuti | ultime_tre\n1  | 12     | 12\n2  | 4      | 16\n3  | 7      | 23\n4  | 25     | 36\n5  | 3      | 35\n6  | 18     | 46\n7  | 9      | 30",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-media-mobile": {
+    "impronta": "56e92da8ef0ab79cdd647a9d6eb13a7fabba803e416898b72ba0249f2ead7853",
+    "stato": "eseguito",
+    "uscita": "id | minuti | media\n1  | 12     | 12\n2  | 4      | 8\n3  | 7      | 5.5\n4  | 25     | 16\n5  | 3      | 14\n6  | 18     | 10.5\n7  | 9      | 13.5",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-primo-valore": {
+    "impronta": "ecfd8b67621149eb7f0217fd38c51a0a8366dc37c2216e9d70331ff1a5abef50",
+    "stato": "eseguito",
+    "uscita": "contatto_id | giorno     | minuti | prima\n1           | 2027-05-03 | 12     | 12\n1           | 2027-06-10 | 7      | 12\n2           | 2027-05-04 | 4      | 4\n2           | 2027-07-01 | 18     | 4\n3           | 2027-06-11 | 25     | 25\n4           | 2027-07-02 | 9      | 9\n6           | 2027-06-12 | 3      | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-ultimo-valore": {
+    "impronta": "684ca8e2bf98fa4d9ef496a9b2e8d4dd56960e1bfb020f60ff12a6c9fe6251db",
+    "stato": "eseguito",
+    "uscita": "contatto_id | giorno     | minuti | ultima\n1           | 2027-05-03 | 12     | 7\n1           | 2027-06-10 | 7      | 7\n2           | 2027-05-04 | 4      | 18\n2           | 2027-07-01 | 18     | 18\n3           | 2027-06-11 | 25     | 25\n4           | 2027-07-02 | 9      | 9\n6           | 2027-06-12 | 3      | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-ntile": {
+    "impronta": "5ade3421bcd541573eb473457ad55bf2217a2d1974c2b2e2eb60e28be3d1f749",
+    "stato": "eseguito",
+    "uscita": "id | minuti | fascia\n1  | 12     | 1\n4  | 25     | 1\n6  | 18     | 1\n3  | 7      | 2\n7  | 9      | 2\n2  | 4      | 3\n5  | 3      | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.finestra-window-nome": {
+    "impronta": "88e88c9f719bd8fa722afd97ff6e75359a3e5e924a2d70bcba0634123f9c2a4a",
+    "stato": "eseguito",
+    "uscita": "id | minuti | somma | quante\n1  | 12     | 12    | 1\n2  | 4      | 16    | 2\n3  | 7      | 23    | 3\n4  | 25     | 48    | 4\n5  | 3      | 51    | 5\n6  | 18     | 69    | 6\n7  | 9      | 78    | 7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-union": {
+    "impronta": "eb34d4fb1bf5cb49f9b2fdba30c90f9fef378ff98332e354651215aee3d43194",
+    "stato": "eseguito",
+    "uscita": "citta\nMilano\nNapoli\nRoma",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-union-all": {
+    "impronta": "80b493b8535734ea9258b8deb362db529e98c4eb986ff91bb14ea2aeb74c91d6",
+    "stato": "eseguito",
+    "uscita": "citta\nMilano\nMilano\nNapoli\nRoma",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-union-etichetta": {
+    "impronta": "b00f0e0347ddbcda03cafea23b46ccbbbf64f51c93d1bb9b624e4773d8c67b09",
+    "stato": "eseguito",
+    "uscita": "nome     | tipo\nAnna     | contatto\nMarco    | contatto\nAmici    | gruppo\nFamiglia | gruppo\nLavoro   | gruppo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-intersect": {
+    "impronta": "6aa4c80caa12a83813eef401062c0d59ecdd6cd6c6980e2630a096645a37dc46",
+    "stato": "eseguito",
+    "uscita": "id\n1\n3\n6",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-except": {
+    "impronta": "01002fa9010dec28ed15cb8f389805addf358421e7aa997ea8e68ed778f99a39",
+    "stato": "eseguito",
+    "uscita": "id\n5\n7\n8",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-ordine": {
+    "impronta": "63094e32f01f9732daf4c12f205501b5f197252c2ca9e53b8f72995b78b164ed",
+    "stato": "eseguito",
+    "uscita": "etichetta\nLavoro\nFamiglia\nConti",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.insiemi-colonne-diverse": {
+    "impronta": "c71a72be64f89b0d737ed2c5710abf149719e6a7d05f4b469f92faad50aca58d",
+    "stato": "eseguito",
+    "uscita": "SQLite: SELECTs to the left and right of UNION do not have the same number of result columns\nPostgreSQL: each UNION query must have the same number of columns (riga 3)",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-cercato": {
+    "impronta": "78aede42275923ecc38567a13406f9006cbdac5e33e9cb50aec071e482f12cac",
+    "stato": "eseguito",
+    "uscita": "id | minuti | durata\n1  | 12     | media\n2  | 4      | breve\n3  | 7      | breve\n4  | 25     | lunga\n5  | 3      | breve\n6  | 18     | media\n7  | 9      | media",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-semplice": {
+    "impronta": "4288ee22710c9d47e873adc377052a56b4041244556c7858469fd47d33497e11",
+    "stato": "eseguito",
+    "uscita": "nome   | tipo\nAnna   | famiglia\nMarco  | lavoro\nGiulia | amici\nLuca   | lavoro\nSara   | amici\nPaolo  | famiglia\nElena  | amici\nDavide | nessuno",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-senza-else": {
+    "impronta": "b550a38a984088342cd8be2860e03d3827729950c4808b4c49db14275ce149a6",
+    "stato": "eseguito",
+    "uscita": "nome   | etichetta\nAnna   | preferito\nMarco  | NULL\nGiulia | preferito",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-booleano": {
+    "impronta": "24bba4e1972837e1e54b67f27cbcc52c5e975dbcec43307e818d10346bdfbcba",
+    "stato": "eseguito",
+    "uscita": "nome   | e_preferito\nAnna   | si\nMarco  | no\nGiulia | si",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-order-by": {
+    "impronta": "e2550a9434694c46697635a4081777ddbe96d507ed5c5fa10a3ee4feaff88548",
+    "stato": "eseguito",
+    "uscita": "nome\nLavoro\nFamiglia\nAmici",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-aggregazione": {
+    "impronta": "e52de397987c67b671030ea892a4414e395656f9ae10e4fedbe906332db7e933",
+    "stato": "eseguito",
+    "uscita": "lunghe | brevi\n3      | 4",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.case-pivot": {
+    "impronta": "a2ea5af0bcee87191483b28b14af6b20397d7dace420d5e0f27b6d0555476766",
+    "stato": "eseguito",
+    "uscita": "contatto_id | prima_giugno | da_giugno\n1           | 12           | 7\n2           | 4            | 18\n3           | 0            | 25\n4           | 0            | 9\n6           | 0            | 3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.null-is-null": {
+    "impronta": "86ba062c19f49473717ec319c1082576ac2445e95db8a00d5811f4932dc0457e",
+    "stato": "eseguito",
+    "uscita": "nome\nSara\nDavide",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.null-uguale": {
+    "impronta": "6828f7971441066fff5935c5ec08b0250cef4ff26920fba256ebbcbf7281c47e",
+    "stato": "eseguito",
+    "uscita": "con_uguale | con_is_null\n0          | 1",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.null-tre-valori": {
+    "impronta": "03d3c8a6cc52b3fe6b489a0ff976900cbb961f4e7f10840d281b8496fafedb62",
+    "stato": "eseguito",
+    "uscita": "uguali   | diversi\nnon vero | non vero",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.null-distinct-from": {
+    "impronta": "963880d25a42a6bfe8bd4281851c670e396d3d5945b8ba65eff1fc8124d02551",
+    "stato": "eseguito",
+    "uscita": "nome\nMarco\nGiulia\nLuca\nSara\nPaolo\nElena",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.coalesce-valore-predefinito": {
+    "impronta": "54fcf7d5157854c6802a25432034c81772777a9adb1a2ce0a52d7bdc4216e3bb",
+    "stato": "eseguito",
+    "uscita": "nome | citta\nLuca | Milano\nSara | sconosciuta",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.coalesce-primo": {
+    "impronta": "9b86e5062e7e4e08a23b24120c10523d0de0625b65ad8f37e4c850dcbf1c3e2f",
+    "stato": "eseguito",
+    "uscita": "nome   | recapito\nAnna   | anna@example.com\nDavide | 333 000 0108",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.coalesce-somma": {
+    "impronta": "9283695134f683ff54439119d53c18551795cc85faf4fea643d5e1e96767e77d",
+    "stato": "eseguito",
+    "uscita": "nome   | minuti\nAnna   | 19\nMarco  | 22\nGiulia | 25\nLuca   | 9\nSara   | 0\nPaolo  | 3\nElena  | 0\nDavide | 0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.nullif-zero": {
+    "impronta": "b24f2f41d4f65a3ddf3f1019186401cda96c4a3555c7d893d1255b177ac83d8c",
+    "stato": "eseguito",
+    "uscita": "rapporto\nNULL",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.nullif-vuoto": {
+    "impronta": "486f0ed89ad9d54e2c46c6e09111e6ca59ee8eb793b7616fcbc6a2808950d7ed",
+    "stato": "eseguito",
+    "uscita": "nome\nsenza nome",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-crea": {
+    "impronta": "abe6d4dd3ccc4419f7cbf5a60fa337ee5564fc9430202d7b8c20176b2ebfd0da",
+    "stato": "eseguito",
+    "uscita": "contatto_id | minuti\n1           | 12\n2           | 18\n3           | 25",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-interroga": {
+    "impronta": "d2fd81e0b1bc59fb0ab799f952ecaab10e0c6e0d7c9c10342a6a5369b5736998",
+    "stato": "eseguito",
+    "uscita": "nome\nLuca\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-colonne-esposte": {
+    "impronta": "a663c89a989c8cdd00c2ad35b34129a7b24e635b0ddafd5c26ea6a9ad8040f9f",
+    "stato": "eseguito",
+    "uscita": "id | nome  | citta\n1  | Anna  | Roma\n2  | Marco | Milano",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-colonne": {
+    "impronta": "66fa19161cf361d3821ada46b7f2eb2db5417c0bf24b3428c52ffa62c5683478",
+    "stato": "eseguito",
+    "uscita": "persona | totale\nGiulia  | 25\nMarco   | 22",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-aggiornata": {
+    "impronta": "27e134e310754f9402bf25a861bdbb4193b7eb20e65bd782611d99b4d9656d26",
+    "stato": "eseguito",
+    "uscita": "contatto_id | totale\n4           | 39",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-su-vista": {
+    "impronta": "53174aed6ba59deb10540d0cce9d07cd3b02788b0549f55e02248e4f6d4e4f6b",
+    "stato": "eseguito",
+    "uscita": "contatto_id\n2\n3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-temporanea": {
+    "impronta": "6de652de322c7f4223b0f2e33c79739efc841f4a3fb350d84e64594038b02893",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-sostituisci": {
+    "impronta": "216cfbdafc3ccf7dbd12f2f8ce0e5f26e3b94cd6a224a443703e512acd2b6c88",
+    "stato": "eseguito",
+    "uscita": "nome   | cognome\nAnna   | Bianchi\nDavide | Marini",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.vista-elimina": {
+    "impronta": "acaebf72329c01d97c3187051f7981741bc6f5d4d10a91e395a564410eabcf77",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-crea": {
+    "impronta": "57f5957dd860669bd09f552f7e0385c124ba10091d5b2802b53ed79f80804ffa",
+    "stato": "eseguito",
+    "uscita": "nome\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-unico": {
+    "impronta": "780a1eab90e83c9987118e776001c5a6086cdce79e207c6f75e017e25fa658f1",
+    "stato": "eseguito",
+    "uscita": "senza_email\n3",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-unico-errore": {
+    "impronta": "cddbde20984b69d105f135b62dbfde6f110aa71911d920cecbb03ab4dbdcf2ad",
+    "stato": "eseguito",
+    "uscita": "SQLite: UNIQUE constraint failed: contatti.email\nPostgreSQL: duplicate key value violates unique constraint \"idx_contatti_email\"\nKey (email)=(anna@example.com) already exists.",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-piu-colonne": {
+    "impronta": "46ec21e79e6b2e9ff2569bf2728c1940d461ebad5bec5f481419bd1614159072",
+    "stato": "eseguito",
+    "uscita": "nome\nLuca",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-chiave-esterna": {
+    "impronta": "3c762992e194852242ff42e47439c31e3a20a9e82132619786dec1ded373c896",
+    "stato": "eseguito",
+    "uscita": "chiamate\n2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-ordina": {
+    "impronta": "05df983f12dea7049f8eef0e84d584c919f018d6d91b8dca8aedc8a4360940fc",
+    "stato": "eseguito",
+    "uscita": "giorno     | minuti\n2027-07-02 | 9\n2027-07-01 | 18",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-parziale": {
+    "impronta": "91c4f7c5edbd43c2d842de502779a783c5dee41ddf01e79fbffdf7a35f1e3308",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia\nPaolo",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-espressione": {
+    "impronta": "ee602659e71b56ffe9f09857e257bb7404285f06a59da7c0e98454f6e5dcc5cc",
+    "stato": "eseguito",
+    "uscita": "nome\nMarco",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.indice-elimina": {
+    "impronta": "013d47c384fbd6a8591ac8e54208fcad7779d7975c63506df2719c30086d94cc",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-commit": {
+    "impronta": "10a7f566a22b4c3b8ff37e9330d9da08e2bec749ad4f6e212294a0a8869115d9",
+    "stato": "eseguito",
+    "uscita": "minuti\n17",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-rollback": {
+    "impronta": "a1e22074c3edb91f0988be823b9bed4b6e946d02821c3d6149c851273c389bd9",
+    "stato": "eseguito",
+    "uscita": "ancora_qui\n7",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-trasferimento": {
+    "impronta": "990d71f8266897d8facce2025d23af4b0158c1a591d7046a587479afc9bc7048",
+    "stato": "eseguito",
+    "uscita": "contatto_id | minuti\n1           | 70\n2           | 50",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-vincolo-fallisce": {
+    "impronta": "318754ad5b3a34523336ac7122799bf8d26a2b7d98bae3fdc71ca20ab07061c3",
+    "stato": "eseguito",
+    "uscita": "SQLite: CHECK constraint failed: minuti >= 0\nPostgreSQL: new row for relation \"credito\" violates check constraint \"credito_minuti_check\"\nFailing row contains (2, -30).",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-insert-collegati": {
+    "impronta": "2cf498bbd16dac58927ce7a82a22b052ee040ab281619611d51540f640bdb1cd",
+    "stato": "eseguito",
+    "uscita": "nome  | minuti\nIrene | 6",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-sposta-righe": {
+    "impronta": "c0ad24ce6927816a2b8540bb0ef9722d8666f01e07aad8215c580c79a099b70a",
+    "stato": "eseguito",
+    "uscita": "rimaste | archiviate\n5       | 2",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-vedi-modifiche": {
+    "impronta": "2e2240391ee719b584ab3c40abe82502810374d4c52c4f08bc1cf54346b579ac",
+    "stato": "eseguito",
+    "uscita": "minuti\n99",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-savepoint": {
+    "impronta": "db0b1452384da21d94daa935ca38135f1afeb2f20d269792f0440de45fb110dd",
+    "stato": "eseguito",
+    "uscita": "righe | totale\n7     | 66",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-savepoint-annidati": {
+    "impronta": "6e08ac0b8d53f59e2088f53d1fb1e3425af31c3a90ee4b1bc58b6368b7cd9dbf",
+    "stato": "eseguito",
+    "uscita": "minuti\n13",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sql.transazione-rollback-ddl": {
+    "impronta": "ae3fb954b20c0a6fc6f90798bce5e4e3ff14bd85397b501a01c04ec01b8ef78a",
+    "stato": "eseguito",
+    "uscita": "y\nok",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  }
+}

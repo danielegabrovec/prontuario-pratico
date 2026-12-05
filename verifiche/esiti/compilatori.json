@@ -1,0 +1,344 @@
+{
+  "compilatori.compila-esegui": {
+    "impronta": "82abe179e8a9ad13ec314112d42458791317793dc4becd45b2efefbd1103c3ae",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.compila-cpp": {
+    "impronta": "65053fc02af0a218e6fcb1878833bdb96c77733e9969b1928da85bde61a1bd3c",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.piu-file": {
+    "impronta": "917c1891bdcec6f0a58b1eb67010f29859b98798c5c5972fb85e46b354c40ae3",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.standard": {
+    "impronta": "0c7dbef6423d20d195a94f3baa0ef850cb5fed748c28f4f2c5983321a8d54c53",
+    "stato": "eseguito",
+    "uscita": "202311",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.oggetto": {
+    "impronta": "c76e202195744dd70e0e79999325c22daf722e951835c9ffc6c2c210fdbd1d2a",
+    "stato": "eseguito",
+    "uscita": "calcolo.o",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.collega": {
+    "impronta": "56a9c59edd05fb34c60062a25a14fc5c3068717c3ee8aff9af1c8eaabbf46170",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.include": {
+    "impronta": "071e764ba3cd2cccf473dd6b42b3f8173a0360e013e08bafcd12bbf1f986e670",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.define": {
+    "impronta": "0a16b672c24802f5b2f3dad56314caf4d5c93d4c1e7da42ceac001be2f1020af",
+    "stato": "eseguito",
+    "uscita": "Versione 2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.preprocessore": {
+    "impronta": "6589c51e27d8b0d23ee2bc2f5f1267c8bdec19d58d8071f1055d06ba14c5a6fe",
+    "stato": "eseguito",
+    "uscita": "int doppio = 10 * 2;",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.assembly": {
+    "impronta": "aee9d75c6e8c632fd1e1fea3cd9ce449d5ff96d47cde2f54f1d5ab5500b4920e",
+    "stato": "eseguito",
+    "uscita": "ciao.s",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.salva-temporanei": {
+    "impronta": "2d7734aaac3c479e6ab5df2ad0f2382fc780f8693bc4016c003259495e63eab5",
+    "stato": "eseguito",
+    "uscita": "ciao.i\nciao.o\nciao.s",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.versione": {
+    "impronta": "c0386c5544bdfb5def2cfa29f512dab43cad19f0105f2fa65ed31159f6a279cd",
+    "stato": "eseguito",
+    "uscita": "gcc.exe (Rev7, Built by MSYS2 project) 16.2.0\nx86_64-w64-mingw32",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-wall": {
+    "impronta": "0b10fd256b609733784137ef9ac3d91caac811afe17ef11cb09617bd50395d0c",
+    "stato": "eseguito",
+    "uscita": "avvisi.c: In function 'main':\navvisi.c:4:9: warning: unused variable 'inutile' [-Wunused-variable]\n    4 |     int inutile;\n      |         ^~~~~~~",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-pedantic": {
+    "impronta": "bbb06eb63d3eff91690eef0da47c7b151079d4172c19f4928167e91e9f6c6d62",
+    "stato": "eseguito",
+    "uscita": "estensione.c: In function 'main':\nestensione.c:2:13: warning: ISO C forbids braced-groups within expressions [-Wpedantic]\n    2 |     int x = ({ 1 + 2; });\n      |             ^",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-werror": {
+    "impronta": "1c9210293b1edff9d6348b5dfcb7765ff738a602c991472762123f01ac673433",
+    "stato": "eseguito",
+    "uscita": "avvisi.c: In function 'main':\navvisi.c:4:9: error: unused variable 'inutile' [-Werror=unused-variable]\n    4 |     int inutile;\n      |         ^~~~~~~\ncc1.exe: all warnings being treated as errors\navvisi.c: In function 'main':\navvisi.c:4:9: error: unused variable 'inutile' [-Werror=unused-variable]\n    4 |     int inutile;\n      |         ^~~~~~~\ncc1.exe: all warnings being treated as errors\n(codice di uscita 1)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-shadow": {
+    "impronta": "c613518616bae8c673e4348910f94f9f8c8d3afcd6066e19133005776b09f767",
+    "stato": "eseguito",
+    "uscita": "ombra.c: In function 'main':\nombra.c:6:13: warning: declaration of 'x' shadows a previous local [-Wshadow]\n    6 |         int x = 2;\n      |             ^\nombra.c:4:9: note: shadowed declaration is here\n    4 |     int x = 1;\n      |         ^",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-conversion": {
+    "impronta": "cb4281b49753e7aeaa5f6a69b717120b734154b17715b0a231ae6d65ee921fb1",
+    "stato": "eseguito",
+    "uscita": "conversione.c: In function 'main':\nconversione.c:5:16: warning: conversion from 'double' to 'int' may change value [-Wfloat-conversion]\n    5 |     int euro = prezzo;\n      |                ^~~~~~",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-singolo": {
+    "impronta": "d734acb7a7b94879e23c0080005d7e1d5c432d1118293854e634bdf1cebece2c",
+    "stato": "eseguito",
+    "uscita": "nessun avviso",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-formato": {
+    "impronta": "df6d96b7beac9e0c02d62efb0d7e523c1cfc7f60870f4bf06cca6cdef2c9b46d",
+    "stato": "eseguito",
+    "uscita": "formato.c: In function 'main':\nformato.c:4:14: warning: format '%d' expects argument of type 'int', but argument 2 has type 'char *' [-Wformat=]\n    4 |     printf(\"%d\\n\", \"testo\");\n      |             ~^     ~~~~~~~\n      |              |     |\n      |              int   char *\n      |             %s",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-leggi-errore": {
+    "impronta": "814b8c66bf354f0490959396c7bf33246cc5383d4814c1392d068195aea1e7bd",
+    "stato": "eseguito",
+    "uscita": "errore.c: In function 'main':\nerrore.c:4:21: error: expected ';' before 'return'\n    4 |     printf(\"Ciao\\n\")\n      |                     ^\n      |                     ;\n    5 |     return 0;\n      |     ~~~~~~\nerrore.c: In function 'main':\nerrore.c:4:21: error: expected ';' before 'return'\n    4 |     printf(\"Ciao\\n\")\n      |                     ^\n      |                     ;\n    5 |     return 0;\n      |     ~~~~~~\n(codice di uscita 1)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-max-errori": {
+    "impronta": "910ed4864bf5eacfcdb7d424f64d70e95c164ba703fa41f89f144f7454c6bee8",
+    "stato": "eseguito",
+    "uscita": "errori.c: In function 'main':\nerrori.c:2:13: error: expected expression before ';' token\n    2 |     int a = ;\n      |             ^\ncompilation terminated due to -fmax-errors=1.\nerrori.c: In function 'main':\nerrori.c:2:13: error: expected expression before ';' token\n    2 |     int a = ;\n      |             ^\ncompilation terminated due to -fmax-errors=1.\n(codice di uscita 1)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.avvisi-analyzer": {
+    "impronta": "1b57d209325c4fe5d6da063966805cf0f0672893cbf224e8e1110707a6918222",
+    "stato": "eseguito",
+    "uscita": "doppio-free.c: In function 'main':\ndoppio-free.c:6:5: warning: double-'free' of 'p' [CWE-415] [-Wanalyzer-double-free]\n    6 |     free(p);\n      |     ^~~~~~~\n  'main': events 1-3\n    4 |     int *p = malloc(sizeof *p);\n      |              ^~~~~~~~~~~~~~~~~\n      |              |\n      |              (1) allocated here\n    5 |     free(p);\n      |     ~~~~~~~\n      |     |\n      |     (2) first 'free' here\n    6 |     free(p);\n      |     ~~~~~~~\n      |     |\n      |     (3) ⚠️  second 'free' here; first 'free' was at (2)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.debug-simboli": {
+    "impronta": "98ea3026f6fac90a6c5b4caa77aaff9d604c7f6b812d244cf88c983c496e4155",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-o2": {
+    "impronta": "7e3435cd7e477db2ed467862b112b816823a7a4af0b1df4162e450974a21ebab",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-os": {
+    "impronta": "352295515a9bc9662a128c97cf7da88a0595c00af2e0c7650ae77e8cd2b17f38",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-og": {
+    "impronta": "20831166fe1584ebed30aca1785a4897d57f95c9fbb0e610bb64b15c90081bad",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-o3": {
+    "impronta": "24c60e691a4e98c867d6b3cd4a979812d8804404db4cc5c5f2ddb92c3f5b009a",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-native": {
+    "impronta": "ed4d91e10f2ab3350cac893743687e2e09168f232b4d8cc1d6f73a4d36607cd8",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-lto": {
+    "impronta": "43b47e8789489f79f4b9c188e44981175520c281c5a4b82857922677590b18cb",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-ndebug": {
+    "impronta": "0f3d2de1d7c89ff4aef0cc2a89a8e6b73c3cd46efc1317ef2405dd3f0270d501",
+    "stato": "eseguito",
+    "uscita": "Controllo saltato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.ottimizza-strip": {
+    "impronta": "3f6077e0cf215f8782ffbd2f4dde97fdf288eacaa74f1533243425b79cc97dd9",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-statica": {
+    "impronta": "7dcceeb248d4aa93fd478f0722270b15580d287d2409e26e704d72eb84adcbf5",
+    "stato": "eseguito",
+    "uscita": "libcalcolo.a",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-usa": {
+    "impronta": "92de25bb27d42a12fd16776cc6b7d8f000cb4e36c1da7515fc39f098731f04da",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-ordine": {
+    "impronta": "a547a180aa8a7b04c13f07725ef5e9846df902c32223bc8a67dac6a63c6e7da9",
+    "stato": "eseguito",
+    "uscita": "C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: <temp>\\cc8YpAvH.o:main.c:(.text+0x18): undefined reference to `somma'\ncollect2.exe: error: ld returned 1 exit status\nC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: <temp>\\cc8YpAvH.o:main.c:(.text+0x18): undefined reference to `somma'\ncollect2.exe: error: ld returned 1 exit status\n(codice di uscita 1)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-dll": {
+    "impronta": "08b275e7456c280b29a64301f831ec5e793b2c04a2169b0549e7593edf2517e3",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-nm": {
+    "impronta": "1c26f108dc3d4dec0cd000a10a5b3db392e3082e8cc955aaad907d54cf09415b",
+    "stato": "eseguito",
+    "uscita": "calcolo.o:\n0000000000000000 T somma",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-static": {
+    "impronta": "e873aa83129667675781278d74ce3fe32061ca801f7b5677169053d861bdd652",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.librerie-matematica": {
+    "impronta": "53f3a8db0210df96ac98a13166839c1d6964cd47218fc3a06ccfb34e1c9e974f",
+    "stato": "eseguito",
+    "uscita": "4.0",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.gdb-batch": {
+    "impronta": "5f69ddf2ff7e66b394c990a3654d493acd64168e4f00c8c42501854701c54e5c",
+    "stato": "eseguito",
+    "uscita": "Breakpoint 1 at 0x1400014e7: file dbg.c, line 4.\n[New Thread 38932.0x5e48 (id 2)]\n\nThread 1 hit Breakpoint 1, quadrato (n=1) at dbg.c:4\n4\t    return n * n;\n#0  quadrato (n=1) at dbg.c:4\n#1  0x00007ff6922e1516 in main () at dbg.c:10",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.clang-format": {
+    "impronta": "7e33ea12004e9427f25e054b61a2a72559c67782c29379c462856fe17372918d",
+    "stato": "eseguito",
+    "uscita": "int main(void) {\n  int x = 1;\n  if (x) {\n    return 0;\n  }\n  return x;\n}",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.clang-format-stile": {
+    "impronta": "65c0edc90ac784cfedf8c4926fd9b8197c083738d450e042bb72f3c5841e6183",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.clang-tidy": {
+    "impronta": "13f661573de8e09f4acc2ee8f9160dff656e3e488fa93cf4b9a1254bfcd186ea",
+    "stato": "eseguito",
+    "uscita": "1 warning generated.\n<tmp>\\tidy.c:5:15: warning: statement should be inside braces [readability-braces-around-statements]\n    5 |     if (n > 2)\n      |               ^\n      |                {\n    6 |         puts(\"grande\");\n      |",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "compilatori.clang-tidy-config": {
+    "impronta": "1b479103e4432825daf36e6c9d477a5ce71abe031ab8520bc0cf9c5442792a61",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "dotnet.new-console": {
+    "impronta": "dde09442c3d1e4b8b51ac0a0215b84561aa257585a982307bd7f5ff55576d316",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.new-classlib": {
+    "impronta": "e78dfefba2affe4e08aa1becb14462391a7eff151ff824677a0453b7e8bf76a4",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.new-webapi": {
+    "impronta": "3f99b4fbbcbf17c61cd7341a42e9a69cf35e0610da5729de3718711b1dd56198",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.new-xunit": {
+    "impronta": "06cd7b777498e4dfa0f596c38de5b33f095482b1cc248ecacb794110357d59ad",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.new-list": {
+    "impronta": "89dfa301526a66501d093ce8c13d35a777be20f2c04968fbc8014c21aae4ca9a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.new-opzioni": {
+    "impronta": "200dfbc01f98ff6c963cedff1ec1eef4d8809090b2f44e36bfe5270d62a0bd23",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.new-gitignore": {
+    "impronta": "1cd66bddde112aafa88e1a42f269fa803c5e2a9e685980780d143ada1f8753a2",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.run": {
+    "impronta": "13ba1e64bdbd6b345684a875a9e7857a2870bc08be824c5f9e8b3e762215146b",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.build": {
+    "impronta": "38ddeafc4b16a2e488a30c3313a83bb0a61638e26a67af757ff633677624287f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.build-release": {
+    "impronta": "23ee4858bd55aacb95ad57e278a1f2f7cd48ad0784d0f07331d4abeaf9f50b77",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.clean": {
+    "impronta": "58aca20ff60c5aa39eb907d6a7916cc4e0d3b4d21217da87310fcb42a1130347",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.csproj-minimo": {
+    "impronta": "71dc44d6f27b99cfa8b91fec8467abd875b61567b1fdb111fd0dbdc0eb77c826",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.target-framework": {
+    "impronta": "e9fa698f3dbd3b7bea36b33fd2e1c0966ec1c9d2891af14fb577558c88d9360e",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.nullable": {
+    "impronta": "f0dcfc1d9feca8971c99ab3cd36675346036f7c4278df7a1b915b2c8bcdb3a38",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.implicit-usings": {
+    "impronta": "3929b7859bdf697ac1b4bcc4203d784a08250c7504c806aa7713ff78f2b79677",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.warnings-errori": {
+    "impronta": "bc023703b0139a3357f08067814f604da5499a44a710e38876bb9f6be9242042",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.add-package": {
+    "impronta": "6cbe0636de9e1ec531a3b7b7d5327330efd62e8964f86365c2f0b1967364b470",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.add-package-versione": {
+    "impronta": "3dc64635b3a391ad828b6be204155896e26db3bb6799e00ee098044e1b121c34",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.remove-package": {
+    "impronta": "3b7596a673d362b5451116899828f5c6a94d23323a41919b4b7042945aa13849",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.list-package": {
+    "impronta": "03bc648b039a752258aaee4975aeb9db97e82a5319d349f935f7188876596924",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.list-outdated": {
+    "impronta": "3b192015d4181885123167f27ed5a4371596a5c9ebb990ee0eedf5cc07c59284",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.list-vulnerable": {
+    "impronta": "9fa30d8ac2300b501fd9619c2fdf7d824a6c3883b540f914bb2795c6bed3d972",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.restore": {
+    "impronta": "ad8748f7d1048a2b1a76b15edc59217758f6ebf03eaeef4eafaf0ae15c4bb270",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.package-reference": {
+    "impronta": "b73c210e2a044291adc814bf2b7e9eb5066ada5d44aa8b3b424cf9ec851b7db3",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.versioni-centrali": {
+    "impronta": "d5fa99f3653f6c6cd2e22df885d925c310a98ad79f17010a938305510d9da9ed",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.lock-file": {
+    "impronta": "11a481dfdf6c191d279857ceef6c51a744adcc89f28476dd79f4d0be9ff0bc5d",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.nuget-cache": {
+    "impronta": "35117a8b9ae197e7e7e6fb4b0ccd6939e4ba539b4c1364923e7d38cfd73d94d5",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.sln-new": {
+    "impronta": "c03a5ff2c9adfe4463595e94934647a42b078943d17d3d2ea741bb885206642e",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.sln-add": {
+    "impronta": "8cbca26425a0a9df3df5b2e1750ccabb00bbd4d3905663d7c677ca9c15855ffe",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.sln-lista": {
+    "impronta": "c3b2336d676bf7409030dd8af7baf6985706d6c0e08f078f051a243b03957cdd",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.add-reference": {
+    "impronta": "4da89b52b6d5a24745a0eabe2826e7a8baac7c72c208c525f17de495b5a3d68a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.remove-reference": {
+    "impronta": "5b7ba47957f3f7a056a6cb9084ee8d7300398163493096522f1ce5a09fa8aaa1",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.slnx": {
+    "impronta": "a299f677ee8a76933c0407c427fc6097dd36a7b17550ecb9b3fbc683948a7c99",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.sln-migrate": {
+    "impronta": "a6da6a88741c7519d7d21b464408dd4ee6a0d9a6e2f7cd59ba472f4a2dde8c29",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.sln-build": {
+    "impronta": "45978177c957be8242d68a4d4e6718f96ab8ec47b93cd1b9f13181339bc46e35",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.directory-build-props": {
+    "impronta": "7e5bbdfc922dd4399a758b8480e481b1efdf3ae75c5309167638707f75a070c2",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test": {
+    "impronta": "07c6baec4eb11ce76ddfd512781d0441ef54d0e6b557e35f48936c339af325f1",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test-filtro": {
+    "impronta": "85f79b1ed3de4b9feec66adc761d569e64d36309b909ecaa41f12de7c369d2b9",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test-lista": {
+    "impronta": "6872876de8b555dea1c37cb66e6e0d923ef62e17a7573f51cffb77dd4957c957",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test-log": {
+    "impronta": "9f0c07020552c4f3d8dbb737ed56a903a9e8ffb68c1320ed524fc4f277a9d6c3",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test-trx": {
+    "impronta": "6410d352259b6a91d8a0a864ba01700a8fd4f346ef2e727241f691045308b248",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test-copertura": {
+    "impronta": "7196250369941ee711e0fd02970048da750c3fd3916380213f1aef9f5496c021",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.test-mtp": {
+    "impronta": "6ec97640f868ba4bf38895cd3c4d8488c4ccb7841ec5ac284be6d1bdf802a4ca",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.publish": {
+    "impronta": "c4d40001e7e61e8239cbcea6ffb1eb868c184fe134bf018f09b912e32d0fc03d",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.publish-autonoma": {
+    "impronta": "f50fc0445de7d177c7e90828b8d2798046c8d75b15e9557199b719aa92e6f234",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.rid": {
+    "impronta": "ff1d4e22fcc0d3bebf15c9dc3c765ffa401ad22ba01020b64675dd50eafc5c97",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.publish-file-singolo": {
+    "impronta": "b1a1a1c9334c551225ed0b0651c26c51a43044c5f5549b18879096d4ad0bdd07",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.publish-trimmed": {
+    "impronta": "4caee0ba2e2c786f7eac2700884f0e812fb20f24980c45e6257878546ca256c6",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.publish-aot": {
+    "impronta": "fd255aa913b6d3f760e0a72e33cc5247f85d7c628cb85509ea6110b644e0884a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.publish-r2r": {
+    "impronta": "b768d36cc6a62b699593fc2ccb55cc6263aa27c09bb933421fe0c838a3d9c30f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.file-singolo-csproj": {
+    "impronta": "f31ac098cb99437991d5d91a1f15ca7eff0a4b2742d5db7387e08a9c49a823b3",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.tool-globale": {
+    "impronta": "f4c44a42ef7aeafce5f8207c3b09b8ebe855dfa5de80ad7ee4bfeb8aa3f2f088",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.tool-locale": {
+    "impronta": "6173c58e1b115aeffa55f51c16fdc86b1da8281e2c746b997d962c00a64fa407",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.tool-gestione": {
+    "impronta": "f1dc0d02238cbcd3262c752dc7fb1995dfd460771038bcfb11aa3a7e9067084d",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.format": {
+    "impronta": "d287735df5afe3746b394bfec86548012f034b4210a016564e1e976ba5040e88",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.user-secrets": {
+    "impronta": "bdff84f628f65fe78cb4612ad584810ad4b767430b8c8565b407a4a323e39430",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.watch": {
+    "impronta": "f8e269c3fafbbf3d905bb44e0ffa7cd204746a2e5d296ea6d712bae0b3f2f65b",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.info": {
+    "impronta": "5f8dcf4ccd5a5576d60616ed6d7c5e1f9b270fee9cb9fe5dbf1a5190ba076ced",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.list-sdks": {
+    "impronta": "ec2b47c4453f7eacb7e5f1ab7bd2bc66ed2887fb91be842e08e396673c933c42",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.global-json": {
+    "impronta": "1181e2e0762c784264ff97609ab16957c266120140015341d2f3cae204b752ca",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.help": {
+    "impronta": "f52c888e83e6194c7f39fcbfda33fe27ca044b0cd756a94862909b558d6ea8cb",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "dotnet.run-file": {
+    "impronta": "bbcb49924b13879551607c7b58c7f725c30f20d99783c6e4eae75e532e947732",
+    "stato": "eseguito",
+    "uscita": "ANNA BIANCHI\nMARCO CONTI\nGIULIA AMATO",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dotnet.run-file-args": {
+    "impronta": "60f84a645e51997a0b977fa760b8601bbc915b62ad3c73eb9b6372c52c70a299",
+    "stato": "eseguito",
+    "uscita": "Argomenti: 0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dotnet.direttiva-property": {
+    "impronta": "45b59f0019d968ead46260dfc952b492ed92d04f13e3a53e82fd0fa4411b0513",
+    "stato": "eseguito",
+    "uscita": "1,234.50\n{\"Nome\":\"Elena\"}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dotnet.project-convert": {
+    "impronta": "ba92abfd8ed88c7672a5494400389a6e71862cb5338da794ea6cf9ab3cc10f06",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  }
+}

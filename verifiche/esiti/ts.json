@@ -1,0 +1,2027 @@
+{
+  "ts.ricetta-risposta-json": {
+    "impronta": "d417da86c3eb8961fb939451e0732f97bfbcd3082fe887add123f2ff3bb1aa23",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi anna@example.com\nMarco Conti senza email",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-configurazione": {
+    "impronta": "5861f70d623d1c507ccb26cdce8c24a5c385d38e69b2233817a276ab2f9cf4a5",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'rubrica', porta: 3000, debug: false, tema: 'chiaro' }\n{ nome: 'rubrica', porta: 8080, debug: false, tema: 'scuro' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-funzione-opzioni": {
+    "impronta": "39aa34119d550de55b7e8c82a3bfabeea223dd3ff3432944455d912eb54c2395",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna\nBuongiorno, Marco\nHi, Giulia",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-contatti": {
+    "impronta": "7b5f607c959ee3b5dca80aa971dbc1ff06e3661ec522a03f888db2f66116cc8a",
+    "stato": "eseguito",
+    "uscita": "1 [ 'Anna Bianchi', 'Marco Conti', 'Sara Bruni' ]\ncittà sconosciuta",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-ok-errore": {
+    "impronta": "e32c21189ab70515a41ddb9e88cd1d78723398f780dee073b659b28951f845f6",
+    "stato": "eseguito",
+    "uscita": "risultato 2.5\nerrore: divisione per zero",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-enum-unione": {
+    "impronta": "4f47af91b90c0fdb3334252500864365e7cd8b3e1c530ee61e6a92ccaa2343ef",
+    "stato": "eseguito",
+    "uscita": "nuovo -> in-corso\nsospeso non è uno stato valido",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-chiavi-oggetto": {
+    "impronta": "3d6ab81d4b4fe30ceafd020abba42800abf4861e9946ab60934f0d0f1fdf22f2",
+    "stato": "eseguito",
+    "uscita": "caffe 1.2\ncornetto 1.5\nspremuta 3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-numero-sicuro": {
+    "impronta": "d58f67977ae45b71c68b0a03fb53f036ce54c5a26c94acaf82b7dc9a81102ea9",
+    "stato": "eseguito",
+    "uscita": "\"42\" 84\n\"3.5\" 7\n\"abc\" non valido\n\"\" non valido",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-conteggio": {
+    "impronta": "0a80bd7d607d6cfa3b0f95f0472870ce0e3c4662b7ca69519c4c6e9aa494a165",
+    "stato": "eseguito",
+    "uscita": "{ Roma: 3, Milano: 2, Torino: 1 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-raggruppa": {
+    "impronta": "cce05930654f884947d4a5dd140228677fa7fe45bfb6dc2b2efc3928b982fe90",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Paolo' ]\n[ 'Marco' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-stato-richiesta": {
+    "impronta": "92d47381d71ccfe35b7cba28d818a1818cffdf685814950ea1e422790bc89aa2",
+    "stato": "eseguito",
+    "uscita": "In attesa\nCaricamento…\nContatti: Anna, Marco\nErrore: rete assente",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-aggiorna-immutabile": {
+    "impronta": "95577d2bf90b7d7272a3f5ddefe717606e2f7b1c50ff698279fb648ac5251d78",
+    "stato": "eseguito",
+    "uscita": "333 000 0101\n333 000 0199 Anna\nfalse",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-tupla-coppia": {
+    "impronta": "390234b57017c2f743276175870c307d76501b28b3aa6d2182a9a498a8014803",
+    "stato": "eseguito",
+    "uscita": "da 2 a 9",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-async-tipizzata": {
+    "impronta": "484de76d548f1bf109e6a734f30a15add74eccac97c50ed2cfff20cb0cb6463f",
+    "stato": "eseguito",
+    "uscita": "Marco\nnon trovato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricetta-emettitore": {
+    "impronta": "76663c51312836c0f42c6180f27abe2b0c51051e485c9606a4cb7a0d4fb85080",
+    "stato": "eseguito",
+    "uscita": "nuovo: Giulia\nLuca ha chiamato per 7 minuti",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tsc-versione": {
+    "impronta": "bf36abdd9f09171ebfb6b0de27a54eadca91dfa979ac0ac43d355b5fa0403dc4",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ts.tsconfig-minimo": {
+    "impronta": "97a8138379a7ea56e915eb25fd083a7b4141277e41435d38b854e6cbf3729b74",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.tsc-controlla": {
+    "impronta": "c48c8bf660541907d6a91f4b43c8017d38fe803a1687aa0fb138452500770126",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ts.tsc-strict": {
+    "impronta": "94a3f7c884436de23a8b922f1174246abfa192844b26a47ee6262e1e0e0af703",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ts.node-esegui-ts": {
+    "impronta": "b4113632c8c69f23c43dce748b6e70e8770caedf77ffd47b9301aff423c5146d",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ts.erasable-syntax-only": {
+    "impronta": "74bd5d8ad669427668c8c47ff460aab0fc151204f029bd88cc92bc4cc2ac47eb",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.annotazione-variabile": {
+    "impronta": "5253dfce0fac5fc3b59cf86c355d2d2f49af7bc1fe2e84eb251312920ead2625",
+    "stato": "eseguito",
+    "uscita": "Anna 31 true",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.inferenza": {
+    "impronta": "fb50701a8b0827017d40b8c4fda8fe3c21e7f8e13d13ef63a4324f2dc695a071",
+    "stato": "eseguito",
+    "uscita": "Roma 6",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.const-tipo-preciso": {
+    "impronta": "fe646e5cd51a9aab6d8d1efbb4e645317aafb61e81e30be640aae6ab15385a4a",
+    "stato": "compilato",
+    "uscita": "voce.ts(4,7): error TS2322: Type 'string' is not assignable to type '\"a\"'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipi-primitivi": {
+    "impronta": "b8de89cd2fd6c1866e964d534b9e7ce64fc60bd2d366f3f6b665812e9b43f56e",
+    "stato": "eseguito",
+    "uscita": "string number number boolean",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.bigint-symbol": {
+    "impronta": "ebc237f607a32c6513a321f78248e007e968d831201d9753225222d1946af71f",
+    "stato": "eseguito",
+    "uscita": "9007199254740994n contatto",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.array-tipo": {
+    "impronta": "c9a8aa5cfe4e718e26f5e61fb0c6d9a149b222de7af021f9dff15c60faf49ff7",
+    "stato": "eseguito",
+    "uscita": "3 34",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.array-sola-lettura": {
+    "impronta": "aee1bca8561b34516d64bc2af41e74c635e4c9a2d7304a56e5f01724c9dcdafe",
+    "stato": "compilato",
+    "uscita": "voce.ts(3,8): error TS2339: Property 'push' does not exist on type 'readonly string[]'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.matrice": {
+    "impronta": "228424d14359edfae2c776278a1fb7c1c0570d2a45d5cea1ffb0e6a89cb7a5a4",
+    "stato": "eseguito",
+    "uscita": "[ [ 1, 2 ], [ 9, 4 ] ] 9",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tupla": {
+    "impronta": "69d8eeda83bb7d6439cab8466faa7be38dd2e353407938c758d6ba84e5954a99",
+    "stato": "eseguito",
+    "uscita": "ANNA 35",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tupla-etichette": {
+    "impronta": "377038edb68a17df9267f13d58bbd5a1888f1d4d252eb649c155d428d0853b4b",
+    "stato": "eseguito",
+    "uscita": "2 true",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.any": {
+    "impronta": "9c1acd6305e6180db799c56c00600f99b92794e26119c041f80ce81110ecfe97",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.unknown": {
+    "impronta": "79836167e1b03080c793eb205310c63a5a13908c98955e88b1c52c65ff698e73",
+    "stato": "eseguito",
+    "uscita": "CIAO",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.noimplicitany": {
+    "impronta": "44170fc47ad0c13a1a641ad090464456e04f902db7f777b6c6408b56d92a667f",
+    "stato": "compilato",
+    "uscita": "voce.ts(1,20): error TS7006: Parameter 'n' implicitly has an 'any' type.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.never": {
+    "impronta": "20d4a4a2ecf96837939594fae2e82d63933286b3433287bb9ed2856ca17e3774",
+    "stato": "eseguito",
+    "uscita": "ciao",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.void": {
+    "impronta": "908657782d514dc2007a3e66ec48f6ff70b7fd739ebfbd56478c8febeb55ca05",
+    "stato": "eseguito",
+    "uscita": "ciao\nundefined",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.null-undefined": {
+    "impronta": "0aa79f7c7745bac54d915ccb5b0976d0d4089ecc9d887fa80c2f9c230bf8ef56",
+    "stato": "eseguito",
+    "uscita": "4 0 0",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.strictnullchecks": {
+    "impronta": "eb9b81be8f5543b399640bc7bd24fe418c22b3e95f8636f3a3e6969ca6d48f00",
+    "stato": "compilato",
+    "uscita": "voce.ts(1,7): error TS2322: Type 'null' is not assignable to type 'string'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-letterale": {
+    "impronta": "dc5e6ee99a1265d9513f2ce52196e4c6d40a9c11483493fafee1c9a6b990f28c",
+    "stato": "eseguito",
+    "uscita": "it 3 true",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.as-const": {
+    "impronta": "a85bf53efd92c3ecd43503a02edd2ec154fda58fbbedf75efd50f386352d2039",
+    "stato": "eseguito",
+    "uscita": "scuro 8080",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-da-valore": {
+    "impronta": "cc8a265a8ae1acac187561f07021161014da82d6f2c29b27fad8c11ef7ab3cf2",
+    "stato": "eseguito",
+    "uscita": "Marco",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-object": {
+    "impronta": "fc2aae7e7dc2a117843cdd43d6cfbd075d41d6146d25ef768a20a40456327366",
+    "stato": "eseguito",
+    "uscita": "2 3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.type-alias": {
+    "impronta": "3c3d17c2834fdc156933ba827f4ff7f4ee3cac8dc60e8d9e4eb9d8b7ccdf9945",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', eta: 34 } A-1",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.interface": {
+    "impronta": "edb367d9454788618079cbe77a283757afb867a66a25c11be484fb5e8e7ad09d",
+    "stato": "eseguito",
+    "uscita": "Marco Conti",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.proprieta-facoltativa": {
+    "impronta": "3fecb2e9ca593ac959505ea63e9c04572303ce26aaf37204dd040a69148929e3",
+    "stato": "eseguito",
+    "uscita": "nessuna email undefined",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.readonly-proprieta": {
+    "impronta": "6de52d746b197a25bc8469eb7fc7a0d07d6c0da7e95a3d7a1239314c13bf82a4",
+    "stato": "compilato",
+    "uscita": "voce.ts(7,6): error TS2540: Cannot assign to 'id' because it is a read-only property.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.firma-indice": {
+    "impronta": "2cea895c41b99015dc7a0e6543a15045c7b26575e7a4a54aaf9690c74d0d350e",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Marco' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.interface-extends": {
+    "impronta": "915c2d63d89e8a51b12dc7c66302a3b085fe42eb0e00fcbb8748a3821601acf5",
+    "stato": "eseguito",
+    "uscita": "analista Luca",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.intersezione": {
+    "impronta": "6c21060446459512398376246d2e19a8919e4cdbdcf892d13794350944a4dcdd",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Elena', email: 'elena@example.com' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.record": {
+    "impronta": "54205d76b236acd1840ac0801604cc0e39d6e97d25e05850de7909865f70cf05",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.record-chiavi-fisse": {
+    "impronta": "a360696d580acf8d16cb35502db770ebf3066c7243768d10bf33eda5c0196e8c",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.satisfies": {
+    "impronta": "b2bbab453ddcab01224696a45e88a69bd9d5a01348565c23a8758a8e7cfaa534",
+    "stato": "eseguito",
+    "uscita": "[ 1, 0, 0 ] #00FF00",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.type-vs-interface": {
+    "impronta": "bfd1bb26eed58df989fd3fb49c4fa269d41d1511042f61c405ed109699d7bd2d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.declaration-merging": {
+    "impronta": "dcfd0800014f038bbe10211135bd129f19474bd39b10811b33dab61365ba27bc",
+    "stato": "eseguito",
+    "uscita": "{ tema: 'scuro', lingua: 'it' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.metodi-interfaccia": {
+    "impronta": "8a03783a150271eb8f70103725c1f08aeb1773c19c41730298ba8915953ea2a8",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.oggetto-annidato": {
+    "impronta": "9e99f0cf8c823823424cd4600f0c2dcecb01f2b0a81774fbedbaa17a4f381ebf",
+    "stato": "eseguito",
+    "uscita": "Napoli",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.proprieta-in-eccesso": {
+    "impronta": "5c67fa563ccd5f462ec0884dcc06b92c0a44132bbab6e245623ce4d765ae5e76",
+    "stato": "compilato",
+    "uscita": "voce.ts(8,3): error TS2353: Object literal may only specify known properties, and 'telefono' does not exist in type 'Contatto'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.destrutturare-tipi": {
+    "impronta": "77cbf87eb3b9a4a1aca1d4a6ba48508d3d5c765f555641ac3e4bbb317a9a5def",
+    "stato": "eseguito",
+    "uscita": "Anna n/d",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.accesso-opzionale": {
+    "impronta": "e691fc27478d1b9b7430273b484bd62835b7d5e8b1190c71754ffb805b7b5c1b",
+    "stato": "eseguito",
+    "uscita": "Anna Roma\nSara n/d",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.enum": {
+    "impronta": "21baafcc468f510ad04b58bf41f8cd6c9e8e3a9aa62231ed91e2fb6c1daf010c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.scorrere-oggetto": {
+    "impronta": "8317e1c34f8d3cc48506c0eadeca2e6235304c391b2a9c37eed88f3ee532f008",
+    "stato": "eseguito",
+    "uscita": "caffe 1.20\ncornetto 1.50",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.copia-spread": {
+    "impronta": "a8fe4263f35dcb4ecb7d4255f017e921fa3a7f74a8ff0ec20be105e776b18113",
+    "stato": "eseguito",
+    "uscita": "Roma Milano",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.unione": {
+    "impronta": "a8b8eb42c082c34a09e537c1df3bc29a5be4d9a935acf82edfa26f0a6cf50458",
+    "stato": "eseguito",
+    "uscita": "valore: ciao valore: 42",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.unione-letterali": {
+    "impronta": "e3cb8be6bace7e41e067f4574447ea56b39839e118d13f74cc5b2580c55cebab",
+    "stato": "eseguito",
+    "uscita": "vado su",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-typeof": {
+    "impronta": "848e4c2bf9598b0f867db59ccbd98dc511765fa46079d180c3bb3e190ea652d5",
+    "stato": "eseguito",
+    "uscita": "abab 42",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-uguaglianza": {
+    "impronta": "c71e5c3be0da8d7c801f97e6956827af02750d5488971834e9f02b92d13f1a99",
+    "stato": "eseguito",
+    "uscita": "OK diversi",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-verita": {
+    "impronta": "fcad42ff70594b26dfc5ff52009bf8cdfd3414fa301b213d2ff5f1e874c7a90d",
+    "stato": "eseguito",
+    "uscita": "4 0",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-in": {
+    "impronta": "7132083196972326c0cf20094700e49429fbb3f5c1be9b9926919f5b5af720b5",
+    "stato": "eseguito",
+    "uscita": "bau miao",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-instanceof": {
+    "impronta": "062c001b8bbcf88568adf9ca4bd75844aa474dd620c4deef390202158cd7a934",
+    "stato": "eseguito",
+    "uscita": "anno 2027 CIAO",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-array-isarray": {
+    "impronta": "ccafdbb9e23438dfe480bcd5804f456371b2bbbabd0c0921b65786f9876718db",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna' ] [ 'Anna', 'Marco' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.unione-discriminata": {
+    "impronta": "5f4a89bcb3657732de1a40a0e7a18ef9d9b3da2c7ec5013f3a705e043e65b7bc",
+    "stato": "eseguito",
+    "uscita": "13 12",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.switch-discriminata": {
+    "impronta": "23208f047940ccd300d8c8a16ba42807758d7e1ab69ace695ccdad4dc3f6cd21",
+    "stato": "eseguito",
+    "uscita": "click in 4,7\ntasto Invio",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.esaustivita-never": {
+    "impronta": "461bb0d905bffe40fcbddee563b94450adb92cc28016be29d29b6c91336b8ad1",
+    "stato": "eseguito",
+    "uscita": "#00f",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.guardia-tipo": {
+    "impronta": "b0fcfdb3f8084a5e815be5c5afad6cc9c0549b07cc8e5a2c48d24a51ddafb516",
+    "stato": "eseguito",
+    "uscita": "anna@example.com",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.guardia-filtro": {
+    "impronta": "9638535deff8c59df865dd09917a68b7146933d8e424f623b5b60cd05261f62d",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Marco' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.funzione-asserzione": {
+    "impronta": "73328ab12a7a5d64e1e5f7a7fe52eb1b055d12badd496470519b6a7f122574b0",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.asserzione-as": {
+    "impronta": "9f5f6a8b68a062f9ecd2bcf7b0d068f15eef5ba099ee7d34552480cf3883c31e",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.non-null": {
+    "impronta": "b085a8937d017dbdf448c1501a24b0ba62c3b2546da72e1b36624938965bb431",
+    "stato": "eseguito",
+    "uscita": "ANNA",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.asserzione-doppia": {
+    "impronta": "bde0c733f8ad603ba12b9d395b2ab15f354f7ed395a7a4b2409da123f4a96d0d",
+    "stato": "eseguito",
+    "uscita": "number",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.membri-comuni": {
+    "impronta": "276766a35a5833cd8ebe3a3d8060190f1e7b6fb77d3034c7187d283cc262032d",
+    "stato": "compilato",
+    "uscita": "voce.ts(2,17): error TS2339: Property 'length' does not exist on type 'string | number'.\n  Property 'length' does not exist on type 'number'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.restringi-assegnazione": {
+    "impronta": "17626c51b177389195246ff9191cb713d1166e960950357126225e5618f21dd5",
+    "stato": "eseguito",
+    "uscita": "CIAO\n42.0",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.uscita-anticipata": {
+    "impronta": "0745a1ab5f27ea09f6f56af6ff6fba816a1d3bc0928161088a4538c05f62b583",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipi-parametri-ritorno": {
+    "impronta": "de15ec1fbd09d16a77c60cc9403c506e25c763ec85cb98734ba784acb278c86d",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ritorno-dedotto": {
+    "impronta": "713f19f668d6544fd774e8e5f898e487c6183810ba0b05e77c659cf3e01294f6",
+    "stato": "eseguito",
+    "uscita": "16",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.parametro-facoltativo": {
+    "impronta": "e3d5968775b9523b20b65b12e923e48c0116a3e53eb0989da05efb0fa72a7aad",
+    "stato": "eseguito",
+    "uscita": "Dott. Rossi Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.parametro-predefinito": {
+    "impronta": "4e08b9c990589b9471770f8f09eab037997fe61f0a38f9ba6c63cf8ea3c68454",
+    "stato": "eseguito",
+    "uscita": "25 1024",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.parametri-rest": {
+    "impronta": "da643c4848aae7ec82deaaaf57959e172361deeb46d0c19551cc1f470e1bf63b",
+    "stato": "eseguito",
+    "uscita": "0 6",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-funzione": {
+    "impronta": "791230b070966fa69191f65bbc6724ff62aa7c023c8235f1e3eb52a04e55e386",
+    "stato": "eseguito",
+    "uscita": "7 12",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.freccia-tipata": {
+    "impronta": "b7a3237a6098e3a7fd4522a7d8c7f202437221daf6057ab26182e22458a3ad15",
+    "stato": "eseguito",
+    "uscita": "42 Ciao, Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.callback": {
+    "impronta": "1229e7ae31cf9a89dd8c9c94ed1e572a05959ad17afaeba7a2a5237474ae2af6",
+    "stato": "eseguito",
+    "uscita": "0 Anna\n1 Marco",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.oggetto-parametri": {
+    "impronta": "b754c01571070e20a8cd3106fa252830f2a63ded2bb82469fe755826040611cd",
+    "stato": "eseguito",
+    "uscita": "Anna, 18 anni Marco, 41 anni",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ritorno-tupla": {
+    "impronta": "7d7372b985b4cae94172f422430a227cec2617c8bfe4e5e01bc340b390309eec",
+    "stato": "eseguito",
+    "uscita": "3 2",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.overload": {
+    "impronta": "c4441d6233382656fc66003df9bbd84acadfb870c6a1f93bcaf2261259fcb916",
+    "stato": "eseguito",
+    "uscita": "4 [ 1, 2 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.this-tipo": {
+    "impronta": "0bdc193c053992f3c551c6798f92bb3a52ee24a8e94a3d4191755aed445cb8f0",
+    "stato": "eseguito",
+    "uscita": "Ciao, sono Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.void-callback": {
+    "impronta": "118295e6c5229061b706cc6e8a6841e4f484c87fff3942e8d711160f8530bde1",
+    "stato": "eseguito",
+    "uscita": "[ 1 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.firma-chiamata": {
+    "impronta": "6871fe1cd95d23ec87bf94942714ded45d8fa56ae7d506778484b5f25b340e8f",
+    "stato": "eseguito",
+    "uscita": "3\n1",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.async-promise": {
+    "impronta": "a1a5342c6c3dac0c2991b5f1aa1c49ee2199651a0f05a4c2bdc204aed7c7e6cc",
+    "stato": "eseguito",
+    "uscita": "contatto 7",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.parametri-tupla": {
+    "impronta": "36cac10636030011dc3474fe397bbe67c96f62163dbb447ef8c6c41197854785",
+    "stato": "eseguito",
+    "uscita": "Anna (34)",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ricorsione-tipata": {
+    "impronta": "e3ebcb93b59a6c88123fe3da9c69f6bcc0f75c476850daa04277e669b028ead2",
+    "stato": "eseguito",
+    "uscita": "120",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.argomenti-sbagliati": {
+    "impronta": "b148ba1c498f6c19e4113bebd802cbeb765e9e4e90a93ff75ae22cd8f6ad72ef",
+    "stato": "compilato",
+    "uscita": "voce.ts(4,1): error TS2554: Expected 2 arguments, but got 1.\nvoce.ts(5,7): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.callback-facoltativa": {
+    "impronta": "7ea53768bcc6560c83688a0c7a13c48825f23235bc0d69bdbc8ebd2f51eed8ba",
+    "stato": "eseguito",
+    "uscita": "caricato rubrica",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.funzione-restituita": {
+    "impronta": "4db02207075aa90d61d4cb4057a6ddebe3c71ed0fc75f60e2bfa426c088f94fb",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.generico-funzione": {
+    "impronta": "65683fc784aa8d8d8abd2ca82680aed310867ac2c9c402757e2ebe691bd515c4",
+    "stato": "eseguito",
+    "uscita": "Anna undefined",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.generico-inferenza": {
+    "impronta": "a6360db07ad0108b92ccaf3218f1d7bfbc8c3766294e3b1a1648f9a3428bc12f",
+    "stato": "eseguito",
+    "uscita": "ciao 5",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.piu-parametri-tipo": {
+    "impronta": "19d2b75cf26b44d155017995e01593502e3457c2f20e5c32b1524bcd55707375",
+    "stato": "eseguito",
+    "uscita": "ANNA 35",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.map-generica": {
+    "impronta": "ee5f45d73c6e31fd5af284bea1f6a70018e2cf2d708e1f73e9aa6d9e727d86f0",
+    "stato": "eseguito",
+    "uscita": "[ 4, 5 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.filtra-generica": {
+    "impronta": "c0b89be901db4f2290c37a0e744d9b3e9ec0a28f42eff1b29c7986edc3a2319f",
+    "stato": "eseguito",
+    "uscita": "[ 8, 12, 5 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.vincolo-extends": {
+    "impronta": "6e84779f02d0da5a581aa7960271637baaab01d3a736dfde491d5c1144978833",
+    "stato": "eseguito",
+    "uscita": "Giulia [ 1, 2, 3 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.vincolo-proprieta": {
+    "impronta": "b63563c524561d6cda8a846030e2a4c4473e09d1adcfe2734acb8473af509378",
+    "stato": "eseguito",
+    "uscita": "Marco",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.vincolo-violato": {
+    "impronta": "de6961f39287d3edb344b54747f49b7c12cad5bfce8a5f4fe21741ff1f5796e5",
+    "stato": "compilato",
+    "uscita": "voce.ts(4,10): error TS2345: Argument of type 'number' is not assignable to parameter of type '{ length: number; }'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.keyof": {
+    "impronta": "4d000429733fa4fc5819d3f05e1be199337dddacc54654f93073998e2a17fc7c",
+    "stato": "eseguito",
+    "uscita": "eta",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.chiave-generica": {
+    "impronta": "eb6b390a89b442c9e069c8f50b5e46bcfb3123dced83d03e18d48c9a483f6103",
+    "stato": "eseguito",
+    "uscita": "Anna 34",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.estrai-proprieta": {
+    "impronta": "5c18e2fe4608a4646fe8386f07910e4855ac996490f28adb242b048ccf088f6c",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Marco' ] [ 34, 41 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-indicizzato": {
+    "impronta": "450b8e1b64545bf3bb332b400180b9a6c6501ccca210539117a876f819f53e0a",
+    "stato": "eseguito",
+    "uscita": "Roma",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.indice-numero": {
+    "impronta": "d7bafa5f51917790b662c60b7f67efe1016d8784c9a95f0963e5a6018ee727ae",
+    "stato": "eseguito",
+    "uscita": "mar lun",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.generico-default": {
+    "impronta": "76d390d11edfefa9b795e17be00794ec16846ed0b1131ea6e3bebf99e169c730",
+    "stato": "eseguito",
+    "uscita": "ok [ 1, 2 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.interfaccia-generica": {
+    "impronta": "0601af6c2224b7bfb745bd6af5e679d4b3001fdc0a403191838670105cdc5f6a",
+    "stato": "eseguito",
+    "uscita": "cornetto 3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.alias-generico": {
+    "impronta": "d1945bdda0ba7cce74abff2884b9cdefa98794f3e37dc0449f83b59bd590126d",
+    "stato": "eseguito",
+    "uscita": "null 2",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.risultato-generico": {
+    "impronta": "0c3b0ab3b31014f3fac775a80a7990755c530e1616bd2c1aad9704d9a4c2217d",
+    "stato": "eseguito",
+    "uscita": "34 { ok: false, errore: 'non è un numero' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.archivio-generico": {
+    "impronta": "59179dcb46ec508538b960b508db3552e920c9337c06c0c2568c4c609eae29c4",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.classe-generica": {
+    "impronta": "64408a9cbdea8a8e4f400ff6b43912c4b3239575d2116faa9f353302fd3d4600",
+    "stato": "eseguito",
+    "uscita": "Marco Anna undefined",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.freccia-generica": {
+    "impronta": "75c49698591e964b9e100fab791983dbc76b3b1625f14758051ceed233f7ffdf",
+    "stato": "eseguito",
+    "uscita": "ciao 3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.promise-generica": {
+    "impronta": "2bc068b512b088eb238fcc36b2c8bd59d76088c20cca46985d017f6e5d22746b",
+    "stato": "eseguito",
+    "uscita": "PRONTO",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.coppia-generica": {
+    "impronta": "79d28cdc3983a603a4221ed764d71a1996cd3869e2ee18233c64d1392c9c65d3",
+    "stato": "eseguito",
+    "uscita": "34 Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.costruttore-generico": {
+    "impronta": "430dd3fe9157ba4967c6ee87e2bea453e7b340114492daa05b20b10d23decf1a",
+    "stato": "eseguito",
+    "uscita": "Anna true",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.const-generico": {
+    "impronta": "ee1eb77932b70003f3f6fddb3032b6abfd196d552a6056b597924e4f4d069a15",
+    "stato": "eseguito",
+    "uscita": "lun",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.generico-inutile": {
+    "impronta": "ce758869ae56863c9ace07e2392fe1515a36e2179783d6b91c5aee3eee4274ad",
+    "stato": "eseguito",
+    "uscita": "a\nb",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.partial": {
+    "impronta": "0250bddb7ed699b77e0e2f5d2aa94d04b96a0d0d8065136eeefd6a95b2d334a0",
+    "stato": "eseguito",
+    "uscita": "{ eta: 34 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.required": {
+    "impronta": "5b7ffddb2e04c75901dcce294e6da9fc8c59e1a2f70af37a27961d665803f9e1",
+    "stato": "eseguito",
+    "uscita": "3000 LOCALHOST",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.required-errore": {
+    "impronta": "65f49f5aa306ee88920ab567063f8df9ac607dc0c615807d144f768d373883d7",
+    "stato": "compilato",
+    "uscita": "voce.ts(5,7): error TS2741: Property 'host' is missing in type '{ porta: number; }' but required in type 'Required<Opzioni>'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.readonly-tipo": {
+    "impronta": "627eacbadbf5f987adfd93baacc6f37ea7b2e91528df19ab9c069c1ae9120c9d",
+    "stato": "eseguito",
+    "uscita": "{ tema: 'scuro', righe: 20 } { tema: 'scuro', righe: 30 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.pick": {
+    "impronta": "b4456aa948ed6566b4dee9484b9c5a83d51a9c82b45efeaea28bb6cbaef7733b",
+    "stato": "eseguito",
+    "uscita": "{ id: 1, nome: 'Anna' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.omit": {
+    "impronta": "d9339515424dbfb9670eff5efe09e566f29613ef1212ed2d68561d68630ffe52",
+    "stato": "eseguito",
+    "uscita": "{ id: 1, nome: 'Marco', email: 'marco@example.com' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.exclude": {
+    "impronta": "34f5a58b44309a6a96aae86a617b4296f38be0e642ce7f7cd0f31b850dbd12fa",
+    "stato": "eseguito",
+    "uscita": "lavoro",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.extract": {
+    "impronta": "7658097fc01ed64d1a460cdf20061f27d50114808f6626d493d935ed806e49e6",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.nonnullable": {
+    "impronta": "0014aea3eaf94030114cc671d7947922e33ab4fc0af0cf8f9ca888f277cb0d8a",
+    "stato": "eseguito",
+    "uscita": "anna@example.com",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.returntype": {
+    "impronta": "999c8daa2fa3341526979d0412eb0b20a90970c55b0538bba9a1ccd41d48d01e",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', attivo: true }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.parameters": {
+    "impronta": "7d6a14e3ed9c3361a8077b96e39fb3878485c13e35c6df35691d65c4526b5491",
+    "stato": "eseguito",
+    "uscita": "Ciao -> anna@example.com (urgente)",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.awaited": {
+    "impronta": "b1e91845316b254fdb1d2351f70d0ebfd488903cabd76b9709c2cae6ec80febb",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.awaited-returntype": {
+    "impronta": "809ed2f5c1b6b773d6cdb47807b136403719e42b4e7a55b9f99af2c521a8bcb2",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.instancetype": {
+    "impronta": "9da06b14f09f51682222705a0ee3d85ec544608c6caa23b564b312389bd8ecae",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.constructorparameters": {
+    "impronta": "5bd9680016e2ff732e697ee54dde3c72b4b34662069e4b93c18b0fa16900f68f",
+    "stato": "eseguito",
+    "uscita": "Gruppo { nome: 'Famiglia', massimo: 50 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.noinfer": {
+    "impronta": "2d3cc6038571af97c4e9d15eb954ce5e6fd27d21c0972b76aafe8536274c87ed",
+    "stato": "eseguito",
+    "uscita": "verde",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.maiuscole-tipo": {
+    "impronta": "2707d96827eceefe9350a55a2fdf6de70b05915cec020cc8c1c23378de14bff7",
+    "stato": "eseguito",
+    "uscita": "ANNA Marco",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.aggiorna-partial": {
+    "impronta": "4f10b31ed8ce30014675ce18cb182bda7523bd1c606519267d3e8118250eb13f",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', citta: 'Milano' } Roma",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.combinare-utility": {
+    "impronta": "9823566535fc6ba64d83f8c175043798429e8ea19d26150f98537ed8b9abf180",
+    "stato": "eseguito",
+    "uscita": "{ id: 7 } { email: 'sara@example.com' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.estrai-membro-unione": {
+    "impronta": "3247908a96865463b8f6fe4dc85a649dc564ea53bd128d499eb75d7137cf8a9c",
+    "stato": "eseguito",
+    "uscita": "10 Enter",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.filtra-nonnullable": {
+    "impronta": "7ad6a38fcfb7625a80e525dd8852e36a571883c5c33c32ff5bdec1ae58596dbb",
+    "stato": "eseguito",
+    "uscita": "[ 'ANNA', 'MARCO' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.omit-unione": {
+    "impronta": "048b8f32b3cc9ec194478821227897a8723e3f2a11f826a4993adaf3c888502f",
+    "stato": "eseguito",
+    "uscita": "{ raggio: 2 } { lato: 3 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.classe-base": {
+    "impronta": "edb72f43648a65d3d36d24a8cf1f0e0cbf86e70ff090789f5340db30e044da65",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.costruttore": {
+    "impronta": "b018d7520e1c0052ddf8a8afedf3db60d743d6bb2110e85b627c3d8942679a39",
+    "stato": "eseguito",
+    "uscita": "Anna <anna@example.com>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.parametri-proprieta": {
+    "impronta": "75785848ce70f7f67bdac5d55574d257838bb26d61474afb3baf808ce2dfac54",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.private-ts": {
+    "impronta": "ae117fbb23de6246438038e355b405a920613f733ebfc3b7c65fffb023bdf2c8",
+    "stato": "compilato",
+    "uscita": "voce.ts(9,19): error TS2341: Property 'saldo' is private and only accessible within class 'Conto'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.protected": {
+    "impronta": "72ac191fbb5c7e522c048260514db7dee5063725693ba5d888c5bfb229976013",
+    "stato": "eseguito",
+    "uscita": "Ciao, sono Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.campo-privato-js": {
+    "impronta": "f147499eba239e2b77b2fe303ddd513b6489d68b9c4d0d96d2505db14eadbb35",
+    "stato": "eseguito",
+    "uscita": "80",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.private-vs-hash": {
+    "impronta": "2653f286625eee4742eb1269afd84f06e1ae30ca580584b82d6bbed5ed4e9c55",
+    "stato": "eseguito",
+    "uscita": "[ 'visibile' ] 3",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.readonly-campo": {
+    "impronta": "1742ea381640cab7589216e6edd07f7de1ee3b0c0f48574bdd4e5867bc82d60f",
+    "stato": "compilato",
+    "uscita": "voce.ts(8,10): error TS2540: Cannot assign to 'id' because it is a read-only property.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.implements": {
+    "impronta": "6edd94f6bfeb063aa3afb66a01a558555cc3d7248ae7097b65b5837f70e11873",
+    "stato": "eseguito",
+    "uscita": "Contatto Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.abstract-classe": {
+    "impronta": "c82bc3ab4a8d75a263d4a0a25590b177262361c60a248e1f27c02ac421c5f1bc",
+    "stato": "eseguito",
+    "uscita": "area 9",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.abstract-errore": {
+    "impronta": "e9e99047602e6359521b40e78c4ab8a6ed6adb3c4d0dfbb2a555bed7426d6081",
+    "stato": "compilato",
+    "uscita": "voce.ts(4,15): error TS2511: Cannot create an instance of an abstract class.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.static-membri": {
+    "impronta": "d0f025339354df3b3dc17d55201bb9e0e512ffe1a5f4107c0d35b19c7a7bce51",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.static-blocco": {
+    "impronta": "e97a3d915c8bc7abe91598ce7b329ad8f6f95c79ca76c0774a037fd68fea07bd",
+    "stato": "eseguito",
+    "uscita": "[ 1, 4, 9, 16 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.getter-setter": {
+    "impronta": "5956347593e848fe9fd404fbc1ee10fe74e9b1e0a525d6f72f8ce6bf94719969",
+    "stato": "eseguito",
+    "uscita": "5 78.54",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.override": {
+    "impronta": "676eef4f11b34e5164d0ad54e9820c3a789a2b52049e588f189478e97c70edbc",
+    "stato": "eseguito",
+    "uscita": "... Bau",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.extends-classe": {
+    "impronta": "2705960892573aee3765cccce954b8199887a2a2fe4ff7d743bda155044ca114",
+    "stato": "eseguito",
+    "uscita": "Ciao, sono Luca, ruolo: analista",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.classe-come-tipo": {
+    "impronta": "d0473035d3c180ce8ba968e5ed72eea7bd3305756bfebb404dca8ac0d840e5a7",
+    "stato": "eseguito",
+    "uscita": "3 4\n0 0",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.freccia-this": {
+    "impronta": "efbce82cb7b135511b077305de5a9b111906dd70a62b975a9476296acc0e63e4",
+    "stato": "eseguito",
+    "uscita": "Premuto Salva",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-costruttore": {
+    "impronta": "52f182bdffc3be04db74d99c3b2c68473779fe1e70849905627b3a298e8b1389",
+    "stato": "eseguito",
+    "uscita": "contatti",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.definite-assign": {
+    "impronta": "85a547274fa00684507bb5d9b3b18447643d4686279e98e567d6ea60ed710940",
+    "stato": "eseguito",
+    "uscita": "pronto",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.non-inizializzata": {
+    "impronta": "6ed337a9b193fea211f5ac6bcdefa610769c38fdda367cc5c905ebe231fa288f",
+    "stato": "compilato",
+    "uscita": "voce.ts(2,3): error TS2564: Property 'nome' has no initializer and is not definitely assigned in the constructor.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.esporta-importa": {
+    "impronta": "0248142946d09cc84daac35fbf407dd503840684f904b864c15d04da1c3f04a3",
+    "stato": "eseguito",
+    "uscita": "contatti.json",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.namespace-import": {
+    "impronta": "f6ef14328ff4d288e64c71910124ba1c4a906d655fb680d6c81d7d31b51d149f",
+    "stato": "eseguito",
+    "uscita": ".png a/b",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.export-default": {
+    "impronta": "35351df43f227b14a460366e9b7c5babe96c6735d8074e7be177bdbd80720c28",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.import-type": {
+    "impronta": "eb74191ba8d3b31966d8c20d63a1bc06f4999cc54781488558a67d98dcfdb7a3",
+    "stato": "eseguito",
+    "uscita": "contatti",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.export-type": {
+    "impronta": "49314d07d556dcea82e52e23525d204998cee5ca1c9e5d633d021220b39cbba2",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', eta: 34 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.import-tipo-inline": {
+    "impronta": "48c0113a03c80ae9a682a0f993e66bb0563decc994db43ae7e5c3554f3899a01",
+    "stato": "eseguito",
+    "uscita": "{ a: [Object] }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.verbatim-module-syntax": {
+    "impronta": "d6ca22d964040d9fae8fa146bfddf0c3689ecf597e45d488f9b9b8cce416751a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.reexport": {
+    "impronta": "8bfa08eb244e52f539ef062cc21ec8fc1d4443ff20f5ee1577eaee776af726d9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.import-dinamico": {
+    "impronta": "5206ac13db7713eccba1eceb9d88ef663e83ef132abfed2e9fafa52bed64bf94",
+    "stato": "eseguito",
+    "uscita": ".png",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.require-in-esm": {
+    "impronta": "192e7d00947742299730323972ccf2f7e9b2e2d1832666c21b33f27f3010cd0c",
+    "stato": "eseguito",
+    "uscita": "contatti.json",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.import-meta-dirname": {
+    "impronta": "afa9326ff8912ec6c5c773822ec8c89ac1a7fad0f07526a41a7276368fd52993",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.package-type-module": {
+    "impronta": "c9f66d2c74bc962605c05246a05e1cdce19a4df734944646404bcd84f4f53ae7",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.module-resolution-bundler": {
+    "impronta": "eb2e17fc74bb99c208b999224b530bc188924ca2c32f3b07ba5707deae845d7c",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.module-resolution-nodenext": {
+    "impronta": "a44c234e3a350f0a4e25e7baf07bb0d1fe37b6168260344a5a6c5b773103c6af",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.estensione-import": {
+    "impronta": "9687fab4c79a559acba51d831ab89a5eba8fc6aa6405c9d4a10525b6ef6132d7",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.paths-alias": {
+    "impronta": "804e67ee2fac0d777762dec60addf5223b048cf1620a2bdb3658ee313ab95cd4",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.import-json": {
+    "impronta": "90853049b6420db55cf910b5f7b2f5b2407352056f114c11359bf0a093874868",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-condizionale": {
+    "impronta": "9ff7affad3a245058eb5f47d25aae517256b20e15fc5a6cac24a96a30261fec3",
+    "stato": "eseguito",
+    "uscita": "testo numero altro",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.condizionale-distributivo": {
+    "impronta": "18e65b693ee752051031d7e29e85c3dce35e5b7b47283144712d760b89ee8712",
+    "stato": "eseguito",
+    "uscita": "[ 'a' ] [ 'a', 1 ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.infer": {
+    "impronta": "8581eda1db2ba0fca2d32c0b3019ef03ba64970abae465cb26bac8cb8ea2fc3c",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.infer-array-elemento": {
+    "impronta": "5340b17a8074df99baaead0583ec2fca46d00e131a859e9e2fc9cf11f359be06",
+    "stato": "eseguito",
+    "uscita": "Anna 5",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.infer-vincolo": {
+    "impronta": "b194518e09882f5453ad37fac9a84f95a99ca608fc6a4d5d4a6bd1040b2c71ae",
+    "stato": "eseguito",
+    "uscita": "Anna nessuno",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-mappato": {
+    "impronta": "b6762e02849c8e42ad6eb32a5e92df7f291016b0798dd26ec0d0c55d1f028729",
+    "stato": "eseguito",
+    "uscita": "{ nome: [ 'Anna', 'Marco' ], eta: [ 34, 41 ] }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.mappato-modificatori": {
+    "impronta": "e292bc16ed557d8f4dc0f526c63e20f979b40f921fcdda83111f988718dc731e",
+    "stato": "eseguito",
+    "uscita": "{ id: 2, nome: 'Anna' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.mappato-as": {
+    "impronta": "d90357c442e009a7bc639ef6937449a1f1951dd7245e41a2adad1294506088c1",
+    "stato": "eseguito",
+    "uscita": "{ contatto_nome: 'Anna', contatto_eta: 34 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.mappato-filtra-chiavi": {
+    "impronta": "dfd5833a939812fee366edec06f493aad1b651ecc6bb49e1d6291d6e5e914cae",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', email: 'anna@example.com' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.template-literal": {
+    "impronta": "daede1ec1efa27cd1faa9f19e54f471e6800957d5bf54f60da7f74645bbd95b1",
+    "stato": "eseguito",
+    "uscita": "evento-avvio 16px",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.template-unione": {
+    "impronta": "ed85fc03e39cc9abde3272bc8b8405df4c3e6eaf9db38f038ea33e4f28b34763",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.getter-tipi": {
+    "impronta": "64945e52a6c9b6d38d2695f41a794ecd38677868002fb38c46b75dfd86ed7c8b",
+    "stato": "eseguito",
+    "uscita": "Anna 34",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.template-infer": {
+    "impronta": "34050326facb21b65fa239ebf3f3df3b5a89777dcc4c43347d61e12efb66f540",
+    "stato": "eseguito",
+    "uscita": "[ 'anna', 'example.com' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-ricorsivo": {
+    "impronta": "7d195c815875ae3fe7596d0cd9a3fb34df2bdc372645b638daea2280f9d90949",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna\",\"tag\":[\"famiglia\",\"amici\"],\"extra\":{\"attivo\":true}}",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.deep-readonly": {
+    "impronta": "7c3c37ceed0e4b122f90c92a99ca8e8f8910785c3e761d394bc5022d2aafdb32",
+    "stato": "eseguito",
+    "uscita": "80 [ 'a' ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.branded": {
+    "impronta": "a93997531b551146331abd9dbbd8f6b0500a11432939d0b08f8500dc4a98c1a7",
+    "stato": "eseguito",
+    "uscita": "invio a anna@example.com",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.unione-in-intersezione": {
+    "impronta": "0d59c3e0018ea7b4f9b374b659292822359ccc4e4370a5ad164a5713f7c10f7c",
+    "stato": "eseguito",
+    "uscita": "{ a: 1, b: 2 }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tupla-variadica": {
+    "impronta": "189ef2c72070e6c3e944a7d30012eb926951ff771c71adc80ee85a35c55cbc41",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 34, true ]",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.keyof-typeof": {
+    "impronta": "97957b947f70c1cd3adb09e343b3c09a7ab3ce78b716e726a36704fe97b1097b",
+    "stato": "eseguito",
+    "uscita": "aperto A",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.this-polimorfico": {
+    "impronta": "527f39546d2f0198d797ab3bec87d797ddecec42fc4eddae0771dba7ec3ee0e6",
+    "stato": "eseguito",
+    "uscita": "SELECT * FROM contatti",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.unione-da-mappa": {
+    "impronta": "879c1181bb30ae4767db716210ec12451c446d4c6129c31a186f83f6c9cbe741",
+    "stato": "eseguito",
+    "uscita": "{ tipo: 'click', x: 5 } { tipo: 'tasto', codice: 'Enter' }",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.tipo-uguale": {
+    "impronta": "63162ac221c7e110fcfb6217126b09eba0fd2d5b091455bf58472141248f6d13",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.lib-dom": {
+    "impronta": "133c74fb953dfbb00799bca915f22a126ad30622b51beabf4721bed7c80ffd0f",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.getelementbyid": {
+    "impronta": "e0de984eb7cd0a5ce7bc9ef05f650333c19b2c1d0d97985abdce90607dfa40b2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.queryselector-tag": {
+    "impronta": "80e5712830c5ae148b38d369c693ae7e127aad5dce11ffe919cd4e7058065b64",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.queryselector-generico": {
+    "impronta": "0e8823914d7af319255e7cafcc9ee353cb08ebdeacb4ae90f8d71df148c4c6da",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.asserzione-html": {
+    "impronta": "a29f6d1ff5ce33c7d99b657da5cdf38b07ebb5eafb4c19db8dfae957e84d200c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.instanceof-elemento": {
+    "impronta": "aa54ba6d73a933d72a1a9eeb6e57312963350a243ec1b6bfa44cf6306128e8de",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.evento-click": {
+    "impronta": "d65597689b54bb162c22f56c4edbc786228cd7ea7057e9ac8057baea25aa9c84",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.evento-input": {
+    "impronta": "f03ab49d816f2e064ea9b942516a98cf0b00b030c8c537cbdebf913880e3d358",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.evento-submit": {
+    "impronta": "e4e6e240feddd0f4b9d10a992b686b253de720866eaeb39dbdc469480cdd6be5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.formdata-get": {
+    "impronta": "a86eadb1d17ba84d4fd4d3b02ff383521ae8257e77a7cb4cdd946940e52dd3f8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.keyboard-event": {
+    "impronta": "cc9e679d91479c2112f91e25b0b12688bd6de93a3b332838532cc0c90048dccb",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.crea-elemento": {
+    "impronta": "fdd52ef57876dec991eb89fdf002a7eaa1ac30b8971b60952e2301c12eddf3b3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.queryselectorall": {
+    "impronta": "4b0ef51b76d117499badc79615094d44c756e8ea43cbec54f90479acec91d8d8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.dataset": {
+    "impronta": "31ef21551c04036e69af14da02f93b5956dac813c82807c62f9c7bfcd0305367",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.value-as-number": {
+    "impronta": "ff15ef57b26c7a5be0aa3f6761ffde73b46849498d6c1eaf1fe2ce1ac911f67f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.evento-personalizzato": {
+    "impronta": "6c2bb16377d8e1abf24f27cb703e1bcf200090b07e33085bcd602713da74dbf8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.helper-elemento": {
+    "impronta": "b3166c9d833315dfe49164e8ff5b6a6b8f23661e1fc74b6e6d320f293a0ee4c0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.strict": {
+    "impronta": "072c8b20277ceb4afbe92e596bb519ac88309b019be382f0338205e5e74d61b1",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.strict-uno": {
+    "impronta": "6d5c8a3d82e26fcae07ff95779bba0005bbac8bc4a18d866869a173fe3256b85",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.use-unknown-catch": {
+    "impronta": "a7b15382c445af6ff513019334466229e51632d285ff4c7f61c12ca8538adf1d",
+    "stato": "compilato",
+    "uscita": "voce.ts(4,15): error TS18046: 'errore' is of type 'unknown'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.target": {
+    "impronta": "40587c0a07202dddbd1f189487b2a451a4cafde4e81caedd869d7f3eef928c6c",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.module-preserve": {
+    "impronta": "926cca6ccedb7020339f8d071bd2416dddf0a1529fdbac1f5501e2634ef60411",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.lib": {
+    "impronta": "611e3ef69addb3e287414bc0f77d4654c1fff19a94c5a5d8b49ea3e406d30459",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.nouncheckedindexedaccess": {
+    "impronta": "8cb9262c04efa45fdb75f0295856597ffd0a4ade558b68ecd174880c2d3eebf3",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.exactoptional": {
+    "impronta": "acc328f4bd369cc99526f6d16f4b30228f8ff0e6c9e78aa2610599be28e982af",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.isolated-modules": {
+    "impronta": "836d239ffc6da5ef2854bc6a4ad6cd51b0d3f85323724325ff414021105082ee",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.skip-lib-check": {
+    "impronta": "8861a5fa06f92a1d04e11f7e213b8d32d5a0ff9aa29a5b1e798b6190296f8431",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.outdir-rootdir": {
+    "impronta": "d0e0229f4efe30e09007f0f640b7a70b561eaee0470c60c6b3d78b03adae3198",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.include-exclude": {
+    "impronta": "f37dc60226cc79472a6de04adb1d6afb5e98a62833941ec0db7128c52da208f1",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.references": {
+    "impronta": "a9e3f5882254b3a0e3bb9a14de65e4e9cbf9231beb204bdabe5e36d8c5d5c449",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.extends-config": {
+    "impronta": "d6572a1b69d90d186ddaf6060192d464239eec4d22ca854a03afd20526a92f52",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.no-emit-on-error": {
+    "impronta": "327de5dd1bb9abce86148730f0970c8157908c6d8f8fe45f7338aa537ea655fc",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.types-opzione": {
+    "impronta": "0c746ee87ab892beb33c68d3f474fe9df5475999ca63831365394cf059fd0c36",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.controlli-extra": {
+    "impronta": "5eb850b3efbcc6d63d0086516f5333ca76c7770e496bb73eb12d56912d1f8e5e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.noimplicitoverride": {
+    "impronta": "76d6679d048016a32a110824d0768e44e6bb04ba247703692f214addb7f3f5d2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.module-detection": {
+    "impronta": "00904c59c0c8ed3d940dceff50d804ebb29da1cc41a8d46a452bea24ddad5c86",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.allow-js": {
+    "impronta": "403f18d11debcf2ad5adfef7cf25508f5403a2bbef41c13f0dbfdbc91ca7a3de",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.show-config": {
+    "impronta": "bbd65faa1a90d46fdba7d61685a630eff0e3d0036b824ec9be96f56fe191347f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ts.file-dts": {
+    "impronta": "4e5039f6ae52694bfffd948ccf3f49f27c0ca31c6cb07f46562bb31dcdb9c1d1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.declare-variabile": {
+    "impronta": "8dfe416f1a81bdb998edf977496019f06b86bde2b4a8bd0b40a667cc42aa5a5f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.declare-global": {
+    "impronta": "ad028d4595fc4899d933ac9d6de0ba446cea56f0f89b748d67b7c6b7d70fc43e",
+    "stato": "eseguito",
+    "uscita": "scuro",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.aumenta-array": {
+    "impronta": "39176d63f3e3a74511ff50c126081b9a9f926b45eb0c324df5697e5d8dfa72d8",
+    "stato": "eseguito",
+    "uscita": "Marco",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.aumenta-process-env": {
+    "impronta": "79cdb73e418e7dbb34e77637bbf8d0deade066ca8eb4f739b40aede282847783",
+    "stato": "eseguito",
+    "uscita": "nessuna",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.aumenta-window": {
+    "impronta": "ae459551f2333b95160c71b4824313832b10fed87429a860c2addb59c67eb640",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.aumenta-modulo": {
+    "impronta": "559538db84cdd7b6360744c7d9db543a35f7f06c39b4b13f35fb63fc23d63699",
+    "stato": "eseguito",
+    "uscita": "nessun ruolo",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.import-senza-tipi": {
+    "impronta": "3b3fa1d40cfe851d67016546ed347b0920ded7eed54a626c41ec9da5ced00df3",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.ts-expect-error": {
+    "impronta": "97b0e9cd52b0ba48eb8c973f8461facc08a888b1aa4863edc31da1ba0f3f3aee",
+    "stato": "eseguito",
+    "uscita": "trentaquattro",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.genera-dts": {
+    "impronta": "72a87fda3a36baee992032c74caa8956bcae795dba4d06dbf9302d152f52ad19",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ts.ts-check": {
+    "impronta": "334714db05350e9a2d6b301d11bea4e72af6e2144d324f901af24a5e921ea7ac",
+    "stato": "compilato",
+    "uscita": "voce.js(10,22): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.jsdoc-funzione": {
+    "impronta": "a18cf4db03faf32a790761fcf3cfe0500c1890236b5635cf1923b75bbc6fe470",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.jsdoc-typedef": {
+    "impronta": "c7f4c7482ed2184c8c48f96d871eb3093248f94b037f108118131bd13721ad79",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ts.jsdoc-import": {
+    "impronta": "9bed4b824e7f09ec542975bc4210b9ba21427fe009f2ae94110da5f86c929534",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  }
+}

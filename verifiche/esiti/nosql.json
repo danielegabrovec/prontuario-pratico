@@ -1,0 +1,125 @@
+{
+  "nosql.tipo-documenti": {
+    "impronta": "0aeb5a36f7bae92ba153223e5516859b6822099ed9e42528bc22fa9c4b8401a2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.couch-find": {
+    "impronta": "76ad7dca117943ef2d607e125cec007b1fcf6d6c76ad55235d78d36e7c50c7f2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.couch-vista": {
+    "impronta": "c67469e1b38fadef17dbe3d5e4bc04926309549da9f74af293b2e0bfae17ce34",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-mapping": {
+    "impronta": "c355341404c6e7d3b317f395d926fb4eb20fb0ca652e7e0752dc587dd15cf68d",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-index-doc": {
+    "impronta": "cfd5b2dd96e6072ee0c53f08ef5d379e9450aba9e75609b57d9193eba8ce0ae5",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-match": {
+    "impronta": "f6482e1e8c85ab2ebc94361316e00240259315bc911082340e83f47b950ab0cf",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-term": {
+    "impronta": "8d2d4e21ee995db94360a74b95d78a7c2b823b2f49478c0bc55d0a3dbaf92ff8",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-bool": {
+    "impronta": "eb2145eadff263b7221ad07ba6f091859b1e80bb04e58f47cc8f2ccc04621d67",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-range": {
+    "impronta": "5c55dcfac26509e7f59ea37c02168e5a4176f9595aee89b7a93f45a20d73ba77",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-ordina": {
+    "impronta": "b052f94908b9125e3b723f7003f1cf8731d27f6327d24b374b9f06f02d85ab44",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-agg-terms": {
+    "impronta": "c22a29b78ee8a3f284c982aef437cc932eeafa52822a90e0bc4d0c46417b745a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-agg-avg": {
+    "impronta": "67a13483e3a08b4ea287f0d221b3e26a3a95c31bff96bf0e614b15050ff0c179",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.es-analyze": {
+    "impronta": "476ccfa9d81a0dfa2ca2576c185d7be8afbd350738a336fc056a5d638732bcca",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.cache-aside": {
+    "impronta": "33c6d07182abd9ede668dca7b5c7268685b0ec93dbe2f631166f250c7a517f19",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', citta: 'Roma', origine: 'database' }\n{ nome: 'Anna', citta: 'Roma', origine: 'cache' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.cache-write-through": {
+    "impronta": "249a16664d1a8393912d0acaf5d2c09d2509d0734e37b67800884c59b83ade34",
+    "stato": "eseguito",
+    "uscita": "Roma Roma\nTorino Torino",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.cache-invalidazione": {
+    "impronta": "37563c4aa012716ac6e76ef3debe98a7fecd22346f1d362581d9d6572b5c5c42",
+    "stato": "eseguito",
+    "uscita": "false Torino",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "nosql.cache-ttl": {
+    "impronta": "143ce31f8d6ebaf75cb2c5b34e4c50c04cdaf96f0b7d8d27d1055ecc2278f865",
+    "stato": "eseguito",
+    "uscita": "Roma undefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  }
+}

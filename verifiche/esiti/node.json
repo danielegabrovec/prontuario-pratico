@@ -1,0 +1,2031 @@
+{
+  "node.json-leggi-scrivi": {
+    "impronta": "ff7a805d1125e57c91f46a77484944e33420870adb5dbfab523515a89faf3a9d",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna Bianchi', 'Marco Conti', 'Giulia Amato' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.elenca-ricorsivo": {
+    "impronta": "50f8bdbcf5b78a697904394bf8b6e1a75ea437250d7a6f9e80b776fff0e99d6a",
+    "stato": "eseguito",
+    "uscita": "progetto/leggimi.txt\nprogetto/src/app.js\nprogetto/src/util/date.js",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-json": {
+    "impronta": "16d59cb0e69cb84c6f598448a6b6070116da9ed6d2365ee722f286f336c34f74",
+    "stato": "eseguito",
+    "uscita": "200 [ { nome: 'Anna Bianchi' }, { nome: 'Marco Conti' } ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.argomenti-cli": {
+    "impronta": "7d92f4efee0fe29b63d11486c1512850864692e4b91672523831a033fd40c26c",
+    "stato": "eseguito",
+    "uscita": "Ciao Ospite []",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.leggi-righe": {
+    "impronta": "9ccf5b7cf449b1023456a57f269077eb3f4cfbdb17fd906073510d1f983892fa",
+    "stato": "eseguito",
+    "uscita": "1 Anna\n2 Marco\n3 Giulia",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-api": {
+    "impronta": "9414045db488d31409afacbadea76c2a6985332b8d99b18f471ab35a14d233d8",
+    "stato": "eseguito",
+    "uscita": "Elena Costa elena@example.com",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.dotenv": {
+    "impronta": "1dc9f0f5cdfcbdada3b1326166104c450236d9ede75b5865068fb581c95929e5",
+    "stato": "eseguito",
+    "uscita": "3000 Rubrica\n3001",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.scarica-file": {
+    "impronta": "0d196c0a72b33c65c5cc77f8439b990b526c2265c6f0c766672d640441d943cf",
+    "stato": "eseguito",
+    "uscita": "31 byte",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.csv-leggi": {
+    "impronta": "9f04699b9b8581b8d3c632962aaabff4b22f51a1f47fa9e2ea9024eb0730784d",
+    "stato": "eseguito",
+    "uscita": "[\n  { nome: 'Anna Bianchi', citta: 'Roma', eta: '34' },\n  { nome: 'Marco Conti', citta: 'Milano', eta: '41' }\n]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cerca-testo-file": {
+    "impronta": "6bd733e7913eb60b1786b35c38ed84a285cf0bbacde01ed0294193ec8fa76cea",
+    "stato": "eseguito",
+    "uscita": "lunedi.txt:1: chiamare Anna\nmartedi.txt:2: chiamare Giulia",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-post-json": {
+    "impronta": "88cfb0492ee386cb53411568636f129c5fe529d29f423aa5bddeba9e62bb1543",
+    "stato": "eseguito",
+    "uscita": "201 { id: 1, nome: 'Luca Ferri', email: 'luca@example.com' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.log-su-file": {
+    "impronta": "62c0b7664792142232b5acae7e5ba1eb098824c3019406dccaf4e6c0526a3ed7",
+    "stato": "eseguito",
+    "uscita": "2 contatto salvato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.rinomina-in-blocco": {
+    "impronta": "e30d08a8a4695446ed8b8de374c049ca64c293a953fcc9b51ae17c2766a90c61",
+    "stato": "eseguito",
+    "uscita": "[ 'vacanza-01.jpg', 'vacanza-02.jpg', 'vacanza-03.jpg' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.chiusura-pulita": {
+    "impronta": "32b41a2c3bd82a4253e12bb7cbab54a990679d61dd5c304562e573141b2472a5",
+    "stato": "eseguito",
+    "uscita": "Ricevuto SIGINT, chiudo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.gzip-file": {
+    "impronta": "14bd23ba7d0373d3d4bc1963774a9f6ef80302aa71d98a8547c2740792653e1e",
+    "stato": "eseguito",
+    "uscita": "80000 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.api-express": {
+    "impronta": "009c0de06696b3a68ed65c142fd792f353aee74f380b1b7d645f92b310f1c3a9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.conta-parole": {
+    "impronta": "cbd412af1599b0036038579953b7a8c9c06e5e4a3e8a0505bc7778877b8fcc30",
+    "stato": "eseguito",
+    "uscita": "[ [ 'il', 3 ], [ 'e', 2 ], [ 'gatto', 1 ] ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.config-riserva": {
+    "impronta": "3bf182f83ed543430f861163b83f63b6126c4300045810daac640d8cf3e47076",
+    "stato": "eseguito",
+    "uscita": "{ porta: 4000, citta: 'Roma' } { porta: 3000, citta: 'Roma' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.esegui-file": {
+    "impronta": "3c698b6e291970a393d3786ba5729c80da53ae0583f7f671ab8e6e128219a0f4",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.repl": {
+    "impronta": "8dbde1124e2cb02da451c68247ed8a61eed216e89f14d815de1e04e1d7fde045",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.eval-riga": {
+    "impronta": "692da710ad41c8290fc924c350f87230fb6293a1d5805b1e0263d8664379ce64",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.watch": {
+    "impronta": "71d6c662a0f08265dd5627df1deaf4198dbc264cf36c99358b3585b48dcf8816",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.avvio-env-file": {
+    "impronta": "a68d00b7989a3982c06c5d497f6d73cbd4d1d659dc83fad6d48cb879d8aceed9",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.esm-o-cjs": {
+    "impronta": "ad2f35d6c0e95906aaef8ddc68ffec2ede9913ad2c353e2ed3847eaa985cbd7c",
+    "stato": "eseguito",
+    "uscita": "undefined\nstring\nundefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.package-type": {
+    "impronta": "8c26cdbf3b5170e03ff59050133906eb4714515845a571e560ba8b0e1b5766a5",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "node.typescript-strip": {
+    "impronta": "4fcb7943fa077b8fcce7df5e86be3db8b25ed0d3176c751d76a0526538b3dbda",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.check": {
+    "impronta": "efdfbefdafadc955734e4d256e870631f20f6caa0758e3d282c1d5b5a9266276",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.versione": {
+    "impronta": "0dec7e6dc38f8ee515cf28d463db0b57327a6c9deab6866a1a64f0fdb3282aee",
+    "stato": "eseguito",
+    "uscita": "v24.22.3\n13.6.233.17-node.63",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.run-script": {
+    "impronta": "3232829b8b1b7938fccad97cb923011249e383cd627ce65753c0c9dd0eac6d0c",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.opzioni-node": {
+    "impronta": "5ba5509ca2274add99a2403e3232b8700b30c63ad825de77873bb9b3c00bd64b",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.shebang": {
+    "impronta": "d5163b1066de0ce25e702b52c4b7fe0b241a59047497f074b8457a054f43ff20",
+    "stato": "eseguito",
+    "uscita": "script eseguibile",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.permessi": {
+    "impronta": "a4814eb4530b7f939039dec37683860d9c3cd6bece7f98d035be4932c1456108",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-integrato": {
+    "impronta": "171ce5d77254b14daafa935f88070f7a0216bff0064fdccb006895e6c24d00df",
+    "stato": "eseguito",
+    "uscita": "rubrica.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-nomi": {
+    "impronta": "540ebb5c875883c8fbab4ec5a851ce652dfd22d9eb26157d0cae5afcdaf146ed",
+    "stato": "eseguito",
+    "uscita": "rubrica.json .json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-alias": {
+    "impronta": "6e1ba74c0fc0bbcfb8e10fa9bae3a5a962e585d10fbab34b424d20570d7f7101",
+    "stato": "eseguito",
+    "uscita": "ciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-namespace": {
+    "impronta": "f885fb7b1d85513e4843f52e98a88706ddfcc7f5ba692548042085d5e9fea4e7",
+    "stato": "eseguito",
+    "uscita": "function object",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.export-nomi": {
+    "impronta": "a1c7fece9924b550f325ccb1644d606c520f4291b489a61f64d055cf6081c600",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna it",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.export-default": {
+    "impronta": "d6b83ec78e23199b4eccaae51185f6729fd58ae30b76b6f8edcd975ca98e0a98",
+    "stato": "eseguito",
+    "uscita": "3.14",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-dinamico": {
+    "impronta": "f642f9e6777e2290a876b0c35e68f097e3c5529d9d6d1a9b5debb87c17f99df2",
+    "stato": "eseguito",
+    "uscita": "nota.txt",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.top-level-await": {
+    "impronta": "5a78d68e3bbc1177d68b238d11d0b37f4e7050798cdd75bc4584530b68837d4c",
+    "stato": "eseguito",
+    "uscita": "43",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-meta-dirname": {
+    "impronta": "1de35fb05e3d1f754b845d2c4cc718c9f499aad4153896aef07d81562d112c2a",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-meta-url": {
+    "impronta": "b881c840f615aef2a1b5c605a91655ec8e0075dc99fe9deecc09055cc3da3833",
+    "stato": "eseguito",
+    "uscita": "accanto al modulo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.require-esm": {
+    "impronta": "c53d3ed653a838ea2de6d80703da20e855c66f7f212b39d04dceef31ad1be79c",
+    "stato": "eseguito",
+    "uscita": "function",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.import-da-cjs": {
+    "impronta": "29c09eef9688ff8680c6e0823821e8e2ca443ec6373d5c5adea8d17913855da0",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.json-import": {
+    "impronta": "f8404a85cd88768df5c8bf256ec22c31e13d34e4121f3144eefe2454c34bc95c",
+    "stato": "eseguito",
+    "uscita": "2 Anna Bianchi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.moduli-integrati": {
+    "impronta": "09aff8de72cea3212d2a9b660f910794e930389f169fde4d145a4d419b54c087",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-leggi": {
+    "impronta": "2a63a87cd2c2e9599a7392d54ea2a9f6b1a583e078769e86c4690b9f50b29afd",
+    "stato": "eseguito",
+    "uscita": "Chiamare Anna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-leggi-binario": {
+    "impronta": "3ba87ad26faec0069d152a726277e18547b85ba6da8c35616f89b0ac29706611",
+    "stato": "eseguito",
+    "uscita": "<Buffer 48 69 21> 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-scrivi": {
+    "impronta": "1a1f08c01bcb295b35398e5232ccd16735016d908ec34336f534b8b6c9da89e1",
+    "stato": "eseguito",
+    "uscita": "\"Giulia\\n\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-append": {
+    "impronta": "01785645bf616d576d5e501bf3cc50ec69186e30b86197b109f5a2b7957f1143",
+    "stato": "eseguito",
+    "uscita": "\"Anna\\nMarco\\n\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-json-leggi": {
+    "impronta": "01bf6c9db4805adbaac676f09f042d6ae066993f17afc16ffe0f829260220771",
+    "stato": "eseguito",
+    "uscita": "3000 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-json-scrivi": {
+    "impronta": "c9cd05ee433de9f38379883739d1a1aa45aa5147e60bcfe8d8cafec51db3a061",
+    "stato": "eseguito",
+    "uscita": "{\n  \"nome\": \"Sara Bruni\",\n  \"email\": \"sara@example.com\"\n}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-leggi-righe": {
+    "impronta": "fd1a10f24ec48d1d624483f69bcca4a5e280285c05bfed943006356da75e7e2c",
+    "stato": "eseguito",
+    "uscita": "ANNA\nMARCO\nGIULIA",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-leggi-parte": {
+    "impronta": "03e94209711979c1545d02a340711d5a44604c02e0f80768debc65dedbc8b59a",
+    "stato": "eseguito",
+    "uscita": "mondo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cartella-elenca": {
+    "impronta": "d8e74e3e8fe150adeb722e480ded00f6396f4fc89cbbcb1ca6489b24a61f9441",
+    "stato": "eseguito",
+    "uscita": "[ 'anna.txt', 'marco.txt' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cartella-ricorsiva": {
+    "impronta": "79014907c7f92cd754d4d92a939a39f5c73518a437907ffd59eaf08826b32ccd",
+    "stato": "eseguito",
+    "uscita": "[ 'app.js', 'util', 'util/date.js' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-glob": {
+    "impronta": "0c9615ea82748c625fdae485f798dfba617cc933a22b5a56165dc9495aebecb3",
+    "stato": "eseguito",
+    "uscita": "[ 'src/app.js', 'src/util.js' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-stat": {
+    "impronta": "ea56bff84436d17862768b9be942a6d0f42ccd0ff4b177631be22647a40d3d38",
+    "stato": "eseguito",
+    "uscita": "10 true false\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cartella-crea": {
+    "impronta": "de240af165bfed42e4ca9d315da5043fb0044873dd1274e07432eb953e4e7aae",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cartella-crea-annidata": {
+    "impronta": "1d9bc90996d9522e6df43b560ab5df4a6bb009b25423464002cfd42af3866c89",
+    "stato": "eseguito",
+    "uscita": "[ 'c' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-elimina": {
+    "impronta": "998642a3fddbfc7b28446b7da7ceae1435dc6ab0feef8de090929551bc75c445",
+    "stato": "eseguito",
+    "uscita": "non esiste",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cartella-elimina": {
+    "impronta": "8f208eb016e9463b496be4fcc4f831d92dbbf696c90f0a1ff113ac6343048f24",
+    "stato": "eseguito",
+    "uscita": "eliminata",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-rename": {
+    "impronta": "fe176978034b222bd514f54e1559c1809d5db832cb2d79947d4c277b2d54b1ea",
+    "stato": "eseguito",
+    "uscita": "testo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-copia": {
+    "impronta": "3d6b0b63ad3105d6d08199d63e6894a248d2037d2b65209afdb9818959490dfa",
+    "stato": "eseguito",
+    "uscita": "EEXIST\ndati",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-cp": {
+    "impronta": "c4ddf36438ff80b97f15a22e3bc3336d6a278f442a25678ca00f8c4a15d055fa",
+    "stato": "eseguito",
+    "uscita": "[ 'b' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-esiste": {
+    "impronta": "8bede5abe073ea744cc08ece393e2073db4f3eb2ce92f2658516666f752434a4",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cartella-esiste": {
+    "impronta": "3bcfe2b65c1eb6fa359e9ae09bb042360c75c1664f040e7a8abb6fe684d8e0b2",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-temporaneo": {
+    "impronta": "cac409c485ae31b557f79f38b1096c5f5739562f8caf2785a7664073d73a92a2",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-watch": {
+    "impronta": "f3f888c2cc114bda9eb34a32e028600c8c78bbc97fb2d1858063d9da8a47b105",
+    "stato": "eseguito",
+    "uscita": "modificato a.txt",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-sync": {
+    "impronta": "5c953a65a8864da7bcf721df080e8c2ca5d377a3452b31cb66cfb652a04dbdc2",
+    "stato": "eseguito",
+    "uscita": "ciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-forme-fs": {
+    "impronta": "e83b93cc17e69ef0669460676f6e833139a474a31a37649c1df6bde805d275b6",
+    "stato": "eseguito",
+    "uscita": "ciao\nciao\nciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-errore-codice": {
+    "impronta": "f5e3fcbee83239a2693a5073b5c668b460f7775f73efdfe72eb432179f09c9d1",
+    "stato": "eseguito",
+    "uscita": "ENOENT open",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.file-permessi": {
+    "impronta": "29cb14bb54d579e82242c656c238b14b28dbc5e2bf49b88fdd7a8e996912fca3",
+    "stato": "eseguito",
+    "uscita": "leggibile e scrivibile",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-unisci": {
+    "impronta": "646c65e45fb829bbc1364eb041f8cb8233f9021f0b22eb86f06f961988976184",
+    "stato": "eseguito",
+    "uscita": "[ 'archivio', '2025', 'rubrica.json' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-risolvi": {
+    "impronta": "1df0039afe23601157bd5f71e02740e37fd6a228f345c27ff675286ba25467fb",
+    "stato": "eseguito",
+    "uscita": "true nota.txt",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-nome-file": {
+    "impronta": "b0f5c20d9abc83524492b56fa42cfb4e9f7e1ec3a2023e03a6928713db5bbbb2",
+    "stato": "eseguito",
+    "uscita": "rubrica.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-senza-estensione": {
+    "impronta": "0659fa9e4c31ac0ddd6f0b96f67afb2fa955fc7d3bc4ab688791af5b5328d644",
+    "stato": "eseguito",
+    "uscita": "rubrica\nfoto.vacanza",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-estensione": {
+    "impronta": "d1c9133c3743b07a2565cc49a6495b89071e2acb5179df9cb6fa1f0b20965bd0",
+    "stato": "eseguito",
+    "uscita": ".json .gz true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-cartella-padre": {
+    "impronta": "7a1527d20fdbf3a6aa857627184884da42932f1405d4dd7326645564cb27067d",
+    "stato": "eseguito",
+    "uscita": "/archivio/2026\n/archivio",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-parse": {
+    "impronta": "de2573733c66d294d5e58c660d372749475eef9a575b17bc09def0df9ca7fff4",
+    "stato": "eseguito",
+    "uscita": "/archivio rubrica .json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-cambia-estensione": {
+    "impronta": "0ee3cd08bf1e2aed6a9cac58f71b8b0a37c7b3d4295977f610b7d71d60bc6e93",
+    "stato": "eseguito",
+    "uscita": "archivio/rubrica.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-normalizza": {
+    "impronta": "ba41b10874abd59ce97959ea27b0a8e82f2ed03e0b0887aec4df158ba25a4c8a",
+    "stato": "eseguito",
+    "uscita": "dati/2025/rubrica.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-relativo": {
+    "impronta": "9d6ef603d4bbacba50698b56cb37aec70c4cd6947bba7357e4ca0c2507a38163",
+    "stato": "eseguito",
+    "uscita": "../../dati/rubrica.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-posix": {
+    "impronta": "1b75a51b46b533296a6d6c204c0165f416ef189b5fa52cdecd9b4473c2d3c0f4",
+    "stato": "eseguito",
+    "uscita": "dati/rubrica.json\ndati\\rubrica.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-file-url": {
+    "impronta": "e6020f6b87aeeee32f5069d1f22ce45095a1996f59837a4ffe372f35f425296d",
+    "stato": "eseguito",
+    "uscita": "rubrica.json file:",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.percorso-sicuro": {
+    "impronta": "14b0e5f6efc2168af717dc3f15ceb53c5110b39b48f3cc385f563f60bce84b0d",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.os-homedir": {
+    "impronta": "eabb2749b1fb4ec0fbffcd38f1dd69b91bef203877cee4313094cda39c982599",
+    "stato": "eseguito",
+    "uscita": "~\\.config\\rubrica",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.os-tmpdir": {
+    "impronta": "a93f97b0abe4b1971d1b555ef6967566b5942e5106e6ee994b642ce703e0cb53",
+    "stato": "eseguito",
+    "uscita": "<temp>\\rubrica-cache.json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.argv": {
+    "impronta": "46c457c49c61223cfb4be65db3d162e3d36d31f29fdb6a0ad679075f550d7506",
+    "stato": "eseguito",
+    "uscita": "Ciao Ospite 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.argv-flag": {
+    "impronta": "91c432f4e8602892f7f793e5e82a2654d393b482aead740b95f0559e6f0e558a",
+    "stato": "eseguito",
+    "uscita": "false 3000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.parseargs": {
+    "impronta": "a201a75196b0ed4548fa734bf6ea446c9d43ab8b757e6199b00dcdc6f9f6c6b6",
+    "stato": "eseguito",
+    "uscita": "8080 true [ 'rubrica.json' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.env-leggi": {
+    "impronta": "8e10ec1d70136183c79084fba4e90db24fd2dc8eff0b42567a9557302765de2a",
+    "stato": "eseguito",
+    "uscita": "3000 chiaro",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.env-imposta": {
+    "impronta": "4e7def136c3cde43be9cb043ef5b586ae15f7ffcf69039713672ea1ee222d26c",
+    "stato": "eseguito",
+    "uscita": "debug\nundefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.env-obbligatoria": {
+    "impronta": "ade631cac1c8519232f77163fb6e0cee227d1903c3d6a4ef494de4c863aa9eb4",
+    "stato": "eseguito",
+    "uscita": "rubrica.db\nVariabile TOKEN_API mancante",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.exit": {
+    "impronta": "bf2dbf4e68dff01c280b5a76b78edca1927a4dc97c4ec1c6368f676e1cf53012",
+    "stato": "eseguito",
+    "uscita": "prima\nuscita con codice 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.exit-code": {
+    "impronta": "24acda9764990489dd235094d0df677635dd95a92a12541d3cb0c2b43a82dea7",
+    "stato": "eseguito",
+    "uscita": "File non trovato: manca.txt",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stdout-scrivi": {
+    "impronta": "3ca506c5e1f5a85e59d189e6f031706dc210c75bc757fd0e8dd89b6765d5da35",
+    "stato": "eseguito",
+    "uscita": "Caricamento... fatto",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stderr-scrivi": {
+    "impronta": "e13ccfc89a3cbaa5cdaa67528bb714692a6254110595f32047fdb727993ff1dc",
+    "stato": "eseguito",
+    "uscita": "uscita normale",
+    "avvisi": "Attenzione: file di configurazione non trovato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.segnali": {
+    "impronta": "b9f6c342ce966d9cae90f55d3a44d58e5808674e1eaa06964a8c0bf4d4659765",
+    "stato": "eseguito",
+    "uscita": "Premi ancora per uscire\nCiao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cwd": {
+    "impronta": "408a22498770b9b3efdbc6e4a244478f381110c308e5355ede64b104090dddbc",
+    "stato": "eseguito",
+    "uscita": "rubrica",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.platform": {
+    "impronta": "0c61992d0d3cdf1819600675684c37282841e3f0634cf3df3345554f68244090",
+    "stato": "eseguito",
+    "uscita": "Windows x64",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.errori-non-gestiti": {
+    "impronta": "a9b061a369a9463b3587d4ffea17c51ec253e69ea76cad04a907896ea092dfce",
+    "stato": "eseguito",
+    "uscita": "Promessa rifiutata: rete assente",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.info-sistema": {
+    "impronta": "e4e48b59bbf41cf64ee264e223edc808e7d02addc0d57f2ac5a598cb53fbafd4",
+    "stato": "eseguito",
+    "uscita": "number true\ntrue true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.emitter-on": {
+    "impronta": "f465c33c31dc58f74bd2640ab1aafbf344eecc0e4554a386aa7cc3239da80707",
+    "stato": "eseguito",
+    "uscita": "Anna: Ciao a tutti\nMarco: Buongiorno",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.emitter-once": {
+    "impronta": "fe16d58d1ec49f60e8a5cb4dfc66296866275ee39d7f0e66f9b17e99fdfea148",
+    "stato": "eseguito",
+    "uscita": "aperta\ntrue false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.events-once": {
+    "impronta": "98384e23d4f153f504f1fb6f13f0af7be33f127a94ceb388ddced8c67a24076b",
+    "stato": "eseguito",
+    "uscita": "Anna 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.emitter-error": {
+    "impronta": "d4c7ef6df42bf621a2022875879d138503451a7d8bbb629d6fcad9692dd06438",
+    "stato": "eseguito",
+    "uscita": "lanciato: connessione persa\ngestito: connessione persa",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.emitter-off": {
+    "impronta": "bf81666cb662ec8ec19b22cfc6d4dc9dd975647a9569b681e4e43a3fea08b2a3",
+    "stato": "eseguito",
+    "uscita": "ciao\nfalse 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.emitter-classe": {
+    "impronta": "0d007b8692c4e66f2bb0d53dcd2b72468ea8596344aab8b36c28e50d625f7365",
+    "stato": "eseguito",
+    "uscita": "valore 1\nvalore 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.events-on": {
+    "impronta": "c119346ceec9b566c47562d5618ffe2136d327e4c885552dddf6f500d3f1ccaf",
+    "stato": "eseguito",
+    "uscita": "misura 1\nmisura 2\nmisura 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-readable-from": {
+    "impronta": "f1a7eb6d245b0c1217e20f134bc47d8b92c96d5c067b4c2a88e058ed5ddaa068",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nGiulia",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-scrivi-file": {
+    "impronta": "5372538920120ae95e319d03f7985efbb8e76520df89b560f5ecea8b21096a5d",
+    "stato": "eseguito",
+    "uscita": "3 righe",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-file-lettura": {
+    "impronta": "4a238ec236a8942a53e76d8de94d6436ec44109e6235fa46501dc04106a11c57",
+    "stato": "eseguito",
+    "uscita": "4 \"ciao\"\n4 \" mon\"\n2 \"do\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.pipeline": {
+    "impronta": "57f6ca4e8ca8a264744a88f25d36843c33e9c0fe7e796a9fc2533269ac9743bf",
+    "stato": "eseguito",
+    "uscita": "dati da copiare",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-transform": {
+    "impronta": "e81df5c59630bc300409a48606d07d415f37e6516212d86123eebc8b29a4bb36",
+    "stato": "eseguito",
+    "uscita": "ANNA MARCO",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.readline-righe": {
+    "impronta": "73e8980ce3076289bba501b7e78450ae875699ea2d151c2d211380bb92ac68de",
+    "stato": "eseguito",
+    "uscita": "riga: Anna\nriga: Marco\nriga: Giulia",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-consumers": {
+    "impronta": "8929d21d7f62f1d8844fc974761f1d47b2b2c89196405ed7c3606cd2a001cf36",
+    "stato": "eseguito",
+    "uscita": "Anna\nabc",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-drain": {
+    "impronta": "453733cdf9b0881c356f43f85d2e6bb288278dac170922074ea587d274f24fd3",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stream-generatore": {
+    "impronta": "79f05d41cb6f57e642bce70253c58b0febe424e7a0fac14cfe877edffb89c64c",
+    "stato": "eseguito",
+    "uscita": "[ 'riga 1', 'riga 2', 'riga 3' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-get": {
+    "impronta": "4c31e782439213ebb3c74c37ecf045a0017031c79af5c443099c08c5bb3cbf6d",
+    "stato": "eseguito",
+    "uscita": "200 true ciao dal server",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-json": {
+    "impronta": "b4ebc8acaddc7bfa35c030b5c06fad9ddb333660c3ea8c805e5f7d81c6146214",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi Roma",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-stato": {
+    "impronta": "2d845ab6f65c39b47dd5b5a57b0548ee6f9d0136ce40f5a55e7a3e9fd6363035",
+    "stato": "eseguito",
+    "uscita": "false 404 Not Found",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-intestazioni": {
+    "impronta": "6eddb910ec1cc46ef89c468faf60d68cebb24351a6c67eea8aed425db93f68f6",
+    "stato": "eseguito",
+    "uscita": "chiave: abc 8",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-post": {
+    "impronta": "d048e35ddb731e6b31686f45befb5fdbefe1c6e7aefb8efd74c95f001c3fd9fd",
+    "stato": "eseguito",
+    "uscita": "POST application/json",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-form": {
+    "impronta": "ca6092b4ed74d6d9d858649d29e0f5bf78b7b90939917e865eb610b15cc5a230",
+    "stato": "eseguito",
+    "uscita": "application/x-www-form-urlencoded;charset=UTF-8",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-query": {
+    "impronta": "9754a49353c330d398d4f5f8f7104b2a766714e791390331bd2894b6aeecfbbb",
+    "stato": "eseguito",
+    "uscita": "https://example.com/contatti?citta=Roma&nome=Anna+Bianchi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.url-analizza": {
+    "impronta": "6d5631cca5de6068b2176a559bb7f90801f3e4c178c365fd86a88c64b8558396",
+    "stato": "eseguito",
+    "uscita": "example.com 8080 /contatti/7\nRoma #note",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-timeout": {
+    "impronta": "6460649a15cacc559246762c8c3ab3e02f17b4b2511e32111d3c324c9dd28bfa",
+    "stato": "eseguito",
+    "uscita": "TimeoutError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-annulla": {
+    "impronta": "a81c0e382a7bfb43fd990c152fa4ba5315e7370bada891d73298f340a63b0d63",
+    "stato": "eseguito",
+    "uscita": "AbortError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-errore-rete": {
+    "impronta": "f9baf977fcf1bceaf27102584e47bf74d5b56b1cccb8e3a098c27970fde557ba",
+    "stato": "eseguito",
+    "uscita": "fetch failed ECONNREFUSED",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-autenticazione": {
+    "impronta": "e2196f7334789ee705e794c3400a76c39de096d5bde62e18913b138fbc3f2ca0",
+    "stato": "eseguito",
+    "uscita": "401 200",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fetch-scarica": {
+    "impronta": "3ef8e9b84302baf135d0be9a6676f7476fd359a29dd91913df332318c904eff6",
+    "stato": "eseguito",
+    "uscita": "4 byte salvati",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.http-get": {
+    "impronta": "6abb00b0cc9a08ac20c5db613d7b21f46630fe7cb0510931b6ca9f2be5200695",
+    "stato": "eseguito",
+    "uscita": "200 ciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.http-richiesta": {
+    "impronta": "6c75a51295901de28775c7290872862d37093e32b78f38c851a642bb61398213",
+    "stato": "eseguito",
+    "uscita": "201",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-crea": {
+    "impronta": "c1eb656770eb528bfb6d4ff0732f3a9a5084406798c96da7a303de3343c40aa4",
+    "stato": "eseguito",
+    "uscita": "Rubrica attiva",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-richiesta": {
+    "impronta": "dbbc801a0f23d1850ef0bdbaa4344eb400acb3c4cd1a30d6d93baf3553a4f1ce",
+    "stato": "eseguito",
+    "uscita": "{\"method\":\"DELETE\",\"url\":\"/contatti/7?forza=1\",\"prova\":\"1\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-rotte": {
+    "impronta": "e48bb55eaa901ce4e718b6c657ce7031a6a6a7d1efdc416a9912c404a6c0c1a1",
+    "stato": "eseguito",
+    "uscita": "200 home\n200 elenco\n404 non trovato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-parametro": {
+    "impronta": "286919fc511c0e1a2e00cca832a5ddf9b381dfba064331d33f5b27ff067ac694",
+    "stato": "eseguito",
+    "uscita": "contatto numero 7\n404",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-risposta-json": {
+    "impronta": "938b3d33dd6ed93f01d33e90cfab5f9ab4af0fc8c144aaa533ac204f4e7c8891",
+    "stato": "eseguito",
+    "uscita": "application/json; charset=utf-8 { nome: 'Elena Costa' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-json-entrata": {
+    "impronta": "ecb357c0783587da66dff171ceb940736ff5be8f75401ba1433a71a34d4d372d",
+    "stato": "eseguito",
+    "uscita": "ricevuto Paolo Galli",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-html": {
+    "impronta": "64dbcbcc1a7b66ea0b7bb83368c40b076cda70f551b107cc8fd3a070f2513926",
+    "stato": "eseguito",
+    "uscita": "text/html; charset=utf-8 <!doctype html><h1>Rubrica</h1><p>8 contatti</p>",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-cors": {
+    "impronta": "ae11d2eda769d3fdc89cfacc431defc7c351781baed1f0948fb5878a2caa12cb",
+    "stato": "eseguito",
+    "uscita": "204 https://rubrica.example.com",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-porta-occupata": {
+    "impronta": "11980e8631be58ce657c127865c199eddf1fbf84da5454008e81c5e30609fef2",
+    "stato": "eseguito",
+    "uscita": "EADDRINUSE",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.server-statici": {
+    "impronta": "fa561ebee0177a124c3b7daf373790c9e12f23269b27e0039138d3ed05b3420f",
+    "stato": "eseguito",
+    "uscita": "200 text/html; charset=utf-8 <h1>Rubrica</h1>\n200 text/css body { margin: 0 }\n404 - non trovato\n403 - vietato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.express-app": {
+    "impronta": "6a83aaf8ebd4c9c06e9785633f8b569316128412bf934dafafec22fc6e176a43",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-rotta": {
+    "impronta": "f20877003e9f5e0e7d81fb6b89bdb404c2b8ece97050e80b0c50c5e0050a0567",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-parametri": {
+    "impronta": "4da624702ef5bb6299645b8a0105b7c449cc4c44df75f40ccb527cfa11cfdb93",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-json": {
+    "impronta": "079e88abb24e38cd49e906142b903493a1e21ea19fd96e1dafd850c5cffb3437",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-risposta": {
+    "impronta": "cac3e2671f3161880f0c4bcc3d34b53b32847d2192b49dd297a84542878859a2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-middleware": {
+    "impronta": "ffc4909cc8e4abd4a9cf4e13484d70c44c049b2bbcbd4439e61635cb1215efd4",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-errori": {
+    "impronta": "1f62877265fa5ae66e8435c50833401e81ac9794667f46293b07e52ceefc0185",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-statici": {
+    "impronta": "ea61ab1f2eb0ad7651af92ee7510fdc5362f96aabff7310bd0ff14fe975c7680",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-router": {
+    "impronta": "ba55bb2db964d34826d3df637caa37484495cbff9b98d55720a372217f11c465",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "node.express-5-percorsi": {
+    "impronta": "da65afe4f3069d6640f4d20b8154346290369882da353d75984fcf124ae6c8c2",
+    "stato": "eseguito",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.exec-comando": {
+    "impronta": "f6d73449412a81d94a73549dbdfd3dccea503b57905789b4b5858298a010e04a",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla shell",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.execfile": {
+    "impronta": "20c9e1f617e1e87da66272aa803c160ab0d5826e53add47bcc70e64d709c389e",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.execpath": {
+    "impronta": "995c7b5fe634c3c7bb2e48437e6cb8a31d9aa3c8ddf7a4ae2efe2cbdb2ed98b5",
+    "stato": "eseguito",
+    "uscita": "Ciao da Anna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.spawn-stream": {
+    "impronta": "b0f45726a1c2fb1be425ede9026cb6991303d3ead8a5b642e0d965cc393132f5",
+    "stato": "eseguito",
+    "uscita": "[ 'uno', 'due' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.spawn-codice": {
+    "impronta": "fee71143d2b78058b2e75e4fecb91732a5cc7226846998a07c197e0868ef5889",
+    "stato": "eseguito",
+    "uscita": "codice 3 segnale null",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.exec-errore": {
+    "impronta": "4741bf6aeced2b97b320449f005bfd8f5762bf430cc31c1b13291e71cfc9ab29",
+    "stato": "eseguito",
+    "uscita": "2 guasto",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.child-stdin": {
+    "impronta": "74f4cb67c7c94513ee95bebb27ca1157f6527af73114318d7eee48a4bf6242df",
+    "stato": "eseguito",
+    "uscita": "risposta: ciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.stdio-inherit": {
+    "impronta": "368ce3a5f4d73dadc81b2d63772f4fada39fd29e95618e970c5058aec74d9aaf",
+    "stato": "eseguito",
+    "uscita": "42\npadre: il figlio ha finito",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.spawn-sync": {
+    "impronta": "051557058383d03c566d73e90b61b7d0b77def196369c6e1482cb2448f8e201c",
+    "stato": "eseguito",
+    "uscita": "42 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.env-figlio": {
+    "impronta": "537c2ef6029aff7c1bd4acd96a3b43eeb0a351540be97d85f33de943b27c8649",
+    "stato": "eseguito",
+    "uscita": "scuro",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.cwd-figlio": {
+    "impronta": "87bd4197351912100bca33c64b98b5661a8aa2f80f9cbbde7c395107813d3b25",
+    "stato": "eseguito",
+    "uscita": "lavoro",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.timeout-figlio": {
+    "impronta": "c15a2e3892863da9a0ce90de7c947c5179b4dcc82a49c95a0f8b254633c2b135",
+    "stato": "eseguito",
+    "uscita": "fermato: true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.fork-messaggi": {
+    "impronta": "296b47bee028fee78e3bcea8767e4f2aeec35e397e825fd2c08879efab1a72bd",
+    "stato": "eseguito",
+    "uscita": "{ doppio: 42 }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.attesa-promessa": {
+    "impronta": "262312cd7e5a07befcc23fa618ffc2a602a66812fe58f732eabf206c7f5e5456",
+    "stato": "eseguito",
+    "uscita": "inizio\npassato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.intervallo-iteratore": {
+    "impronta": "ed0abde31b5d9826049b60e88bbfefd172101c8ba1f00d9baf8bdf732507e02c",
+    "stato": "eseguito",
+    "uscita": "giro 1\ngiro 2\ngiro 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.timeout-annulla": {
+    "impronta": "2cd18cd70d8b5a2f947964b12461c0fb2ad06f5deab3b8ff74b4e496797f211e",
+    "stato": "eseguito",
+    "uscita": "annullato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.intervallo-classico": {
+    "impronta": "923a068c8976e6a911c73d80be1eb9061fbe653f7db17ddc1ac9e0d52aa95552",
+    "stato": "eseguito",
+    "uscita": "tic 1\ntic 2\ntic 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.timer-unref": {
+    "impronta": "4d1bbf026cc699ae0b8b400105379a7f715a3f0cbe49c95e1d5e993bf1faa077",
+    "stato": "eseguito",
+    "uscita": "fine",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.next-tick": {
+    "impronta": "66da10425a86ebbb20781ea46e97fa89ef63662a8b02e5f5d18076b2580c8fa2",
+    "stato": "eseguito",
+    "uscita": "sincrono\npromessa\nnextTick\nsetImmediate",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.set-immediate": {
+    "impronta": "939fc928c1c8782eea1d2651ef8c6053ae72843ce8c68e870f3c697bf093816b",
+    "stato": "eseguito",
+    "uscita": "immediate\ntimeout",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.annulla-abort": {
+    "impronta": "102a2a202287fcd77b3aa091e68c7ce0009d4f3713bab7d69d7c40244342d55c",
+    "stato": "eseguito",
+    "uscita": "AbortError ABORT_ERR",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.abort-timeout": {
+    "impronta": "a2714bed6193b42afc2c6b12a3dd79b74e0cfd8cf4753c4274e10eac22fdbfd3",
+    "stato": "eseguito",
+    "uscita": "AbortError TimeoutError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.evento-con-limite": {
+    "impronta": "b33fd2ba23df9e2d21b2003d9cf0f03bb146593c4998e1009c31254387cd7717",
+    "stato": "eseguito",
+    "uscita": "nessun evento: AbortError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.promessa-timeout": {
+    "impronta": "494894f18168a13e4574bb63bfa82ee1999615990fe233062ea2d239aaeac51e",
+    "stato": "eseguito",
+    "uscita": "troppo lento",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.promisify": {
+    "impronta": "63ea32c3d0273d246194f0612ede4f238c7167802e3592a69e9bad1afaef0bfa",
+    "stato": "eseguito",
+    "uscita": "2.5\ndivisione per zero",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.callbackify": {
+    "impronta": "40e55a16d6d68e767d1337e9d2f8f2a14c91f7c3d0e460201c2794e470870ca1",
+    "stato": "eseguito",
+    "uscita": "null Anna\ncontatto assente",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.uuid": {
+    "impronta": "59e548bca9adbdfea79e7d0112f139067a378208f8f8c484fc5d59138c85da33",
+    "stato": "eseguito",
+    "uscita": "36 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.random-bytes": {
+    "impronta": "9ab0644ab81e94758313fbac199befcb61873ff9ba131fac8de125f95ce15447",
+    "stato": "eseguito",
+    "uscita": "32",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.token-url": {
+    "impronta": "fba19870cc2adee0aef4627a29da687629789bd6a4c22de9f9b8c65d4d46dd24",
+    "stato": "eseguito",
+    "uscita": "43 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.random-int": {
+    "impronta": "dd96578e3136fb8295bf705b32b5fb539db2e0dc5d091d2c3d5a9de2e3401216",
+    "stato": "eseguito",
+    "uscita": "true 6",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.hash-sha256": {
+    "impronta": "04dd25b5c0746b9bacc699eb3fee8a197832fd2b163b56a2390258249eeacba6",
+    "stato": "eseguito",
+    "uscita": "b133a0c0e9bee3be20163d2ad31d6248db292aa6dcb1ee087a2aa50e0fc75ae2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.hash-file": {
+    "impronta": "ef6f75e1aaa47f7809b0a293ed9aea5688643808ef658051312323cfcf386f71",
+    "stato": "eseguito",
+    "uscita": "ef0f0658e95da45a",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.hmac": {
+    "impronta": "dc286538a0f05da400b9ff749304a7b4d7fc5237b2d7e6fb15d1726753bd0b03",
+    "stato": "eseguito",
+    "uscita": "2b9c696e918d90adae173983e0c435acc6b4d6640de6a28612775f0521fb0a56",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.scrypt-password": {
+    "impronta": "a9cf1891a438f188f12eb6ff36c99968a16592bfce3e24c0d7b549e5382513ee",
+    "stato": "eseguito",
+    "uscita": "161",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.verifica-password": {
+    "impronta": "34fa5143916e71407baa5bfbb6d0b1d3a69c1f947e5390a87621114ceec82914",
+    "stato": "eseguito",
+    "uscita": "true false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.timing-safe-equal": {
+    "impronta": "e3dd0da2be93aae8f561c894bd6ca0b73a577dd55354a06673d75c564ee0f00b",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.aes-gcm-cifra": {
+    "impronta": "8f2acc072b8996fc68aa8f7ba443b1c75eec48558bb954e209658904ec292de9",
+    "stato": "eseguito",
+    "uscita": "9 16",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.aes-gcm-decifra": {
+    "impronta": "1ec8a4bbe376508cab98c38a2655f747ffcc75cacf1f6cd70532a58112261d9b",
+    "stato": "eseguito",
+    "uscita": "Pin: 4821",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.subtle-digest": {
+    "impronta": "68c49f8258bc548b02a4eddc37543efd47feff9c7f9ce3c5823919d3cff2f4ea",
+    "stato": "eseguito",
+    "uscita": "b133a0c0e9bee3be20163d2ad31d6248db292aa6dcb1ee087a2aa50e0fc75ae2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.subtle-hmac": {
+    "impronta": "58f70171883d1f02aeb4e6815cad2fac11489c9808549589bcc67e131114f1b2",
+    "stato": "eseguito",
+    "uscita": "true 32",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.get-random-values": {
+    "impronta": "7d4cdbdd7f5c58aeb18f7b64019b8ff9e0c6cd4f08a318887e1efd869138d9a0",
+    "stato": "eseguito",
+    "uscita": "8 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-apri": {
+    "impronta": "7cabf9a13b787c491c26c03209d94f3ea5102be99e287c8df5c4895b24b1831f",
+    "stato": "eseguito",
+    "uscita": "true true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-exec": {
+    "impronta": "5d03e43a0f6ba0b6f9c42f08e679b66343f8c01d5f37a9754add5cea1d2561e4",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-all": {
+    "impronta": "50b628f216eb9d8d1817ede384aebbead791532cd24f9c9e1cb83399ea27fecb",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna (Roma)', 'Giulia (Torino)', 'Marco (Milano)' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-get": {
+    "impronta": "1697a306ff92e8deefb387c6c45f981a535a1fd3be643b673ec275a8cede0f2c",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Marco', cognome: 'Conti' }\nundefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-nominati": {
+    "impronta": "38a97717d3482fbde95542595f3006154dcb0b4e4a5e90265975558daefb3619",
+    "stato": "eseguito",
+    "uscita": "{ id: 1, nome: 'Luca' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-run": {
+    "impronta": "63b4802a825556b1a588699301eaf7f2bc3bf014a2b44b8242a81d1e263ea8ea",
+    "stato": "eseguito",
+    "uscita": "1 4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-aggiorna": {
+    "impronta": "57d70c7e4a9a7510b1e7d0bdc864339b613d35c73064f062357b363c91bbdc66",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-elimina": {
+    "impronta": "8729ff3547868817ca2741fdb824046e1bed482525e0e6ec936f49d98fc4ac3d",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-iterate": {
+    "impronta": "222b94c52a57f972b44f212a71584cec22937a7878950f8a68740df4b1ace001",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nGiulia",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-in-lista": {
+    "impronta": "6a6a75cfb3a15df73ababb031085e1b4d5c1a1dd18e4f547f10ea8fc92ca5364",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Giulia' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-transazione": {
+    "impronta": "8092be239a0964e2724a8b9b977ce8b396280818c0c18386e5d39019f7be133b",
+    "stato": "eseguito",
+    "uscita": "annullato: UNIQUE constraint failed: gruppi.nome\n3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-transazione-funzione": {
+    "impronta": "bea8ade9b85b10ad30fb37f267ff23b7fd82624e3cc686c4189d3baf55e33b9d",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-migrazioni": {
+    "impronta": "f15733ed46b2cd06c58263e7d20ca10cd44d6b2cf219fcfaa4dfddab858997e2",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-funzione": {
+    "impronta": "d28c92b116c6df61301298159a6a0010e6dbe59f29f524375fe446dafb99daf7",
+    "stato": "eseguito",
+    "uscita": "ANNA",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-aggregato": {
+    "impronta": "c837eb0f72cbbfa34e5c82fe1de6f3ad7678d870cb984f572ec4758388bf01a1",
+    "stato": "eseguito",
+    "uscita": "209",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-chiavi-esterne": {
+    "impronta": "db4330b7a61180de1b9c6dc753fbf23e8899dfdf491159f424c57f33c497e718",
+    "stato": "eseguito",
+    "uscita": "FOREIGN KEY constraint failed",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-tipi": {
+    "impronta": "3d653cfd617281d2fd49878774a8b8e1c8d1c8b4d54fd02332fde55e2bbe553c",
+    "stato": "eseguito",
+    "uscita": "number number string\nnull Uint8Array(2) [ 255, 0 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-sola-lettura": {
+    "impronta": "0192734e474803f5e95cd84879ecb973a86755fd83ba9ea476d6729fa21dfce6",
+    "stato": "eseguito",
+    "uscita": "attempt to write a readonly database",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.sqlite-chiudi": {
+    "impronta": "493a5ae8bb1e2f95a2772deb5ba283cdc9d8a2cc350ca807f59ada9b20c85bee",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\ndatabase is not open",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.test-base": {
+    "impronta": "07879df52501d7f76cee603dde9bb78a151b69d90976aacb8473047720b4b088",
+    "stato": "eseguito",
+    "uscita": "✔ la somma di due numeri (0.3975ms)\n✔ il testo si mette in maiuscolo (0.0713ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3.786",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.assert-uguale": {
+    "impronta": "bdb903ec2bbbd00f002ea6b5a39da528d0a496432bf642fa7528e03f7b37d9a4",
+    "stato": "eseguito",
+    "uscita": "AssertionError ERR_ASSERTION",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.assert-vero": {
+    "impronta": "e3e0beee8bb3ba10d61e146ddff89932661d9fb9629fcb3a46713f1d44174cf7",
+    "stato": "eseguito",
+    "uscita": "Sara manca",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.assert-lancia": {
+    "impronta": "8eaf14dc0900e9e367acc1ebb22435d1ffbba2be0e0259753dd37246439dcd67",
+    "stato": "eseguito",
+    "uscita": "ok",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.assert-rifiuta": {
+    "impronta": "5b36e170cea2d332e207f22df7d47038147dcbf0a685d16157ad4265f8383d59",
+    "stato": "eseguito",
+    "uscita": "ok",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.describe-it": {
+    "impronta": "9c02ceddf953e7202a7c61ce7f772802b1a31cab473fae5a2f2954342f4da5d9",
+    "stato": "eseguito",
+    "uscita": "▶ testo\n  ✔ toglie gli spazi ai bordi (0.4078ms)\n  ✔ divide per parole (0.4341ms)\n✔ testo (1.9602ms)\nℹ tests 2\nℹ suites 1\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5.3698",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.hooks": {
+    "impronta": "7aaac1d476182a53bf3c0fc60bfb42303d4f47368d1e0b7da6ea45b1be5f686a",
+    "stato": "eseguito",
+    "uscita": "apro la rubrica\nchiudo la rubrica\n▶ rubrica\n  ✔ aggiunge un contatto (0.5689ms)\n  ✔ parte con un contatto (0.1478ms)\n✔ rubrica (2.7079ms)\nℹ tests 2\nℹ suites 1\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 6.8574",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.test-async": {
+    "impronta": "ec6bad9911f5bebf774116191618c29df68f801705eb3a8e751b5d469465a5a5",
+    "stato": "eseguito",
+    "uscita": "✔ legge il file scritto (2.7138ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5.145",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.mock-fn": {
+    "impronta": "990e25fbb04a0e17c2d9446e70c379d89eccb1220dabf73c5ff62bfe50dd0486",
+    "stato": "eseguito",
+    "uscita": "✔ registra le chiamate (1.2154ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 4.578",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.mock-method": {
+    "impronta": "08c669eef9dfdadea375c359b9a0193404a82bdcbf21ce9de5aee2f1ee948634",
+    "stato": "eseguito",
+    "uscita": "✔ fissa l’ora di Date.now (0.8618ms)\n✔ Date.now è tornato normale (0.1446ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5.1952",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.mock-timers": {
+    "impronta": "973027905a3141669b4d07b4df5d29de419c38c6f75e5e1ccf66c025dfa1223d",
+    "stato": "eseguito",
+    "uscita": "✔ fa scattare un timer lungo (1.1096ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5.1517",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.skip-todo": {
+    "impronta": "b998b3021c38e2a8e912953130c92101ba5f059d7fd201345ea121d5e5dba2ab",
+    "stato": "eseguito",
+    "uscita": "⚠ esporta in PDF (0.5536ms) # manca la libreria\n﹣ usa i permessi Unix (0.1128ms) # SKIP\n✔ sempre attivo (0.5311ms)\nℹ tests 3\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 1\nℹ todo 1\nℹ duration_ms 5.4036\n\n✖ failing tests:\n\ntest at voce.mjs:3:1\n⚠ esporta in PDF (0.5536ms) # manca la libreria\n  Error: non ancora implementato\n      at TestContext.<anonymous> (<tmp>/voce.mjs:4:9)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1402:25)\n      at Test.start (node:internal/test_runner/test:1262:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.test-parametrici": {
+    "impronta": "da94097f9c0577fc56dc4b75967e07c53ee8751d653490280303c70766387ce9",
+    "stato": "eseguito",
+    "uscita": "✔ maiuscolo di anna (0.4897ms)\n✔ maiuscolo di Marco (0.0808ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 4.6444",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.debugger-istruzione": {
+    "impronta": "b90d6f5528dd5e7c9a6ee2f2cd20f82f2c67d472c338dbb439b9d82da791376c",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.console-dir": {
+    "impronta": "c1ef1805b521f774f4b1468b3e00fdf4e2aa3939fbb0b929243e41998fa3be31",
+    "stato": "eseguito",
+    "uscita": "{ contatti: [ { nome: 'Anna', gruppo: [Object] } ] }\n{\n  contatti: [\n    {\n      nome: 'Anna',\n      gruppo: { nome: 'Famiglia', tag: { colore: 'blu' } }\n    }\n  ]\n}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.inspect-testo": {
+    "impronta": "c67e0592c5b0cd9a79246a579646a6c525a6a6f5187e7f159f70dd0ff2b7a872",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', recapiti: [Object] }\n'ciao' null [ 1, 'due' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.debuglog": {
+    "impronta": "670391ec54270f67c9f1bda8199b154bdc7af8fe9cda10bc5579822d6dccd49e",
+    "stato": "eseguito",
+    "uscita": "fine",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.avvisi-processo": {
+    "impronta": "d15d7d11f0dd09c0310ded8543e18d7ea1f24aa0a1afb5c5423da7b7785e31da",
+    "stato": "eseguito",
+    "uscita": "DeprecationWarning configurazione obsoleta",
+    "avvisi": "(node:24552) DeprecationWarning: configurazione obsoleta\n(Use `node --trace-deprecation ...` to show where the warning was created)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.report-diagnostico": {
+    "impronta": "273d4eca72a9306f4ce9b3ae213d5d2e6a6bcfd5fcbad8089fa72729a17ec9fd",
+    "stato": "eseguito",
+    "uscita": "[ 'header', 'javascriptStack', 'javascriptHeap' ] JavaScript API",
+    "avvisi": "Writing Node.js report to file: rapporto.json\nNode.js report completed",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.performance-now": {
+    "impronta": "d3cad00b78e3dc33c3e381f38ff434c2eda42b8a3f3b6ad03ef163aa556cd698",
+    "stato": "eseguito",
+    "uscita": "2.6 ms 499999500000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.performance-observer": {
+    "impronta": "0310c277325e9fd5740b0fe4465abf9f5395dce462277d6b14324c13b310e6b5",
+    "stato": "eseguito",
+    "uscita": "ciclo measure",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-base": {
+    "impronta": "2a0d78a144b5e939ca39b5c4d3aeb1ee5ec9a1b9297ca90ce9e67f60ea146f11",
+    "stato": "eseguito",
+    "uscita": "dal worker: ciao\nworker terminato 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-data": {
+    "impronta": "3c408b103ae9b109599fd34f53c71b779d017d6faadf5b71c71dc0d5424be4bd",
+    "stato": "eseguito",
+    "uscita": "Anna ha 35 anni",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-messaggi": {
+    "impronta": "b8303cf1c985d6a993bf93416f8c6a9d96acf26d877151b36063d922e3213f97",
+    "stato": "eseguito",
+    "uscita": "{ maiuscolo: 'CIAO' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-promessa": {
+    "impronta": "8c4bcd9373b60dacddbf57d501e518b6d7dd95e5832147ff567aa31e67ba7bb8",
+    "stato": "eseguito",
+    "uscita": "[ 75025, 832040 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-errore": {
+    "impronta": "73fb7d691ef5a16f71cdf6b9210516e98a4d34427ade68ab91fd8abdf1e1af5c",
+    "stato": "eseguito",
+    "uscita": "errore nel worker: qualcosa è andato storto\nexit 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-termina": {
+    "impronta": "57196be23e2d4adf27e91bd3201b4cf17e4a658316d07f7adabc1de62020be38",
+    "stato": "eseguito",
+    "uscita": "terminato con codice 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-shared": {
+    "impronta": "076d2c7fd5290b5224e9c1ad795c451f48ba0bc4d75263b552c5fc0e841ee15f",
+    "stato": "eseguito",
+    "uscita": "2000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.worker-pool": {
+    "impronta": "12076932c09c656895ed46aafaf4bf10c3500f02badae531ee4f45923fb21e71",
+    "stato": "eseguito",
+    "uscita": "91",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.util-format": {
+    "impronta": "adca7ac330551bcaf85d398542304a0ed44a54f0408297f0f6168345a771f17e",
+    "stato": "eseguito",
+    "uscita": "Anna ha 35 anni ({\"citta\":\"Roma\"})\n80% completato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.util-types": {
+    "impronta": "199ede371ee671a6c6abf3c0a533271ba281b4be20cca9249993d8ca9d30e8c8",
+    "stato": "eseguito",
+    "uscita": "true\ntrue true\ntrue true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.style-text": {
+    "impronta": "0b39676eb32a4a7a7fb1092aac3f8b190a54c23ea7fc070e5bc46f5ecc01e544",
+    "stato": "eseguito",
+    "uscita": "errore\ntutto ok",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.util-deep-equal": {
+    "impronta": "0c436c3cea91669a9e58c5ec86b7f6b5f9f7acd6b11687eee12477b8b4396d0a",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-from": {
+    "impronta": "5389f85ec454859c3b13e6d5ec8d0373e1ea3dba3a5438ea2dfb4fd855864880",
+    "stato": "eseguito",
+    "uscita": "<Buffer 63 69 61 6f 20 c3 a8>\n6 7",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-base64": {
+    "impronta": "7ae47cfcc198c71be651457d229cb7180b216e8e4760d38e33c7967474130d76",
+    "stato": "eseguito",
+    "uscita": "Q2lhbw== Ciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-hex": {
+    "impronta": "10f667dcd41e1ec867a27e3443a54d1e22d4d24969e5ef09b14fab34911684dd",
+    "stato": "eseguito",
+    "uscita": "4369616f Ciao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-leggi-scrivi": {
+    "impronta": "e522f22449a2e94e614862c107316af8925e59fbd93eee67a5ed33bc7f761f0a",
+    "stato": "eseguito",
+    "uscita": "<Buffer 02 01 fe ff ff ff>\n513 -2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-concat": {
+    "impronta": "ed309e3cfbb28fc3a33672b8a05bde8f5172f695e88fe10ff8731efdcbab7475",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna 9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-confronta": {
+    "impronta": "71b950dedddf044818d73b2071759f5b0220aabe68af28fb4b759d51d7f3ea4c",
+    "stato": "eseguito",
+    "uscita": "false true\n-1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.buffer-subarray": {
+    "impronta": "d666606159da9208120eca18e6c1a293ad48cb3383ab9a39cd853d51556b0875",
+    "stato": "eseguito",
+    "uscita": "Zbcdef Zbc",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.text-encoder": {
+    "impronta": "e3886815e868a27f45752e5f07f4da472f3c849a15a26d438e57fdb9302abbb4",
+    "stato": "eseguito",
+    "uscita": "Uint8Array(2) [ 195, 168 ] è",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "node.structured-clone": {
+    "impronta": "a2da17ab269fedaadb77865e8a7aaa85b6526dc05432b511617ccac73a584273",
+    "stato": "eseguito",
+    "uscita": "[ 1, 2 ] true true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  }
+}

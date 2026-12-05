@@ -1,0 +1,754 @@
+{
+  "regex.email-semplice": {
+    "impronta": "8086995bf91dac2ee1055c69a39b511495d996f16b6db7b2152db6a0bbfb727a",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.telefono-italiano": {
+    "impronta": "38554acc0bc3b3e700025276d1e517755ef03b37d3af2d3a2a08c9ef4637bdc3",
+    "stato": "eseguito",
+    "uscita": "333 000 0101 true\n+39 333 000 0101 true\n3330000101 true\n333 000 01 false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.cap": {
+    "impronta": "b48f7a898d298e528d39938100f49bf722b8c22c1a4cbe2ad564f1e1f9cd36f4",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.codice-fiscale": {
+    "impronta": "da82c9bd04d8d6357d98e7412ef2eb817848c88dff43ad72fde43c4f8f6a4e4a",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.data-gg-mm-aaaa": {
+    "impronta": "91bea26474982f9db4c48d7db2672023ffcaa4da8ff3c446c07baadc91f780f8",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.estrai-numeri": {
+    "impronta": "70c04122978f4e0c65db9c6166c8c1182c00632a09e36ecbef3918454410da0c",
+    "stato": "eseguito",
+    "uscita": "[ '12,50', '3', '-7' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.spazi-doppi": {
+    "impronta": "5edd32e38031a789a5df5a2075a32b199618e3751df4b174a46f674a0ecab9e2",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi ha scritto",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.password-lookahead": {
+    "impronta": "46f2460397298919e4cbe2b7271db34c8ca977eb07d12f24115602c35b0167a4",
+    "stato": "eseguito",
+    "uscita": "abcdefgh false\nAbcdefg1 true\nAb1 false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.estrai-link": {
+    "impronta": "9eb9ece1ddc08984d30361a5ba3f45aa0263bbb7be7aa527d88dd2f780f4ee2e",
+    "stato": "eseguito",
+    "uscita": "[ 'https://example.com/guida', 'http://example.org/a?b=1' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.data-nominati": {
+    "impronta": "aaf6f5318aa7c1bd4be7d0ddc602a364ebc3968b2c7d3d44f71d601ad30d0ebd",
+    "stato": "eseguito",
+    "uscita": "12/05/2027",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.hashtag": {
+    "impronta": "674cb1c2e74dd6895163678e203bc0a798849d1ed2f738eb76ed7bf1c5968fbd",
+    "stato": "eseguito",
+    "uscita": "[ '#Estate2027', '#più_sole' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.camel-snake": {
+    "impronta": "53021529f2b7c7da8d308b8f11431a76d79e6595554038f2756fe7bfae17ea06",
+    "stato": "eseguito",
+    "uscita": "nome_utente_completo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.parole": {
+    "impronta": "21691b2d3a2d42c320f5003d97be437500451cd3b81cffca03077f366cba0fb2",
+    "stato": "eseguito",
+    "uscita": "Perché | l’anno | è | già | finito | Sì | quasi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.ora-hh-mm": {
+    "impronta": "554b0593ec6ffbce3e8eaee5d909e69a752ceece26b99a340d535b99a9671e29",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.colore-esadecimale": {
+    "impronta": "36d8ff9a34956e803e6431e9ec40affc4244b6637e5d697292a9b7b7bc77859d",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.migliaia": {
+    "impronta": "d07f8f130c9011428b1ab1cb93ea24fa3e916928448682937dd7f571ef00c71b",
+    "stato": "eseguito",
+    "uscita": "1.234.567",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.letterale": {
+    "impronta": "518a4f8f088470e2fa5f2d858a9f627e0b34a1f1ac6aca99348d16b2b1d8eaa4",
+    "stato": "eseguito",
+    "uscita": "false\ntrue\n5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.punto": {
+    "impronta": "3339c23425e1d59e8ae93f436b158b3d14b49ec909fc2abb282f29a8795047a8",
+    "stato": "eseguito",
+    "uscita": "[ 'casa', 'cosa', 'cusa' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.classe": {
+    "impronta": "316910a509d33f360cef5457f16b0757dfa80e5e73530a1d7e5cbb41008bd445",
+    "stato": "eseguito",
+    "uscita": "5\n[ 'gatto', 'gotto' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.classe-negata": {
+    "impronta": "86c3a0e1403ac5483bd46ff97bcbef26b2e4f5ac13441d0240994f34fda8a395",
+    "stato": "eseguito",
+    "uscita": "Ciao mondo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.intervalli": {
+    "impronta": "24a7f8e02cfcfcd11fc54d72cef52dfda040a9e4d5ab13e0d9e2bab248bcedf4",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.cifre": {
+    "impronta": "4e68641f8592bc6d6ac400c8b7cce7f3a2c38fa82fd24b049696c0f1fd934d9a",
+    "stato": "eseguito",
+    "uscita": "[ '12', '345' ]\n12345",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.parola": {
+    "impronta": "eaf8cbd802950b7abf572d67ed63a245e26823d3f11a614f3d5226f4919abe20",
+    "stato": "eseguito",
+    "uscita": "[ 'citt', '_2027', 'nuova' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.spazi": {
+    "impronta": "80d4429458c0b3d58c2d581b5be0bd3b6a0d47553493870bb5a8a3849d57852b",
+    "stato": "eseguito",
+    "uscita": "[ 'a', 'b', 'c' ]\n[ 'a', 'b', 'c' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.escape": {
+    "impronta": "103411d854f041445aac1f1afbcb2d2ab720e942b733adb8126f4b0076c6cf38",
+    "stato": "eseguito",
+    "uscita": "true\n(circa)\ntrue false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.unicode-p": {
+    "impronta": "e6df801794294005841f91ecaf07996d7b997126e47a7a1795424894f6c1f521",
+    "stato": "eseguito",
+    "uscita": "[ 'Perché', 'è', 'già', 'così', 'Ok' ]\n[ 'P', 'O' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.facoltativo": {
+    "impronta": "089e3b5e65eca05f369a96e56f237fe57430b3e951685a34e2549f950cac1a15",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.zero-o-piu": {
+    "impronta": "cff65d4ea264fb9cd8393047a23dd22706568f672d0d078673edb1be6647d936",
+    "stato": "eseguito",
+    "uscita": "[ 'a1', 'a', 'a22' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.uno-o-piu": {
+    "impronta": "33a34136c4ccf5fb53bf8d6b89733bf5801426ffdbee773a1b48027b123b3b14",
+    "stato": "eseguito",
+    "uscita": "[ 'a1', 'a22' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.esatto": {
+    "impronta": "b1c73392a37a659bb57e4c9665c6eef656de73c7b487211a9bde3db4f59e8d33",
+    "stato": "eseguito",
+    "uscita": "[ '34121' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.intervallo": {
+    "impronta": "936072e08335710d9225858344b9a4f51de138db03850bcc47c5a1d66966de54",
+    "stato": "eseguito",
+    "uscita": "1 false\n12 true\n2027 true\n12345 false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.avido": {
+    "impronta": "a9e5926d1bcdc1c75d59e23c2d1cdaa2a4d8b769eed0f219ca0d009beabf2c5a",
+    "stato": "eseguito",
+    "uscita": "\"ciao\" e poi \"arrivederci\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.pigro": {
+    "impronta": "d5068eaad200f7e09064c9f1c9eb8efad7e3c130897cd6d2a8ff2263dac2c821",
+    "stato": "eseguito",
+    "uscita": "[ '\"ciao\"', '\"arrivederci\"' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.pigro-o-negato": {
+    "impronta": "56b63108e0d34450d543b720bd0357023e6ed718fe03ea833e60e0cf383f05e6",
+    "stato": "eseguito",
+    "uscita": "null\n[ '\"uno\\ndue\"' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.inizio-fine": {
+    "impronta": "f30429804fd28d42a6479355a67ae4e063f18ca543a111f0264935768dd3bf00",
+    "stato": "eseguito",
+    "uscita": "true\ntrue\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.intera-stringa": {
+    "impronta": "a54748304029b77dca0195b7f46625bdd9a24c14c2e5bbea08a9900330a9b5c8",
+    "stato": "eseguito",
+    "uscita": "true\nfalse\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.confine-parola": {
+    "impronta": "5b9c7270cc1ce87a701db7b380b976246185b9b51781bb28bcabb36fef0f7e20",
+    "stato": "eseguito",
+    "uscita": "[ 'gatto' ]\n[ 'gatto', 'gatto' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.non-confine": {
+    "impronta": "083f5d7cc89c703a6b953277e78b27a1877141f22006835f08fb6673da3e6484",
+    "stato": "eseguito",
+    "uscita": "X pellicane\ncane pelliX",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.multiriga-m": {
+    "impronta": "38c67ece10106a509482f3960e999e17270897f51c8c3d725c979f53818b9575",
+    "stato": "eseguito",
+    "uscita": "null\n[ 'uno', 'due', 'tre' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.inizio-fine-assoluti": {
+    "impronta": "d8e15ea3e1a4c831c70489493f29e81900d5f0bf08210d6c42acb3bb53f8e93d",
+    "stato": "eseguito",
+    "uscita": "['uno', 'due']\n['uno']\n['due']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "regex.cattura": {
+    "impronta": "f0a7919d7ef93d5a143718b1ddaa5aff93ff731b924af5597caa5dba4c34672c",
+    "stato": "eseguito",
+    "uscita": "05/12/2026\n05 12 2026",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.non-cattura": {
+    "impronta": "fcb9de5c9cbc109299fd8cf0e60732e61ef15375bea40199510a27c9f6a093c4",
+    "stato": "eseguito",
+    "uscita": "[ 'ababab', 'abab' ]\nRossi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.nominato": {
+    "impronta": "aa5396cd4cea8e7f5020e8d440a4688b1605956933e4473145c4bbb4551603fc",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi anna@example.com",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.indici-d": {
+    "impronta": "7de904f57ebe83d4c47f30bf63b8c59bad924b53319faf755911395eb7fda755",
+    "stato": "eseguito",
+    "uscita": "[ 5, 9 ]\n[ 5, 9 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.riferimento-numero": {
+    "impronta": "34e4a4a95a4e56221af564ef7e536a465a279cfa67cfdbc1a6d52402e8e976a6",
+    "stato": "eseguito",
+    "uscita": "[ 'il il', 'mangia mangia' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.riferimento-nome": {
+    "impronta": "715bdd724a8e5bb70edaf39953f6caa4a77bdbd87d60268037e0a6a45d9cddcc",
+    "stato": "eseguito",
+    "uscita": "[ '\"ciao\"', \"'addio'\" ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.sostituzione-numero": {
+    "impronta": "2cee1db97eb5039ef6bbd4d6c11fa2a2613d22336de5bf373ff9f7bd9fc3161e",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\n333-000-0101",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.sostituzione-nome": {
+    "impronta": "e33473b7501e781e350c05d17af9546cc1d4fc16e14f1256498f0524dee630a6",
+    "stato": "eseguito",
+    "uscita": "Marco Conti",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.sostituzione-speciali": {
+    "impronta": "cdb26c0bc1a70e8a98848f2c32139ddc3ba29d5f9c96aa6d4a1d25dae1e24c06",
+    "stato": "eseguito",
+    "uscita": "c[i]ao\nprezzo $5,00",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.gruppo-assente": {
+    "impronta": "45e4b49d2a46cd4f3b30046c295f5a151984721be797ec19e9f4ea8422f3addd",
+    "stato": "eseguito",
+    "uscita": "[ undefined, 'b' ]\n[]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.nome-duplicato": {
+    "impronta": "c1ff7e3a055459a534b5b2988398e0b2b8cc84d2fab4d6809533bb0b591ff053",
+    "stato": "eseguito",
+    "uscita": "2027\n2027",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.alternativa": {
+    "impronta": "be9ad20a15ef7d874983c39214d73cdd7fafc1d055862619202aa26926491966",
+    "stato": "eseguito",
+    "uscita": "[ 'gatto', 'cane' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.alternativa-gruppo": {
+    "impronta": "1211a81d13382a166311ab8b7c01ade86ae6e64e5ef61458de100eaa37f235cf",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.ordine-alternative": {
+    "impronta": "6c35a6e54d32861f0e13f1c9d2fc9a467f0b9631e44c372d634b938c90e57d9b",
+    "stato": "eseguito",
+    "uscita": "ab\nabc",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.lookahead": {
+    "impronta": "eef6d4f448f941399b7815272636ea72feef7b72d9020274f317c01b414c4278",
+    "stato": "eseguito",
+    "uscita": "[ '100' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.lookahead-negativo": {
+    "impronta": "033d71dfe8d09c67245aed0e7a07001036c334431abb7a216609000af5152d14",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.lookbehind": {
+    "impronta": "85716b470397d5d14fd61ea0a3b6d57268dd23dce11db285233bc1e3bde068a2",
+    "stato": "eseguito",
+    "uscita": "[ '15' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.lookbehind-negativo": {
+    "impronta": "ef960519ab1d574e45209e5dcc3a45b20b363570ae0479b9f928999e95c9d3a9",
+    "stato": "eseguito",
+    "uscita": "[ '20' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.lookaround-supporto": {
+    "impronta": "44abc12b05b275f49a9da4c56321574e070b4bdba28297224e01f336d4f3dc3a",
+    "stato": "eseguito",
+    "uscita": "[ '15', '20' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-g": {
+    "impronta": "0beeff923ff6dc6992c8158ed368b5687b57abf01b6720375e5e48c07965c6aa",
+    "stato": "eseguito",
+    "uscita": "a# b2 c3\na# b# c#\n3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-i": {
+    "impronta": "6048dc2f59635a2a32e7fc7b8a45d49a60de11338d0f8531cfe686f80e781c36",
+    "stato": "eseguito",
+    "uscita": "3\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-s": {
+    "impronta": "426435f63f1621d889e5556006e422a351a9ab2753cc072eb13e04da93c506d1",
+    "stato": "eseguito",
+    "uscita": "false\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-u": {
+    "impronta": "7b84f6c7170de90b4c31ce1176d6cca4937cc7d95daef7834e505c8c49222d9a",
+    "stato": "eseguito",
+    "uscita": "2\nfalse\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-v": {
+    "impronta": "fb6f7f6992c977c51c9272c1d7f983bc8e964dff99cf90af15cfc244273d7604",
+    "stato": "eseguito",
+    "uscita": "[ 'À', 'é' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-y": {
+    "impronta": "f232f3260de0c66137ccaaec27a661b02beb8a32af4057a0d31e4bc947cd424e",
+    "stato": "eseguito",
+    "uscita": "12\n+\n3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.flag-in-linea": {
+    "impronta": "a3d74d85a089c3f6780e837761e25aa3bf5d23305fa07fda8ddea2e5bd140b14",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'ANNA', 'anna']\n['Anna', 'anna']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "regex.regexp-crea": {
+    "impronta": "96fe4ed7d2dda3d65194d039f68267adf3017602455f903e634e2283522c1990",
+    "stato": "eseguito",
+    "uscita": "\\d+ g\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.test": {
+    "impronta": "6135092a459f00f2454e95854e1d9217bcd1d9b175c50d587caecc73eb676a4c",
+    "stato": "eseguito",
+    "uscita": "true\n[ 'Marco Conti' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.exec": {
+    "impronta": "3d682429aab8ee4df80e0c1d23c631a753f8dadc2ad80d6279c4f456a08e6230",
+    "stato": "eseguito",
+    "uscita": "25 euro 25 8\nnull",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.exec-ciclo": {
+    "impronta": "884eae8570db2ebe690bcb760d9dfe9c6a0f6cd8e4106989cf7bad1acc365d78",
+    "stato": "eseguito",
+    "uscita": "a 1 3\nb 22 8\nc 333 14",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.match": {
+    "impronta": "fdf1d8a821655e9a70599b9186c4934dd671bcf4b5cce5133c122ae794367273",
+    "stato": "eseguito",
+    "uscita": "[ '12', '18' ]\n[ '12', '18' ]\nnull",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.matchall": {
+    "impronta": "045e92e35ee32ed804784d5ffdb48eca857c58974ab0ba08a57aa8bec43c5a9a",
+    "stato": "eseguito",
+    "uscita": "anna 0\nmarco 18",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.replace": {
+    "impronta": "c2e720f8c5a9ef198e4a303ae06e74b290683c77b9c0be32911ad25e5eb7f960",
+    "stato": "eseguito",
+    "uscita": "blu, rosso, rosso\nblu, blu, blu",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.replace-funzione": {
+    "impronta": "850b358d9b2bc961b294745c0e29f21b4c9078e384c899b358b3e7968660add8",
+    "stato": "eseguito",
+    "uscita": "Prezzi: 20 e 50\n12.05.2027",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.replaceall": {
+    "impronta": "dda9a9a8b37cb99ef07414b79a342fe4080203c06f2b9dfbbe488c2692179c2e",
+    "stato": "eseguito",
+    "uscita": "a+b+c\na+b+c\nTypeError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.split": {
+    "impronta": "9e10bb8fab8fe5214ed4adab19e9c080dbea18c4eb7716501dc2cc0c5eac6241",
+    "stato": "eseguito",
+    "uscita": "[ 'uno', 'due', 'tre', 'quattro' ]\n[ 'a', '1', 'b', '22', 'c' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.lastindex": {
+    "impronta": "74955cf5c00996ad7e99baee867c5b89a87ccf3a3826af809259ed4825be0886",
+    "stato": "eseguito",
+    "uscita": "true 1\ntrue 2\nfalse 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.regexp-escape": {
+    "impronta": "7acd21959171892c2a6e04b04d095c4e3cd53bb8d2d7d977fcdfa929deb97ccc",
+    "stato": "eseguito",
+    "uscita": "\\x61\\.b\\*c\ntrue false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.py-search-match": {
+    "impronta": "c81c98d990538acf15a259ce8928fedaea7bdb3b1197e90afef3b1990940c1d2",
+    "stato": "eseguito",
+    "uscita": "None\nanna\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "regex.py-split": {
+    "impronta": "3a9562ca17962c4c94c7bb783e6fc3fc5053ab97e3cc20831fc95c5da77f7943",
+    "stato": "eseguito",
+    "uscita": "['uno', 'due', 'tre']\n['a', '1', 'b', '2', 'c']\n['a', 'b  c']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "regex.py-verbose": {
+    "impronta": "c5c89c8ae44e0a1f067ae05785578fc50af958fc0d1ba8512fdb4ba0aae383e7",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "regex.cs-match": {
+    "impronta": "1aa3f03e7ffc7589594748cb87e0cc491a6fc7842329103071e4edd41d9f73c0",
+    "stato": "eseguito",
+    "uscita": "True\n4521\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "regex.cs-replace": {
+    "impronta": "bee8207919cc65facd239e9fc5ac01bb1fb7842577e3808671fd92c63f223b89",
+    "stato": "eseguito",
+    "uscita": "12/05/2027\na2 b40",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "regex.java-pattern": {
+    "impronta": "a2fab3ef34650d9ef8c517741acf9777e221bd400792c8df10eae9642f93867d",
+    "stato": "eseguito",
+    "uscita": "anna 0\nmarco 18\ntrue",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "regex.go-regexp": {
+    "impronta": "a4d4521752870d780e70d3d5b205a844fce76f520b602ead9210e7c333577b3b",
+    "stato": "eseguito",
+    "uscita": "anna@example.com\nanna\n[anna@example.com marco@example.com]\nanna chiocciola",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "regex.rust-regex": {
+    "impronta": "36fc0a4f3bc5fe54765e5383ec34a26604ce4d610930884e820bc46bd5eae718",
+    "stato": "eseguito",
+    "uscita": "2027 05\nfalse",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "regex.sed-e": {
+    "impronta": "0b43e540baf26f3f9a97540072a42aff0284f096f7df2bbad6850d64e69272a9",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\ntel N N N\nR1\nR2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "regex.ps-match": {
+    "impronta": "bca994b8499e95fefb7e30e24fab76d248ccb940ee903ef9dc12601289631505",
+    "stato": "eseguito",
+    "uscita": "anna@example.com\nTrue\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "regex.backtracking": {
+    "impronta": "dc0a7ac0270c5be88c1a11fa7c32373dcc4c85020a9b61442ecdd1f7792421d0",
+    "stato": "eseguito",
+    "uscita": "false\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.punto-a-capo": {
+    "impronta": "81b4e056fefb934c42b4b6c3a8b656a17799a1a1b22214f43241d133547327bf",
+    "stato": "eseguito",
+    "uscita": "null\n\"uno\\nriga due\"\n\"uno\\nriga due\"",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.escape-stringhe": {
+    "impronta": "1c89a058d56c2204aff5a0e909c26d80106f868ea9ed98187b1a3a1a3e8240ff",
+    "stato": "eseguito",
+    "uscita": "false\ntrue\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.ancore-multiriga": {
+    "impronta": "7c1e6aa038ca82440a14ba09fb18d8982d888cfa4015bfa06fe225d048e76cbb",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.email-perfetta": {
+    "impronta": "fbca7ecf284df94247b2a2bc7db2f5eb9f47cda188e2d3317672832aa1db0a6e",
+    "stato": "eseguito",
+    "uscita": "anna@example.com true\nanna@localhost false\n\"anna b\"@example.com false\na@b.c true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "regex.html-regex": {
+    "impronta": "fc0115a8b85259f3c5cd6efe43938c6db019154cf79e5cf61ea36c1c67626d0d",
+    "stato": "eseguito",
+    "uscita": "b\">Ciao mondo nota -->",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  }
+}

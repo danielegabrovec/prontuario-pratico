@@ -1,0 +1,467 @@
+{
+  "ftxui.ricetta-riquadro": {
+    "impronta": "0f351cfc83e709062f0338efd53d823b2a9e0f076bf177b4634472749050ab4a",
+    "stato": "eseguito",
+    "uscita": "╭ Contatto ──────────────────╮\n│Anna Bianchi                │\n├────────────────────────────┤\n│anna@example.com            │\n│333 000 0101                │\n╰────────────────────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.ricetta-modulo": {
+    "impronta": "28a20a96b7045b8263920414726e6e92d701a9d75abef1069dd46dfd1ae39fcb",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.ricetta-menu": {
+    "impronta": "9575fcb259ea1dc864aaf2318cffdc40bc29e919ea9df6dd75dd2146c34dd8cb",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.ricetta-avanzamento": {
+    "impronta": "5a248148be9e719eac61149ed7a62bf4cd2ab5a7572368fe58f3ac9f133802bf",
+    "stato": "eseguito",
+    "uscita": "Anna    ███████                  30%\nMarco   ██████████████████       75%\nGiulia  ███████████████████████ 100%",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.ricetta-tabella": {
+    "impronta": "346c71201a5915705e01067c95ff07b13747222c9c5d2055660c766b01e101e6",
+    "stato": "eseguito",
+    "uscita": "┌────────────┬──────┬────────────┐\n│Nome        │Città │Telefono    │\n├────────────┼──────┼────────────┤\n│Anna Bianchi│Roma  │333 000 0101│\n├────────────┼──────┼────────────┤\n│Marco Conti │Milano│333 000 0102│\n├────────────┼──────┼────────────┤\n│Giulia Amato│Torino│333 000 0103│\n└────────────┴──────┴────────────┘",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.ricetta-contatore": {
+    "impronta": "a11dd28d9e34ee5433551962c21eb1c89d0292661b4bb1feb4ef649090c3df13",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.cmake-find-package": {
+    "impronta": "153bef0ed661745f52f86575c4c04bef323091ca379d6ca5ce06d16ec5cab9f8",
+    "stato": "eseguito",
+    "uscita": "-- Found Threads: TRUE",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.cmake-solo-dom": {
+    "impronta": "9209bfe768894737f32584d08560f1c2ad21a8f81dff4d0dccc474bdada6563e",
+    "stato": "eseguito",
+    "uscita": "-- Found Threads: TRUE",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.primo-programma": {
+    "impronta": "8b0501633b7bf397e26101b94cc44088236cf8dd179b6227861c5402da30238f",
+    "stato": "eseguito",
+    "uscita": "╭──────────────────╮\n│Ciao dalla rubrica│\n╰──────────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.text": {
+    "impronta": "41699ea5c3fc0c5c327eff574659c60b946abcb9ff0c1adf8a0aeecf3eeff32b",
+    "stato": "eseguito",
+    "uscita": "Nome: Anna Bianchi  o\n                    k",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.vbox": {
+    "impronta": "65fa58dec029842be190810b6be78d86f6199f631cad24208bc35347d5c3f3cd",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti\nGiulia Amato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.hbox": {
+    "impronta": "ccdceadd96dc0412e89674a823ed14c394702356d0db4f54dc88df4c130aaae9",
+    "stato": "eseguito",
+    "uscita": "Anna│Roma│1990",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.border": {
+    "impronta": "1674daeca4201c49e027ca8bb8635affd72f26ee4c4fa05d8ff303fbd00871fc",
+    "stato": "eseguito",
+    "uscita": "╭─╮┌─┐╔═╗┏━┓┏╍┓\n│A││B│║C║┃D┃╏E╏\n╰─╯└─┘╚═╝┗━┛┗╍┛",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.separator": {
+    "impronta": "7713b05dcf13ad028646e0430d088d79c64191a81e625bcd082dfc83ac0f15ed",
+    "stato": "eseguito",
+    "uscita": "Sopra\n────────────\nMezzo\n════════════\nSotto\n╍╍╍╍╍╍╍╍╍╍╍╍\nFine",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.window": {
+    "impronta": "c00cbf904aba3ef68f13f1895ca92bee665d5e57556970032501f971e93f68ed",
+    "stato": "eseguito",
+    "uscita": "╔ Gruppo ══════════╗\n║Famiglia          ║\n╚══════════════════╝",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.colori": {
+    "impronta": "713f66ecf2e8df3d7d9ea35dcf778e32940ad973198214c15de680d0ec3729c1",
+    "stato": "eseguito",
+    "uscita": "Errore\ntrue",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.stili-testo": {
+    "impronta": "673f9a2243f90f2bf3f0cc1abb78e1fe3e6ca7087859d47c6729ef2d700977c6",
+    "stato": "eseguito",
+    "uscita": "Titolo\ntrue true false",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.flex": {
+    "impronta": "5fc65f321ef50008b1964d6a86fb0470ecdb3175daf3c83968f0e0b21b1ec185",
+    "stato": "eseguito",
+    "uscita": "╭────────────────────────────╮\n│Sinistra              Destra│\n╰────────────────────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.size": {
+    "impronta": "21a98c6f06fc738ec80e6a5b670b2551ad03b23a3251dec5bc3c65ccc67f07c6",
+    "stato": "eseguito",
+    "uscita": "╭────────────╮\n│Anna        │\n│            │\n│            │\n╰────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.center": {
+    "impronta": "45b93870d18c3722de4452cdbf9317d7730c6cbd0613409227bfc4ac95f938d5",
+    "stato": "eseguito",
+    "uscita": "╭──────────────────╮\n│                  │\n│       Ciao       │\n│                  │\n╰──────────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.paragraph": {
+    "impronta": "40c49f3affc4efbac58f75ddaacacb2df234c37d783ce13a60fe7f7f720e5fde",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi vive a Roma\ne lavora nel gruppo\nFamiglia.",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.gridbox": {
+    "impronta": "5930a465536ccede9af7f7b71cb068f6323955dc7c4c2675bfd2518a0958f2f6",
+    "stato": "eseguito",
+    "uscita": "Nome:     Anna Bianchi\nCittà:    Roma\nTelefono: 333 000 0101",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.button": {
+    "impronta": "eae8687dd6a18c9241b1b54228597559198c1911bcbda515de6a1b9e775cd7a7",
+    "stato": "eseguito",
+    "uscita": "Clic: 2",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.input": {
+    "impronta": "ac7d04a61e528ac11da5d5c35bb87f37fa4b632b372efc974f90218016ccabcb",
+    "stato": "eseguito",
+    "uscita": "Ann",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.input-segnaposto": {
+    "impronta": "4e3ac423a977d1c90887894b4e7527414dea4d6b59048001ed0f2adc3a1a71d1",
+    "stato": "eseguito",
+    "uscita": "╭──────────────────────╮\n│Scrivi il nome        │\n╰──────────────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.input-password": {
+    "impronta": "fa24c464af07e40f9e5282e471f7abe609dfc3a20106768023790a757e813e06",
+    "stato": "eseguito",
+    "uscita": "••••••",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.checkbox": {
+    "impronta": "555dfefefdb029892c3d6b6768a14164b50e0d0ab4440a98c516fd100ddd9516",
+    "stato": "eseguito",
+    "uscita": "[X] Preferito\ntrue",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.radiobox": {
+    "impronta": "0fc146810375dfd868e94a492a6c8d048bc97c46d3a3453f5b810052c6a950e6",
+    "stato": "eseguito",
+    "uscita": "Cellulare",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.menu": {
+    "impronta": "4f3045eb8a3d7fcb2e3cf55c898fffea84217170c3f1dd167cc8c31005d2f190",
+    "stato": "eseguito",
+    "uscita": "Giulia",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.toggle": {
+    "impronta": "bee0d07fd16f802afb469e6745090abe10457dc1161f687fd711288011878082",
+    "stato": "eseguito",
+    "uscita": "Ordina per Città",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.slider": {
+    "impronta": "9f5a00c8d019b398c4d5af2695867fea44cfd97ca560cf174e415db6ed369262",
+    "stato": "eseguito",
+    "uscita": "Volume: 50",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.dropdown": {
+    "impronta": "a96b7775e81f586e977be48e1b113692d7621f85c3cede14de9b86a3c6ebfb89",
+    "stato": "eseguito",
+    "uscita": "Lavoro",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.container-vertical": {
+    "impronta": "b009ce08e0ac7d64609f4727cea618fc73cff8362676098813299ad198aee4c0",
+    "stato": "eseguito",
+    "uscita": "Anna: false, Marco: true",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.container-horizontal": {
+    "impronta": "b59cb2772de48939842f5ecba51840c9398978640f9d726321ec1ae4869d7f80",
+    "stato": "eseguito",
+    "uscita": "Annulla",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.container-indice": {
+    "impronta": "2e60c249c8b96e885818d9b3a71fd59d5b25fdb993ef89c50878d949ea61b09a",
+    "stato": "eseguito",
+    "uscita": "Focus sul figlio 2",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.container-tab": {
+    "impronta": "a05ed8bb09d8d38f5efa2a0a2d1a453b055e250b973546ecd7d900cf5d441f95",
+    "stato": "eseguito",
+    "uscita": "Famiglia, Amici, Lavoro",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.focus-scorrimento": {
+    "impronta": "16d4b1066d1d2f5bf63bac723cf24d0714a6abf223c73b3a338872ede1ee8b00",
+    "stato": "eseguito",
+    "uscita": "Contatto 7\nContatto 8   ╻\nContatto 9   ╹",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.collapsible": {
+    "impronta": "c91f02b9c03a804b1b1585e0e787a3d56e8baa4c3a576481e0ece59bfd6ecd19",
+    "stato": "eseguito",
+    "uscita": "▼ Contatto\nanna@example.com",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.renderer": {
+    "impronta": "3e77525563e33e323c553dd731d11821188a43031932962854b9b3c770457938",
+    "stato": "eseguito",
+    "uscita": "╭────────────╮\n│Valore: 42  │\n╰────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.renderer-figli": {
+    "impronta": "37b071c09d3170032afef88240090a21147da5bc7b5c927d84b1fdef9de62b00",
+    "stato": "eseguito",
+    "uscita": "╭ Opzioni ───────────╮\n│[X] Notifiche       │\n╰────────────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.catch-event": {
+    "impronta": "25671e2af2acd2794064d5546dc2d8d7fcbde09ac2e7650a312719b5a130cf69",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.event-carattere": {
+    "impronta": "a8767bce763c3a26d175c8ba06eae65d65b6de679395c4f0de8d67b85587d988",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.event-speciali": {
+    "impronta": "0ace3c1e2407a5c80ec5e3bcc16c28ad133cca1f61456818047f1281d057e350",
+    "stato": "eseguito",
+    "uscita": "su invio altro",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.maybe": {
+    "impronta": "b7d241663a3785718dd31796853248e937e823a9bdbb242f0c46f963dc9cc150",
+    "stato": "eseguito",
+    "uscita": "[Email non valida    ]",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.modal": {
+    "impronta": "7da06c54ae9d5d4374dd83d25adb4e6a32e4b54abf8528d4dfb2758cf3de39a3",
+    "stato": "eseguito",
+    "uscita": "Rubrica\nAnn╭────────────╮\n   │ Eliminare? │\n   ╰────────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.focus-aspetto": {
+    "impronta": "73d5b6602d8f2bccc2381ffdc0c07553a40e061cdb6cc05bf5b7c1e4c9f1a23d",
+    "stato": "eseguito",
+    "uscita": "  Anna\n> Marco",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.screen-fisso": {
+    "impronta": "70cac5dcaa26651f0b47b52576719a83de1a12c9527aba85469ba8b43b0c32d9",
+    "stato": "eseguito",
+    "uscita": "╭──────────╮\n│Rubrica di│\n╰──────────╯",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.dimension-fit": {
+    "impronta": "f0bcc9ad9d8a5f256177b2a15dfb527d16725bb5e6bd2d8200b097029d68b3ff",
+    "stato": "eseguito",
+    "uscita": "14x4",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.pixel-at": {
+    "impronta": "bcf4947fcb6d41d089adc981b3abd18d874352f9db067e8c742f33191d21edb3",
+    "stato": "eseguito",
+    "uscita": "A true",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.terminal-output": {
+    "impronta": "6270b627f4f3e62a9e922a3ce535fe56aa0b9f1b81bb9bd111b44e8a84cc2ba2",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.fullscreen": {
+    "impronta": "51c5fe22542a7f48dd19fdc695870af642d6304711150fe1fbed79d16f6223d1",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.exit-loop": {
+    "impronta": "49795a518083bf19d7cd068d20cb95be918e2d6cd6b04c4f50ac137fa18b713b",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.post-event": {
+    "impronta": "121ad3fa33b28746ba313e30f47476cf28292d3f0a68bf2bdfb5d63db01b636a",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.table": {
+    "impronta": "8252ccdcc3cf6abebd6c43351a2924c254ba37507e8bd547c72c89a5d40206c5",
+    "stato": "eseguito",
+    "uscita": "Nome        Città\nAnna BianchiRoma\nMarco Conti Milano",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.table-stili": {
+    "impronta": "01e85676ee421b2b508268bee83c2208f04200483440ec91b7113e4d9261e399",
+    "stato": "eseguito",
+    "uscita": "╔════════════╤══════╗\n║Nome        │Città ║\n╟────────────┼──────╢\n║Anna Bianchi│Roma  ║\n╟────────────┼──────╢\n║Marco Conti │Milano║\n╚════════════╧══════╝",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.gauge": {
+    "impronta": "69bbb8d2ae11541d96a07d1d634aa90897ea15b23de00b1faa94066c518aedd3",
+    "stato": "eseguito",
+    "uscita": "█████\n██████████\n████████████████████",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.graph": {
+    "impronta": "f2cd17a393b9faf1ab328307ac9c5c41f120d8c5e7a17afb34bba8e8063b7ac4",
+    "stato": "eseguito",
+    "uscita": "               █████\n          ██████████\n     ███████████████\n████████████████████",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.canvas-punti": {
+    "impronta": "f149565ac40ccd50796e5570d9e3daa02057ba0499b5adf70d22939c74ab757f",
+    "stato": "eseguito",
+    "uscita": "⠑⠢⠤⣀⡀  ⢀⠤⠒⠒⠢⢄\n    ⠈⠑⢲⠧⣀⡀   ⢣\n      ⠸⡀ ⠈⠉⠒⠤⣼⡀\n       ⠑⠤⣀⣀⡠⠔⠁⠈⠉⠒⠢⢄⣀",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  },
+  "ftxui.canvas-blocchi": {
+    "impronta": "d8dc3f9dfdcafe229999a2c362e2ff43e38867494b8f22e46262dd2ec967db50",
+    "stato": "eseguito",
+    "uscita": "▛▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀\n▌\n▌ Chiamate\n▌",
+    "strumento": "GCC 16.2.0 + FTXUI 7.0.3",
+    "adattatore": "ftxui/1",
+    "quando": "2026-12-05"
+  }
+}

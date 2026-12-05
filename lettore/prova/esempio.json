@@ -1,0 +1,4835 @@
+{
+ "v": 1,
+ "titolo": "Prontuario Pratico",
+ "costruito": "2026-12-05",
+ "conteggi": {
+  "voci": 186,
+  "cataloghi": 23,
+  "argomenti": 74,
+  "eseguiti": 171,
+  "compilati": 3
+ },
+ "aree": [
+  {
+   "id": "web",
+   "n": 1,
+   "titolo": "Web: le basi",
+   "colore": 1,
+   "descrizione": "HTML, CSS, JavaScript, TypeScript e le API del browser.",
+   "cataloghi": [
+    "css",
+    "js",
+    "dom"
+   ]
+  },
+  {
+   "id": "react",
+   "n": 2,
+   "titolo": "Interfacce con React",
+   "colore": 2,
+   "descrizione": "JSX, TSX, React, Next.js e React Native.",
+   "cataloghi": [
+    "react"
+   ]
+  },
+  {
+   "id": "desktop",
+   "n": 3,
+   "titolo": "App desktop",
+   "colore": 3,
+   "descrizione": "Applicazioni per computer con tecnologie web: Electron e Tauri.",
+   "cataloghi": [
+    "electron"
+   ]
+  },
+  {
+   "id": "server",
+   "n": 4,
+   "titolo": "Server e runtime",
+   "colore": 4,
+   "descrizione": "Node.js, il runtime asincrono Tokio, il framework Axum, HTTP e REST.",
+   "cataloghi": [
+    "node",
+    "http"
+   ]
+  },
+  {
+   "id": "linguaggi",
+   "n": 5,
+   "titolo": "Linguaggi",
+   "colore": 5,
+   "descrizione": "C, C++, C#, Java, Rust, Python, Go e altri linguaggi.",
+   "cataloghi": [
+    "cpp",
+    "cs",
+    "java",
+    "rust",
+    "py",
+    "go"
+   ]
+  },
+  {
+   "id": "database",
+   "n": 6,
+   "titolo": "Database",
+   "colore": 6,
+   "descrizione": "SQL, SQLite, MySQL, PostgreSQL, Redis, MongoDB, altri NoSQL e database dal codice.",
+   "cataloghi": [
+    "sql"
+   ]
+  },
+  {
+   "id": "terminale",
+   "n": 7,
+   "titolo": "Terminale",
+   "colore": 7,
+   "descrizione": "Bash, PowerShell, il Prompt dei comandi e Git.",
+   "cataloghi": [
+    "bash",
+    "ps",
+    "git"
+   ]
+  },
+  {
+   "id": "build",
+   "n": 8,
+   "titolo": "Build, pacchetti e formati",
+   "colore": 8,
+   "descrizione": "CMake, compilatori, gestori di pacchetti, JSON e gli altri formati dei dati, espressioni regolari, Docker.",
+   "cataloghi": [
+    "cmake",
+    "json",
+    "formati",
+    "regex"
+   ]
+  },
+  {
+   "id": "algoritmi",
+   "n": 9,
+   "titolo": "Algoritmi e ricette",
+   "colore": 9,
+   "descrizione": "Strutture dati, algoritmi classici e ricette pratiche passo per passo.",
+   "cataloghi": [
+    "algoritmi",
+    "ricette"
+   ]
+  }
+ ],
+ "cataloghi": [
+  {
+   "id": "css",
+   "titolo": "CSS",
+   "sigla": "CS",
+   "area": "web",
+   "lingua": "css",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "css.layout",
+    "css.valori"
+   ],
+   "n": 4
+  },
+  {
+   "id": "js",
+   "titolo": "JavaScript",
+   "sigla": "JS",
+   "area": "web",
+   "lingua": "js",
+   "descrizione": "Il linguaggio del web: gira nel browser e, con Node, sul computer.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "dinamica e debole"
+    ],
+    [
+     "Esecuzione",
+     "compilato al volo (JIT)"
+    ],
+    [
+     "Estensioni",
+     "`.js` `.mjs`"
+    ],
+    [
+     "Eseguire un file",
+     "`node app.js`"
+    ],
+    [
+     "Pacchetti",
+     "`npm install nome`"
+    ],
+    [
+     "Versione collaudata",
+     "Node 24"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "MDN Web Docs",
+     "u": "https://developer.mozilla.org/it/docs/Web/JavaScript"
+    },
+    {
+     "t": "Specifica ECMAScript",
+     "u": "https://tc39.es/ecma262/"
+    }
+   ],
+   "argomenti": [
+    "js.testi",
+    "js.numeri",
+    "js.cicli",
+    "js.funzioni",
+    "js.collezioni",
+    "js.oggetti",
+    "js.errori",
+    "js.asincronia"
+   ],
+   "n": 29
+  },
+  {
+   "id": "dom",
+   "titolo": "API del browser",
+   "sigla": "API",
+   "area": "web",
+   "lingua": "js",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "dom.elementi",
+    "dom.eventi",
+    "dom.memoria"
+   ],
+   "n": 3
+  },
+  {
+   "id": "react",
+   "titolo": "React",
+   "sigla": "Re",
+   "area": "react",
+   "lingua": "jsx",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "react.stato"
+   ],
+   "n": 2
+  },
+  {
+   "id": "electron",
+   "titolo": "Electron",
+   "sigla": "El",
+   "area": "desktop",
+   "lingua": "js",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "electron.finestre"
+   ],
+   "n": 1
+  },
+  {
+   "id": "node",
+   "titolo": "Node.js",
+   "sigla": "No",
+   "area": "server",
+   "lingua": "js",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "node.file"
+   ],
+   "n": 3
+  },
+  {
+   "id": "http",
+   "titolo": "HTTP e REST",
+   "sigla": "HTTP",
+   "area": "server",
+   "lingua": "http",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "http.richieste"
+   ],
+   "n": 1
+  },
+  {
+   "id": "cpp",
+   "titolo": "C++",
+   "sigla": "C++",
+   "area": "linguaggi",
+   "lingua": "cpp",
+   "descrizione": "C con classi, modelli e una grande libreria standard.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "statica"
+    ],
+    [
+     "Esecuzione",
+     "compilato"
+    ],
+    [
+     "Compilare",
+     "`g++ -std=c++23 main.cpp`"
+    ],
+    [
+     "Versione collaudata",
+     "GCC 16 (C++23)"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "cppreference",
+     "u": "https://en.cppreference.com/"
+    }
+   ],
+   "argomenti": [
+    "cpp.testi",
+    "cpp.numeri",
+    "cpp.cicli",
+    "cpp.collezioni",
+    "cpp.file"
+   ],
+   "n": 9
+  },
+  {
+   "id": "cs",
+   "titolo": "C#",
+   "sigla": "C#",
+   "area": "linguaggi",
+   "lingua": "csharp",
+   "descrizione": "Il linguaggio di .NET: applicazioni, servizi web, giochi.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "statica e forte"
+    ],
+    [
+     "Esecuzione",
+     "compilato in IL, poi JIT"
+    ],
+    [
+     "Eseguire un file",
+     "`dotnet run app.cs`"
+    ],
+    [
+     "Versione collaudata",
+     ".NET 10 (C# 14)"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "Documentazione di C#",
+     "u": "https://learn.microsoft.com/dotnet/csharp/"
+    }
+   ],
+   "argomenti": [
+    "cs.testi",
+    "cs.numeri-date",
+    "cs.cicli",
+    "cs.collezioni",
+    "cs.errori",
+    "cs.file"
+   ],
+   "n": 16
+  },
+  {
+   "id": "java",
+   "titolo": "Java",
+   "sigla": "Jv",
+   "area": "linguaggi",
+   "lingua": "java",
+   "descrizione": "Linguaggio a oggetti che gira sulla macchina virtuale Java.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "statica e forte"
+    ],
+    [
+     "Esecuzione",
+     "bytecode sulla JVM"
+    ],
+    [
+     "Eseguire un file",
+     "`java App.java`"
+    ],
+    [
+     "Versione collaudata",
+     "Java 25"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "Documentazione Java SE",
+     "u": "https://docs.oracle.com/en/java/javase/"
+    }
+   ],
+   "argomenti": [
+    "java.testi",
+    "java.numeri",
+    "java.cicli",
+    "java.collezioni",
+    "java.errori",
+    "java.file"
+   ],
+   "n": 14
+  },
+  {
+   "id": "rust",
+   "titolo": "Rust",
+   "sigla": "Rs",
+   "area": "linguaggi",
+   "lingua": "rust",
+   "descrizione": "Linguaggio compilato, veloce e sicuro nella gestione della memoria.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "statica e forte"
+    ],
+    [
+     "Esecuzione",
+     "compilato"
+    ],
+    [
+     "Estensione",
+     "`.rs`"
+    ],
+    [
+     "Compilare ed eseguire",
+     "`cargo run`"
+    ],
+    [
+     "Versione collaudata",
+     "1.100 (edizione 2024)"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "The Rust Programming Language",
+     "u": "https://doc.rust-lang.org/book/"
+    },
+    {
+     "t": "Libreria standard",
+     "u": "https://doc.rust-lang.org/std/"
+    }
+   ],
+   "argomenti": [
+    "rust.testi",
+    "rust.numeri-date",
+    "rust.cicli",
+    "rust.funzioni",
+    "rust.collezioni",
+    "rust.errori",
+    "rust.file"
+   ],
+   "n": 17
+  },
+  {
+   "id": "py",
+   "titolo": "Python",
+   "sigla": "Py",
+   "area": "linguaggi",
+   "lingua": "python",
+   "descrizione": "Linguaggio interpretato, leggibile, con una libreria standard enorme.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "dinamica e forte"
+    ],
+    [
+     "Esecuzione",
+     "interpretato"
+    ],
+    [
+     "Estensione",
+     "`.py`"
+    ],
+    [
+     "Eseguire un file",
+     "`python app.py`"
+    ],
+    [
+     "Pacchetti",
+     "`pip install nome`"
+    ],
+    [
+     "Versione collaudata",
+     "3.13"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "Documentazione ufficiale",
+     "u": "https://docs.python.org/3/"
+    },
+    {
+     "t": "Libreria standard",
+     "u": "https://docs.python.org/3/library/"
+    }
+   ],
+   "argomenti": [
+    "py.ricette",
+    "py.testi",
+    "py.numeri-date",
+    "py.cicli",
+    "py.funzioni",
+    "py.collezioni",
+    "py.errori",
+    "py.file"
+   ],
+   "n": 31
+  },
+  {
+   "id": "go",
+   "titolo": "Go",
+   "sigla": "Go",
+   "area": "linguaggi",
+   "lingua": "go",
+   "descrizione": "Linguaggio compilato e semplice, pensato per servizi e strumenti.",
+   "scheda": [
+    [
+     "Tipizzazione",
+     "statica e forte"
+    ],
+    [
+     "Esecuzione",
+     "compilato"
+    ],
+    [
+     "Eseguire",
+     "`go run .`"
+    ],
+    [
+     "Versione collaudata",
+     "1.27"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "Documentazione di Go",
+     "u": "https://go.dev/doc/"
+    }
+   ],
+   "argomenti": [
+    "go.testi",
+    "go.numeri-date",
+    "go.cicli",
+    "go.collezioni",
+    "go.errori",
+    "go.file"
+   ],
+   "n": 12
+  },
+  {
+   "id": "sql",
+   "titolo": "SQL",
+   "sigla": "SQL",
+   "area": "database",
+   "lingua": "sql",
+   "descrizione": "Il linguaggio standard dei database relazionali. Ogni esempio gira su SQLite e PostgreSQL.",
+   "scheda": [
+    [
+     "Tipo",
+     "dichiarativo"
+    ],
+    [
+     "Esempi provati su",
+     "SQLite 3 e PostgreSQL 18"
+    ],
+    [
+     "Dati",
+     "la rubrica del libro"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "Documentazione di PostgreSQL",
+     "u": "https://www.postgresql.org/docs/"
+    },
+    {
+     "t": "SQL di SQLite",
+     "u": "https://sqlite.org/lang.html"
+    }
+   ],
+   "argomenti": [
+    "sql.leggere",
+    "sql.filtrare",
+    "sql.unire",
+    "sql.raggruppare",
+    "sql.modificare"
+   ],
+   "n": 15
+  },
+  {
+   "id": "bash",
+   "titolo": "Bash",
+   "sigla": "Sh",
+   "area": "terminale",
+   "lingua": "bash",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "bash.testi",
+    "bash.file"
+   ],
+   "n": 5
+  },
+  {
+   "id": "ps",
+   "titolo": "PowerShell",
+   "sigla": "PS",
+   "area": "terminale",
+   "lingua": "powershell",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "ps.file"
+   ],
+   "n": 1
+  },
+  {
+   "id": "git",
+   "titolo": "Git",
+   "sigla": "Git",
+   "area": "terminale",
+   "lingua": "bash",
+   "descrizione": "Il sistema di controllo delle versioni: cronologia, rami, collaborazione.",
+   "scheda": [
+    [
+     "Versione collaudata",
+     "Git 2"
+    ],
+    [
+     "Aiuto di un comando",
+     "`git help comando`"
+    ]
+   ],
+   "fonti": [
+    {
+     "t": "Pro Git",
+     "u": "https://git-scm.com/book/it/v2"
+    },
+    {
+     "t": "Riferimento dei comandi",
+     "u": "https://git-scm.com/docs"
+    }
+   ],
+   "argomenti": [
+    "git.base",
+    "git.annullare",
+    "git.rami",
+    "git.remoti"
+   ],
+   "n": 13
+  },
+  {
+   "id": "cmake",
+   "titolo": "CMake",
+   "sigla": "CM",
+   "area": "build",
+   "lingua": "cmake",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "cmake.progetto"
+   ],
+   "n": 1
+  },
+  {
+   "id": "json",
+   "titolo": "JSON",
+   "sigla": "{}",
+   "area": "build",
+   "lingua": "json",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "json.base"
+   ],
+   "n": 2
+  },
+  {
+   "id": "formati",
+   "titolo": "YAML, TOML e XML",
+   "sigla": "YML",
+   "area": "build",
+   "lingua": "yaml",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "formati.yaml-toml"
+   ],
+   "n": 2
+  },
+  {
+   "id": "regex",
+   "titolo": "Espressioni regolari",
+   "sigla": ".*",
+   "area": "build",
+   "lingua": "js",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "regex.esempi"
+   ],
+   "n": 2
+  },
+  {
+   "id": "algoritmi",
+   "titolo": "Algoritmi",
+   "sigla": "Alg",
+   "area": "algoritmi",
+   "lingua": "js",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "algoritmi.ricerca",
+    "algoritmi.ordinamento"
+   ],
+   "n": 2
+  },
+  {
+   "id": "ricette",
+   "titolo": "Ricette pratiche",
+   "sigla": "Ric",
+   "area": "algoritmi",
+   "lingua": "js",
+   "descrizione": "",
+   "scheda": [],
+   "fonti": [],
+   "argomenti": [
+    "ricette.file"
+   ],
+   "n": 1
+  }
+ ],
+ "argomenti": [
+  {
+   "id": "css.layout",
+   "cat": "css",
+   "titolo": "Impaginare: flex e grid",
+   "voci": [
+    "css.centra-flex",
+    "css.centra-grid",
+    "css.griglia-colonne"
+   ]
+  },
+  {
+   "id": "css.valori",
+   "cat": "css",
+   "titolo": "Valori e variabili",
+   "voci": [
+    "css.variabili"
+   ]
+  },
+  {
+   "id": "js.testi",
+   "cat": "js",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "js.dividi",
+    "js.unisci",
+    "js.maiuscolo",
+    "js.contiene",
+    "js.template",
+    "js.togli-spazi",
+    "js.sostituisci"
+   ]
+  },
+  {
+   "id": "js.numeri",
+   "cat": "js",
+   "titolo": "Numeri, matematica e date",
+   "voci": [
+    "js.numero",
+    "js.arrotonda",
+    "js.casuale",
+    "js.oggi"
+   ]
+  },
+  {
+   "id": "js.cicli",
+   "cat": "js",
+   "titolo": "Cicli",
+   "voci": [
+    "js.for-intervallo",
+    "js.for-of"
+   ]
+  },
+  {
+   "id": "js.funzioni",
+   "cat": "js",
+   "titolo": "Funzioni",
+   "voci": [
+    "js.funzione-freccia"
+   ]
+  },
+  {
+   "id": "js.collezioni",
+   "cat": "js",
+   "titolo": "Collezioni: array, mappe, insiemi",
+   "intro": "Array e Map: creare, cercare, trasformare.",
+   "voci": [
+    "js.doppioni",
+    "js.ordina-copia",
+    "js.filtra",
+    "js.map",
+    "js.reduce",
+    "js.trova",
+    "js.raggruppa",
+    "js.mappa"
+   ]
+  },
+  {
+   "id": "js.oggetti",
+   "cat": "js",
+   "titolo": "Oggetti e classi",
+   "voci": [
+    "js.optional",
+    "js.nullish",
+    "js.destruttura",
+    "js.spread"
+   ]
+  },
+  {
+   "id": "js.errori",
+   "cat": "js",
+   "titolo": "Errori ed eccezioni",
+   "voci": [
+    "js.try"
+   ]
+  },
+  {
+   "id": "js.asincronia",
+   "cat": "js",
+   "titolo": "Asincronia e promesse",
+   "voci": [
+    "js.attendi",
+    "js.promise-all"
+   ]
+  },
+  {
+   "id": "dom.elementi",
+   "cat": "dom",
+   "titolo": "Trovare e cambiare elementi",
+   "voci": [
+    "dom.query-selector"
+   ]
+  },
+  {
+   "id": "dom.eventi",
+   "cat": "dom",
+   "titolo": "Eventi",
+   "voci": [
+    "dom.ascolta-evento"
+   ]
+  },
+  {
+   "id": "dom.memoria",
+   "cat": "dom",
+   "titolo": "Memoria del browser",
+   "voci": [
+    "dom.local-storage"
+   ]
+  },
+  {
+   "id": "react.stato",
+   "cat": "react",
+   "titolo": "Stato ed effetti",
+   "voci": [
+    "react.usestate",
+    "react.useeffect"
+   ]
+  },
+  {
+   "id": "electron.finestre",
+   "cat": "electron",
+   "titolo": "Finestre",
+   "voci": [
+    "electron.finestra"
+   ]
+  },
+  {
+   "id": "node.file",
+   "cat": "node",
+   "titolo": "File e cartelle",
+   "voci": [
+    "node.leggi-righe",
+    "node.leggi-tutto",
+    "node.scrivi"
+   ]
+  },
+  {
+   "id": "http.richieste",
+   "cat": "http",
+   "titolo": "Richieste e risposte",
+   "voci": [
+    "http.get"
+   ]
+  },
+  {
+   "id": "cpp.testi",
+   "cat": "cpp",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "cpp.maiuscolo",
+    "cpp.contiene"
+   ]
+  },
+  {
+   "id": "cpp.numeri",
+   "cat": "cpp",
+   "titolo": "Numeri",
+   "voci": [
+    "cpp.numero"
+   ]
+  },
+  {
+   "id": "cpp.cicli",
+   "cat": "cpp",
+   "titolo": "Cicli",
+   "voci": [
+    "cpp.for"
+   ]
+  },
+  {
+   "id": "cpp.collezioni",
+   "cat": "cpp",
+   "titolo": "Contenitori della libreria standard",
+   "voci": [
+    "cpp.vector",
+    "cpp.ordina",
+    "cpp.doppioni",
+    "cpp.mappa"
+   ]
+  },
+  {
+   "id": "cpp.file",
+   "cat": "cpp",
+   "titolo": "File e flussi",
+   "voci": [
+    "cpp.leggi-righe"
+   ]
+  },
+  {
+   "id": "cs.testi",
+   "cat": "cs",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "cs.dividi",
+    "cs.unisci",
+    "cs.maiuscolo",
+    "cs.contiene"
+   ]
+  },
+  {
+   "id": "cs.numeri-date",
+   "cat": "cs",
+   "titolo": "Numeri e date",
+   "voci": [
+    "cs.numero",
+    "cs.oggi"
+   ]
+  },
+  {
+   "id": "cs.cicli",
+   "cat": "cs",
+   "titolo": "Cicli",
+   "voci": [
+    "cs.for"
+   ]
+  },
+  {
+   "id": "cs.collezioni",
+   "cat": "cs",
+   "titolo": "Collezioni e LINQ",
+   "voci": [
+    "cs.ordina",
+    "cs.doppioni",
+    "cs.filtra",
+    "cs.map",
+    "cs.dizionario"
+   ]
+  },
+  {
+   "id": "cs.errori",
+   "cat": "cs",
+   "titolo": "Errori ed eccezioni",
+   "voci": [
+    "cs.try"
+   ]
+  },
+  {
+   "id": "cs.file",
+   "cat": "cs",
+   "titolo": "File e cartelle",
+   "voci": [
+    "cs.leggi-righe",
+    "cs.leggi-tutto",
+    "cs.scrivi"
+   ]
+  },
+  {
+   "id": "java.testi",
+   "cat": "java",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "java.dividi",
+    "java.unisci",
+    "java.maiuscolo",
+    "java.contiene"
+   ]
+  },
+  {
+   "id": "java.numeri",
+   "cat": "java",
+   "titolo": "Numeri",
+   "voci": [
+    "java.numero"
+   ]
+  },
+  {
+   "id": "java.cicli",
+   "cat": "java",
+   "titolo": "Cicli",
+   "voci": [
+    "java.for"
+   ]
+  },
+  {
+   "id": "java.collezioni",
+   "cat": "java",
+   "titolo": "Collezioni e stream",
+   "voci": [
+    "java.lista",
+    "java.ordina",
+    "java.doppioni",
+    "java.filtra",
+    "java.map",
+    "java.mappa"
+   ]
+  },
+  {
+   "id": "java.errori",
+   "cat": "java",
+   "titolo": "Errori ed eccezioni",
+   "voci": [
+    "java.try"
+   ]
+  },
+  {
+   "id": "java.file",
+   "cat": "java",
+   "titolo": "File e cartelle",
+   "voci": [
+    "java.leggi-righe"
+   ]
+  },
+  {
+   "id": "rust.testi",
+   "cat": "rust",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "rust.dividi",
+    "rust.unisci",
+    "rust.maiuscolo",
+    "rust.contiene"
+   ]
+  },
+  {
+   "id": "rust.numeri-date",
+   "cat": "rust",
+   "titolo": "Numeri",
+   "voci": [
+    "rust.numero"
+   ]
+  },
+  {
+   "id": "rust.cicli",
+   "cat": "rust",
+   "titolo": "Cicli",
+   "voci": [
+    "rust.for-intervallo"
+   ]
+  },
+  {
+   "id": "rust.funzioni",
+   "cat": "rust",
+   "titolo": "Funzioni",
+   "voci": [
+    "rust.fn"
+   ]
+  },
+  {
+   "id": "rust.collezioni",
+   "cat": "rust",
+   "titolo": "Collezioni: Vec e HashMap",
+   "voci": [
+    "rust.vec",
+    "rust.doppioni",
+    "rust.ordina",
+    "rust.filtra",
+    "rust.map",
+    "rust.hashmap"
+   ]
+  },
+  {
+   "id": "rust.errori",
+   "cat": "rust",
+   "titolo": "Errori: Result e Option",
+   "voci": [
+    "rust.result",
+    "rust.option"
+   ]
+  },
+  {
+   "id": "rust.file",
+   "cat": "rust",
+   "titolo": "File e cartelle",
+   "voci": [
+    "rust.leggi-righe",
+    "rust.leggi-tutto"
+   ]
+  },
+  {
+   "id": "py.ricette",
+   "cat": "py",
+   "titolo": "Ricette pronte",
+   "intro": "Le cose più cercate, ognuna completa.",
+   "voci": [
+    "py.doppioni",
+    "py.leggi-csv",
+    "py.json-leggi"
+   ]
+  },
+  {
+   "id": "py.testi",
+   "cat": "py",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "py.dividi",
+    "py.unisci-testi",
+    "py.maiuscolo",
+    "py.contiene",
+    "py.fstring",
+    "py.togli-spazi",
+    "py.sostituisci"
+   ]
+  },
+  {
+   "id": "py.numeri-date",
+   "cat": "py",
+   "titolo": "Numeri, matematica e date",
+   "voci": [
+    "py.intero-da-testo",
+    "py.arrotonda",
+    "py.data-oggi"
+   ]
+  },
+  {
+   "id": "py.cicli",
+   "cat": "py",
+   "titolo": "Cicli",
+   "voci": [
+    "py.range",
+    "py.enumerate",
+    "py.zip"
+   ]
+  },
+  {
+   "id": "py.funzioni",
+   "cat": "py",
+   "titolo": "Funzioni",
+   "voci": [
+    "py.def",
+    "py.lambda"
+   ]
+  },
+  {
+   "id": "py.collezioni",
+   "cat": "py",
+   "titolo": "Collezioni: liste, tuple, dizionari",
+   "intro": "list, tuple, dict, set e le operazioni di tutti i giorni.",
+   "voci": [
+    "py.ordina-copia",
+    "py.ordina-sul-posto",
+    "py.appendi",
+    "py.filtra",
+    "py.trasforma",
+    "py.dizionario",
+    "py.get-predefinito",
+    "py.conta-elementi"
+   ]
+  },
+  {
+   "id": "py.errori",
+   "cat": "py",
+   "titolo": "Errori ed eccezioni",
+   "voci": [
+    "py.try",
+    "py.raise"
+   ]
+  },
+  {
+   "id": "py.file",
+   "cat": "py",
+   "titolo": "File e cartelle",
+   "voci": [
+    "py.leggi-righe",
+    "py.leggi-tutto",
+    "py.scrivi-file"
+   ]
+  },
+  {
+   "id": "go.testi",
+   "cat": "go",
+   "titolo": "Testi (stringhe)",
+   "voci": [
+    "go.dividi",
+    "go.unisci",
+    "go.maiuscolo",
+    "go.contiene"
+   ]
+  },
+  {
+   "id": "go.numeri-date",
+   "cat": "go",
+   "titolo": "Numeri e date",
+   "voci": [
+    "go.numero",
+    "go.oggi"
+   ]
+  },
+  {
+   "id": "go.cicli",
+   "cat": "go",
+   "titolo": "Cicli",
+   "voci": [
+    "go.for"
+   ]
+  },
+  {
+   "id": "go.collezioni",
+   "cat": "go",
+   "titolo": "Slice e mappe",
+   "voci": [
+    "go.ordina",
+    "go.mappa"
+   ]
+  },
+  {
+   "id": "go.errori",
+   "cat": "go",
+   "titolo": "Errori",
+   "voci": [
+    "go.errore"
+   ]
+  },
+  {
+   "id": "go.file",
+   "cat": "go",
+   "titolo": "File e cartelle",
+   "voci": [
+    "go.leggi-righe",
+    "go.leggi-tutto"
+   ]
+  },
+  {
+   "id": "sql.leggere",
+   "cat": "sql",
+   "titolo": "Leggere: SELECT",
+   "voci": [
+    "sql.select-tutto",
+    "sql.select-colonne",
+    "sql.order-by",
+    "sql.limit",
+    "sql.distinct"
+   ]
+  },
+  {
+   "id": "sql.filtrare",
+   "cat": "sql",
+   "titolo": "Filtrare: WHERE",
+   "voci": [
+    "sql.where",
+    "sql.like",
+    "sql.is-null"
+   ]
+  },
+  {
+   "id": "sql.unire",
+   "cat": "sql",
+   "titolo": "Unire tabelle: JOIN",
+   "intro": "Combinare le righe di più tabelle con una chiave in comune.",
+   "voci": [
+    "sql.inner-join",
+    "sql.left-join"
+   ]
+  },
+  {
+   "id": "sql.raggruppare",
+   "cat": "sql",
+   "titolo": "Raggruppare e contare",
+   "voci": [
+    "sql.group-by",
+    "sql.having"
+   ]
+  },
+  {
+   "id": "sql.modificare",
+   "cat": "sql",
+   "titolo": "Inserire, modificare, cancellare",
+   "voci": [
+    "sql.insert",
+    "sql.update",
+    "sql.delete"
+   ]
+  },
+  {
+   "id": "bash.testi",
+   "cat": "bash",
+   "titolo": "Testi e variabili",
+   "voci": [
+    "bash.cerca-testo",
+    "bash.variabile"
+   ]
+  },
+  {
+   "id": "bash.file",
+   "cat": "bash",
+   "titolo": "File e cartelle",
+   "voci": [
+    "bash.trova-file",
+    "bash.ciclo-file",
+    "bash.conta-righe"
+   ]
+  },
+  {
+   "id": "ps.file",
+   "cat": "ps",
+   "titolo": "File e cartelle",
+   "voci": [
+    "ps.trova-file"
+   ]
+  },
+  {
+   "id": "git.base",
+   "cat": "git",
+   "titolo": "Le basi: stato, aggiungere, commit",
+   "voci": [
+    "git.init",
+    "git.status",
+    "git.add",
+    "git.commit",
+    "git.log"
+   ]
+  },
+  {
+   "id": "git.annullare",
+   "cat": "git",
+   "titolo": "Annullare e correggere",
+   "intro": "Tornare indietro senza perdere lavoro.",
+   "voci": [
+    "git.annulla-ultimo-commit",
+    "git.revert",
+    "git.modifica-ultimo",
+    "git.ripristina-file"
+   ]
+  },
+  {
+   "id": "git.rami",
+   "cat": "git",
+   "titolo": "Rami",
+   "voci": [
+    "git.branch",
+    "git.merge",
+    "git.stash"
+   ]
+  },
+  {
+   "id": "git.remoti",
+   "cat": "git",
+   "titolo": "Repository remoti",
+   "voci": [
+    "git.clone"
+   ]
+  },
+  {
+   "id": "cmake.progetto",
+   "cat": "cmake",
+   "titolo": "Il progetto e i target",
+   "voci": [
+    "cmake.eseguibile"
+   ]
+  },
+  {
+   "id": "json.base",
+   "cat": "json",
+   "titolo": "Scrivere JSON",
+   "voci": [
+    "json.oggetto",
+    "json.array"
+   ]
+  },
+  {
+   "id": "formati.yaml-toml",
+   "cat": "formati",
+   "titolo": "YAML e TOML",
+   "voci": [
+    "formati.yaml-lista",
+    "formati.toml-tabella"
+   ]
+  },
+  {
+   "id": "regex.esempi",
+   "cat": "regex",
+   "titolo": "Espressioni pronte",
+   "voci": [
+    "regex.email",
+    "regex.gruppi"
+   ]
+  },
+  {
+   "id": "algoritmi.ricerca",
+   "cat": "algoritmi",
+   "titolo": "Ricerca",
+   "voci": [
+    "algoritmi.ricerca-binaria"
+   ]
+  },
+  {
+   "id": "algoritmi.ordinamento",
+   "cat": "algoritmi",
+   "titolo": "Ordinamento",
+   "voci": [
+    "algoritmi.insertion"
+   ]
+  },
+  {
+   "id": "ricette.file",
+   "cat": "ricette",
+   "titolo": "File e dati",
+   "voci": [
+    "ricette.rubrica-csv"
+   ]
+  }
+ ],
+ "voci": [
+  {
+   "id": "css.centra-flex",
+   "cat": "css",
+   "arg": "css.layout",
+   "t": "Centrare un elemento con flexbox",
+   "s": "display: flex; justify-content: center; align-items: center;",
+   "c": "Centra il contenuto in orizzontale e in verticale.",
+   "k": {
+    "l": "css",
+    "t": ".contenitore {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 200px;\n}"
+   },
+   "p": [
+    {
+     "l": "html",
+     "t": "<div class=\"contenitore\"><p>Anna Bianchi</p></div>"
+    }
+   ],
+   "lv": 1,
+   "q": "centrare centro div verticale orizzontale flexbox",
+   "st": "E"
+  },
+  {
+   "id": "css.centra-grid",
+   "cat": "css",
+   "arg": "css.layout",
+   "t": "Centrare con la griglia",
+   "s": "display: grid; place-items: center;",
+   "c": "Il modo più corto per centrare un figlio in entrambe le direzioni.",
+   "k": {
+    "l": "css",
+    "t": ".contenitore {\n  display: grid;\n  place-items: center;\n  min-height: 200px;\n}"
+   },
+   "p": [
+    {
+     "l": "html",
+     "t": "<div class=\"contenitore\"><p>Anna Bianchi</p></div>"
+    }
+   ],
+   "lv": 1,
+   "q": "centrare centro grid place-items",
+   "st": "E"
+  },
+  {
+   "id": "css.griglia-colonne",
+   "cat": "css",
+   "arg": "css.layout",
+   "t": "Creare colonne uguali",
+   "s": "grid-template-columns: repeat(n, 1fr)",
+   "c": "Divide lo spazio in <code>n</code> colonne della stessa larghezza.",
+   "k": {
+    "l": "css",
+    "t": ".schede {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 16px;\n}"
+   },
+   "p": [
+    {
+     "l": "html",
+     "t": "<div class=\"schede\"><p>Anna</p><p>Marco</p><p>Sara</p></div>"
+    }
+   ],
+   "lv": 1,
+   "q": "grid griglia colonne fr repeat",
+   "st": "E"
+  },
+  {
+   "id": "css.variabili",
+   "cat": "css",
+   "arg": "css.valori",
+   "t": "Usare una variabile CSS",
+   "s": "--nome: valore; … var(--nome)",
+   "c": "Definisci un valore una volta e riusalo dove serve.",
+   "k": {
+    "l": "css",
+    "t": ":root {\n  --colore: #2c6285;\n}\n\n.titolo {\n  color: var(--colore);\n}"
+   },
+   "p": [
+    {
+     "l": "html",
+     "t": "<h1 class=\"titolo\">Rubrica</h1>"
+    }
+   ],
+   "lv": 1,
+   "q": "custom property variabile var proprietà",
+   "st": "E"
+  },
+  {
+   "id": "js.dividi",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Dividere un testo",
+   "s": "testo.split(separatore)",
+   "c": "Restituisce un array con le parti del testo.",
+   "k": {
+    "l": "js",
+    "t": "console.log('Anna;Bianchi;Famiglia'.split(';'))"
+   },
+   "u": "[ 'Anna', 'Bianchi', 'Famiglia' ]",
+   "lv": 1,
+   "co": "testo.dividi",
+   "q": "split separare spezzare",
+   "st": "E"
+  },
+  {
+   "id": "js.unisci",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Unire gli elementi in un testo",
+   "s": "array.join(separatore)",
+   "c": "Incolla gli elementi dell’array mettendo il separatore in mezzo.",
+   "k": {
+    "l": "js",
+    "t": "console.log(['Anna', 'Marco', 'Sara'].join(', '))"
+   },
+   "u": "Anna, Marco, Sara",
+   "lv": 1,
+   "co": "testo.unisci",
+   "q": "join concatenare incollare",
+   "st": "E"
+  },
+  {
+   "id": "js.maiuscolo",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "testo.toUpperCase()",
+   "c": "Restituisce il testo in maiuscolo; <code>toLowerCase()</code> fa il contrario.",
+   "k": {
+    "l": "js",
+    "t": "console.log('anna bianchi'.toUpperCase())"
+   },
+   "u": "ANNA BIANCHI",
+   "lv": 1,
+   "co": "testo.maiuscolo",
+   "q": "uppercase lowercase capitali",
+   "st": "E"
+  },
+  {
+   "id": "js.contiene",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "testo.includes(parte)",
+   "c": "Vale <code>true</code> se la parte compare nel testo.",
+   "k": {
+    "l": "js",
+    "t": "console.log('anna@example.com'.includes('@example'))"
+   },
+   "u": "true",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "includes contains indexof sottostringa",
+   "st": "E"
+  },
+  {
+   "id": "js.template",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Inserire valori in un testo",
+   "s": "`testo ${espressione}`",
+   "c": "I template literal, tra apici inversi, calcolano le espressioni dentro <code>${}</code>.",
+   "k": {
+    "l": "js",
+    "t": "const nome = 'Anna'\nconsole.log(`Ciao, ${nome}!`)"
+   },
+   "u": "Ciao, Anna!",
+   "lv": 1,
+   "q": "template literal backtick interpolazione format",
+   "st": "E"
+  },
+  {
+   "id": "js.togli-spazi",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Togliere gli spazi all’inizio e alla fine",
+   "s": "testo.trim()",
+   "c": "Restituisce il testo senza spazi e a capo ai bordi.",
+   "k": {
+    "l": "js",
+    "t": "console.log(`[${'  Anna  '.trim()}]`)"
+   },
+   "u": "[Anna]",
+   "lv": 1,
+   "q": "trim strip spazi bianchi pulire",
+   "st": "E"
+  },
+  {
+   "id": "js.sostituisci",
+   "cat": "js",
+   "arg": "js.testi",
+   "t": "Sostituire una parte del testo",
+   "s": "testo.replaceAll(vecchio, nuovo)",
+   "c": "Sostituisce tutte le occorrenze; <code>replace</code> solo la prima.",
+   "k": {
+    "l": "js",
+    "t": "console.log('333-000-0101'.replaceAll('-', ' '))"
+   },
+   "u": "333 000 0101",
+   "lv": 1,
+   "q": "replace replaceall cambiare rimpiazzare",
+   "d": "ES2021",
+   "st": "E"
+  },
+  {
+   "id": "js.numero",
+   "cat": "js",
+   "arg": "js.numeri",
+   "t": "Convertire un testo in numero",
+   "s": "Number(testo)",
+   "c": "Trasforma il testo in numero; se non è valido ottieni <code>NaN</code>.",
+   "k": {
+    "l": "js",
+    "t": "console.log(Number('42') + 1)"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "parseint parsefloat conversione cast nan",
+   "st": "E"
+  },
+  {
+   "id": "js.arrotonda",
+   "cat": "js",
+   "arg": "js.numeri",
+   "t": "Arrotondare un numero",
+   "s": "Math.round(numero) · numero.toFixed(cifre)",
+   "c": "<code>Math.round</code> arrotonda all’intero; <code>toFixed</code> restituisce un testo con le cifre decimali chieste.",
+   "k": {
+    "l": "js",
+    "t": "console.log(Math.round(2.5), (3.14159).toFixed(2))"
+   },
+   "u": "3 3.14",
+   "lv": 1,
+   "q": "round tofixed decimali",
+   "st": "E"
+  },
+  {
+   "id": "js.casuale",
+   "cat": "js",
+   "arg": "js.numeri",
+   "t": "Ottenere un numero casuale",
+   "s": "Math.random()",
+   "c": "Restituisce un numero a caso fra 0 (compreso) e 1 (escluso).",
+   "k": {
+    "l": "js",
+    "t": "const dado = Math.floor(Math.random() * 6) + 1\nconsole.log(dado)"
+   },
+   "lv": 1,
+   "q": "random dado caso estrarre",
+   "st": "E"
+  },
+  {
+   "id": "js.oggi",
+   "cat": "js",
+   "arg": "js.numeri",
+   "t": "Ottenere la data e l’ora attuali",
+   "s": "new Date()",
+   "c": "Crea un oggetto con la data e l’ora di adesso.",
+   "k": {
+    "l": "js",
+    "t": "console.log(new Date().toLocaleString('it-IT'))"
+   },
+   "lv": 1,
+   "co": "data.adesso",
+   "q": "date now oggi adesso orario timestamp",
+   "st": "E"
+  },
+  {
+   "id": "js.for-intervallo",
+   "cat": "js",
+   "arg": "js.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for (let i = inizio; i < fine; i++)",
+   "c": "Il ciclo classico con un contatore.",
+   "k": {
+    "l": "js",
+    "t": "for (let i = 1; i < 4; i++) console.log(i)"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "for contatore intervallo",
+   "st": "E"
+  },
+  {
+   "id": "js.for-of",
+   "cat": "js",
+   "arg": "js.cicli",
+   "t": "Ripetere per ogni elemento",
+   "s": "for (const x of iterabile) { … }",
+   "c": "Scorre gli elementi di array, testi, mappe e insiemi.",
+   "k": {
+    "l": "js",
+    "t": "for (const nome of ['Anna', 'Marco']) console.log(nome)"
+   },
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "q": "for of foreach iterare elementi",
+   "st": "E"
+  },
+  {
+   "id": "js.funzione-freccia",
+   "cat": "js",
+   "arg": "js.funzioni",
+   "t": "Definire una funzione freccia",
+   "s": "const nome = (parametri) => espressione",
+   "c": "Una funzione breve; senza graffe restituisce subito l’espressione.",
+   "k": {
+    "l": "js",
+    "t": "const saluta = (nome) => `Ciao, ${nome}!`\nconsole.log(saluta('Marco'))"
+   },
+   "u": "Ciao, Marco!",
+   "lv": 1,
+   "co": "funzione.definisci",
+   "q": "arrow function lambda => anonima",
+   "st": "E"
+  },
+  {
+   "id": "js.doppioni",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Togliere i doppioni da un array",
+   "s": "[...new Set(array)]",
+   "c": "Crea un nuovo array senza ripetizioni, nell’ordine originale.",
+   "k": {
+    "l": "js",
+    "t": "const gruppi = ['Amici', 'Lavoro', 'Amici']\nconsole.log([...new Set(gruppi)])"
+   },
+   "u": "[ 'Amici', 'Lavoro' ]",
+   "lv": 1,
+   "co": "lista.doppioni",
+   "q": "duplicati unici set distinct dedup",
+   "st": "E"
+  },
+  {
+   "id": "js.ordina-copia",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Ordinare una copia",
+   "s": "array.toSorted(confronto)",
+   "c": "Restituisce un <b>nuovo</b> array ordinato; l’originale resta com’è.",
+   "k": {
+    "l": "js",
+    "t": "const nomi = ['Zoe', 'Èlia', 'anna']\nconsole.log(nomi.toSorted((a, b) => a.localeCompare(b, 'it')))"
+   },
+   "u": "[ 'anna', 'Èlia', 'Zoe' ]",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort tosorted ordine alfabetico localecompare",
+   "d": "ES2023",
+   "st": "E"
+  },
+  {
+   "id": "js.filtra",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Filtrare un array",
+   "s": "array.filter((x) => condizione)",
+   "c": "Tiene solo gli elementi per cui la funzione restituisce <code>true</code>.",
+   "k": {
+    "l": "js",
+    "t": "const eta = [17, 34, 15, 41]\nconsole.log(eta.filter((e) => e >= 18))"
+   },
+   "u": "[ 34, 41 ]",
+   "lv": 1,
+   "co": "lista.filtra",
+   "q": "filter condizione selezionare",
+   "st": "E"
+  },
+  {
+   "id": "js.map",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Trasformare ogni elemento",
+   "s": "array.map((x) => nuovo)",
+   "c": "Crea un nuovo array con il risultato della funzione per ogni elemento.",
+   "k": {
+    "l": "js",
+    "t": "const nomi = ['anna', 'marco']\nconsole.log(nomi.map((n) => n.toUpperCase()))"
+   },
+   "u": "[ 'ANNA', 'MARCO' ]",
+   "lv": 1,
+   "co": "lista.mappa",
+   "q": "map trasformare mappare",
+   "st": "E"
+  },
+  {
+   "id": "js.reduce",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Sommare i valori di un array",
+   "s": "array.reduce((totale, x) => totale + x, 0)",
+   "c": "Riduce l’array a un solo valore, qui la somma.",
+   "k": {
+    "l": "js",
+    "t": "const spese = [12.5, 8, 30]\nconsole.log(spese.reduce((tot, x) => tot + x, 0))"
+   },
+   "u": "50.5",
+   "lv": 2,
+   "q": "reduce somma totale accumulare sum",
+   "st": "E"
+  },
+  {
+   "id": "js.trova",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Trovare il primo elemento che corrisponde",
+   "s": "array.find((x) => condizione)",
+   "c": "Restituisce il primo elemento che soddisfa la condizione, oppure <code>undefined</code>.",
+   "k": {
+    "l": "js",
+    "t": "const contatti = [{ nome: 'Anna', gruppo: 'Famiglia' }, { nome: 'Luca', gruppo: 'Lavoro' }]\nconsole.log(contatti.find((c) => c.gruppo === 'Lavoro'))"
+   },
+   "u": "{ nome: 'Luca', gruppo: 'Lavoro' }",
+   "lv": 1,
+   "q": "find cercare primo trovare",
+   "st": "E"
+  },
+  {
+   "id": "js.raggruppa",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Raggruppare per chiave",
+   "s": "Object.groupBy(array, (x) => chiave)",
+   "c": "Divide gli elementi in gruppi secondo la chiave restituita.",
+   "k": {
+    "l": "js",
+    "t": "const contatti = [{ nome: 'Anna', gruppo: 'Famiglia' }, { nome: 'Luca', gruppo: 'Lavoro' }, { nome: 'Sara', gruppo: 'Famiglia' }]\nconst perGruppo = Object.groupBy(contatti, (c) => c.gruppo)\nconsole.log(Object.keys(perGruppo))"
+   },
+   "u": "[ 'Famiglia', 'Lavoro' ]",
+   "lv": 2,
+   "q": "groupby gruppi raggruppare categorie",
+   "d": "ES2024",
+   "st": "E"
+  },
+  {
+   "id": "js.mappa",
+   "cat": "js",
+   "arg": "js.collezioni",
+   "t": "Creare una mappa",
+   "s": "new Map([[chiave, valore]])",
+   "c": "Una collezione chiave → valore con qualsiasi tipo di chiave e ordine di inserimento.",
+   "k": {
+    "l": "js",
+    "t": "const telefoni = new Map([['Anna', '333 000 0101']])\ntelefoni.set('Marco', '333 000 0102')\nconsole.log(telefoni.get('Marco'), telefoni.size)"
+   },
+   "u": "333 000 0102 2",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "map dizionario hash chiave valore",
+   "st": "E"
+  },
+  {
+   "id": "js.optional",
+   "cat": "js",
+   "arg": "js.oggetti",
+   "t": "Leggere una proprietà che potrebbe mancare",
+   "s": "oggetto?.proprieta",
+   "c": "Con <code>?.</code> ottieni <code>undefined</code> invece di un errore se l’oggetto è <code>null</code> o <code>undefined</code>.",
+   "k": {
+    "l": "js",
+    "t": "const contatto = { nome: 'Anna' }\nconsole.log(contatto.indirizzo?.citta)"
+   },
+   "u": "undefined",
+   "lv": 2,
+   "q": "optional chaining null undefined catena",
+   "st": "E"
+  },
+  {
+   "id": "js.nullish",
+   "cat": "js",
+   "arg": "js.oggetti",
+   "t": "Usare un valore predefinito",
+   "s": "valore ?? predefinito",
+   "c": "Restituisce il predefinito solo se il valore è <code>null</code> o <code>undefined</code>.",
+   "k": {
+    "l": "js",
+    "t": "const telefono = null\nconsole.log(telefono ?? 'nessun numero')"
+   },
+   "u": "nessun numero",
+   "lv": 2,
+   "q": "nullish coalescing default",
+   "st": "E"
+  },
+  {
+   "id": "js.destruttura",
+   "cat": "js",
+   "arg": "js.oggetti",
+   "t": "Estrarre proprietà da un oggetto",
+   "s": "const { a, b = predefinito } = oggetto",
+   "c": "Crea variabili con i valori delle proprietà, con un predefinito se mancano.",
+   "k": {
+    "l": "js",
+    "t": "const { nome, citta = 'sconosciuta' } = { nome: 'Sara' }\nconsole.log(nome, citta)"
+   },
+   "u": "Sara sconosciuta",
+   "lv": 1,
+   "q": "destructuring destrutturazione estrarre",
+   "st": "E"
+  },
+  {
+   "id": "js.spread",
+   "cat": "js",
+   "arg": "js.oggetti",
+   "t": "Copiare un oggetto cambiando un campo",
+   "s": "{ ...oggetto, campo: valore }",
+   "c": "Crea un oggetto nuovo con le proprietà del vecchio, più quelle che scrivi dopo.",
+   "k": {
+    "l": "js",
+    "t": "const anna = { nome: 'Anna', citta: 'Roma' }\nconst trasferita = { ...anna, citta: 'Milano' }\nconsole.log(anna.citta, trasferita.citta)"
+   },
+   "u": "Roma Milano",
+   "lv": 1,
+   "q": "spread copia clone immutabile",
+   "st": "E"
+  },
+  {
+   "id": "js.try",
+   "cat": "js",
+   "arg": "js.errori",
+   "t": "Gestire un errore",
+   "s": "try { … } catch (errore) { … }",
+   "c": "Se il blocco <code>try</code> lancia un errore, l’esecuzione passa a <code>catch</code>.",
+   "k": {
+    "l": "js",
+    "t": "try {\n  JSON.parse('{ rotto')\n} catch (errore) {\n  console.log('JSON non valido:', errore.name)\n}"
+   },
+   "u": "JSON non valido: SyntaxError",
+   "lv": 1,
+   "co": "errore.gestisci",
+   "q": "try catch eccezione exception throw",
+   "st": "E"
+  },
+  {
+   "id": "js.attendi",
+   "cat": "js",
+   "arg": "js.asincronia",
+   "t": "Aspettare una promessa",
+   "s": "const valore = await promessa",
+   "c": "Sospende la funzione <code>async</code> finché la promessa non si risolve.",
+   "k": {
+    "l": "js",
+    "t": "const attendi = (ms) => new Promise((ok) => setTimeout(ok, ms))\nawait attendi(100)\nconsole.log('fatto')"
+   },
+   "u": "fatto",
+   "lv": 2,
+   "q": "await async promise asincrono attesa",
+   "st": "E"
+  },
+  {
+   "id": "js.promise-all",
+   "cat": "js",
+   "arg": "js.asincronia",
+   "t": "Aspettare più promesse insieme",
+   "s": "await Promise.all([promessa1, promessa2])",
+   "c": "Fa partire le promesse insieme e aspetta che finiscano tutte; restituisce i risultati in ordine.",
+   "k": {
+    "l": "js",
+    "t": "const attendi = (ms, v) => new Promise((ok) => setTimeout(() => ok(v), ms))\nconst [a, b] = await Promise.all([attendi(50, 'Anna'), attendi(10, 'Marco')])\nconsole.log(a, b)"
+   },
+   "u": "Anna Marco",
+   "lv": 2,
+   "q": "promise all parallelo insieme await",
+   "st": "E"
+  },
+  {
+   "id": "dom.query-selector",
+   "cat": "dom",
+   "arg": "dom.elementi",
+   "t": "Trovare un elemento nella pagina",
+   "s": "document.querySelector(selettore)",
+   "c": "Restituisce il primo elemento che corrisponde al selettore CSS, oppure <code>null</code>.",
+   "k": {
+    "l": "js",
+    "t": "const titolo = document.querySelector('#titolo')\nconsole.log(titolo.textContent)"
+   },
+   "p": [
+    {
+     "l": "html",
+     "t": "<h1 id=\"titolo\">Rubrica</h1>"
+    }
+   ],
+   "u": "Rubrica",
+   "lv": 1,
+   "q": "selettore elemento getelementbyid dom trovare",
+   "st": "E"
+  },
+  {
+   "id": "dom.ascolta-evento",
+   "cat": "dom",
+   "arg": "dom.eventi",
+   "t": "Reagire a un clic",
+   "s": "elemento.addEventListener('click', funzione)",
+   "c": "Esegue la funzione ogni volta che l’evento accade sull’elemento.",
+   "k": {
+    "l": "js",
+    "t": "const pulsante = document.querySelector('button')\npulsante.addEventListener('click', () => console.log('aggiunto'))\npulsante.click()"
+   },
+   "p": [
+    {
+     "l": "html",
+     "t": "<button>Aggiungi</button>"
+    }
+   ],
+   "u": "aggiunto",
+   "lv": 1,
+   "q": "evento click onclick listener pulsante",
+   "st": "E"
+  },
+  {
+   "id": "dom.local-storage",
+   "cat": "dom",
+   "arg": "dom.memoria",
+   "t": "Salvare un dato nel browser",
+   "s": "localStorage.setItem(chiave, valore)",
+   "c": "Conserva un testo che resta anche chiudendo la pagina; per gli oggetti usa <code>JSON.stringify</code>.",
+   "k": {
+    "l": "js",
+    "t": "localStorage.setItem('rubrica', JSON.stringify(['Anna', 'Marco']))\nconsole.log(JSON.parse(localStorage.getItem('rubrica')).length)"
+   },
+   "u": "2",
+   "lv": 1,
+   "q": "localstorage memoria persistente salvare ricordare",
+   "st": "E"
+  },
+  {
+   "id": "react.usestate",
+   "cat": "react",
+   "arg": "react.stato",
+   "t": "Ricordare un valore tra un disegno e l’altro",
+   "s": "const [valore, setValore] = useState(iniziale)",
+   "c": "Lo stato sopravvive ai nuovi disegni; cambiarlo con il setter ridisegna il componente.",
+   "k": {
+    "l": "jsx",
+    "t": "import { useState } from 'react'\n\nexport default function Contatore() {\n  const [clic, setClic] = useState(0)\n  return <button onClick={() => setClic(clic + 1)}>Cliccato {clic} volte</button>\n}"
+   },
+   "lv": 1,
+   "q": "usestate stato hook state contatore",
+   "st": "C"
+  },
+  {
+   "id": "react.useeffect",
+   "cat": "react",
+   "arg": "react.stato",
+   "t": "Eseguire codice dopo il disegno",
+   "s": "useEffect(() => { … }, [dipendenze])",
+   "c": "L’effetto parte dopo il disegno e di nuovo quando cambia una dipendenza.",
+   "k": {
+    "l": "jsx",
+    "t": "import { useEffect } from 'react'\n\nexport default function Titolo({ nome = 'Anna' }) {\n  useEffect(() => {\n    document.title = `Ciao, ${nome}`\n  }, [nome])\n  return <h1>{nome}</h1>\n}"
+   },
+   "lv": 2,
+   "q": "useeffect effetto hook dipendenze",
+   "st": "C"
+  },
+  {
+   "id": "electron.finestra",
+   "cat": "electron",
+   "arg": "electron.finestre",
+   "t": "Aprire una finestra",
+   "s": "new BrowserWindow({ width, height })",
+   "c": "Crea una finestra dell’app desktop e ci carica una pagina.",
+   "k": {
+    "l": "js",
+    "t": "import { app, BrowserWindow } from 'electron'\n\napp.whenReady().then(() => {\n  const finestra = new BrowserWindow({ width: 900, height: 600 })\n  finestra.loadFile('index.html')\n})"
+   },
+   "lv": 1,
+   "q": "browserwindow finestra app desktop",
+   "st": "C"
+  },
+  {
+   "id": "node.leggi-righe",
+   "cat": "node",
+   "arg": "node.file",
+   "t": "Leggere un file riga per riga",
+   "s": "readline.createInterface({ input: createReadStream(percorso) })",
+   "c": "Legge un file grande una riga alla volta con <code>for await</code>.",
+   "k": {
+    "l": "js",
+    "t": "import { createReadStream } from 'node:fs'\nimport { createInterface } from 'node:readline'\n\nconst righe = createInterface({ input: createReadStream('contatti.txt') })\nfor await (const riga of righe) console.log(riga)"
+   },
+   "p": [
+    {
+     "l": "js",
+     "t": "import { writeFileSync } from 'node:fs'\nwriteFileSync('contatti.txt', 'Anna\\nMarco\\n')"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 2,
+   "co": "file.leggi-righe",
+   "q": "readline righe linee stream",
+   "st": "E"
+  },
+  {
+   "id": "node.leggi-tutto",
+   "cat": "node",
+   "arg": "node.file",
+   "t": "Leggere tutto un file",
+   "s": "await readFile(percorso, 'utf8')",
+   "c": "Restituisce l’intero contenuto del file come testo.",
+   "k": {
+    "l": "js",
+    "t": "import { readFile } from 'node:fs/promises'\nconsole.log(await readFile('contatti.txt', 'utf8'))"
+   },
+   "p": [
+    {
+     "l": "js",
+     "t": "import { writeFileSync } from 'node:fs'\nwriteFileSync('contatti.txt', 'Anna\\nMarco\\n')"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-tutto",
+   "q": "readfile fs promises contenuto",
+   "st": "E"
+  },
+  {
+   "id": "node.scrivi",
+   "cat": "node",
+   "arg": "node.file",
+   "t": "Scrivere un file",
+   "s": "await writeFile(percorso, testo)",
+   "c": "Crea il file, o lo sovrascrive, con il testo dato.",
+   "k": {
+    "l": "js",
+    "t": "import { readFile, writeFile } from 'node:fs/promises'\nawait writeFile('saluto.txt', 'Ciao!')\nconsole.log(await readFile('saluto.txt', 'utf8'))"
+   },
+   "u": "Ciao!",
+   "lv": 1,
+   "co": "file.scrivi",
+   "q": "writefile fs promises salvare",
+   "st": "E"
+  },
+  {
+   "id": "http.get",
+   "cat": "http",
+   "arg": "http.richieste",
+   "t": "Chiedere una risorsa",
+   "s": "GET /percorso HTTP/1.1",
+   "c": "Legge una risorsa senza modificarla; il server risponde con lo stato e il contenuto.",
+   "k": {
+    "l": "http",
+    "t": "GET /api/contatti/1 HTTP/1.1\nHost: example.com\nAccept: application/json"
+   },
+   "lv": 1,
+   "q": "get richiesta leggere api rest",
+   "st": "D"
+  },
+  {
+   "id": "cpp.maiuscolo",
+   "cat": "cpp",
+   "arg": "cpp.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "std::ranges::transform(s, s.begin(), toupper)",
+   "c": "Trasforma ogni carattere con <code>std::toupper</code>.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <algorithm>\n#include <cctype>\n#include <iostream>\n#include <string>\n\nstd::string nome = \"anna\";\nstd::ranges::transform(nome, nome.begin(), [](unsigned char c) { return std::toupper(c); });\nstd::cout << nome << '\\n';"
+   },
+   "u": "ANNA",
+   "lv": 2,
+   "co": "testo.maiuscolo",
+   "q": "toupper uppercase transform",
+   "st": "E"
+  },
+  {
+   "id": "cpp.contiene",
+   "cat": "cpp",
+   "arg": "cpp.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "testo.contains(parte)",
+   "c": "Vale <code>true</code> se la parte compare nel testo.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <iostream>\n#include <string>\n\nstd::string email = \"anna@example.com\";\nstd::cout << std::boolalpha << email.contains(\"@example\") << '\\n';"
+   },
+   "u": "true",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "contains find npos",
+   "d": "C++23",
+   "st": "E"
+  },
+  {
+   "id": "cpp.numero",
+   "cat": "cpp",
+   "arg": "cpp.numeri",
+   "t": "Convertire un testo in numero",
+   "s": "std::stoi(testo)",
+   "c": "Converte il testo in <code>int</code>; lancia <code>std::invalid_argument</code> se non è valido.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <iostream>\n#include <string>\n\nint n = std::stoi(\"42\");\nstd::cout << n + 1 << '\\n';"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "stoi conversione cast parse",
+   "st": "E"
+  },
+  {
+   "id": "cpp.for",
+   "cat": "cpp",
+   "arg": "cpp.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for (int i = inizio; i < fine; ++i)",
+   "c": "Il ciclo classico con un contatore.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <iostream>\n\nfor (int i = 1; i < 4; ++i) std::cout << i << '\\n';"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "for contatore intervallo",
+   "st": "E"
+  },
+  {
+   "id": "cpp.vector",
+   "cat": "cpp",
+   "arg": "cpp.collezioni",
+   "t": "Creare un vettore",
+   "s": "std::vector<int> v{valori}",
+   "c": "Un array che cresce: <code>push_back</code> aggiunge in fondo, <code>size</code> conta gli elementi.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <iostream>\n#include <vector>\n\nstd::vector<int> eta{34, 28, 41};\neta.push_back(19);\nstd::cout << eta.size() << \" elementi, il primo è \" << eta[0] << '\\n';"
+   },
+   "u": "4 elementi, il primo è 34",
+   "lv": 1,
+   "co": "lista.crea",
+   "q": "vector vettore array push_back",
+   "st": "E"
+  },
+  {
+   "id": "cpp.ordina",
+   "cat": "cpp",
+   "arg": "cpp.collezioni",
+   "t": "Ordinare un vettore",
+   "s": "std::ranges::sort(contenitore)",
+   "c": "Ordina sul posto in ordine crescente.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <algorithm>\n#include <iostream>\n#include <vector>\n\nstd::vector<int> eta{34, 28, 41};\nstd::ranges::sort(eta);\nfor (int e : eta) std::cout << e << ' ';"
+   },
+   "u": "28 34 41",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort algorithm ranges ordine",
+   "d": "C++20",
+   "st": "E"
+  },
+  {
+   "id": "cpp.doppioni",
+   "cat": "cpp",
+   "arg": "cpp.collezioni",
+   "t": "Togliere i doppioni da un vettore",
+   "s": "sort + std::unique + erase",
+   "c": "Ordina, sposta i doppioni in fondo con <code>unique</code> e li cancella con <code>erase</code>.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <algorithm>\n#include <iostream>\n#include <string>\n#include <vector>\n\nstd::vector<std::string> g{\"Lavoro\", \"Amici\", \"Lavoro\"};\nstd::ranges::sort(g);\ng.erase(std::unique(g.begin(), g.end()), g.end());\nfor (const auto& x : g) std::cout << x << ' ';"
+   },
+   "u": "Amici Lavoro",
+   "lv": 2,
+   "co": "lista.doppioni",
+   "q": "unique erase duplicati",
+   "st": "E"
+  },
+  {
+   "id": "cpp.mappa",
+   "cat": "cpp",
+   "arg": "cpp.collezioni",
+   "t": "Creare una mappa",
+   "s": "std::map<Chiave, Valore>",
+   "c": "Una mappa ordinata per chiave; l’indice <code>[chiave]</code> crea la voce se manca.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <iostream>\n#include <map>\n#include <string>\n\nstd::map<std::string, std::string> telefoni{{\"Anna\", \"333 000 0101\"}};\ntelefoni[\"Marco\"] = \"333 000 0102\";\nstd::cout << telefoni[\"Marco\"] << \" (\" << telefoni.size() << \")\\n\";"
+   },
+   "u": "333 000 0102 (2)",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "map unordered_map dizionario",
+   "st": "E"
+  },
+  {
+   "id": "cpp.leggi-righe",
+   "cat": "cpp",
+   "arg": "cpp.file",
+   "t": "Leggere un file riga per riga",
+   "s": "std::getline(file, riga)",
+   "c": "Legge una riga alla volta finché il file non finisce.",
+   "k": {
+    "l": "cpp",
+    "t": "#include <fstream>\n#include <iostream>\n#include <string>\n\nstd::ifstream file(\"contatti.txt\");\nstd::string riga;\nwhile (std::getline(file, riga)) std::cout << riga << '\\n';"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-righe",
+   "q": "getline ifstream righe linee",
+   "st": "E"
+  },
+  {
+   "id": "cs.dividi",
+   "cat": "cs",
+   "arg": "cs.testi",
+   "t": "Dividere un testo",
+   "s": "testo.Split(separatore)",
+   "c": "Restituisce un array con le parti del testo.",
+   "k": {
+    "l": "csharp",
+    "t": "var parti = \"Anna;Bianchi;Famiglia\".Split(';');\nConsole.WriteLine(string.Join(\" | \", parti));"
+   },
+   "u": "Anna | Bianchi | Famiglia",
+   "lv": 1,
+   "co": "testo.dividi",
+   "q": "split separare spezzare",
+   "st": "E"
+  },
+  {
+   "id": "cs.unisci",
+   "cat": "cs",
+   "arg": "cs.testi",
+   "t": "Unire testi con un separatore",
+   "s": "string.Join(separatore, elementi)",
+   "c": "Incolla gli elementi con il separatore in mezzo.",
+   "k": {
+    "l": "csharp",
+    "t": "Console.WriteLine(string.Join(\", \", new[] { \"Anna\", \"Marco\", \"Sara\" }));"
+   },
+   "u": "Anna, Marco, Sara",
+   "lv": 1,
+   "co": "testo.unisci",
+   "q": "join concatenare",
+   "st": "E"
+  },
+  {
+   "id": "cs.maiuscolo",
+   "cat": "cs",
+   "arg": "cs.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "testo.ToUpper()",
+   "c": "Restituisce il testo in maiuscolo; <code>ToLower</code> fa il contrario.",
+   "k": {
+    "l": "csharp",
+    "t": "Console.WriteLine(\"anna bianchi\".ToUpper());"
+   },
+   "u": "ANNA BIANCHI",
+   "lv": 1,
+   "co": "testo.maiuscolo",
+   "q": "toupper uppercase",
+   "st": "E"
+  },
+  {
+   "id": "cs.contiene",
+   "cat": "cs",
+   "arg": "cs.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "testo.Contains(parte)",
+   "c": "Vale <code>true</code> se la parte compare nel testo.",
+   "k": {
+    "l": "csharp",
+    "t": "Console.WriteLine(\"anna@example.com\".Contains(\"@example\"));"
+   },
+   "u": "True",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "contains includes",
+   "st": "E"
+  },
+  {
+   "id": "cs.numero",
+   "cat": "cs",
+   "arg": "cs.numeri-date",
+   "t": "Convertire un testo in numero",
+   "s": "int.Parse(testo)",
+   "c": "Converte il testo in intero; se non è valido lancia <code>FormatException</code>.",
+   "n": "Con <code>int.TryParse</code> eviti l’eccezione quando il testo potrebbe non essere un numero.",
+   "k": {
+    "l": "csharp",
+    "t": "int n = int.Parse(\"42\");\nConsole.WriteLine(n + 1);"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "parse tryparse conversione cast",
+   "st": "E"
+  },
+  {
+   "id": "cs.oggi",
+   "cat": "cs",
+   "arg": "cs.numeri-date",
+   "t": "Ottenere la data e l’ora attuali",
+   "s": "DateTime.Now",
+   "c": "Data e ora locali di adesso; <code>ToString</code> le formatta.",
+   "k": {
+    "l": "csharp",
+    "t": "Console.WriteLine(DateTime.Now.ToString(\"dd/MM/yyyy HH:mm\"));"
+   },
+   "lv": 1,
+   "co": "data.adesso",
+   "q": "datetime now oggi adesso orario",
+   "st": "E"
+  },
+  {
+   "id": "cs.for",
+   "cat": "cs",
+   "arg": "cs.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for (int i = inizio; i < fine; i++)",
+   "c": "Il ciclo classico con un contatore.",
+   "k": {
+    "l": "csharp",
+    "t": "for (int i = 1; i < 4; i++)\n    Console.WriteLine(i);"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "for contatore intervallo",
+   "st": "E"
+  },
+  {
+   "id": "cs.ordina",
+   "cat": "cs",
+   "arg": "cs.collezioni",
+   "t": "Ordinare una lista",
+   "s": "lista.Sort() · elenco.Order()",
+   "c": "<code>Sort</code> ordina sul posto; con LINQ <code>Order</code> e <code>OrderBy</code> restituiscono una sequenza nuova.",
+   "k": {
+    "l": "csharp",
+    "t": "List<int> eta = [34, 28, 41];\neta.Sort();\nConsole.WriteLine(string.Join(\", \", eta));"
+   },
+   "u": "28, 34, 41",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort orderby linq ordine",
+   "st": "E"
+  },
+  {
+   "id": "cs.doppioni",
+   "cat": "cs",
+   "arg": "cs.collezioni",
+   "t": "Togliere i doppioni",
+   "s": "elenco.Distinct()",
+   "c": "Restituisce gli elementi senza ripetizioni, nell’ordine in cui compaiono.",
+   "k": {
+    "l": "csharp",
+    "t": "string[] gruppi = [\"Amici\", \"Lavoro\", \"Amici\"];\nConsole.WriteLine(string.Join(\", \", gruppi.Distinct()));"
+   },
+   "u": "Amici, Lavoro",
+   "lv": 1,
+   "co": "lista.doppioni",
+   "q": "distinct duplicati unici linq",
+   "st": "E"
+  },
+  {
+   "id": "cs.filtra",
+   "cat": "cs",
+   "arg": "cs.collezioni",
+   "t": "Filtrare una sequenza",
+   "s": "elenco.Where(x => condizione)",
+   "c": "Tiene gli elementi che rispettano la condizione (LINQ).",
+   "k": {
+    "l": "csharp",
+    "t": "int[] eta = [17, 34, 15, 41];\nConsole.WriteLine(string.Join(\", \", eta.Where(e => e >= 18)));"
+   },
+   "u": "34, 41",
+   "lv": 1,
+   "co": "lista.filtra",
+   "q": "where filter linq",
+   "st": "E"
+  },
+  {
+   "id": "cs.map",
+   "cat": "cs",
+   "arg": "cs.collezioni",
+   "t": "Trasformare ogni elemento",
+   "s": "elenco.Select(x => nuovo)",
+   "c": "Applica la funzione a ogni elemento (LINQ).",
+   "k": {
+    "l": "csharp",
+    "t": "string[] nomi = [\"anna\", \"marco\"];\nConsole.WriteLine(string.Join(\", \", nomi.Select(n => n.ToUpper())));"
+   },
+   "u": "ANNA, MARCO",
+   "lv": 1,
+   "co": "lista.mappa",
+   "q": "select map linq proiezione",
+   "st": "E"
+  },
+  {
+   "id": "cs.dizionario",
+   "cat": "cs",
+   "arg": "cs.collezioni",
+   "t": "Creare un dizionario",
+   "s": "new Dictionary<TChiave, TValore>()",
+   "c": "Una tabella chiave → valore; l’indice <code>[chiave]</code> legge e scrive.",
+   "k": {
+    "l": "csharp",
+    "t": "var telefoni = new Dictionary<string, string> { [\"Anna\"] = \"333 000 0101\" };\ntelefoni[\"Marco\"] = \"333 000 0102\";\nConsole.WriteLine($\"{telefoni[\"Marco\"]} ({telefoni.Count})\");"
+   },
+   "u": "333 000 0102 (2)",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "dictionary dizionario map hash chiave valore",
+   "st": "E"
+  },
+  {
+   "id": "cs.try",
+   "cat": "cs",
+   "arg": "cs.errori",
+   "t": "Gestire un errore",
+   "s": "try { … } catch (Tipo e) { … }",
+   "c": "Se il blocco lancia l’eccezione indicata, l’esecuzione passa al <code>catch</code>.",
+   "k": {
+    "l": "csharp",
+    "t": "try\n{\n    int.Parse(\"abc\");\n}\ncatch (FormatException e)\n{\n    Console.WriteLine($\"Non è un numero: {e.GetType().Name}\");\n}"
+   },
+   "u": "Non è un numero: FormatException",
+   "lv": 1,
+   "co": "errore.gestisci",
+   "q": "try catch exception eccezione",
+   "st": "E"
+  },
+  {
+   "id": "cs.leggi-righe",
+   "cat": "cs",
+   "arg": "cs.file",
+   "t": "Leggere un file riga per riga",
+   "s": "File.ReadLines(percorso)",
+   "c": "Restituisce le righe una alla volta, senza caricare tutto il file.",
+   "k": {
+    "l": "csharp",
+    "t": "foreach (var riga in File.ReadLines(\"contatti.txt\"))\n    Console.WriteLine(riga);"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-righe",
+   "q": "readlines righe linee file",
+   "st": "E"
+  },
+  {
+   "id": "cs.leggi-tutto",
+   "cat": "cs",
+   "arg": "cs.file",
+   "t": "Leggere tutto un file",
+   "s": "File.ReadAllText(percorso)",
+   "c": "Restituisce l’intero contenuto come stringa.",
+   "k": {
+    "l": "csharp",
+    "t": "Console.Write(File.ReadAllText(\"contatti.txt\"));"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-tutto",
+   "q": "readalltext contenuto",
+   "st": "E"
+  },
+  {
+   "id": "cs.scrivi",
+   "cat": "cs",
+   "arg": "cs.file",
+   "t": "Scrivere un file",
+   "s": "File.WriteAllText(percorso, testo)",
+   "c": "Crea il file, o lo sovrascrive, con il testo dato.",
+   "k": {
+    "l": "csharp",
+    "t": "File.WriteAllText(\"saluto.txt\", \"Ciao!\");\nConsole.WriteLine(File.ReadAllText(\"saluto.txt\"));"
+   },
+   "u": "Ciao!",
+   "lv": 1,
+   "co": "file.scrivi",
+   "q": "writealltext salvare",
+   "st": "E"
+  },
+  {
+   "id": "java.dividi",
+   "cat": "java",
+   "arg": "java.testi",
+   "t": "Dividere un testo",
+   "s": "testo.split(regex)",
+   "c": "Restituisce un array; il separatore è un’espressione regolare.",
+   "k": {
+    "l": "java",
+    "t": "String[] parti = \"Anna;Bianchi;Famiglia\".split(\";\");\nSystem.out.println(String.join(\" | \", parti));"
+   },
+   "u": "Anna | Bianchi | Famiglia",
+   "lv": 1,
+   "co": "testo.dividi",
+   "q": "split separare spezzare",
+   "st": "E"
+  },
+  {
+   "id": "java.unisci",
+   "cat": "java",
+   "arg": "java.testi",
+   "t": "Unire testi con un separatore",
+   "s": "String.join(separatore, elementi)",
+   "c": "Incolla gli elementi con il separatore in mezzo.",
+   "k": {
+    "l": "java",
+    "t": "System.out.println(String.join(\", \", \"Anna\", \"Marco\", \"Sara\"));"
+   },
+   "u": "Anna, Marco, Sara",
+   "lv": 1,
+   "co": "testo.unisci",
+   "q": "join concatenare",
+   "st": "E"
+  },
+  {
+   "id": "java.maiuscolo",
+   "cat": "java",
+   "arg": "java.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "testo.toUpperCase()",
+   "c": "Restituisce il testo in maiuscolo.",
+   "k": {
+    "l": "java",
+    "t": "System.out.println(\"anna bianchi\".toUpperCase());"
+   },
+   "u": "ANNA BIANCHI",
+   "lv": 1,
+   "co": "testo.maiuscolo",
+   "q": "touppercase uppercase",
+   "st": "E"
+  },
+  {
+   "id": "java.contiene",
+   "cat": "java",
+   "arg": "java.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "testo.contains(parte)",
+   "c": "Vale <code>true</code> se la parte compare nel testo.",
+   "k": {
+    "l": "java",
+    "t": "System.out.println(\"anna@example.com\".contains(\"@example\"));"
+   },
+   "u": "true",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "contains includes",
+   "st": "E"
+  },
+  {
+   "id": "java.numero",
+   "cat": "java",
+   "arg": "java.numeri",
+   "t": "Convertire un testo in numero",
+   "s": "Integer.parseInt(testo)",
+   "c": "Converte il testo in <code>int</code>; se non è valido lancia <code>NumberFormatException</code>.",
+   "k": {
+    "l": "java",
+    "t": "int n = Integer.parseInt(\"42\");\nSystem.out.println(n + 1);"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "parseint conversione cast integer",
+   "st": "E"
+  },
+  {
+   "id": "java.for",
+   "cat": "java",
+   "arg": "java.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for (int i = inizio; i < fine; i++)",
+   "c": "Il ciclo classico con un contatore.",
+   "k": {
+    "l": "java",
+    "t": "for (int i = 1; i < 4; i++) {\n    System.out.println(i);\n}"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "for contatore intervallo",
+   "st": "E"
+  },
+  {
+   "id": "java.lista",
+   "cat": "java",
+   "arg": "java.collezioni",
+   "t": "Creare una lista e aggiungere elementi",
+   "s": "List<T> lista = new ArrayList<>()",
+   "c": "Una lista che cresce; <code>add</code> aggiunge in fondo, <code>size</code> conta.",
+   "k": {
+    "l": "java",
+    "t": "import java.util.ArrayList;\nimport java.util.List;\n\nList<String> nomi = new ArrayList<>();\nnomi.add(\"Anna\");\nnomi.add(\"Marco\");\nSystem.out.println(nomi + \" \" + nomi.size());"
+   },
+   "u": "[Anna, Marco] 2",
+   "lv": 1,
+   "co": "lista.crea",
+   "q": "arraylist list add array",
+   "st": "E"
+  },
+  {
+   "id": "java.ordina",
+   "cat": "java",
+   "arg": "java.collezioni",
+   "t": "Ordinare una lista",
+   "s": "Collections.sort(lista)",
+   "c": "Ordina la lista sul posto in ordine naturale.",
+   "k": {
+    "l": "java",
+    "t": "import java.util.ArrayList;\nimport java.util.Collections;\nimport java.util.List;\n\nList<Integer> eta = new ArrayList<>(List.of(34, 28, 41));\nCollections.sort(eta);\nSystem.out.println(eta);"
+   },
+   "u": "[28, 34, 41]",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort collections comparator ordine",
+   "st": "E"
+  },
+  {
+   "id": "java.doppioni",
+   "cat": "java",
+   "arg": "java.collezioni",
+   "t": "Togliere i doppioni",
+   "s": "lista.stream().distinct().toList()",
+   "c": "Restituisce una lista senza ripetizioni, nell’ordine originale.",
+   "k": {
+    "l": "java",
+    "t": "import java.util.List;\n\nList<String> gruppi = List.of(\"Amici\", \"Lavoro\", \"Amici\");\nSystem.out.println(gruppi.stream().distinct().toList());"
+   },
+   "u": "[Amici, Lavoro]",
+   "lv": 2,
+   "co": "lista.doppioni",
+   "q": "distinct duplicati unici stream",
+   "st": "E"
+  },
+  {
+   "id": "java.filtra",
+   "cat": "java",
+   "arg": "java.collezioni",
+   "t": "Filtrare una lista",
+   "s": "stream().filter(x -> condizione)",
+   "c": "Tiene gli elementi che rispettano la condizione.",
+   "k": {
+    "l": "java",
+    "t": "import java.util.List;\n\nList<Integer> eta = List.of(17, 34, 15, 41);\nSystem.out.println(eta.stream().filter(e -> e >= 18).toList());"
+   },
+   "u": "[34, 41]",
+   "lv": 2,
+   "co": "lista.filtra",
+   "q": "filter stream lambda",
+   "st": "E"
+  },
+  {
+   "id": "java.map",
+   "cat": "java",
+   "arg": "java.collezioni",
+   "t": "Trasformare ogni elemento",
+   "s": "stream().map(funzione)",
+   "c": "Applica la funzione a ogni elemento.",
+   "k": {
+    "l": "java",
+    "t": "import java.util.List;\n\nList<String> nomi = List.of(\"anna\", \"marco\");\nSystem.out.println(nomi.stream().map(String::toUpperCase).toList());"
+   },
+   "u": "[ANNA, MARCO]",
+   "lv": 2,
+   "co": "lista.mappa",
+   "q": "map stream lambda",
+   "st": "E"
+  },
+  {
+   "id": "java.mappa",
+   "cat": "java",
+   "arg": "java.collezioni",
+   "t": "Creare una mappa",
+   "s": "Map<K, V> mappa = new HashMap<>()",
+   "c": "Una tabella chiave → valore; <code>put</code> scrive, <code>get</code> legge.",
+   "k": {
+    "l": "java",
+    "t": "import java.util.HashMap;\nimport java.util.Map;\n\nMap<String, String> telefoni = new HashMap<>();\ntelefoni.put(\"Anna\", \"333 000 0101\");\nSystem.out.println(telefoni.get(\"Anna\"));"
+   },
+   "u": "333 000 0101",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "hashmap map dizionario chiave valore",
+   "st": "E"
+  },
+  {
+   "id": "java.try",
+   "cat": "java",
+   "arg": "java.errori",
+   "t": "Gestire un’eccezione",
+   "s": "try { … } catch (Tipo e) { … }",
+   "c": "Se il blocco lancia l’eccezione indicata, l’esecuzione passa al <code>catch</code>.",
+   "k": {
+    "l": "java",
+    "t": "try {\n    Integer.parseInt(\"abc\");\n} catch (NumberFormatException e) {\n    System.out.println(\"Non è un numero: \" + e.getMessage());\n}"
+   },
+   "u": "Non è un numero: For input string: \"abc\"",
+   "lv": 1,
+   "co": "errore.gestisci",
+   "q": "try catch exception errore",
+   "st": "E"
+  },
+  {
+   "id": "java.leggi-righe",
+   "cat": "java",
+   "arg": "java.file",
+   "t": "Leggere un file riga per riga",
+   "s": "Files.readAllLines(Path.of(percorso))",
+   "c": "Restituisce tutte le righe in una lista; per file enormi usa <code>Files.lines</code>.",
+   "k": {
+    "l": "java",
+    "t": "import java.nio.file.Files;\nimport java.nio.file.Path;\n\nfor (String riga : Files.readAllLines(Path.of(\"contatti.txt\"))) {\n    System.out.println(riga);\n}"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-righe",
+   "q": "files readalllines path righe linee",
+   "st": "E"
+  },
+  {
+   "id": "rust.dividi",
+   "cat": "rust",
+   "arg": "rust.testi",
+   "t": "Dividere un testo",
+   "s": "testo.split(separatore)",
+   "c": "Restituisce un iteratore sulle parti; <code>collect</code> le raccoglie in un vettore.",
+   "k": {
+    "l": "rust",
+    "t": "let parti: Vec<&str> = \"Anna;Bianchi;Famiglia\".split(';').collect();\nprintln!(\"{:?}\", parti);"
+   },
+   "u": "[\"Anna\", \"Bianchi\", \"Famiglia\"]",
+   "lv": 1,
+   "co": "testo.dividi",
+   "q": "split separare spezzare",
+   "st": "E"
+  },
+  {
+   "id": "rust.unisci",
+   "cat": "rust",
+   "arg": "rust.testi",
+   "t": "Unire testi con un separatore",
+   "s": "slice.join(separatore)",
+   "c": "Incolla gli elementi di una slice di testi con il separatore in mezzo.",
+   "k": {
+    "l": "rust",
+    "t": "let nomi = [\"Anna\", \"Marco\", \"Sara\"];\nprintln!(\"{}\", nomi.join(\", \"));"
+   },
+   "u": "Anna, Marco, Sara",
+   "lv": 1,
+   "co": "testo.unisci",
+   "q": "join concatenare",
+   "st": "E"
+  },
+  {
+   "id": "rust.maiuscolo",
+   "cat": "rust",
+   "arg": "rust.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "testo.to_uppercase()",
+   "c": "Restituisce una nuova <code>String</code> in maiuscolo.",
+   "k": {
+    "l": "rust",
+    "t": "println!(\"{}\", \"anna bianchi\".to_uppercase());"
+   },
+   "u": "ANNA BIANCHI",
+   "lv": 1,
+   "co": "testo.maiuscolo",
+   "q": "uppercase lowercase",
+   "st": "E"
+  },
+  {
+   "id": "rust.contiene",
+   "cat": "rust",
+   "arg": "rust.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "testo.contains(parte)",
+   "c": "Vale <code>true</code> se la parte compare nel testo.",
+   "k": {
+    "l": "rust",
+    "t": "println!(\"{}\", \"anna@example.com\".contains(\"@example\"));"
+   },
+   "u": "true",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "contains includes",
+   "st": "E"
+  },
+  {
+   "id": "rust.numero",
+   "cat": "rust",
+   "arg": "rust.numeri-date",
+   "t": "Convertire un testo in numero",
+   "s": "testo.parse::<i32>()",
+   "c": "Restituisce un <code>Result</code>: <code>Ok(numero)</code> o <code>Err</code> se il testo non è valido.",
+   "k": {
+    "l": "rust",
+    "t": "let n: i32 = \"42\".parse().unwrap();\nprintln!(\"{}\", n + 1);"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "parse conversione cast i32",
+   "st": "E"
+  },
+  {
+   "id": "rust.for-intervallo",
+   "cat": "rust",
+   "arg": "rust.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for i in inizio..fine",
+   "c": "<code>a..b</code> esclude la fine, <code>a..=b</code> la include.",
+   "k": {
+    "l": "rust",
+    "t": "for i in 1..4 {\n    println!(\"{i}\");\n}"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "for range intervallo contatore",
+   "st": "E"
+  },
+  {
+   "id": "rust.fn",
+   "cat": "rust",
+   "arg": "rust.funzioni",
+   "t": "Definire una funzione",
+   "s": "fn nome(parametro: Tipo) -> Ritorno",
+   "c": "L’ultima espressione senza punto e virgola è il valore restituito.",
+   "k": {
+    "l": "rust",
+    "t": "fn saluta(nome: &str) -> String {\n    format!(\"Ciao, {nome}!\")\n}\n\nfn main() {\n    println!(\"{}\", saluta(\"Marco\"));\n}"
+   },
+   "u": "Ciao, Marco!",
+   "lv": 1,
+   "co": "funzione.definisci",
+   "q": "fn function return",
+   "st": "E"
+  },
+  {
+   "id": "rust.vec",
+   "cat": "rust",
+   "arg": "rust.collezioni",
+   "t": "Creare un vettore",
+   "s": "vec![a, b, c]",
+   "c": "Un elenco che cresce: <code>push</code> aggiunge in fondo, <code>len</code> dice quanti elementi ha.",
+   "k": {
+    "l": "rust",
+    "t": "let mut nomi = vec![\"Anna\", \"Marco\"];\nnomi.push(\"Sara\");\nprintln!(\"{:?} ({} nomi)\", nomi, nomi.len());"
+   },
+   "u": "[\"Anna\", \"Marco\", \"Sara\"] (3 nomi)",
+   "lv": 1,
+   "co": "lista.crea",
+   "q": "vec vettore push array lista",
+   "st": "E"
+  },
+  {
+   "id": "rust.doppioni",
+   "cat": "rust",
+   "arg": "rust.collezioni",
+   "t": "Togliere i doppioni da un vettore",
+   "s": "v.sort(); v.dedup();",
+   "c": "Ordina e poi toglie i doppioni <b>consecutivi</b>; l’ordine originale si perde.",
+   "k": {
+    "l": "rust",
+    "t": "let mut gruppi = vec![\"Lavoro\", \"Amici\", \"Lavoro\", \"Famiglia\"];\ngruppi.sort();\ngruppi.dedup();\nprintln!(\"{:?}\", gruppi);"
+   },
+   "u": "[\"Amici\", \"Famiglia\", \"Lavoro\"]",
+   "lv": 1,
+   "co": "lista.doppioni",
+   "q": "dedup duplicati unici hashset",
+   "st": "E"
+  },
+  {
+   "id": "rust.ordina",
+   "cat": "rust",
+   "arg": "rust.collezioni",
+   "t": "Ordinare un vettore",
+   "s": "v.sort() · v.sort_by(|a, b| …)",
+   "c": "Ordina sul posto; <code>sort_by</code> accetta un confronto personalizzato.",
+   "k": {
+    "l": "rust",
+    "t": "let mut eta = vec![34, 28, 41];\neta.sort();\nprintln!(\"{:?}\", eta);"
+   },
+   "u": "[28, 34, 41]",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort ordine sort_by",
+   "st": "E"
+  },
+  {
+   "id": "rust.filtra",
+   "cat": "rust",
+   "arg": "rust.collezioni",
+   "t": "Filtrare un vettore",
+   "s": "iter().filter(|x| condizione).collect()",
+   "c": "Tiene gli elementi per cui la chiusura restituisce <code>true</code>.",
+   "k": {
+    "l": "rust",
+    "t": "let eta = vec![17, 34, 15, 41];\nlet adulti: Vec<_> = eta.iter().filter(|&&e| e >= 18).collect();\nprintln!(\"{:?}\", adulti);"
+   },
+   "u": "[34, 41]",
+   "lv": 2,
+   "co": "lista.filtra",
+   "q": "filter iter collect closure",
+   "st": "E"
+  },
+  {
+   "id": "rust.map",
+   "cat": "rust",
+   "arg": "rust.collezioni",
+   "t": "Trasformare ogni elemento",
+   "s": "iter().map(|x| nuovo).collect()",
+   "c": "Applica la chiusura a ogni elemento e raccoglie i risultati.",
+   "k": {
+    "l": "rust",
+    "t": "let nomi = [\"anna\", \"marco\"];\nlet maiuscoli: Vec<String> = nomi.iter().map(|n| n.to_uppercase()).collect();\nprintln!(\"{:?}\", maiuscoli);"
+   },
+   "u": "[\"ANNA\", \"MARCO\"]",
+   "lv": 2,
+   "co": "lista.mappa",
+   "q": "map iter collect closure",
+   "st": "E"
+  },
+  {
+   "id": "rust.hashmap",
+   "cat": "rust",
+   "arg": "rust.collezioni",
+   "t": "Creare una mappa",
+   "s": "HashMap::new()",
+   "c": "Una tabella chiave → valore; <code>insert</code> aggiunge, <code>get</code> legge.",
+   "k": {
+    "l": "rust",
+    "t": "use std::collections::HashMap;\n\nlet mut telefoni = HashMap::new();\ntelefoni.insert(\"Anna\", \"333 000 0101\");\nprintln!(\"{}\", telefoni[\"Anna\"]);"
+   },
+   "u": "333 000 0101",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "hashmap dizionario map chiave valore",
+   "st": "E"
+  },
+  {
+   "id": "rust.result",
+   "cat": "rust",
+   "arg": "rust.errori",
+   "t": "Gestire un errore con Result",
+   "s": "match risultato { Ok(v) => …, Err(e) => … }",
+   "c": "Le funzioni che possono fallire restituiscono <code>Result</code>: lo esamini con <code>match</code> o lo passi su con <code>?</code>.",
+   "k": {
+    "l": "rust",
+    "t": "match \"abc\".parse::<i32>() {\n    Ok(n) => println!(\"Numero: {n}\"),\n    Err(e) => println!(\"Non è un numero: {e}\"),\n}"
+   },
+   "u": "Non è un numero: invalid digit found in string",
+   "lv": 1,
+   "co": "errore.gestisci",
+   "q": "result err ok match errore",
+   "st": "E"
+  },
+  {
+   "id": "rust.option",
+   "cat": "rust",
+   "arg": "rust.errori",
+   "t": "Gestire un valore che può mancare",
+   "s": "Option<T> · if let Some(x) = …",
+   "c": "Al posto di <code>null</code> Rust usa <code>Option</code>: <code>Some(valore)</code> o <code>None</code>.",
+   "k": {
+    "l": "rust",
+    "t": "let telefoni = [\"333 000 0101\"];\nmatch telefoni.get(3) {\n    Some(t) => println!(\"{t}\"),\n    None => println!(\"nessun telefono\"),\n}"
+   },
+   "u": "nessun telefono",
+   "lv": 2,
+   "q": "option some none null mancante",
+   "st": "E"
+  },
+  {
+   "id": "rust.leggi-righe",
+   "cat": "rust",
+   "arg": "rust.file",
+   "t": "Leggere un file riga per riga",
+   "s": "BufReader::new(File::open(percorso)?).lines()",
+   "c": "Legge il file con un buffer e restituisce le righe una alla volta.",
+   "k": {
+    "l": "rust",
+    "t": "use std::fs::File;\nuse std::io::{BufRead, BufReader};\n\nlet file = File::open(\"contatti.txt\").unwrap();\nfor riga in BufReader::new(file).lines() {\n    println!(\"{}\", riga.unwrap());\n}"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 2,
+   "co": "file.leggi-righe",
+   "q": "bufreader lines righe linee file",
+   "st": "E"
+  },
+  {
+   "id": "rust.leggi-tutto",
+   "cat": "rust",
+   "arg": "rust.file",
+   "t": "Leggere tutto un file",
+   "s": "fs::read_to_string(percorso)?",
+   "c": "Restituisce l’intero file come <code>String</code>.",
+   "k": {
+    "l": "rust",
+    "t": "use std::fs;\n\nlet testo = fs::read_to_string(\"contatti.txt\").expect(\"file mancante\");\nprint!(\"{testo}\");"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-tutto",
+   "q": "read_to_string fs contenuto",
+   "st": "E"
+  },
+  {
+   "id": "py.doppioni",
+   "cat": "py",
+   "arg": "py.ricette",
+   "t": "Togliere i doppioni da una lista",
+   "s": "list(dict.fromkeys(lista))",
+   "c": "Restituisce una lista senza ripetizioni e <b>mantiene l’ordine</b> di arrivo.",
+   "n": "Con <code>set(lista)</code> fai prima, ma perdi l’ordine degli elementi.",
+   "k": {
+    "l": "python",
+    "t": "nomi = ['Anna', 'Marco', 'Anna', 'Sara', 'Marco']\nunici = list(dict.fromkeys(nomi))\nprint(unici)"
+   },
+   "u": "['Anna', 'Marco', 'Sara']",
+   "lv": 1,
+   "co": "lista.doppioni",
+   "q": "duplicati unici distinct dedup set ripetuti",
+   "v": [
+    "js.doppioni",
+    "sql.distinct"
+   ],
+   "st": "E"
+  },
+  {
+   "id": "py.leggi-csv",
+   "cat": "py",
+   "arg": "py.ricette",
+   "t": "Leggere un file CSV",
+   "s": "csv.DictReader(file)",
+   "c": "Legge un CSV riga per riga; ogni riga è un dizionario con i nomi delle colonne.",
+   "k": {
+    "l": "python",
+    "t": "import csv\n\nwith open('rubrica.csv', encoding='utf-8', newline='') as f:\n    for riga in csv.DictReader(f):\n        print(riga['nome'], riga['gruppo'])"
+   },
+   "p": [
+    {
+     "l": "python",
+     "t": "with open('rubrica.csv', 'w', encoding='utf-8') as f:\n    f.write('nome,gruppo\\nAnna,Famiglia\\nMarco,Lavoro\\n')"
+    }
+   ],
+   "u": "Anna Famiglia\nMarco Lavoro",
+   "lv": 2,
+   "q": "csv tabella colonne dictreader excel separatore",
+   "st": "E"
+  },
+  {
+   "id": "py.json-leggi",
+   "cat": "py",
+   "arg": "py.ricette",
+   "t": "Leggere un file JSON",
+   "s": "json.load(file)",
+   "c": "Trasforma il contenuto JSON del file in dizionari e liste di Python.",
+   "k": {
+    "l": "python",
+    "t": "import json\n\nwith open('contatto.json', encoding='utf-8') as f:\n    contatto = json.load(f)\nprint(contatto['nome'], contatto['telefoni'][0])"
+   },
+   "p": [
+    {
+     "l": "python",
+     "t": "import json\nwith open('contatto.json', 'w', encoding='utf-8') as f:\n    json.dump({'nome': 'Anna', 'telefoni': ['333 000 0101']}, f)"
+    }
+   ],
+   "u": "Anna 333 000 0101",
+   "lv": 1,
+   "q": "json load parse deserializzare",
+   "st": "E"
+  },
+  {
+   "id": "py.dividi",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Dividere un testo",
+   "s": "testo.split(separatore, massimo)",
+   "c": "Spezza il testo in una lista di parti; senza separatore divide sugli spazi.",
+   "k": {
+    "l": "python",
+    "t": "riga = 'Anna;Bianchi;Famiglia'\nprint(riga.split(';'))"
+   },
+   "u": "['Anna', 'Bianchi', 'Famiglia']",
+   "lv": 1,
+   "co": "testo.dividi",
+   "q": "split separare spezzare parti token",
+   "st": "E"
+  },
+  {
+   "id": "py.unisci-testi",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Unire una lista di testi",
+   "s": "separatore.join(lista)",
+   "c": "Incolla gli elementi mettendo il separatore in mezzo.",
+   "k": {
+    "l": "python",
+    "t": "print(', '.join(['Anna', 'Marco', 'Sara']))"
+   },
+   "u": "Anna, Marco, Sara",
+   "lv": 1,
+   "co": "testo.unisci",
+   "q": "join concatenare incollare",
+   "st": "E"
+  },
+  {
+   "id": "py.maiuscolo",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "testo.upper()",
+   "c": "Restituisce una copia del testo tutto in maiuscolo; <code>lower()</code> fa il contrario.",
+   "k": {
+    "l": "python",
+    "t": "print('anna bianchi'.upper())"
+   },
+   "u": "ANNA BIANCHI",
+   "lv": 1,
+   "co": "testo.maiuscolo",
+   "q": "upper uppercase capitali lower",
+   "st": "E"
+  },
+  {
+   "id": "py.contiene",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "parte in testo",
+   "c": "Vale <code>True</code> se la parte compare nel testo, rispettando maiuscole e minuscole.",
+   "k": {
+    "l": "python",
+    "t": "email = 'anna@example.com'\nprint('@example.com' in email)"
+   },
+   "u": "True",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "in contains includes sottostringa",
+   "st": "E"
+  },
+  {
+   "id": "py.fstring",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Inserire valori in un testo",
+   "s": "f'testo {espressione}'",
+   "c": "Le f-string calcolano le espressioni tra graffe e le inseriscono nel testo.",
+   "k": {
+    "l": "python",
+    "t": "nome, eta = 'Anna', 34\nprint(f'{nome} ha {eta} anni')"
+   },
+   "u": "Anna ha 34 anni",
+   "lv": 1,
+   "q": "f-string format interpolazione formattare template",
+   "st": "E"
+  },
+  {
+   "id": "py.togli-spazi",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Togliere gli spazi all’inizio e alla fine",
+   "s": "testo.strip()",
+   "c": "Restituisce il testo senza spazi, tabulazioni e a capo ai bordi.",
+   "k": {
+    "l": "python",
+    "t": "print(repr('  Anna  '.strip()))"
+   },
+   "u": "'Anna'",
+   "lv": 1,
+   "q": "strip trim spazi bianchi pulire",
+   "st": "E"
+  },
+  {
+   "id": "py.sostituisci",
+   "cat": "py",
+   "arg": "py.testi",
+   "t": "Sostituire una parte del testo",
+   "s": "testo.replace(vecchio, nuovo)",
+   "c": "Restituisce una copia con tutte le occorrenze sostituite.",
+   "k": {
+    "l": "python",
+    "t": "print('333-000-0101'.replace('-', ' '))"
+   },
+   "u": "333 000 0101",
+   "lv": 1,
+   "q": "replace cambiare rimpiazzare",
+   "st": "E"
+  },
+  {
+   "id": "py.intero-da-testo",
+   "cat": "py",
+   "arg": "py.numeri-date",
+   "t": "Convertire un testo in numero",
+   "s": "int(testo)",
+   "c": "Trasforma un testo come <code>'42'</code> in un intero; se non è un numero alza <code>ValueError</code>.",
+   "k": {
+    "l": "python",
+    "t": "print(int('42') + 1)"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "parse int float conversione cast",
+   "st": "E"
+  },
+  {
+   "id": "py.arrotonda",
+   "cat": "py",
+   "arg": "py.numeri-date",
+   "t": "Arrotondare un numero",
+   "s": "round(numero, cifre)",
+   "c": "Arrotonda al numero di cifre decimali indicato.",
+   "n": "Python arrotonda i casi a metà verso il pari: <code>round(2.5)</code> vale 2.",
+   "k": {
+    "l": "python",
+    "t": "print(round(3.14159, 2))\nprint(round(2.5))"
+   },
+   "u": "3.14\n2",
+   "lv": 1,
+   "q": "round decimali approssimare",
+   "st": "E"
+  },
+  {
+   "id": "py.data-oggi",
+   "cat": "py",
+   "arg": "py.numeri-date",
+   "t": "Ottenere la data e l’ora attuali",
+   "s": "datetime.now()",
+   "c": "Restituisce data e ora locali; <code>strftime</code> le scrive nel formato che vuoi.",
+   "k": {
+    "l": "python",
+    "t": "from datetime import datetime\nprint(datetime.now().strftime('%d/%m/%Y %H:%M'))"
+   },
+   "lv": 1,
+   "co": "data.adesso",
+   "q": "datetime now oggi adesso orario timestamp",
+   "st": "E"
+  },
+  {
+   "id": "py.range",
+   "cat": "py",
+   "arg": "py.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for i in range(inizio, fine, passo):",
+   "c": "Conta da <code>inizio</code> fino a <code>fine</code> <b>escluso</b>.",
+   "k": {
+    "l": "python",
+    "t": "for i in range(1, 4):\n    print(i)"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "range for contatore intervallo",
+   "st": "E"
+  },
+  {
+   "id": "py.enumerate",
+   "cat": "py",
+   "arg": "py.cicli",
+   "t": "Ciclare con l’indice",
+   "s": "for i, x in enumerate(lista, start=0):",
+   "c": "Dà insieme la posizione e l’elemento.",
+   "k": {
+    "l": "python",
+    "t": "for i, nome in enumerate(['Anna', 'Marco'], start=1):\n    print(i, nome)"
+   },
+   "u": "1 Anna\n2 Marco",
+   "lv": 1,
+   "q": "enumerate indice posizione contatore",
+   "st": "E"
+  },
+  {
+   "id": "py.zip",
+   "cat": "py",
+   "arg": "py.cicli",
+   "t": "Scorrere due liste insieme",
+   "s": "for a, b in zip(lista1, lista2):",
+   "c": "Accoppia gli elementi nella stessa posizione; si ferma alla lista più corta.",
+   "k": {
+    "l": "python",
+    "t": "nomi = ['Anna', 'Marco']\ntelefoni = ['333 000 0101', '333 000 0102']\nfor nome, tel in zip(nomi, telefoni):\n    print(nome, tel)"
+   },
+   "u": "Anna 333 000 0101\nMarco 333 000 0102",
+   "lv": 2,
+   "q": "zip parallelo coppie accoppiare",
+   "st": "E"
+  },
+  {
+   "id": "py.def",
+   "cat": "py",
+   "arg": "py.funzioni",
+   "t": "Definire una funzione",
+   "s": "def nome(parametri):",
+   "c": "Crea una funzione; <code>return</code> restituisce il risultato.",
+   "k": {
+    "l": "python",
+    "t": "def saluta(nome):\n    return f'Ciao, {nome}!'\n\nprint(saluta('Marco'))"
+   },
+   "u": "Ciao, Marco!",
+   "lv": 1,
+   "co": "funzione.definisci",
+   "q": "def function metodo return parametri",
+   "st": "E"
+  },
+  {
+   "id": "py.lambda",
+   "cat": "py",
+   "arg": "py.funzioni",
+   "t": "Scrivere una funzione anonima",
+   "s": "lambda parametri: espressione",
+   "c": "Una funzione di una riga, comoda come <code>key</code> per ordinare o filtrare.",
+   "k": {
+    "l": "python",
+    "t": "contatti = [('Marco', 39), ('Anna', 34)]\ncontatti.sort(key=lambda c: c[1])\nprint(contatti)"
+   },
+   "u": "[('Anna', 34), ('Marco', 39)]",
+   "lv": 2,
+   "q": "lambda anonima arrow key",
+   "st": "E"
+  },
+  {
+   "id": "py.ordina-copia",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Ordinare una copia",
+   "s": "sorted(iterabile, key=funzione, reverse=False)",
+   "c": "Restituisce una <b>nuova</b> lista ordinata; l’originale non cambia.",
+   "n": "Con <code>key=str.casefold</code> ignora maiuscole e minuscole.",
+   "k": {
+    "l": "python",
+    "t": "nomi = ['Zoe', 'anna', 'Marco']\nprint(sorted(nomi, key=str.casefold))"
+   },
+   "u": "['anna', 'Marco', 'Zoe']",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort ordine alfabetico key lambda",
+   "v": [
+    "py.ordina-sul-posto",
+    "js.ordina-copia"
+   ],
+   "st": "E"
+  },
+  {
+   "id": "py.ordina-sul-posto",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Ordinare sul posto",
+   "s": "lista.sort(key=None, reverse=False)",
+   "c": "Ordina la lista stessa e restituisce <code>None</code>.",
+   "k": {
+    "l": "python",
+    "t": "eta = [34, 28, 41]\neta.sort(reverse=True)\nprint(eta)"
+   },
+   "u": "[41, 34, 28]",
+   "lv": 1,
+   "q": "sort in place modifica",
+   "v": [
+    "py.ordina-copia"
+   ],
+   "st": "E"
+  },
+  {
+   "id": "py.appendi",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Aggiungere un elemento in fondo",
+   "s": "lista.append(elemento)",
+   "c": "Aggiunge un elemento alla fine della lista; <code>extend</code> ne aggiunge molti.",
+   "k": {
+    "l": "python",
+    "t": "gruppi = ['Famiglia', 'Amici']\ngruppi.append('Lavoro')\nprint(gruppi)"
+   },
+   "u": "['Famiglia', 'Amici', 'Lavoro']",
+   "lv": 1,
+   "co": "lista.crea",
+   "q": "append push aggiungere inserire",
+   "st": "E"
+  },
+  {
+   "id": "py.filtra",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Filtrare una lista",
+   "s": "[x for x in lista if condizione]",
+   "c": "Crea una nuova lista con i soli elementi che rispettano la condizione.",
+   "k": {
+    "l": "python",
+    "t": "eta = [17, 34, 15, 41]\nadulti = [e for e in eta if e >= 18]\nprint(adulti)"
+   },
+   "u": "[34, 41]",
+   "lv": 1,
+   "co": "lista.filtra",
+   "q": "filter comprensione list comprehension",
+   "st": "E"
+  },
+  {
+   "id": "py.trasforma",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Trasformare ogni elemento",
+   "s": "[f(x) for x in lista]",
+   "c": "Applica la stessa operazione a ogni elemento e raccoglie i risultati.",
+   "k": {
+    "l": "python",
+    "t": "nomi = ['anna', 'marco']\nprint([n.capitalize() for n in nomi])"
+   },
+   "u": "['Anna', 'Marco']",
+   "lv": 1,
+   "co": "lista.mappa",
+   "q": "map comprensione mappare",
+   "st": "E"
+  },
+  {
+   "id": "py.dizionario",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Creare un dizionario",
+   "s": "{chiave: valore}",
+   "c": "Associa ogni chiave a un valore; le chiavi sono uniche.",
+   "k": {
+    "l": "python",
+    "t": "telefoni = {'Anna': '333 000 0101', 'Marco': '333 000 0102'}\nprint(telefoni['Anna'])"
+   },
+   "u": "333 000 0101",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "dict mappa hash chiave valore",
+   "st": "E"
+  },
+  {
+   "id": "py.get-predefinito",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Leggere una chiave con valore predefinito",
+   "s": "diz.get(chiave, predefinito)",
+   "c": "Restituisce il valore o il predefinito se la chiave manca, senza <code>KeyError</code>.",
+   "k": {
+    "l": "python",
+    "t": "eta = {'Anna': 34}\nprint(eta.get('Luca', 0))"
+   },
+   "u": "0",
+   "lv": 1,
+   "q": "get default keyerror mancante",
+   "st": "E"
+  },
+  {
+   "id": "py.conta-elementi",
+   "cat": "py",
+   "arg": "py.collezioni",
+   "t": "Contare le ripetizioni",
+   "s": "collections.Counter(iterabile)",
+   "c": "Conta quante volte compare ogni elemento.",
+   "k": {
+    "l": "python",
+    "t": "from collections import Counter\ngruppi = ['Amici', 'Lavoro', 'Amici', 'Famiglia', 'Amici']\nprint(Counter(gruppi).most_common(1))"
+   },
+   "u": "[('Amici', 3)]",
+   "lv": 2,
+   "q": "counter frequenza occorrenze",
+   "st": "E"
+  },
+  {
+   "id": "py.try",
+   "cat": "py",
+   "arg": "py.errori",
+   "t": "Gestire un errore",
+   "s": "try: … except Tipo as e: …",
+   "c": "Esegue il codice e, se alza l’eccezione indicata, passa al ramo <code>except</code>.",
+   "k": {
+    "l": "python",
+    "t": "try:\n    print(int('abc'))\nexcept ValueError as e:\n    print('Non è un numero:', e)"
+   },
+   "u": "Non è un numero: invalid literal for int() with base 10: 'abc'",
+   "lv": 1,
+   "co": "errore.gestisci",
+   "q": "try except eccezione catch",
+   "st": "E"
+  },
+  {
+   "id": "py.raise",
+   "cat": "py",
+   "arg": "py.errori",
+   "t": "Sollevare un errore",
+   "s": "raise Tipo(messaggio)",
+   "c": "Interrompe la funzione e segnala il problema a chi l’ha chiamata.",
+   "k": {
+    "l": "python",
+    "t": "def controlla(eta):\n    if eta < 0:\n        raise ValueError(f'Età negativa: {eta}')\n    return eta\n\ntry:\n    controlla(-3)\nexcept ValueError as e:\n    print(e)"
+   },
+   "u": "Età negativa: -3",
+   "lv": 2,
+   "q": "raise throw lanciare eccezione",
+   "st": "E"
+  },
+  {
+   "id": "py.leggi-righe",
+   "cat": "py",
+   "arg": "py.file",
+   "t": "Leggere un file riga per riga",
+   "s": "for riga in open(percorso, encoding='utf-8'):",
+   "c": "Legge una riga alla volta senza caricare tutto il file in memoria.",
+   "n": "<code>rstrip()</code> toglie l’a capo finale di ogni riga.",
+   "k": {
+    "l": "python",
+    "t": "with open('contatti.txt', encoding='utf-8') as f:\n    for riga in f:\n        print(riga.rstrip())"
+   },
+   "p": [
+    {
+     "l": "python",
+     "t": "with open('contatti.txt', 'w', encoding='utf-8') as f:\n    f.write('Anna\\nMarco\\n')"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-righe",
+   "q": "readline righe linee open with",
+   "st": "E"
+  },
+  {
+   "id": "py.leggi-tutto",
+   "cat": "py",
+   "arg": "py.file",
+   "t": "Leggere tutto un file",
+   "s": "Path(percorso).read_text(encoding='utf-8')",
+   "c": "Restituisce l’intero contenuto del file come testo.",
+   "k": {
+    "l": "python",
+    "t": "from pathlib import Path\nprint(Path('contatti.txt').read_text(encoding='utf-8'))"
+   },
+   "p": [
+    {
+     "l": "python",
+     "t": "with open('contatti.txt', 'w', encoding='utf-8') as f:\n    f.write('Anna\\nMarco\\n')"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-tutto",
+   "q": "read pathlib contenuto intero",
+   "st": "E"
+  },
+  {
+   "id": "py.scrivi-file",
+   "cat": "py",
+   "arg": "py.file",
+   "t": "Scrivere un file",
+   "s": "Path(percorso).write_text(testo, encoding='utf-8')",
+   "c": "Crea il file, o lo sovrascrive, con il testo dato.",
+   "k": {
+    "l": "python",
+    "t": "from pathlib import Path\nPath('saluto.txt').write_text('Ciao!\\n', encoding='utf-8')\nprint(Path('saluto.txt').read_text(encoding='utf-8'))"
+   },
+   "u": "Ciao!",
+   "lv": 1,
+   "co": "file.scrivi",
+   "q": "write salvare creare sovrascrivere",
+   "st": "E"
+  },
+  {
+   "id": "go.dividi",
+   "cat": "go",
+   "arg": "go.testi",
+   "t": "Dividere un testo",
+   "s": "strings.Split(testo, separatore)",
+   "c": "Restituisce uno slice con le parti del testo.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfmt.Println(strings.Split(\"Anna;Bianchi;Famiglia\", \";\"))"
+   },
+   "u": "[Anna Bianchi Famiglia]",
+   "lv": 1,
+   "co": "testo.dividi",
+   "q": "split separare spezzare",
+   "st": "E"
+  },
+  {
+   "id": "go.unisci",
+   "cat": "go",
+   "arg": "go.testi",
+   "t": "Unire testi con un separatore",
+   "s": "strings.Join(slice, separatore)",
+   "c": "Incolla gli elementi dello slice con il separatore in mezzo.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfmt.Println(strings.Join([]string{\"Anna\", \"Marco\", \"Sara\"}, \", \"))"
+   },
+   "u": "Anna, Marco, Sara",
+   "lv": 1,
+   "co": "testo.unisci",
+   "q": "join concatenare",
+   "st": "E"
+  },
+  {
+   "id": "go.maiuscolo",
+   "cat": "go",
+   "arg": "go.testi",
+   "t": "Mettere in maiuscolo",
+   "s": "strings.ToUpper(testo)",
+   "c": "Restituisce il testo in maiuscolo; <code>ToLower</code> fa il contrario.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfmt.Println(strings.ToUpper(\"anna bianchi\"))"
+   },
+   "u": "ANNA BIANCHI",
+   "lv": 1,
+   "co": "testo.maiuscolo",
+   "q": "toupper uppercase",
+   "st": "E"
+  },
+  {
+   "id": "go.contiene",
+   "cat": "go",
+   "arg": "go.testi",
+   "t": "Controllare se un testo ne contiene un altro",
+   "s": "strings.Contains(testo, parte)",
+   "c": "Vale <code>true</code> se la parte compare nel testo.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfmt.Println(strings.Contains(\"anna@example.com\", \"@example\"))"
+   },
+   "u": "true",
+   "lv": 1,
+   "co": "testo.contiene",
+   "q": "contains includes",
+   "st": "E"
+  },
+  {
+   "id": "go.numero",
+   "cat": "go",
+   "arg": "go.numeri-date",
+   "t": "Convertire un testo in numero",
+   "s": "strconv.Atoi(testo)",
+   "c": "Restituisce il numero e un errore, da controllare sempre.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nn, err := strconv.Atoi(\"42\")\nif err != nil {\n\tfmt.Println(\"non è un numero\")\n}\nfmt.Println(n + 1)"
+   },
+   "u": "43",
+   "lv": 1,
+   "co": "numero.da-testo",
+   "q": "atoi strconv parse conversione",
+   "st": "E"
+  },
+  {
+   "id": "go.oggi",
+   "cat": "go",
+   "arg": "go.numeri-date",
+   "t": "Ottenere la data e l’ora attuali",
+   "s": "time.Now()",
+   "c": "Restituisce l’istante attuale; <code>Format</code> usa come modello la data 02/01/2006 15:04.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"time\"\n)\n\nfmt.Println(time.Now().Format(\"02/01/2006 15:04\"))"
+   },
+   "lv": 1,
+   "co": "data.adesso",
+   "q": "time now oggi adesso orario format",
+   "st": "E"
+  },
+  {
+   "id": "go.for",
+   "cat": "go",
+   "arg": "go.cicli",
+   "t": "Ripetere per un intervallo di numeri",
+   "s": "for i := inizio; i < fine; i++ { … }",
+   "c": "In Go c’è solo <code>for</code>: fa anche da <code>while</code>.",
+   "k": {
+    "l": "go",
+    "t": "import \"fmt\"\n\nfor i := 1; i < 4; i++ {\n\tfmt.Println(i)\n}"
+   },
+   "u": "1\n2\n3",
+   "lv": 1,
+   "co": "ciclo.intervallo",
+   "q": "for contatore intervallo while",
+   "st": "E"
+  },
+  {
+   "id": "go.ordina",
+   "cat": "go",
+   "arg": "go.collezioni",
+   "t": "Ordinare uno slice",
+   "s": "slices.Sort(slice)",
+   "c": "Ordina lo slice sul posto in ordine crescente.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"slices\"\n)\n\neta := []int{34, 28, 41}\nslices.Sort(eta)\nfmt.Println(eta)"
+   },
+   "u": "[28 34 41]",
+   "lv": 1,
+   "co": "lista.ordina",
+   "q": "sort slices ordine",
+   "st": "E"
+  },
+  {
+   "id": "go.mappa",
+   "cat": "go",
+   "arg": "go.collezioni",
+   "t": "Creare una mappa",
+   "s": "map[Chiave]Valore{…}",
+   "c": "Una tabella chiave → valore; leggere una chiave mancante dà il valore zero.",
+   "k": {
+    "l": "go",
+    "t": "import \"fmt\"\n\ntelefoni := map[string]string{\"Anna\": \"333 000 0101\"}\ntelefoni[\"Marco\"] = \"333 000 0102\"\nfmt.Println(telefoni[\"Marco\"], len(telefoni))"
+   },
+   "u": "333 000 0102 2",
+   "lv": 1,
+   "co": "mappa.crea",
+   "q": "map dizionario hash chiave valore",
+   "st": "E"
+  },
+  {
+   "id": "go.errore",
+   "cat": "go",
+   "arg": "go.errori",
+   "t": "Gestire un errore",
+   "s": "if err != nil { … }",
+   "c": "Le funzioni restituiscono l’errore come ultimo valore: lo controlli subito.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"errors\"\n\t\"fmt\"\n)\n\nfunc dividi(a, b int) (int, error) {\n\tif b == 0 {\n\t\treturn 0, errors.New(\"divisione per zero\")\n\t}\n\treturn a / b, nil\n}\n\nfunc main() {\n\tif _, err := dividi(4, 0); err != nil {\n\t\tfmt.Println(\"errore:\", err)\n\t}\n}"
+   },
+   "u": "errore: divisione per zero",
+   "lv": 1,
+   "co": "errore.gestisci",
+   "q": "error err nil errore",
+   "st": "E"
+  },
+  {
+   "id": "go.leggi-righe",
+   "cat": "go",
+   "arg": "go.file",
+   "t": "Leggere un file riga per riga",
+   "s": "bufio.NewScanner(file)",
+   "c": "Lo scanner legge una riga a ogni chiamata di <code>Scan</code>.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"bufio\"\n\t\"fmt\"\n\t\"os\"\n)\n\nf, err := os.Open(\"contatti.txt\")\nif err != nil {\n\tpanic(err)\n}\ndefer f.Close()\nrighe := bufio.NewScanner(f)\nfor righe.Scan() {\n\tfmt.Println(righe.Text())\n}"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-righe",
+   "q": "bufio scanner righe linee",
+   "st": "E"
+  },
+  {
+   "id": "go.leggi-tutto",
+   "cat": "go",
+   "arg": "go.file",
+   "t": "Leggere tutto un file",
+   "s": "os.ReadFile(percorso)",
+   "c": "Restituisce il contenuto in byte e un errore.",
+   "k": {
+    "l": "go",
+    "t": "import (\n\t\"fmt\"\n\t\"os\"\n)\n\ndati, err := os.ReadFile(\"contatti.txt\")\nif err != nil {\n\tpanic(err)\n}\nfmt.Print(string(dati))"
+   },
+   "p": [
+    {
+     "l": "bash",
+     "t": "printf 'Anna\\nMarco\\n' > contatti.txt"
+    }
+   ],
+   "u": "Anna\nMarco",
+   "lv": 1,
+   "co": "file.leggi-tutto",
+   "q": "readfile os contenuto",
+   "st": "E"
+  },
+  {
+   "id": "sql.select-tutto",
+   "cat": "sql",
+   "arg": "sql.leggere",
+   "t": "Leggere tutte le righe di una tabella",
+   "s": "SELECT * FROM tabella",
+   "c": "Restituisce tutte le colonne di tutte le righe. Comodo per guardare; nel codice elenca le colonne.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT * FROM gruppi;"
+   },
+   "u": "1|Famiglia\n2|Amici\n3|Lavoro",
+   "lv": 1,
+   "q": "select tutto asterisco intera",
+   "st": "E"
+  },
+  {
+   "id": "sql.select-colonne",
+   "cat": "sql",
+   "arg": "sql.leggere",
+   "t": "Scegliere le colonne",
+   "s": "SELECT colonna1, colonna2 FROM tabella",
+   "c": "Restituisce solo le colonne elencate, nell’ordine scritto.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT nome, telefono FROM contatti LIMIT 2;"
+   },
+   "u": "Anna|333 000 0101\nMarco|333 000 0102",
+   "lv": 1,
+   "q": "select colonne campi",
+   "st": "E"
+  },
+  {
+   "id": "sql.order-by",
+   "cat": "sql",
+   "arg": "sql.leggere",
+   "t": "Ordinare i risultati",
+   "s": "ORDER BY colonna [ASC | DESC]",
+   "c": "Ordina le righe; <code>DESC</code> dal più grande al più piccolo.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT nome, nato FROM contatti WHERE nato IS NOT NULL ORDER BY nato DESC LIMIT 2;"
+   },
+   "u": "Elena|2001-09-15\nGiulia|1998-02-21",
+   "lv": 1,
+   "q": "order by sort ordinamento crescente decrescente",
+   "st": "E"
+  },
+  {
+   "id": "sql.limit",
+   "cat": "sql",
+   "arg": "sql.leggere",
+   "t": "Prendere solo le prime righe",
+   "s": "LIMIT quante OFFSET da_saltare",
+   "c": "Limita il numero di righe; con <code>OFFSET</code> salti le prime (per le pagine).",
+   "k": {
+    "l": "sql",
+    "t": "SELECT nome FROM contatti ORDER BY nome LIMIT 3;"
+   },
+   "u": "Anna\nDavide\nElena",
+   "lv": 1,
+   "q": "limit offset paginazione top prime",
+   "st": "E"
+  },
+  {
+   "id": "sql.distinct",
+   "cat": "sql",
+   "arg": "sql.leggere",
+   "t": "Togliere i doppioni dai risultati",
+   "s": "SELECT DISTINCT colonna FROM tabella",
+   "c": "Restituisce ogni combinazione di valori una volta sola.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT DISTINCT citta FROM contatti WHERE citta IS NOT NULL ORDER BY citta;"
+   },
+   "u": "Bologna\nMilano\nNapoli\nRoma\nTorino",
+   "lv": 1,
+   "q": "distinct duplicati unici doppioni",
+   "st": "E"
+  },
+  {
+   "id": "sql.where",
+   "cat": "sql",
+   "arg": "sql.filtrare",
+   "t": "Filtrare le righe con una condizione",
+   "s": "SELECT … FROM tabella WHERE condizione",
+   "c": "Tiene solo le righe per cui la condizione è vera.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT nome FROM contatti WHERE citta = 'Milano';"
+   },
+   "u": "Marco\nLuca",
+   "lv": 1,
+   "q": "where condizione filtro",
+   "st": "E"
+  },
+  {
+   "id": "sql.like",
+   "cat": "sql",
+   "arg": "sql.filtrare",
+   "t": "Cercare per una parte del testo",
+   "s": "WHERE colonna LIKE 'modello%'",
+   "c": "<code>%</code> sta per «qualsiasi testo», <code>_</code> per «un carattere».",
+   "k": {
+    "l": "sql",
+    "t": "SELECT nome FROM contatti WHERE email LIKE 'm%';"
+   },
+   "u": "Marco",
+   "lv": 1,
+   "q": "like contiene inizia jolly pattern",
+   "st": "E"
+  },
+  {
+   "id": "sql.is-null",
+   "cat": "sql",
+   "arg": "sql.filtrare",
+   "t": "Trovare i valori mancanti",
+   "s": "WHERE colonna IS NULL",
+   "c": "Il confronto <code>= NULL</code> non trova niente: usa <code>IS NULL</code> o <code>IS NOT NULL</code>.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT nome FROM contatti WHERE email IS NULL;"
+   },
+   "u": "Davide",
+   "lv": 1,
+   "q": "null mancante vuoto is null",
+   "st": "E"
+  },
+  {
+   "id": "sql.inner-join",
+   "cat": "sql",
+   "arg": "sql.unire",
+   "t": "Unire due tabelle",
+   "s": "SELECT … FROM a JOIN b ON a.chiave = b.chiave",
+   "c": "Restituisce solo le righe che hanno una corrispondenza in <b>entrambe</b> le tabelle.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT c.nome, g.nome AS gruppo\nFROM contatti c\nJOIN gruppi g ON g.id = c.gruppo_id\nWHERE c.citta = 'Roma';"
+   },
+   "u": "Anna|Famiglia",
+   "lv": 1,
+   "q": "join inner relazione chiave esterna combinare",
+   "v": [
+    "sql.left-join"
+   ],
+   "st": "E"
+  },
+  {
+   "id": "sql.left-join",
+   "cat": "sql",
+   "arg": "sql.unire",
+   "t": "Unire tenendo tutte le righe di sinistra",
+   "s": "SELECT … FROM a LEFT JOIN b ON …",
+   "c": "Tiene <b>tutte</b> le righe della tabella di sinistra; dove manca la corrispondenza mette <code>NULL</code>.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT c.nome, g.nome AS gruppo\nFROM contatti c\nLEFT JOIN gruppi g ON g.id = c.gruppo_id\nWHERE c.citta = 'Roma';"
+   },
+   "u": "Anna|Famiglia\nDavide|",
+   "lv": 2,
+   "q": "left join outer esterno null mancanti",
+   "v": [
+    "sql.inner-join"
+   ],
+   "st": "E"
+  },
+  {
+   "id": "sql.group-by",
+   "cat": "sql",
+   "arg": "sql.raggruppare",
+   "t": "Contare per gruppo",
+   "s": "SELECT colonna, COUNT(*) FROM tabella GROUP BY colonna",
+   "c": "Raccoglie le righe con lo stesso valore e calcola un totale per ciascun gruppo.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT g.nome, COUNT(*) AS quanti\nFROM contatti c JOIN gruppi g ON g.id = c.gruppo_id\nGROUP BY g.nome\nORDER BY quanti DESC, g.nome;"
+   },
+   "u": "Amici|3\nFamiglia|2\nLavoro|2",
+   "lv": 1,
+   "q": "group by count conteggio aggregare totale",
+   "st": "E"
+  },
+  {
+   "id": "sql.having",
+   "cat": "sql",
+   "arg": "sql.raggruppare",
+   "t": "Filtrare i gruppi",
+   "s": "GROUP BY … HAVING condizione",
+   "c": "<code>HAVING</code> filtra dopo il raggruppamento, <code>WHERE</code> prima.",
+   "k": {
+    "l": "sql",
+    "t": "SELECT contatto_id, SUM(minuti) AS totale\nFROM chiamate\nGROUP BY contatto_id\nHAVING SUM(minuti) > 15\nORDER BY contatto_id;"
+   },
+   "u": "1|19\n2|22\n3|25",
+   "lv": 2,
+   "q": "having group by somma filtro aggregato",
+   "st": "E"
+  },
+  {
+   "id": "sql.insert",
+   "cat": "sql",
+   "arg": "sql.modificare",
+   "t": "Inserire una riga",
+   "s": "INSERT INTO tabella (colonne) VALUES (valori)",
+   "c": "Aggiunge una riga; le colonne non elencate prendono il valore predefinito.",
+   "k": {
+    "l": "sql",
+    "t": "INSERT INTO gruppi (nome) VALUES ('Palestra');\nSELECT id, nome FROM gruppi WHERE nome = 'Palestra';"
+   },
+   "u": "4|Palestra",
+   "lv": 1,
+   "q": "insert aggiungere nuovo record",
+   "st": "E"
+  },
+  {
+   "id": "sql.update",
+   "cat": "sql",
+   "arg": "sql.modificare",
+   "t": "Modificare delle righe",
+   "s": "UPDATE tabella SET colonna = valore WHERE condizione",
+   "c": "Cambia i valori delle righe che rispettano la condizione.",
+   "n": "Senza <code>WHERE</code> cambi <b>tutte</b> le righe della tabella.",
+   "k": {
+    "l": "sql",
+    "t": "UPDATE contatti SET citta = 'Torino' WHERE nome = 'Sara';\nSELECT nome, citta FROM contatti WHERE nome = 'Sara';"
+   },
+   "u": "Sara|Torino",
+   "lv": 1,
+   "q": "update modificare cambiare aggiornare",
+   "st": "E"
+  },
+  {
+   "id": "sql.delete",
+   "cat": "sql",
+   "arg": "sql.modificare",
+   "t": "Cancellare delle righe",
+   "s": "DELETE FROM tabella WHERE condizione",
+   "c": "Cancella le righe che rispettano la condizione.",
+   "k": {
+    "l": "sql",
+    "t": "DELETE FROM chiamate WHERE minuti < 5;\nSELECT COUNT(*) FROM chiamate;"
+   },
+   "u": "5",
+   "lv": 1,
+   "q": "delete rimuovere togliere",
+   "st": "E"
+  },
+  {
+   "id": "bash.cerca-testo",
+   "cat": "bash",
+   "arg": "bash.testi",
+   "t": "Cercare un testo nei file",
+   "s": "grep -rn 'testo' cartella",
+   "c": "Cerca in tutti i file della cartella e mostra file e numero di riga.",
+   "k": {
+    "l": "bash",
+    "t": "grep -rn 'Anna' rubrica/"
+   },
+   "lv": 1,
+   "q": "grep trovare parola ricorsivo",
+   "st": "S"
+  },
+  {
+   "id": "bash.variabile",
+   "cat": "bash",
+   "arg": "bash.testi",
+   "t": "Usare una variabile",
+   "s": "nome=valore · \"$nome\"",
+   "c": "Niente spazi intorno a <code>=</code>; metti sempre la variabile tra virgolette.",
+   "k": {
+    "l": "bash",
+    "t": "nome=\"Anna Bianchi\"\necho \"Ciao, $nome\""
+   },
+   "lv": 1,
+   "q": "variabile assegnare dollaro",
+   "st": "S"
+  },
+  {
+   "id": "bash.trova-file",
+   "cat": "bash",
+   "arg": "bash.file",
+   "t": "Trovare file per nome",
+   "s": "find cartella -name 'modello'",
+   "c": "Scorre le sottocartelle e stampa i percorsi che corrispondono al modello.",
+   "k": {
+    "l": "bash",
+    "t": "find . -name '*.txt' -type f"
+   },
+   "lv": 1,
+   "q": "find cercare estensione",
+   "st": "S"
+  },
+  {
+   "id": "bash.ciclo-file",
+   "cat": "bash",
+   "arg": "bash.file",
+   "t": "Ripetere un comando per ogni file",
+   "s": "for f in modello; do comando \"$f\"; done",
+   "c": "Esegue i comandi una volta per ogni file che corrisponde.",
+   "k": {
+    "l": "bash",
+    "t": "for f in *.txt; do\n  echo \"Trovato: $f\"\ndone"
+   },
+   "lv": 1,
+   "q": "for ciclo loop glob",
+   "st": "S"
+  },
+  {
+   "id": "bash.conta-righe",
+   "cat": "bash",
+   "arg": "bash.file",
+   "t": "Contare le righe di un file",
+   "s": "wc -l file",
+   "c": "Stampa quante righe ha il file; con <code>&lt;</code> stampa solo il numero.",
+   "k": {
+    "l": "bash",
+    "t": "wc -l < contatti.txt"
+   },
+   "lv": 1,
+   "q": "wc righe linee contare",
+   "st": "S"
+  },
+  {
+   "id": "ps.trova-file",
+   "cat": "ps",
+   "arg": "ps.file",
+   "t": "Trovare file per nome",
+   "s": "Get-ChildItem -Recurse -Filter modello",
+   "c": "Elenca i file della cartella e delle sottocartelle che corrispondono al filtro.",
+   "k": {
+    "l": "powershell",
+    "t": "Get-ChildItem -Path . -Recurse -Filter *.txt |\n  Where-Object { $_.Length -gt 0 } |\n  Select-Object Name, Length"
+   },
+   "lv": 1,
+   "q": "dir ls cercare find estensione ricorsivo",
+   "st": "S"
+  },
+  {
+   "id": "git.init",
+   "cat": "git",
+   "arg": "git.base",
+   "t": "Creare un repository",
+   "s": "git init",
+   "c": "Crea la cartella nascosta <code>.git</code> e comincia a tenere la cronologia qui.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q rubrica\nls -A rubrica"
+   },
+   "u": ".git",
+   "lv": 1,
+   "q": "init repository nuovo progetto",
+   "st": "E"
+  },
+  {
+   "id": "git.status",
+   "cat": "git",
+   "arg": "git.base",
+   "t": "Vedere lo stato dei file",
+   "s": "git status --short",
+   "c": "Elenca i file nuovi, modificati e pronti per il commit.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho ciao > nota.txt\ngit status --short"
+   },
+   "u": "?? nota.txt",
+   "lv": 1,
+   "q": "status stato modificati",
+   "st": "E"
+  },
+  {
+   "id": "git.add",
+   "cat": "git",
+   "arg": "git.base",
+   "t": "Preparare i file per il commit",
+   "s": "git add percorso",
+   "c": "Mette le modifiche nell’area di preparazione: entreranno nel prossimo commit.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho ciao > nota.txt\ngit add nota.txt\ngit status --short"
+   },
+   "u": "A  nota.txt",
+   "lv": 1,
+   "q": "add stage staging indice",
+   "st": "E"
+  },
+  {
+   "id": "git.commit",
+   "cat": "git",
+   "arg": "git.base",
+   "t": "Registrare un commit",
+   "s": "git commit -m \"messaggio\"",
+   "c": "Salva nella cronologia le modifiche preparate, con un messaggio.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho ciao > nota.txt\ngit add nota.txt\ngit commit -q -m \"Prima nota\"\ngit log --oneline | wc -l"
+   },
+   "u": "1",
+   "lv": 1,
+   "q": "commit salvare versione messaggio",
+   "st": "E"
+  },
+  {
+   "id": "git.log",
+   "cat": "git",
+   "arg": "git.base",
+   "t": "Vedere la cronologia dei commit",
+   "s": "git log --oneline",
+   "c": "Mostra i commit dal più recente, uno per riga.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\ngit commit -q --allow-empty -m \"Inizio\"\ngit log --oneline"
+   },
+   "lv": 1,
+   "q": "log storia history cronologia",
+   "st": "E"
+  },
+  {
+   "id": "git.annulla-ultimo-commit",
+   "cat": "git",
+   "arg": "git.annullare",
+   "t": "Annullare l’ultimo commit tenendo le modifiche",
+   "s": "git reset --soft HEAD~1",
+   "c": "Toglie l’ultimo commit ma lascia le modifiche pronte per un nuovo commit.",
+   "n": "Se il commit è già sul server usa <code>git revert</code>, che non riscrive la cronologia.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho uno > a.txt && git add a.txt && git commit -qm \"Primo\"\necho due > b.txt && git add b.txt && git commit -qm \"Secondo\"\ngit reset --soft HEAD~1\ngit log --oneline | wc -l\ngit status --short"
+   },
+   "u": "1\nA  b.txt",
+   "lv": 2,
+   "q": "undo reset sbagliato head togliere",
+   "v": [
+    "git.revert",
+    "git.modifica-ultimo"
+   ],
+   "st": "E"
+  },
+  {
+   "id": "git.revert",
+   "cat": "git",
+   "arg": "git.annullare",
+   "t": "Annullare un commit già condiviso",
+   "s": "git revert commit",
+   "c": "Crea un nuovo commit che fa l’opposto di quello indicato; la cronologia resta intatta.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho uno > a.txt && git add a.txt && git commit -qm \"Primo\"\necho due >> a.txt && git commit -qam \"Secondo\"\ngit revert --no-edit HEAD -q\ncat a.txt"
+   },
+   "u": "uno",
+   "lv": 2,
+   "q": "undo revert pubblicato push",
+   "st": "E"
+  },
+  {
+   "id": "git.modifica-ultimo",
+   "cat": "git",
+   "arg": "git.annullare",
+   "t": "Correggere l’ultimo commit",
+   "s": "git commit --amend",
+   "c": "Riscrive l’ultimo commit con i file preparati e, se vuoi, un messaggio nuovo.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho uno > a.txt && git add a.txt && git commit -qm \"Primo, con refuso\"\ngit commit -q --amend -m \"Primo\"\ngit log --format=%s"
+   },
+   "u": "Primo",
+   "lv": 1,
+   "q": "amend correggere messaggio refuso",
+   "st": "E"
+  },
+  {
+   "id": "git.ripristina-file",
+   "cat": "git",
+   "arg": "git.annullare",
+   "t": "Scartare le modifiche a un file",
+   "s": "git restore percorso",
+   "c": "Riporta il file com’era nell’ultimo commit. Le modifiche non salvate si perdono.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho uno > a.txt && git add a.txt && git commit -qm \"Primo\"\necho sbagliato > a.txt\ngit restore a.txt\ncat a.txt"
+   },
+   "u": "uno",
+   "lv": 1,
+   "q": "restore checkout scartare modifiche",
+   "st": "E"
+  },
+  {
+   "id": "git.branch",
+   "cat": "git",
+   "arg": "git.rami",
+   "t": "Creare un ramo e passarci",
+   "s": "git switch -c nome",
+   "c": "Crea il ramo dal commit attuale e ci si sposta.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q -b main\ngit commit -q --allow-empty -m \"Inizio\"\ngit switch -q -c ricerca\ngit branch --show-current"
+   },
+   "u": "ricerca",
+   "lv": 1,
+   "q": "branch ramo nuovo checkout switch",
+   "st": "E"
+  },
+  {
+   "id": "git.merge",
+   "cat": "git",
+   "arg": "git.rami",
+   "t": "Unire un ramo in quello corrente",
+   "s": "git merge ramo",
+   "c": "Porta nel ramo corrente i commit dell’altro ramo.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q -b main\ngit commit -q --allow-empty -m \"Inizio\"\ngit switch -q -c ricerca\necho fatto > ricerca.txt && git add . && git commit -qm \"Ricerca\"\ngit switch -q main\ngit merge -q ricerca\nls"
+   },
+   "u": "ricerca.txt",
+   "lv": 2,
+   "q": "merge unire fondere integrare",
+   "st": "E"
+  },
+  {
+   "id": "git.stash",
+   "cat": "git",
+   "arg": "git.rami",
+   "t": "Mettere da parte le modifiche",
+   "s": "git stash · git stash pop",
+   "c": "Parcheggia le modifiche non salvate e pulisce la cartella; <code>pop</code> le rimette.",
+   "k": {
+    "l": "bash",
+    "t": "git init -q\necho uno > a.txt && git add a.txt && git commit -qm \"Primo\"\necho bozza >> a.txt\ngit stash -q\ncat a.txt\ngit stash pop -q\ncat a.txt"
+   },
+   "u": "uno\nuno\nbozza",
+   "lv": 2,
+   "q": "stash parcheggiare temporaneo",
+   "st": "E"
+  },
+  {
+   "id": "git.clone",
+   "cat": "git",
+   "arg": "git.remoti",
+   "t": "Copiare un repository remoto",
+   "s": "git clone indirizzo [cartella]",
+   "c": "Scarica il repository con tutta la cronologia e prepara il collegamento <code>origin</code>.",
+   "k": {
+    "l": "bash",
+    "t": "git clone https://example.com/rubrica.git"
+   },
+   "lv": 1,
+   "q": "clone scaricare remoto github",
+   "st": "D"
+  },
+  {
+   "id": "cmake.eseguibile",
+   "cat": "cmake",
+   "arg": "cmake.progetto",
+   "t": "Creare un eseguibile",
+   "s": "add_executable(nome sorgenti)",
+   "c": "Dichiara un programma da compilare a partire dai file sorgente.",
+   "k": {
+    "l": "cmake",
+    "t": "cmake_minimum_required(VERSION 4.0)\nproject(Rubrica LANGUAGES CXX)\n\nset(CMAKE_CXX_STANDARD 23)\nadd_executable(rubrica main.cpp)"
+   },
+   "lv": 1,
+   "q": "add_executable programma target compilare",
+   "st": "E"
+  },
+  {
+   "id": "json.oggetto",
+   "cat": "json",
+   "arg": "json.base",
+   "t": "Scrivere un oggetto JSON",
+   "s": "{ \"chiave\": valore }",
+   "c": "Chiavi sempre tra virgolette doppie; niente virgola dopo l’ultimo elemento.",
+   "k": {
+    "l": "json",
+    "t": "{\n  \"nome\": \"Anna\",\n  \"eta\": 34,\n  \"preferito\": true,\n  \"telefoni\": [\"333 000 0101\"],\n  \"citta\": null\n}"
+   },
+   "lv": 1,
+   "q": "oggetto chiave valore virgolette",
+   "st": "S"
+  },
+  {
+   "id": "json.array",
+   "cat": "json",
+   "arg": "json.base",
+   "t": "Scrivere un elenco di oggetti",
+   "s": "[ { … }, { … } ]",
+   "c": "Un array JSON può contenere oggetti, numeri, testi o altri array.",
+   "k": {
+    "l": "json",
+    "t": "[\n  { \"nome\": \"Anna\", \"gruppo\": \"Famiglia\" },\n  { \"nome\": \"Marco\", \"gruppo\": \"Lavoro\" }\n]"
+   },
+   "lv": 1,
+   "q": "array elenco lista oggetti",
+   "st": "S"
+  },
+  {
+   "id": "formati.yaml-lista",
+   "cat": "formati",
+   "arg": "formati.yaml-toml",
+   "t": "Scrivere una lista in YAML",
+   "s": "chiave: · - elemento",
+   "c": "Ogni elemento comincia con un trattino; l’indentazione fa la struttura.",
+   "k": {
+    "l": "yaml",
+    "t": "# rubrica.yaml\ncontatti:\n  - nome: Anna\n    gruppo: Famiglia\n    preferito: true\n  - nome: Marco\n    gruppo: Lavoro"
+   },
+   "lv": 1,
+   "q": "yaml lista elenco trattino indentazione",
+   "st": "S"
+  },
+  {
+   "id": "formati.toml-tabella",
+   "cat": "formati",
+   "arg": "formati.yaml-toml",
+   "t": "Scrivere una tabella in TOML",
+   "s": "[tabella] · chiave = valore",
+   "c": "Le sezioni tra parentesi quadre raggruppano le chiavi; <code>[[nome]]</code> crea un elenco di tabelle.",
+   "k": {
+    "l": "toml",
+    "t": "[rubrica]\nnome = \"Rubrica di casa\"\nversione = 2\n\n[[contatti]]\nnome = \"Anna\"\ntelefono = \"333 000 0101\""
+   },
+   "lv": 1,
+   "q": "toml tabella sezione configurazione",
+   "st": "S"
+  },
+  {
+   "id": "regex.email",
+   "cat": "regex",
+   "arg": "regex.esempi",
+   "t": "Controllare un indirizzo email",
+   "s": "/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/",
+   "c": "Controlla la forma «qualcosa@dominio.estensione»; per la certezza serve una mail di conferma.",
+   "k": {
+    "l": "js",
+    "t": "const email = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/\nconsole.log(email.test('anna@example.com'), email.test('anna@'))"
+   },
+   "u": "true false",
+   "lv": 1,
+   "q": "email validare indirizzo pattern",
+   "st": "E"
+  },
+  {
+   "id": "regex.gruppi",
+   "cat": "regex",
+   "arg": "regex.esempi",
+   "t": "Catturare parti di un testo",
+   "s": "testo.match(/(gruppo)/)",
+   "c": "Le parentesi catturano i pezzi: li ritrovi nell’array restituito da <code>match</code>.",
+   "k": {
+    "l": "js",
+    "t": "const [, giorno, mese] = '12/05'.match(/(\\d+)\\/(\\d+)/)\nconsole.log(giorno, mese)"
+   },
+   "u": "12 05",
+   "lv": 2,
+   "q": "gruppi cattura match parentesi estrarre",
+   "st": "E"
+  },
+  {
+   "id": "algoritmi.ricerca-binaria",
+   "cat": "algoritmi",
+   "arg": "algoritmi.ricerca",
+   "t": "Ricerca binaria",
+   "c": "Trova un valore in un elenco <b>ordinato</b> dimezzando ogni volta la parte da guardare.",
+   "lv": 1,
+   "q": "binary search dicotomica bisezione ordinato",
+   "v": [
+    "algoritmi.insertion"
+   ],
+   "st": "E",
+   "tp": "a",
+   "tm": "O(log n)",
+   "sp": "O(1)",
+   "pa": [
+    "Guarda l’elemento a metà.",
+    "Se è quello cercato, hai finito.",
+    "Se è più grande, ripeti sulla metà sinistra; altrimenti sulla destra.",
+    "Se non resta niente da guardare, il valore non c’è."
+   ],
+   "va": [
+    {
+     "l": "js",
+     "t": "function ricercaBinaria(elenco, cercato) {\n  let basso = 0\n  let alto = elenco.length - 1\n  while (basso <= alto) {\n    const meta = Math.floor((basso + alto) / 2)\n    if (elenco[meta] === cercato) return meta\n    if (elenco[meta] < cercato) basso = meta + 1\n    else alto = meta - 1\n  }\n  return -1\n}\n\nconsole.log(ricercaBinaria([8, 15, 23, 41, 57], 41))",
+     "u": "3"
+    },
+    {
+     "l": "python",
+     "t": "def ricerca_binaria(elenco, cercato):\n    basso, alto = 0, len(elenco) - 1\n    while basso <= alto:\n        meta = (basso + alto) // 2\n        if elenco[meta] == cercato:\n            return meta\n        if elenco[meta] < cercato:\n            basso = meta + 1\n        else:\n            alto = meta - 1\n    return -1\n\nprint(ricerca_binaria([8, 15, 23, 41, 57], 41))",
+     "u": "3"
+    },
+    {
+     "l": "rust",
+     "t": "fn ricerca_binaria(elenco: &[i32], cercato: i32) -> Option<usize> {\n    let (mut basso, mut alto) = (0, elenco.len());\n    while basso < alto {\n        let meta = basso + (alto - basso) / 2;\n        match elenco[meta].cmp(&cercato) {\n            std::cmp::Ordering::Equal => return Some(meta),\n            std::cmp::Ordering::Less => basso = meta + 1,\n            std::cmp::Ordering::Greater => alto = meta,\n        }\n    }\n    None\n}\n\nfn main() {\n    let i = ricerca_binaria(&[8, 15, 23, 41, 57], 41);\n    println!(\"{}\", i.map_or(-1, |x| x as i64));\n}",
+     "u": "3"
+    },
+    {
+     "l": "cpp",
+     "t": "#include <iostream>\n#include <vector>\n\nint ricerca_binaria(const std::vector<int>& elenco, int cercato) {\n    int basso = 0, alto = static_cast<int>(elenco.size()) - 1;\n    while (basso <= alto) {\n        int meta = basso + (alto - basso) / 2;\n        if (elenco[meta] == cercato) return meta;\n        if (elenco[meta] < cercato) basso = meta + 1;\n        else alto = meta - 1;\n    }\n    return -1;\n}\n\nint main() {\n    std::cout << ricerca_binaria({8, 15, 23, 41, 57}, 41) << '\\n';\n}",
+     "u": "3"
+    }
+   ]
+  },
+  {
+   "id": "algoritmi.insertion",
+   "cat": "algoritmi",
+   "arg": "algoritmi.ordinamento",
+   "t": "Ordinamento per inserzione",
+   "c": "Prende un elemento alla volta e lo infila al suo posto fra quelli già ordinati.",
+   "lv": 2,
+   "q": "insertion sort inserimento ordinare carte",
+   "st": "E",
+   "tp": "a",
+   "tm": "O(n²)",
+   "sp": "O(1)",
+   "pa": [
+    "Parti dal secondo elemento.",
+    "Spostalo a sinistra finché quello prima è più grande.",
+    "Passa all’elemento dopo e ripeti fino alla fine."
+   ],
+   "va": [
+    {
+     "l": "js",
+     "t": "function ordinaPerInserzione(a) {\n  for (let i = 1; i < a.length; i++) {\n    const x = a[i]\n    let j = i - 1\n    while (j >= 0 && a[j] > x) a[j + 1] = a[j--]\n    a[j + 1] = x\n  }\n  return a\n}\n\nconsole.log(ordinaPerInserzione([41, 8, 23, 15]))",
+     "u": "[ 8, 15, 23, 41 ]"
+    },
+    {
+     "l": "python",
+     "t": "def ordina_per_inserzione(a):\n    for i in range(1, len(a)):\n        x, j = a[i], i - 1\n        while j >= 0 and a[j] > x:\n            a[j + 1] = a[j]\n            j -= 1\n        a[j + 1] = x\n    return a\n\nprint(ordina_per_inserzione([41, 8, 23, 15]))",
+     "u": "[8, 15, 23, 41]"
+    }
+   ]
+  },
+  {
+   "id": "ricette.rubrica-csv",
+   "cat": "ricette",
+   "arg": "ricette.file",
+   "t": "Leggere un CSV e contare i contatti per gruppo",
+   "c": "Legge <code>contatti.csv</code>, conta i contatti di ogni gruppo e stampa i totali dal più grande.",
+   "p": [
+    {
+     "l": "js",
+     "t": "import { writeFileSync } from 'node:fs'\nwriteFileSync('contatti.csv', 'nome,telefono,gruppo\\nAnna Bianchi,333 000 0101,Famiglia\\nMarco Conti,333 000 0102,Amici\\nGiulia Amato,333 000 0103,Lavoro\\nLuca Ferri,333 000 0104,Lavoro\\nSara Bruni,333 000 0105,Amici\\nPaolo Galli,333 000 0106,Famiglia\\nElena Costa,333 000 0107,Amici\\nDavide Marini,333 000 0108,Famiglia\\n')"
+    }
+   ],
+   "u": "Famiglia 3\nAmici 3\nLavoro 2",
+   "lv": 2,
+   "q": "csv leggere contare gruppo raggruppare rubrica totali",
+   "st": "E",
+   "tp": "r",
+   "ps": [
+    {
+     "t": "Leggere il file",
+     "c": "<code>readFileSync</code> restituisce tutto il testo del file.",
+     "k": {
+      "l": "js",
+      "t": "const testo = readFileSync('contatti.csv', 'utf8')"
+     }
+    },
+    {
+     "t": "Dividere in righe e colonne",
+     "c": "Una riga per contatto; <code>slice(1)</code> salta l’intestazione.",
+     "k": {
+      "l": "js",
+      "t": "const righe = testo.trim().split('\\n').slice(1).map((r) => r.split(','))"
+     }
+    },
+    {
+     "t": "Contare per gruppo",
+     "c": "Un oggetto fa da contatore: <code>?? 0</code> parte da zero la prima volta.",
+     "k": {
+      "l": "js",
+      "t": "const conti = {}\nfor (const [, , gruppo] of righe) conti[gruppo] = (conti[gruppo] ?? 0) + 1"
+     }
+    },
+    {
+     "t": "Stampare in ordine",
+     "c": "<code>toSorted</code> ordina le coppie [gruppo, totale] dal totale più grande.",
+     "k": {
+      "l": "js",
+      "t": "for (const [g, n] of Object.entries(conti).toSorted((a, b) => b[1] - a[1])) console.log(g, n)"
+     }
+    }
+   ],
+   "cm": {
+    "l": "js",
+    "t": "import { readFileSync } from 'node:fs'\n\nconst testo = readFileSync('contatti.csv', 'utf8')\nconst righe = testo.trim().split('\\n').slice(1).map((r) => r.split(','))\n\nconst conti = {}\nfor (const [, , gruppo] of righe) conti[gruppo] = (conti[gruppo] ?? 0) + 1\n\nconst ordinati = Object.entries(conti).toSorted((a, b) => b[1] - a[1])\nfor (const [gruppo, quanti] of ordinati) console.log(gruppo, quanti)"
+   }
+  }
+ ],
+ "concetti": {
+  "testo.dividi": {
+   "t": "Dividere un testo",
+   "d": "testo"
+  },
+  "testo.unisci": {
+   "t": "Unire testi con un separatore",
+   "d": "testo"
+  },
+  "testo.maiuscolo": {
+   "t": "Mettere in maiuscolo",
+   "d": "testo"
+  },
+  "testo.contiene": {
+   "t": "Cercare un testo in un altro",
+   "d": "testo"
+  },
+  "numero.da-testo": {
+   "t": "Convertire un testo in numero",
+   "d": "numero"
+  },
+  "data.adesso": {
+   "t": "Data e ora attuali",
+   "d": "data"
+  },
+  "ciclo.intervallo": {
+   "t": "Ripetere per un intervallo di numeri",
+   "d": "ciclo"
+  },
+  "funzione.definisci": {
+   "t": "Definire una funzione",
+   "d": "funzione"
+  },
+  "lista.crea": {
+   "t": "Creare una lista e aggiungere elementi",
+   "d": "lista"
+  },
+  "lista.ordina": {
+   "t": "Ordinare",
+   "d": "lista"
+  },
+  "lista.doppioni": {
+   "t": "Togliere i doppioni",
+   "d": "lista"
+  },
+  "lista.filtra": {
+   "t": "Filtrare",
+   "d": "lista"
+  },
+  "lista.mappa": {
+   "t": "Trasformare ogni elemento",
+   "d": "lista"
+  },
+  "mappa.crea": {
+   "t": "Creare una mappa chiave → valore",
+   "d": "mappa"
+  },
+  "errore.gestisci": {
+   "t": "Gestire un errore",
+   "d": "errore"
+  },
+  "file.leggi-righe": {
+   "t": "Leggere un file riga per riga",
+   "d": "file"
+  },
+  "file.leggi-tutto": {
+   "t": "Leggere tutto un file",
+   "d": "file"
+  },
+  "file.scrivi": {
+   "t": "Scrivere un file",
+   "d": "file"
+  }
+ },
+ "domini": {
+  "testo": "Testi",
+  "numero": "Numeri",
+  "data": "Date",
+  "ciclo": "Cicli",
+  "funzione": "Funzioni",
+  "lista": "Liste e array",
+  "mappa": "Mappe e dizionari",
+  "errore": "Errori",
+  "file": "File"
+ },
+ "sinonimi": [
+  [
+   "ciclo",
+   "loop",
+   "iterare"
+  ],
+  [
+   "elenco",
+   "lista",
+   "array"
+  ],
+  [
+   "dizionario",
+   "mappa",
+   "dict"
+  ],
+  [
+   "doppioni",
+   "duplicati",
+   "unici"
+  ],
+  [
+   "commit",
+   "versione"
+  ],
+  [
+   "repository",
+   "repo",
+   "progetto"
+  ]
+ ]
+}

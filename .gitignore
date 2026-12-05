@@ -1,0 +1,25 @@
+node_modules/
+strumenti/test/tmp/
+strumenti/test/**/uscita/
+*.tmp
+*.log
+.cache/
+tmp/
+lettore/prova/anteprima*.html
+
+# ambienti delle prove (si ricreano con npm, pip e cargo)
+.venv/
+__pycache__/
+strumenti/prova-ambiente/rust/target/
+strumenti/prova-ambiente/rust/.cargo-home/
+
+# appunti di lavoro (restano sul PC e nella copia su Drive)
+_lavoro/
+
+# sito per Vercel: si rigenera con node strumenti/sito.mjs
+sito/
+
+desktop.ini
+Thumbs.db
+*.db
+.env

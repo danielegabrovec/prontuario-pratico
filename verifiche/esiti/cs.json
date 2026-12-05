@@ -1,0 +1,3173 @@
+{
+  "cs.ordina-contatti-cognome": {
+    "impronta": "3cd14c8e412dcd95648a4a7d517315ff5b76ebaa77315fb927623527c811a80e",
+    "stato": "eseguito",
+    "uscita": "Amato Giulia\nBianchi Anna\nBianchi Sara\nConti Marco\nUltimo in ordine alfabetico: Conti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.raggruppa-contare-citta": {
+    "impronta": "b003f0c3dcdea2358097363c8a48ba5c376d01c1e0a951c495d45a4c3bb35297",
+    "stato": "eseguito",
+    "uscita": "Milano: 2 (Marco, Luca)\nRoma: 2 (Anna, Davide)\nSconosciuta: 1 (Sara)\nTorino: 1 (Giulia)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.leggi-numero-tryparse": {
+    "impronta": "98e5f7e5759ea9af7cf73f2bcdc6518733217c2753b3063879512f863452e972",
+    "stato": "eseguito",
+    "uscita": "«abc» non è un intero, riprova\n«» non è un intero, riprova\n«4,5» non è un intero, riprova\nHai scritto 42",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.formatta-euro": {
+    "impronta": "e5d09060190dbcfea98de1cef0a8b54f066e145b004e694d086c21cbdcc3d0e9",
+    "stato": "eseguito",
+    "uscita": "1.234,56 €\n1.235 €\n-5,00 €\nTotale: 29,70 €\n1.234,56 €",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.togli-doppioni": {
+    "impronta": "691664d5c1f088c83f110eb3454f417f136fa77f2436b7ef131c484cae3c877f",
+    "stato": "eseguito",
+    "uscita": "anna@example.com, marco@example.com, luca@example.com\nanna@example.com, marco@example.com\nDoppione: ANNA@example.com\nDoppione: marco@example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dividi-unisci-testo": {
+    "impronta": "d71d506c7bec7e050799a3fd1654b661f9d06de0b6c49fd5e87a7863c100942b",
+    "stato": "eseguito",
+    "uscita": "4\nAnna | Bianchi | Roma | 333 000 0101\nIl Gatto Dorme Sul Divano\ndivano sul dorme gatto il",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-predefiniti": {
+    "impronta": "43bf770204395d5c407bded71f1cc200be21b7ea039b38a02722cc7e534f2676",
+    "stato": "eseguito",
+    "uscita": "scuro 12\ntema=scuro, lingua=it, avvio=auto\nFamiglia: Anna, Paolo\nLavoro: Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.conta-parole-testo": {
+    "impronta": "0182f4ca6416b81c109b561d7e290d24d13639266112df503885c835cade07e1",
+    "stato": "eseguito",
+    "uscita": "il: 4\ncane: 2\ngatto: 2\nParole totali: 12, distinte: 6",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.giorni-al-compleanno": {
+    "impronta": "cd1ebe3b8c31898d7b922159676e04ad8ff5255c9991ee67f64c3d65b6688527",
+    "stato": "eseguito",
+    "uscita": "Prossimo compleanno: 2027-05-12\nMancano 72 giorni, compirà 37 anni\nGiorno: mercoledì",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.cerca-contatti": {
+    "impronta": "63f348ea65531969937f32b643ac2a2318ca3200cd6b8c7ebf4c21467421a75e",
+    "stato": "eseguito",
+    "uscita": "Trovati 4 contatti per «MA»\nGiulia Amato - Torino\nAnna Bianchi - Roma\nMarco Conti - Milano\nDavide Marini - Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.csv-in-oggetti": {
+    "impronta": "4ca792528e7336e03d66a0544f06478627a66b15062f47acd32af15b1b6fd478",
+    "stato": "eseguito",
+    "uscita": "Letti 3 contatti\nAnna Bianchi (Roma)\nGiulia Amato (Torino)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.json-salva-rileggi": {
+    "impronta": "21742c15f79fdf0df38d7dc8058acc5a254b09855cc9ec4a31450c2488ee79de",
+    "stato": "eseguito",
+    "uscita": "[\n  {\n    \"nome\": \"Anna\",\n    \"cognome\": \"Bianchi\",\n    \"preferito\": true\n  },\n  {\n    \"nome\": \"Marco\",\n    \"cognome\": \"Conti\",\n    \"preferito\": false\n  }\n]\n2\nAnna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.valida-email": {
+    "impronta": "5bcd77590e860b505481a7dbcf6686c99529d8f65f21288471f550fd75db57a0",
+    "stato": "eseguito",
+    "uscita": "anna@example.com: valido\nmarco.conti@example.co.uk: valido\nsara@: non valido\n@example.com: non valido\nluca example.com: non valido",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.estrai-numeri-regex": {
+    "impronta": "75133da944677f5dc33dcb4b59ce769fae0fa5e15bfca798e74fcc9da4b1ec1b",
+    "stato": "eseguito",
+    "uscita": "1042 | 3 | 1,50 | 12 | 2,30\n3 pezzi a 1,50\n12 pezzi a 2,30\n32,10 €",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.paginare-lista": {
+    "impronta": "e382c49d8a8d37a37ccccb815b6277a1c3419bc0450b4eab7dd1abb858be6507",
+    "stato": "eseguito",
+    "uscita": "Pagina 1/3: Anna, Marco, Giulia\nPagina 2/3: Luca, Sara, Paolo\nPagina 3/3: Elena, Davide\nDimensioni dei gruppi: 3,3,2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.carrello-totale": {
+    "impronta": "5f2ab1b75162733b6af567cd403740d6f7c018f1bbcc6d21712fdff373e703df",
+    "stato": "eseguito",
+    "uscita": "Imponibile: 61,90 €\nSconto: 6,19 €\nIVA: 12,26 €\nTotale: 67,97 €",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.primo-livello": {
+    "impronta": "adfe7af6bfb7e5c6f04a897126f54b48d6e030658b604443dae6c6b6098d9198",
+    "stato": "eseguito",
+    "uscita": "Programma avviato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.main-classico": {
+    "impronta": "82a391aef40c0b16c02c15d2445a6ca695790359c94dd5ae0e6f4a74f14abe08",
+    "stato": "eseguito",
+    "uscita": "Argomenti: 0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.tipi-dopo-istruzioni": {
+    "impronta": "58498fd24e6227b0b3e966dbf2d4b0d0bbb994b5f777329ab818137cfe365687",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.console-writeline": {
+    "impronta": "3cd61ddbadf02a683fbe2ded36b8e2b1e910726699bd5431f2fca7e43d3ac708",
+    "stato": "eseguito",
+    "uscita": "Anna ha 34 anni\n\n35",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.console-write": {
+    "impronta": "45b8ecb652dcba6cf5ac0f534cc7451633e986ab2670f4a31693883e463b0ea8",
+    "stato": "eseguito",
+    "uscita": "Caricamento... fatto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.console-readline": {
+    "impronta": "b51924437ed0910b3a679a3a260cfb8ba73e3026abcc6da144c5f728d553174d",
+    "stato": "eseguito",
+    "uscita": "Nome: Ciao, sconosciuto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.argomenti-args": {
+    "impronta": "a8e591ca97d322101e96bfb6ad6b541acf3fe412136b63da120c5ae908f9787f",
+    "stato": "eseguito",
+    "uscita": "Ricevuti 0 argomenti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.console-error": {
+    "impronta": "1dcf9af7f6dcfb18975a0bee0630b1d049b2f56d21932d2f2b4d44594d8f4bc6",
+    "stato": "eseguito",
+    "uscita": "Fine",
+    "avvisi": "Attenzione: file non trovato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.esci-programma": {
+    "impronta": "44aa7a8a0bfe71b7e9d6fc2d567eec39aa2e65e75e65dc3061dc6d3d0c0fa484",
+    "stato": "eseguito",
+    "uscita": "Controllo i dati\nNessun dato da elaborare",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.commenti": {
+    "impronta": "7ab7e9062be8b529333f99ae105a4791ed2172af75fc040b35945e69036661a9",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.commenti-xml": {
+    "impronta": "a5f5bcf66b2431c0233d6c4bd49791bfde69cdd632bd36d03f35ade0d7214ea9",
+    "stato": "eseguito",
+    "uscita": "12",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.using-impliciti": {
+    "impronta": "d06a3b30094c73a892a9aac58888cf1a3c3772d9bffb54e478ea29f55aed8bfe",
+    "stato": "eseguito",
+    "uscita": "27",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dotnet-new-console": {
+    "impronta": "26b682451f5c72ba2d8da20b96d8fea46ca7fc9e9bd85261c7b96aeb10f029bf",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cs.dotnet-run": {
+    "impronta": "33690da8c9148531aea208c6b64737a1399060a4a79a970db97652ff79ccc404",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cs.dotnet-run-file": {
+    "impronta": "6f80f4044960450685b2e86a4d82930f4c3ec364606e5b7603dbabc2766cfa0d",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cs.dotnet-build": {
+    "impronta": "b105594c8700701a916091d6777333b5426eae9b8d65da8da926457b8a27e5e0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cs.dotnet-build-release": {
+    "impronta": "9dad9a28a74edb3347e806dc0ff603420840b82b711f317a7972808bcec281e3",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cs.direttiva-package": {
+    "impronta": "66454a9160e9233eb517a2ad5c85d966e9a3e98d8c30b12845c1d32a3d1fbf15",
+    "stato": "eseguito",
+    "uscita": "{\"Nome\":\"Anna\",\"Eta\":34}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.direttiva-property": {
+    "impronta": "332b0e4948e5c09bc1421cd5b68d311e9167e61f76513fcd6d7865069d35a011",
+    "stato": "eseguito",
+    "uscita": "{\"Nome\":\"Anna\",\"Eta\":34}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.interpolazione": {
+    "impronta": "ec00461adddbf99bf82101e4c062e13e32244996013528f769fc71c4f0f6bc1b",
+    "stato": "eseguito",
+    "uscita": "Marco: 4 + 5 = 9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.variabile-dichiara": {
+    "impronta": "5b3de768b53ad34a72fd14568b1a187315526fa76ea8d4b6ee7500f74356ce3e",
+    "stato": "eseguito",
+    "uscita": "Anna (A), 34 anni, attiva: True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.var-inferito": {
+    "impronta": "d3ed1797bc25f8a9115ce6a7c165cc61d3b74d07b4de6f0a97e9858e4730a6bf",
+    "stato": "eseguito",
+    "uscita": "Int32\nString\nDecimal",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.costante": {
+    "impronta": "5e4fd41c779fd3d419e17336b374367786981bc9383edbb41e7ad39b5e89dc88",
+    "stato": "eseguito",
+    "uscita": "122",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.valore-riferimento": {
+    "impronta": "a2eaceee7d9e26df12d5951b4448d79c8c3148d187f92d9f39a01c4fa18550b4",
+    "stato": "eseguito",
+    "uscita": "1 99\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.nullable-riferimenti": {
+    "impronta": "344cce3ec7f27266a8f7256f439daa1c70949cc06415d7d6fe257a779b98a0c1",
+    "stato": "eseguito",
+    "uscita": "True\n0\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.int-nullable": {
+    "impronta": "bef7b7f87e373d0b86ea3fb25de54f3d83759c547e10dcba698830496442dd08",
+    "stato": "eseguito",
+    "uscita": "False\n-1\n31",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.controlla-nullo": {
+    "impronta": "b531923b423c39dc5f454cab22fa4a3ea2eb74ce4796397eb8034eeb4fed4ebe",
+    "stato": "eseguito",
+    "uscita": "Email mancante",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.forza-non-nullo": {
+    "impronta": "59d521b118b67ef905b0ce52f33a80dac1ccb5dc250647dc24ac107c47825171",
+    "stato": "eseguito",
+    "uscita": "ROMA",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.parse-int": {
+    "impronta": "39e9f462b300a4ef66b323c53ac1977e178044c20c38f8d82e2d1551f79f88cb",
+    "stato": "eseguito",
+    "uscita": "43\n19.90",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.tryparse-int": {
+    "impronta": "da78912daeac384085ec2aad7d6f1a731ae2eb1ce148cc04df77dd3fc07b8090",
+    "stato": "eseguito",
+    "uscita": "42 -> 42\nabc non è un numero\n7x non è un numero",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.convert": {
+    "impronta": "14ba80adf374a49223597c379e4b9e1054b19ffe07004d2b4ff9e72a6a19db96",
+    "stato": "eseguito",
+    "uscita": "16\n2\n4\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.cast-esplicito": {
+    "impronta": "17d9898994a85ee2c840e4cb48853e8b8c457477a693290cbe9f3a946bb0953a",
+    "stato": "eseguito",
+    "uscita": "3\n3.5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.numero-in-testo": {
+    "impronta": "6d1d99d11c583e1f87bf81f09332a5c24a44be81467f12cbc3330aa65834ab82",
+    "stato": "eseguito",
+    "uscita": "42 3.14",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.default": {
+    "impronta": "a505298e18aa70324fa257bd7d450e04dcb6773ec4c1bfef99f4e66c93d246db",
+    "stato": "eseguito",
+    "uscita": "0 False True 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.tupla": {
+    "impronta": "2aec1728b4191237f631a25458e0dbb61e1b2a116f7bbba07f70aa76e3f21ceb",
+    "stato": "eseguito",
+    "uscita": "Anna ha 34 anni\nMarco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.destruttura-tupla": {
+    "impronta": "f9123db14f3611addc6a098de326188a468b6e6efffde12ab93c107f6ee6e9b4",
+    "stato": "eseguito",
+    "uscita": "Giulia 27\n2 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.tipo-di": {
+    "impronta": "5f6eb3f3d32b25465acd76e97cc67d7495dfc4c255f26e497666d905e07c12b3",
+    "stato": "eseguito",
+    "uscita": "Double\nSystem.Int32\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.letterali": {
+    "impronta": "4289d125c478bf94f20b3543db5c3e21db19dfd5790047ab5a58257693db9116",
+    "stato": "eseguito",
+    "uscita": "1000000 255 10 10000000000",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dynamic": {
+    "impronta": "4e125e5a9c94b6a3e969a06d2607076740d9929f84a39578f6e0b532b55fbd08",
+    "stato": "eseguito",
+    "uscita": "6\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.checked": {
+    "impronta": "7dd7c4e966f62a2ff96c26f410f6399872e02ed13a66f1aa5446db60d7432557",
+    "stato": "eseguito",
+    "uscita": "-2147483648\noverflow",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.aritmetici": {
+    "impronta": "f1817a17e8eaca0ad52addf106f67a4384a822548c7d5566ed92e99813914057",
+    "stato": "eseguito",
+    "uscita": "13\n3\nTrue\n27",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.resto": {
+    "impronta": "d98dcfe2f6dca0ddfbe316f92f21354fccac2fe862729b9fdbce2173da50118e",
+    "stato": "eseguito",
+    "uscita": "1\n-1\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.incrementa": {
+    "impronta": "3515d6ca03e8b15b40ed10a072279ebf5ad08ae36262a641de74d0ba9176eafe",
+    "stato": "eseguito",
+    "uscita": "5\n7\n34",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.confronto": {
+    "impronta": "b9c92a45043f665cc0f96dc5ecf2b9e2671027c46fdce2bc7d00b013b17dc244",
+    "stato": "eseguito",
+    "uscita": "False\nTrue\nTrue\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.logici": {
+    "impronta": "85d612ae034abe7b7a6dc9b9106146a2d5bea0e141f2e7337c096c7d8e5f3e04",
+    "stato": "eseguito",
+    "uscita": "False\nTrue\nTrue\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.ternario": {
+    "impronta": "e5ea39cfe8958182ef268135608357449e33b00db2ffdfd16ccd5cff77300def",
+    "stato": "eseguito",
+    "uscita": "promosso",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.valore-riserva": {
+    "impronta": "c8abf5526bce89d333f988b39961c5b09c27c175d289f461ba942d646fa01011",
+    "stato": "eseguito",
+    "uscita": "Anonimo",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.assegna-se-null": {
+    "impronta": "11dea0d25e57f1e5d89e93b40b05022dfcfa150a61cc459a3e12365c9d7c3129",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.accesso-sicuro": {
+    "impronta": "3d3a77b296022a80e3da8ab9d6005f59374cf0401fd9bf8500d6298459532b06",
+    "stato": "eseguito",
+    "uscita": "True\n-1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.is-as": {
+    "impronta": "64e50f6e28647502282aa2e7159d9c38dbdfb63d297af4e09a3698370549fdaa",
+    "stato": "eseguito",
+    "uscita": "CIAO\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.bit": {
+    "impronta": "5ae6897f752012e63e16cfa72460cb06f6c3bc02b5ca1d29b8eeff2d1bfccb14",
+    "stato": "eseguito",
+    "uscita": "8\n14\n6\n16\n-13",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.indici-intervalli": {
+    "impronta": "9cd5296076914622b8fa4569ef867b88d8e9c2b2097761566dce0a8ee5a766d1",
+    "stato": "eseguito",
+    "uscita": "50\n20,30\n10,20\n40,50",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.stringhe-immutabili": {
+    "impronta": "2aa80636ebcc0ab00b00dbd9225439a2becac243f66f72877b824b75a2b56c9e",
+    "stato": "eseguito",
+    "uscita": "anna\nANNA",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.testo-lunghezza": {
+    "impronta": "ad8d1a82c46d2b77764d3f02d519c0ea2c82701f33f0699efeadd09c230b03de",
+    "stato": "eseguito",
+    "uscita": "12",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.concatena": {
+    "impronta": "7de00532e10422874b516ddd9b89cc398c894cc6f1b54c68a6637bedf48f1206",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.interpolazione-formati": {
+    "impronta": "870e34a4b483c90952b9683796a36bbd6f1593c55ef9e3564d6f3f19fb8582c1",
+    "stato": "eseguito",
+    "uscita": "Totale: 1.234,50\n[Anna    ] [   42]\n25,6% - FF - 007",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.stringbuilder": {
+    "impronta": "9bf8ed7fcd4f410512468092cc7827fbf5e439c91d361e1054406f22f4c284fd",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.maiuscolo": {
+    "impronta": "de1c577da2545b3a6ffc3d6f2ccb821bf24eaebf5d348e880d6bd144d2642eee",
+    "stato": "eseguito",
+    "uscita": "ANNA BIANCHI\nANNA BIANCHI",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.minuscolo": {
+    "impronta": "ba2dd3e6e540e3f7ed7ec680525dcbd929b1fdc3a630a03578f36f6fb03c5b41",
+    "stato": "eseguito",
+    "uscita": "anna.bianchi@example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.trim": {
+    "impronta": "4cda83a78d6ff2d3404b28e1dcf643e943f361d8c67e776fac30ca247533d0a3",
+    "stato": "eseguito",
+    "uscita": "[ciao]\n[ciao  ]\n[  ciao]\nciao",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.contains": {
+    "impronta": "121b916d063aded45c8cd39b0b7d06476800f4b92a9e18bccd4f61aac47d3566",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.starts-with": {
+    "impronta": "7f4a2e26d921eebb5c1fc52e8f450eca3ac7d38b34c679a27392a1f479bf5b85",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.ends-with": {
+    "impronta": "9e8933134b40e8b50c3f66bcc0e0233425215b35dcf4ac70af7f246579fc3ee0",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.index-of": {
+    "impronta": "8ea3d97abf8e0b100e48212aebea2782d4e5bf086ce8b1263c685be80b5a5e71",
+    "stato": "eseguito",
+    "uscita": "8\n14\n-1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.sottostringa": {
+    "impronta": "95eae30960dfb27e6f7c01236a6ed1a55aef572162359024093c269397089a67",
+    "stato": "eseguito",
+    "uscita": "2027\n2027\n0042",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.carattere": {
+    "impronta": "fad7011dc010669df9078381d8798bcf2afb47085c7e61d661cdfd3900028570",
+    "stato": "eseguito",
+    "uscita": "R\na\nR.o.m.a.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.split": {
+    "impronta": "991156df81cf0933d37bb274637f85820e712670fe1bde0f7a45c0ba3463f876",
+    "stato": "eseguito",
+    "uscita": "4\nAnna|Bianchi|Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.join": {
+    "impronta": "74dbd6332b76f78a9e874c18c0465b8bea672706540938a0489d5125e339712a",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia\n1-2-3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.replace": {
+    "impronta": "b157987cd43f9cfe53269f2d144d448900eefe641fb9fef436070dbda95e57ee",
+    "stato": "eseguito",
+    "uscita": "tana dolce tana\ntana dolce tana",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.inverti-testo": {
+    "impronta": "42e09bfaf5dba31e49238258e09b280ad146f8072a8cd047e7085243abae1c72",
+    "stato": "eseguito",
+    "uscita": "oaic",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.testo-vuoto": {
+    "impronta": "9f1da94fd8c6ceecf5beb483bfa3117d121c1e674c97e6d3c6dad730e697f770",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.raw-string": {
+    "impronta": "e90d22c6ac98346f0c9b922fbb3932951e3a2374b36e696e73387dbb2047eea6",
+    "stato": "eseguito",
+    "uscita": "Gentile Anna,\nti aspettiamo \"domani\".",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.verbatim": {
+    "impronta": "6f44dea62db7f9b2fabb081a70fa1ee108f8f2a123592c2247410b2b72b5b72a",
+    "stato": "eseguito",
+    "uscita": "C:\\Dati\\contatti.txt\nHa detto \"ciao\"",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.confronto-testi": {
+    "impronta": "09b451c535d1826221b6dc9d6c1ed3315f291c9e6a4414e9daaef194165b6236",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.char-is": {
+    "impronta": "f0b730475263212555c51e413db75296eef675e6d5214a64391c93b3fc702fe4",
+    "stato": "eseguito",
+    "uscita": "A: cifra=False lettera=True\n7: cifra=True lettera=False\n-: cifra=False lettera=False\nb: cifra=False lettera=True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.righe": {
+    "impronta": "00d060e7d7b67a108f9c6f961faee2ed70de5c0b18a15e82ea00c954b9f0fd6a",
+    "stato": "eseguito",
+    "uscita": "3\nuno\ndue\ntre",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.utf8-byte": {
+    "impronta": "0571599a80dde7c79196c2d185592103981a79483b8fd014dc7ee2c4a2bfe317",
+    "stato": "eseguito",
+    "uscita": "C3A8\nè",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.conta-occorrenze": {
+    "impronta": "f0c7a1ba7f96f9be1957c9e4b0bc6a269417e78df606e36cc947f94088b98228",
+    "stato": "eseguito",
+    "uscita": "3\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.iniziale-maiuscola": {
+    "impronta": "2c797cf5f12c61f976845e01a9c6208d1302c5b93e1e0eda9524c683309bafd4",
+    "stato": "eseguito",
+    "uscita": "Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pad": {
+    "impronta": "7879bdabb964d8af994d6a3883c9c775eb62f045793879730feb00e7366f6f05",
+    "stato": "eseguito",
+    "uscita": "007\nAnna....|\n00042",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.senza-accenti": {
+    "impronta": "fb2ce30ace5b5cdb902c524a79c7d6f8b62866c44af75ec4b04c572dff2524cc",
+    "stato": "eseguito",
+    "uscita": "caffe perche citta",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.tipi-numerici": {
+    "impronta": "4cab885dcb4de8043b7bf7947344b61b029eaae8b17ed16ade0fe782db385a3e",
+    "stato": "eseguito",
+    "uscita": "2147483647\n9223372036854775807\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.round-decimali": {
+    "impronta": "b65abec833b73e40be51924b7b6736de90331e03a4cc6fefaee3c0da88b254a1",
+    "stato": "eseguito",
+    "uscita": "2.35\n20.00",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.round": {
+    "impronta": "157b6c277832f53d8809573762b4c5bdc70ea2c437bd80ad80c31451200e1ae4",
+    "stato": "eseguito",
+    "uscita": "2\n4\n3\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.floor": {
+    "impronta": "d430247d1b23c0f830081a760e48aba776cf5a0e2953ad3b3523f254b9666f73",
+    "stato": "eseguito",
+    "uscita": "2\n-3\n-2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.ceiling": {
+    "impronta": "6ecd7eeb153639bea9cde1469932d25658c9df4f9cb43e40ab32cd011b52e993",
+    "stato": "eseguito",
+    "uscita": "3\n-2\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.abs": {
+    "impronta": "25f495402ebc9f0746455c37846d135aac897257a30666efcf7b2351cc1619b4",
+    "stato": "eseguito",
+    "uscita": "7\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.min-max": {
+    "impronta": "4f82efa8eb7421f2404e9b8cf047bbbb717e07670025bc7e2cb8394a84743ab0",
+    "stato": "eseguito",
+    "uscita": "3\n8\n9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.sqrt": {
+    "impronta": "aaa4124c0f005553240964e2f804b3c2ab88ef847de5f0ebdc399c8b9d3c0fdd",
+    "stato": "eseguito",
+    "uscita": "4\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pow": {
+    "impronta": "4ed4e13ad44889679de5dc7ea6c7e4afeefabb3f65d1d5a10baa277079bf42fd",
+    "stato": "eseguito",
+    "uscita": "1024\n25",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.clamp": {
+    "impronta": "806506621668c7f1be49ae35653bb57eaa3eb683fa67042d15bd310905dd59b5",
+    "stato": "eseguito",
+    "uscita": "10\n0\n7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.numero-pari": {
+    "impronta": "c8e22f4af163492ed9fe1c3851a87b9e6ca2c9acb38767f5075322aa08721a01",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.random-intero": {
+    "impronta": "234e6beaa1c2e2541a929a6505c2a4d466ccc2b1d3a9a653f279d66b7d37f1bf",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.formato-numeri": {
+    "impronta": "343ca307382b7171d58aca980f1c243c1ab47f4afe78ec3a6fd72c668ae5a3ff",
+    "stato": "eseguito",
+    "uscita": "1.234,50 €\n1.234,50\n1235\n25,6%",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.numero-valido": {
+    "impronta": "0c2830fd6b5c1819ed2aabf4e319a2eb39c6dc514593834839ca584401716f88",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-adesso": {
+    "impronta": "d4a16c53d73c50f8429be5cb5342a4f39f631bfd09e69bd749fb3b239acc374b",
+    "stato": "eseguito",
+    "uscita": "2026-12-05 18:39\nUtc",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-oggi": {
+    "impronta": "4916efe3b210843d71fadc2710a02fbd727045cc4a351094e45f4f4c552d0c75",
+    "stato": "eseguito",
+    "uscita": "2026-12-05\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-crea": {
+    "impronta": "f4eef0aaa8ce5353188997ad73920ca96c8ad2d6edd2042b10a92150e53362d2",
+    "stato": "eseguito",
+    "uscita": "2027-05-12\n14:30\n2027-05-12",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-leggi": {
+    "impronta": "5de23da8fbfa5192960554a7c01666e738d5315b55792093808abf0fcbfc870d",
+    "stato": "eseguito",
+    "uscita": "2027-05-12\ndata non valida",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-formatta": {
+    "impronta": "8568f3a54eadd7a5fb5aa9f4b80439bada46037dc14b074c97e3503235ba87f2",
+    "stato": "eseguito",
+    "uscita": "12/05/2027\nmercoledì 12 maggio 2027\n2027-05-12T14:30:00.0000000",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-aggiungi": {
+    "impronta": "f857c27070afddfb7e9b3c96672fea162f626e20645c0423cd2b249458d8667a",
+    "stato": "eseguito",
+    "uscita": "2027-02-10\n2027-02-28\n2026-12-31",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-differenza": {
+    "impronta": "2c8ac1bbf67f806c6ea02552f9521997aa952b217c93c3fbf48617ff38c8e130",
+    "stato": "eseguito",
+    "uscita": "73\n73",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.data-confronta": {
+    "impronta": "a452a7d2af2ff46794f848802055a4987520e21c7046622cc1ce177b02f7b2a6",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\n-1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.giorno-settimana": {
+    "impronta": "6f687ce8bc14a73a7f5848b3fd142ebe8622a5b8ff623b7c8893ed1027eb9abb",
+    "stato": "eseguito",
+    "uscita": "Wednesday\nmercoledì",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.timestamp-unix": {
+    "impronta": "ef18078ecbb12887c45ab830e78685061f1d3fdfaab8afb9a9c6fbe2d9d6c1fa",
+    "stato": "eseguito",
+    "uscita": "2027-01-15 08:00\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.stopwatch": {
+    "impronta": "8bc6b64eabb127710361bf8b5b593a52efb2a15f5808421e52b6b5b3f2942e5a",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pausa": {
+    "impronta": "9e3a9b6f2b1784aebc11a77c74efc122aeafc9645f1fe2aed1c19acd9c042842",
+    "stato": "eseguito",
+    "uscita": "Attendo...\nFatto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.eta": {
+    "impronta": "5419c358002321414623aedc96a393b767a6316f170d2c0cab831b7ede6e7adb",
+    "stato": "eseguito",
+    "uscita": "36",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.fuso-orario": {
+    "impronta": "99c7528630d030bd09fd5d1ce3f784bfb21746d965c7fe32de4eae44a1e96029",
+    "stato": "eseguito",
+    "uscita": "14:00",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.giorni-nel-mese": {
+    "impronta": "7c2b190d3dd4da23748639bddbf0a708be06afdf3e457250b138be34040f693b",
+    "stato": "eseguito",
+    "uscita": "28\n29\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.timespan": {
+    "impronta": "7d2870e27ca3906e273aa5f3f2e2569a65b80a483f95f7fd30c73debf5097e1d",
+    "stato": "eseguito",
+    "uscita": "02:15:00\n2\n135\n01:01:01",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.if-semplice": {
+    "impronta": "09965c9292c3ce838b3e5604fb2c5fc84e66f4706f1d3b154e59170608417ee2",
+    "stato": "eseguito",
+    "uscita": "Maggiorenne",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.if-else": {
+    "impronta": "a0312217b7d30de957010f5b83f9c6a8f6fbeff5ac3213eadbb97f37568472a1",
+    "stato": "eseguito",
+    "uscita": "Spedizione a pagamento",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.else-if": {
+    "impronta": "212e43f6aaf1dd986a89a3079660be0f18a4be85ca1d6298c87d800f12e78e5c",
+    "stato": "eseguito",
+    "uscita": "buono",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.switch-istruzione": {
+    "impronta": "8de4cae6ddb73dbe8d04c24a78a406d6e8578630e4ba869df04aaeb9bb999af2",
+    "stato": "eseguito",
+    "uscita": "weekend",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.switch-espressione": {
+    "impronta": "97dab047ec67360a9ab2af8631cf0ef626509d513bde667339e057fc043be14a",
+    "stato": "eseguito",
+    "uscita": "primavera",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.switch-when": {
+    "impronta": "37486bce8d85a1a37672d40b261f68d835b21da1f8b0ba14f7181ca9f59e400d",
+    "stato": "eseguito",
+    "uscita": "dispari",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-tipo": {
+    "impronta": "bcf7c3a33b2f9e324457d923d5b2a70d2877782cb531b64d76d3ab6b7ce2dc9b",
+    "stato": "eseguito",
+    "uscita": "intero",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-is": {
+    "impronta": "77c202eb23ebfc520b5092b1d1e2875e2b2a186fa24aa57676f8d9af0c2ad064",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-proprieta": {
+    "impronta": "ae7ac58077a01e983f6783c7421a0560602f1ad3294050bf1f55f067bbb482a4",
+    "stato": "eseguito",
+    "uscita": "Maggiorenne di Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-tupla": {
+    "impronta": "96314d9035972d03deff997b827f3fb172864fe3787e8754942a95b80154793c",
+    "stato": "eseguito",
+    "uscita": "sull'asse x",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.for": {
+    "impronta": "061eb4791e6b23c6bee8ac72d8f50be77b56d160e0f3fc86d6da121fd01c9687",
+    "stato": "eseguito",
+    "uscita": "Giro 1\nGiro 2\nGiro 3\n10;6;2;",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.foreach": {
+    "impronta": "85a541edee6369775219897655496fae0253f7465353e425635d6a3925e575db",
+    "stato": "eseguito",
+    "uscita": "ANNA\nMARCO\nGIULIA",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.foreach-indice": {
+    "impronta": "c3656b315908df72e0333a509fd401dadaeb104e41362352dcb806ff1aaacf36",
+    "stato": "eseguito",
+    "uscita": "0: Anna\n1: Marco\n2: Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.while": {
+    "impronta": "084f09ef6d66bf31f45cb54362c3ab920b2284e0485db8a8616da7f30e72fd6b",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.do-while": {
+    "impronta": "535335b364b7d5981223866e20987399258f9ac50c921bca817f1febd91a7a88",
+    "stato": "eseguito",
+    "uscita": "Tentativo 1\nTentativo 2\nTentativo 3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.break": {
+    "impronta": "71588651de3ef6f0ba4867456c6b0922dff720a4a58f6f96868a41c1d8c3920d",
+    "stato": "eseguito",
+    "uscita": "Primo maggiore di 10: 15",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.continue": {
+    "impronta": "a2269a747f262b6942380419220189c2ced90d73dfb616a0f9a6b8290f1965e9",
+    "stato": "eseguito",
+    "uscita": "1;3;5;",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.enumerable-range": {
+    "impronta": "a7f27c4276219495124195f2d178a418f31de153398ad36598f580efa78a6ac8",
+    "stato": "eseguito",
+    "uscita": "1\n4\n9\n15\nababab",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.zip": {
+    "impronta": "4f7a57abbf21efbc9e5303310a0f35de9291346de59ca62df330aac0eb436473",
+    "stato": "eseguito",
+    "uscita": "Anna: 34\nMarco: 41",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.yield": {
+    "impronta": "4601800a0ae9886e15c3e0d865a2639a373640f2d2db3368be105908376466e6",
+    "stato": "eseguito",
+    "uscita": "2;4;6;8;10;",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modifica-durante-foreach": {
+    "impronta": "156bf612e8432c29cd63631e4da1798a68154f1ad3f30b66e393751d6fdc09bc",
+    "stato": "eseguito",
+    "uscita": "1,3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.funzione-definisci": {
+    "impronta": "65adcc85feabd405fc6915aa047a663ce714b6be5d80a43b3a62e55f55480981",
+    "stato": "eseguito",
+    "uscita": "7\nCiao, Anna!",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.parametri-predefiniti": {
+    "impronta": "15b33c19fb163c640ad75469c37fe606c6600d488590c7568f7f661459ebeb64",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna!\nBuongiorno, Marco!",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.argomenti-nominati": {
+    "impronta": "177a6ff30d8de5cb388d8ce548424b2ea49a84aa0d68229e3dbe8a0f716401b9",
+    "stato": "eseguito",
+    "uscita": "180",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.params": {
+    "impronta": "f8c4aa3c159d311c16feb122dcb36e6451e336f9b64f3f27846794a10f0a3986",
+    "stato": "eseguito",
+    "uscita": "6\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.restituisci-tupla": {
+    "impronta": "e969eef6766dda1eebdb5e9061b90d0b7a2306fde659bdb3523cad841aba06c6",
+    "stato": "eseguito",
+    "uscita": "2 9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.parametro-out": {
+    "impronta": "e55b58ab88da51eefbce605019ad672b9883c7b3d3141f0b73b4894274e5f852",
+    "stato": "eseguito",
+    "uscita": "3 resto 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.parametro-ref": {
+    "impronta": "830b13626b96b78404063d3499bd1f5ee3d4968fc87a51c4d927ee83b428231e",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.parametro-in": {
+    "impronta": "c4c032d4736d509361ae6af4ca33b6d6fa5064774465f0f930b50a996b6f69cc",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.overload": {
+    "impronta": "bb0b40aabd367df43a44f43ed808748a9a79bd2bef986b4819500f0554beef9c",
+    "stato": "eseguito",
+    "uscita": "9\n12",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lambda": {
+    "impronta": "ce885f58242247d34410cfcc52427df51fe0996462155cc0170f1f4b36f94104",
+    "stato": "eseguito",
+    "uscita": "25\n5\nCiao, Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.func-action": {
+    "impronta": "e4c221f87aa7f43b8a8e0debe681e06be3b53f39bc4a92b9ed6bb81abf339ef7",
+    "stato": "eseguito",
+    "uscita": "> 5\n> True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.passa-funzione": {
+    "impronta": "ff7e28180670808ba7d4a7023b3d7aabd75f8d8dcd4dc046fac1475158225c1e",
+    "stato": "eseguito",
+    "uscita": "10,20,30\n2,3,4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.funzione-locale": {
+    "impronta": "880ec10c1f6abd65187b0e7297ad28fa80a8f0f613034779337fb7d69bf056b6",
+    "stato": "eseguito",
+    "uscita": "366",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.ricorsione": {
+    "impronta": "e767fd5794b7cc50bf2f452b2d2ea13ac741345c9ba01cbbdaca76033decdb7a",
+    "stato": "eseguito",
+    "uscita": "120",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.chiusura": {
+    "impronta": "0d5cb55d2dc681090517aad3be4628b2caf7cba837d84f935a3db80e3a53a1b1",
+    "stato": "eseguito",
+    "uscita": "1\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoizza": {
+    "impronta": "ae1e94b2c1cc1cc7fa139dcde0303e74e646a4e54de28e2689f96991782527a7",
+    "stato": "eseguito",
+    "uscita": "12586269025",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-crea": {
+    "impronta": "0ffe6e0f506fdc90a4ee1717334e5ad00ee92623dc730551193fe4b2a398c0bc",
+    "stato": "eseguito",
+    "uscita": "3\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.array-crea": {
+    "impronta": "3986416c1f6e36c77825eb84a413ba45fe1f8bd59ffbac689d36f085e273dcee",
+    "stato": "eseguito",
+    "uscita": "7,8,9\n0,0,0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.espressione-collezione": {
+    "impronta": "af02f8b85215f2d62a4e2ce8c88f607c7c0a2484d67889f28566f2e8fed595ef",
+    "stato": "eseguito",
+    "uscita": "1,2,3,4,5,6\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-lunghezza": {
+    "impronta": "8edca10c8fa07c3ee05f926dd355127349892e3098c39c8429030b761724c064",
+    "stato": "eseguito",
+    "uscita": "3\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-leggi": {
+    "impronta": "da6468a5b122fe0eec403bc6812f2c0c485b083c7cf0fdb581fc7d0a9321272b",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.ultimo-elemento": {
+    "impronta": "6ef9cd0dd02f16935c05154e92090951227c998a16b9158b38f44ff50dfb8a6b",
+    "stato": "eseguito",
+    "uscita": "Giulia\nGiulia\nGiulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-modifica": {
+    "impronta": "c576d72e9746c3cde4d83584e75ceb231c67a8e9c4e6dd11a0c8a3056a541e1a",
+    "stato": "eseguito",
+    "uscita": "6,10,8",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-add": {
+    "impronta": "ade5fb78b03c5c5c2fab86d47b5c09a5f512445f41f3d673f3b0ff8e4bd56e89",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-insert": {
+    "impronta": "68d422a9e6a3a1e1dea066dd9b0240ef8d279bfaf089807dbf85135f64ddd90e",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Luca, Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-addrange": {
+    "impronta": "cee5a9d166dd11aa29a391f88750fe91daedaec1598cf34b96a2a82bb3100038",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia, Luca",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-remove": {
+    "impronta": "40cc06372dca103439978cb57eafdc81b2b2d4df37e89a5261455100904c6fcc",
+    "stato": "eseguito",
+    "uscita": "True\nMarco,Anna\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-removeat": {
+    "impronta": "6f9ba5116358ae7b8c3720cc1d4fe7b8c359cf2bbdd83f9d0b1bdb23c854ae4e",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-rimuovi-condizione": {
+    "impronta": "5cee6d3da0a5f50c2cbdf0daa7b046e604ce11debbd591a9c1cdf380142a6d93",
+    "stato": "eseguito",
+    "uscita": "3\n1,3,5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-contains": {
+    "impronta": "e893581e4850e0537533e67a6cecb66620f52789ea94f19efe3ba8e1d38b4d08",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-indexof": {
+    "impronta": "3c2306074926d3f89cff429f66a9d227cce30b5d0305882577f9725024c07ea3",
+    "stato": "eseguito",
+    "uscita": "1\n3\n-1\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-find": {
+    "impronta": "7317a4aa9e5056ab96add012376cb6d19ba670adf9dc27c59f8bf258c665ca6c",
+    "stato": "eseguito",
+    "uscita": "Marco\nTrue\nGiulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-where": {
+    "impronta": "9572b5d083b6a27d1e18f505a39ef29767cf3376f3ab6f5f3f9c8a1ca2d7e2b0",
+    "stato": "eseguito",
+    "uscita": "16,23,42",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-select": {
+    "impronta": "c35905297bfd87e57103aa995edc9c847db8a33c73b4cbc19fdf23c886045c85",
+    "stato": "eseguito",
+    "uscita": "4,5\nANNA,MARCO",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-sum": {
+    "impronta": "24897849315735cee1ac35c6a8e73146cb8fe860a4b35f2c14aca930fe048589",
+    "stato": "eseguito",
+    "uscita": "30\n5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-count": {
+    "impronta": "c5e9a9f1e10d5bb2af5c0e5c00663aa94fc23adfe67e72eff75da5a10577518d",
+    "stato": "eseguito",
+    "uscita": "4\n5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-max": {
+    "impronta": "0adad4e3cce4cbdd08efbef102ae5cf63eac10cfbdcb366d824bb282ad597f04",
+    "stato": "eseguito",
+    "uscita": "41\nMarco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-any": {
+    "impronta": "196f7962002e7c2765f0d8252374fd88fd5c375bc6e32050053e14d74178b16b",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-all": {
+    "impronta": "5974c86b5f5d638228e450b80d97bed044e66573a3413dc5a70bb738d7f4aed7",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-sort": {
+    "impronta": "4c3f0466c33018a6018f0cf2812f9f758db67e921cd397dba642d0e80b4c50c4",
+    "stato": "eseguito",
+    "uscita": "7,19,42\n42,19,7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-orderby": {
+    "impronta": "01cdfc8498676ea3d5b3eaab93cb18c423dd10815bc636c85339917a749897d5",
+    "stato": "eseguito",
+    "uscita": "Amato Giulia\nBianchi Anna\nBianchi Sara\nConti Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-reverse": {
+    "impronta": "0362ba522cedee75a0779b8a4979b0756c4b81fa73d40504b9f200bd44f74736",
+    "stato": "eseguito",
+    "uscita": "3,2,1\n3,2,1\n1,2,3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-fetta": {
+    "impronta": "4129858e5e66d8aa71c5e9dfefc58b9a05c684995c1a4fbc9959cf17c52e7dbd",
+    "stato": "eseguito",
+    "uscita": "20,30,40\n20,30,40\n20,30,40",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lista-copia": {
+    "impronta": "bae784404581b3da0e4a02583323ff582e562b3eee3f0961d6d40e4cbc098409",
+    "stato": "eseguito",
+    "uscita": "3\n4\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.liste-uguali": {
+    "impronta": "454f142ea32089b28088d83798a093842fce1544249b937e86fd66fa9708ae20",
+    "stato": "eseguito",
+    "uscita": "False\nTrue\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-distinct": {
+    "impronta": "7339fed9a3f32b386d600a6526c3a7c28dff676fed761ad41bf4ec90739001bd",
+    "stato": "eseguito",
+    "uscita": "3,1,2\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-groupby": {
+    "impronta": "5400c2f3c84a18cb396b18da097806583b669fc2eb37c5766697266a71ad1cd4",
+    "stato": "eseguito",
+    "uscita": "Roma: 3\nMilano: 2\nTorino: 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-selectmany": {
+    "impronta": "880f2aad3a07c7a997ea6e40741611c333558536e9ae0f59b8eb336ea4297ebf",
+    "stato": "eseguito",
+    "uscita": "Anna,Marco,Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-skip-take": {
+    "impronta": "c9b9c4687fb4a44c48c8564f04510781681ad48cc11c9b473b07040979f8504e",
+    "stato": "eseguito",
+    "uscita": "5,6,7,8\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.mescola-lista": {
+    "impronta": "c0f92e4a30355ddff154f900546d33813081ff98bd0f1237d5e4724b4327240f",
+    "stato": "eseguito",
+    "uscita": "True\n5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.elemento-casuale": {
+    "impronta": "0f1a72c014b822fe2483b2547bb38a35f262e5eabad18ef0bf02eb6cb20763f5",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-differito": {
+    "impronta": "a960f4a067aba833f693f7eecbbd1e1211b177dba6e4b20f278a0c353b57b2b4",
+    "stato": "eseguito",
+    "uscita": "3\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.queue": {
+    "impronta": "31f1c96b4fbf502d4e3e51d5e216b16497a01b3b314d6f5e32f25f686f02622a",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\n1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.stack": {
+    "impronta": "296100656278e28222ac6f25d25faf822b1c0212109a73ad7d29b426cf3241ec",
+    "stato": "eseguito",
+    "uscita": "3\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-crea": {
+    "impronta": "e4296513e022af9f22f7ae7bbaadf85ce6d502119aece7b61a6c91a285549be7",
+    "stato": "eseguito",
+    "uscita": "2\n34",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.trygetvalue": {
+    "impronta": "9e5760f1f348fd50de7509644c576ba251979452bc36606281d7fb47cd399f0e",
+    "stato": "eseguito",
+    "uscita": "41\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.getvalueordefault": {
+    "impronta": "1b9d3be0f17f637399c69ed5686af31167b8c8240c7368b1187514b8cf240634",
+    "stato": "eseguito",
+    "uscita": "34\n-1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-scrivi": {
+    "impronta": "2ad05960e22f59631f86fe3452b0d9dbf8c42bb97a435de1c9e9b54fedfc3ca3",
+    "stato": "eseguito",
+    "uscita": "False\nAnna=35, Marco=41",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-rimuovi": {
+    "impronta": "4aee1f54ca5cb84f38da3210dc88c3d8e34616da059c136a91421111e687eab6",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue\n41\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-contiene-chiave": {
+    "impronta": "be47d740e233d42bf110c8ffd8210632a6bd46adfaebac1d741c92a54c980daa",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-chiavi-valori": {
+    "impronta": "ba64712b60a8c175d8a114d0df3b37612c7f74e8d95cd31a9ef5c301b3997fd3",
+    "stato": "eseguito",
+    "uscita": "Anna,Marco\n34,41",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-foreach": {
+    "impronta": "fde0190d8a24ebdf6b03e0c54cd65418c979479f5ee83a742220971fc7be272c",
+    "stato": "eseguito",
+    "uscita": "Anna ha 34 anni\nMarco ha 41 anni",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.conta-parole": {
+    "impronta": "6b39058e4f42bb985cd4036f9cd452bfe9c220755f45f19c9aaa0771b497a326",
+    "stato": "eseguito",
+    "uscita": "ciao: 3\nno: 1\nforse: 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.dizionario-unisci": {
+    "impronta": "86b4ddf5adbcc648dc4da99db71b96da48fecdcb37f4da75b85afceae2eade1b",
+    "stato": "eseguito",
+    "uscita": "x=1, y=20, z=30",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.todictionary": {
+    "impronta": "b8d87e935a7c36fe1ba4adcc68a7d93b40457f608d0dc3d129bcb1f10bdb0397",
+    "stato": "eseguito",
+    "uscita": "6\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.sorted-dictionary": {
+    "impronta": "514fa69a77e2ad813b02298b5061a284a7ebab0cdcc0f2f63ecd46fadc6e27c0",
+    "stato": "eseguito",
+    "uscita": "Anna,Giulia,Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.hashset-crea": {
+    "impronta": "1f9f767a8476e50b083f3a272babcbe7cdc1dabea9c815cb0c19f75a2271d6df",
+    "stato": "eseguito",
+    "uscita": "3\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.hashset-add": {
+    "impronta": "b13774b864d51618b9f5b046043496b88a1a5ae731231e799dd9f32f057a4d14",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.hashset-contains": {
+    "impronta": "f37dd32be942e68214da369800f7542547afbe60745cdddeb12058ec8a253567",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.hashset-remove": {
+    "impronta": "67380d283457665316819ccdc1db6ceaf4c4895eccd8ee3e1b23953df2316ae5",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\n3\n1,5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.set-unione": {
+    "impronta": "9d2b709735f6807cf86e0108cfcd22c2be9b723fbeb50c9aea363f3c2b1b6bd3",
+    "stato": "eseguito",
+    "uscita": "1,2,3,4\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.set-intersezione": {
+    "impronta": "9965c638a14c95991bff03b41aeb7eb2f1fd1d0794757b4432457f84ddf2d7e4",
+    "stato": "eseguito",
+    "uscita": "3\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.set-differenza": {
+    "impronta": "4766830a6e76fe2ac7b6bbe0278e3ff8115904e6e216270567536bb5c81bb81f",
+    "stato": "eseguito",
+    "uscita": "1,2\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.classe-crea": {
+    "impronta": "18c8acf772a5414a4beaab1b244b0452b876660df7e07aedc4904de62d7c97f6",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.inizializzatore-oggetto": {
+    "impronta": "75155ec877757bef3a48d4d1465de2533e3067a8cd725f2786c1ba1a0dc58b97",
+    "stato": "eseguito",
+    "uscita": "Marco\nMilano",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.proprieta-validata": {
+    "impronta": "ea98939624859f402fc376faca2292a8dce89750512793d8f5f3626f5bb007b8",
+    "stato": "eseguito",
+    "uscita": "10",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.proprieta-field": {
+    "impronta": "0e325a5609114794d27b9c4492e2aa3960d258f4fb194d0c9290322c37a4a0e5",
+    "stato": "eseguito",
+    "uscita": "[Anna]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.proprieta-calcolata": {
+    "impronta": "0083a1c61f1c13f955d7638df25dfa869a1f0a5825b2ae7bb9b43c43d8f407c5",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.costruttore": {
+    "impronta": "be05ecab389f6b46542a80821ff150aa13153ce8153379e7c6d6744b392e4de5",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.costruttore-primario": {
+    "impronta": "a1655a2f34ff7f52805590e28c8fab8b0adef8a7a467b65d85182fbdd2df7e7f",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.proprieta-init": {
+    "impronta": "4045cb403d51dee5d91046c6c198095c57e1faef56417575731f8ea12e76424c",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.required": {
+    "impronta": "f7700d63c49fa9e66c3395387a7875e4b61265e6836e9309ada53a89985c6846",
+    "stato": "eseguito",
+    "uscita": "anna@example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.campo-readonly": {
+    "impronta": "c00bf67fb9608c558941eed6905c224eed5258d024b25c803263764454e4395d",
+    "stato": "eseguito",
+    "uscita": "100",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.metodo-oggetto": {
+    "impronta": "4607120235866db4edbb25a089fe6182c5397f38a6985652e992f232303832bb",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.membro-statico": {
+    "impronta": "3c4cfb4078d068b32bc8880cc1174df010089d62c80e7c15ab7439b5cb3df09d",
+    "stato": "eseguito",
+    "uscita": "2\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.campo-privato": {
+    "impronta": "57c191e114121424519093ec481e12ec8d2a55d861b90af9f1bcd7f425098b9a",
+    "stato": "eseguito",
+    "uscita": "70",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.eredita": {
+    "impronta": "3d9b97c0f7da9d9b716a36e0789fdb310d30aae50c29a671702fe03a08c5b9c5",
+    "stato": "eseguito",
+    "uscita": "Sono Rex\nBau",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.override": {
+    "impronta": "0915727570d952ab8becbab937a0b071ff37aed9bdcfc46e963e897fa7c33c70",
+    "stato": "eseguito",
+    "uscita": "Bau\nMiao",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.abstract": {
+    "impronta": "5e834608d07296a9ebe27aa415be4b7a57502e7b9c20ef0684aee89ab94b5409",
+    "stato": "eseguito",
+    "uscita": "9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.to-string": {
+    "impronta": "9a93270e46a33a085f03cf3841f896104e1b4bcd22fc129eccc5460b50eb229f",
+    "stato": "eseguito",
+    "uscita": "Anna (Roma)\nContatto: Anna (Roma)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.uguaglianza": {
+    "impronta": "7252c3c0c131cf28b27361a5402f3a2b6e19326638f85db7050f5944eff51358",
+    "stato": "eseguito",
+    "uscita": "False\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-base": {
+    "impronta": "1813ad8e7710f1fec4eb9140d0c9dd0a6aafbffd2805e4e967522860ef771be9",
+    "stato": "eseguito",
+    "uscita": "True\nPersona { Nome = Anna, Eta = 34 }",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-with": {
+    "impronta": "a7032e2110eb3c5b7494041030e0ee5c6af7a80c56f3a0bb61be32bb26732b8a",
+    "stato": "eseguito",
+    "uscita": "34\nPersona { Nome = Anna, Eta = 35 }",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.copia-profonda": {
+    "impronta": "81cbc0f1056b8a34802b5fb809bcfb24abff72add1b4eb61b4b4f93dc2f8b320",
+    "stato": "eseguito",
+    "uscita": "2\n1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.struct-base": {
+    "impronta": "e0f435e8fc6b74b9c91078432d60d01fae0f7a77af25e79fee15de1bc546ea56",
+    "stato": "eseguito",
+    "uscita": "1\n99",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.enum-base": {
+    "impronta": "5fa822c73c36594b868b98e30950be02ad42b203def68745a1beff91d6c996d4",
+    "stato": "eseguito",
+    "uscita": "Mercoledi\n3\nVenerdi\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.metodo-estensione": {
+    "impronta": "4c1b9c021dc64aaf261c4660b7934a33e3b10b7cdab699021e93c5dac2502cb4",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-metodo": {
+    "impronta": "53e96d2ed012711a14dca459353edeb99e737e8e6987a8ad6ded559ce197b249",
+    "stato": "eseguito",
+    "uscita": "2 1 Marco Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-classe": {
+    "impronta": "a3832048b0e3d56a87e6ce4bd183bb10ccb64cb854092dd8fd2f43132d6c65f2",
+    "stato": "eseguito",
+    "uscita": "Anna 34\nScatola di String: Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-vincolo-new": {
+    "impronta": "6af9cd1d97d7178dabdd7f31c95ae9e8f0da986a2ebe5f06172a4a0dc51ee75d",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi / Contatto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-vincolo-confronto": {
+    "impronta": "cebe2e144089305f44bdf1b633e324e90bb91c91a3aa42a6cf9a30f5416307c6",
+    "stato": "eseguito",
+    "uscita": "9\nMarco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-vincolo-struct": {
+    "impronta": "c40acc12c940ff458d4ac6cc98607bbb10300b8ab31975ed7dba5efd8df335e8",
+    "stato": "eseguito",
+    "uscita": "8\nnessuno",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-default": {
+    "impronta": "58a033b7623a202eca713c10c1020e4b362aae2736b1cdf049b58c96d345973a",
+    "stato": "eseguito",
+    "uscita": "Int32: 0\nString: null\nBoolean: False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-interfaccia": {
+    "impronta": "3516587c328539c0b82f766c1878fb4444ebf2b739c915e3270603dcd0b1431f",
+    "stato": "eseguito",
+    "uscita": "Quadrato: 9\nRettangolo: 10",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-implementa-confronto": {
+    "impronta": "fe74d4be5b0455719d8d3d345f1b452a939f08b1f3840097db91b2215a49b068",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-interfaccia-generica": {
+    "impronta": "dd3f4f8de5855268e7a5a224923bcf9d41eb977bce193b7cd25c7562b72d3258",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-predefinita": {
+    "impronta": "6a6a3061142a5bd402b5fbf510d1fb8d4f81941da6f6311f50bc038b3aa7dde5",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nBuongiorno Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-esplicita": {
+    "impronta": "8030c6a00d8fef26c9e5bd46d27eafd181f8b85d1338daf2c938804de03598bf",
+    "stato": "eseguito",
+    "uscita": "pagina / file",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-varianza": {
+    "impronta": "e443656ba1e23306d5a3a636a57a7725e90191edc720f9c481258730c02026f6",
+    "stato": "eseguito",
+    "uscita": "Giulia\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.generico-matematica": {
+    "impronta": "3b20fc80c3ed0fc2554ef62582b88921b18e224452c07db8864882c8f20f8a9c",
+    "stato": "eseguito",
+    "uscita": "6\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-cattura": {
+    "impronta": "1184949181c1ce3dddcc0fac38d89f8faf2bfc628bf4c88937c7fa94417a43fd",
+    "stato": "eseguito",
+    "uscita": "errore: DivideByZeroException\nil programma continua",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-tipi": {
+    "impronta": "07272d820bd145ea73cd5ac99b718ded20e1eb10ee9c73133dc37eaf33a61606",
+    "stato": "eseguito",
+    "uscita": "20\nformato errato\ntesto mancante",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-filtro": {
+    "impronta": "8d62311a21e254eb799a17b57ca30da33c113fac47cb4fe1c0043308248279f8",
+    "stato": "eseguito",
+    "uscita": "non trovato\nerrore 500",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-finalmente": {
+    "impronta": "d50f98ea4e1c0c20270f68f45ff0713d64fa82635331719e76930ac92e3e74d6",
+    "stato": "eseguito",
+    "uscita": "apro\ngestito\nchiudo sempre",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-lancia": {
+    "impronta": "3ee67cfdc9025d07a34c944372805bac6fed777a4d0305e5d34aac4b8ee0f88a",
+    "stato": "eseguito",
+    "uscita": "b",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-rilancia": {
+    "impronta": "3e4e0b822f96fb8191072a83ad7135a90de7117aff386005f6040a427ac3750a",
+    "stato": "eseguito",
+    "uscita": "log: guasto\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-personalizzata": {
+    "impronta": "fa8377b5f31875528b687cfe24ee1f1fa196ce3668fd0e03184fa05b44f4c2c7",
+    "stato": "eseguito",
+    "uscita": "Saldo insufficiente (mancano 30)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-interna": {
+    "impronta": "1ee183e955ec2ff9b03b1e07bf14d17c0ad807b330325126596f982a265e8269",
+    "stato": "eseguito",
+    "uscita": "Impossibile caricare rubrica.json <- FileNotFoundException",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-traccia": {
+    "impronta": "29f90aec60f3ae1f55e68687a8bf061def5b0e4d94c3fd08790dc60cf7cfcb9b",
+    "stato": "eseguito",
+    "uscita": "   at Program.<Main>$(String[] args) in <tmp>\\voce.cs:line 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-using": {
+    "impronta": "cd744f308b0cc9ca92569d4d66468db0797d38de338b06b1bf5569a826cd6e4f",
+    "stato": "eseguito",
+    "uscita": "lavoro\nchiusa\nerrore: guasto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-idisposable": {
+    "impronta": "24c97bb4c586235020d47b956ebb12e89cb96e9a64d24d52f2a3caed32a108d0",
+    "stato": "eseguito",
+    "uscita": "rilasciato una volta",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-await-using": {
+    "impronta": "5f3d391acacf10cc649612969079a3213cf2fab6b3c6ace2af70bd76bdbf8a7c",
+    "stato": "eseguito",
+    "uscita": "uso\nliberata",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-argomento-nullo": {
+    "impronta": "7fcda7ca0c8ef5d37964ca49925cf196189d43101565d13e4bc907a54759a313",
+    "stato": "eseguito",
+    "uscita": "nome",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-guardie": {
+    "impronta": "ec170956128724b22d042195876e3aab1b2350f8b9e8adcf1a5cefec762b21b0",
+    "stato": "eseguito",
+    "uscita": "posti\nnome",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.errore-try-parse": {
+    "impronta": "6579d8777c151cb0e35f6a7b55e28e3345298c430e3c5d6cf8564698f636f389",
+    "stato": "eseguito",
+    "uscita": "numero 42\nabc non è valido",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-namespace": {
+    "impronta": "859401fd919e35eff9e1e9ee6c2b9bff7d98af01715b15d85f7973d6920e8141",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-namespace-file": {
+    "impronta": "a6cf7b01753f44e790d5055e18b813c77d5aab433901d8aec68f7e1604359fff",
+    "stato": "eseguito",
+    "uscita": "Rubrica.Servizi.Programma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-using": {
+    "impronta": "9017985dd792eddf4eb571b7d009b502f2c035ffdae85e43b37a9e0a7eefb9bd",
+    "stato": "eseguito",
+    "uscita": "1.234,5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-using-static": {
+    "impronta": "c0120753f59d82860c3691d3d5a8b532fd0b1f67749e4ca686c85bd72f9e0d3b",
+    "stato": "eseguito",
+    "uscita": "9\n4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-alias": {
+    "impronta": "5b79a7db709a79b5570e5121e05752d5beadd82b4997b997e10a876ed1de874f",
+    "stato": "eseguito",
+    "uscita": "2 3,4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-global-using": {
+    "impronta": "bbea8718f74ae310ceb4fd34ff0ae2e1972984b857567d1c8b556d590d8b90d8",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-direttive": {
+    "impronta": "d12f7b0aaa35cc3f988b9635bfccd4f045728118e2569f5c7683c9039363c599",
+    "stato": "eseguito",
+    "uscita": "{\"Citta\":\"Roma\"}\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.modulo-csproj": {
+    "impronta": "a93d7a663fe18766a01bd201b3302adef294193081c22da863a0ec8ae2bb7aa6",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cs.file-leggi-tutto": {
+    "impronta": "6a12227bf91a8bbaf9146a30b93643cbb8887b291693850dc2cc6248e4811788",
+    "stato": "eseguito",
+    "uscita": "Chiamare Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-leggi-righe": {
+    "impronta": "2b568e83e2f4b9f979e4c0086a038d118c7295d4db37bda2e4b9304292e86f68",
+    "stato": "eseguito",
+    "uscita": "3 righe, la seconda è Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-leggi-righe-pigro": {
+    "impronta": "f2afebb713471e1e8d0f3b61f44502a0dadab79fac4ba650c48a30fd573e8047",
+    "stato": "eseguito",
+    "uscita": "Marco\nGiulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-scrivi": {
+    "impronta": "29b6dfc2202fa1743bc73add03e3e57f0eab8baba5c904a480b79c9434f666fe",
+    "stato": "eseguito",
+    "uscita": "Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-aggiungi": {
+    "impronta": "01f6b4d23da5da36e6a321e72977c3a3fdd6418434117528d73744117ac4c0f1",
+    "stato": "eseguito",
+    "uscita": "avvio | operazione 1 | operazione 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-esiste": {
+    "impronta": "4a14254b6bc5ad832bf82582cc2ba3c2055e947de5bde29a1cc74d09ded9f9e0",
+    "stato": "eseguito",
+    "uscita": "False\nTrue\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-lettore-scrittore": {
+    "impronta": "ad1a08c21c685f2d89784d0127ce36e23c20085b778ab8281faff5278ab8ce09",
+    "stato": "eseguito",
+    "uscita": "ANNA\nMARCO",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-async": {
+    "impronta": "a828a5d377b54912c0c048a2838cc25a4ec6cafe847351ce0cc6fd5e930fe221",
+    "stato": "eseguito",
+    "uscita": "Chiamare Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-binario": {
+    "impronta": "351bc79e89dfae683d87eb6a22f411267bd26b649d3a8e0e780855a82ca964d7",
+    "stato": "eseguito",
+    "uscita": "5\n48692100FF",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-copia": {
+    "impronta": "4dda2e780c708be9f816dc0cba7685f5c5adc82bca5830d1d6a19dfc9e12f657",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-sposta": {
+    "impronta": "5a955d541cf81430a6b9e93c997f0f62d08483a536226d9d5c1168bb354e8c28",
+    "stato": "eseguito",
+    "uscita": "False True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-elimina": {
+    "impronta": "32f796cb465bfd392722c904dbe2de991c72387f4f71deebbfdfe910d70bf558",
+    "stato": "eseguito",
+    "uscita": "False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-info": {
+    "impronta": "f621a1528e52591870c0c69d9a6f55922caba6dc3314588a34c133b47954181f",
+    "stato": "eseguito",
+    "uscita": "nota.txt 13 byte .txt",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-json": {
+    "impronta": "87fd5cf5c1d9e723f3f692fc36a2de9e0455f2c0595ecf38018ec39f021f7663",
+    "stato": "eseguito",
+    "uscita": "Milano",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-percorso-unisci": {
+    "impronta": "3df2bbfd1d8bf7cb9765abb38ef2badc90b2c5eaabbf719cfab3ce1fff1d7a07",
+    "stato": "eseguito",
+    "uscita": "dati/2027/rubrica.csv",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.file-percorso-parti": {
+    "impronta": "e6505ccbcc9817a98ad916040c80bb6724930689d9a79f5c31c17b17c233b14d",
+    "stato": "eseguito",
+    "uscita": "rubrica.csv\nrubrica\n.csv\ndati",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.cartella-crea": {
+    "impronta": "1467a4c006b3e9d02164dd7ed0711e555c8b0810353a8e45e3378f6162368ae8",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.cartella-elenca": {
+    "impronta": "4648eb63177ddc11f066f73de5c2671b29ed1d0955e2266a5dd6838543ef021f",
+    "stato": "eseguito",
+    "uscita": "a.txt",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.cartella-visita": {
+    "impronta": "a001d446caa6d96e0e272ba46e2bb284a9e5ebb9d888fa5395abb81d2f7bbcfa",
+    "stato": "eseguito",
+    "uscita": "a.txt, b.txt",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.cartella-elimina": {
+    "impronta": "f5965c6b6f089d6bbc02005ac4556c18a4c29017ebcfb9d7ce5c800190afd9b4",
+    "stato": "eseguito",
+    "uscita": "cartella non vuota\nFalse",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-async-await": {
+    "impronta": "077377115312fb4dc18ea2ba8166da9cb36ebba5a781d529bec5b2b33cb7cec6",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-run": {
+    "impronta": "5842e41ed0d44f6eeef944c714868e280c55e4cef8b18a5f5d53e6ce02bc1c79",
+    "stato": "eseguito",
+    "uscita": "5050",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-when-all": {
+    "impronta": "95c6c3ea1c57f4b8bfe393eb344fdde972712967f38fdce9d109d9d9a0c96f83",
+    "stato": "eseguito",
+    "uscita": "ANNA, MARCO",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-when-any": {
+    "impronta": "a0d4d9304d448854a0850a3bc088082b9312786aed4016ab99bd6cd9738ecc6f",
+    "stato": "eseguito",
+    "uscita": "veloce",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-delay": {
+    "impronta": "6305bfc6b63ee2167fbd862dc83b9355be6b35c5d4c6b6053c1fd5f9f53584d4",
+    "stato": "eseguito",
+    "uscita": "inizio\ndopo 100 ms",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-annulla": {
+    "impronta": "1ceff7f52059cecc69b810e8a49b16ce9f1e2cba8a320a984a37e482d97c0b39",
+    "stato": "eseguito",
+    "uscita": "annullato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-timeout": {
+    "impronta": "44bc489e066ace3a403bc69388914bf24b2fa030fe57675cc103ce9b8cf7f304",
+    "stato": "eseguito",
+    "uscita": "scaduto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.task-errori": {
+    "impronta": "cafbe437d4599b7ebddb3092359076be93e798f775028895e773937adda699a1",
+    "stato": "eseguito",
+    "uscita": "errore di Anna\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.flusso-asincrono": {
+    "impronta": "f7d305e59921fb7370fec9f848af22de1c7725823b1debba16cc5482114adfb7",
+    "stato": "eseguito",
+    "uscita": "1\n2\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.parallel-foreach": {
+    "impronta": "1ace04249e847025cd09d8254a0d58784e5f111bf2e3cfe97d5f588c30431597",
+    "stato": "eseguito",
+    "uscita": "5050",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lock-blocco": {
+    "impronta": "fd0981d2f972a0cf170469ec8a9aa19a5b7471cb6c7a799d84b94e9a74ea79fb",
+    "stato": "eseguito",
+    "uscita": "4000",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.lock-nuovo": {
+    "impronta": "1dd070882de3edaecb2519123286cee24bbd63676bd7f084e359bad261e298b6",
+    "stato": "eseguito",
+    "uscita": "4000",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.canale-produttore": {
+    "impronta": "25c4de4eb9733d0b492e0b5e4f45b3823d5c1c9450936920ab9a3ed95898a1e6",
+    "stato": "eseguito",
+    "uscita": "ricevuto Anna\nricevuto Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.timer-periodico": {
+    "impronta": "1bc290324c5b823fa6673a22942c13f66fd1490a76c41fad0c847c4f34d7421e",
+    "stato": "eseguito",
+    "uscita": "giro 1\ngiro 2\ngiro 3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.thread-crea": {
+    "impronta": "7cba98430777e86b648fc28a0bf964416269d720e372a4b824e35f59ecffb691",
+    "stato": "eseguito",
+    "uscita": "nel thread\nfine",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-get-testo": {
+    "impronta": "2118c8c076b9d4a6e8d9ed7ac42d04daf6a85f2b90657ee622e5c18728abb9e6",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-get-json": {
+    "impronta": "343fc8b7b849a1be2d179bd92c2da8531da6dd6086f855f11a2d8b49f84751da",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-post-json": {
+    "impronta": "aa3fe164689fbb4a627a7a6babb006513aab1a0e73e4951b2afd74f894d887bb",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-stato": {
+    "impronta": "e66faa1f10da4b77dad67d86e64e1ee72fb777bebdbc5b00635bc9bf66ac579a",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-intestazioni": {
+    "impronta": "43e0f9b139c0d537c70e73533f2d02be8eb116ab21e2a706963387923e906ff1",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-timeout": {
+    "impronta": "f5ab2dd453c047c2fef8a1cb20d438fe47f3d2c03a2e77da37c2289940fa0a37",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-scarica": {
+    "impronta": "a7b5770ef94dada3a8cdda6b073afcf1e4dc661eb36dee4dbf9c2c9214799e23",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-url": {
+    "impronta": "265d909e8caa6b391925af9266bf5c46a020a9ad7d404932303a1c90265dee38",
+    "stato": "eseguito",
+    "uscita": "example.com\n8080\n/api/contatti\n?citta=Roma\n#top",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-parametri": {
+    "impronta": "b72edcc3278751885a4154dccef0f89e33b8c77d71cd22e1904f93375e965757",
+    "stato": "eseguito",
+    "uscita": "https://example.com/api/contatti?citta=Roma&nome=Anna+Bianchi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-api-server": {
+    "impronta": "7f36b9770ea3dec3827bf88e3d4788e7f64c989605dbd912a1b72b4a8617a297",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.rete-api-rotta": {
+    "impronta": "1d32bf7fde246daa90558be9a5f5647697e709910890ff956b377d2fd9feb51e",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-connetti": {
+    "impronta": "3d9488fbec638ff7ac8082fe5f20e28fc0ff07c7e45598fe189c3c9587ee77d0",
+    "stato": "eseguito",
+    "uscita": "Open",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-comando": {
+    "impronta": "d5c4a2ff95453bfe3272307aba5e2c663587c63c1fb5ae9a50cb2b4fcfe57fc0",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-lettore": {
+    "impronta": "34ed7aac13a92daa718e8e3e00005bbd75d9909322169ac3aec5ec904b1e828c",
+    "stato": "eseguito",
+    "uscita": "Anna - Roma\nMarco - Milano",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-valore-singolo": {
+    "impronta": "3648f30c0430f380ccad2292afef649ceb8f7620461d4b68f4520fa41d5d996c",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-parametri": {
+    "impronta": "da5163b0db77ed8dff01ad61d4f6fdfa8e23c7ede5aecb8c4de9f61916a09205",
+    "stato": "eseguito",
+    "uscita": "Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-nullo": {
+    "impronta": "6b36995f61c3fff02d6f68618d3b46c63ada39627c0e581116cff7361bf2e4d3",
+    "stato": "eseguito",
+    "uscita": "Anna: Roma\nSara: (nessuna)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-aggiorna": {
+    "impronta": "2fbb5278899b9ec961c3c661252d397d6d6147cee271e06a6a9ff0ffe4b910e6",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-elimina": {
+    "impronta": "feef5650b27801a3586aa7a1e6942eb1714c490f61bb864115cac3c7fcecaab3",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-transazione": {
+    "impronta": "929fc2d532abcfb641e336b1a2dbc3c0892fe30f20f1ba0fef1dc846668b9b7a",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.db-dapper": {
+    "impronta": "a6938fab41b47b0c6531f42a7ca26c5b7f996cc68d39f0c1d82b51b0388c153d",
+    "stato": "eseguito",
+    "uscita": "Contatto { Nome = Anna, Citta = Roma }",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-fact": {
+    "impronta": "b873d023453aaf6248c1e6bde8cec92c09df8cd43789081099b3884ba63f3f8c",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-theory": {
+    "impronta": "cdd330367d47382e24a449e0a396e67c5d68b8cdcf976cf33abcbc0d91c88991",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-uguale": {
+    "impronta": "1b59caa8e345853feaf9c5729f73219e8d73357da64a1e7c739fa69b84f5f15c",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-assert": {
+    "impronta": "00a22eed44ca82ca9fa42e1a9ed6efc35726fa46a44bb51e908d223269e11f51",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-eccezione": {
+    "impronta": "0596c75aa0e940a866823aff977244fcdda943d1fbfca1f7d9360c57a3941780",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-asincrono": {
+    "impronta": "9b2a3f74548bf61a31ee3eaec02882564187e319a4502f61c2cf7ee451bcf7ef",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-prepara": {
+    "impronta": "8b1954ccad4c722190e88a8464701796875682ed16adc3b0b7c20ff81f0aa345",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.test-finto": {
+    "impronta": "4af93883d2ecdf09e8feee9b495e4d4278f89f84c21d13ee68410fee7d04a9a9",
+    "stato": "eseguito",
+    "uscita": "2027",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-writeline": {
+    "impronta": "e9a9cdebd7d91a0a9ad414ab40bc888fbcb9143796b6bbe295b02ef63ca835c1",
+    "stato": "eseguito",
+    "uscita": "totale = 7\nfatto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-break": {
+    "impronta": "8fc3a65438dfa6c699335722c13f9f6b2b0cbbe57d4ecaa1ed808b484d7302b9",
+    "stato": "eseguito",
+    "uscita": "False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-stopwatch": {
+    "impronta": "8adb2e3262592066e9a712f6c9cf8b85dfdabf09a54cb391c2b480b555905971",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-log": {
+    "impronta": "56449f09991a2335cd3dfc683da4b8c73bd9a77ab46765185c8782014ad4a68e",
+    "stato": "eseguito",
+    "uscita": "info: Rubrica[0]\n      Caricati 8 contatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-ispeziona": {
+    "impronta": "32393cd1a9bb95e48aff058378d0f72f5975e4ddff237166f396366bca977dd9",
+    "stato": "eseguito",
+    "uscita": "{\n  \"Nome\": \"Anna\",\n  \"Gruppi\": [\n    \"Famiglia\",\n    \"Amici\"\n  ]\n}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-argomento": {
+    "impronta": "337b00ecf46aa8e212e6bce914f93959f4944b22cad82f315bbf6ef40863571f",
+    "stato": "eseguito",
+    "uscita": "totale > 10 -> False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.debug-direttiva": {
+    "impronta": "a7484f7cf1e3d53730746f90dec74e87ac7d2b05cdc438c4daebf9bee3187025",
+    "stato": "eseguito",
+    "uscita": "modalità debug",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-pipeline": {
+    "impronta": "92e36f61eafd1ab6c7b2dad89e53c3b32c5e9f90c46b7b905189afc90778b468",
+    "stato": "eseguito",
+    "uscita": "Luca, Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-thenby": {
+    "impronta": "173bf35ee2f9ec3d5de78a9d530fd3aef01a9d076a2f70d6975704212b6c1164",
+    "stato": "eseguito",
+    "uscita": "Luca, Marco, Anna, Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-ordina-testo": {
+    "impronta": "6c67466f51b3aa20dbf7da536b22b202b4f2a15949bd4edb40183ae3b2b70ba9",
+    "stato": "eseguito",
+    "uscita": "Anna, Luca, giulia, marco\nAnna, giulia, Luca, marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-join": {
+    "impronta": "7d8975321d08e6a0e4e2545ffa89b72b2845f91c76616950a8aabd4816fd222f",
+    "stato": "eseguito",
+    "uscita": "Anna: Lazio\nMarco: Lombardia\nLuca: Lombardia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-left-join": {
+    "impronta": "66959eff76d66efb35a58b1f20dca328ee1b847f063ba7465726bdd33b223878",
+    "stato": "eseguito",
+    "uscita": "Anna: Lazio\nMarco: Lombardia\nGiulia: (sconosciuta)\nLuca: Lombardia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-query": {
+    "impronta": "4a0594e7494e3c67692722bd7b4bef3eb7b3ad39d3b292f00c4cf26822adaf7d",
+    "stato": "eseguito",
+    "uscita": "Luca, Marco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-single-last": {
+    "impronta": "bb7e1b2892bac19dcfdb015d487d72d0fe27f03af18f345ddbb72ef9af69d831",
+    "stato": "eseguito",
+    "uscita": "Anna\nLuca\nnessuno",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-media": {
+    "impronta": "b5dab0d69548103c2ca4c01312557e49dce9b171e4550134d693c75f7ab4b59a",
+    "stato": "eseguito",
+    "uscita": "27,33",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-insiemi": {
+    "impronta": "26a8b77e90cf0f10b7188da0d6f8f427206be619aa8235385bd542d84d315fde",
+    "stato": "eseguito",
+    "uscita": "1,2,3,4,5\n3,4\n1,2\n1,2,3,4,3,4,5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-takewhile": {
+    "impronta": "ae79157ef29c34e6bf5772c24097bc3ab47ed617869abd0aaef902f17b49dc7c",
+    "stato": "eseguito",
+    "uscita": "1,3,5\n6,7,9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-oftype": {
+    "impronta": "6e6f4fbd11d32ab56fa8457232a351af1cb0b5d137e47aa2cdeace8eb8df5e43",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco\n8",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-indice": {
+    "impronta": "3c3db21ef154e609d0422683297c208a46f6ecec5756eae09c728c785550753f",
+    "stato": "eseguito",
+    "uscita": "1:Anna, 2:Marco, 3:Giulia, 4:Luca\nAnna, Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-countby": {
+    "impronta": "7937373752441ab61961c93308fe44f4a3d4b0dbf6eea2b177a31f08a8cc8f70",
+    "stato": "eseguito",
+    "uscita": "Roma: 1\nMilano: 2\nTorino: 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-lookup": {
+    "impronta": "47837cd69ba544d1fa49d7fd4c548f86f0b0aea8a863a6de41996635093b729a",
+    "stato": "eseguito",
+    "uscita": "Marco, Luca\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-aggregate": {
+    "impronta": "1c3cb2c4de0914e00653da3356e227aef93cd5e89703e3f3b9d37de4c135613b",
+    "stato": "eseguito",
+    "uscita": "24\n1234",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.linq-parallelo": {
+    "impronta": "2f6e7ab3c49f142df9cda4e104fa9358b1b2d1610d53526684ecdd3027dfdbad",
+    "stato": "eseguito",
+    "uscita": "71071",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-valore": {
+    "impronta": "44d5035bf365706b9b24db15d587eb2a5091ffd670be93861421573f49b22c7b",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-decostruzione": {
+    "impronta": "110c458e81e52aebb823953c3e6108a17a7b9408e8ff43279e58f3fb5a84c7a7",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma\n7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-struct": {
+    "impronta": "fed4754486cf37352ce863babe49d7c73e53393975ed6cd06bd0306f09a791aa",
+    "stato": "eseguito",
+    "uscita": "Punto { X = 1, Y = 2 } Punto { X = 5, Y = 2 }\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-valida": {
+    "impronta": "00e0167b987722931eaa3b3c4feff091766c1dff491a6fa54b3c1f6cc06f813b",
+    "stato": "eseguito",
+    "uscita": "email non valida\nanna@example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-ereditarieta": {
+    "impronta": "8fa73ffd07f402a50aa47acef5fe5b210b06373549e5d22bfe060cfb1e3bc26f",
+    "stato": "eseguito",
+    "uscita": "Cliente { Nome = Anna Maria, Codice = C-17 }\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.record-with-annidato": {
+    "impronta": "7f90143c62a0455001e961605139b00f6a242a63cbff504142fad690d0ac9f58",
+    "stato": "eseguito",
+    "uscita": "Roma\nTorino",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-posizionale": {
+    "impronta": "5f5110a5bc28aecba9beb59a14cb69d057766954966232d5d731e2ae0512e178",
+    "stato": "eseguito",
+    "uscita": "Anna vive a Roma\nun milanese",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-proprieta-annidata": {
+    "impronta": "7d0090ab28fa68ade089b9ef0632b1ba870e223b9c7e1a4dbec25c554f1e8731",
+    "stato": "eseguito",
+    "uscita": "romana\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-lista": {
+    "impronta": "9aa9290f2cbd54cd6d5d8debc8dcdfceccf2eccae347e6626be47cfb90b154ff",
+    "stato": "eseguito",
+    "uscita": "da 1 a 3\nuno: 1\nvuota\nda 5 a 8",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-cattura": {
+    "impronta": "e12623fac8873dce68eb024f2f35759bf9f11107b1388089cac8a04dc11e569f",
+    "stato": "eseguito",
+    "uscita": "Anna ha 4 lettere\nmancante\nGiulia ha 6 lettere\nvuoto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.pattern-negato": {
+    "impronta": "037f72dc6c35a95cee8fee7eaf8e89f6f349fa27de42480a2b507354fa329dd8",
+    "stato": "eseguito",
+    "uscita": "4\n-1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.delegato-dichiara": {
+    "impronta": "2bf48e89051a5b66512a1da8fde4671ae82328adc12cde3ba8df1df3d5c895be",
+    "stato": "eseguito",
+    "uscita": "7\n12",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.delegato-predicate": {
+    "impronta": "569f21449fbfebaa736b2ddaa84d8838e4848bffb9639da358081234d55425d7",
+    "stato": "eseguito",
+    "uscita": "Marco, Giulia\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.delegato-comparison": {
+    "impronta": "31322957658086422c390556160febf9f7c98dcd9de3347b7331454e3136d36a",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.delegato-multicast": {
+    "impronta": "6e08a586199056cdec13f8b1aed24943a60213e0f85f64a4160668ca830340ba",
+    "stato": "eseguito",
+    "uscita": "ciao\narrivederci\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.delegato-gruppo-metodi": {
+    "impronta": "ce706d21fb2ef4d32af0121d2cc76519210303898a1104b946a7feacd9759d51",
+    "stato": "eseguito",
+    "uscita": "27\n4\n8\n15",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.evento-dichiara": {
+    "impronta": "51516a69bb367f3bfcfd9abef998120e2c615aac14d2d0f0a5c36511e6780975",
+    "stato": "eseguito",
+    "uscita": "driin",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.evento-argomenti": {
+    "impronta": "1ab6203fd15194b99ae648c204cf4f1b7b806ccb2a0b13b696130378a1805e38",
+    "stato": "eseguito",
+    "uscita": "prelevati 50",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.evento-annulla": {
+    "impronta": "3cfbefb0807fcc29ff48a4ef76900bd4f09100bacab5688559660ea96e41e70a",
+    "stato": "eseguito",
+    "uscita": "driin\nfine",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.evento-notifica": {
+    "impronta": "d108642ee055e773bf78112df4c3861e830cf3dfb8d8ff514423457d3b4d26d9",
+    "stato": "eseguito",
+    "uscita": "cambiata: Nome",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.span-slice": {
+    "impronta": "f040617faf59862d11c5e5a92d63d54ba521ff360e1d40e5d25a66c17d1360db",
+    "stato": "eseguito",
+    "uscita": "1,99,3,4,5\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.span-testo": {
+    "impronta": "9acf0f5ee81b2fbfc2571b94e5c0ff18ec2365d67b76b3efd1bcc4b67841f968",
+    "stato": "eseguito",
+    "uscita": "Anna 1990",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.span-copia": {
+    "impronta": "8416189aa8959a5b77f41679929e152a875043c4b3b430725138c8720756a975",
+    "stato": "eseguito",
+    "uscita": "1,2,7,0,0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.span-stackalloc": {
+    "impronta": "7303c2e30abb88cd286610ac7674a8d3e41a292fe2c96c27b081fcfea8ec1997",
+    "stato": "eseguito",
+    "uscita": "0,1,4,9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.span-formatta": {
+    "impronta": "5a78b44d143d4329ca0083b8cc34e76b5f71ac7fb81b04a6eae6961cf4dd9712",
+    "stato": "eseguito",
+    "uscita": "123456",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoria-memory": {
+    "impronta": "779e52698ad7e0914cdba727ab2e87d539ddce73045405dea53cbd89ef3de1a1",
+    "stato": "eseguito",
+    "uscita": "100,2,3,4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoria-arraypool": {
+    "impronta": "94a1761f90d3ade312d4811db6d49a8c1dc38caeb20af9176c1e2409ae156f14",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoria-ref-locale": {
+    "impronta": "3cb24e82294f13c44a7fb7249d6b166a288077ffeb7f619277cccdba02fb54f1",
+    "stato": "eseguito",
+    "uscita": "10,99,30",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoria-ref-return": {
+    "impronta": "61f5220927d8392873c93bd5189de1f8d75abd0144ad523cb125d6776d643c55",
+    "stato": "eseguito",
+    "uscita": "10,20,0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoria-ref-struct": {
+    "impronta": "3d21b40294d6f8ec1d98f224c834e9e02166cede38fae24bb4ab08e156f991ef",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "cs.memoria-gc": {
+    "impronta": "9831fa765c61c9a81e5b2c253756974cea54062480858464b7b2bdca9220e3c3",
+    "stato": "eseguito",
+    "uscita": "True\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  }
+}

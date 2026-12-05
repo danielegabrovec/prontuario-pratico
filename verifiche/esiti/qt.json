@@ -1,0 +1,1010 @@
+{
+  "qt.ricetta-modulo": {
+    "impronta": "df4e36763ef165b1a3e0a1f8396f3ef30572526149b7ee40909e31cecde07c59",
+    "stato": "eseguito",
+    "uscita": "pulsante attivo: 0\npulsante attivo: 1\nsalvato: Anna Bianchi <anna@example.com> preferito=1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-elenco-ricerca": {
+    "impronta": "3ce751fea070001ece4d011877f104d9fba9ceaeb905c04e5d53d21a81b31b44",
+    "stato": "eseguito",
+    "uscita": "8 di 8\n3 di 8 -> Marco Conti",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-tabella-sqlite": {
+    "impronta": "9ac98fabc2bf0764e8f65c68e8892b4c02c720d94e59587e92b71371ec6c344c",
+    "stato": "eseguito",
+    "uscita": "4 contatti\n2 a Milano, il primo è Marco Conti",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-chiusura-conferma": {
+    "impronta": "c9dee58cc312bbf5d48a010baee0b55198af6f2ec3539e86d10e84875c30e0af",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-impostazioni": {
+    "impronta": "8f60b984ad604fc24a5197a6c543e70084a5f39a329ef110086bc9cf2ec1095a",
+    "stato": "eseguito",
+    "uscita": "primo avvio: (vuoto)\nsecondo avvio: Milano\nfile creato: 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-lavoro-lungo": {
+    "impronta": "85c07c13e437531a95b98fd57e2f090763e410d3af02ffd642a49d95915a225c",
+    "stato": "eseguito",
+    "uscita": "la finestra resta libera mentre il lavoro corre\nfinito: barra 40/40, ultimo quadrato 1600",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-finestra-principale": {
+    "impronta": "083778ed2818d0c2db8f7edf91216271ece42fe3858fec6fd3fe717dfa625776",
+    "stato": "eseguito",
+    "uscita": "Note salvate\nDocumento vuoto / 1\nCtrl+S",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-conto-rovescia": {
+    "impronta": "cf3c08ce80b241ab6502c4a848c99338d87294efe88e5e8c2d24de40a67436ae",
+    "stato": "eseguito",
+    "uscita": "4\n3\n2\n1\n0\nvia!",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-json-rubrica": {
+    "impronta": "6791c236734c5342731d7087c0e997c4ab5c0efb355d8dfa4a113916d3fac550",
+    "stato": "eseguito",
+    "uscita": "salvata: 1\nAnna Bianchi anna@example.com 1\nMarco Conti marco@example.com 0\nfile mancante: 0 contatti",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-tema-scuro": {
+    "impronta": "9502344cd8438565383bb4e05824f66e8656cb6b13cb057391b59bf1c6b1f63a",
+    "stato": "eseguito",
+    "uscita": "chiaro: 2\nscuro: #202024\ndi nuovo chiaro: 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.ricetta-dialogo-contatto": {
+    "impronta": "bb8959a41a2f264471ba27e45eeb69faa994a6a544a9775d2a7f13c5ea7a037c",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.cmake-minimo": {
+    "impronta": "13e2e06bca93acf955389ba79e41773f47d0125f165dd8d9cc7635d3b80ade9b",
+    "stato": "sintassi",
+    "uscita": "-- Found Threads: TRUE\n-- Performing Test HAVE_STDATOMIC\n-- Performing Test HAVE_STDATOMIC - Success\n-- Found WrapAtomic: TRUE\n-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR)",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "qt.cmake-moduli": {
+    "impronta": "b9fe2bc161b83dccebc0b63980615b5cd04d75d936575e21446ff981659df5e4",
+    "stato": "sintassi",
+    "uscita": "-- Found Threads: TRUE\n-- Performing Test HAVE_STDATOMIC\n-- Performing Test HAVE_STDATOMIC - Success\n-- Found WrapAtomic: TRUE\n-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR)",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "qt.main-qapplication": {
+    "impronta": "73adab9bc1a4c187129292818bd36caa942bb42a392ac743719afec483979c70",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.finestra-qwidget": {
+    "impronta": "6b351c12e3ca6143406c805ea60c427ebd9448bfb4f385e21c1bece00b6d8035",
+    "stato": "eseguito",
+    "uscita": "Rubrica 400x300",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.finestra-qmainwindow": {
+    "impronta": "b70739334f0edd948af9b5ff6b901f85383d446ebf162932dd0ab16a79c29061",
+    "stato": "eseguito",
+    "uscita": "Pronto",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.classe-applicazione": {
+    "impronta": "1568a3fc6c3b874a9bb1b8566e30fca4135355d3b5e7f4ac182497ac34f9a894",
+    "stato": "eseguito",
+    "uscita": "Rubrica Esempio",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.argomenti-riga": {
+    "impronta": "ebef48d24b168f9c7a8ca7da5860e543cdaa217380c59eb4dcb91febb193656a",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.uscire-da-codice": {
+    "impronta": "42f38487d77d39e031892da2ea00af37689b5fafc2f9347324fbff704884c556",
+    "stato": "eseguito",
+    "uscita": "exec ha restituito 3",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.etichetta-testo": {
+    "impronta": "707f01b9c195cbf39c4f77884282b2b9534ad29b92ca7175e43b6c155ef9f251",
+    "stato": "eseguito",
+    "uscita": "Nome del contatto:",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.etichetta-immagine": {
+    "impronta": "a95f014fe849f431e034733516e114ee5cc9d21c0cb57af1bc891e87c52aeb96",
+    "stato": "eseguito",
+    "uscita": "64x48",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.pulsante-crea": {
+    "impronta": "8287eadf1f1d9f7896b00c6caddee1daebe796b0812abb841c472ff3a61843b8",
+    "stato": "eseguito",
+    "uscita": "Salva 0 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.campo-testo": {
+    "impronta": "4741c6df8ad1dafc168f24ec3070f68f49b32bab1a1bdd546a498005f95169c7",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi | Cerca un contatto",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.campo-password": {
+    "impronta": "0d09750ad1e63be6c0719104c2ebe8d0d2d8887b6d18cba6df43c5f2f79e84e3",
+    "stato": "eseguito",
+    "uscita": "1 segreto",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.validatore-intero": {
+    "impronta": "752733471e54e40554533a2e2f461b56205198da60ed73eac7ad1d460ef41ca2",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.validatore-regex": {
+    "impronta": "7e0d631855ea119d1aa07a5a4491aee927c7049c1bed04c135fc4d976e28dca6",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.area-testo": {
+    "impronta": "92ecd4c2d324a3bce40ba547c514348e327016094400f1e5a64272b8bf7cbca8",
+    "stato": "eseguito",
+    "uscita": "Prima riga\nSeconda riga",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.casella-spunta": {
+    "impronta": "b66e44ef626ca30e57e154edfd5f1374fe07a2b2fde3f88cba7d8cbf6e601f68",
+    "stato": "eseguito",
+    "uscita": "0 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.scelta-singola": {
+    "impronta": "78e6de6dd619472b7564c61b4c8074e4ebdafd974125b63db7a6c926a42ac2a4",
+    "stato": "eseguito",
+    "uscita": "2 Amici",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.menu-tendina": {
+    "impronta": "c30ffb21b507a7f63d959ba5d4669ef090e343997ea807ec91e50d6b3ce930e4",
+    "stato": "eseguito",
+    "uscita": "Lavoro 2 3",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.selettore-numero": {
+    "impronta": "7ad5c4cea4d73f7deee9f1f94c045f0cdc47d1ba495e4771a49c87ca6596d7ee",
+    "stato": "eseguito",
+    "uscita": "120 | 120 anni",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.cursore": {
+    "impronta": "1b5961c900b0c0a780c45d09ba3aa318d23f08a4a50ff4d1bd58e15b4cc5c549",
+    "stato": "eseguito",
+    "uscita": "40",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.data-scelta": {
+    "impronta": "c36e658ef08652cfb43ad90e35a1d47612bf3588b40d7cc299c2fcb5eed6e68a",
+    "stato": "eseguito",
+    "uscita": "12/05/1990",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.barra-progresso": {
+    "impronta": "0885a548af66b6c7366871e5a91ed78018127875b6fbde6d5180a193f4aa4906",
+    "stato": "eseguito",
+    "uscita": "65 65%",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.schede": {
+    "impronta": "df9454ccecaa3c3cba8594f0ee2374be40a1a1332ea9effa1563bef86d60ee71",
+    "stato": "eseguito",
+    "uscita": "2 Note",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-colonna": {
+    "impronta": "6bf421374fdaf90d80f1e88fb57c5a0a8969fc03e063aa0fa8076f28aabebad6",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-riga": {
+    "impronta": "a1c0d3e47d6b6e57c01ce6af40dd115ec4fd5a742692cbf63c1ff6989c8b03b8",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-griglia": {
+    "impronta": "a3a7dbae5c57d196c14d1c47b85e02161a9f7d85b4c3894b182aa4f749ba45b8",
+    "stato": "eseguito",
+    "uscita": "2x3",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.griglia-span": {
+    "impronta": "80a00cd0cae078df56ea50fc9811c713ce531a3e1309e0ad3c1ad752e27c76c3",
+    "stato": "eseguito",
+    "uscita": "0 0 1 3",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-modulo": {
+    "impronta": "d789b88edd8716e071a3e912dbda60dbee9fb6bfbc001d78e297f74745852fdc",
+    "stato": "eseguito",
+    "uscita": "2 Nome:",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-annidati": {
+    "impronta": "e89e4fe46d85a9aea732e1bc1139a63760057dff1d53899ec89a2d0815460467",
+    "stato": "eseguito",
+    "uscita": "2 2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-spaziature": {
+    "impronta": "a0c04d63d00b7e7d21f21d39b02b20667b204aa0477d7dc18a2f4084594a8dca",
+    "stato": "eseguito",
+    "uscita": "12 8 4",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-stretch": {
+    "impronta": "9e233d57ace76808e87d9c0e52628c8a67ae6ee460b630b459dbd7ac3c501710",
+    "stato": "eseguito",
+    "uscita": "3 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.layout-fattore-stretch": {
+    "impronta": "1cfbf3c59f8326484dccbd580af01f84d327bec28f1db6bdcceef22eb5094119",
+    "stato": "eseguito",
+    "uscita": "1:3",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.splitter": {
+    "impronta": "7f2620c1f711f6cff9f19998ef4963966317011b8ced0b8e441c9d05ab7df2c2",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.dimensione-fissa": {
+    "impronta": "2c5e30ec0dd569691168a8b1c801c02f56af1cafa000ae625b4ad79202f8eed8",
+    "stato": "eseguito",
+    "uscita": "120 32 32",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.connect-membro": {
+    "impronta": "87bd924fd2dfb8afc1f86e4badb6169c0c3ddf01d7aa914fced73ef8dc8f42c4",
+    "stato": "eseguito",
+    "uscita": "70",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.connect-lambda": {
+    "impronta": "6a14996f805a48580587c47c02d25e2536cb5c809191e741dd5f3e98e417b746",
+    "stato": "eseguito",
+    "uscita": "clic: 2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.slot-membro": {
+    "impronta": "dbe400f2e38dfd9edce6d4d241fa883896272d89737df9448881619cebe4e94f",
+    "stato": "eseguito",
+    "uscita": "agenda salvata",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.segnale-proprio": {
+    "impronta": "7d76092e52a46cc83a9261a1e4374f6de50b9b67f7a12259f4d4b43364c68939",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.q-object-cmake": {
+    "impronta": "b81952adee401b9154e0978dc5fe791ae1cc08f52a49aa009c5c3b9d83020fd7",
+    "stato": "sintassi",
+    "uscita": "-- Found Threads: TRUE\n-- Performing Test HAVE_STDATOMIC\n-- Performing Test HAVE_STDATOMIC - Success\n-- Found WrapAtomic: TRUE",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "qt.disconnect": {
+    "impronta": "475745fccd736742fdfae393d1cbdcebb1f21f62b5629c6b1992cc4c5b60dfdc",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.connessione-coda": {
+    "impronta": "85d8ddde138729db979b1cdd21884cba1420d505e382d390ad2c28b5fdb2d799",
+    "stato": "eseguito",
+    "uscita": "prima del ciclo\nricevuto Anna",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.blocca-segnali": {
+    "impronta": "5f83b2b184de626b5176300d335b32ad668c45c67f5e8c0f222acea4101bf989",
+    "stato": "eseguito",
+    "uscita": "1 8",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.slot-meno-parametri": {
+    "impronta": "f78745f0669a235ff9aceee3a6d95274e5991e4963aff7b87ec73656be00e041",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.connect-vecchia-sintassi": {
+    "impronta": "c0c88da94e0538d89060ea9aa2ad10bc6a11b2302268c2687aa36d2c5c3dc31d",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.messaggio-informazione": {
+    "impronta": "b7d3d5b4131c424be4d3cf3860a3faeab28e56bafadfa1d3ab5ee411248e5dc4",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.messaggio-domanda": {
+    "impronta": "c7f73823c25143f602ae6e1d058f0ea1ef70818eb4ac518ca843a3c51a662982",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.messaggio-avviso": {
+    "impronta": "a9e7d578b922d786333d21075eae59a160096eadae1d15a9a323baa228d42f46",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.messaggio-pulsanti": {
+    "impronta": "56afd23cc39635e74b0d98ac418dab8e456e842941e250afeaf51542ca7d26e4",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-apri": {
+    "impronta": "45fa58c284ad39765f715bd382a9628c2db8d2b26d493cfe9fe65bf21d44eb21",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-salva": {
+    "impronta": "39ddad1be76e2a0a76968c4afbc931b9f9ceb8429add7b8dea9fe80c71d92cff",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.cartella-scegli": {
+    "impronta": "b35b88811eb93175ecdb065188b4c00bc0c3df8e76d68fcaa9d63341dc6b4ca3",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.input-testo": {
+    "impronta": "c3c13f6afaf04cc39e6fb9e4c61e6c18e2b66268a54f28e1f758586f50f76299",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.input-numero": {
+    "impronta": "94085049249541b040410fb173d05952a38d0f5f5763617387a699700fbcdbcc",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.dialogo-personalizzato": {
+    "impronta": "ad1ecbf1b52f203cc962a0ed8f09fae6b4183198c797aaf4d29908022904ba54",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.dialogo-risultato": {
+    "impronta": "b7ca7f7b865f9db74099fae2f4e73a516b2dea0e5ba24c81d2ce7ea973eb18ad",
+    "stato": "eseguito",
+    "uscita": "accettato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.menu-crea": {
+    "impronta": "b7e5a78319bb60b93c3efe232a0b85071abbeace1744dbf4672e7408279b81ff",
+    "stato": "eseguito",
+    "uscita": "esco\n&File 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.azione-scorciatoia": {
+    "impronta": "8ae8d1dbfdd8430d177e7c4ff6f73bf5073cf2dfadb77445444cbb6ed1bcb795",
+    "stato": "eseguito",
+    "uscita": "Ctrl+S Ctrl+Shift+N",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.azione-spuntabile": {
+    "impronta": "4f51fa01fb88d7f1df4d24f28ec6a89f541366c495e1428aa05703d6691e6fb1",
+    "stato": "eseguito",
+    "uscita": "1\n0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sottomenu-separatore": {
+    "impronta": "a766bcceb8be4f64e992b0e30a551f67637d76f69aa57d7743096da422c162fa",
+    "stato": "eseguito",
+    "uscita": "3 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.barra-strumenti": {
+    "impronta": "dd32290a20d4a3827f79000b47b56d795797da489efcbcdc0f67b69ecfb5c230",
+    "stato": "eseguito",
+    "uscita": "Principale 2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.barra-stato-messaggio": {
+    "impronta": "f0d48cbf380821c56b49f77e7a60e2e009aafa995c8c62a833b9ac1e18162935",
+    "stato": "eseguito",
+    "uscita": "Contatto salvato\n1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.barra-stato-permanente": {
+    "impronta": "73eee252e31aa2fd89dc5b616e6d13aff0bd21b195b0d97a195282616159520f",
+    "stato": "eseguito",
+    "uscita": "9 contatti | Pronto",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.menu-contestuale": {
+    "impronta": "29ecbd4270b74f920eba7a1ef5a3d3068336d90bf746c85c15f6e7198e669614",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.azioni-condivise": {
+    "impronta": "f1eb90954b160766b60ecd9e06bcda3453afcdd655ef9568e92ad49d42e6a8cb",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.modello-lista-testi": {
+    "impronta": "65384ba10d9b02bb742ddbb8fd8783bf1e721422ad4c0ddffaa340d7fe278b72",
+    "stato": "eseguito",
+    "uscita": "3 Marco",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.lista-widget": {
+    "impronta": "d04a0cf3a5509cd57cc386ef10154cc78d840b82becdbe29bfc0494635a279c5",
+    "stato": "eseguito",
+    "uscita": "3 Lavoro",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.modello-standard": {
+    "impronta": "d9c0484af5543a2f954d0600cb8bc0014fb785eb4ef2fcbb440620bd13c96680",
+    "stato": "eseguito",
+    "uscita": "2 333 000 0102",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.tabella-vista": {
+    "impronta": "097b11f4c8f4ed8d3a40a60bc4d4494ac96c390e7f30cdeafe270cdde62196b7",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.tabella-widget": {
+    "impronta": "59900f3a4760f3b37c895896c136fa71f0c50592f873186d633b5423f0db3930",
+    "stato": "eseguito",
+    "uscita": "Anna Roma",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.albero-vista": {
+    "impronta": "8102e8fa676374fb8b7eb0307114433d100031a81ee021da196151718c5d4bd1",
+    "stato": "eseguito",
+    "uscita": "1 2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.proxy-filtro": {
+    "impronta": "47bcef38f53b82f937fa398412b4ece2d57fe8ce3de96d5cc4a2c29a42749829",
+    "stato": "eseguito",
+    "uscita": "2 Marco",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.proxy-ordina": {
+    "impronta": "6823a21eb712e43f36c3b8833f94a288798f73da418a1c303c0264025d66cb0b",
+    "stato": "eseguito",
+    "uscita": "Sara Anna",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.selezione-righe": {
+    "impronta": "efe236906d7e9c05be417779d2325551c17a52ba94991abca7cacb3abeb7cd38",
+    "stato": "eseguito",
+    "uscita": "1 Marco",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.modello-ruoli": {
+    "impronta": "cf8acd0f71176c3399cae362630af037bbd2e27aa9766d7a7cb707e8a312fbfc",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi 1 Famiglia",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.modello-tabella-proprio": {
+    "impronta": "71b893a76dd69ee1528875a6b3389a86dd28209b7307df48967ef75dcf8d3612",
+    "stato": "eseguito",
+    "uscita": "333 000 0101",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.modello-modificato": {
+    "impronta": "906042d3da186b265736617eb5b06e2a4649f44fb393c5ef148f2b6e5c1ce856",
+    "stato": "eseguito",
+    "uscita": "modificato: Anna Bianchi",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-connetti": {
+    "impronta": "ee9b99e9cb947666d0c5d348ba92286ffa58e2f93e6501623b3307600d1c7794",
+    "stato": "eseguito",
+    "uscita": "QSQLITE 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-crea-tabella": {
+    "impronta": "60adecba382f6dcbe3d0840403bc3c165a41a9fa48fb3f29974dc8688a44d4ad",
+    "stato": "eseguito",
+    "uscita": "contatti",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-inserisci": {
+    "impronta": "be98e4e84f103abb8f2e7a65e573a004f103612299fe4a14ddfc4832ac098257",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-parametri-nominati": {
+    "impronta": "840e2597059252ff951e6950e98bc2b6a3ca6ab7b336fea73dd66d879ac40817",
+    "stato": "eseguito",
+    "uscita": "Luca\nMarco",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-leggi-righe": {
+    "impronta": "6496882e03787d1090cb486160ab1a8906fa298fabf597bd1aa8e36cde20c3e3",
+    "stato": "eseguito",
+    "uscita": "Anna Roma\nMarco Milano",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-aggiorna-elimina": {
+    "impronta": "06b874f899eaee3320d542c235ef649eb204640b03a54135842cfac0829dfafc",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-transazione": {
+    "impronta": "6b1bdb7a05adca434a1a203dc128800ab1e0bf687e6660847f9ca722435d5af6",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-errore": {
+    "impronta": "bee51cb5d6b492b1a3654ccd88555f8c87f23729630df27033a0d8106ffb9378",
+    "stato": "eseguito",
+    "uscita": "0 near \"SELEC\": syntax error",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-modello-tabella": {
+    "impronta": "9a8550172b73ca589ca9d56407941f9800ab6d4cadd217c01fd60a04e16f6929",
+    "stato": "eseguito",
+    "uscita": "2 Marco",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.sql-modello-query": {
+    "impronta": "ba8a6ba79af7b4a40e92d39c4078332c1a64d77b536c16fd7479e9ea1202d50b",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-leggi-tutto": {
+    "impronta": "d3f20714cc4e4e6697965db1d67de2b828f294091c3d8b28e4f6411be06d9fa1",
+    "stato": "eseguito",
+    "uscita": "2 righe, la prima: Anna Bianchi",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-leggi-righe": {
+    "impronta": "a82675ca6dd76b06c9587961a90078b88a230c82f73db2a121c0912ce9a334b1",
+    "stato": "eseguito",
+    "uscita": "1: Anna Bianchi\n2: Marco Conti",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-scrivi": {
+    "impronta": "1605b4dcd39f2f56606c3f28b9c369dd7d4f2c8157d373f390f692ac0b3616be",
+    "stato": "eseguito",
+    "uscita": "2 righe scritte",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-aggiungi": {
+    "impronta": "ddf454b4f5d94db8a43f98fb06e06c977323dd300e2ff00e754e5f3e334953e5",
+    "stato": "eseguito",
+    "uscita": "avvio|chiusura",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.file-info": {
+    "impronta": "3b76b20e50f7c8ac070a6817906843dcd89449760e1f0faae78cc8406fbf02d3",
+    "stato": "eseguito",
+    "uscita": "1 contatti txt contatti.txt 0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.cartella-elenca": {
+    "impronta": "1210a9ec41b44911e8e64c1e135e0482f1330921dafcaf3769508454bbd481ac",
+    "stato": "eseguito",
+    "uscita": "anna.txt, marco.txt",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.impostazioni-leggi": {
+    "impronta": "98637f24a920072db792a0008d7715bb2d3453d6fe4a9a8fda39bef464d1f707",
+    "stato": "eseguito",
+    "uscita": "800 300",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.percorsi-standard": {
+    "impronta": "c7fa55efba3c9a4a90c15951fd664085507adc0536c2be7c896a227d5615e61d",
+    "stato": "eseguito",
+    "uscita": "Rubrica 0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.json-leggi": {
+    "impronta": "fcb37a2494ebf00c9950d97121da61eac8adfe3e01abb614c1b63cab7c9c5858",
+    "stato": "eseguito",
+    "uscita": "Anna 1\nMarco 0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.json-scrivi": {
+    "impronta": "2e1ef013f4b698047ff80523b5c3de4bb8341a4d7ba757957054275a857c39fe",
+    "stato": "eseguito",
+    "uscita": "{\"eta\":30,\"nome\":\"Anna\",\"preferito\":true}",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.temporaneo": {
+    "impronta": "d01bbd37d862277d901009b3c3a41a907ab529972471f82270c82800e6fc28c8",
+    "stato": "eseguito",
+    "uscita": "cartella valida: 1, file creato: 1\ndopo la distruzione esiste: 0",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.timer-periodico": {
+    "impronta": "560191b138945f659908f2aa123da1134da233e6361add01340b5f2aefd06184",
+    "stato": "eseguito",
+    "uscita": "scatto 1\nscatto 2\nscatto 3",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.timer-singolo": {
+    "impronta": "df3bc0267b95f74211c9ad6b587cd205079f1a90cc7615cd0da1fb7905ddbe98",
+    "stato": "eseguito",
+    "uscita": "passati 100 ms",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.tempo-trascorso": {
+    "impronta": "d76c375663c0581c75e9ba35d4e2abe720e491353d29f09f1b07489057b5fbbf",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.thread-crea": {
+    "impronta": "992826dd2522bdae7264d58078ce52c652f2968763cb0bdbdbe27982e500a2fb",
+    "stato": "eseguito",
+    "uscita": "lavoro nel thread\nthread finito",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.thread-sposta-oggetto": {
+    "impronta": "d6ed28707aecabfe8cb6c6cd33c52ddead3eee386c5e066934f278b9bac2595e",
+    "stato": "eseguito",
+    "uscita": "in un altro thread",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.concurrent-run": {
+    "impronta": "28ae8e16b3ca25da631ba61de9e5e3505533322a22e36427be846e36ebf96993",
+    "stato": "eseguito",
+    "uscita": "5050",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.concurrent-watcher": {
+    "impronta": "6deceaa0cbd962eea1c7ecfcdc674e59153074bd783c2e6d0be95b7d9bac22b9",
+    "stato": "eseguito",
+    "uscita": "risultato 42",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.thread-aggiorna-gui": {
+    "impronta": "d470bd52c4edc936fb442aa1f15146c2bd89d1da4a0486bcc9a8bb4fda37e36c",
+    "stato": "eseguito",
+    "uscita": "fatto",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.mutex": {
+    "impronta": "383d6c63198485cbeb8bfba74b237ba12447c76ffea1cac908eb28d07cb2e9c0",
+    "stato": "eseguito",
+    "uscita": "2000",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.qss-widget": {
+    "impronta": "1bbfd59b8b2c524ab5b21de4264e609c49a735c6b3bbf98a4a489c74ed75c0df",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.qss-selettori": {
+    "impronta": "14be47f97d7502e869df8cabd3fd982347b7328f8dbd8b59deab33e34d20df78",
+    "stato": "eseguito",
+    "uscita": "titolo 2",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.palette": {
+    "impronta": "afe4c1cabee4d3e3aa4f63653d33db82d73ddc92a75f0df61bf3f02957e49dd0",
+    "stato": "eseguito",
+    "uscita": "#202020",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.stile-fusion": {
+    "impronta": "3edbc0eca79806d7c0427dcba7a1b2105b531bb25f801b429caeff1818aa8d87",
+    "stato": "eseguito",
+    "uscita": "fusion 1",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.tema-scuro": {
+    "impronta": "50ee343c8b803b9b4d0e62c5c8ee47103aa76aa711c35a364ff97d92c71dff46",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.icona-pulsante": {
+    "impronta": "a9b4f2df0910460b7029009ef4090f08a331f0e2c1ecc9122e1d5a5ca7fd3da3",
+    "stato": "eseguito",
+    "uscita": "1 20",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.qrc-file": {
+    "impronta": "5fdf7d59760f6a0a2e7e6dbffd32792cd6a29701550f014071c7c651943cdedf",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "qt.qrc-cmake": {
+    "impronta": "792a8337b08cfa074f0f3f50efe563bbddcf48472a80e339985a0c4f43402abe",
+    "stato": "sintassi",
+    "uscita": "-- Found Threads: TRUE\n-- Performing Test HAVE_STDATOMIC\n-- Performing Test HAVE_STDATOMIC - Success\n-- Found WrapAtomic: TRUE",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "qt.qrc-usare": {
+    "impronta": "b1ef95013198e8e7cdc781e5d72ba73417b826f9dcc297a72b6c63a9f7620721",
+    "stato": "compilato",
+    "strumento": "Qt ? + MinGW 13.1.0 (CMake + Ninja)",
+    "adattatore": "qt/1",
+    "quando": "2026-12-05"
+  },
+  "qt.win32-senza-console": {
+    "impronta": "d20113ce667a142b2f693b5a6c3107b83b249d9cdd140702b6d496f9bc738516",
+    "stato": "sintassi",
+    "uscita": "-- Found Threads: TRUE\n-- Performing Test HAVE_STDATOMIC\n-- Performing Test HAVE_STDATOMIC - Success\n-- Found WrapAtomic: TRUE\n-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR)",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  }
+}

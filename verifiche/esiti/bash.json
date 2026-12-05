@@ -1,0 +1,1622 @@
+{
+  "bash.ricetta-rinomina-blocco": {
+    "impronta": "b268eff3197a2e76afaf279b8a8605fb6d1096d8c03bc34b47664758691c314b",
+    "stato": "eseguito",
+    "uscita": "vacanza-01.jpg\nvacanza-02.jpg\nvacanza-03.jpg",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-conta-righe": {
+    "impronta": "379d8a3dcb918c2738151f9b7b8347bc753fba85cd017e5515c095959455460b",
+    "stato": "eseguito",
+    "uscita": "1 progetto/leggimi.md\n3 progetto/src/app.sh\n2 progetto/src/util.sh\ntotale: 6",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-file-grandi": {
+    "impronta": "3a18906c6874082798e1a87d45d9e81cf7fcbc4ae8c9a33ac1423b8bcacddf01",
+    "stato": "eseguito",
+    "uscita": "3000 dati/grande.bin\n1500 dati/medio.bin",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-sostituisci-molti": {
+    "impronta": "50a26f170351785c5e72975474e30d15825784dc67d74b72cb1f9d5a03ca7676",
+    "stato": "eseguito",
+    "uscita": "./altro.txt:Nessuna citta\n./filiale.txt:Filiale: Torino e Roma\n./sede.txt:Sede: Torino",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-backup-data": {
+    "impronta": "2c12ddac2074390e488dc1b1f8ae9fa56e930a1c10da977a172669f4b21dc2ef",
+    "stato": "eseguito",
+    "uscita": "creato: backup-2026-12-05.tar.gz\n3\ntar (child): backup-2026-12-05.tar.gz: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\ntar: Child returned status 2\ntar: Error is not recoverable: exiting now",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-colonna-csv": {
+    "impronta": "3918fa1fcd3d1f6648170ffe7a473cd9efa4097ed4de0db3e2bd96c641f20025",
+    "stato": "eseguito",
+    "uscita": "Bologna\nMilano\nNapoli\nRoma\nTorino",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-file-con-spazi": {
+    "impronta": "bf8ad56f299bd3a58c63ee722f09ac42ca6d9cd25015c619697906a16f8f1652",
+    "stato": "eseguito",
+    "uscita": "Con il glob:\n- Mie note.txt (0 byte)\n- relazione finale.txt (0 byte)\n- semplice.txt (0 byte)\nCon find:\n- ./Mie note.txt\n- ./relazione finale.txt\n- ./semplice.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-script-robusto": {
+    "impronta": "3a248053d21b1ac1733dc69a30a4dcaa77dfa2a43c28ba2b8b4ddda0c4e5bf4a",
+    "stato": "eseguito",
+    "uscita": "righe uniche: 2\nerrore: manca.txt non esiste\nlo script è uscito con un errore",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-parole-frequenti": {
+    "impronta": "c6d39d1a168d39ae6ff4d181f1bd1eac8066005447574f3d491d8528af6e351c",
+    "stato": "eseguito",
+    "uscita": "3 il\n2 e",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-duplicati": {
+    "impronta": "613aff8ce093ff7b96b84aeaff6a9f1a28e259092f50742f37f94f56d7012526",
+    "stato": "eseguito",
+    "uscita": "b.txt è uguale a a.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-smista-estensione": {
+    "impronta": "a83470537473b58b7a2871bc2530508e1d14215dd674d9b78a8bb0cd54c5c0d4",
+    "stato": "eseguito",
+    "uscita": "./html/sito.html\n./png/foto.png\n./txt/a.txt\n./txt/b.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-file-vecchi": {
+    "impronta": "ffc6a7632dfe2d7a2cb2d9d9c97be1fe7b63f47d0c59a712f8f66903defb5458",
+    "stato": "eseguito",
+    "uscita": "Da eliminare:\n./vecchio1.log\n./vecchio2.log\nRimasti:\nrecente.log",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-controlla-comandi": {
+    "impronta": "90c90964692b661daa664c0dd1c921daa43319a83537ebda1e5ec399324cbef1",
+    "stato": "eseguito",
+    "uscita": "Mancano: programma-inesistente",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-script-opzioni": {
+    "impronta": "fe66026aa9388af15ca86fd808177cc4feaee29773b8f0dfb7b2e3abaf275bbc",
+    "stato": "eseguito",
+    "uscita": "a\nb\nuso: conta.sh [-h] [-n numero] file\nuso: conta.sh [-h] [-n numero] file\nstato 2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-raggruppa-csv": {
+    "impronta": "510b0ca95cfe581860917f3eef2bfe093bc2dbcbe3cd0d0f322abe9f4668673b",
+    "stato": "eseguito",
+    "uscita": "Amici: Giulia Sara Elena\nFamiglia: Anna Paolo\nLavoro: Marco Luca\nsenza gruppo: Davide",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ricetta-unisci-csv": {
+    "impronta": "3de31757173a7090b0e8a4ea2276e4ebf37490a94399df6ad3738cec6f0e6678",
+    "stato": "eseguito",
+    "uscita": "nome,minuti\nAnna,12\nMarco,4\nGiulia,25\nPaolo,3",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.pwd": {
+    "impronta": "2e460abfc5f4b222d35eadd0e6d978f964e695af58bb19ae9cd0f6126c87e092",
+    "stato": "eseguito",
+    "uscita": "Sono in: progetto\nprogetto",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cd": {
+    "impronta": "9f5b08f53a5674dea993f90e50972d806ae460bf7989df4a622e2c45f8cd4b86",
+    "stato": "eseguito",
+    "uscita": "2027\n1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cd-precedente": {
+    "impronta": "8a45e65a572df8a484a922534a65b72d19ca89c947b555b11a20b1a1335fe7aa",
+    "stato": "eseguito",
+    "uscita": "lavoro-a",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cd-casa": {
+    "impronta": "da43d3b46bf7cb2a8d29925f27173211b7021409a14cfd56161eaa8b0eb09ad3",
+    "stato": "eseguito",
+    "uscita": "sono a casa",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ls": {
+    "impronta": "362b9cb57166e74efa3db0582cc5b3e35ac18a05511b4fcf5700fffb288cd399",
+    "stato": "eseguito",
+    "uscita": "contatti.csv\nnote.txt\n---\n.nascosto\ncontatti.csv\nnote.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ls-dettagli": {
+    "impronta": "156f1f634e9d62cb6fa3a99f5ef9c94e59da3ea36653d0e59f3c684614ba0b2b",
+    "stato": "eseguito",
+    "uscita": "25 note.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ls-ordine": {
+    "impronta": "238a27740f69647e939164be8bdf65f8a11f7df03686d8f3290db127283691cb",
+    "stato": "eseguito",
+    "uscita": "grande.txt\nmedio.txt\npiccolo.txt\n---\npiccolo.txt\nmedio.txt\ngrande.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.percorsi-relativi-assoluti": {
+    "impronta": "8b098308239d4a97c4ff781901ab92c6abdb24954f54765c1730baf9ff6750a0",
+    "stato": "eseguito",
+    "uscita": "contenuto\ncontenuto",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.realpath": {
+    "impronta": "51e32969372c642cbeabda174520f09a611671e4adc513090c06a70b8a55babf",
+    "stato": "eseguito",
+    "uscita": "percorso normalizzato\nleggimi.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tree": {
+    "impronta": "72d78064e43ff273f09115777b3a664d5ecef3face5d24da7b4b3cca873017df",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.touch": {
+    "impronta": "2337708ce7ea70688d4ce429965eb6cee1b13ce5856fc4ff272f873869ba9ce2",
+    "stato": "eseguito",
+    "uscita": "contatti.csv\nnote.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.mkdir": {
+    "impronta": "9c4d71675fef09c500eadb79cf8bfea7e7f52f0c28b102fe7a951b0d126d0286",
+    "stato": "eseguito",
+    "uscita": "archivio",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.mkdir-p": {
+    "impronta": "56730ca3ba95c201801b512f6e6ad37f59f09b9f06d0531361d41e8396dd2032",
+    "stato": "eseguito",
+    "uscita": "app\napp/docs\napp/src\napp/src/util\napp/test",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cp": {
+    "impronta": "7fd509ac6d2f0bec6fef30b3bae577f97faf04ee8e8eabc84f55a60f08b0cc8f",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cp-r": {
+    "impronta": "e5aa517275272fe2a7ced5f730d23f8486d9451d01fbfe3887c49ba6087ecb11",
+    "stato": "eseguito",
+    "uscita": "progetto-copia/src/app.sh",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.mv": {
+    "impronta": "dfae52f18004b72ba7d8311cca0289e86022cca073064be55fdd48664f891f94",
+    "stato": "eseguito",
+    "uscita": "relazione.txt\nnon è più qui",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.mv-rinomina": {
+    "impronta": "9e1e6eadaf1dd10e789af264edb4ce42693bdf8b7ac47794dcb18a5d2a8aa4c3",
+    "stato": "eseguito",
+    "uscita": "definitivo.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.rm": {
+    "impronta": "9efb3f463695eb843469f50f26fc3522578135b8acd20c2fda1da5a5debb4596",
+    "stato": "eseguito",
+    "uscita": "nuovo.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.rm-r": {
+    "impronta": "7f53678b45b1558e0a0a62c86499d82cfb05b367799e3630608761af56e60efd",
+    "stato": "eseguito",
+    "uscita": "temp non esiste più",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ln-s": {
+    "impronta": "1cd023138bdedc8c952b32827a123b8a3b571ea774f28548a72b6bb478161c48",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.dimensione-file": {
+    "impronta": "80c2f4e8921b01f661a1a23b11e679f419f2f2ac22ace47481797a3aeffb67f7",
+    "stato": "eseguito",
+    "uscita": "13\n13",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.du": {
+    "impronta": "7656c65a1ff3e10fa604285b1c9d34c0174c29866ed81d9b4fcdcc4705ac4a45",
+    "stato": "eseguito",
+    "uscita": "4.0K\tdati",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.df": {
+    "impronta": "75e1c3f75152a436e543deff43c76cdb47d4b917b8aabc26b7915d71f437c097",
+    "stato": "eseguito",
+    "uscita": "Libero: 1.7T",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.mktemp": {
+    "impronta": "7ac22f9c48a842adb28a7fd3cd7840557e622818598873ac19e09588b2348718",
+    "stato": "eseguito",
+    "uscita": "dati provvisori\neliminato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cat": {
+    "impronta": "4b5d9e9a62b87f4a8fc183bf0e42cc3a91d0bda41443c357fed4c404a0d5a268",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti\nGiulia Amato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.less": {
+    "impronta": "9140d061dd1a076f090dfab14195a3c6981e1a1c51a2789d7b4514875db5c438",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.head": {
+    "impronta": "ffa5571c0d68da0da537b7135e7bcd646f5dbb88acd0a4f49cb9a6466df6b10c",
+    "stato": "eseguito",
+    "uscita": "uno\ndue",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tail": {
+    "impronta": "472f967d0de7f7e1157e0b5a0b3d985003c505cab363df330080a085b2563646",
+    "stato": "eseguito",
+    "uscita": "tre\nquattro",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tail-f": {
+    "impronta": "f3929917cdb77749756ad7f14aba9b80cb12ce175fa109890542549b2d7c148f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.wc": {
+    "impronta": "a8900daec3f1808273839e60c21efe664e74b1d68e2b8000c12cfe687d443cd5",
+    "stato": "eseguito",
+    "uscita": "3 nomi.txt\n3\n6",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.nl": {
+    "impronta": "e14abc91de726d2b4aa5af8be3860f2ae03b79574121ee2d984db75eb2a011ab",
+    "stato": "eseguito",
+    "uscita": "1\tAnna\n2\tMarco\n3\tGiulia",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tail-salta-intestazione": {
+    "impronta": "e09db7ad775d427b45e91f6824f744b5e76939c6d44a803160d11bea2f45a43c",
+    "stato": "eseguito",
+    "uscita": "Anna,Roma\nMarco,Milano",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cat-a": {
+    "impronta": "c75af7654c3a76f36451569390e4499128957a765d93a9387240fa652792ec03",
+    "stato": "eseguito",
+    "uscita": "Anna^IRoma ^M$\nMarco^IMilano$",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep": {
+    "impronta": "16b15614af159eb374a3361b7e2cc7bfabdd814ac23957d6e533f0ed9cf14ade",
+    "stato": "eseguito",
+    "uscita": "Anna,Bianchi,Roma,Famiglia\nDavide,Marini,Roma,",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-i": {
+    "impronta": "c4abd082888abe5b457b1607531ab90867526ed63738a9d5f214440277fa3a10",
+    "stato": "eseguito",
+    "uscita": "Marco,Conti,Milano,Lavoro\nLuca,Ferri,Milano,Lavoro",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-r": {
+    "impronta": "a052394c9e59762b398ea826f2a2794cb9b0cbf1ad4bbd99192e1f3352dde7ae",
+    "stato": "eseguito",
+    "uscita": "progetto/docs/guida.md:TODO: scrivere la guida\nprogetto/src/app.sh:TODO: validare l’email\n---\nprogetto/src/app.sh:TODO: validare l’email",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-n": {
+    "impronta": "0dda989c5c78f878c03bfddc7971163c27217c42016537a139f74404703af487",
+    "stato": "eseguito",
+    "uscita": "3:Marco,Conti,Milano,Lavoro\n4:Luca,Ferri,Milano,Lavoro",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-v": {
+    "impronta": "e18eaf019a4f8494a58732645c71a58e893c7e252d060096b4415c2f093d9a23",
+    "stato": "eseguito",
+    "uscita": "nome,cognome,citta,gruppo\nAnna,Bianchi,Roma,Famiglia",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-c": {
+    "impronta": "0ae6575fbc38ad4976c669a126879f7041bd2875e58e2250bc4f95c0a401b5e7",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-e": {
+    "impronta": "f9a02cde755802c8e069c6094f450e86694a1872c89757a2be65c359a6ec6990",
+    "stato": "eseguito",
+    "uscita": "Anna,Bianchi,Roma,Famiglia\nPaolo,Galli,Napoli,Famiglia",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-o": {
+    "impronta": "21d71d296eb1b0f29497d87b4bed0fbe716b959a45767fe43f0cc088b4fd33d5",
+    "stato": "eseguito",
+    "uscita": "anna@example.com\nmarco@example.com",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-l": {
+    "impronta": "a0124393afedab007665b05803bedd72d290f6ee2a35f4ae21a119a1d637aa34",
+    "stato": "eseguito",
+    "uscita": "a.txt\nc.txt\n---\nb.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.grep-contesto": {
+    "impronta": "d6963ab197365b5134649fa5041b18d66ab2fa80d51ed88ee81f6507f549d373",
+    "stato": "eseguito",
+    "uscita": "Sara,Bruni,,Amici\nPaolo,Galli,Napoli,Famiglia\nElena,Costa,Bologna,Amici",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.find-nome": {
+    "impronta": "b57f8af413750b85e429d24331ca8f7e863677a035a601f86c54ee54136303cb",
+    "stato": "eseguito",
+    "uscita": "progetto/src/app.sh\n---\nprogetto/src/app.sh\nprogetto/src/util.SH",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.find-tipo": {
+    "impronta": "5bc021ef25320a9607a6d8cc82594611a0e715d7783f3cad5837ceb527783465",
+    "stato": "eseguito",
+    "uscita": "progetto\nprogetto/docs\nprogetto/src\n---\nprogetto/leggimi.md",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.find-data": {
+    "impronta": "6bab2ea48c62c06b6208518ffe2863ef442f245f9f9af37de56105b03fa55983",
+    "stato": "eseguito",
+    "uscita": "vecchi:\n./vecchio.log\nrecenti:\n./nuovo.log",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.find-size": {
+    "impronta": "6c31e16fbdce1440c70c6bb53d530599124bccc34f2f99d0f4a46ad3db8d7c17",
+    "stato": "eseguito",
+    "uscita": "./grande.bin\n./piccolo.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.find-exec": {
+    "impronta": "0588d32dc03276695bdec169ff24d3c4ecbbcc81001c8ed4d252b391e7f25966",
+    "stato": "eseguito",
+    "uscita": "trovato: ./a.txt\ntrovato: ./b.txt\ndue\ntre\nuno",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.find-print0-xargs": {
+    "impronta": "e77a19c9f3b4293dd033687aaba82a5693ba474de2a319753259bc917ff9f759",
+    "stato": "eseguito",
+    "uscita": "uno\ndue\ntre",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sort": {
+    "impronta": "6ef439355a5cac16b0510b4cb0343f19753590f53cb05c108ee710cbfaae18a1",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nMarco",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sort-n": {
+    "impronta": "6bd85c9f40e326500b9f8d1ff076856ce41143d1f0a93815bb7f41000f14be49",
+    "stato": "eseguito",
+    "uscita": "10\n100\n9\n---\n9\n10\n100\n---\n100\n10\n9",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sort-k": {
+    "impronta": "88e1b75ad3be4743ae34495d85940aed9b64dcde3da9a462dc112a8497cf165a",
+    "stato": "eseguito",
+    "uscita": "Giulia,25\nAnna,12\nMarco,4\nPaolo,3",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sort-u": {
+    "impronta": "f33a4884db974848b4b10448bcdaeb87104fdc85e8e4daa1cc6b20aa3232c2d4",
+    "stato": "eseguito",
+    "uscita": "Milano\nRoma\nTorino",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.uniq": {
+    "impronta": "cc0807f2ea2838b27259c8e4d127645a11095310eadc835a3083c1976f7ebc30",
+    "stato": "eseguito",
+    "uscita": "a\nb\na",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.uniq-c": {
+    "impronta": "651cfb6d179865d708384ec935f6faf6a9b4901e05ad869ddd4dee89f8c1392f",
+    "stato": "eseguito",
+    "uscita": "2 Roma\n2 Milano",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.cut-campo": {
+    "impronta": "306d4ebd76f1fcaacf36f30f2a946307338739554facfda401dfe0c21c76da44",
+    "stato": "eseguito",
+    "uscita": "nome,citta\nAnna,Roma\nMarco,Milano\nGiulia,Torino",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tr-maiuscolo": {
+    "impronta": "f2030192670dd270d15cdf90935197fabfc4f02f8e2412af37dcc4377e1f5168",
+    "stato": "eseguito",
+    "uscita": "ANNA BIANCHI",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tr-d": {
+    "impronta": "4863296cb701c9fb052fb0c0124825480406d71eb59f698d05ca27a54a40fce8",
+    "stato": "eseguito",
+    "uscita": "3330000101\n0000000   A   n   n   a  \\n",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tr-s": {
+    "impronta": "3c034a85a417c0269ba25cd3394135883ffa27f87a0ae8ac3da02cf613c42b02",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi Roma",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sed-sostituisci": {
+    "impronta": "e951e36ec48b1d71fe689569332785f849456ee991ef2f6463873aac00820821",
+    "stato": "eseguito",
+    "uscita": "Torino, Roma, Milano",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sed-g": {
+    "impronta": "aa64403927eebfb51e1e27c6ce2b10389568d0705bb452e335d20d409b36c40a",
+    "stato": "eseguito",
+    "uscita": "Torino, Torino, Milano\nbianchi anna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sed-i": {
+    "impronta": "9d6408cf9d9cbf9cbcded322d91c14e3a5fe0c0ed8b6224e7955d98137407808",
+    "stato": "eseguito",
+    "uscita": "citta=Torino\nsede=Torino\nconfig.txt.bak",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sed-d": {
+    "impronta": "c4dbb8d35e3104b248638efde00f68a5308cbed851e7b89cb5e897ac42e12564",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sed-n": {
+    "impronta": "6146c50900229a6106482b4d7984f0a55ac4d37ac4eae685c4ff8a0858708816",
+    "stato": "eseguito",
+    "uscita": "due\ntre",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.awk-colonna": {
+    "impronta": "b0031cb549bb2a7349ffa4b7e24444f6a66f1e21d38a795e7389472b5e13dc7b",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma\nMarco abita a Milano",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.awk-condizione": {
+    "impronta": "b386c6e13f1a1d2b20f341cd90db14c570820ab6545343037ba8ec0917889b19",
+    "stato": "eseguito",
+    "uscita": "Marco Conti\nLuca Ferri",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.awk-somma": {
+    "impronta": "e7d376ede4e041f4c7fb728befd59e01a13de52de13d6702b162315938631d21",
+    "stato": "eseguito",
+    "uscita": "78 minuti",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.awk-media": {
+    "impronta": "a06962da5d8b409763c7de217db4d07287030a9566e5fc4c6244a05b6d66b303",
+    "stato": "eseguito",
+    "uscita": "11.1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.awk-gruppo": {
+    "impronta": "809098eff9b4534092d63be0acadc8bdff70a08e4a434648c2ad0820b606373c",
+    "stato": "eseguito",
+    "uscita": "Anna 19\nGiulia 25\nMarco 22",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.paste": {
+    "impronta": "4c9c4993153082207111cd3816259f8d25f3f74997fe42c04cf802db2058978c",
+    "stato": "eseguito",
+    "uscita": "Anna,Roma\nMarco,Milano\nGiulia,Torino",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.column": {
+    "impronta": "a990c0c2251eb4256d8bc829fbe9618d75be93718c7029b83917518beed994d1",
+    "stato": "eseguito",
+    "uscita": "nome    cognome  citta\nAnna    Bianchi  Roma\nMarco   Conti    Milano\nGiulia  Amato    Torino",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.pipe": {
+    "impronta": "73e714c7deb816af5d213d1122f9896a504b899462244dff597fe5ef3658f07b",
+    "stato": "eseguito",
+    "uscita": "banana\nmela",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.scrivi-file": {
+    "impronta": "22b1fd1620b5ce900062158011ed5e9f99c7b248244b4cd2ab9955e10733c2a9",
+    "stato": "eseguito",
+    "uscita": "seconda versione",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.aggiungi-file": {
+    "impronta": "b266d044679d67e4409535f0f44923caf89e546063edec4c0ec69ff6d4d8232e",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti\nGiulia Amato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.redirect-input": {
+    "impronta": "44f7b1e80066023a5623d52fe3b43080edcd33c0a26daf5506e2503e2d83f529",
+    "stato": "eseguito",
+    "uscita": "3\nMarco\nGiulia\nAnna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.redirect-errori": {
+    "impronta": "6a9cc717d1e567accea73497891ef82ca4ff28e7ccbd2b3815e352b74d31b369",
+    "stato": "eseguito",
+    "uscita": "stato: 1\ncat: nonesiste.txt: No such file or directory",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.redirect-2-1": {
+    "impronta": "261f3dd66ec1e556a3065a58b51654a6b00503c0ff596e9a17a5de2b06b02f1d",
+    "stato": "eseguito",
+    "uscita": "tutto bene\ncat: nonesiste.txt: No such file or directory",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.redirect-tutto": {
+    "impronta": "d4edd485d6ec437aa36994616496478c6452c1d90204a81def9911c7cd78f59b",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.dev-null": {
+    "impronta": "ccfb499ccadc21dd71cae42c21fcbdd83f8d72d1cafe8c6c865cf387fab3390e",
+    "stato": "eseguito",
+    "uscita": "stato: 2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tee": {
+    "impronta": "dc9bbcb8ae115ed95b901928ed56ada8ba922a7699beb0502f51d5320bb615b5",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti\n2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.heredoc": {
+    "impronta": "ce895561fcaca48944c3774745501d2c8d87599d1ccdf56ab042b20bbc09aaea",
+    "stato": "eseguito",
+    "uscita": "Resta letterale: $nome\nCiao Anna,\nti scrivo da un file.",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.herestring": {
+    "impronta": "a307b29300e1b615a17b0bca0094a1bb19ada9295891c4c63aa378fb5692f8d7",
+    "stato": "eseguito",
+    "uscita": "Bianchi, Anna\nCIAO",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sostituzione-processo": {
+    "impronta": "9bc9b15e0b6a654c0934f9c919f8ca9ba5e5187f0e6eabe9c3021853e3e49f0c",
+    "stato": "eseguito",
+    "uscita": "Nuovi:\nGiulia",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.echo": {
+    "impronta": "6e03ef71ecaf214a1c4741f19de64b96b59cc6a97161cd28160c28b7ce581a65",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna\nNessuna espansione: $nome\nsenza a capo, e di seguito",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.stampa-errore": {
+    "impronta": "3e84cd3f2590f3f499151b0e47b40c82a83433187c47b983beadc09bf0a770fe",
+    "stato": "eseguito",
+    "uscita": "dati\nattenzione: file mancante\nfine",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.assegna": {
+    "impronta": "480c6a005606e338397a239f25c3aa13e26b39412568a2df0515a67154f82e1c",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi vive a Roma Nord",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.espansione": {
+    "impronta": "30a57e07d44651bb7d3ab6bd21b3a36e82befc53c2874543b0255cc4aa4dd746",
+    "stato": "eseguito",
+    "uscita": "rubrica.csv\nrubrica_2027.csv\n.csv",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.virgolette": {
+    "impronta": "e3138f6336d5d413a3085f07b5a95d22d1b47b86c612c78991ce8264645ef97f",
+    "stato": "eseguito",
+    "uscita": "$nome\nAnna Bianchi\n[Anna]\n[Bianchi]\n[Anna Bianchi]",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sostituzione-comando": {
+    "impronta": "6dd884477a78a22d2c4f8becc75ba2ff34e36613c8128f8480ad3d72add29012",
+    "stato": "eseguito",
+    "uscita": "Ci sono 3 nomi, il primo è Anna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.export": {
+    "impronta": "c4ef117577827807db3a294436d0211b069ef6212966b5dd975898dcabcd1356",
+    "stato": "eseguito",
+    "uscita": "senza export: [vuota]\ncon export: [it]",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.readonly": {
+    "impronta": "03b679ce0bc5b9e278837cc6957e17984fb3148d5f3ee6f6bf7b94ced04bbad2",
+    "stato": "eseguito",
+    "uscita": "line 2: IVA: readonly variable\nIVA vale ancora 22",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.unset": {
+    "impronta": "c60e412eb0bb0ff163d719f992057c5bb956af6131048febb85bdc8cdfa9675b",
+    "stato": "eseguito",
+    "uscita": "[non definita]\n[]",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.array": {
+    "impronta": "8007b68c151d5d22a9612c6779493604600193db624137f3440876f46333cfa2",
+    "stato": "eseguito",
+    "uscita": "rosso\nblu notte\nrosso verde blu notte",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.array-aggiungi": {
+    "impronta": "dff6de753e6ee9facb7899076352fa5eebbdc1d8e2a3e6057d8561aaa2afd24e",
+    "stato": "eseguito",
+    "uscita": "rosso lime blu giallo arancione",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.array-lunghezza": {
+    "impronta": "030b2edf7b69a0e9ae247ab16cb34744e20f0ccee8953545d76ddb4bab4f4dbd",
+    "stato": "eseguito",
+    "uscita": "Elementi: 3\nIndici: 0 1 2",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.array-associativo": {
+    "impronta": "9a472b28d644deca89167e25d573098b6fe9fb2f922dc20e9e2e79f8c1a1e8d4",
+    "stato": "eseguito",
+    "uscita": "Marco ha 39 anni\nAnna 34\nGiulia 27\nMarco 39",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.lunghezza": {
+    "impronta": "666a6cab8f505323f1a4d3049ddd7303b0d9bec87e8dff528cd199d674b8bd85",
+    "stato": "eseguito",
+    "uscita": "12",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.if-else": {
+    "impronta": "fd5fd5f335d323c695cc5955ae15305cf865c972b16ac353a7bef67857bbaede",
+    "stato": "eseguito",
+    "uscita": "minorenne",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.elif": {
+    "impronta": "d3be761ff94ac73ded2867db1cbeb197bf294e2f28d2fb012d9653aa453f40ab",
+    "stato": "eseguito",
+    "uscita": "chiamata lunga",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-file": {
+    "impronta": "f9f4fbf26e823b5512e972c841151687f79a7b03c7108be63e97460dda4b96f4",
+    "stato": "eseguito",
+    "uscita": "note.txt esiste\nvuoto.txt è vuoto\nmanca.txt non esiste",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-cartella": {
+    "impronta": "766629ceb18f9689e2ae58339185e156aa28ea6d7ce43a617d419623903b8ad8",
+    "stato": "eseguito",
+    "uscita": "archivio c’è\nbackup creata",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-vuoto": {
+    "impronta": "f06b34ce533dde070e5ee4934770d00017a09882608f9970a286f7bde635fc8f",
+    "stato": "eseguito",
+    "uscita": "nome vuoto\ncognome presente",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-testo": {
+    "impronta": "7235d699b920045b3af978e894c4ddf29ab4b8505f31c014fca8a66bb3fe2ef7",
+    "stato": "eseguito",
+    "uscita": "capitale\nfile di testo\nnon è Milano",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-regex": {
+    "impronta": "aa2e1e7e61d4f67d5154e8376770d6f323d9f6965d846b4c5cd31c7a1d834245",
+    "stato": "eseguito",
+    "uscita": "valido, prefisso 333",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-numeri": {
+    "impronta": "04a506f09a843e0a24f172a4b2feec4ad45a11637a8d7766aab90b8c41d3e757",
+    "stato": "eseguito",
+    "uscita": "più di 10\nal massimo 12\ndiverso da zero",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.test-aritmetico": {
+    "impronta": "ea99225e62d9a4ebf42dd844cdb62701d0f3086915fa6e9e4ecf51f81f8ae815",
+    "stato": "eseguito",
+    "uscita": "età lavorativa\npari",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.e-o": {
+    "impronta": "2259ad5925dc321cb453cfa11a89baba9a16ee21f9e944b4d14faa8ff8e37380",
+    "stato": "eseguito",
+    "uscita": "esiste e non è vuoto\nalmeno uno vero\ndentro lavoro",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.concatena-comandi": {
+    "impronta": "0b09ac2bc3926b3f30e190d108c7165e252923502131f8e5275f9f3ee598cab6",
+    "stato": "eseguito",
+    "uscita": "creata\nesiste già\ndopo il punto e virgola si prosegue comunque",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.if-comando": {
+    "impronta": "d25f4e1eea5f797cebf4c45c25112cf9174635bc48ed3fa5673973f529a17cea",
+    "stato": "eseguito",
+    "uscita": "c’è qualcuno a Milano\nnessuno a Napoli",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.case": {
+    "impronta": "1234bbdb56e862a801bdb18b706bf8997720518d7afd04f77a6ac90160fca56f",
+    "stato": "eseguito",
+    "uscita": "tabella",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.for-lista": {
+    "impronta": "78dab234ba14ee9090c45f0bcb3df4ad8f22a257d3b346f218e2cc411d3cfaeb",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna\nCiao, Marco\nCiao, Giulia Amato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.for-glob": {
+    "impronta": "01cf333bf201c14c9a82daab07cb3452fca9e1263d83b99157824eefb85cf8f9",
+    "stato": "eseguito",
+    "uscita": "trovato: diario.txt\ntrovato: note di Anna.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.for-contatore": {
+    "impronta": "ad9fd9b3d78043bc39a729a7508179bfd80d9cd743f99dcc7606a389fffb0345",
+    "stato": "eseguito",
+    "uscita": "giro 1\ngiro 2\ngiro 3",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.seq": {
+    "impronta": "dbe8f388c1322f2271b575887225916cf1558eb015fd4458eaae65eb8fd9de8c",
+    "stato": "eseguito",
+    "uscita": "1 2 3\n2 4 6 8 10",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.while": {
+    "impronta": "dbe43c047149f62a436ca9f7b2cd7eb0c84f62b7ae67901ef0e719de8ba07deb",
+    "stato": "eseguito",
+    "uscita": "n vale 1\nn vale 2\nn vale 3",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.until": {
+    "impronta": "5087c7b7651819afa3df7beeb0a7950c26f0fb59296558b54996af5652956d4e",
+    "stato": "eseguito",
+    "uscita": "3...\n2...\n1...\nvia!",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.while-read": {
+    "impronta": "de20ba8851236c9a511f798b5d4ad8d2015840f788766acfe2180d54c42ba75f",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi (Roma)\nMarco Conti (Milano)\nGiulia Amato (Torino)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.break": {
+    "impronta": "314c928a1f93756d581de38b9af2e468f7137224cee704f5dca214a85e8304dc",
+    "stato": "eseguito",
+    "uscita": "controllo Anna\ncontrollo Marco\ncontrollo Giulia\ntrovata",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.continue": {
+    "impronta": "f141368843b78487228d6e440d33f7f852763790b89b49d03555a6d29c52c894",
+    "stato": "eseguito",
+    "uscita": "dispari: 1\ndispari: 3\ndispari: 5",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.for-array": {
+    "impronta": "63f8759a3dafc6f1b125fd3b41e550cbd35f10f949a4d491095082905591740b",
+    "stato": "eseguito",
+    "uscita": "0: Roma\n1: Milano\n2: Reggio Emilia",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.shebang": {
+    "impronta": "80505e50a3fa94edf1a38c2e22a53c43a0366c91a9d4a58fa1fc992d4890c156",
+    "stato": "eseguito",
+    "uscita": "#!/usr/bin/env bash\nCiao dallo script",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.commento": {
+    "impronta": "cc5d37f3aaf17c16429dfdbccc06d5fd216019537b1d5ff4843b303b0334074a",
+    "stato": "eseguito",
+    "uscita": "visibile\na#b\nfine",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.eseguire-script": {
+    "impronta": "6d3d557eca377ad6d516d5936fc558829925abd6752e8f8a7492762dfd53077a",
+    "stato": "eseguito",
+    "uscita": "Eseguito con saluta.sh\nEseguito con ./saluta.sh",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.funzione": {
+    "impronta": "3f9cb628424b632c6ea113a17f08d6d107ff569bb31ff700d753f53bce4dae61",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna!\nCiao, Marco Conti!",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.local": {
+    "impronta": "caa9a6829d21295f21a202cd9fad836a5c1140985005a11ad3b9191c6ac20ca5",
+    "stato": "eseguito",
+    "uscita": "dentro: 1\nfuori: 10",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.return": {
+    "impronta": "95f80c432db22ddebb42f369de38bfed592521eac582c85ed957bb570a06a66a",
+    "stato": "eseguito",
+    "uscita": "20: sì\n15: no\n42",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ultimo-esito": {
+    "impronta": "85f3386e8ed1d561551688c00bad4363a6c8ccafc4b9a2659abaa6f0382934c2",
+    "stato": "eseguito",
+    "uscita": "cercata Anna: 0\ncercato Marco: 1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.exit": {
+    "impronta": "365d13e8ca940f5439406bfbf546d132b9a0232bf0349361a7110466a2b89158",
+    "stato": "eseguito",
+    "uscita": "prima\nlo script è uscito con 3",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.set-e": {
+    "impronta": "bbd5d3a77f9530fa09664c25d23a7efb3b02c74733cec6951a963f72ce5fde29",
+    "stato": "eseguito",
+    "uscita": "uno\nstato: 1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.set-u": {
+    "impronta": "e0a750943a76a6dcd25b33c209f1846178a9cdada760a32f8ba81a0414588e4a",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nbash: line 1: nmoe: unbound variable\nlo script si è fermato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.pipefail": {
+    "impronta": "1aad3b1d385f2ee4eee7b8e1f0211eb564595909d29752024280f816e173904c",
+    "stato": "eseguito",
+    "uscita": "senza pipefail: 0\ncon pipefail: 1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.trap": {
+    "impronta": "e32602ddbb40ea1e93b64134e45f3d1555c1aeccffe906b652d384baac57b6d5",
+    "stato": "eseguito",
+    "uscita": "lavoro in corso\npulizia fatta",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.source": {
+    "impronta": "a9c9a7c3d26fe219fc018c0691fc777d79a678a4a76a3458d0effc482ddffd02",
+    "stato": "eseguito",
+    "uscita": "Buongiorno, Anna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.debug-script": {
+    "impronta": "1593be93ea35ab0441d501a0786142ca43eb34071c0c14a6fadbd704a270f1b8",
+    "stato": "eseguito",
+    "uscita": "sintassi ok\n+ nome=Anna\n+ echo 'Ciao Anna'\nCiao Anna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.argomenti": {
+    "impronta": "9365a4a32b31debdb8ad920396fe2f3c1c38401a75f8a2c1a3719f000d32df0e",
+    "stato": "eseguito",
+    "uscita": "Script: saluta.sh\nPrimo: Anna, secondo: Marco Conti",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.numero-argomenti": {
+    "impronta": "d2771898eb2f1047285609e1b89731dd93b13de268aa25a2b00ca306df30b3f6",
+    "stato": "eseguito",
+    "uscita": "Ricevuti 2 argomenti\nuso: conta.sh nome cognome\nerrore: servono due argomenti",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tutti-argomenti": {
+    "impronta": "3e6de4b4b3e769f49f936a54b1bcf4b097a6c3eda70446dbfc422909c6ccc50d",
+    "stato": "eseguito",
+    "uscita": "con @:\n[Anna Bianchi]\n[Marco]\ncon *:\n[Anna Bianchi Marco]",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.shift": {
+    "impronta": "79f29ca1462955f0c3f541459001c683532690c6eb491a591d874cf172871ddd",
+    "stato": "eseguito",
+    "uscita": "argomento: Anna\nargomento: Marco\nargomento: Giulia",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.getopts": {
+    "impronta": "66bcefaccd6554f9c3ba68df7a9fdfe5de9fecfb4f2ec5a74e8f0343d5d5b43b",
+    "stato": "eseguito",
+    "uscita": "nome=Anna verboso=1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.argomento-predefinito": {
+    "impronta": "bf1c987cc6d5abd99518e1ea0f72077960e571d6fd90854e3ec2f9587c30e0fd",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna\nCiao, sconosciuto",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.argomento-obbligatorio": {
+    "impronta": "38f093851e7d87a198d32caaf22fc464b92072de9695605eae81b84f982c3c2e",
+    "stato": "eseguito",
+    "uscita": "Apro note.txt\napri.sh: line 1: 1: serve il nome del file\nfallito",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.read": {
+    "impronta": "a1d2e8f2a6892e3c87f8d6cfa64687baaea95e93d22de60048362bbc318f3cdd",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sfondo": {
+    "impronta": "7b194cc2f95d5eb650abd858ce9269531d4e8a029f67e921dbf7dec2e4ce7b71",
+    "stato": "eseguito",
+    "uscita": "intanto continuo\nlavoro finito",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.wait": {
+    "impronta": "9926c41259530f73f0b24f64369e835e8a8feaefd018acd1f82d83a72234200b",
+    "stato": "eseguito",
+    "uscita": "in attesa\nfinito con stato 0",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.pid": {
+    "impronta": "8f7092a7119f051c1890a64fa9695cac8ae7c6fe6bdcf63674798613c2b9d3a9",
+    "stato": "eseguito",
+    "uscita": "PID dello script: un numero\nPID dell’ultimo background: un numero",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.job": {
+    "impronta": "81aeb1c0dd4eeb6ea8ec650b3a99ec660204b68e7dd0e30beb62a1376c59265c",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.ps": {
+    "impronta": "73d3fd05ff5bcd71f8b3f29469e71505641e588d8d06e863d0d1a13ae15de64b",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.kill": {
+    "impronta": "4f11811caf546d288b01d7300198361174fb8b980c296f12f216c95229edbe3c",
+    "stato": "eseguito",
+    "uscita": "stato: 143",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.nohup": {
+    "impronta": "9fddb9c1ab41df6aebc9ca4079b5a0ffa8d4f6391a4a8e3325b1e93ec909ac53",
+    "stato": "eseguito",
+    "uscita": "lavoro lungo",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.timeout": {
+    "impronta": "08ac2e223ad3c9d8114b928e6f004190976d706f2ecdbc47d32d9845972a994e",
+    "stato": "eseguito",
+    "uscita": "stato: 124\nveloce",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.time": {
+    "impronta": "a60f662689819fce11815c00bdfc7e07bcb78ee8b0e35ffb209bcbfa0c927f32",
+    "stato": "eseguito",
+    "uscita": "real\t0m1.029s\nuser\t0m0.000s\nsys\t0m0.030s",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sleep": {
+    "impronta": "e56394a4b0d3cf54737c756f80549c1d47ca1bb488c71626368db38d7aae89d3",
+    "stato": "eseguito",
+    "uscita": "inizio\ndopo mezzo secondo",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.permessi-numerici": {
+    "impronta": "bf04fc6acee611c3c9a6480d962f2315c2004d05b7305c7ea3248d074ea53f12",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.permessi-simbolici": {
+    "impronta": "f2e18f6d989219d379dfa0b25557d1b179fc0237b12a4e8d3e2bfc0c6000ddc8",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.chmod-x": {
+    "impronta": "2e433cf25f874c48c2aea41f3f0a0ff6ed71e380d82ee8db1e2efafb59db9ece",
+    "stato": "eseguito",
+    "uscita": "eseguibile\nciao",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.permessi-leggi": {
+    "impronta": "c484123f1903d76c239b9fdf384e1133143b3b32bdef667a6727130f236a3094",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.umask": {
+    "impronta": "92e6cea5c47ffb9a99614c6dc589979ebba06662c2962378d6626e89edffce05",
+    "stato": "eseguito",
+    "uscita": "0077",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.chmod-r": {
+    "impronta": "6a1a8f8a5d9b16c3574e40807c6a927a0359b56d6edc2149290b5c2e7138af5e",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tar-crea": {
+    "impronta": "546f7a195c01c3b6db4c57530d8154d0fe3bb9d8792246dc2127a844906f31d3",
+    "stato": "eseguito",
+    "uscita": "progetto.tar.gz",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tar-estrai": {
+    "impronta": "03af6bd6447757b01695a8308e31e9b3749e989a6510916a3c8272fb44844048",
+    "stato": "eseguito",
+    "uscita": "ripristino/progetto/leggimi.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.tar-elenca": {
+    "impronta": "bd7730ef44df4aa4cac5b4c95d70b7396dea90c00db2e5f5c3e91da289d48872",
+    "stato": "eseguito",
+    "uscita": "progetto/\nprogetto/leggimi.txt\nprogetto/src/\nprogetto/src/app.sh",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.gzip": {
+    "impronta": "5f83024194310f8b97226e1391076ac125cd199e234944a64da6510d3334283d",
+    "stato": "eseguito",
+    "uscita": "registro.log\nregistro.log.gz\nriga uno\nriga due",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.variabile-ambiente": {
+    "impronta": "e7b9a35380b319c10088e829d5ed449d44eef319d2c65fe340b753dcaf014aa2",
+    "stato": "eseguito",
+    "uscita": "prontuario\nnon impostata\nHOME è impostata",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.env-comando": {
+    "impronta": "5af97b99df0bf2c2ebd05cca0a3c03c47237a2944333e5338dd51fe6e38a6516",
+    "stato": "eseguito",
+    "uscita": "dentro: demo\nfuori: [vuota]\ncon env: it",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.path": {
+    "impronta": "e1d5c3cdefb741f7155300d6b0a3e492b72e530a6aff2e37deb9c93ba06a8876",
+    "stato": "eseguito",
+    "uscita": "Ciao dal mio comando",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.type": {
+    "impronta": "db62e93bbb4734117df4141e8cabc71f3b3e69c0e65c7b6d8afd7f50a7419ff8",
+    "stato": "eseguito",
+    "uscita": "builtin\nfile\nbash è installato\nnon trovato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.alias": {
+    "impronta": "74a8dacaddd9b928f3f8fc6b4dad92de190bc832ccf5590309084e90ca09f8ee",
+    "stato": "eseguito",
+    "uscita": "note.txt\nrubrica.csv",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.bashrc": {
+    "impronta": "e505225cd5345357d61cab521ad949e08457a789b8d9a128c51322ff904af788",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.history": {
+    "impronta": "8882d0ad429ad41820e450b87135ac9b35a89fe0ead6757e1a2ba7a42c340efb",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.guida": {
+    "impronta": "2a4d403b31307c4d472f988feb0409af279e5ad536d2fc3fcb5e4cc9a0a04031",
+    "stato": "eseguito",
+    "uscita": "pwd: pwd [-LPW]\nUsage: ls [OPTION]... [FILE]...",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.uname": {
+    "impronta": "be908239c9764e99f7664788d68ab092593ebf608c71e35ba822ad4e07504d87",
+    "stato": "eseguito",
+    "uscita": "Windows (Git Bash)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.togli-prefisso": {
+    "impronta": "37edc036baa51180bd4dae48a33f78ffeee8eb3d379a49be8176da891b9b380e",
+    "stato": "eseguito",
+    "uscita": "2027-maggio.csv\n2027-maggio.csv\nmaggio.csv",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.togli-suffisso": {
+    "impronta": "2ea338edc0dcca78b2ed215d376a6d3e3adbc83f716c2891e2b00b81500c068b",
+    "stato": "eseguito",
+    "uscita": "report-2027\nreport",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.estensione": {
+    "impronta": "b38ae9fcb42618deba5a76f932a0e4bf8a0d07dbffe7310dfe62b0f5425fc80e",
+    "stato": "eseguito",
+    "uscita": "csv\ngz",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.senza-estensione": {
+    "impronta": "01225d92f70253ca8bd1f953919c45714e3ef20c99a9b679b506440a26dd27a9",
+    "stato": "eseguito",
+    "uscita": "archivio.tar\narchivio\narchivio.tar.zip",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.basename": {
+    "impronta": "bc18c73f0f60e3ae42b43c3b45ab534ec9d1b83eb9cfea9207691c6ee70b3bff",
+    "stato": "eseguito",
+    "uscita": "rubrica.csv\nrubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.dirname": {
+    "impronta": "4835820752094bc918a6964a4ecd5b84005b88c9baa921a688a9fd2415eccad1",
+    "stato": "eseguito",
+    "uscita": "/home/anna/progetti\n/home/anna",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sostituisci-variabile": {
+    "impronta": "b6711f0fac7c73b8b0e508b37ec9f9ea14a60206162a29192db5056684ea94a1",
+    "stato": "eseguito",
+    "uscita": "Torino, Roma, Milano\nTorino, Torino, Milano\nRoma;Roma;Milano",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.maiuscole-minuscole": {
+    "impronta": "27039e0fdec43bdba85e760b338b920959caf263305b4786739f413a2b7a2c11",
+    "stato": "eseguito",
+    "uscita": "ANNA BIANCHI\nanna bianchi\nAnna BIANCHI",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.sottostringa": {
+    "impronta": "6a785648e5390c1bc1c5c5cbc3fdee3b3d3ebcdd6748be60439e9bb997d8cf94",
+    "stato": "eseguito",
+    "uscita": "Anna\nBianchi\nBianchi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.aritmetica": {
+    "impronta": "b4ffb7e07dd0fdef60ed9ea2af375eafaee08e51cb90b24deca031f2adc04a21",
+    "stato": "eseguito",
+    "uscita": "11\n3 2 1024",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.incrementa": {
+    "impronta": "b5da6d925add7b9648d2fc78503e4dec497ff81c35d2dd68ebe73249513409a1",
+    "stato": "eseguito",
+    "uscita": "10",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.decimali": {
+    "impronta": "647ee84af98f84b584a1928a65deb4d6e7603f904c941b18c0b32cc602374abe",
+    "stato": "eseguito",
+    "uscita": "3.33\nmedia: 11.1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.printf-testo": {
+    "impronta": "7b2d3baa2a4072b793afa44acde5a52d10c7346867e648e84932040f4e3d60f7",
+    "stato": "eseguito",
+    "uscita": "Anna ha 34 anni\nMarco ha 39 anni",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.printf-numeri": {
+    "impronta": "2aa9004faceece603765a3817e8be2ffac11e4158a8645013cea18e12f86a31b",
+    "stato": "eseguito",
+    "uscita": "00042|3.14|    Anna|Anna    |",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.casuale": {
+    "impronta": "72d9111db7dfadedec7a5c6e98403850f62ef3ad1148f77dfc1dfa6ae6004b7f",
+    "stato": "eseguito",
+    "uscita": "Dado: 6",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.data-oggi": {
+    "impronta": "44e4345aa19249cf28d87ba3defbf419556c0c139c34d3cc15cde65bb57bab7e",
+    "stato": "eseguito",
+    "uscita": "2026-12-05\n05/12/2026 alle 18:34",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "bash.data-aggiungi": {
+    "impronta": "73ca31245c98e7492a864f1e6808c7d05bddcf539b3aa3bf5e57a5c5d34fb537",
+    "stato": "eseguito",
+    "uscita": "2027-06-02\nMonday",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  }
+}

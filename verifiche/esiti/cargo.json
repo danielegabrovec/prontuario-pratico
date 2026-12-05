@@ -1,0 +1,419 @@
+{
+  "cargo.new": {
+    "impronta": "0cafe34001e6f9a3c24b6b4ce7a9fd5529e0c83cfdc26601641e4f13f054fb8f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.new-lib": {
+    "impronta": "38fee2689aa16babc104707e7457455b6d3b15554b687948fa130f8e2e375c63",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.init": {
+    "impronta": "54b12d47047ee35a716123adb50d751ac07219f66eed210668f56bed0af89219",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.package": {
+    "impronta": "d1bcbcd8d3f792953e00e4c90809d6ac05917d9998c3543aa4f62dd2d851440a",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.edition": {
+    "impronta": "c522671195a84f629a61aee0c969372feb9f7f4c226c35bc74a5f7d0e38af8e1",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.build": {
+    "impronta": "5132a8d3241ea0b4cf820b0a4107e6f0849c85dd3b93fcc0ccbe9be3eb45cf10",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.check": {
+    "impronta": "e7ec25e46ec0031c52aabc45213f857a734bdd6f54fc0849804bb01ad65fa3b0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.run": {
+    "impronta": "145314790be4e3df02c97a574cdb2b87e1c065f5fcd0e6d7c10cac328c72c6da",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.argomenti": {
+    "impronta": "ad0da52d89cbe2bc26dd1834755dd6c0524caa3ed351e76d37481d0fc776c905",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.release": {
+    "impronta": "cd3fc5b737c6ee76706b65a2eae2a8e495f450143e63817adbe1ae72c9e8d7ac",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.add": {
+    "impronta": "dd272b7f5b52b82bc3ef4b807ab65342015a012d4d678f02ccf94a90b7dbb49f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.add-feature": {
+    "impronta": "35ad82e2dc968b94abfdd85a29267fb6e8c97a6df8ee9d228926509b4583244e",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.add-dev": {
+    "impronta": "a63e07ae76a7baebc1afdbdd9cdd83f82c513df09cabb1a42ceaf68965db6484",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.remove": {
+    "impronta": "f1955c15db1a17ccfe5347af42092f247bfe4df4413c3578d0ae4460a9df7208",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.dependencies": {
+    "impronta": "29853bb99b9f0968599388213337e2ec4c81b0c0c37eeaacab96ab919cdb82ed",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.semver": {
+    "impronta": "14d14ed1db6bccabf4b36544f103b3873cc05af3424d421f62b164d8fc742f45",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.path-git": {
+    "impronta": "602660a22597ce360820866ed1a9a0a9abf5e8ba5479f8a85faa476ebff78aab",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.dipendenza-feature": {
+    "impronta": "1f45b531872b7e6dc235a15ec231ea933df6704fc1cae21e743450f210e15158",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.update": {
+    "impronta": "5c7731873a38f52c88f66a6987c36c178c9ba34513e6907d472ca1671348aae7",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.update-precise": {
+    "impronta": "ee173c917995eaa1fb134f7a35ddf605a5f34bea8aa796bb4013e84134e3af03",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.lock": {
+    "impronta": "8e40db0d3a7027494c6d396013a3224fb78b6879302bdaf07065a92417b06b83",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.tree": {
+    "impronta": "bb9583995f271b70003920f825345cdd0290f54eaaf83188bc7a623a5bd9aa69",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.tree-inverso": {
+    "impronta": "89e9a0ecbc3bc778c3a86ccfa0ec5a662243e5f4d349b2c433e7aefd243c5b96",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.profile-opt": {
+    "impronta": "4030ac1edf16368a13a56782da9f9b656fe70bd7a875814f8d29548034f3c015",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.profile-lto": {
+    "impronta": "216abac73f9c794b66ff4ac42b79630cf489ee91cf32aad13de4f8ad91315761",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.profile-strip": {
+    "impronta": "c17fbc4b2d25853cbf586a1638c67aebe50343aad4eb1b57eaca119346a10a3e",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.profile-dev": {
+    "impronta": "ef1428546af93a52737beb7d892e3e5305f19e4398bf67944fc61079b765f464",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.profile-personalizzato": {
+    "impronta": "e655db634fcba6f4bc897d380cee33c7d1b00fccc3a0247565a23794ac83f98e",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.features": {
+    "impronta": "db5fcc8433e1a6ca1335512a080561fe85a28200bee27eb24b86ebf2d040df3e",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.cfg-feature": {
+    "impronta": "579c0060253ea71096f09bd41396c38413c2692c3cb468adc0021c74a0879bc2",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "cargo.features-opzionali": {
+    "impronta": "ddfcf8bc9854abc54c83f016664bc9c93c1c69fee4328f7c379a317772396073",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.features-cli": {
+    "impronta": "5aeb59ca907171de4afca87a51eb1afc74fd7b59cf93be028b58ecadf539d6d0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.cfg-piattaforma": {
+    "impronta": "d56c0e46308ed02cdb6bd5b34ac091af33a21dfa67f436d25660b1fff5af9244",
+    "stato": "eseguito",
+    "uscita": "%APPDATA%\\rubrica",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "cargo.cfg-macro": {
+    "impronta": "c66e2c051cba14fcc8230afb4ed3d79735c167ce544144cf095b998dc2a7a91d",
+    "stato": "eseguito",
+    "uscita": "Build di debug\nA 64 bit: true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "cargo.dipendenze-piattaforma": {
+    "impronta": "85bc48a65256a6886941a66e6972aee6f357ea1e888231667415399eb598fd8a",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.test": {
+    "impronta": "6f0d97e0364ba466a5bbf91c2d73e7de85a32201f92ee36fa40a53cc473d0b68",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.test-filtro": {
+    "impronta": "62213f5347ba92e4ac5b82137ffb407384703fd94a5e85e84af5fb7a5a095725",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.nocapture": {
+    "impronta": "1c895db3133274a61b118945f0972fb84eac2e2e53111c124d544f26ffc58024",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.test-threads": {
+    "impronta": "e6cd7832501757af0fbc633f174311a7a32bc95caaf99041db961e958455946d",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.test-ignored": {
+    "impronta": "e8a07b1bfe8573f756cfa61104164cc1e0a9b7c88e8f39a5aae51ac58efbb546",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.test-unitario": {
+    "impronta": "9a4495abded86e0720f9627cf2edf7d04d3b9b06b13166fbdddc4ac25733945d",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "cargo.test-selezione": {
+    "impronta": "a9a4837a023d93481a086de0e9414eed25404dd33e8e4eda0fa435cbda0c6851",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.bench": {
+    "impronta": "a47eccfaa8497f7cc6b689e5e3d2e69e8a050235a3d8e1b9dcde1b0aaac02332",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.workspace-toml": {
+    "impronta": "c47866c298b56f6ec3723aecf42d29ffcf853821c46bcd85cb9e020f1465a2db",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.workspace-package": {
+    "impronta": "2122d109baae77b131734bae8876f1b3804b10ef09245e2b915a57160a26e25b",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.workspace-dependencies": {
+    "impronta": "fa67f6d0420ebc27f700c5e18afec21304252f493b086051da7a9f283197064f",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.workspace-dipendenza": {
+    "impronta": "0df1a7e9b7f656c2b91d9c6fe05e94db67b9d72067d06b862d7b96090954064e",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.run-p": {
+    "impronta": "a88888be640138ed9f7f7b6a97baf2eb35ff31e9b9e1572fe81cb63a3dc1ca76",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.workspace-tutti": {
+    "impronta": "91deb698e868f587338bcd9ada6a759b412644b08459a450370a4404d44eeea8",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.default-members": {
+    "impronta": "6a6379910776b4dbadf59b4c64402bbbf1b64005b1b038d43021bbf71cf0e291",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.fmt": {
+    "impronta": "0a68be5f398c2b6b9ba6955651df16de39a1cab36ca4ab7729733c24175aab8e",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.fmt-check": {
+    "impronta": "596dc067bc71fc8923061c8663b5ad6d2539ce4573f87c70b43ac9efa4b494e6",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.clippy": {
+    "impronta": "ebb11e1220291c9a7972c5867c4c5662b62dacba9c66fc3f32953dafe9ef85cd",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.clippy-deny": {
+    "impronta": "9013ce81f2cacd2696ee63b0cdc8eeaad258e426f5bba00c397376a71323fed0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.fix": {
+    "impronta": "2e7458f49c960760f5d64a26a38a83cb6dbe116a9db88903892d036d0384e3f3",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.doc": {
+    "impronta": "b618db399eb7d308d1b31626fdcc38e181bd842e84483aa5b512d86d2be699cc",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.metadati": {
+    "impronta": "c92e6a045341f3454fb135b6438bba207ca02c69f80cc54363bb7e4d11f8eb5a",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.package-list": {
+    "impronta": "8b0b6890f81e42092908d038415bde1fa9e2d26d0782baaf1fa2db7658469ac5",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cargo.include-exclude": {
+    "impronta": "ef5446f946da1c6372b198f5e2f4c55c4e60d5eed79dcbdc39e0365b07e28fc0",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  }
+}

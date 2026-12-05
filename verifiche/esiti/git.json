@@ -1,0 +1,1266 @@
+{
+  "git.ricetta-annulla-commit": {
+    "impronta": "c6b89934528fa0b9f75c254647001f9b7350271b1be140009c5c457fff36b06a",
+    "stato": "eseguito",
+    "uscita": "M  rubrica.txt\nAggiunge Marco alla rubrica\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-rinomina-ramo": {
+    "impronta": "89a7001fa5b916360b8d853ef8d6d180a8576f44756c79384b4998dff8c9696b",
+    "stato": "eseguito",
+    "uscita": "refs/heads/main\nrefs/heads/ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-recupera-file": {
+    "impronta": "55063895c60fc557c029e65b658db96747a45a323432520d6db881c243b58180",
+    "stato": "eseguito",
+    "uscita": "Marco Conti\n?? contatti.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-unisci-3-commit": {
+    "impronta": "41613262b39f183939153186f127b0fe577a58211d94bf3e431711c9c2e449de",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco, Giulia e Luca\nAggiunge Anna\nGiulia.txt\nLuca.txt\nMarco.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-chi-ha-cambiato": {
+    "impronta": "1e22c645d6872a8e746fc3796d16d2154c7c8ed915a075ae9f05118bde7046a7",
+    "stato": "eseguito",
+    "uscita": "author Marco Conti\nsummary Aggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-file-per-errore": {
+    "impronta": "819c1cb93f567656f7871fc745c460a57b152a6b1504231b714ba928b96c8de8",
+    "stato": "eseguito",
+    "uscita": ".gitignore\nrubrica.txt\nil file è ancora sul disco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-commit-altro-ramo": {
+    "impronta": "ae1498d14c6c096460adc533cc1bf643a0e88ab97ead8406206c215a6ac5acd2",
+    "stato": "eseguito",
+    "uscita": "ricerca:\nAggiunge Marco\nAggiunge Anna\nmain:\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-ripartire-pulito": {
+    "impronta": "489db76f2d9300698cc5a002e4a37da33a66c35dfe71adaa1b62acf466b1ff2c",
+    "stato": "eseguito",
+    "uscita": "0\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-correggi-messaggio": {
+    "impronta": "96e709b1fe1d1e58d569889235257b89b0954653767de8e768bd1217b4a65b10",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Anna alla rubrica",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-lavoro-a-meta": {
+    "impronta": "01db368d6221937e7c19ff5190d81ee6fc34e76be267b659ea03f656d09034ed",
+    "stato": "eseguito",
+    "uscita": " M rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-commit-perso": {
+    "impronta": "7aa6a53922aac663bfd4fb1151e33406bdecbe742481c4d3ddbf4764e4038fde",
+    "stato": "eseguito",
+    "uscita": "HEAD@{0} reset: moving to HEAD~1\nHEAD@{1} commit: Aggiunge Marco\nHEAD@{2} commit (initial): Aggiunge Anna\nAggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-aggiorna-ramo": {
+    "impronta": "98ab80753169da37616ac225311e41b837ce7c5790f98b647fd97f7f4e308ce8",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Giulia\nAggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-annulla-pubblicato": {
+    "impronta": "0e05c7e42feaa8e5f3a822051a86047ef2053332b2007516534c4a681f2bb268",
+    "stato": "eseguito",
+    "uscita": "Revert \"Aggiunge Marco\"\nAggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-trova-bug": {
+    "impronta": "d60c9cbe898e4be7b964cc88510c8c318f487f6ce6c385124f379e560c30d470",
+    "stato": "eseguito",
+    "uscita": "Primo commit difettoso: Versione 3",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-collega-remoto": {
+    "impronta": "7265202a1350d6b5a98a8be371693f093f3188e2da29b58284957e6800394010",
+    "stato": "eseguito",
+    "uscita": "origin/main\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ricetta-risolvi-conflitto": {
+    "impronta": "c339b43f5ec1e6de3004cad8eee80e22c715a67e5b80052469eb47490e92a917",
+    "stato": "eseguito",
+    "uscita": "UU rubrica.txt\n0\nRisolve il conflitto\nCorregge il telefono di Anna\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.init": {
+    "impronta": "926baff46968ed50e3289c92546b435e4f78ce415637e320c0fa4c68028cdb4b",
+    "stato": "eseguito",
+    "uscita": "main\n.\n..\n.git",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.init-ramo": {
+    "impronta": "13a50c47f359e43235121c57081b8398928ac65e7d0084d0efb4e1cb92cef892",
+    "stato": "eseguito",
+    "uscita": "sviluppo",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.clone": {
+    "impronta": "48f069ec0d7dee31169349a5f3c1bd59d05895389c6bedf8f2e6550538fb7d57",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Anna\norigin\t<tmp>/remoto.git (fetch)\norigin\t<tmp>/remoto.git (push)",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.config-utente": {
+    "impronta": "7e4813278ff47bbdc0399ed4115e89c71467e2391a2c7564e4a39229f8f8d4eb",
+    "stato": "eseguito",
+    "uscita": "Marco Conti <marco@example.com>",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.config-ramo-iniziale": {
+    "impronta": "567ed75cd6159bc08a28dc818b4cb78b0700212ee16c0266790483b19fd74fd1",
+    "stato": "eseguito",
+    "uscita": "principale",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.versione": {
+    "impronta": "dd4f994f63cf3de053bc5401da093ce466c6b3f2d45a1f1d3b4d3e79e235701e",
+    "stato": "eseguito",
+    "uscita": "git version 2.56.1.windows.1",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.add": {
+    "impronta": "59cb7e47a9cd14e37dd29dc8fe48d19bcd86d4ba217f8d9ceab7b3e1d18a339c",
+    "stato": "eseguito",
+    "uscita": "A  rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.add-tutto": {
+    "impronta": "0aff3484cf267356f51299572ed12e7d14fd5fa5f6221174cd251d1ceb5922c1",
+    "stato": "eseguito",
+    "uscita": "A  contatti.txt\nA  note/idee.txt\nA  rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.add-u": {
+    "impronta": "cd114d505b562d11b9df99b3ee8b38acd4af7854e9801fdaa4b5a97b23ef40d8",
+    "stato": "eseguito",
+    "uscita": "M  rubrica.txt\n?? bozza.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.add-p": {
+    "impronta": "df32c0f8ef3ea399e1454de85661ed19319d1ef8e1d40256afd41edd02ba6111",
+    "stato": "eseguito",
+    "uscita": "MM numeri.txt\n-1\n+uno",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.commit": {
+    "impronta": "c305fa40dfc928a3bb6f69d96895a3920e69cc92e0ea10bcd5500a5e4316e35f",
+    "stato": "eseguito",
+    "uscita": "[main (root-commit) edf18c0] Aggiunge Anna alla rubrica\n 1 file changed, 1 insertion(+)\n create mode 100644 rubrica.txt\nAggiunge Anna alla rubrica",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.commit-am": {
+    "impronta": "5d6e39b7ccb4edee5b2420d437625b399ee9e13564bdce8d1a1e86db58d88a3d",
+    "stato": "eseguito",
+    "uscita": "?? bozza.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.amend": {
+    "impronta": "1f783856ef9880c9f705bb2940291bee2b91a90a7765f34bc7dc48470ab0f919",
+    "stato": "eseguito",
+    "uscita": "Aggiunge i contatti\n\ncontatti.txt\nrubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rm": {
+    "impronta": "1b6300c0b7bd2acd2f415b85c7db3a56a199b4db38f7745a7d4c30a620983d20",
+    "stato": "eseguito",
+    "uscita": "rm 'vecchio.txt'\nD  vecchio.txt\nrubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.mv": {
+    "impronta": "2d4d8a51e3d04d7b70be31e5f34f8f0bba3e284c2d71a2772314818ffb615e7f",
+    "stato": "eseguito",
+    "uscita": "R  rubrica.txt -> contatti.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.messaggio-commit": {
+    "impronta": "0fd034fde7ebc8ed8b5d101954c482055a8e00cb6e308212ab21355a22fd5371",
+    "stato": "eseguito",
+    "uscita": "Aggiunge la ricerca per cognome\n\nIgnora maiuscole e minuscole. Prima si poteva cercare solo per nome.",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.commit-vuoto": {
+    "impronta": "9cfddcc1aa4db8eae953d49acfb5a5edb6c1a5537036024674513ff98c6b7983",
+    "stato": "eseguito",
+    "uscita": "Riavvia la build\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.status": {
+    "impronta": "9ba552d771b79a27dcbef5f8d0e85dda6dd2f382395f8e7aae4b1ead75af9137",
+    "stato": "eseguito",
+    "uscita": "On branch main\nChanges to be committed:\n  (use \"git restore --staged <file>...\" to unstage)\n\tnew file:   contatti.txt\n\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   rubrica.txt\n\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\tbozza.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.status-breve": {
+    "impronta": "892be6dd5d03ef57dba33df3d3a225abdcdf71ba46acb0f65b98c40cb878b2ea",
+    "stato": "eseguito",
+    "uscita": "A  contatti.txt\n M rubrica.txt\n?? bozza.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.diff": {
+    "impronta": "5f144ea06dcf2889f7919cc7cf5c7d9e93066b9d18988996bf31d3aa2911f16b",
+    "stato": "eseguito",
+    "uscita": "diff --git a/rubrica.txt b/rubrica.txt\nindex 74e1786..3a0b358 100644\n--- a/rubrica.txt\n+++ b/rubrica.txt\n@@ -1 +1,2 @@\n Anna Bianchi\n+Marco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.diff-staged": {
+    "impronta": "299b8649a23e11a0a5f3ce37fe9effd038f68f7fa21bfeb135c22926076ad578",
+    "stato": "eseguito",
+    "uscita": "diff --git a/rubrica.txt b/rubrica.txt\nindex 74e1786..3a0b358 100644\n--- a/rubrica.txt\n+++ b/rubrica.txt\n@@ -1 +1,2 @@\n Anna Bianchi\n+Marco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.diff-commit": {
+    "impronta": "1fa8934fcf0f3823c29d6d7573766dda7b65dbc3f5265fdf46b16a4daf437035",
+    "stato": "eseguito",
+    "uscita": "A\tcontatti.txt\nM\trubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-oneline": {
+    "impronta": "098c6a0d2e20bf10d384e1fc3abf06337ac6129dd97e7ea8f747ce31cf351d06",
+    "stato": "eseguito",
+    "uscita": "2b2ae58 Aggiunge Giulia\n120c745 Aggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-grafo": {
+    "impronta": "7cc553bb5967ab8dfa12fc4f3b08ced486ec084bf8a14bbc833b64ff14de234c",
+    "stato": "eseguito",
+    "uscita": "*   3c22341 (HEAD -> main) Merge branch 'prova'\n|\\\n| * f8b3084 (prova) Aggiunge b\n* | 4c4b8af Aggiunge c\n|/\n* 3f9f616 Primo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.show": {
+    "impronta": "1149ffee7dfaf60e7e4180d646c401e26ded270074cd3d8dce806af7aaa582fd",
+    "stato": "eseguito",
+    "uscita": "commit 120c7453fa520e27371bd426681839f037325e27\nAuthor: Anna Bianchi <anna@example.com>\nDate:   Mon May 3 10:00:00 2027 +0200\n\n    Aggiunge Marco\n\ndiff --git a/rubrica.txt b/rubrica.txt\nindex 74e1786..3a0b358 100644\n--- a/rubrica.txt\n+++ b/rubrica.txt\n@@ -1 +1,2 @@\n Anna Bianchi\n+Marco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-p": {
+    "impronta": "21eba4eae2a2fea6c14541e0a0f47608365c6e875dc9b5be85a5cabfc27dcd61",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco\n\ndiff --git a/rubrica.txt b/rubrica.txt\nindex 74e1786..3a0b358 100644\n--- a/rubrica.txt\n+++ b/rubrica.txt\n@@ -1 +1,2 @@\n Anna Bianchi\n+Marco Conti\nAggiunge Anna\n\ndiff --git a/rubrica.txt b/rubrica.txt\nnew file mode 100644\nindex 0000000..74e1786\n--- /dev/null\n+++ b/rubrica.txt\n@@ -0,0 +1 @@\n+Anna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-file": {
+    "impronta": "ebfc9482964ba9452bd0909044863db41d65ac8d0c6db78f32d1708b83e062cd",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco\nAggiunge i file",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.shortlog": {
+    "impronta": "de7e804531570de88f61046bc3a6fb886f6c76ffdb202ca7a8fb0d6f814f6e9a",
+    "stato": "eseguito",
+    "uscita": "     2\tAnna Bianchi\n     1\tMarco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-formato": {
+    "impronta": "c86de9f4aa253db6d10f6108832e07831d05aa0339f29761be96edfd143fe9f1",
+    "stato": "eseguito",
+    "uscita": "Marco Conti: Aggiunge Marco\nAnna Bianchi: Aggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.restore": {
+    "impronta": "5f63e24812cfb46bc9dcb53381bfcdb36c5e2ee727d72c7b0a237ba859ce6060",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.restore-staged": {
+    "impronta": "32d5cb3478e9de355539d9f8be1243244a7b5c9c4e48b2a6aafa7c5a8ac8f295",
+    "stato": "eseguito",
+    "uscita": " M rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.restore-source": {
+    "impronta": "7092d39102a8df3a3289a36566728664e8651959dfe0dd8f94f487de3d5f0b64",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\n M rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.reset-soft": {
+    "impronta": "d89f080144ac03fb6451d8d1d19fcf6ccabae810d8d5f97d5f6cb709ed3365d7",
+    "stato": "eseguito",
+    "uscita": "M  rubrica.txt\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.reset-mixed": {
+    "impronta": "03e721f20cf538c5edfaad357f9ff8c1b2ac78a8b4d6aef6753876750f202594",
+    "stato": "eseguito",
+    "uscita": " M rubrica.txt\nAnna Bianchi\nMarco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.reset-hard": {
+    "impronta": "6979ed5260f213200ab19802b6bbe6d2797d14aae3072e4235d712373800086b",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.reset-modi": {
+    "impronta": "789267b54654265900794a39cdc9c80f107c6ac189614fb2be8de16411ee33a2",
+    "stato": "eseguito",
+    "uscita": "--soft: M  rubrica.txt\n--mixed:  M rubrica.txt\n--hard:",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.revert": {
+    "impronta": "c6c2887049ab8362330bf84bf3c991c0f498c57c1327cdab18be53f78086fc7e",
+    "stato": "eseguito",
+    "uscita": "Revert \"Aggiunge Marco\"\nAggiunge Marco\nAggiunge Anna\nAnna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.revert-merge": {
+    "impronta": "465c6da3c58de91372d1547d6d347691724086466e96f3cbdbb4952b5fdce2e8",
+    "stato": "eseguito",
+    "uscita": "a.txt\nRevert \"Merge branch 'prova'\"",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.clean-n": {
+    "impronta": "42b582461c0fd02cf6ca87e7c4414eb1315dd72d1f27a9432b9731ea86f20a61",
+    "stato": "eseguito",
+    "uscita": "Would remove appunti.tmp\nWould remove bozza.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.clean-f": {
+    "impronta": "2594e3df96a01723392ccf5620d5aa5aa419bdd319c7cf6a0dc7f3deaadc6026",
+    "stato": "eseguito",
+    "uscita": "Removing bozza.txt\nRemoving temp/\nrubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.reflog": {
+    "impronta": "33c42b25fc51c3f31086df676d7700eea177a92c6cb1593cf87e8db39e5f18d6",
+    "stato": "eseguito",
+    "uscita": "34bc657 HEAD@{0}: reset: moving to HEAD~1\n120c745 HEAD@{1}: commit: Aggiunge Marco\n34bc657 HEAD@{2}: commit (initial): Aggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.reflog-recupera": {
+    "impronta": "be4382a6702e7afd6dc2de70a1fd85e49c5c037d3d9d0ee9259eb3646dea2a37",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch": {
+    "impronta": "d7206f1e8474fdb8d88506db190d84f9697673344ae8e15030344e8c48a7d926",
+    "stato": "eseguito",
+    "uscita": "* main\n  prova\n  ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-crea": {
+    "impronta": "c44a8559b360bd46de96a377a53311c074c8910aa5667446072700bdea36a770",
+    "stato": "eseguito",
+    "uscita": "* main\n  prova\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.switch-c": {
+    "impronta": "96ad642a3e7c1de80853b34cc671de034a11274b86be8c8fa656e6be72d34ae2",
+    "stato": "eseguito",
+    "uscita": "Switched to a new branch 'ricerca'\nricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.switch": {
+    "impronta": "dccf3d435a2de6ff2b27222a2b0bf8cd31d077b43bec0957205e2e2648d9d27a",
+    "stato": "eseguito",
+    "uscita": "Switched to branch 'main'\nAnna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.switch-precedente": {
+    "impronta": "c05ffde990d7da9ec678518815482456a050b312eafd0873baad6a2edda81415",
+    "stato": "eseguito",
+    "uscita": "main",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-corrente": {
+    "impronta": "12d6c00d22de6b3701a7d3bf4a9fd9e31af1b4683eb9a2a268eb922ca5e9c627",
+    "stato": "eseguito",
+    "uscita": "ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-d": {
+    "impronta": "7da81a9cf85e5c598ebae1d265b5b7f9ca416f18e4ca8199710b27a31880e5c4",
+    "stato": "eseguito",
+    "uscita": "Deleted branch ricerca (was 120c745).\n* main",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-d-forza": {
+    "impronta": "4fa5bc40ac7aeb9b29d19b1355872d43c50686f062a03fbb7575f7df0c234a54",
+    "stato": "eseguito",
+    "uscita": "Deleted branch esperimento (was c3839c2).\n* main",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-m": {
+    "impronta": "87570d2e87045323f427787b3a143d3a7c400f7a950a352a42a36f20c6c68ed6",
+    "stato": "eseguito",
+    "uscita": "* main\n  ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-merged": {
+    "impronta": "44b690ae8ba0a278c2a231265daaf048d2da858fa7a3dffcc40380e4a5915e23",
+    "stato": "eseguito",
+    "uscita": "* main\n  ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.switch-detach": {
+    "impronta": "1f4001d3f3142bf345c8845bbe714178585aeae990f402f79c05f18a5a314841",
+    "stato": "eseguito",
+    "uscita": "HEAD\nAnna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-a": {
+    "impronta": "cab8eb2ed8468d542c6c6ca3d4bd9b996476d1f1255a32ce67e51377c10a908f",
+    "stato": "eseguito",
+    "uscita": "* main\n  remotes/origin/main",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.branch-tracking": {
+    "impronta": "e7a77fbd8d8510fe2e6059f39c02fa255584f844468f14bc45f09781cd77be2c",
+    "stato": "eseguito",
+    "uscita": "* main 120c745 [origin/main: ahead 1] Aggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge": {
+    "impronta": "7723f109979c88f2d961c174759bdfbdaddad1215600a77550d315a4497de178",
+    "stato": "eseguito",
+    "uscita": "Merge made by the 'ort' strategy.\n b.txt | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 b.txt\nMerge branch 'ricerca'\nAggiunge c\nAggiunge b\nPrimo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge-ff": {
+    "impronta": "cafb710e59169feb1b631205742d635fc9857aab5734fa20c359a626e5152285",
+    "stato": "eseguito",
+    "uscita": "Updating 3f9f616..f8b3084\nFast-forward\n b.txt | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 b.txt\nAggiunge b\nPrimo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge-no-ff": {
+    "impronta": "70b9b045de97ca37e0cdf1157ed4907105c3874acc2680272e23fda8c2264add",
+    "stato": "eseguito",
+    "uscita": "Merge branch 'ricerca'\nPrimo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge-squash": {
+    "impronta": "54b872a63f94533a48706efbcca6c9b654b396dc62c7a63ef1df07ed484dd3d3",
+    "stato": "eseguito",
+    "uscita": "Aggiunge la ricerca\nPrimo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge-abort": {
+    "impronta": "083792f4f49632471a7bc04970c2d74b1f02b372cf4b85b335537cc751b4b831",
+    "stato": "eseguito",
+    "uscita": "Auto-merging rubrica.txt\nCONFLICT (content): Merge conflict in rubrica.txt\nAutomatic merge failed; fix conflicts and then commit the result.\nAnna Bianchi: 333 000 0103",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase": {
+    "impronta": "975a5472e979e72fe3d98e198dfc075eba82e3a98065ff005be639c9d8f77504",
+    "stato": "eseguito",
+    "uscita": "Aggiunge b\nAggiunge c\nPrimo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-onto": {
+    "impronta": "c47c142317f5cc6af550bdc2db039ced281f1b72dddede75c2c1d4fb9288c574",
+    "stato": "eseguito",
+    "uscita": "Aggiunge b\nPrimo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-continue": {
+    "impronta": "e8053ca1daa68acf19216e186a98e27f3f3f4dff95feac85e2511aa284f6e149",
+    "stato": "eseguito",
+    "uscita": "Cambia il telefono di Anna\nCorregge il telefono di Anna\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.cherry-pick": {
+    "impronta": "4ede5fa4e8598cbad2744ba86706b93d14c776ee9072f7d18845825ab92cf693",
+    "stato": "eseguito",
+    "uscita": "Aggiunge c\nPrimo commit\na.txt\nc.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge-base": {
+    "impronta": "e2c0e14aa05aa4945edf5033624db4b6c72c28c1ed4337507d7331f06350265d",
+    "stato": "eseguito",
+    "uscita": "Primo commit",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.conflitto-aspetto": {
+    "impronta": "d5a1effadd4f5948da9b754b58e4c46d1dcd9f5611e735bcd7550b8b5b387c33",
+    "stato": "eseguito",
+    "uscita": "<<<<<<< HEAD\nAnna Bianchi: 333 000 0103\n=======\nAnna Bianchi: 333 000 0102\n>>>>>>> ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.conflitto-risolvi": {
+    "impronta": "ef76311b98d8534e948239b5986a0fd3f4ac5ec03918e6f64cdd3e8d2fdb737f",
+    "stato": "eseguito",
+    "uscita": "Risolve il conflitto sul telefono\nCorregge il telefono di Anna\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.conflitto-elenco": {
+    "impronta": "8296158991f1c4c5e8c058771dc8409a8b95d71b591e4cbbd78f4286a64a90e3",
+    "stato": "eseguito",
+    "uscita": "A  note.txt\nUU rubrica.txt\nrubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.conflitto-ours-theirs": {
+    "impronta": "d80f4d67748265a2bcb84fc8144a6a48bb3975c3ee231527bd67bd9147eabdb1",
+    "stato": "eseguito",
+    "uscita": "Updated 1 path from the index\nAnna Bianchi: 333 000 0102",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.conflitto-stadi": {
+    "impronta": "a5c67a12018e603dbeb0931e66a8b00d602e27debe58e7a1b23b6b461038b064",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi: 333 000 0101\nAnna Bianchi: 333 000 0103\nAnna Bianchi: 333 000 0102",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.conflitto-stile": {
+    "impronta": "31230e99ff7fc0ae2393803b2450e677264078d70e978dcf25c9295e8b7e1c9a",
+    "stato": "eseguito",
+    "uscita": "<<<<<<<\n|||||||\n=======\n>>>>>>>",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rerere": {
+    "impronta": "dedeac2409261c17b50ca80d0c6871aa6e7da4a5b7c49c26fcabd8c6db8b955f",
+    "stato": "eseguito",
+    "uscita": "Resolved 'rubrica.txt' using previous resolution.\nAnna Bianchi: 333 000 0104",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.merge-strategia-x": {
+    "impronta": "32a76984a0dd3a627207545be91bcc00d574b81df1413609db6b74f46e489066",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi: 333 000 0102",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.remote-add": {
+    "impronta": "a32e7a568813464859b76a3ba446526b8f7c3c0caf0c2beeff653c9005320e6c",
+    "stato": "eseguito",
+    "uscita": "origin",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.remote-v": {
+    "impronta": "a146c8b3932aa210b3017dcc4eddd7ba140679304d472cd93c59e418f8679b54",
+    "stato": "eseguito",
+    "uscita": "origin\t<tmp>/remoto.git (fetch)\norigin\t<tmp>/remoto.git (push)",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.remote-set-url": {
+    "impronta": "29f88fdb2022368bc32e72fa80d9119eb4c501a876b4b6bb40064644c2f06beb",
+    "stato": "eseguito",
+    "uscita": "../altro.git",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.fetch": {
+    "impronta": "50521ff7b758aaf7aae80903874647aec636b92e942b4c00e1873cbb234fed9d",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.pull": {
+    "impronta": "da14401a9b15fad10a7bd977f43116010e88a896dcaec24386c4ce30c9684f61",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.pull-rebase": {
+    "impronta": "a60570cd92cd180ee69c59de59c37c5a25ca56981fc39b8fb71d779456ba4215",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Giulia\nAggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.pull-ff-only": {
+    "impronta": "8424d59194815b72d47f728c50a8cd9009d6810d784c7fdb48dec8888c3d2aca",
+    "stato": "eseguito",
+    "uscita": "fatal: Not possible to fast-forward, aborting.",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.push": {
+    "impronta": "f8f0b9ffabc56a46e3168247903fb955ee183c1e229b047ebd5f452186ee44ae",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.push-u": {
+    "impronta": "08ce302dd3872c91baef9f063dcd0e82a6236e0c36a9a84d89ca9f8657cfe76c",
+    "stato": "eseguito",
+    "uscita": "origin/ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.push-force-with-lease": {
+    "impronta": "2888fc77a263c86388ca10b6b200872e3db5dfc5271631de3c0bb5b58e4a9ad3",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rami-remoti": {
+    "impronta": "6cf3a784e6a6b403cd95e34e734a01844aebee79282ecc63fdad40c24e76c1ad",
+    "stato": "eseguito",
+    "uscita": "ricerca\norigin/ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.remote-prune": {
+    "impronta": "0c70c007a492fd2627bab2e98e2ad9798ade366d8f05e8bc5634000fc0c7ec61",
+    "stato": "eseguito",
+    "uscita": "  origin/main\n  origin/ricerca\n  origin/main",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.push-delete": {
+    "impronta": "12b75b83e40d477433fbc4c51e81af588d5d007627cc02a9ef409a35cea491dc",
+    "stato": "eseguito",
+    "uscita": "* main",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash": {
+    "impronta": "2435f135f4bb9ba3fc1168c212ec0169541658c4b91d975d76ac932142d0262b",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-m": {
+    "impronta": "74e1307e74bb7281c9dfbb5c72dd548bb0ce73f2086be0b708993ea2add3f216",
+    "stato": "eseguito",
+    "uscita": "stash@{0}: On main: ricerca a metà",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-u": {
+    "impronta": "d1e6064f0aadfe5b18483779bc035bbf1d086a42177e2f7b5d98d8d1871285f9",
+    "stato": "eseguito",
+    "uscita": "rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-list": {
+    "impronta": "f6ac53294193669a9a3c714f6a44d63fe6fe19dae8b266b550c6c1045dfecd13",
+    "stato": "eseguito",
+    "uscita": "stash@{0}: On main: seconda\nstash@{1}: On main: prima",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-pop": {
+    "impronta": "cb9cb8aac4b0b75d86b4ab92bdff9e4c1f3a8dde1ec67ac0f3f75c25230721d7",
+    "stato": "eseguito",
+    "uscita": " M rubrica.txt\n0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-apply": {
+    "impronta": "f7f00604311f232e9d3f5c04483a3e84aca8d5909000e13962ed4938a1eff510",
+    "stato": "eseguito",
+    "uscita": " M rubrica.txt\nstash@{0}: On main: ricerca a metà",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-drop": {
+    "impronta": "93d34f91dc9d5abf0a92ad437f49753ce5cda7d98c622e53fcb1c9cdbb46cd67",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.stash-branch": {
+    "impronta": "034fab60c77766ca9e89832d467443565cd7ded0fb11f6c963ef3bd0fcb60bb8",
+    "stato": "eseguito",
+    "uscita": "ricerca\n M rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.tag": {
+    "impronta": "636655815e335bde67133031a006ccab34c5b98ff21731da890f05cff2d94246",
+    "stato": "eseguito",
+    "uscita": "v1.0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.tag-annotato": {
+    "impronta": "2dec88bb2c645298e134ec5b115565b44ca53c4f906ff05d9b5a8b2676355b54",
+    "stato": "eseguito",
+    "uscita": "tag\nv1.0            Prima versione",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.tag-list": {
+    "impronta": "1eda5f8710176faf6fe3b40c8d04b9ed46477c87313769f9fc8ac483033a6ea0",
+    "stato": "eseguito",
+    "uscita": "v1.0\nv1.1\nv2.0\nv1.1\nv1.0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.tag-commit": {
+    "impronta": "b69812ceea17b3d73e0e5cceaddf19b6da61dd3637e847651afab0a1d0cd5005",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.tag-push": {
+    "impronta": "4b4a621dd3397a5939312fb5845af5b92e5b6fd74c0d25fd1dbd7f7eff31180e",
+    "stato": "eseguito",
+    "uscita": "v1.0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.describe": {
+    "impronta": "afcca561a30669c22310ac3a401ead9532b926fa4253ddbc99811cb9ddb53eca",
+    "stato": "eseguito",
+    "uscita": "v1.0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.tag-d": {
+    "impronta": "1f4bed7dd543dd0c87dffd1c5d3930b3e0c16aa87d26a4c1cc3b286be0d24f47",
+    "stato": "eseguito",
+    "uscita": "Deleted tag 'v1.0' (was 34bc657)\n0",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-autore": {
+    "impronta": "d2af614e4679923095509250e40b528cfa764d4078883031de91360b042fc3ba",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-since": {
+    "impronta": "40296db97fe8e170d0c47fad79dfbb5ce5506dc69935e6fb0db2f6b6cbd537b6",
+    "stato": "eseguito",
+    "uscita": "Corregge il telefono di Giulia\nAggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-grep": {
+    "impronta": "ac041cb61a834b70d4870c542ecd26316bfad1d2fad8ab9d9528bd18aba0559e",
+    "stato": "eseguito",
+    "uscita": "Corregge il telefono di Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-s": {
+    "impronta": "fefd932369b048488e657864a72d3a7a50e55c249305a6397e0195e8dae57fd0",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Giulia",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.blame": {
+    "impronta": "8eebd07b109d240d52a53a89995b947d68949b661b5d93ed2d94dfa45b09fc1d",
+    "stato": "eseguito",
+    "uscita": "^34bc657 (Anna Bianchi 2027-05-03 1) Anna Bianchi\ncfefa9e9 (Marco Conti  2027-05-03 2) Marco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.blame-l": {
+    "impronta": "4c7bb0f9db35727e432d2b921d0341549d3639c00e883b7795c6742edaee4e0b",
+    "stato": "eseguito",
+    "uscita": "author Marco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.bisect": {
+    "impronta": "6a43c1a408b5c30f4a1fe79eed92f33cef4d8461357168f78c3d65d0bf348b8b",
+    "stato": "eseguito",
+    "uscita": "status: waiting for both 'good' and 'bad' commits\nstatus: waiting for 'good' commit(s), 'bad' commit known\nBisecting: 1 revision left to test after this (roughly 1 step)\n[ce5383d2e01833df530630295df78e6f943b7e1b] Versione 3",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.bisect-run": {
+    "impronta": "57f39da91303d208a7b807467df192f63657c03b163781538600c077831c79a1",
+    "stato": "eseguito",
+    "uscita": "Versione 3",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.show-file": {
+    "impronta": "ad0acd8f1b2d01295b90c0b836ed9026b14a7cf2e2e1ce73271c12679f65fa05",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-follow": {
+    "impronta": "992281965d792b85146e518b05bc1c6fcd61f9b998c13d2ae5b49ead87c44861",
+    "stato": "eseguito",
+    "uscita": "Rinomina la rubrica\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.grep": {
+    "impronta": "9b67181562512399c404fd805932703c95073ff1d0125033783c6664f2f29c33",
+    "stato": "eseguito",
+    "uscita": "rubrica.txt:2:Marco Conti",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.log-intervallo": {
+    "impronta": "e30ef1a92eae59684f9d3089dc7e01f8a42dcbacfe8612bb71844b29bd85e623",
+    "stato": "eseguito",
+    "uscita": "Aggiunge b",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-i-squash": {
+    "impronta": "fc3f73b7cfc23b28e2e14c65f0cd6c4c2afe3cf7df94ed3b3c1ca3adc3e74c8c",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-i-fixup": {
+    "impronta": "f04d7da7e85a4b79130557cb8610a88f37b06b33acb4933de0e03ce873b2a325",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Luca\nAggiunge Marco\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-i-reword": {
+    "impronta": "fd9774c6e74dcc94aac15d2d4e69592ee18cff56e37195524d7ab75d24166df9",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Luca\nAggiunge Giulia\nAggiunge Marco Conti\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-i-drop": {
+    "impronta": "792a3114fbbb01678c56196a9f31bfe1f6f50b33c18dae927d27ecec7aa10c1a",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Luca\nAggiunge Marco\nAggiunge Anna\nAnna.txt\nLuca.txt\nMarco.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rebase-i-riordina": {
+    "impronta": "2ec46c3a10b87c4fe4c45c782fb448b45f8b3bc7d7adb76b009486f26fb0153d",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Luca\nAggiunge Marco\nAggiunge Giulia\nAggiunge Anna",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.fixup-autosquash": {
+    "impronta": "7ae5cc1e54878b83ed2280116b864c925960413209bd5003831c7d4fde8d1217",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Luca\nAggiunge Giulia\nAggiunge Marco\nAggiunge Anna\nMarco\nMilano",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.amend-autore": {
+    "impronta": "0a00d36729c71a663715c1938c97b7dcaf8dd62f7de08a731ba281f2e9489634",
+    "stato": "eseguito",
+    "uscita": "Marco Conti <marco@example.com>",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.gitignore": {
+    "impronta": "f088de41eb7c6669c40372f5e4f114a9135bd9c5dd5090c0f5b6cdbcf492e82b",
+    "stato": "eseguito",
+    "uscita": "?? .gitignore\n?? rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.gitignore-pattern": {
+    "impronta": "8cb1e03237fad72365d3a57b7e59d2357b76b9bbc727aafb68155fecbcf71868",
+    "stato": "eseguito",
+    "uscita": ".gitignore\ndocs/segreto.txt\nimportante.log",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.check-ignore": {
+    "impronta": "cd0ba3f1c6cb7f53eadf725cdd94df692de5bc514e27ec0bce86559b18958c68",
+    "stato": "eseguito",
+    "uscita": ".gitignore:2:build/\tbuild/app.exe",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.status-ignored": {
+    "impronta": "0f5e479695a375ce039bb619c071a1e4fa4425a45bc16bc3b980b4a1d42e564a",
+    "stato": "eseguito",
+    "uscita": "?? .gitignore\n!! debug.log",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.rm-cached": {
+    "impronta": "2093b6a80067b6a713922f3716651db62725dfcdf208f1b6c9468782e3c25cdb",
+    "stato": "eseguito",
+    "uscita": "D  .env\n?? .gitignore\nil file è ancora sul disco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.info-exclude": {
+    "impronta": "b9808df4facc6f2224de40e6d957c189f43f210311474d0223f478440187af53",
+    "stato": "eseguito",
+    "uscita": "?? rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.ignore-globale": {
+    "impronta": "62c9b3ef9b77c0a0040019d878e524f687c46f46194d2ac637db2716998d1f68",
+    "stato": "eseguito",
+    "uscita": "?? rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.gitattributes-eol": {
+    "impronta": "59ed619b4864829e2620c2a5b3a1d7365353c7298ecb71161300225a1ee320c3",
+    "stato": "eseguito",
+    "uscita": "i/lf    w/crlf  attr/text eol=lf      \tavvia.sh",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.alias": {
+    "impronta": "adc5baa931a49d67cdc49ae12b38f9133c7915ea939e73e3876972547d6dab17",
+    "stato": "eseguito",
+    "uscita": "?? rubrica.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.alias-shell": {
+    "impronta": "c63264f8abbe0edcffd753a32ced3ecbd0958d1087e26bf810899ed5d63b5713",
+    "stato": "eseguito",
+    "uscita": "Aggiunge Anna\nAggiunge Marco",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.autocrlf": {
+    "impronta": "3c27ea64f75d7c041ba41a3e7927bd7ae4051fda0a9897a4d18b9ff21d773abc",
+    "stato": "eseguito",
+    "uscita": "input",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.editor": {
+    "impronta": "f81143de3ab6faaf2625b19f58a5a5ba0ba211f893d6d852f19b69c99c38fdaa",
+    "stato": "eseguito",
+    "uscita": "code --wait",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.pull-rebase-config": {
+    "impronta": "8e41332f64b9f2be671fcc7b5749fd5252ec52d2834ab1543dd1481ba1c97483",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.push-auto-setup": {
+    "impronta": "f52c1ddf3bf534b314fe0915489cee744b9e06c3a9f387ef5c171071a5e07c29",
+    "stato": "eseguito",
+    "uscita": "origin/ricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.config-livelli": {
+    "impronta": "526fe332bdfc1b31a539388030c277494d02b1373f1807b26808f3a59503d0a0",
+    "stato": "eseguito",
+    "uscita": "Marco Conti\nAnna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.config-list-origin": {
+    "impronta": "34d71580aca6d24e00621138b68ffe237c21c9f2a08b3197523d3577062c3bc1",
+    "stato": "eseguito",
+    "uscita": "file:\"~\\\\.gitconfig\"\tAnna Bianchi",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.config-unset": {
+    "impronta": "edded6bfa214b300bf8b8800bdb0bd0544715873a3387d114e75207e247167b1",
+    "stato": "eseguito",
+    "uscita": "non impostato",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.worktree-add": {
+    "impronta": "b880e521956e43ce945f0e12b231ad537fa6df58a54e42b9bfeab48c57318b31",
+    "stato": "eseguito",
+    "uscita": "rubrica.txt\nricerca",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.worktree-list": {
+    "impronta": "7ba0b71c5347bc4fedfd2a35b5d8222eb74ebb939ec69a1945cd287c10eb3c0a",
+    "stato": "eseguito",
+    "uscita": "<tmp>               34bc657 [main]\n<tmp>/copia-ricerca 34bc657 [ricerca]",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.worktree-remove": {
+    "impronta": "151bb9311dfa3fb2153d77043fe1581bea93bd23f7123680ff7ec34552ea58fd",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.submodule-add": {
+    "impronta": "24f68f9ab320b418d50df5ad7b24b14e36ddd49923a5a631da357758bd413590",
+    "stato": "eseguito",
+    "uscita": "A  .gitmodules\nA  lib",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  },
+  "git.submodule-update": {
+    "impronta": "7e20baa2e851d6f2255e512339d2a114d10c53ce0391cce3862862e85eabdf1f",
+    "stato": "eseguito",
+    "uscita": "0\nlibreria.txt",
+    "strumento": "Git 2.56.1.windows.1 + Bash 5.3.15 (Git for Windows)",
+    "adattatore": "git/1",
+    "quando": "2026-12-05"
+  }
+}

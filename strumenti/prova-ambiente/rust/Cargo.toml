@@ -1,0 +1,54 @@
+# Spazio di lavoro Cargo per le prove degli esempi Rust che usano crate esterni
+# (cataloghi tokio, axum, tauri e le voci del catalogo rust che importano crate).
+# Ogni esempio diventa examples/<nome>.rs del pacchetto del suo catalogo; li scrive
+# strumenti/adattatori/rust.mjs a ogni prova. Non modificare a mano examples/.
+#
+# I pacchetti prove-rust, prove-tokio e prove-axum hanno le STESSE dipendenze, così
+# i crate compilati nella cartella target/ condivisa servono a tutti e tre. In più
+# prove-axum ha axum con `ws`, sqlx, rusqlite e axum-extra (servono solo al catalogo axum).
+# prove-slint (catalogo slint) ha slint 1.19 senza backend a finestre: vedi prove-slint/Cargo.toml.
+
+[workspace]
+resolver = "3"
+members = ["prove-rust", "prove-tokio", "prove-axum", "prove-tauri", "prove-slint"]
+
+[workspace.package]
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["full"] }
+axum = { version = "0.8", features = ["macros"] }
+tower = { version = "0.5", features = ["full"] }
+tower-http = { version = "0.7", features = ["cors", "fs", "trace", "timeout", "limit", "compression-gzip", "set-header"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "2"
+rand = "0.10"
+regex = "1"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+futures = "0.3"
+bytes = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# Solo per prove-axum (catalogo axum: database e intestazioni tipizzate).
+# rusqlite 0.32 perché usa la stessa libsqlite3-sys (0.30) di sqlx 0.8 e di tauri-plugin-sql 2:
+# nello spazio di lavoro può esserci una sola versione del crate che collega sqlite3.
+sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+axum-extra = { version = "0.12", features = ["typed-header"] }
+
+# Il pacchetto (lib vuota) non usa le dipendenze: le usano gli esempi.
+[workspace.lints.cargo]
+unused_dependencies = "allow"
+
+[profile.dev]
+debug = false
+incremental = false
+
+[profile.dev.package."*"]
+opt-level = 0

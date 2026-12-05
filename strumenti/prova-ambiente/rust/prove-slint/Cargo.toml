@@ -1,0 +1,23 @@
+[package]
+name = "prove-slint"
+version = "0.0.0"
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+# Voci del catalogo slint (strumenti/adattatori/slint.mjs): ogni esempio diventa
+# examples/<nome>.rs e si compila qui. Slint SENZA backend a finestre (niente winit, niente
+# Qt): solo il disegno software. Così nessun esempio può aprire una finestra; per eseguirli
+# l’adattatore chiama prove_slint::prova() all’inizio di main (src/lib.rs: piattaforma finta,
+# il ciclo degli eventi elabora i timer per 1 s al massimo e ritorna).
+[dependencies]
+slint = { version = "1.19", default-features = false, features = ["std", "compat-1-2", "renderer-software", "software-renderer-systemfonts"] }
+# Solo per accendere le funzionalità che di solito porta il backend winit: senza, gli esempi che
+# usano std-widgets.slint (icone dello stile incorporate) non compilano
+# («cannot find function load_image_from_embedded_data»). Stessa versione di slint.
+i-slint-core = { version = "1.19", default-features = false, features = ["image-decoders", "svg"] }
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true

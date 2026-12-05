@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it" data-tema="chiaro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITOLO}}</title>
+<meta name="description" content="Prontuario di programmazione a tabelle: voci brevi con esempi provati, ricerca per parole chiave, confronto fra linguaggi, preferiti e raccolte. Funziona offline.">
+<meta name="author" content="Daniele Gabrovec">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ICONA}}">
+<script>(function(){var r=document.documentElement,p='prontuario-pratico:v1:',t=null,d=null;try{t=JSON.parse(localStorage.getItem(p+'tema'));d=JSON.parse(localStorage.getItem(p+'densita'))}catch(e){}r.dataset.tema=t==='scuro'||t==='chiaro'?t:(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'scuro':'chiaro');if(d==='compatta')r.dataset.densita=d;var h=location.hash.replace(/^#\/?/,'');r.dataset.vista=h?'':'home'})()</script>
+<style>{{STILE}}</style>
+</head>
+<body>
+<a class="salta" href="#principale">Vai al contenuto</a>
+<header id="barra">
+  <button type="button" id="apri-indice" class="icona-sola" data-fa="apri-indice" aria-controls="indice" aria-expanded="false" title="Indice dei cataloghi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><span class="vh">Indice dei cataloghi</span></button>
+  <a class="marchio" href="#/"><img src="{{ICONA}}" alt="" width="30" height="30"><span>{{TITOLO}}</span></a>
+  <form id="cerca" role="search"><label class="vh" for="q">Cerca nel prontuario</label><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input id="q" type="search" placeholder="Cerca un compito, un comando, un pezzo di codice…" autocomplete="off" spellcheck="false" enterkeyhint="search"><kbd title="Premi / per cercare">/</kbd></form>
+  <nav class="azioni" aria-label="Strumenti">
+    <a href="#confronta" data-vista="confronta" title="Confronta i linguaggi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="7" height="16" rx="1.6"/><rect x="13.5" y="4" width="7" height="16" rx="1.6"/></svg><span>Confronta</span></a>
+    <a href="#raccolte" data-vista="raccolte" title="Preferiti e raccolte"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-3.8-5.5 3.8z"/></svg><span>Raccolte</span><span id="n-preferiti" class="contatore"></span></a>
+    <a href="#recenti" data-vista="recenti" title="Ricerche e voci recenti"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Cronologia</span></a>
+    <button type="button" class="tasto-k" data-fa="tavolozza" title="Tavolozza dei comandi (Ctrl+K)"><kbd>Ctrl</kbd><kbd>K</kbd><span class="vh">Apri la tavolozza dei comandi</span></button>
+    <button type="button" id="b-densita" class="icona-sola" data-fa="densita" title="Densità delle tabelle"></button>
+    <button type="button" id="b-tema" class="icona-sola" data-fa="tema" title="Tema chiaro o scuro"></button>
+  </nav>
+</header>
+<div id="corpo">
+  <nav id="indice" aria-label="Indice dei cataloghi"></nav>
+  <main id="principale" tabindex="-1"><div class="carica" role="status"><span class="ruota" aria-hidden="true"></span>Apro il prontuario…</div></main>
+</div>
+<div id="velo" data-fa="chiudi-indice" hidden></div>
+<dialog id="tavolozza" aria-label="Tavolozza dei comandi">
+  <div class="tv-testa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input id="tv-q" type="text" role="combobox" aria-expanded="true" aria-controls="tv-lista" aria-autocomplete="list" aria-label="Cerca voci, argomenti, cataloghi o comandi" placeholder="Voci, argomenti, cataloghi… oppure &gt; per i comandi" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></div>
+  <ul id="tv-lista" role="listbox" aria-label="Risultati"></ul>
+  <p class="tv-piede"><span><kbd>↑</kbd> <kbd>↓</kbd> scegli</span><span><kbd>Invio</kbd> apri</span><span><kbd>&gt;</kbd> comandi</span><span><kbd>Esc</kbd> chiudi</span></p>
+</dialog>
+<div id="avviso" role="status" aria-live="polite"></div>
+<script id="dati" type="application/octet-stream">{{DATI}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>

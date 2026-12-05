@@ -1,0 +1,826 @@
+{
+  "mysql.ricetta-contatore-upsert": {
+    "impronta": "ee85dab046cdfde32f7bd9598d9b9de3a538c3e30cdedc2030ffa98f0ac07891",
+    "stato": "eseguito",
+    "uscita": "pagina | n\nhome   | 2",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-cerca-senza-accenti": {
+    "impronta": "03cfe05e8fefc55b563e0275628f97b54259737e75427e19190ecac596f9e478",
+    "stato": "eseguito",
+    "uscita": "nome | cognome\nJosé | Pérez",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-paginare": {
+    "impronta": "9bad9bf809eddb050f074c59c976bf8135b4d787e94a35d332e4b671bd7c7618",
+    "stato": "eseguito",
+    "uscita": "id | nome\n4  | Luca\n5  | Sara\n6  | Paolo",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-oggi": {
+    "impronta": "e4184660617392a3e9d9fca879ea8e1248b54fd02ea77be9fb7b5d1fd627bb96",
+    "stato": "eseguito",
+    "uscita": "di_oggi\n1",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-eta": {
+    "impronta": "c7c575c12701aaf539b81491533d26ce42bb385afdfce51f1b451d092c069e25",
+    "stato": "eseguito",
+    "uscita": "nome   | eta\nPaolo  | 61\nLuca   | 47\nMarco  | 41\nAnna   | 37\nDavide | 34\nGiulia | 29\nElena  | 25",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-esporta-json": {
+    "impronta": "1f394806af7810e7d75d537d9a3de61f709361620cefd968706ac0aecc51c808",
+    "stato": "eseguito",
+    "uscita": "contatti\n[{\"nome\":\"Anna\",\"citta\":\"Roma\"},{\"nome\":\"Paolo\",\"citta\":\"Napoli\"}]",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-elenco-per-gruppo": {
+    "impronta": "70c86699b928ee94a7708084793a54c8f1779e377b9db776ad8ee626fadfaac9",
+    "stato": "eseguito",
+    "uscita": "gruppo   | persone\nAmici    | Elena, Giulia, Sara\nFamiglia | Anna, Paolo\nLavoro   | Luca, Marco",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-copia-tabella": {
+    "impronta": "2bc0e7fd36282865bd013a26e6ecfc988796c154b6fa487fe5867527e6705f30",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Anna\n8  | Davide",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-null-in-fondo": {
+    "impronta": "89a07011e2a5a5761cce6d86e6212ee5e9fb3a194ed285783b9ca8cb246aca59",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nElena  | Bologna\nLuca   | Milano\nMarco  | Milano\nPaolo  | Napoli\nAnna   | Roma\nDavide | Roma\nGiulia | Torino\nSara   | NULL",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-update-join": {
+    "impronta": "9c986a2d688bb5e107c91fe8d88c5cfd4666570e8f643ca9e69b43b9e542a6f8",
+    "stato": "eseguito",
+    "uscita": "nome  | citta\nAnna  | Roma\nPaolo | Roma",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-delete-join": {
+    "impronta": "db6a8c70cff8dd7d5917acc56fa4989a6863fc6782b92501d3b82e519db68440",
+    "stato": "eseguito",
+    "uscita": "rimaste\n5",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ricetta-mesi-vuoti": {
+    "impronta": "bf9a68749baa0a191835022584ecf6d352699c0c870144f334ee8c134e493da0",
+    "stato": "eseguito",
+    "uscita": "mese    | chiamate\n2027-04 | 0\n2027-05 | 2\n2027-06 | 3\n2027-07 | 2\n2027-08 | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-use": {
+    "impronta": "1dba2edaeb59b6c214494cead2795101a19f8f40b47d892fc8611d2d75e69ead",
+    "stato": "eseguito",
+    "uscita": "corrente\nagenda",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-show-databases": {
+    "impronta": "1a8c9f73f04c05ea4846e378d8c301cb93bba06944d280b237be156e5a938c5c",
+    "stato": "eseguito",
+    "uscita": "Database\nagenda\ninformation_schema\nlavoro_1\nlavoro_2\nlavoro_3\nlavoro_4\nlavoro_5\nlavoro_6\nmysql\nperformance_schema\nsys\ntest",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-show-tables": {
+    "impronta": "69f931ec528de2bd8430d1ce59084cb69327b2c7c3bc641b9f72d657b1e0d978",
+    "stato": "eseguito",
+    "uscita": "Tables_in_lavoro_6\nchiamate\ncontatti\ngruppi",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-describe": {
+    "impronta": "034283652d10a2c2b142f5130cac1c0a5367a7544f7924554199f063ad968f14",
+    "stato": "eseguito",
+    "uscita": "Field | Type         | Null | Key | Default | Extra\nid    | int(11)      | NO   | PRI | NULL    | auto_increment\nnome  | varchar(100) | NO   | UNI | NULL    |",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-show-columns": {
+    "impronta": "5dae4f15f4bd200122d735c9fe732bbd5e623b1d6cd14fb327370e982ab23c6f",
+    "stato": "eseguito",
+    "uscita": "Field   | Type         | Null | Key | Default | Extra\ncognome | varchar(100) | YES  |     | NULL    |\ncitta   | varchar(100) | YES  |     | NULL    |",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-show-create-table": {
+    "impronta": "1c97efdd1c9ddb7a7ae96877f056fd8f0e271069a2b63fec2d482c7092056977",
+    "stato": "eseguito",
+    "uscita": "Table  | Create Table\ngruppi | CREATE TABLE `gruppi` (\n  `id` int(11) NOT NULL AUTO_INCREMENT,\n  `nome` varchar(100) NOT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `nome` (`nome`)\n) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.client-versione": {
+    "impronta": "9f6f934c1ff6ece5000920a4de526e2b5ea97eb4a521321d53b4bbf5d7d846ca",
+    "stato": "eseguito",
+    "uscita": "versione\n12.3.3-MariaDB",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.db-crea-utf8mb4": {
+    "impronta": "3f2b83ffb8c71186779e7d3608b463697a3ea50c5b90206a59e2c1098c3e5712",
+    "stato": "eseguito",
+    "uscita": "database_creato | charset | collation\nnegozio         | utf8mb4 | utf8mb4_unicode_ci",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.db-crea-se-manca": {
+    "impronta": "4977ad2616d289ac10ebd6dacd27b8c6bbda8b75479b8f0d137117e70f9d5737",
+    "stato": "eseguito",
+    "uscita": "quanti\n1",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.db-elimina": {
+    "impronta": "b5788bcc98790032560e9b7a9c4e4fc3c059633541006bdd9419bc548b9287c6",
+    "stato": "eseguito",
+    "uscita": "rimasti\n0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.utente-crea": {
+    "impronta": "5cf4e6ce219a13cb3875757f1c040358e936f567227b8a3bfac6a5ed90b87a42",
+    "stato": "eseguito",
+    "uscita": "User | Host\nana  | localhost",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.utente-host": {
+    "impronta": "a363eaef3ce2e8cdc87e0803be1b56b177bd93e386c1c6160ec8bf8d944fa9c3",
+    "stato": "eseguito",
+    "uscita": "User  | Host\nbruno | %",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.utente-password": {
+    "impronta": "acae92c32182f01641c3bc0f372b5f35ce751f6565feed5ef9ba913dc4fba127",
+    "stato": "eseguito",
+    "uscita": "User  | Host\ncarla | localhost",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.permessi-concedi": {
+    "impronta": "7dfab89c18973238ca6c97f2d914ba027a63de1c4814c5ae4aa0c5b27fe202ae",
+    "stato": "eseguito",
+    "uscita": "privilege_type\nINSERT\nSELECT",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.permessi-revoca": {
+    "impronta": "ddf7764b8672df7bb153c970c56efeff7cd8ae6dfac4138ee59bea0b99f83c87",
+    "stato": "eseguito",
+    "uscita": "Grants for elisa@localhost\nGRANT USAGE ON *.* TO `elisa`@`localhost`\nGRANT SELECT, INSERT ON `negozio`.* TO `elisa`@`localhost`",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.permessi-mostra": {
+    "impronta": "bafd2701ce644b2aed25e8d897a04b0640ffd75d5b995f02e85e064c368e7c6a",
+    "stato": "eseguito",
+    "uscita": "Grants for fabio@localhost\nGRANT USAGE ON *.* TO `fabio`@`localhost`\nGRANT ALL PRIVILEGES ON `negozio`.* TO `fabio`@`localhost`",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.utente-elimina": {
+    "impronta": "dd15102faa46844e30db5b5413ae8a31fa21fc00e5b1ae4bebdd5b0645629f2d",
+    "stato": "eseguito",
+    "uscita": "rimasti\n0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-int-unsigned": {
+    "impronta": "1ccf893a3a2a0f150ad2016b40a305cc98d54c0b831c7fff5bb27dcec314dd54",
+    "stato": "eseguito",
+    "uscita": "id | quantita   | dopo\n1  | 4000000000 | 4000000001",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-interi-dimensioni": {
+    "impronta": "836118b06d40f6661945e314af727e76fd478da093f5f0471d215503aa0d1182",
+    "stato": "eseguito",
+    "uscita": "a   | b   | c     | d       | e\n127 | 255 | 32767 | 8388607 | 9223372036854775807",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-decimal": {
+    "impronta": "a4f33e47bbc9fe3033aec7f1822f74d5bb73e811e7736c114e91c06c573ba15f",
+    "stato": "eseguito",
+    "uscita": "totale\n20.00",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-float-double": {
+    "impronta": "cb2c4506672cf19c6f94b075df61efdb04f091f1fb3f2b8171729456d9e54067",
+    "stato": "eseguito",
+    "uscita": "esatto | approssimato\n0.3    | 0.30000000000000004",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-varchar": {
+    "impronta": "a58d59589b60ca6ed6e566be1ce23b92162479971050516665c49104609a9642",
+    "stato": "eseguito",
+    "uscita": "Data too long for column 'codice' at row 1",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-text": {
+    "impronta": "e6059ce87f29a69b6e15cf7d2c3d90ff3bf8b7e981980144b34c862204cdceb6",
+    "stato": "eseguito",
+    "uscita": "id | caratteri\n1  | 80000",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-date-datetime": {
+    "impronta": "319f213aba3ab43ad387809482072f65e41d565308cf80dedbb805f90cfb8ae6",
+    "stato": "eseguito",
+    "uscita": "giorno     | inizio\n2027-03-01 | 2027-03-01 10:00:00.123",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-timestamp-fuso": {
+    "impronta": "4d5ca2431048f8b6b73912a864f4f934b118a674bdf305c6d7fb2e00b2e9be66",
+    "stato": "eseguito",
+    "uscita": "inizio              | creata\n2027-03-01 10:00:00 | 2027-03-01 12:00:00",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-timestamp-auto": {
+    "impronta": "c6b14f77e29d28af0b8944d30bd25f61df2ba30efa59c9263d69d2d638b10595",
+    "stato": "eseguito",
+    "uscita": "id | v | aggiornato\n1  | 2 | 1",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-boolean": {
+    "impronta": "140361061df77067e1f3f3ea604bf23884e8980c5e60f66ba58c90a33fa597ce",
+    "stato": "eseguito",
+    "uscita": "id | ok | e_vero\n1  | 1  | 1\n2  | 0  | 0\n3  | 5  | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-enum": {
+    "impronta": "5f08f1b92e8618d20eb6d52e1273be0e91ef15468aa5bdb399a5b762b9bda11c",
+    "stato": "eseguito",
+    "uscita": "id | taglia | posizione\n2  | S      | 1\n1  | M      | 2",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-set": {
+    "impronta": "7e7f3a9a53c26436c4650537c083822248fff3884438420fe88fd5082193f351",
+    "stato": "eseguito",
+    "uscita": "id | ruoli          | autore\n1  | lettore,autore | 1\n2  | admin          | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.tipo-json": {
+    "impronta": "3fff3cee06d5fc5063b2916023bc9bbfe4f5d8da58d2f4c0ad004a5f97bb19b6",
+    "stato": "eseguito",
+    "uscita": "id | colore | taglia\n1  | rosso  | 40",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.motore-innodb": {
+    "impronta": "492261afae926c70b592a27c2eed8184aec5328364cf0101a6754fef43355246",
+    "stato": "eseguito",
+    "uscita": "table_name | engine\nchiamate   | InnoDB\ncontatti   | InnoDB\ngruppi     | InnoDB",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.motore-engine-create": {
+    "impronta": "829d47127e86a5cbe4f686a75a4a680e1f3923dd2085f4de8853111262ce4639",
+    "stato": "eseguito",
+    "uscita": "table_name | engine\nsessioni   | MEMORY",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.motore-show-engines": {
+    "impronta": "cd082ff1ad539476564f75220fe28c674df0a33fbac5f4b411a9666fabb73336",
+    "stato": "eseguito",
+    "uscita": "engine | support\nInnoDB | DEFAULT\nMEMORY | YES\nMyISAM | YES",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.motore-chiavi-esterne": {
+    "impronta": "fe5e1cef64cf074023372b7e6425f1fd364702c1eab19fc3cebc6716c8005cdf",
+    "stato": "eseguito",
+    "uscita": "Cannot add or update a child row: a foreign key constraint fails (`lavoro_5`.`contatti`, CONSTRAINT `1` FOREIGN KEY (`gruppo_id`) REFERENCES `gruppi` (`id`))",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.motore-cambia": {
+    "impronta": "9949c4cffcd0eff27cdbee6c2bf331f74df4c9063a83688ff0b83128208853da",
+    "stato": "eseguito",
+    "uscita": "engine\nInnoDB",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.auto-increment": {
+    "impronta": "dc23ab9c3e274df3e801dcd2241be78213e1e70d4b43120a113d3f944048d312",
+    "stato": "eseguito",
+    "uscita": "id | testo\n1  | uno\n2  | due",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.last-insert-id": {
+    "impronta": "56c86fa944fd7c56367b3e7b9da5e334274e67ae561ab874b5d49a5ffb25bfe0",
+    "stato": "eseguito",
+    "uscita": "id\n4",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.auto-increment-imposta": {
+    "impronta": "b0843a0d0158782e07d93e83a7d928ef6df43ab922506e2037be2ef25b5b5119",
+    "stato": "eseguito",
+    "uscita": "id  | nome\n1   | Famiglia\n2   | Amici\n3   | Lavoro\n100 | Scuola",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.upsert-duplicate-key": {
+    "impronta": "ad52c66994134bc24d70a45f7eca501883b5a6afc9d970b771fde86bef36d529",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia stretta\n2  | Amici\n3  | Lavoro",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.upsert-conta-righe": {
+    "impronta": "c0bebc4e308d9e48aa0dffa278facd7da3b886c750e7ee7ac70d54174930a89f",
+    "stato": "eseguito",
+    "uscita": "esito\n2",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.upsert-ottieni-id": {
+    "impronta": "31bae4d7ca04bb7fef68c4e51d38b9a831fe04439e5a93a5c93761a1a4b5126d",
+    "stato": "eseguito",
+    "uscita": "id\n1",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.insert-ignore": {
+    "impronta": "036968fd87065ead34ea801f95ea043bc7ab321507ad075014b01b6ef6344347",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro\n4  | Scuola",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.replace-into": {
+    "impronta": "c512c2fadedde03535f460eac8dbb1d7f12daecbc3aef828e4a2f04d0b6d7dcb",
+    "stato": "eseguito",
+    "uscita": "chiave | valore\nlingua | it\ntema   | scuro",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.insert-returning": {
+    "impronta": "048f1359cad52ebfd103cf3de2ecf50ef69a4ca1047e5d7ecb9f24488aebda27",
+    "stato": "eseguito",
+    "uscita": "id | nome\n4  | Scuola\n5  | Sport",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.truncate-azzera": {
+    "impronta": "f4f3dcf8d9610f91824fefa615106a527018c13430ff1d29f4741fd0acf7a19d",
+    "stato": "eseguito",
+    "uscita": "id | v\n1  | 9",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.concat": {
+    "impronta": "bdf178a924189a0ab808fe44cd3062df74507ac51e81cba09a2a633b18727068",
+    "stato": "eseguito",
+    "uscita": "completo\nAnna Bianchi\nMarco Conti\nGiulia Amato",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.concat-ws": {
+    "impronta": "d8f413ae25b9e17f3a723aaa50e97defa1f569b9ce9baa39ff72ca03ec2a957d",
+    "stato": "eseguito",
+    "uscita": "riga\nBianchi, Anna, Roma\nBruni, Sara",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.group-concat": {
+    "impronta": "ee12e21e39960bfc45c6edef500c9fe3087715fef9c56c8ea3eb8fca1f68f5b6",
+    "stato": "eseguito",
+    "uscita": "gruppo_id | citta\n1         | Napoli, Roma\n2         | Bologna, Torino\n3         | Milano",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.date-format": {
+    "impronta": "6eba7b25fa296cd2fc6b61abb9ff1039510b6bc58843df065e7c13a25b93ea53",
+    "stato": "eseguito",
+    "uscita": "nome   | nascita\nAnna   | 12/05/1990\nGiulia | 21/02/1998",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.now-curdate": {
+    "impronta": "cd28ae69eeebc5e26ee7fec3328af21d610d0eb3459d7d69576a7143c5bcb8b7",
+    "stato": "eseguito",
+    "uscita": "adesso              | oggi       | ora\n2026-12-05 18:43:13 | 2026-12-05 | 18:43:13",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.datediff": {
+    "impronta": "caf47e460f72635bb7c52d7a57f64a80908a4e8409f809c1bc7e8c694714989c",
+    "stato": "eseguito",
+    "uscita": "giorni | al_contrario\n193    | -193",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.timestampdiff": {
+    "impronta": "517813bcf1e6dbfd8ed1d432ea85710a26549187a2f7d83bf3de693403d2b6a2",
+    "stato": "eseguito",
+    "uscita": "mesi | ore\n1    | 26",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.date-add": {
+    "impronta": "2e2e6fd3b1f4c822b7663a60d50e1dfdbdf14d7484d58bb9acd13574d50a8c69",
+    "stato": "eseguito",
+    "uscita": "giorno     | tra_una_settimana | un_mese_prima\n2027-06-10 | 2027-06-17        | 2027-05-10",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.str-to-date": {
+    "impronta": "24c3690b9f5ceef5727012fc13e1398ae5d75cc407b9e0102a540d6cf2e05809",
+    "stato": "eseguito",
+    "uscita": "data\n2027-12-25",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.ifnull": {
+    "impronta": "ef9676150e6c49c9f280006b29fca8dd6d4f4dfd9880426deb78e9bf684354f8",
+    "stato": "eseguito",
+    "uscita": "nome | citta\nAnna | Roma\nSara | sconosciuta",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.if-funzione": {
+    "impronta": "a1f0207fb549a5636c368e8a40ca7f7223b269e3aff62718c2901421448fb984",
+    "stato": "eseguito",
+    "uscita": "nome   | preferito\nAnna   | si\nMarco  | no\nGiulia | si",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.json-extract": {
+    "impronta": "51bb0d525d4de6671a899d40bdabefcf9d672f2edc42ff730caf5f0241a11869",
+    "stato": "eseguito",
+    "uscita": "prezzo\n19.9",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.json-value": {
+    "impronta": "f58bf2e4c843f4c42ca35f0f9bf2d21f5673d9664425fbba269b80117c3d6906",
+    "stato": "eseguito",
+    "uscita": "colore | prezzo_piu_uno\nblu    | 20.9",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.regexp": {
+    "impronta": "013cfa919245e0fa4f75c467223680f7c0730e1a095e0dcc7353f00394f371c7",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nMarco\nGiulia\nSara\nElena",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.regexp-replace": {
+    "impronta": "5f0f1c0b39eb79817895a113c805f8a8602a5f7d6173913260939d6c7bffe525",
+    "stato": "eseguito",
+    "uscita": "nome  | cifre\nAnna  | 3330000101\nMarco | 3330000102",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.format-numero": {
+    "impronta": "ba70545ceb0fe525d965ef096c6bb66d5f23da526b5b3104aa144b851a2087e9",
+    "stato": "eseguito",
+    "uscita": "inglese      | italiano\n1,234,567.89 | 1.234.567,89",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.find-in-set": {
+    "impronta": "3298d07aa48fddec20a0c317bac22c9db089f8a5cbaa2d1666214a68df15a7a3",
+    "stato": "eseguito",
+    "uscita": "posizione | assente\n2         | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.indice-crea": {
+    "impronta": "5103b8fb71a105ce2be67f4303e0ff8a5e2a2320e81f804cde7548a2e2065277",
+    "stato": "eseguito",
+    "uscita": "index_name | column_name\ngruppo_id  | gruppo_id\nidx_citta  | citta\nPRIMARY    | id",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.indice-unico": {
+    "impronta": "c282f1c7cfc30c7695978f5c0cb9f3e2f0b513752f415ed9aa88d8dce24a1a47",
+    "stato": "eseguito",
+    "uscita": "Duplicate entry 'anna@example.com' for key 'idx_email'",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.indice-composto": {
+    "impronta": "383c1fa22c7a145ebbd348511588b9fde945cf06086b2e8937c92a7f8ba3e992",
+    "stato": "eseguito",
+    "uscita": "index_name        | posizione | column_name\nidx_citta_cognome | 1         | citta\nidx_citta_cognome | 2         | cognome",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.indice-mostra": {
+    "impronta": "73a302ab4f31882198e61ab164a745bea5a8138918986ccba8ad85662e225f54",
+    "stato": "eseguito",
+    "uscita": "Table    | Non_unique | Key_name  | Seq_in_index | Column_name | Collation | Cardinality | Sub_part | Packed | Null | Index_type | Comment | Index_comment | Ignored\ncontatti | 0          | PRIMARY   | 1            | id          | A         | 1           | NULL     | NULL   |      | BTREE      |         |               | NO\ncontatti | 1          | gruppo_id | 1            | gruppo_id   | A         | 1           | NULL     | NULL   | YES  | BTREE      |         |               | NO",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.indice-elimina": {
+    "impronta": "721c29b510a5cc9c2d42c7b10347255f83fe7a6d308e88e1d4ed1ea821da6458",
+    "stato": "eseguito",
+    "uscita": "indici\n0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.fulltext-crea": {
+    "impronta": "afc8a3fc24c99c123b91299aeb4018552439b481e1bf635268604325eb2ecbd5",
+    "stato": "eseguito",
+    "uscita": "index_name | index_type\nft_testo   | FULLTEXT\nPRIMARY    | BTREE",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.match-against": {
+    "impronta": "d905bc3d3631b57b162669f5a26994dea40363425b206562c76c26af02f21e22",
+    "stato": "eseguito",
+    "uscita": "id | titolo\n1  | Guida\n4  | Utenti",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.match-booleano": {
+    "impronta": "ac24ffc35c01c7ac4b70f21b067551492f9c851c24af1e02713fbf332f8c2a53",
+    "stato": "eseguito",
+    "uscita": "id | titolo\n1  | Guida",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.explain": {
+    "impronta": "a09939a31680114a458e1c66f3db84c62fb6a0c5a54c791b2c76abcffa5c23d0",
+    "stato": "eseguito",
+    "uscita": "id | select_type | table    | type | possible_keys | key  | key_len | ref  | rows | Extra\n1  | SIMPLE      | contatti | ALL  | NULL          | NULL | NULL    | NULL | 8    | Using where",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.analyze-table": {
+    "impronta": "49fda1081009ed909d3eba833c2b99d50a2d2b0483057637d91d1e85568a5c0d",
+    "stato": "eseguito",
+    "uscita": "Table             | Op      | Msg_type | Msg_text\nlavoro_3.contatti | analyze | status   | OK",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-backtick": {
+    "impronta": "73f4971e7af5b809a0ba04a1bfaa2d86ea4d5915bb6ebd6749ec182ae580457c",
+    "stato": "eseguito",
+    "uscita": "group | desc\n1     | prova",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-apici": {
+    "impronta": "f708f3a19eaeff43017f1450071cfdc400fc851605cc6b778d7e2dd2d8e3200b",
+    "stato": "eseguito",
+    "uscita": "saluto\nciao",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-limit-delete": {
+    "impronta": "9987d1ddf9bb85986081906c3ed756470b1f5275abafb5228d6d94c2a1667704",
+    "stato": "eseguito",
+    "uscita": "rimaste | prima\n5       | 2027-06-10",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-booleani": {
+    "impronta": "7ab9284deb53aed46207b2ed09cfb3ad09844a77f2bfd33d0016ab3edc4b4012",
+    "stato": "eseguito",
+    "uscita": "vero | falso | somma | cinque_e_vero\n1    | 0     | 2     | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-concat": {
+    "impronta": "a112a124d5d5cc0144cabf2ef9dfac797de5b06128e5292763411cc0430a4ff7",
+    "stato": "eseguito",
+    "uscita": "operatore_or | concat\n0            | ab",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-group-by": {
+    "impronta": "7c2b4f656389b5be420f9c922189b10cdd0254a844974690167c94bef2d07cfa",
+    "stato": "eseguito",
+    "uscita": "attivo\n0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-collation": {
+    "impronta": "bc8febf265e3aec595693c6e3b5f4e54271dfdb02f2191161c5b73c1ac810da1",
+    "stato": "eseguito",
+    "uscita": "maiuscole | accenti | esatto\n1         | 1       | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-upsert": {
+    "impronta": "8f0fcce31e4db346c6a1ce652e91e932a99fa749f919f58cd85f284cf7843a2a",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Parenti\n2  | Amici\n3  | Lavoro",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-auto-increment": {
+    "impronta": "0ab01a9950ed929149fa5d38c63b10a94d4c6976adf94ece64233be39f1ac294",
+    "stato": "eseguito",
+    "uscita": "tipo    | extra\nint(11) | auto_increment",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-divisione-zero": {
+    "impronta": "8c14d8e5219ce636710142611b4d9766ee9b592eb7e65f165e4dd0be2af8b79f",
+    "stato": "eseguito",
+    "uscita": "divisione | intera | decimale\nNULL      | 3      | 3.5000",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.differenza-sequence": {
+    "impronta": "97bcd4ac8c9affc05eac0915ecbc3f02386ce26287324e17dc724115723b4e36",
+    "stato": "eseguito",
+    "uscita": "a    | b\n1000 | 1001",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.sql-mode": {
+    "impronta": "13822537176b08fefee11203b8e7dd155aa1efce11fbdef4046f3e24cf1e7df6",
+    "stato": "eseguito",
+    "uscita": "modo\nIGNORE_SPACE,STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.sql-mode-sessione": {
+    "impronta": "b6522f161797987d0d300f134548b4b66c924f74c31251ca072334964876ccc9",
+    "stato": "eseguito",
+    "uscita": "n\n127",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.charset-collation": {
+    "impronta": "adba58f8d402e7c21dbd3774e2e6016ffd97c3a9c73618d50d39f78364e9ae08",
+    "stato": "eseguito",
+    "uscita": "charset | collation\nutf8mb4 | utf8mb4_uca1400_ai_ci",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.time-zone": {
+    "impronta": "272d2f339d294a3dbafac86ff035ca4d1d9f9cdad1520ce3b4e0373b740afc21",
+    "stato": "eseguito",
+    "uscita": "fuso   | locale\n+02:00 | 2027-03-01 14:00:00",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.max-connections": {
+    "impronta": "973d0349b653d466f0431964b77c11246e9dac15ae7ffaba2cd701a7765d803c",
+    "stato": "eseguito",
+    "uscita": "Variable_name   | Value\nmax_connections | 200",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.show-variables": {
+    "impronta": "22cbfc90964e5fe713a01ab67154bb27f4c5d8f5b56813a6da95273ea5f231f4",
+    "stato": "eseguito",
+    "uscita": "Variable_name | Value\nautocommit    | ON",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.set-global-session": {
+    "impronta": "123ba28c6a8c2645e77e8b064abc5fbddf800478b8355cc068c242c62eea935f",
+    "stato": "eseguito",
+    "uscita": "nomi\nAnna,Marco",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "mysql.show-status": {
+    "impronta": "b5909adcdb749436c48ccc01e81baa56d7a3cdbdffc09e76074e9bfc43ab654b",
+    "stato": "eseguito",
+    "uscita": "Variable_name     | Value\nThreads_connected | 3",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  }
+}

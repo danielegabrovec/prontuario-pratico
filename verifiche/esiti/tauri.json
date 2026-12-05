@@ -1,0 +1,927 @@
+{
+  "tauri.ricetta-comando": {
+    "impronta": "48d5438f9a6ea16143054362589f5d1f16c07e44ba0df8765e590677ee5115f1",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Statistiche` is never constructed\n --> voce.rs:5:8\n  |\n5 | struct Statistiche {\n  |        ^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `statistiche_rubrica` is never used\n  --> voce.rs:12:4\n   |\n12 | fn statistiche_rubrica() -> Statistiche {\n   |    ^^^^^^^^^^^^^^^^^^^\nwarning: function `run` is never used\n  --> voce.rs:28:8\n   |\n28 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-impostazioni": {
+    "impronta": "949c55f0012a22ef5b4aa6f994ae6983044d6502694697d54721e393d9d7116e",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Impostazioni` is never constructed\n --> voce.rs:7:8\n  |\n7 | struct Impostazioni {\n  |        ^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `file_impostazioni` is never used\n  --> voce.rs:12:4\n   |\n12 | fn file_impostazioni(app: &AppHandle) -> Result<PathBuf, String> {\n   |    ^^^^^^^^^^^^^^^^^\nwarning: function `leggi_impostazioni` is never used\n  --> voce.rs:19:4\n   |\n19 | fn leggi_impostazioni(app: AppHandle) -> Result<Impostazioni, String> {\n   |    ^^^^^^^^^^^^^^^^^^\nwarning: function `salva_impostazioni` is ne…",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-apri-file": {
+    "impronta": "a81b621929532cf986367b7257a5281c04f17c7e76abd4eb0633146eef22c4dc",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:2:8\n  |\n2 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-progressi": {
+    "impronta": "81c3bbd3c59e821447447a95e48022b81e8b9a8a912630783276bb27bf275a14",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Avanzamento` is never constructed\n --> voce.rs:7:8\n  |\n7 | struct Avanzamento {\n  |        ^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `importa_contatti` is never used\n  --> voce.rs:13:4\n   |\n13 | fn importa_contatti(app: AppHandle) {\n   |    ^^^^^^^^^^^^^^^^\nwarning: function `run` is never used\n  --> voce.rs:24:8\n   |\n24 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-rubrica-stato": {
+    "impronta": "73ba3f6a6b016308bd0ba6f913c99ff29ee69d1fce07434c2f01ccbd918cc47e",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Contatto` is never constructed\n --> voce.rs:7:8\n  |\n7 | struct Contatto {\n  |        ^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: struct `Rubrica` is never constructed\n  --> voce.rs:14:8\n   |\n14 | struct Rubrica {\n   |        ^^^^^^^\nwarning: function `elenca` is never used\n  --> voce.rs:20:4\n   |\n20 | fn elenca(rubrica: State<'_, Mutex<Rubrica>>) -> Vec<Contatto> {\n   |    ^^^^^^\nwarning: function `aggiungi` is never used\n  --> voce.rs:25:4\n   |\n25 | fn aggiungi(nome: String, email: String, rubrica: State<'_, Mutex<Rubrica>>)…",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-sqlite": {
+    "impronta": "c449a7e34617ef65111a7acd1ae70e3c23001e97ae0d72502ee615a2f4bac25b",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:4:8\n  |\n4 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-finestra-dettaglio": {
+    "impronta": "d932046f110762b91ac81601bf73e39e2c124ddf844fe80555785fbd51fbb4d8",
+    "stato": "compilato",
+    "avvisi": "warning: function `apri_dettaglio` is never used\n --> voce.rs:5:10\n  |\n5 | async fn apri_dettaglio(app: AppHandle, id: u32) -> Result<(), String> {\n  |          ^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `run` is never used\n  --> voce.rs:20:8\n   |\n20 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-menu-azioni": {
+    "impronta": "cf347528c96b11fb023d2939acdecf53fbdc2ad035a8ed67c731627353f2de21",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:5:8\n  |\n5 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-tray": {
+    "impronta": "e6b648eb8d6199cc1cdf0eec6e86418c94202b90fb7cce37724d79853467704d",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:6:8\n  |\n6 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-errori": {
+    "impronta": "c65f4c7642d50b36b6624c171d2afd4184cc0e5dc98fcd73d51f850b475b2634",
+    "stato": "compilato",
+    "avvisi": "warning: enum `Errore` is never used\n --> voce.rs:6:6\n  |\n6 | enum Errore {\n  |      ^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `trova_contatto` is never used\n  --> voce.rs:14:4\n   |\n14 | fn trova_contatto(id: u32) -> Result<String, Errore> {\n   |    ^^^^^^^^^^^^^^\nwarning: function `controlla_email` is never used\n  --> voce.rs:22:4\n   |\n22 | fn controlla_email(email: String) -> Result<String, Errore> {\n   |    ^^^^^^^^^^^^^^^\nwarning: function `run` is never used\n  --> voce.rs:30:8\n   |\n30 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-esporta-csv": {
+    "impronta": "d930ae8de6109d81719171bd4dea085d878a5840781e7d61e5ce9886dd784c47",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Riga` is never constructed\n --> voce.rs:7:8\n  |\n7 | struct Riga {\n  |        ^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `esporta_csv` is never used\n  --> voce.rs:13:4\n   |\n13 | fn esporta_csv(app: AppHandle, righe: Vec<Riga>) -> Result<String, String> {\n   |    ^^^^^^^^^^^\nwarning: function `run` is never used\n  --> voce.rs:24:8\n   |\n24 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-canale-ricerca": {
+    "impronta": "94ffc81c32a3c7a64dcdd34ab8efe5e05b2855184e3d2c32f7c4e6d87845758a",
+    "stato": "compilato",
+    "avvisi": "warning: enum `Ricerca` is never used\n --> voce.rs:7:6\n  |\n7 | enum Ricerca {\n  |      ^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `cerca_contatti` is never used\n  --> voce.rs:13:10\n   |\n13 | async fn cerca_contatti(testo: String, su_evento: Channel<Ricerca>) -> Result<(), String> {\n   |          ^^^^^^^^^^^^^^\nwarning: function `run` is never used\n  --> voce.rs:26:8\n   |\n26 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.ricetta-istanza-singola": {
+    "impronta": "b8e0719af7a129a0ced1003fe38a0a9627dda4bb2575b9ac216d3a6ee422cba8",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:4:8\n  |\n4 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.builder-run": {
+    "impronta": "b0625fe40b3ce0fe97eb34028bc6b9fcc34f525ed52ed8a257b5e00e37b1c8fb",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.lib-run": {
+    "impronta": "69f32b0c502e4cb3d7629d93ac8190df389c9133db936ab93c32f4056735bc91",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:3:8\n  |\n3 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.setup-hook": {
+    "impronta": "ade876a9de292797509f8407627b3a72f3d5db77c170e5a734b9e22adda9600e",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.tauri-conf": {
+    "impronta": "6a18098e5d80a6ef9f0a57b60b939e85f9f63cf05921a0416284604d24dc219d",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.frontend-vite": {
+    "impronta": "209119d68f07ccf1f9dac99e6a607de9e8c3b777abce3458b973673f944d5715",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.cargo-toml": {
+    "impronta": "572f253dea44ff40a4ec5dbf228a60aba2a431273071f60c8e6adaed33af4ba8",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.nascondi-console": {
+    "impronta": "ca63b370eac9e705dbaf72b699d43f748fbf66c1510861c94d92f91bb8ec7304",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.devtools": {
+    "impronta": "cd7f00510312f629848a98c782224513c249a907fc6b1e484180dfa393f2b22d",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.comando-minimo": {
+    "impronta": "445914195f80c34b1ff98c789c381a3a7f6715446ae45a088865005c4d1b03cc",
+    "stato": "compilato",
+    "avvisi": "warning: function `saluta` is never used\n --> voce.rs:3:4\n  |\n3 | fn saluta(nome: String) -> String {\n  |    ^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `run` is never used\n --> voce.rs:7:8\n  |\n7 | pub fn run() {\n  |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.invoke-ts": {
+    "impronta": "fe897b2a96c24a1149e2628e2f1806969e384c8f65b2a903e25d30dbb1fd63b1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.argomenti-camelcase": {
+    "impronta": "d96896af17ec3fd3d1cc7d53c72d3a29eba585c04fa2aca511e3e7c51230ef26",
+    "stato": "compilato",
+    "avvisi": "warning: function `crea_contatto` is never used\n --> voce.rs:3:4\n  |\n3 | fn crea_contatto(nome_completo: String, eta_anni: u8) -> String {\n  |    ^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.rinomina-argomenti": {
+    "impronta": "599b69f655751d12aacc2443b17b06aa8558f7a2b11c20a831510208ab0b14d5",
+    "stato": "compilato",
+    "avvisi": "warning: function `crea_contatto` is never used\n --> voce.rs:3:4\n  |\n3 | fn crea_contatto(nome_completo: String, eta_anni: u8) -> String {\n  |    ^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.struct-dalla-pagina": {
+    "impronta": "e44c6775458f2a51bf9cf24612c2fdda97b6dc932abeda62c4e2062de862a5ea",
+    "stato": "compilato",
+    "avvisi": "warning: struct `NuovoContatto` is never constructed\n --> voce.rs:5:8\n  |\n5 | struct NuovoContatto {\n  |        ^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `aggiungi` is never used\n  --> voce.rs:11:4\n   |\n11 | fn aggiungi(contatto: NuovoContatto) -> String {\n   |    ^^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.restituire-dati": {
+    "impronta": "6d047da9041eb0bd9d3a38fc1546e510f20034e24c28a7c1b2a8e28de8874d83",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Contatto` is never constructed\n --> voce.rs:5:8\n  |\n5 | struct Contatto {\n  |        ^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `elenca_contatti` is never used\n  --> voce.rs:11:4\n   |\n11 | fn elenca_contatti() -> Vec<Contatto> {\n   |    ^^^^^^^^^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.result-string": {
+    "impronta": "c233ad927cfe997579713b0696b28dacf761a4bd0a42c783502378869af2a897",
+    "stato": "compilato",
+    "avvisi": "warning: function `dividi` is never used\n --> voce.rs:3:4\n  |\n3 | fn dividi(a: f64, b: f64) -> Result<f64, String> {\n  |    ^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.errore-thiserror": {
+    "impronta": "fa3019e6b45d7cb4c06a0b6cde6998e7080a436ae917f64ff4436d08c5d3cd28",
+    "stato": "compilato",
+    "avvisi": "warning: enum `Errore` is never used\n --> voce.rs:5:6\n  |\n5 | enum Errore {\n  |      ^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.invoke-errore": {
+    "impronta": "0a615aa85976a116db23ea90f52cda49edf0d769c44eb838a5458e9ff4c5bb6f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.valida-argomenti": {
+    "impronta": "6f3060e9c893b13d030ea865f902c5f2ae638fda90650078ba288cad50692839",
+    "stato": "compilato",
+    "avvisi": "warning: function `leggi_nota` is never used\n --> voce.rs:5:4\n  |\n5 | fn leggi_nota(app: AppHandle, nome: String) -> Result<String, String> {\n  |    ^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.comando-async": {
+    "impronta": "9b5c7995375b8217a1483c7ee221077230ecb4b1bd2df752d1a8eb8265520589",
+    "stato": "compilato",
+    "avvisi": "warning: function `conta_primi` is never used\n --> voce.rs:3:10\n  |\n3 | async fn conta_primi(limite: u32) -> Result<usize, String> {\n  |          ^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.comando-app-handle": {
+    "impronta": "85b1a7a9e13da5676f108f7a170cc8ce8f4e6c0c4bf1d40d989b483e517c10a3",
+    "stato": "compilato",
+    "avvisi": "warning: function `chiudi_app` is never used\n --> voce.rs:5:4\n  |\n5 | fn chiudi_app(app: AppHandle) {\n  |    ^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.comando-finestra": {
+    "impronta": "28aae811eb5483fdf0b9a1ece8a47842dc7dc14278021ef01697afd21cc47c72",
+    "stato": "compilato",
+    "avvisi": "warning: function `imposta_titolo` is never used\n --> voce.rs:5:4\n  |\n5 | fn imposta_titolo(finestra: WebviewWindow, titolo: String) -> Result<(), String> {\n  |    ^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.comando-modulo": {
+    "impronta": "da3b3c57620e60d7b8f3ee33d8b334fff4d0e113c3099177ddb335b2acd1b136",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n  --> voce.rs:9:8\n   |\n 9 | pub fn run() {\n   |        ^^^\n   |\n   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `versione` is never used\n --> voce.rs:4:12\n  |\n4 |     pub fn versione() -> &'static str {\n  |            ^^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.invoke-tipi": {
+    "impronta": "64e2d0f9cad14e34a6749d1d307cdce9f370333bbe95363eb5ead196531fd492",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.risposta-binaria": {
+    "impronta": "f9607a51df66e1a4f087fc871de4cb3274003dd60f4cca03a774ecf39106742f",
+    "stato": "compilato",
+    "avvisi": "warning: function `leggi_immagine` is never used\n --> voce.rs:5:4\n  |\n5 | fn leggi_immagine() -> Response {\n  |    ^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.argomento-opzionale": {
+    "impronta": "3b698214d778d54d7ce7a8752175756474388588f639850095bb2e523cb19e65",
+    "stato": "compilato",
+    "avvisi": "warning: function `cerca` is never used\n --> voce.rs:3:4\n  |\n3 | fn cerca(testo: String, limite: Option<u32>) -> String {\n  |    ^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.invoke-globale": {
+    "impronta": "24c74fff5032c73992e01d507cdd04fae7394ebfe58e928fffc51f7356c5f9ee",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.emit-rust": {
+    "impronta": "ae813b4617c5d7bf45929d74c2139761ecb90cdbc54c20430ce55ca6927a501e",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Avanzamento` is never constructed\n --> voce.rs:6:8\n  |\n6 | struct Avanzamento {\n  |        ^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `importa` is never used\n  --> voce.rs:11:4\n   |\n11 | fn importa(app: AppHandle) -> Result<(), String> {\n   |    ^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.listen-ts": {
+    "impronta": "ae51b988811aac4f780dc67b5b52f5ab570268c6ff4a2ec9205c65fac2098def",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.unlisten-ts": {
+    "impronta": "814bfeca33e4e39d8597c564c155e4f28e7510949b40713248e948b0398655ff",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.once-ts": {
+    "impronta": "2aedd0dededa569476fc2374d8dcfc0705963c40fce0e3e201916021423e13bf",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.emit-ts": {
+    "impronta": "65682bd1ec92391ad0c30f1d7cf88084872b381024dd162e885ce06b422427c4",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.listen-rust": {
+    "impronta": "c783331fbc56912a02e0f1fd3e64a24a8a2d78a8203dfec4ea0b4814bf6164bb",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:4:8\n  |\n4 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.emit-finestra": {
+    "impronta": "87879bf84fbeabe06bcaafe49f8f6410cfc8797770762b4bc167779bce5db06a",
+    "stato": "compilato",
+    "avvisi": "warning: function `avvisa_impostazioni` is never used\n --> voce.rs:5:4\n  |\n5 | fn avvisa_impostazioni(app: AppHandle) -> Result<(), String> {\n  |    ^^^^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.emit-to-ts": {
+    "impronta": "b932ec8f3e3b87289029715cfd86aa9678bbd046797db285ab22c45510b994d9",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.ascolta-finestra-ts": {
+    "impronta": "d778d7b0a496cd26f93f0991826a12a17a76856fd0c708bc63ff418a0e2e2efa",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.canale-progressi": {
+    "impronta": "6c20af0d9a3c0b85e06bcfb8ed05e95c301968e39b591cfe2a6ebaafce9906ee",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Avanzamento` is never constructed\n --> voce.rs:6:8\n  |\n6 | struct Avanzamento {\n  |        ^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `scarica` is never used\n  --> voce.rs:11:4\n   |\n11 | fn scarica(su_avanzamento: Channel<Avanzamento>) {\n   |    ^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.canale-ts": {
+    "impronta": "5dbb92ffd3cdf5b1fbd7e90021da1922b88d2fdb4330776cd95987293687644b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-manage": {
+    "impronta": "010fc5a3a30705a5e05a52767d81291359077358ec16b223ea8467517f588b8d",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Rubrica` is never constructed\n --> voce.rs:5:8\n  |\n5 | struct Rubrica {\n  |        ^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `run` is never used\n  --> voce.rs:9:8\n   |\n 9 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-comando": {
+    "impronta": "013b5d68bf1b227aef8a671ba717734f6ea77e014c723bb8fdc98ba5338dfe17",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Rubrica` is never constructed\n --> voce.rs:6:8\n  |\n6 | struct Rubrica {\n  |        ^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `conta_contatti` is never used\n  --> voce.rs:11:4\n   |\n11 | fn conta_contatti(rubrica: State<'_, Mutex<Rubrica>>) -> usize {\n   |    ^^^^^^^^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-modifica": {
+    "impronta": "0ffd9b78b463d943745fefb45c20bb481ea053efff2cf81cea0840f69e06585e",
+    "stato": "compilato",
+    "avvisi": "warning: function `aggiungi_contatto` is never used\n --> voce.rs:6:4\n  |\n6 | fn aggiungi_contatto(nome: String, contatti: State<'_, Mutex<Vec<String>>>) -> usize {\n  |    ^^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-async": {
+    "impronta": "d4829692335470794b9618a720b747d2348924409d8f6effce1521aa08820800",
+    "stato": "compilato",
+    "avvisi": "warning: function `conta` is never used\n --> voce.rs:6:10\n  |\n6 | async fn conta(contatti: State<'_, Mutex<Vec<String>>>) -> Result<usize, String> {\n  |          ^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-atomico": {
+    "impronta": "f009908b88e4a48d45350ad050870f72f6ebab3039d8e8bf3f4248995e2b9019",
+    "stato": "compilato",
+    "avvisi": "warning: function `incrementa` is never used\n --> voce.rs:5:4\n  |\n5 | fn incrementa(contatore: tauri::State<'_, AtomicU32>) -> u32 {\n  |    ^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `run` is never used\n  --> voce.rs:9:8\n   |\n 9 | pub fn run() {\n   |        ^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-app-handle": {
+    "impronta": "4cddac5147e73ab1f8ef0477cd6f230bb2213d7993c8a847c0bedc87cf68abd0",
+    "stato": "compilato",
+    "avvisi": "warning: function `contatti_attuali` is never used\n --> voce.rs:5:4\n  |\n5 | fn contatti_attuali(app: &AppHandle) -> usize {\n  |    ^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.stato-setup": {
+    "impronta": "75e4c4efe1c53ae5f4d4fe7c59be11c9862f4d605a0097333ba12b52598dc826",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:5:8\n  |\n5 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.percorso-dati": {
+    "impronta": "3f4f4f89faf435cc4e2c4e322358711eca1ffc74f88d3d85a4957b987e3eccf8",
+    "stato": "compilato",
+    "avvisi": "warning: function `cartella_dati` is never used\n --> voce.rs:5:4\n  |\n5 | fn cartella_dati(app: AppHandle) -> Result<String, String> {\n  |    ^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.percorsi-utente": {
+    "impronta": "81323c4c633db433419a34d7d3c166f8385d39c3d95a8663f0541018c72dc6b7",
+    "stato": "compilato",
+    "avvisi": "warning: function `cartelle` is never used\n --> voce.rs:4:4\n  |\n4 | fn cartelle(app: &AppHandle) -> tauri::Result<()> {\n  |    ^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.percorso-risorse": {
+    "impronta": "d256b50dc664457ceafa0aaa00ced1aa5879fcedd6b0006cf840361cbe7a6532",
+    "stato": "compilato",
+    "avvisi": "warning: function `modello_lettera` is never used\n --> voce.rs:6:4\n  |\n6 | fn modello_lettera(app: &AppHandle) -> tauri::Result<PathBuf> {\n  |    ^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.percorso-ts": {
+    "impronta": "7c8bc393a840c25eb33cdbbc7f465371cebdaff25ab9f0c5ecd4be46c5ab94dd",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-builder": {
+    "impronta": "476413ccbd844189af2de6c332185ece9eee653c287bd22f910ab543ce3e2cde",
+    "stato": "compilato",
+    "avvisi": "warning: function `apri_impostazioni` is never used\n --> voce.rs:5:10\n  |\n5 | async fn apri_impostazioni(app: AppHandle) -> Result<(), String> {\n  |          ^^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-ts-nuova": {
+    "impronta": "0d185a7873c502e75aa494a0c798b9f111bb2f78abdd3878a3c36842c981041f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-trova": {
+    "impronta": "336e696ea96f5063cced43577842e9042612d7d3abd8b59274d4cece3806df57",
+    "stato": "compilato",
+    "avvisi": "warning: function `mostra_principale` is never used\n --> voce.rs:5:4\n  |\n5 | fn mostra_principale(app: AppHandle) -> Result<(), String> {\n  |    ^^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestre-config": {
+    "impronta": "5e2ca78d8f9fa078ecc146bee41c5a914629f7554b96ecc7159e0e2db188c1a2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-controlli-ts": {
+    "impronta": "65338dcd348d3631c96247b460bf69564626c2141c06723a301de914e38e8a35",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-misure-ts": {
+    "impronta": "641e3f320e8ae5ca357668318c38ffd723638a03b6b21a972f0a17a4b2219355",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-ridimensiona-ts": {
+    "impronta": "8b9aa9ea06f6cef19023ccf31e792a89127b7e1be201449bedb340a21ecc6af6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-mostra-ts": {
+    "impronta": "8904935cc06de4884a4ef2b0c40a9f6935d278f6e7b844779f5f213c278002fc",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-nascondi-rust": {
+    "impronta": "c7908fd2aa88b4956fc8114c40ed4ff205445d4ff3034de4709a8e98f9f8f12c",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:2:8\n  |\n2 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.finestra-chiusura-ts": {
+    "impronta": "98a201a2cb0af51d64152db48d8330e66a59fe25aac999c77271a9f99a162e93",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.barra-titolo": {
+    "impronta": "020ce2f3ab301dc5c67774fa34d4a4311efb90544b3d3f492a95a4b01d3f5656",
+    "stato": "compilato",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "tauri.plugin-registrare": {
+    "impronta": "01f53391f4c6b6bf0dee4a3d47e73ae5a3868f5c71484c0a301aa25b581d61cd",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:2:8\n  |\n2 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.plugin-proprio": {
+    "impronta": "a31edc0a43ee174dd7741541863fe90fdfd9952a6dbeec20d9455d8a7e79fbe1",
+    "stato": "compilato",
+    "avvisi": "warning: function `versione` is never used\n --> voce.rs:5:4\n  |\n5 | fn versione() -> &'static str {\n  |    ^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `saluto` is never used\n  --> voce.rs:9:4\n   |\n 9 | fn saluto<R: tauri::Runtime>() -> TauriPlugin<R> {\n   |    ^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.fs-leggi-ts": {
+    "impronta": "ba67138dbe5a7cc8570dbd40061c729c6790e8da417500043b8bf1060f4dfe70",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.fs-scrivi-ts": {
+    "impronta": "f561d5b2f0cd5f1b7e58a86e045dcf15b1461fc9fb99c6b8037bb2cdbdefa13a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.fs-cartelle-ts": {
+    "impronta": "f8078026c40f6072a2c91d4ed3f5d04cf36e17a2f9f4f62ae6d9195d600a5d3d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.dialog-apri-ts": {
+    "impronta": "0dcc4d931f6efc4b7c75289c7db6a498493cb3c69860449482eddb96986d6e38",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.dialog-salva-ts": {
+    "impronta": "a59207e6171f2e0e5cb1207c6d9e9869a9fd35624010f57fe3bfc2b662be0ca5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.dialog-messaggio-ts": {
+    "impronta": "30c2044d0e4498da45ffbed7b53ef8e37c8c9629d9ad2f6c3039480684976bad",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.dialog-rust": {
+    "impronta": "436fee4ebb5d6d4f38afcc6c1995aaf8208524a05f0977167dc22ff6868f8f49",
+    "stato": "compilato",
+    "avvisi": "warning: function `scegli_file` is never used\n --> voce.rs:6:10\n  |\n6 | async fn scegli_file(app: AppHandle) -> Option<String> {\n  |          ^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.store-ts": {
+    "impronta": "927532e8fe638b95ae8af29c2be47035f57bcfde3d2ff1962c4dada823428141",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.store-rust": {
+    "impronta": "308fff868a6f4d404ce029ae93fa15659e56e148475a1cbcfab206eb7004ee85",
+    "stato": "compilato",
+    "avvisi": "warning: function `salva_tema` is never used\n --> voce.rs:7:4\n  |\n7 | fn salva_tema(app: AppHandle, tema: String) -> Result<(), String> {\n  |    ^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.opener-url-ts": {
+    "impronta": "da145d1f5af8c8eebfc5a88cb7f3235713135bad1e87a8943609a20570c81607",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.opener-percorso-ts": {
+    "impronta": "f9f878aa8db98945fd5c3b0bafb46d3485bc13c2ce6fc9ccd094ed77020b07d0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.sql-ts": {
+    "impronta": "fd1f8e307b4fc95635892c46e66b143cd665e6277ecaec7ca599367d417aef34",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.sql-select-ts": {
+    "impronta": "afd3f85e9ba35b21451e341f99a738087b047f3b20ed486f01fc28ac8e1043e8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.sql-migrazioni": {
+    "impronta": "5929e30cf8871395df1b0c248d3edb89d9e5eca7b9dfb61733e6d1cd77b7cc46",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:4:8\n  |\n4 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.http-fetch-ts": {
+    "impronta": "21846e9671799c4b5b3b641012cb0662c2f9476d1754ea31c2c7b303c4747aff",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.notifica-ts": {
+    "impronta": "f95d12a957bb7718e033ec0a3fecc50f406aa343d2e65c2555b804cc665da8ec",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.os-ts": {
+    "impronta": "54106357ebde032530c302e0b0f0e709fee51ae0fa283118f1c54155741dcf71",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.shell-comando-ts": {
+    "impronta": "bab31cb5e50fad3b03d71d38ae8b6eadeee08f09e04f006ca5709275f4b3e09c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.capability-base": {
+    "impronta": "237071a2d1d330da068ceee50f3a3b82bf71864844abefd4a0e88f744aeb6d9c",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.permessi-plugin": {
+    "impronta": "4f803a4877556544ed454f8946e6fd51247787d1de2747e786148cc8e3d7f6b6",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.permessi-finestre": {
+    "impronta": "611143c84a64f5933b21b8b89e57eb86fa8b885a6d7e2c081389988834d66fd5",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.permessi-scope": {
+    "impronta": "d6b540963f0e0a34ee5d5b812eb0428de2f5dc0257b57884e1e59bfe8124a39f",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.capability-piattaforme": {
+    "impronta": "dd5da65e10750380bb6a7f8d0dd32279ae184e63c985dd859e12a0a2ea1ff54b",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.capability-registrazione": {
+    "impronta": "84cd879ce0ad9d5806ee07da60aeb70f9f3d35550aef3e9e782fa1b7c0f1474e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.capability-remote": {
+    "impronta": "346d24bc15c6cdaa4f0136acc41c27234131f923a5466f124014522c3dbd285d",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.comandi-app-manifest": {
+    "impronta": "bb644133053635449206baff1800009daec2db4ba22f8aa88725c5e2cc611c0c",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.permesso-comando": {
+    "impronta": "b499341d75e798bcf3591e5a7227a96f4bdb44864d129898e0ef071370dd74b3",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.permesso-toml": {
+    "impronta": "02bfad829bea7cc12f3f5b37d5792cb0162fdf914fd540154f3528f1a4831629",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.csp": {
+    "impronta": "461c4221e3f98239761e3f7e6439e0e91e7b4f312723e278a7adf62d68058976",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.csp-api-esterne": {
+    "impronta": "1c5338aa88c9603ddc27c36879b29e32420d1c41c5018cc5e471484af255484b",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.asset-protocol": {
+    "impronta": "8dc7c1708e046b69d2c28d00211a7d95ab47f62c909d78501cc6f18b62efa853",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.menu-crea": {
+    "impronta": "2be29b9e13dfb04768b4e517e325dccc58de493e6cc6abdab323b936aa068ad7",
+    "stato": "compilato",
+    "avvisi": "warning: function `crea_menu` is never used\n --> voce.rs:4:4\n  |\n4 | fn crea_menu(app: &tauri::App) -> tauri::Result<()> {\n  |    ^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.menu-scorciatoia": {
+    "impronta": "011c2dbe1b7bf1f3659738a58964890c99072c95e444d11ed0703ef365412c13",
+    "stato": "compilato",
+    "avvisi": "warning: function `voce_nuovo` is never used\n --> voce.rs:5:4\n  |\n5 | fn voce_nuovo(app: &App) -> tauri::Result<MenuItem<tauri::Wry>> {\n  |    ^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.menu-eventi": {
+    "impronta": "125f7bcc4fb3fcd7dace56270220cb3e879ed20667065bc96277bf1aac210fb7",
+    "stato": "compilato",
+    "avvisi": "warning: function `run` is never used\n --> voce.rs:4:8\n  |\n4 | pub fn run() {\n  |        ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.menu-predefinite": {
+    "impronta": "f5b59ff2f94eb0aa4db5f25eb7cd355c7b2f053c4058328efc12e0711536137d",
+    "stato": "compilato",
+    "avvisi": "warning: function `menu_modifica` is never used\n --> voce.rs:5:4\n  |\n5 | fn menu_modifica(app: &App) -> tauri::Result<Submenu<tauri::Wry>> {\n  |    ^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.menu-voce-stato": {
+    "impronta": "c1cf16b0b086f6782d979b88c504f5aa5dacd9652d072bd069bae2dcccee7e33",
+    "stato": "compilato",
+    "avvisi": "warning: function `disabilita_nuovo` is never used\n --> voce.rs:4:4\n  |\n4 | fn disabilita_nuovo(app: &AppHandle) -> tauri::Result<()> {\n  |    ^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.menu-ts": {
+    "impronta": "6ea166e2882b37cee760f79323e5dae969ff63e37abbd03200fc739bc26cea0c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.tray-cargo": {
+    "impronta": "a5493e290267234e88bbd2f4dd3c05553ea96aecd0fb8c6e245749bc97493bc2",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.tray-crea": {
+    "impronta": "0befb231e13e16598d4cb1cf05a9290058476af4a83397457b973ea1e4be78ef",
+    "stato": "compilato",
+    "avvisi": "warning: function `crea_tray` is never used\n --> voce.rs:5:4\n  |\n5 | fn crea_tray(app: &tauri::App) -> tauri::Result<()> {\n  |    ^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.tray-eventi": {
+    "impronta": "06b80b0ded4fccdabc59fa334bd915f6d22b9a245839107fb29121b64a54a599",
+    "stato": "compilato",
+    "avvisi": "warning: function `tray_doppio_clic` is never used\n --> voce.rs:5:4\n  |\n5 | fn tray_doppio_clic(app: &tauri::App) -> tauri::Result<()> {\n  |    ^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "tauri.tray-ts": {
+    "impronta": "1b40b277a27cfe32f988d98fb5ccb95a9533c1b98e6c5d6275415b68b4d2edf8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.bundle-targets": {
+    "impronta": "0ca7c73239355ff4dbe4a4ef4b1b22123ecdf453859ae608b4265276632cc61a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.installatore-windows": {
+    "impronta": "435e2b4d9f0fe9d5de72835bc1b9d838fd5a8c4dffa437d25bf6d519998f70a8",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.webview2-installer": {
+    "impronta": "2e5067d19d6a209dafecd2cd0dd2b09153132f8cc8db3c575fee646b24a0c8b6",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.versione": {
+    "impronta": "554027cdf0339d8df589744637784ed885f82f17c12b9833508c15773410e2b2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.profilo-release": {
+    "impronta": "243173e48214cd89524a31120d18ebc6789ff6c35fd7f328c021af4b87071eb4",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.ci-github": {
+    "impronta": "0103cf73b681e7e64558a2358191679de642b08828245d3eca1851e16afcfb73",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.updater-config": {
+    "impronta": "9594a80c2b3aa27d8dc70a11805e5185cb310848b0406546e0bc663e06dbeb2e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "tauri.updater-ts": {
+    "impronta": "810f91e6459066f088b68753bd7b2694cfd7bfc25d3c06457f7bee8652fb4e86",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "tauri.firma-codice": {
+    "impronta": "fd0ddd59a4f71ea50fdf39f233d7962acea4b851ffbff05cc653629e7ca52825",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  }
+}

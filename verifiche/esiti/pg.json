@@ -1,0 +1,1426 @@
+{
+  "pg.ricetta-classifica-gruppo": {
+    "impronta": "2291aefcdc3e2538cc0c57dc6c922a9eada423532bf092b0230affbba75d5b07",
+    "stato": "eseguito",
+    "uscita": "gruppo   | nome   | nato       | posto\nAmici    | Giulia | 1998-02-21 | 1\nAmici    | Elena  | 2001-09-15 | 2\nAmici    | Sara   | NULL       | 3\nFamiglia | Paolo  | 1965-12-01 | 1\nFamiglia | Anna   | 1990-05-12 | 2\nLavoro   | Luca   | 1979-07-30 | 1\nLavoro   | Marco  | 1985-11-03 | 2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-senza-accenti": {
+    "impronta": "91520641642302279e13b4b0832b3a22f90a968e20264736a675a65879372e3a",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nGiulia | Torino",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-upsert-impostazione": {
+    "impronta": "7bc6556ecdf3db9fe2da3f313fbc1a7bf01f4db975d5c113245e022a991c2836",
+    "stato": "eseguito",
+    "uscita": "chiave | valore\nlingua | it\ntema   | scuro",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-pagina-cursore": {
+    "impronta": "209cb8c3ac67bff073ce412a141ea8d3fffe6313b5f858ab25ab0a48251d42c5",
+    "stato": "eseguito",
+    "uscita": "id | cognome | nome\n2  | Conti   | Marco\n7  | Costa   | Elena\n4  | Ferri   | Luca",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-json-gruppi": {
+    "impronta": "4afeea1be094a0fb44c99ebe3e1494372df0f8fe6080560ba37c40674a4e1b6a",
+    "stato": "eseguito",
+    "uscita": "dati\n{\"gruppo\":\"Amici\",\"persone\":[\"Elena\",\"Giulia\",\"Sara\"]}\n{\"gruppo\":\"Famiglia\",\"persone\":[\"Anna\",\"Paolo\"]}\n{\"gruppo\":\"Lavoro\",\"persone\":[\"Luca\",\"Marco\"]}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-compleanni-mese": {
+    "impronta": "86dff67e4fdb897f379c0920c5e5eeb93f97fbf5d932cab078ba4d46d56226aa",
+    "stato": "eseguito",
+    "uscita": "nome  | nato\nMarco | 1985-11-03\nPaolo | 1965-12-01",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-chiamate-per-mese": {
+    "impronta": "fe88edec3243f4157d24b596e980e6dcf8ad807dedeacb6da99b1d6c3947b4fd",
+    "stato": "eseguito",
+    "uscita": "mese    | chiamate | minuti\n2027-05 | 2        | 16\n2027-06 | 3        | 35\n2027-07 | 2        | 27",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-mesi-vuoti": {
+    "impronta": "94f17d62a7de0e28848c56461110e85439430a2037ddc72b62398929385f2f13",
+    "stato": "eseguito",
+    "uscita": "mese    | chiamate\n2027-04 | 0\n2027-05 | 2\n2027-06 | 3\n2027-07 | 2\n2027-08 | 0",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-nomi-in-riga": {
+    "impronta": "baa232c7e124974b46d39939cff260e6a85f71438e6172b43cf3d8792c717a40",
+    "stato": "eseguito",
+    "uscita": "gruppo   | persone\nAmici    | Elena, Giulia, Sara\nFamiglia | Anna, Paolo\nLavoro   | Luca, Marco",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-ultima-chiamata": {
+    "impronta": "fffadf547ba70b3ea08722af157f3e10718e09b218bc9b30a821ac42e8dbba1d",
+    "stato": "eseguito",
+    "uscita": "contatto_id | giorno     | minuti\n1           | 2027-06-10 | 7\n2           | 2027-07-01 | 18\n3           | 2027-06-11 | 25\n4           | 2027-07-02 | 9\n6           | 2027-06-12 | 3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-copia-tabella": {
+    "impronta": "76394d4aa5e36347385bd35165c108ae136a87b7fe2637caab2e97434c03c39a",
+    "stato": "eseguito",
+    "uscita": "righe\n8",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-eta": {
+    "impronta": "375fff1a17a1d36b6e11366f005f259809cebe246e7a8c692f48ac39f6aa135d",
+    "stato": "eseguito",
+    "uscita": "nome   | eta\nPaolo  | 61\nLuca   | 47\nMarco  | 41\nAnna   | 37\nDavide | 34\nGiulia | 29\nElena  | 25",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-nome-simile": {
+    "impronta": "3107d9d1c08268207b2b5acd48360e14f51371d7d3650c089ec9a96efa3e3437",
+    "stato": "eseguito",
+    "uscita": "nome  | somiglianza\nMarco | 0.33",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-aggiorna-da-tabella": {
+    "impronta": "f12da24a1d372a0cf6d7855249d2b15f2f614db700b7a649884834cb6bfb57f1",
+    "stato": "eseguito",
+    "uscita": "nome | citta\nSara | Pisa",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-solo-cifre": {
+    "impronta": "614de53f6bb0f51210fd97674919acd15f44ea617a032d87829ec88a52648825",
+    "stato": "eseguito",
+    "uscita": "nome  | telefono\nAnna  | 3330000101\nMarco | 3330000102",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricetta-dati-di-prova": {
+    "impronta": "18e14104db72735667aceb2afbe890c3191e18422a4d312d652502247dfd063c",
+    "stato": "eseguito",
+    "uscita": "righe | ultimo\n1000  | 1000",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.database-crea": {
+    "impronta": "06afc52686196025d47eacf7caf518586af37002f989a0363d5a9028fdcb7bc3",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.database-elimina": {
+    "impronta": "901850ae161a6deec76e1ff3b7fd1d961a9bc8de6f04c4b2a8bf9428f1e279ba",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ruolo-crea": {
+    "impronta": "9c32a5ced5d85ccd43af15baa0bd17d1d5f2c48107ca9cb086e76b1204fe789b",
+    "stato": "eseguito",
+    "uscita": "rolname         | rolcanlogin\nlettura_rubrica | false",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.utente-crea": {
+    "impronta": "60f453b2e6f111e42e51db146e332a25e018b716582b16ec7dd2d29d31070a7c",
+    "stato": "eseguito",
+    "uscita": "rolname     | rolcanlogin\napp_rubrica | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.grant-tabella": {
+    "impronta": "8045a04952af05d48f65e99aaf1763d46435ad9e7f3a168ec2ff51157d84d0bd",
+    "stato": "eseguito",
+    "uscita": "puo_leggere | puo_eliminare\ntrue        | false",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.revoke-privilegio": {
+    "impronta": "502633a2606a20b1a2b83ac1288756271f76560d7cc2b5f9346a14aa090cfd6a",
+    "stato": "eseguito",
+    "uscita": "legge | scrive\ntrue  | false",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ruolo-gruppo": {
+    "impronta": "8cd2bd2ecb1516c0eedcc511dc85582e2f58e08a0ae0936f4d3c75c385743631",
+    "stato": "eseguito",
+    "uscita": "legge\ntrue",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.schema-crea": {
+    "impronta": "932cb5837cf073e29ea04559bd842e530df1e2c63134eb16b1f2c2124c029872",
+    "stato": "eseguito",
+    "uscita": "schemaname | tablename\narchivio   | contatti_vecchi",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.search-path": {
+    "impronta": "c317de8397bb70c0adf590bac5572eb2746c98d402107d67f99f5258a1068bc8",
+    "stato": "eseguito",
+    "uscita": "nome\npenna",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.rls-righe-utente": {
+    "impronta": "7895f5e4450a595119d052bd9ab14b09c4ac2b411d72a95d2f413d6aa877fc01",
+    "stato": "eseguito",
+    "uscita": "policyname | cmd\nsolo_mie   | ALL",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tabelle-elenco-sql": {
+    "impronta": "6798b025babc137c06fe5a794f6e50e63b5b6437a76399392d8e7ed9ddfa740d",
+    "stato": "eseguito",
+    "uscita": "table_name\nchiamate\ncontatti\ngruppi",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.privilegi-predefiniti": {
+    "impronta": "38900375398d8648690c878d08365da595f2a4daee7ef6296a46014583554fbe",
+    "stato": "eseguito",
+    "uscita": "puo_leggere\ntrue",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-identity": {
+    "impronta": "963d176c930d6ff33d6b786d5df49c5d9fc13607c4f1c88a20b625a12505fee7",
+    "stato": "eseguito",
+    "uscita": "id | nota\n1  | primo\n2  | secondo",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-serial": {
+    "impronta": "fdec162a83e94a41413a08ac1c4f8f5744895f6794f848a1e818699f935a51e7",
+    "stato": "eseguito",
+    "uscita": "id\n1\n2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-text-varchar": {
+    "impronta": "7fd9c1159efd9c0131f942469280f69e01ec380cdbb589654ead67435871914b",
+    "stato": "eseguito",
+    "uscita": "tagliato | lunghezza\nabc      | 6",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-numeric": {
+    "impronta": "e4e6d604aaa13588819ec9bba445ee32b5bcdd07146ccbf765b447d3aae66005",
+    "stato": "eseguito",
+    "uscita": "esatto | approssimato\n0.3    | 0.30000000000000004",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-interi": {
+    "impronta": "67c38e1f892dcf79d1c8832a4cbda7d0467c040b6c528e5c124ba2e0d51a6c8f",
+    "stato": "eseguito",
+    "uscita": "piccolo | grande | somma\ninteger | bigint | 2147483648",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-boolean": {
+    "impronta": "0ff27e6ad2a3892693d9d5f74eabbce002ec3bf7232b0512bfcaffe91264e479",
+    "stato": "eseguito",
+    "uscita": "a    | b    | c     | d\ntrue | true | false | false",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-timestamptz": {
+    "impronta": "490b4e14abeb30fad40eb3ad2ddd79a317a93ca73cfafb6e341a77f72efd1ae5",
+    "stato": "eseguito",
+    "uscita": "quando\n2027-05-12 08:30:00+00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-interval": {
+    "impronta": "9532e9e3dacf082828e6ccee7925fa3104535615b341c95118b407a596a8f98b",
+    "stato": "eseguito",
+    "uscita": "doppio          | ora_e_mezza\n4 days 06:00:00 | 01:30:00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-uuid": {
+    "impronta": "452efbdcdecf24b8cf3f7830155201545dfce642d4d1ed9e24a6b4741e5ca236",
+    "stato": "eseguito",
+    "uscita": "lunghezza\n36",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-uuid-v7": {
+    "impronta": "60ff28b6bcfaa0946b5e35a7078817284f5a0c0f7a72486cdc142724c55523f6",
+    "stato": "eseguito",
+    "uscita": "ordinati | versione\ntrue     | 7",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-enum": {
+    "impronta": "9d23126ebad2cbf07241a91d44b7b6f5b4e6f2bc3c7ec83e80a28c0e0d8fcd06",
+    "stato": "eseguito",
+    "uscita": "valori               | dopo\n{nuovo,letto,chiuso} | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-dominio": {
+    "impronta": "095367e47205c7463dae3ed8f0e2e79eb3a9b447181e1dbf2f9d5b6745e780b5",
+    "stato": "eseguito",
+    "uscita": "valido\n00184",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-generate-series": {
+    "impronta": "210957fa44d8d13d10b6d1ecc3f217e19b90c6b66c6c9f56c5c1fbbfea4670a7",
+    "stato": "eseguito",
+    "uscita": "n\n1\n4\n7\n10",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-cast": {
+    "impronta": "bb2d4ceecf087729efb6879f01647c7c72a9f7f68e0c7f3085a5628c33e85d70",
+    "stato": "eseguito",
+    "uscita": "numero | giorno     | testo\n43     | 2027-05-12 | 12.5 euro",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-generata": {
+    "impronta": "da238309ec5009cb88af8fccd4ae015eab8d00b9adf658a29480021c444e86ab",
+    "stato": "eseguito",
+    "uscita": "totale\n10.00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-virtuale": {
+    "impronta": "6316c8f21cdd5675ffdc0845de0d002f78b148c86ff4e99ca4af1b86bee94d36",
+    "stato": "eseguito",
+    "uscita": "totale\n10.00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.tipo-cambia": {
+    "impronta": "b17ac77365cd43d07f41af3b399d594b3cbc534f3d50bf5f424c0cae2bda79d7",
+    "stato": "eseguito",
+    "uscita": "totale\n78.0",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-testo": {
+    "impronta": "df6ffb031f4365c7654cf9310105649606f41d757c4d38a4482d60d0e77fdec3",
+    "stato": "eseguito",
+    "uscita": "utente_id | tema\n1         | scuro\n2         | chiaro",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-freccia": {
+    "impronta": "a3d01b6c4149e24e5ebeafb341ed755b48e346480a1e27c23a2cb4bc05affc0a",
+    "stato": "eseguito",
+    "uscita": "oggetto | testo\n{\"b\":7} | 7",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-percorso": {
+    "impronta": "07dc7841fd1cb0759d623864325a6fb485e166b2fdb7bb5864a56cfa15218e3f",
+    "stato": "eseguito",
+    "uscita": "elemento | elenco\n20       | [10,20,30]",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-contiene": {
+    "impronta": "50d14cd0ee4d1b40d25b8de037626196719d5e5cc4bad6954ed3f9dca1e7f209",
+    "stato": "eseguito",
+    "uscita": "utente_id\n1",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-chiave": {
+    "impronta": "c9990b445599dda57f09d877f3ce4d8a4d513ebe1be2b097089a4c53c469b2d0",
+    "stato": "eseguito",
+    "uscita": "ha_tema | ha_lingua | una_delle_due\ntrue    | false     | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-build-object": {
+    "impronta": "e2923010ca6c04ca95d5bf30557b18f2df4d0b2c94a27d6b30712b9c3bf3bf6c",
+    "stato": "eseguito",
+    "uscita": "contatto\n{\"nome\":\"Anna\",\"citta\":\"Roma\"}\n{\"nome\":\"Sara\",\"citta\":null}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-annidato": {
+    "impronta": "521fed09e798785a785d05a86d9296d2c1f2259601be6a356529bcf903869697",
+    "stato": "eseguito",
+    "uscita": "contatto\n{\"nome\":\"Anna\",\"chiamate\":[12,7]}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-agg": {
+    "impronta": "08c385003234acd5835853274044fdddfe751bc4990924aadb4585fa8d9b2e60",
+    "stato": "eseguito",
+    "uscita": "gruppi\n[{\"id\":1,\"nome\":\"Famiglia\"},{\"id\":2,\"nome\":\"Amici\"},{\"id\":3,\"nome\":\"Lavoro\"}]",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-set": {
+    "impronta": "580aac3424c411802c6fd6053f475619bcb0d6b82efac6dcf72611c5f4b276ec",
+    "stato": "eseguito",
+    "uscita": "dati\n{\"tema\":\"scuro\",\"lingua\":\"en\"}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-unisci": {
+    "impronta": "d876e3f12c812902fcad5753da0fa8d8aa5186ea73bb2d40c7bd46a797bc3351",
+    "stato": "eseguito",
+    "uscita": "risultato\n{\"font\":\"grande\",\"tema\":\"scuro\",\"lingua\":\"it\"}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-togli-chiave": {
+    "impronta": "bc532df3223ab25d7f955bf6c00f973d0f33bb03507b45d78ead1eeec3083d73",
+    "stato": "eseguito",
+    "uscita": "senza_lingua                                | senza_email\n{\"tema\":\"scuro\",\"notifiche\":{\"email\":true}} | {\"tema\":\"scuro\",\"lingua\":\"it\",\"notifiche\":{}}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-array-elementi": {
+    "impronta": "c37abdcf69ed7de91c3aa0800d6fc11cc88f74755eea4b573dd9942fb0da0244",
+    "stato": "eseguito",
+    "uscita": "gruppo\nAmici\nLavoro",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-path-query": {
+    "impronta": "9ec3abcb063eb89efec7c29b6cc6ce35e6f1f54a16a49f2bb36bde88c4b3b2ac",
+    "stato": "eseguito",
+    "uscita": "voto\n8\n9",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-riga": {
+    "impronta": "930ee88ff08a530c752020fea34b73b7ef0c099fbd8d5556372c0bc9316c55ef",
+    "stato": "eseguito",
+    "uscita": "gruppo\n{\"id\":1,\"nome\":\"Famiglia\"}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.jsonb-indice-gin": {
+    "impronta": "361e90c8e3375d3dd9b56b4d1c16827d7c2418f5bd821bb246a301f3cfb01ae2",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX preferenze_dati_idx ON public.preferenze USING gin (dati)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-crea": {
+    "impronta": "8fc572cfa422f84fc783ac40ebce990e4d073cc97cfd854bb2a4cf7eb7fc84b2",
+    "stato": "eseguito",
+    "uscita": "nomi         | numeri\n{Anna,Marco} | {1,2,3}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-colonna": {
+    "impronta": "4ab1e4c871f1bb8935a574a751663b1481810beb29181688a45175ef25b31af1",
+    "stato": "eseguito",
+    "uscita": "titolo | tag\nGuida  | {sql,pg}\nNote   | {db}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-indice": {
+    "impronta": "cfade20e59e950e7ec26b9ccafdd24eff06157f7c59eac031ef3c173d5375e8f",
+    "stato": "eseguito",
+    "uscita": "primo | fetta\na     | {b,c}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-any": {
+    "impronta": "9b5f01d7f739a94b5072f7c7236449fe5a9aa062c1585d46a6971e48bfad3026",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nDavide\nLuca\nMarco",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-agg": {
+    "impronta": "30b57f86202536a94e1fa657f211dd8c44c407479feb58a83f4f42ac5019bac8",
+    "stato": "eseguito",
+    "uscita": "gruppo   | persone\nAmici    | {Elena,Giulia,Sara}\nFamiglia | {Anna,Paolo}\nLavoro   | {Luca,Marco}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-unnest": {
+    "impronta": "38a3938c5d53f550be5b55fdcb219c10c364863aedaec05d760b782670a2e688",
+    "stato": "eseguito",
+    "uscita": "lettera | posto\nx       | 1\ny       | 2\nz       | 3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-contiene": {
+    "impronta": "6f43d86a419b7ef5b4c5cc970a33ec7ceef8cf74e6120771561ea3a14db119d3",
+    "stato": "eseguito",
+    "uscita": "contiene | dentro | in_comune\ntrue     | true   | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-lunghezza": {
+    "impronta": "857a1486039432542ad840ef2b7775863747502008c1d7b500163088164cffef",
+    "stato": "eseguito",
+    "uscita": "lunghezza | totale | posizione\n3         | 3      | 2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-aggiungi": {
+    "impronta": "943731ea8ed0e4f0380ecc5279cccee15d903d15628d3486d064349035f11ab9",
+    "stato": "eseguito",
+    "uscita": "fondo   | unione  | senza\n{1,2,3} | {0,1,2} | {1,3}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.array-testo": {
+    "impronta": "fb044b4c1658371d905168649f9228830ad880f3e36a998b969a8a40ca3163bc",
+    "stato": "eseguito",
+    "uscita": "testo       | elenco\nAnna, Marco | {a,b,c}",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.upsert-do-update": {
+    "impronta": "4b8841de160d36d6e18cf6244560ae99356d2defa22328751905cad866135ad7",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Parenti",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.upsert-do-nothing": {
+    "impronta": "b106940d7101a8ca576f21721d1c5055a3f7fd2d2452fac1d1f58c349fe3d3e9",
+    "stato": "eseguito",
+    "uscita": "id\n(nessuna riga)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.upsert-excluded": {
+    "impronta": "f4a217185360544afcdc3628acb37b28a891c842a2fed82c8922e82cf09dd43d",
+    "stato": "eseguito",
+    "uscita": "giorno     | quante\n2027-05-12 | 15",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.upsert-where": {
+    "impronta": "eb74e0f6b338f236a24ab55cffd757ecfc01755152223f8d661aa0604c225908",
+    "stato": "eseguito",
+    "uscita": "valore\n50",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.returning-insert": {
+    "impronta": "ed1223f5f9d270bfd0163275fc46aa81fd1a8871a90cfd3ac43e5e8411c008e7",
+    "stato": "eseguito",
+    "uscita": "id | nome\n4  | Sport",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.returning-update": {
+    "impronta": "a1e6b3cc3314303119810b990091b59f021d7ffd79be2fdcf9f6c76056aeafed",
+    "stato": "eseguito",
+    "uscita": "nome  | preferito\nMarco | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.returning-delete": {
+    "impronta": "2f913324d54346a3ef53054f8667700dfd7b6184a6ac4a0fe5cebc81ba946ade",
+    "stato": "eseguito",
+    "uscita": "id | minuti\n2  | 4\n5  | 3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.merge": {
+    "impronta": "ba9f660f78bef889aadd9038992e959caef406fd2c21939b87a7bd0f79834869",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Parenti\n99 | Sport",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.merge-returning": {
+    "impronta": "e2d5a9b7054f4ad1f4033fa03fd459bb6edb56774f3abf909f35379be5b8c231",
+    "stato": "eseguito",
+    "uscita": "azione | id | nome\nUPDATE | 1  | Parenti\nINSERT | 99 | Sport",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.returning-old-new": {
+    "impronta": "508e0984f0385cf957cd5266c97f1acd783dc95fd289cebdeeb5e216785abe93",
+    "stato": "eseguito",
+    "uscita": "prima | dopo\nNULL  | Pisa",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-adesso": {
+    "impronta": "59f5d4e5495cf9c928e7f99fb43a604ff047e12eea4aa11f0a4912dfebbf1de4",
+    "stato": "eseguito",
+    "uscita": "adesso                        | stesso                        | reale\n2026-12-05 18:43:18.628605+01 | 2026-12-05 18:43:18.628605+01 | 2026-12-05 18:43:18.628772+01",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-oggi": {
+    "impronta": "30ae9fe9ad2ce5cf950dcdd9807e482759bd7166b891ca83c121d32da3c0c96a",
+    "stato": "eseguito",
+    "uscita": "oggi       | domani\n2026-12-05 | 2026-12-06",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-aggiungi": {
+    "impronta": "922cee234435337347a203e7f942016c666a7142371f9142332ad00c96c0bbdb",
+    "stato": "eseguito",
+    "uscita": "giorni     | mese\n2027-06-01 | 2027-02-28 00:00:00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-differenza": {
+    "impronta": "249b856e43b2eb46d1834e785993039c597dea170a96eff632b675edde6a196a",
+    "stato": "eseguito",
+    "uscita": "giorni\n20",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-age": {
+    "impronta": "f6af1942c4006241ed39d1b62852f076fec4b1d4d649d425f7a793722e4aa5d6",
+    "stato": "eseguito",
+    "uscita": "eta\n37 years 20 days",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-trunc": {
+    "impronta": "1c7421e9144ab3b246d7d306fb5dd9ca875de9cff7a94a0a08e6e18f7f889786",
+    "stato": "eseguito",
+    "uscita": "mese                | settimana\n2027-05-01 00:00:00 | 2027-05-10",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-extract": {
+    "impronta": "a92785fd7c5ddccb5271b226076dd4ca72a4ba97e421badbad075dea9ae9236e",
+    "stato": "eseguito",
+    "uscita": "anno | mese | giorno_settimana | giorno_anno\n2027 | 5    | 3                | 132",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-to-char": {
+    "impronta": "27a2f1e1f976d7ae4bfab28c39f59991ba3b572da1fe203364d80f4630c8e941",
+    "stato": "eseguito",
+    "uscita": "italiano   | ora\n12/05/2027 | 15:30",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-to-date": {
+    "impronta": "b9e271c2f85990ced42a1c84a8a326c06e89eaf155fe0327981483debaa75efc",
+    "stato": "eseguito",
+    "uscita": "a          | b\n2027-05-12 | 2027-05-12",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-make-date": {
+    "impronta": "3c1eaf88aec5e2d4be5eaebbfb90f0552845837371bc9ef4c9492fe13138410b",
+    "stato": "eseguito",
+    "uscita": "giorno     | momento\n2027-05-12 | 2027-05-12 15:30:00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-fuso-orario": {
+    "impronta": "a09e835cdb8698f22dd8ccd4f50aad77734a2e0704fe3a3288c88e40626c72dd",
+    "stato": "eseguito",
+    "uscita": "roma                | new_york\n2027-05-12 12:00:00 | 2027-05-12 06:00:00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-ultimo-giorno-mese": {
+    "impronta": "83ff420f9c15fef94b200b6751c68f4e96df113592951ab4fe7a15523901ec65",
+    "stato": "eseguito",
+    "uscita": "ultimo     | giorni\n2027-02-28 | 28",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-intervallo": {
+    "impronta": "874fd015b07daeec881b9a922aad338cddeb0f8979a59aca1848b9a862e889fb",
+    "stato": "eseguito",
+    "uscita": "durata           | dopo\n10 days 03:00:00 | 2027-05-12 12:30:00",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.data-daterange": {
+    "impronta": "bacc61ab21fb7ceb92a60661ddfba1bc434f76fc2e6f49bf5e687414816ca7ca",
+    "stato": "eseguito",
+    "uscita": "dentro | si_sovrappongono\ntrue   | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-btree": {
+    "impronta": "8405a2b7beddb439943eea1e2b04bddcb4d783e56e7b5b8b7d7f1cfbd75b3d49",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX contatti_cognome_idx ON public.contatti USING btree (cognome)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-unique": {
+    "impronta": "5c776dad6760d3ccf77f6626f34edf540932b80783ef43a997d64a1785fe0ced",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE UNIQUE INDEX contatti_email_uq ON public.contatti USING btree (email)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-parziale": {
+    "impronta": "07954b872206de3820bd03f329c283c6c97a9c12807918626bcc5f5f3613a58e",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX contatti_preferiti_idx ON public.contatti USING btree (cognome) WHERE preferito",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-espressione": {
+    "impronta": "8a137cc4a96a405cd290da4bbc0bd730faa110abe62088bd6562623c176d25a3",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX contatti_cognome_minuscolo ON public.contatti USING btree (lower(cognome))",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-multicolonna": {
+    "impronta": "0fa8f9db31feab8471d1f0e294775dac8bf6858b5970d8a8aedd444da32a6685",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX contatti_citta_cognome ON public.contatti USING btree (citta, cognome)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-gin-array": {
+    "impronta": "1fd2e2d9ff2b75c76c87c0a4b1eb9f97fe77eae4dc92494998f2ab0ff1ca898d",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX articoli_tag_idx ON public.articoli USING gin (tag)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-brin": {
+    "impronta": "f0a34088fa1ef92247a72cff1613f4a609b84e463708bb118a184715ef8cb642",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX chiamate_giorno_brin ON public.chiamate USING brin (giorno)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-concurrently": {
+    "impronta": "ee54541c04ed458376cd04559e8714771eb2e66d2f4a82c97c57318254bf7329",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-include": {
+    "impronta": "7fd7b31babe57d32a5528ce485d225decef981a1546ca45474fbd72fc78fca1a",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX chiamate_contatto_minuti ON public.chiamate USING btree (contatto_id) INCLUDE (minuti)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-elenco": {
+    "impronta": "923c5c3b955ea13539c50ddc3b1755a217bdf2f8e012cf060c3d471dc285f4ab",
+    "stato": "eseguito",
+    "uscita": "indexname\ncontatti_pkey",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-elimina": {
+    "impronta": "868efba8ff8f036ab10b0df642840633a7042b0a2d5657047547dffaa6bab974",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.indice-reindex": {
+    "impronta": "200794b815b88a036e883d820f15dae663e43ff64114a92039dc2bb2811b011c",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-base": {
+    "impronta": "824c07f05b9ac69b9ddbb1b884ad8fbeb16d6405ae3aada946c85108803ecd01",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\nSeq Scan on contatti  (cost=0.00..15.00 rows=2 width=173)\n  Filter: (cognome = 'Conti'::text)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-analyze": {
+    "impronta": "b5cc29a5ea317c5ae1e0cbbb0f4bc8fa51c266ca5a2083a78cacb6a04fe02588",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\nAggregate  (cost=34.67..34.68 rows=1 width=8) (actual time=0.013..0.013 rows=1.00 loops=1)\n  Buffers: shared hit=1\n  ->  Seq Scan on chiamate  (cost=0.00..33.12 rows=617 width=0) (actual time=0.009..0.010 rows=5.00 loops=1)\n        Filter: (minuti > 5)\n        Rows Removed by Filter: 2\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=69\nPlanning Time: 1.256 ms\nExecution Time: 0.056 ms",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-costs-off": {
+    "impronta": "6ff48dfe51206e27c07c632a0f78eb5be12c557fb67fc95469c808bea96deb52",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\nSort\n  Sort Key: nome\n  ->  Seq Scan on contatti\n        Filter: (citta = 'Roma'::text)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-seq-scan": {
+    "impronta": "f9d478f9c2d30d982cef48630cc22756994eda67b81347bc7efe0722e42c54b2",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\nSeq Scan on chiamate\n  Filter: (minuti > 10)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-index-scan": {
+    "impronta": "d58127fa25684ff25cf38e0ef93a3fd0d44a66245a7828b378639e50da5c4544",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\nIndex Scan using contatti_pkey on contatti\n  Index Cond: (id = 3)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-buffers": {
+    "impronta": "abeda21fd1cb601b0ba0beb1e31964aba7c703ab1b1bf7dec0f2e3f03848ecb9",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\nSeq Scan on chiamate  (cost=0.00..33.12 rows=9 width=16) (actual time=0.010..0.011 rows=2.00 loops=1)\n  Filter: (contatto_id = 1)\n  Rows Removed by Filter: 5\n  Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=72\nPlanning Time: 2.067 ms\nExecution Time: 0.046 ms",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-analyze-rollback": {
+    "impronta": "759547c86b97a10db36ab59ad7721537d7425136dbecf6310f49f81c2937cf98",
+    "stato": "eseguito",
+    "uscita": "chiamate\n7",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-json": {
+    "impronta": "a1bfededdea9edc20ca78b480bd389dd8b415b3c89e83d2729b97da19593b541",
+    "stato": "eseguito",
+    "uscita": "QUERY PLAN\n[{\"Plan\":{\"Node Type\":\"Seq Scan\",\"Parallel Aware\":false,\"Async Capable\":false,\"Relation Name\":\"chiamate\",\"Alias\":\"chiamate\",\"Disabled\":false,\"Filter\":\"(minuti > 10)\"}}]",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.explain-statistiche": {
+    "impronta": "cd6227fdcfd3b9d8b9881ee164b2d298094c77e2a8cf2b3f8014ad95f956697a",
+    "stato": "eseguito",
+    "uscita": "relname  | righe\ncontatti | 8",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.cte-albero": {
+    "impronta": "322adc04dc573a1cb9f078c2b745ef97fec67b3613be5e8b4c6f6701fa949016",
+    "stato": "eseguito",
+    "uscita": "nome\nCasa\nBagno\nDoccia\nCucina\nPentole",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.cte-percorso": {
+    "impronta": "f831e558bdefdf9705e5fe872ecd8f4e2a7bf21541ed7a4bdc099de74a6a79fe",
+    "stato": "eseguito",
+    "uscita": "a | ciclo\n2 | false\n3 | false\n1 | false\n2 | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.finestra-groups": {
+    "impronta": "08fef65c0ff007055cf16762b2894ab295923e4ef40bf5d604ae86e6472908ac",
+    "stato": "eseguito",
+    "uscita": "v | somma\n1 | 2\n1 | 2\n2 | 4\n3 | 5",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.finestra-percentuale": {
+    "impronta": "e2b763056831e6aa90d2dd8494d4be9f2f214c34af153e6164bf9b512a0f426c",
+    "stato": "eseguito",
+    "uscita": "gruppo   | persone | percento\nAmici    | 3       | 42.9\nFamiglia | 2       | 28.6\nLavoro   | 2       | 28.6",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.distinct-on": {
+    "impronta": "12a5ea48a87417b75c0c582d8f9c0a116d87f00ff9208dc41ad9367205ec78af",
+    "stato": "eseguito",
+    "uscita": "citta   | nome   | cognome\nBologna | Elena  | Costa\nMilano  | Luca   | Ferri\nNapoli  | Paolo  | Galli\nRoma    | Anna   | Bianchi\nTorino  | Giulia | Amato",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lateral": {
+    "impronta": "702669b4f44f2fc7c530d28ea294f75af024e4bb58e10527a3167d78ffb0d15e",
+    "stato": "eseguito",
+    "uscita": "nome   | giorno     | minuti\nAnna   | 2027-06-10 | 7\nAnna   | 2027-05-03 | 12\nGiulia | 2027-06-11 | 25\nLuca   | 2027-07-02 | 9\nMarco  | 2027-07-01 | 18\nMarco  | 2027-05-04 | 4\nPaolo  | 2027-06-12 | 3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-sql": {
+    "impronta": "110dcfb85b6439c100d55b130ed7f418eb8249b17f6c3e9bf0b6f8d47bd5750b",
+    "stato": "eseguito",
+    "uscita": "totale\n12.20",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-plpgsql": {
+    "impronta": "69de28914b70fc5ead89a5e72fabd9e754099ec1e0929a7c1c4f85258a1fd670",
+    "stato": "eseguito",
+    "uscita": "minuti | fascia\n12     | media\n4      | breve\n7      | media\n25     | lunga\n3      | breve\n18     | lunga\n9      | media",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-default-nomi": {
+    "impronta": "aa847130a2b159d74171cc5a5f86f1f71534f4aba85f46e34e2cebeed8fbbfc3",
+    "stato": "eseguito",
+    "uscita": "a          | b\nCiao, Anna | Buongiorno, Anna",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-returns-table": {
+    "impronta": "ae7b2d58d2b7e37e3147ebdb18c4d22a9e7b81eef1fd751dae7efba7db611b4a",
+    "stato": "eseguito",
+    "uscita": "giorno     | minuti\n2027-05-03 | 12\n2027-06-10 | 7",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-setof": {
+    "impronta": "b1fce4d92e76716813512d9c45bbddb0cc6e03e0a47a54b5eee5443c44f0b22d",
+    "stato": "eseguito",
+    "uscita": "nome   | citta\nAnna   | Roma\nDavide | Roma",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.plpgsql-do": {
+    "impronta": "0ba39d680d18de2c6a020b4158fc16f4fa2da13182df1cff2e5eb64e9ba2dd99",
+    "stato": "eseguito",
+    "uscita": "NOTICE:  Preferiti ora: 4\nFatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.procedura-call": {
+    "impronta": "57048912cfc386e7d77bc2d3be56643814c97243f7642c7f18c38cbc79e787c1",
+    "stato": "eseguito",
+    "uscita": "nome  | preferito\nMarco | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.plpgsql-notice": {
+    "impronta": "aea3416a94e2f2384195103407980e9852eb6eefc1b2813842bb50e522755c0a",
+    "stato": "eseguito",
+    "uscita": "NOTICE:  Chiamate: 7\nWARNING:  Controlla 7 righe\nFatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.plpgsql-exception": {
+    "impronta": "be0e46d960f1cdebf8a765333267f2cb60aa7d23d5bee5430b8edf7cbb586dce",
+    "stato": "eseguito",
+    "uscita": "minuti non validi: -3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.plpgsql-variabili": {
+    "impronta": "6f765e55dd137aee451b43779354d4a103a85f1923c9880e4e57f47058a5b96b",
+    "stato": "eseguito",
+    "uscita": "media\n11.14",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.plpgsql-ciclo": {
+    "impronta": "b46be64d48e3d26b9fd9e1ac4fcb0f0835c6b7486792f13306f85307c03510a2",
+    "stato": "eseguito",
+    "uscita": "NOTICE:  Gruppo: Famiglia\nNOTICE:  Gruppo: Amici\nNOTICE:  Gruppo: Lavoro\nFatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.plpgsql-eccezione-when": {
+    "impronta": "7d7eaf4f507b547d583115837e3fe09bed9e79311f13269abd70433ecad2dc7d",
+    "stato": "eseguito",
+    "uscita": "NOTICE:  Divisione per zero evitata\nFatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-sostituisci": {
+    "impronta": "ab9d6980c1bd6b26ccb310a96eed9f7d0fb9984b11bc8382ed662f367b917f78",
+    "stato": "eseguito",
+    "uscita": "versione\n1.1",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.funzione-volatilita": {
+    "impronta": "e2a5609a167d9b34db84bcd2a4b63f63232cfd0d6e574c3a9c3902426669b394",
+    "stato": "eseguito",
+    "uscita": "risultato | con_null\n42        | NULL",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-modificato": {
+    "impronta": "d8d4b4061de05373c0089c91f6b660f783e9919ede9ec8fdea26576b1612bc16",
+    "stato": "eseguito",
+    "uscita": "segnata\ntrue",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-normalizza": {
+    "impronta": "2bb153ea53a530773aa3a1501bba9985dbcc8daf17b152a5cb53495cd172d1e4",
+    "stato": "eseguito",
+    "uscita": "email\nnico@example.com",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-registro": {
+    "impronta": "6cd8cf140f4e04a232c49afe861f045a5dda06477e7d274bb969dd269d94e23f",
+    "stato": "eseguito",
+    "uscita": "azione | riga_id\nINSERT | 4\nUPDATE | 4\nDELETE | 4",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-new-old": {
+    "impronta": "d09cb7e30ff32342dabd682c224348c94ed7e798174be62220056d13989f13b2",
+    "stato": "eseguito",
+    "uscita": "contatto_id | prima | dopo\n5           | NULL  | Roma",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-when": {
+    "impronta": "e07c954d765b9611c6b49a07ab8303edae756a743f8f81b2b846593a4e9bece4",
+    "stato": "eseguito",
+    "uscita": "nome    | versione\nParenti | 1",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-blocca": {
+    "impronta": "a4f52a2035be10f604570c2331b73089b19988e871c2950bfa0134584885c65a",
+    "stato": "eseguito",
+    "uscita": "I gruppi non si eliminano",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-statement": {
+    "impronta": "7b6a4e203ec754a9e4a7d75e061cb9a3d7292303508f560d6a02b10fed7d262b",
+    "stato": "eseguito",
+    "uscita": "NOTICE:  Modifica a chiamate\nFatto",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trigger-disabilita": {
+    "impronta": "75c0213de8e7440c0a28ccde941a712f7ea861fe18e36f9c543fbf190b51511b",
+    "stato": "eseguito",
+    "uscita": "gruppi\n3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.matview-crea": {
+    "impronta": "7e694f15a8b1b79d89ba376ef0f6e53b7ef518738180d64310f68167ae899525",
+    "stato": "eseguito",
+    "uscita": "contatto_id | totale\n1           | 19\n2           | 22\n3           | 25\n4           | 9\n6           | 3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.matview-refresh": {
+    "impronta": "b82dcd21da621ee35ef5983508ff75ae69c57615c8e8bc0cb1f5b423668ad0f7",
+    "stato": "eseguito",
+    "uscita": "reale | vista\n100   | 100",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.matview-concurrently": {
+    "impronta": "a7d76aaa3e69a77048d95d4432178a78d9303542001294b9938eb7c2b7c65cff",
+    "stato": "eseguito",
+    "uscita": "gruppo_id | quanti\n1         | 3\n2         | 3\n3         | 2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.matview-no-data": {
+    "impronta": "9b60aa8015eeb57d26d74979f3cdabf5a7cc8749aa912c44bb3e99e8092d44a1",
+    "stato": "eseguito",
+    "uscita": "matviewname | ispopulated\nper_citta   | false",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.matview-indice": {
+    "impronta": "b1632f8ba3c3f9ffa6e9d684fcf4d89ae71109e683019ce80bccc5f99cae0567",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX minuti_contatto_idx ON public.minuti_per_contatto USING btree (contatto_id)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-vector": {
+    "impronta": "c09ab03ef25dc41d222ebce5479a5a51e4875a7c47089154634e93a47ed2fc82",
+    "stato": "eseguito",
+    "uscita": "vettore\n'compr':1 'mel':3 'verd':4",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-query": {
+    "impronta": "21207380e001258095ec2c5bdd75d9fd2313cdb0a8c02cebd55fdc9492e061c1",
+    "stato": "eseguito",
+    "uscita": "con_operatori  | frase\n'mel' & 'verd' | 'mel' & 'verd'",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-websearch": {
+    "impronta": "6342c944dd6d23041fe39a434e661d293ff29072b16de43f3c9862c80d3c8166",
+    "stato": "eseguito",
+    "uscita": "ricerca\n'mel' <-> 'ross' & !'per'",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-match": {
+    "impronta": "dbeee6a67d7fb1c16c017d669fdf5a9d38d5d6d1c51c0a456f0745c8ea05d706",
+    "stato": "eseguito",
+    "uscita": "id\n1\n3",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-rank": {
+    "impronta": "d3adbffb9f9a6ecfdb55d23ed8c904ce8d2a63e6ad80abd1d4d380e808fe372d",
+    "stato": "eseguito",
+    "uscita": "id | punteggio\n3  | 0.083\n1  | 0.061",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-indice-gin": {
+    "impronta": "f3dc85c1ffe48ad5fb94af071e9df96be20efc9475b164d95eab2564b6010669",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX note_ricerca_idx ON public.note USING gin (to_tsvector('italian'::regconfig, testo))",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-colonna": {
+    "impronta": "919161b213dae81c2d21a888b72baaacd8a44cd88b8b659a673d1d892be65a2c",
+    "stato": "eseguito",
+    "uscita": "id\n2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-headline": {
+    "impronta": "63328eb9774e4e802f1d3a4f8ca20a5acabc6d31c43fc478ae243581db0d4ebf",
+    "stato": "eseguito",
+    "uscita": "estratto\nComprare le <b>mele</b> verdi al mercato",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricerca-ilike": {
+    "impronta": "b9b9a43e8a5f676727f9b0d0b3130ab363aed193473f1f5171a5a2c2b35452b6",
+    "stato": "eseguito",
+    "uscita": "nome  | cognome\nMarco | Conti\nElena | Costa",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ricerca-regex": {
+    "impronta": "d10328309e156d389f93fecf0dbd19e3ca9d74a715f622cd6048a9248836693e",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nGiulia",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.testo-dividi-righe": {
+    "impronta": "1359847885f0a455f3ba3eca2d56d6fe1178aed95c715ec8d465e1773dcdccd6",
+    "stato": "eseguito",
+    "uscita": "nome\nAnna\nMarco\nSara",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-configurazioni": {
+    "impronta": "0864fdc48f1c1f8139bdbd71343a017b90c411de094a49ef67edbbe339364ace",
+    "stato": "eseguito",
+    "uscita": "cfgname\nenglish\nitalian\nsimple",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.ts-prefisso": {
+    "impronta": "45c9a57ff517e1051f450b87e63882adade148f7ff1badadac61aebb36bd4a48",
+    "stato": "eseguito",
+    "uscita": "id\n2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-isolamento-default": {
+    "impronta": "dad1027d3117ca95cdb48e31d6df6031c993b642c75b222c7feef0667f3b28e0",
+    "stato": "eseguito",
+    "uscita": "default_transaction_isolation\nread committed",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-isolamento-imposta": {
+    "impronta": "9c6fd01510882696d08bbecf3dce7c003e01572720c97ede20bd1b36a3976962",
+    "stato": "eseguito",
+    "uscita": "livello\nrepeatable read",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-for-update": {
+    "impronta": "be2e54f22f663e448fde0db36dd432d4c795f60d69bcf996c1cd1836574a243a",
+    "stato": "eseguito",
+    "uscita": "preferito\nfalse",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-nowait": {
+    "impronta": "6406f086dbeac9397a985d5dd4ce8e83f8218e812fd657770f223c0453bc9afd",
+    "stato": "eseguito",
+    "uscita": "id | nome\n2  | Marco",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-skip-locked": {
+    "impronta": "eebd664b4b0d84f34748a92617bad3b3cad251d45ca7ed3aea8885e9856402b2",
+    "stato": "eseguito",
+    "uscita": "id | compito\n1  | invia email",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-advisory": {
+    "impronta": "10a40a7ba16482a18a0058e6eb03345336299ab71b8e7db56516ec23b2a67fd1",
+    "stato": "eseguito",
+    "uscita": "ottenuto | rilasciato\ntrue     | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-tabella": {
+    "impronta": "09bb938509002cfe9e248c99f433943748d13b4db919ae1b7e9816938eba686a",
+    "stato": "eseguito",
+    "uscita": "mode\nShareLock",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.lock-timeout": {
+    "impronta": "e53f3e187c163c3e80fcff7f339a230f8bce1a49f1305dfaf291bf1b70b17377",
+    "stato": "eseguito",
+    "uscita": "lock_timeout\n2s",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-crea": {
+    "impronta": "3c6206878ccade1e1715407a833d76bd82592d7c26fcffb291b50980930bcfa6",
+    "stato": "eseguito",
+    "uscita": "extname\ncitext\nplpgsql",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-elenco": {
+    "impronta": "021d1470e93d803f37aaddb155c142df6c8807c54d66b9c42c6ec4f97aeb46b5",
+    "stato": "eseguito",
+    "uscita": "name          | installata\ncitext        | false\nfuzzystrmatch | false\npgcrypto      | false\nunaccent      | false",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-pgcrypto-hash": {
+    "impronta": "a1ec8481e1767badc1b7a1bd31adbe864dc831ee31cbc75245f2cd4e643dfd87",
+    "stato": "eseguito",
+    "uscita": "impronta\nb133a0c0e9bee3be20163d2ad31d6248db292aa6dcb1ee087a2aa50e0fc75ae2",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-pgcrypto-password": {
+    "impronta": "e202f85618d20c5e685265e4dc7c02c5aa48dd0904c46d7030d9d741cf1dc504",
+    "stato": "eseguito",
+    "uscita": "corretta\ntrue",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-unaccent": {
+    "impronta": "dedadd0d69c8f1c9093996c7f1762d6ce0aa601514a0ca13cdb620ab5e2316ba",
+    "stato": "eseguito",
+    "uscita": "senza\nperche e cosi",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trgm-similarity": {
+    "impronta": "e5bdda9702fd7ac89a768cf2ffd8c9e38fc5d45cdae2d21f85fdc64ca7a48944",
+    "stato": "eseguito",
+    "uscita": "somiglianza | simile\n0.33        | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.trgm-indice": {
+    "impronta": "7dbde9d2d6f35e57a4af5c0e5c3ad1db438568a2923be5c92288a55ffe341a39",
+    "stato": "eseguito",
+    "uscita": "indexdef\nCREATE INDEX contatti_nome_trgm ON public.contatti USING gin (nome gin_trgm_ops)",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-citext": {
+    "impronta": "616855d52c4fb0fc108ad878fb6548612d00bf40ce20f5ec526bd10e8a37eaeb",
+    "stato": "eseguito",
+    "uscita": "uguali\ntrue",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "pg.estensione-levenshtein": {
+    "impronta": "5e434896e322ebd157481756898928ae57ac40b9fe7922617a8a4e0e649a0bd5",
+    "stato": "eseguito",
+    "uscita": "distanza | stesso_suono\n1        | true",
+    "strumento": "PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  }
+}

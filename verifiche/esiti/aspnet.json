@@ -1,0 +1,999 @@
+{
+  "aspnet.ricetta-crud-contatti": {
+    "impronta": "eeb45ca42cd27043e12ebca66a180878ca39b2effa82e1bf0e11f74a4f275867",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 201 {\"id\":1,\"nome\":\"Anna Bianchi\",\"email\":\"anna@example.com\"}\nPOST /contatti -> 400 {\"title\":\"One or more validation errors occurred.\",\"errors\":{\"Nome\":[\"Nome obbligatorio\"],\"Email\":[\"Email non valida\"]}}\nPUT /contatti/1 -> 200 {\"id\":1,\"nome\":\"Anna Bianchi\",\"email\":\"anna.bianchi@example.com\"}\nGET /contatti -> 200 [{\"id\":1,\"nome\":\"Anna Bianchi\",\"email\":\"anna.bianchi@example.com\"}]\nDELETE /contatti/1 -> 204\nGET /contatti/1 -> 404",
+    "avvisi": "info: Microsoft.EntityFrameworkCore.Database.Command[20101]\n      Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\n      PRAGMA journal_mode = 'wal';\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\n      CREATE TABLE \"Contatti\" (\n          \"Id\" INTEGER NOT NULL CONSTRAINT \"PK_Contatti\" PRIMARY KEY AUTOINCREMENT,\n          \"Nome\" TEXT NOT NULL,\n          \"Email\" TEXT NOT NULL\n      );\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\n      Executed DbC…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-crud-memoria": {
+    "impronta": "c3ef7055f9a9d91b0e653e5b88afb5b445527bce62c68c1c93dc49faae6d5b67",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 201 {\"id\":1,\"nome\":\"Anna Bianchi\",\"citta\":\"Roma\"}\nPOST /contatti -> 201 {\"id\":2,\"nome\":\"Marco Conti\",\"citta\":\"Milano\"}\nPUT /contatti/2 -> 200 {\"id\":2,\"nome\":\"Marco Conti\",\"citta\":\"Torino\"}\nGET /contatti -> 200 [{\"id\":1,\"nome\":\"Anna Bianchi\",\"citta\":\"Roma\"},{\"id\":2,\"nome\":\"Marco Conti\",\"citta\":\"Torino\"}]\nDELETE /contatti/1 -> 204\nGET /contatti/1 -> 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-validazione": {
+    "impronta": "94d1afdcfb93547c3ab1f2943e6bb1cabb659b00a0df705ea9f63486103bd0b2",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 400 {\"title\":\"One or more validation errors occurred.\",\"errors\":{\"Nome\":[\"Il nome è obbligatorio\"],\"Email\":[\"Email non valida\"],\"Eta\":[\"Età da 0 a 120\"]}}\nPOST /contatti -> 201 {\"nome\":\"Anna Bianchi\",\"email\":\"anna@example.com\",\"eta\":34}\nGET /contatti/9 -> 404 {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.5\",\"title\":\"Contatto non trovato\",\"status\":404,\"detail\":\"Nessun contatto con id 9\"}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-jwt": {
+    "impronta": "5f8b2b563d9cbdcdcf76757fbd93473ef2ede1e2105d4467cc5fd9c82f4c85b4",
+    "stato": "eseguito",
+    "uscita": "login con password errata -> 401\nprofilo senza token -> 401\nprofilo con token -> ciao anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-upload": {
+    "impronta": "5cd307dd0f96065cddaec3b08d805369e4fd181646622d1e346355371e94e045",
+    "stato": "eseguito",
+    "uscita": "salvato contatti.csv (32 byte)\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-paginazione": {
+    "impronta": "6505a83096417cdaa1cfefcef4096e739bb806e09af4771900544983e7d9320b",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 [\"Anna Bianchi\",\"Marco Conti\",\"Giulia Amato\"] [X-Totale: 8] [X-Pagine: 3]\nGET /contatti?pagina=3&perPagina=3 -> 200 [\"Elena Costa\",\"Davide Marini\"] [X-Totale: 8] [X-Pagine: 3]\nGET /contatti?pagina=9&perPagina=3 -> 200 [] [X-Totale: 8] [X-Pagine: 3]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-cors": {
+    "impronta": "2d9277e4018907f1ca8288881cfa762ac3f1a9b2b64f5d01f74a1a07381213d1",
+    "stato": "eseguito",
+    "uscita": "GET da https://rubrica.example.com -> 200\n  Access-Control-Allow-Origin: https://rubrica.example.com\nGET da https://altro.example.com -> 200\nOPTIONS da https://rubrica.example.com -> 204\n  Access-Control-Allow-Headers: Content-Type\n  Access-Control-Allow-Methods: GET,POST\n  Access-Control-Allow-Origin: https://rubrica.example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-errori-globali": {
+    "impronta": "b99a83a2c9a8f480f525157b3fc106950afe9ffc79e80c381139694c6e62398a",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/1 -> 200 Anna Bianchi\nGET /contatti/9 -> 404 {\"title\":\"Contatto non trovato\",\"status\":404,\"detail\":\"Nessun contatto con id 9\"}\nGET /rompi -> 500 {\"title\":\"Errore interno\",\"status\":500}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-ricerca": {
+    "impronta": "befcfe51cb96bf65830ecf52cea4e5a246b94d31c9203cc920b8f02855df7a38",
+    "stato": "eseguito",
+    "uscita": "/contatti?citta=Roma -> [\"Anna Bianchi\",\"Giulia Amato\",\"Paolo Galli\"]\n/contatti?q=ar&decrescente=true -> [\"Sara Bruni\",\"Marco Conti\",\"Davide Marini\"]\n/contatti?citta=Torino&ordina=citta -> [\"Luca Ferri\",\"Elena Costa\"]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-versioni": {
+    "impronta": "a467db7e855da1f70b789056a76fbd1d83d44c68daca8a6545fb711a32e0e96b",
+    "stato": "eseguito",
+    "uscita": "GET /api/v1/contatti -> [\"Anna Bianchi\",\"Marco Conti\"] [X-Deprecata: usa /api/v2]\nGET /api/v2/contatti -> [{\"nome\":\"Anna Bianchi\",\"citta\":\"Roma\"},{\"nome\":\"Marco Conti\",\"citta\":\"Milano\"}]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-background": {
+    "impronta": "b02836afaab59d2c0b71fb326eb5267114f75ed69fd93aa1c99c0063f33600e9",
+    "stato": "eseguito",
+    "uscita": "il servizio gira",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-cache": {
+    "impronta": "5b74863b983a5b011d45d2f1f588086e14cab7719db74925852f6f0a2f5091ad",
+    "stato": "eseguito",
+    "uscita": "elenco, generato la volta 1\nelenco, generato la volta 1\nelenco, generato la volta 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-spa": {
+    "impronta": "3fa2756338289706715787aa683fb735ed6f24d766e5a386f030f3b1e003d0c3",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 <!doctype html><title>Rubrica</title><div id=\"app\">Rubrica</div>\nGET /contatti/7 -> 200 <!doctype html><title>Rubrica</title><div id=\"app\">Rubrica</div>\nGET /api/contatti -> 200 [\"Anna Bianchi\",\"Marco Conti\"]\nGET /api/manca -> 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ricetta-websocket": {
+    "impronta": "314b803ac82ae35b4d897b0c2f08d632688de3a26a1cf5c8e2521aad9706c7db",
+    "stato": "eseguito",
+    "uscita": "eco: Anna Bianchi\neco: Marco Conti\nClosed",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-program-minimo": {
+    "impronta": "dfc7d048003425cebc694dfda21dcbdb8d99c3e2e0bd039b118ce600b108d17b",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-builder-app": {
+    "impronta": "3590873823fb8c9f44498b215f0e40321ccb9b30c9b2b93ade9bcb67c88f4327",
+    "stato": "eseguito",
+    "uscita": "Ciao\nThe service collection cannot be modified because it is read-only.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-richiesta-se-stessa": {
+    "impronta": "a3c2aec7b7aa62644e5552145b7e2fdfc5ad78ae728ce641f9a95545ba3df57c",
+    "stato": "eseguito",
+    "uscita": "Rubrica attiva",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-file-singolo": {
+    "impronta": "400e07d43e9926f57112c9aa1989b2dabe9cc207062b1284d0098063cf080ff2",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna Bianchi\"}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-porta": {
+    "impronta": "ae53ca833cac30d1565f90604cd2734175675fb7b553f00912315544d39a55d9",
+    "stato": "eseguito",
+    "uscita": "127.0.0.1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-launch-settings": {
+    "impronta": "47ff76f10e493de655788c0ae562f3f80a61e6686cd41c7af64d724b1b70843e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-ciclo-vita": {
+    "impronta": "7b46e59d51a4de46692886bd459ee5d2583d1793595d1136f331d6ad834ed030",
+    "stato": "eseguito",
+    "uscita": "avviata\nin arresto",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.avvio-log": {
+    "impronta": "65d29ec5763d7b52d27b9a80d9871fe4be2c0d133de51bc75e91000835db2069",
+    "stato": "eseguito",
+    "avvisi": "info: Rubrica[0]\n      Contatto Anna Bianchi creato\nwarn: Rubrica[0]\n      Email mancante per 7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-mapget": {
+    "impronta": "352393d541de0813f3dddf46245d1c94c4ef230ee51c42d0efaeebb26cf4665b",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 elenco dei contatti\nGET /ping -> 200 pong\nGET /manca -> 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-metodi": {
+    "impronta": "ed2a9c740ef98dcb7b7ba4d0bd88576192c5dfe817dcf90218a826984cffa123",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 200 creato\nPUT /contatti/1 -> 200 sostituito 1\nPATCH /contatti/1 -> 200 modificato 1\nDELETE /contatti/1 -> 200 eliminato 1\nGET /contatti -> 405",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-parametro": {
+    "impronta": "db98a78abe7877362fbc40349855d83d56ded9076be46bd76fae7b8099fc4cbc",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/7 -> 200 contatto 7\nGET /contatti/abc -> 400",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-vincoli": {
+    "impronta": "14cc642ecce0df742dba6fa9dfa23f71ed4700e7218996c0ba19ae6b36226dec",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/7 -> 200 id 7\nGET /contatti/abc -> 404\nGET /gruppi/Amici -> 200 gruppo Amici\nGET /gruppi/Al -> 404\nGET /pagine/99 -> 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-facoltativo": {
+    "impronta": "7503c0bc38dc5555e0e64f283bd738be695b33bcd61c274153d1d516e5c70070",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 tutte le città\nGET /contatti/Roma -> 200 Roma\nGET /rubrica -> 200 pagina 1\nGET /rubrica/3 -> 200 pagina 3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-catch-all": {
+    "impronta": "93541fb102f96e97576c3110ad3ad8fe1a5dbfc9008c9c2aecad9c93fa7c7c08",
+    "stato": "eseguito",
+    "uscita": "GET /file/anna.png -> 200 richiesto: anna.png\nGET /file/foto/2026/anna.png -> 200 richiesto: foto/2026/anna.png",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-query": {
+    "impronta": "4b5b30815c3868bd67b4c12a2bd925d11d7ec474e49760fbc01bec95da9dcec7",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 città=- pagina=1\nGET /contatti?citta=Roma&pagina=2 -> 200 città=Roma pagina=2\nGET /contatti?pagina=x -> 400",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-gruppi": {
+    "impronta": "2d31556b6b8c025b9c41ae76254f2e0b9d01be28487fc56287e3801f6d862dd5",
+    "stato": "eseguito",
+    "uscita": "GET /api/contatti -> 200 elenco\nGET /api/contatti/4 -> 200 contatto 4\nPOST /api/contatti -> 200 creato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-nome-link": {
+    "impronta": "9fafbe5ac2a6402b605cf325ee4acd5611159e6588417a150c193ec373506837",
+    "stato": "eseguito",
+    "uscita": "GET /link -> 200 /contatti/3",
+    "avvisi": "voce.cs(6,45): warning IL2026: Using member 'Microsoft.AspNetCore.Routing.LinkGeneratorEndpointNameAddressExtensions.GetPathByName(LinkGenerator, String, Object, PathString, FragmentString, LinkOptions)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. This API may perform reflection on supplied parameters which may be trimmed if not referenced directly. Initialize a RouteValueDictionary with route values to avoid this issue.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-priorita": {
+    "impronta": "5721a27ea975244cdbb98e496f87f14cd500dfc6f94ea35a8f279e070cd3fe6d",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/preferiti -> 200 i preferiti\nGET /contatti/7 -> 200 contatto 7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-fallback": {
+    "impronta": "a2b1df81d64c67a289d0ae128df3adc0c69b5e665e314598d686b1e276d2b839",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 home\nGET /manca -> 404 Pagina non trovata\nPOST /altro -> 404 Pagina non trovata",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.rotte-gestore-metodo": {
+    "impronta": "81469cef3fd9b2cd274393f4af2d6d0d37162b7ae165ab1082a3a804eb7e5c4b",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 elenco\nGET /contatti/2 -> 200 contatto 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ric-json-corpo": {
+    "impronta": "9353e3922aad01703c8d7c36156bb40833dbb55dd5642bdc32e7f5e22134dc2e",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 200 Anna Bianchi <anna@example.com>\nPOST /contatti -> 400",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ric-query-nome": {
+    "impronta": "1993cdeec7666c9aa1d4ba33a3046c15cd67146ef6e9fab7320dcd1ae1f8a786",
+    "stato": "eseguito",
+    "uscita": "GET /contatti?q=Anna&id=1&id=2&id=5 -> 200 ricerca=Anna id=1,2,5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ric-header": {
+    "impronta": "35d6566561226b3e6ee465184f7acbbd9b19230fa10c88b260af058660fd1869",
+    "stato": "eseguito",
+    "uscita": "GET /ping -> 400\nGET /ping -> 200 chiave abc123",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ric-asparameters": {
+    "impronta": "cf9b7db4b41b6e8b3289e74726e3dce0994e5f72856c21721702655f85a09e14",
+    "stato": "eseguito",
+    "uscita": "GET /gruppi/3/contatti?citta=Roma&pagina=2 -> 200 gruppo 3, città Roma, pagina 2\nGET /gruppi/3/contatti -> 200 gruppo 3, città tutte, pagina 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ric-form": {
+    "impronta": "265dc502055a20ee4cc95ae056bf045324aa1b7ec198be83bebc0957bdc8fd3f",
+    "stato": "eseguito",
+    "uscita": "POST /iscrizione -> 200 Anna <anna@example.com>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ric-contesto": {
+    "impronta": "5dd2ef744bf48b2320f186b8ccfadc0b7f8df5b198012be43abb30722d23144d",
+    "stato": "eseguito",
+    "uscita": "GET /info?x=1 -> 200 GET /info?x=1 http annullata=False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-oggetto-json": {
+    "impronta": "a4507c8b1a6aaa4df35d4332522ebf123c7436cc762531a3e2e9a03ef494e867",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 [{\"nomeCompleto\":\"Anna Bianchi\",\"citta\":\"Roma\"},{\"nomeCompleto\":\"Marco Conti\",\"citta\":\"Milano\"}]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-json-opzioni": {
+    "impronta": "772d50763d8f0c0a8da2b8e2cf27489900d4034eef5aa523e0047c541551e5a6",
+    "stato": "eseguito",
+    "uscita": "GET /contatto -> 200 {\"nome_completo\":\"Anna Bianchi\",\"citta\":\"Roma\"}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-results": {
+    "impronta": "dc306ed2156e489d89eebd6c0212d3cbb2ea7a7e3830e43090d814bbd186c86e",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/1 -> 200 Anna Bianchi\nGET /contatti/9 -> 404\nDELETE /contatti/1 -> 204\nPOST /contatti -> 409\nGET /teiera -> 418",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-typedresults": {
+    "impronta": "7b1af6aa3ef9d3c0161f2010d54794edb55ab81956612143eebdec6f96cd5cbc",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/1 -> 200 \"Anna Bianchi\"\nGET /contatti/9 -> 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-created": {
+    "impronta": "8e3d8cdbc5c6ae9f856ab5b40ba780a4ab6ff206a4979c5134821abb7965cd62",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 201 {\"id\":8,\"nome\":\"Anna Bianchi\"} [Location: /contatti/8]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-testo-html": {
+    "impronta": "e602934c6e266bcbe53c7e33f8874c60386a334f85bfb8281b8370742184e0e4",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 <h1>Rubrica</h1>\nGET /csv -> 200 nome,città\nAnna,Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-file": {
+    "impronta": "433ac9565e72076e1f9c48e59ffb6c19bda01a3dc0789a2ea7882e3e08144346",
+    "stato": "eseguito",
+    "uscita": "text/csv\ncontatti.csv",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-stream": {
+    "impronta": "c92a0dacedbc7a73d0f0deb7aa49f806ccd74935da346308c19da19b9f296bb8",
+    "stato": "eseguito",
+    "uscita": "GET /nomi -> 200 [\"Anna\",\"Marco\"]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-intestazioni": {
+    "impronta": "1c80d3c1328b4f749d3355954da5dee2913174b6a23a695296288fd70b1c8ea5",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 primi 3 contatti [X-Totale: 8]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ris-redirect": {
+    "impronta": "c0e3076a233baeffdc2a813c19456e970623e4b81de039409a31bb2289399b50",
+    "stato": "eseguito",
+    "uscita": "GET /vecchia-rubrica -> 301 [Location: /contatti]\nGET /accedi -> 302 [Location: /contatti]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-attiva": {
+    "impronta": "aa5bec57f6b7d5f1d521344c26be88f72ca2568c6b4aea6bb288b8eb48cce54a",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 400 {\"title\":\"One or more validation errors occurred.\",\"errors\":{\"Nome\":[\"The Nome field is required.\"],\"Email\":[\"The Email field is not a valid e-mail address.\"]}}\nPOST /contatti -> 200 salvato Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-attributi": {
+    "impronta": "a18a0d1f79d3725118adff70e45471029a65c623524bb2e25d69834f73713c91",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 400 {\"title\":\"One or more validation errors occurred.\",\"errors\":{\"Nome\":[\"Nome da 2 a 40 lettere\"],\"Telefono\":[\"Telefono nel formato 333 000 0101\"],\"Eta\":[\"Età fuori misura\"]}}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-parametri": {
+    "impronta": "d8b30103263ea5577dc4d0d708caf31083710aa12cca640fc10b534df2ac387f",
+    "stato": "eseguito",
+    "uscita": "GET /contatti?pagina=3 -> 200 pagina 3\nGET /contatti?pagina=99 -> 400 {\"title\":\"One or more validation errors occurred.\",\"errors\":{\"pagina\":[\"Pagina da 1 a 50\"]}}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-ivalidatable": {
+    "impronta": "e75a1cf68500c8f115d15466b74d5cf1093e441184a447cd6b59e2a86e2d0dd9",
+    "stato": "eseguito",
+    "uscita": "Fine: La fine precede l’inizio",
+    "avvisi": "voce.cs(5,37): warning IL2026: Using member 'System.ComponentModel.DataAnnotations.ValidationContext.ValidationContext(Object)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Constructing a ValidationContext without a display name is not trim-safe because it uses reflection to discover the type of the instance being validated in order to resolve the DisplayNameAttribute when a display name is not provided.\nvoce.cs(5,1): warning IL2026: Using member 'System.ComponentModel.DataAnnotations.Validator.TryValidateObject(Object, ValidationContex…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-annidati": {
+    "impronta": "ff90ee63ae8127a89214e25942701c746b0ef9be6417a63dcc332630e75f8d72",
+    "stato": "eseguito",
+    "uscita": "POST /gruppi -> 400 {\"title\":\"One or more validation errors occurred.\",\"errors\":{\"Membri[1].Nome\":[\"Nome obbligatorio\"]}}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-manuale": {
+    "impronta": "346770fbb392c76fda167c7aa65807ec0c898b68e6f69c79109bdd44edf160fe",
+    "stato": "eseguito",
+    "uscita": "False\nNome obbligatorio\nEmail non valida",
+    "avvisi": "voce.cs(5,53): warning IL2026: Using member 'System.ComponentModel.DataAnnotations.ValidationContext.ValidationContext(Object)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Constructing a ValidationContext without a display name is not trim-safe because it uses reflection to discover the type of the instance being validated in order to resolve the DisplayNameAttribute when a display name is not provided.\nvoce.cs(5,15): warning IL2026: Using member 'System.ComponentModel.DataAnnotations.Validator.TryValidateObject(Object, ValidationConte…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-problemdetails": {
+    "impronta": "5a91fc217ca3cb451533a68ec103ad714eaffc7ca7eb6618592a16dfeea7d3fb",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 409 {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.10\",\"title\":\"Duplicato\",\"status\":409,\"detail\":\"Esiste già un contatto con questa email\"}\nPUT /contatti/1 -> 400 {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"email\":[\"Email non valida\"]}}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.val-filtro": {
+    "impronta": "319cf130d4d13b4404f5edab44e766726757a6195c75d15458bca7ede2830aea",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 400 {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"nome\":[\"Almeno 2 lettere\"]}}\nPOST /contatti -> 200 salvato Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-singleton": {
+    "impronta": "0481580d8134501c0d918c53741ca4ce914c3ba9484a54048ba5537406c25b3b",
+    "stato": "eseguito",
+    "uscita": "GET /visite -> 200 visita 1\nGET /visite -> 200 visita 2\nGET /visite -> 200 visita 3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-scoped": {
+    "impronta": "df1d5b39bccc095631a76c17419c69b0e423f7189a81f9de444ddf890b8cf626",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 stessa istanza: True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-transient": {
+    "impronta": "ac4c8cfc4137f098c77c98d1a26aaac5911d05799252a5a73a9c25a4969ab1c0",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 stessa istanza: False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-iniezione-gestore": {
+    "impronta": "4f11548be84ff404032522268c9abe99ec8d9c8a9006e6d7b48f17b46c2674a0",
+    "stato": "eseguito",
+    "uscita": "GET /a -> 200 Ciao\nGET /b -> 200 Ciao\nGET /c -> 200 Ciao",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-interfaccia": {
+    "impronta": "2fa16afeadbde66a3396d1c41ddaa5a02a32184b08cba3477ae32d3e65c8cedd",
+    "stato": "eseguito",
+    "uscita": "GET /contatti/1 -> 200 Anna Bianchi\nGET /contatti/2 -> 200 Marco Conti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-options": {
+    "impronta": "5b1178888f4959c5772abb97d0dfc697de2f3f5963855731264e306188fd624b",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 smtp.example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-keyed": {
+    "impronta": "319e2393a9537cdfaff104db5167e9d9c7cad25d2d23c4d483c064f8319f9598",
+    "stato": "eseguito",
+    "uscita": "GET /avvisa -> 200 sms: Ciao",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-scope-manuale": {
+    "impronta": "2995fe951d56291ec5954db5370cb7a4603f4b1309aa745ce62d88b90b163bbe",
+    "stato": "eseguito",
+    "uscita": "sessione aperta",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.di-servizio-sfondo": {
+    "impronta": "cfa5bd4cde6ae82095bef8f7cdb06ad8aa054f93d63eb1fe5a62d72c5eb066c7",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-appsettings": {
+    "impronta": "66d8edd8a79a8a4eaeb7f2b80a3fdc5dbae1c87587ac75e049fcec06f8f1e48c",
+    "stato": "eseguito",
+    "uscita": "Rubrica\nsmtp.example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-ambienti": {
+    "impronta": "fba371cea7330cf262ce714449e5d174775162e0669b0dd09de5c86b638f8f79",
+    "stato": "eseguito",
+    "uscita": "True\nRubrica (sviluppo)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-iconfiguration": {
+    "impronta": "0a69d4ec020b2cb57c5a4480dbeb82a219b78fd828975acf556f948bd5db2268",
+    "stato": "eseguito",
+    "uscita": "588\n30\n2\nData Source=rubrica.db",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-bind-sezione": {
+    "impronta": "e102c57bee6f73f7164cdcf87fd4e0d24a8238bf9b8c8542704b58f605dc1edf",
+    "stato": "eseguito",
+    "uscita": "smtp.example.com:587",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-variabili-ambiente": {
+    "impronta": "918bf24ed96ef32a9d9d47df1adc8aff4832d8e0e43fbe0ba834566260db9608",
+    "stato": "eseguito",
+    "uscita": "smtp.example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-riga-comando": {
+    "impronta": "f87e64f4405cb7925dcbebbd446fa022e7c9ab0cb7d2d3e421aee478779dd7c6",
+    "stato": "eseguito",
+    "uscita": "cli.example.com\n2525",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-ordine-fonti": {
+    "impronta": "487bab1a38c0c3961abbdea34a4dfcdb59f312d63eeffa3a3abd4bc10bf1a6e9",
+    "stato": "eseguito",
+    "uscita": "json.example.com\nenv.example.com\ncli.example.com",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.conf-options-validazione": {
+    "impronta": "953f6c790ebf94fa29ae31b041c6c5b78cf115dc011d8d5e2e1515b64e8ee2a2",
+    "stato": "eseguito",
+    "uscita": "1",
+    "avvisi": "voce.cs(7,1): warning IL2026: Using member 'Microsoft.Extensions.DependencyInjection.OptionsBuilderDataAnnotationsExtensions.ValidateDataAnnotations<TOptions>(OptionsBuilder<TOptions>)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Uses DataAnnotationValidateOptions which is unsafe given that the options type passed in when calling Validate cannot be statically analyzed so its members may be trimmed.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-pipeline": {
+    "impronta": "6846907fa55472e468a1cd29ecea1f46d4fef91305b1d372e31e94b6b4c23517",
+    "stato": "eseguito",
+    "uscita": "GET /saluto -> 200 ciao dal ramo [X-Passato: si]\nGET /altro -> 200 fine della pipeline [X-Passato: si]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-ordine": {
+    "impronta": "2da5a6722f81c23879f0db6e5a4d321388a315e771403dcfd3e22be58b7d3040",
+    "stato": "eseguito",
+    "uscita": "GET / -> 401\ngestore eseguito\nGET / -> 200 ok",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-classe": {
+    "impronta": "a73d531c7271b4213ec4807b07b5d96a7e630e1f137d495295b8aef4f373af4f",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 ok [X-Versione: 1]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-eccezioni": {
+    "impronta": "45728f92dd6f5c6fd9fa26bfabdefdc630802bb1f13f0941a65ea37829f94fc9",
+    "stato": "eseguito",
+    "uscita": "GET /rompi -> 500 Errore interno",
+    "avvisi": "fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]\n      An unhandled exception has occurred while executing the request.\n      System.InvalidOperationException: boom\n         at Program.<>c.<<Main>$>b__0_1() in <tmp>\\voce.cs:line 6\n         at Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F2DEBA3FE0CB739556E73BC4CBFB8E64902FA57F82244225EE2F9DAEBC9D1297F__GeneratedRouteBuilderExtensionsCore.<>c__DisplayClass2_0.<MapGet0>g__RequestHandler|5(HttpContext httpContext) in <tmp>\\dotnet\\runfile\\voce-a95416c3e1129f7d769b9d483272fb089dd800578c840eac1704572fbf…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-status-pages": {
+    "impronta": "1ed55b0fbaa45522aff3402093a7c06a7d8b9f56c95d65f9b72eaa3245a2c0be",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 home\nGET /manca -> 404 Stato 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-cors": {
+    "impronta": "de47171c17d64055388d9093de7b8b9b5ed3d0282ee0516167960be50fefe71a",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 elenco [Access-Control-Allow-Origin: https://rubrica.example.com]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-compressione": {
+    "impronta": "4e9f591e51da051f60c75e2916344ea0e36e62f0b0f83b864b7f23e780d0c9e4",
+    "stato": "eseguito",
+    "uscita": "gzip",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-rate-limit": {
+    "impronta": "4749f5d84b2d33a414c70dd17dc102010ecf4274ffcf0b96785b7a1d4508a914",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 ok\nGET / -> 200 ok\nGET / -> 429",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-file-statici": {
+    "impronta": "c14ddbba6e842dc82a84c9eb21984d1cd76f8f5f72eb619114a7b092bb547d00",
+    "stato": "eseguito",
+    "uscita": "GET /ciao.txt -> 200 Ciao dalla rubrica\nGET / -> 200 api",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.mw-timeout": {
+    "impronta": "8a7b3169fca049767e5fbd4407357409cff6df1a675ae4cacc644d385bd97f03",
+    "stato": "eseguito",
+    "uscita": "GET /lento -> 504",
+    "avvisi": "warn: Microsoft.AspNetCore.Http.Timeouts.RequestTimeoutsMiddleware[1]\n      Timeout exception handled.\n      System.Threading.Tasks.TaskCanceledException: A task was canceled.\n         at Program.<>c.<<<Main>$>b__0_0>d.MoveNext() in <tmp>\\voce.cs:line 9\n      --- End of stack trace from previous location ---\n         at Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F757BA296400C1718969DF74A0C81E4447E140D03B5EF9CAD49147E67BDBBAB51__GeneratedRouteBuilderExtensionsCore.<>c__DisplayClass2_0.<<MapGet0>g__RequestHandler|5>d.MoveNext() in <tmp>\\dotnet\\runfile\\voce-22f0055c78…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-modello-contesto": {
+    "impronta": "fe7c052174b85406acd3123073484dba2b9e3193e9575a707951a828ff62880f",
+    "stato": "eseguito",
+    "uscita": "Contatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-adddbcontext": {
+    "impronta": "7889079f5fdb0df566a612e2a953bdff521c216d3645d8a08e27e04bdac53f08",
+    "stato": "eseguito",
+    "uscita": "GET /db -> 200 Microsoft.EntityFrameworkCore.Sqlite",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-crea-database": {
+    "impronta": "988f9f660eeb7b681efc348e363cf2c59a8440d955133cc080208d9c953292a7",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\n0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-migrate-avvio": {
+    "impronta": "298988803e339d05ad2ea57329faf798e190cdc3d9b7eaad8244a05b86b45d0e",
+    "stato": "eseguito",
+    "uscita": "0",
+    "avvisi": "info: Microsoft.EntityFrameworkCore.Migrations[20406]\n      No migrations were found in assembly 'voce'. A migration needs to be added before the database can be updated.\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\n      Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\n      PRAGMA journal_mode = 'wal';\ninfo: Microsoft.EntityFrameworkCore.Migrations[20411]\n      Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.\ninfo: Microsoft.EntityFrameworkCore.D…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-query-async": {
+    "impronta": "fb35363ccff7f5ff5b2ec60335cbff6e392035e21d9a5da472e76194f32a386b",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi, Giulia Amato\nMilano\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-asnotracking": {
+    "impronta": "2184e8a44cdaf8adb4835665a068e903d8a9526941e54e70208560b8966bcf09",
+    "stato": "eseguito",
+    "uscita": "0\n3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-inserisci": {
+    "impronta": "5cb6dffbbadfd4031994401392b02ceb294305dffba90a4b25f1dc1af88c1409",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-modifica": {
+    "impronta": "5a7dbf58055871e7279eedc56b499973099582b1e4c3cc023a9ed65f074c5085",
+    "stato": "eseguito",
+    "uscita": "1\nTorino",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-massivo": {
+    "impronta": "75567b11aafc4973f00b0f45a58e6a618207f48238cf06e84289d33cd0572b8e",
+    "stato": "eseguito",
+    "uscita": "2 aggiornate, 1 eliminata",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-pagina-filtri": {
+    "impronta": "c904c61ce6184abdba8eddd0cd24ce2bfde4c4e7a9b6ebeefc219bf65f0e2898",
+    "stato": "eseguito",
+    "uscita": "Marco Conti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ef-relazioni": {
+    "impronta": "633335b4552ec00a5fe94dbff26b510fa50c8590b809ff4798e2f782061cc01c",
+    "stato": "eseguito",
+    "uscita": "Amici: Marco Conti, Luca Ferri",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-jwt-configura": {
+    "impronta": "1f9ca2e8f7ac16a3b100cd76c2e96c37bd42c35f4c76f23db850861cf8e8b8aa",
+    "stato": "eseguito",
+    "uscita": "GET /riservato -> 401 [WWW-Authenticate: Bearer]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-jwt-emetti": {
+    "impronta": "abd5de8f2ff4076ecd4c77d6633b8e277c31564c0f3c1242da208af6875c16d4",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-richiedi": {
+    "impronta": "cf400cddac963f53e4d075299ac83d55f90b7f563865c1f6c8596aa5c91ede8d",
+    "stato": "eseguito",
+    "uscita": "GET /pubblico -> 200 per tutti\nGET /riservato -> 401 [WWW-Authenticate: Bearer]\nGET /riservato -> 200 dati riservati",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-claims-utente": {
+    "impronta": "a57ed960cac705609a231782a1474279cfe9845c9ffe2495120363f9caeeca12",
+    "stato": "eseguito",
+    "uscita": "GET /io -> 200 Anna Bianchi, admin=True",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-policy": {
+    "impronta": "9a461effd56e5790c176797ca4222b007d1b18917aea60f2024b7724f44dda7c",
+    "stato": "eseguito",
+    "uscita": "DELETE /contatti/1 -> 401 [WWW-Authenticate: Bearer]\nDELETE /contatti/1 -> 403\nDELETE /contatti/1 -> 200 eliminato 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-anonimo": {
+    "impronta": "0ed273f6f3057321269ee5e55f91bd516ebb5f70f61dbb40c2e80fe05076e5d0",
+    "stato": "eseguito",
+    "uscita": "GET /login -> 200 form di accesso\nGET /contatti -> 401 [WWW-Authenticate: Bearer]\nGET /contatti -> 200 elenco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-cookie": {
+    "impronta": "83548a2e8d2abf10b4e0b9fd47436442a405f5e01308b6e7313d84de2c17ef4a",
+    "stato": "eseguito",
+    "uscita": "POST /login -> 200\nGET /profilo -> 200 Anna Bianchi",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-password-hash": {
+    "impronta": "96edd90d7250f9c493cde6f741ca0dc33de3df61a9c526184d507a4bbd7c69dc",
+    "stato": "eseguito",
+    "uscita": "Success\nFailed",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.auth-api-key": {
+    "impronta": "e912ae66b01ae610ed7607dcdcacf5356a9beb3d1335e2361c2fe41e519571ae",
+    "stato": "eseguito",
+    "uscita": "GET /api/contatti -> 401\nGET /api/contatti -> 200 elenco",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.oa-abilita": {
+    "impronta": "6f92a3c612b432df463d9dae1d5dee7ad7003999f1a53a86199419e428886418",
+    "stato": "eseguito",
+    "uscita": "/contatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.oa-metadati": {
+    "impronta": "35d9f7c301448b1dbcf5a1e6e34be7660245d9aad731f76dfbd4d62308d55dec",
+    "stato": "eseguito",
+    "uscita": "Elenca i contatti · elencaContatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.oa-risposte": {
+    "impronta": "d2c36e3a432e541a68d136617bfd525671c24c4ba111956a1a164eeb21ea3519",
+    "stato": "eseguito",
+    "uscita": "200, 404",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.oa-trasformatore": {
+    "impronta": "01bd2b2e525bb372e6019018231979b002f6212db0beae908094b17be65ccc64",
+    "stato": "eseguito",
+    "uscita": "Rubrica API",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.oa-interfaccia": {
+    "impronta": "64ba328fecaf9fb80f646e295aaa9c32e272df0be2cca18fb1b32323d2d0fc09",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ctrl-primo": {
+    "impronta": "6cdad9c823d6a4c6071871ea42ecb993fdd25cbce4e705930e28c6fbc1ed3f73",
+    "stato": "eseguito",
+    "uscita": "GET /api/contatti -> 200 elenco dei contatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ctrl-azioni": {
+    "impronta": "14f9dca2d47b58f92f58fe8981ffac1b4edf006e798d15635c18e815b7b9e3de",
+    "stato": "eseguito",
+    "uscita": "GET /api/contatti/1 -> 200 Anna Bianchi\nGET /api/contatti/9 -> 404 manca\nPOST /api/contatti -> 201 {\"nome\":\"Luca Ferri\"} [Location: /api/Contatti/8]",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ctrl-apicontroller": {
+    "impronta": "627eabb9bc42fb74354a453df92e0e54ecf79a2e91d0c10fd120b41f17d7af10",
+    "stato": "eseguito",
+    "uscita": "POST /api/contatti -> 400 {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"Nome\":[\"The Nome field is required.\"]},\"traceId\":\"00-f737b2cc6b2670e09db180b6527c03e1-0eded1eb5f8eaeb4-00\"}\nPOST /api/contatti -> 200 creato Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ctrl-di": {
+    "impronta": "565f6950cf78f7cbda9afba29e16ece2a03bb37591aa271cc4c07fa1b5adb83a",
+    "stato": "eseguito",
+    "uscita": "GET /api/contatti/2 -> 200 Marco Conti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ctrl-percorsi": {
+    "impronta": "a7c09bf5fe569a0f07810435017bfce7183a0a9832a661ac70af0f919c61f0e0",
+    "stato": "eseguito",
+    "uscita": "GET /api/contatti/preferiti -> 200 i preferiti\nGET /ping -> 200 pong",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.ctrl-quando": {
+    "impronta": "23734c555f8f81bd1e86c9dfba66de8e096d169f9cf48071f9531a2412b9b0aa",
+    "stato": "eseguito",
+    "uscita": "GET /minimal/5 -> 200 contatto 5\nGET /controller/5 -> 200 contatto 5",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.razor-pages-minimo": {
+    "impronta": "8cc05d6d43151d891a8e6bda7ff3f79c97a6fdf2a94f031a4f27a19d03fa540f",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 <p>Anna Bianchi, Marco Conti</p>",
+    "avvisi": "voce.cs(4,1): warning IL2026: Using member 'Microsoft.Extensions.DependencyInjection.MvcServiceCollectionExtensions.AddRazorPages(IServiceCollection)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Razor Pages does not currently support trimming or native AOT. https://aka.ms/aspnet/trimming",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.razor-gestori": {
+    "impronta": "afa2e72d201df2bc7392d2296037dc1ebd337eb1371aace501c4134aaee02ed0",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 <p>elenco</p>\nPOST /contatti -> 200 <p>aggiunto Luca</p>",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.test-program-partial": {
+    "impronta": "328cde52f24af6741d1cc6f2dc4ae06f80c6635381faf183da8991ffde4d64f6",
+    "stato": "compilato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.test-testserver": {
+    "impronta": "504acb24d62d6ae05bbb93d12571767a52fecaafd517c64b5afc0cd8e91bd572",
+    "stato": "eseguito",
+    "uscita": "contatto 7",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.test-risposta-json": {
+    "impronta": "99d5a98e37ec97ad2413862dcdaae69a4cdecbecc994a1d45d12462d65c24094",
+    "stato": "eseguito",
+    "uscita": "OK\nTrue",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.dist-kestrel": {
+    "impronta": "518a1cf2d0d24365c461d2db212f3a1983a7a486d78dc0e570a9b6979e448efb",
+    "stato": "eseguito",
+    "uscita": "POST /carica -> 200 15 caratteri\nPOST /carica -> 413",
+    "avvisi": "fail: Microsoft.AspNetCore.Server.Kestrel[13]\n      Connection id \"0HNQIUQJCENGD\", Request id \"0HNQIUQJCENGD:00000002\": An unhandled exception was thrown by the application.\n      Microsoft.AspNetCore.Server.Kestrel.Core.BadHttpRequestException: Request body too large. The max request body size is 1024 bytes.\n         at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.Http1ContentLengthMessageBody.OnReadStarting()\n         at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.MessageBody.TryStartAsync()\n         at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.Http1Content…",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.dist-proxy-intestazioni": {
+    "impronta": "f807c87ce89ebc2f4a40560807385eb3d19c94bcf0d30eb266ed01e618666cb6",
+    "stato": "eseguito",
+    "uscita": "GET / -> 200 https da 203.0.113.9",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "aspnet.dist-health": {
+    "impronta": "b7835a9ba96d1808a50b4032f0f42de3dc9ed52b9552b7c6950a5bcf6a234403",
+    "stato": "eseguito",
+    "uscita": "GET /health -> 200 Healthy",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  }
+}

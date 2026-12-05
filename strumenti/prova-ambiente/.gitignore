@@ -1,0 +1,15 @@
+# Ricreabili: npm install (vedi package.json), cargo build in rust/,
+# ambiente virtuale Python da python/requirements.txt
+# (PySide6 nel venv ~600 MB; slint compilato in rust/target; i progetti Qt si costruiscono
+# nella cartella temporanea del giro e spariscono a fine prova)
+node_modules/
+.npm-cache/
+.tipi/
+rust/target/
+rust/.cargo-home/
+rust/*/examples/
+rust/prove-tauri/gen/
+python/.venv/
+python/__pycache__/
+**/__pycache__/
+*.pyc

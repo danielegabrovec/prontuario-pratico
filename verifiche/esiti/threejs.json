@@ -1,0 +1,643 @@
+{
+  "threejs.ricetta-cubo-ruota": {
+    "impronta": "6979f67e6f1d0d02e1f3118ad1c107ae6ee8043bbf8e79b7dafacb9fcf926578",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-luce-ombra": {
+    "impronta": "561e09fe08459f3c0ccee72105cd1809db067e5f3e08c9be88f63ad9b39060cf",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-carica-modello": {
+    "impronta": "bd547dc070a7a5c8b200d5b06d443ffdf0182092ff4a4b88c98ec0321732ad72",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-orbita": {
+    "impronta": "0a3bfd5a2ddfe8565686f8e16d65c924b3be42d4b05f653176ffe761ad45ff6c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-clic-oggetto": {
+    "impronta": "facbac181fbfd3efa93829eeabd90753693146ed902539c9d691d5f7df225311",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-pianeta": {
+    "impronta": "1d7bfb54d9b550bf4b79decca480e48430e940ff4ffdd73d729059e301ca1dea",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-scena-adattiva": {
+    "impronta": "6e0a9a1f87e47a8f8e5dc74b8261a267efd8acbe0235719e7fb42b6be78991e0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-molti-cubi": {
+    "impronta": "f5e7e74bbdb05c726348c0d21741f1bf6ef8b076ef520a78d6a74315c4b5e467",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-anima-modello": {
+    "impronta": "d9d5c02a9e3a7ebf8dfab334db64fb6ec18dc85d21d098cc8b7d968f8c63ba19",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ricetta-hover": {
+    "impronta": "290549eb2be7f5b8a4f79fb3d651dd264e087e0772207f897bc86427c5539000",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.importa-three": {
+    "impronta": "19fa26793ff9afd767d0a754c4a1c43ef6380a9f715f8992b824b7cd8bbbb90f",
+    "stato": "eseguito",
+    "uscita": "187 function function",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.importa-addons": {
+    "impronta": "66ab96586cb447343dc61515d2b4c795a5c891ad14e94ba7a7f9ef8640f53ff7",
+    "stato": "eseguito",
+    "uscita": "function function",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.scena": {
+    "impronta": "73a0bd0dd946a09bbfb5439edac40175394dadabcb1ed384a11dda5b5453ad9a",
+    "stato": "eseguito",
+    "uscita": "Scene 0\n202030",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.camera-prospettica": {
+    "impronta": "99a0b8938faeb1fb22aaa99a4dcb64a88f56f9265670d6159f96e0c66d1fdf79",
+    "stato": "eseguito",
+    "uscita": "60 1.78 5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.camera-ortografica": {
+    "impronta": "53edd16208a65a7453e710d1e7c72f37fe45069bb78b0763405fc800442d24fb",
+    "stato": "eseguito",
+    "uscita": "-4 4 3 -3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.renderer": {
+    "impronta": "40984482c1b9db2f816c07b5cca1da2d22c0ed9f94e95b391ca3951957cc734f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.renderer-canvas": {
+    "impronta": "c9b59c6d10d68ed198ead247a5b54c9f17da397a74ad42519ff6da8b5ff8fc22",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.render": {
+    "impronta": "5c0d942ad3a463415396cedbc40061f9de5d9bb7fa294d97ad7042064700fca0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.box-geometry": {
+    "impronta": "d1aa2d4272e919470b85a4d1454e1f00d34f85c4a179d564127ed238945af13c",
+    "stato": "eseguito",
+    "uscita": "2 1\n24",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.sphere-geometry": {
+    "impronta": "9f58f988e603e60e855ee7ab82464094dfc97aefcf5bb9d55f053a257a72d227",
+    "stato": "eseguito",
+    "uscita": "1\n561",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.plane-geometry": {
+    "impronta": "0a97e1c3dadd6a7638f47691f6c078970ed7c44a7b670028fb25da9c8978d51c",
+    "stato": "eseguito",
+    "uscita": "-1.57 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.cylinder-geometry": {
+    "impronta": "6e4d63630c80919a2c45fafbd28081efd36825bda262e5cc69db7e6b16b74aa5",
+    "stato": "eseguito",
+    "uscita": "3 0 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.buffer-geometry": {
+    "impronta": "637365fc0b7ba17123ac28b75ae800df7b7021fd230fbfcde23301d795a65f66",
+    "stato": "eseguito",
+    "uscita": "3 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.mesh-basic": {
+    "impronta": "32125e7aeb01be212d74be4bb636e144f5bf01ea20fc8720036cd51155c4fae6",
+    "stato": "eseguito",
+    "uscita": "MeshBasicMaterial ff6600",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.mesh-standard": {
+    "impronta": "99aadf4705108369747c9b500f46f61dee61dc2d92af52403735dd1edeb002ef",
+    "stato": "eseguito",
+    "uscita": "0.3 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.mesh-physical": {
+    "impronta": "1b6f81840fc9c979171a4ea6a5f360a08e277f14679ae8c1c85608204a47a62c",
+    "stato": "eseguito",
+    "uscita": "1 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.colore": {
+    "impronta": "1c440f555774643a4420e0c63082ffae3b61aad07b5f4787376f25236b630d84",
+    "stato": "eseguito",
+    "uscita": "ff6347\nff0000\nbc00bc",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.trasparenza": {
+    "impronta": "91c3ec7b9254fa9c9a1b4e1af7af0679826ddcb3e51fef314be76eaf683850e0",
+    "stato": "eseguito",
+    "uscita": "true 0.4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.wireframe": {
+    "impronta": "baed7beec253a1cd61e4bffc9ef7cfc61b00b526fcab70ea68eee705f1df791e",
+    "stato": "eseguito",
+    "uscita": "true\nfalse",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.mesh": {
+    "impronta": "e483c57b7e2db22eb1faff8fb7a9f489bf07affde7a700fd145d94258e721ee1",
+    "stato": "eseguito",
+    "uscita": "Mesh 1 true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.group": {
+    "impronta": "771df50c96ee4430b58f0181ea2363e7173cb8849ef6ddcf1af44d4b35f36724",
+    "stato": "eseguito",
+    "uscita": "[ 2, 1, 0 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.trasformazioni": {
+    "impronta": "705229f9872ac53a30a68c6d3a50ce19fb71b83371bb7b5110386d4e3af07ad5",
+    "stato": "eseguito",
+    "uscita": "[ 1, 2, 3 ] 1.571 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.side-doppio": {
+    "impronta": "9665ed5125085ef2e1d926da23b50359ffbb4043f1b46cc9619747c7e1295a9c",
+    "stato": "eseguito",
+    "uscita": "true 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.luce-ambiente": {
+    "impronta": "41ff89a99571033e0970b01a3915f6063400a7dd1039849b2311a75dba7eceef",
+    "stato": "eseguito",
+    "uscita": "AmbientLight 0.4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.luce-direzionale": {
+    "impronta": "196a09805db967ef2f976aa991db25ae9f3bcccfe6f9c4ec7e3f2234870a4de7",
+    "stato": "eseguito",
+    "uscita": "[ 5, 10, 7 ] [ 0, 1, 0 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.luce-puntiforme": {
+    "impronta": "afce2fb4525f3e90d53ccb7fb78625026f1a0175a1405e9157e27b8d2b63b04b",
+    "stato": "eseguito",
+    "uscita": "60 2 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.luce-spot": {
+    "impronta": "2dc86dacd17cd8223dc6afc526652c218d86df15ae8e542f8db7b509e336a969",
+    "stato": "eseguito",
+    "uscita": "0.524 0.3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.luce-emisferica": {
+    "impronta": "2a5d26fa2723f0019d34f7db24a689963a541961551c4de4db4867cbb733fcff",
+    "stato": "eseguito",
+    "uscita": "99ccff 554433",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.ombre-renderer": {
+    "impronta": "4e21db7ea7a3e7d0337a5b01a7cf8f10c61c7eab21ad838b59bc66f6696e09d8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ombre-oggetti": {
+    "impronta": "d9157d24c0cc1ac9677013d1387d498772b5bfd949045ac744c86f988ef7af99",
+    "stato": "eseguito",
+    "uscita": "true true true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.ombre-qualita": {
+    "impronta": "b34f79f5f2c13eb6fd11fec88d46a127aa9cb35e03338f8632e7f8c7b2c0e9fa",
+    "stato": "eseguito",
+    "uscita": "2048 10 -0.0005",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.helper-luce": {
+    "impronta": "6c26363afc200d9d3e53d35abfb82ef140c44836407a5ea6f637b3acad615c89",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.loop-animazione": {
+    "impronta": "8c6092e591354e6149abd8dd2472cc5b0dfa4487c8731a29265faaa2e010673d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.timer-delta": {
+    "impronta": "0ebd3289a4b45b289bc28bae7f0fbe4585f2c205cb0a0d918dea4f392ed97781",
+    "stato": "eseguito",
+    "uscita": "0.5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.ruota-nel-tempo": {
+    "impronta": "4547ca2026c25714d23d76dacb3daa99486518baea1982e8d7357b9cae1130fc",
+    "stato": "eseguito",
+    "uscita": "1.571",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.oscilla-seno": {
+    "impronta": "02fefe8a1db8b62d5e296e5ba67df819c3858d9834c9140f16f1d2c2557116d7",
+    "stato": "eseguito",
+    "uscita": "1.5\n-1.5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.avvicina-lerp": {
+    "impronta": "6f4510d4435d2a6acf2a45eb86f03f4736e34013871eadd0e3126ed15cde70d1",
+    "stato": "eseguito",
+    "uscita": "3.93\n6.32",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.mixer-modello": {
+    "impronta": "0ec8ad581fc4f2054648665dcc7063b296a56b8cd36672ca0b0e19d1de36b23f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.clip-personalizzata": {
+    "impronta": "8d0ac3106cb3a3dd68954be8426b7ea08a34d4d25e8e01ef1590e1d794a23b75",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.ferma-loop": {
+    "impronta": "9d5bc6899de10e35e9802f00b860790d5e3541f8e203121edab29bbd23572dad",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.orbit-base": {
+    "impronta": "62937cdcec0c7740194795740df9b549b00879c7ed9504d36bbcc6a1d658d573",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.orbit-damping": {
+    "impronta": "2f42c27bfd1384381212641e861f143ed4902573b23390a5ce3c5bab7eb89ffd",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.orbit-limiti": {
+    "impronta": "62179f9a08d6d5886702f040a1adbbd76755b94efd0ee9e84503a7baaa31fcf8",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.orbit-target": {
+    "impronta": "aabd3ee218d4eecd72253b3b847288e0b3b1b26765e2f87d721207619e429837",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.orbit-auto": {
+    "impronta": "62b85272f99541d2c2c7b83a416e73faee075a4fce2562896ef32e9f7733ce43",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.orbit-disattiva": {
+    "impronta": "14b0f20fbff3c532e87d0ea9b9a0ea38d2dfed2f760af32985feaab4ddc1071b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-carica": {
+    "impronta": "ed88fddcaa88d92187364ac8cfaa2bb99176d52648c9d931a474473532b0af82",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-async": {
+    "impronta": "d6bc87be14ee493a3e3263ffb47a4e8a235a82f08b1a7d589a1cdfaef08b672f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-centra-scala": {
+    "impronta": "b4d630ffe96115cb21204a12ff31529602ae683ae34ab70c88df09dd8c67afa0",
+    "stato": "eseguito",
+    "uscita": "[ 2, 1, 1 ] [ 0, 0, 0 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-ombre": {
+    "impronta": "c78f4fabe508e1fa41f1b2e4f4493e33b70d48fab6934f262e3bfa1a52f6fa51",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-trova-nome": {
+    "impronta": "e648ed1f92aa5b488ff26664fc262a430fb48301052a56871f8c33b30545b0a4",
+    "stato": "eseguito",
+    "uscita": "true 3.14 undefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-avanzamento": {
+    "impronta": "d060b56475d31f59b1844964eb22b288920d2ebd8a06e8060e4250f82fe20113",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.gltf-draco": {
+    "impronta": "50b27867faef94d98021f0bb0fae368dc219e6c39709f69e9be54c5c0f2529e6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-carica": {
+    "impronta": "4daa760cbfa22338e1bbd0d23b362b4deaf58df54d195e1f6d2a15792ffec008",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-colorspace": {
+    "impronta": "b4af747b1b4157cb0a90323704de3cc6c88167d25c76d57013ce299e760d2301",
+    "stato": "eseguito",
+    "uscita": "\"\"\nsrgb",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-ripeti": {
+    "impronta": "b522d45401c16261281a34927748035c69e922bc2a8124a502c266637d0d9ef2",
+    "stato": "eseguito",
+    "uscita": "true [ 8, 8 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-normal": {
+    "impronta": "057a9065d90c258f3ef25ec7ba24d57df5e31489171e68a5fe6b690f7f429b86",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-roughness": {
+    "impronta": "92042e8e3340d79373864fe3e76aded43a84cbec8d7d1886a45c912e219d7a98",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.sfondo-scena": {
+    "impronta": "f2b53c80787b5897bc19289e25625427b3156975e16571d72181fddbd6b502bb",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.ambiente-hdr": {
+    "impronta": "fde817a63c78740b1da8a175ad7bb1e675bfe5875a731b78f6489fcfbf40fc16",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-canvas": {
+    "impronta": "721ca1ebe2a82a1db538fcc8ecfdec6c6a370a7b422506cb12fbeddf817a1d26",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.texture-anisotropia": {
+    "impronta": "53e1edbfdc904dd95e1f064057132b23f749e18486dc08ff4d764f70694451b5",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.pointer-coordinate": {
+    "impronta": "42e477ff2c3749b8c918bce26a1d2af5a744354e45a150ae899ae1805d86af88",
+    "stato": "eseguito",
+    "uscita": "[ 0, 0.5 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.raycaster-mouse": {
+    "impronta": "d0524f1fab80952a932112721c6fddfe502d9673607656abd735d48df9791ecb",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.raycaster-raggio": {
+    "impronta": "f5d92e1419538eb30886aadefbe5dcb1a44370b404a5b730d911bae990ff13a0",
+    "stato": "eseguito",
+    "uscita": "[ 'vicino', 'lontano' ] 5",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.hit-dettagli": {
+    "impronta": "a41b72ee571c8b1a9cc13ec88425129d67d9dd7065b7b2ca85d886349848d8a4",
+    "stato": "eseguito",
+    "uscita": "[ 0.5, 0.5, 0 ] [ 0, 0, 1 ]\n[ 0.75, 0.75 ] 4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.hover-evidenzia": {
+    "impronta": "f842ff342c64b1c29d6e1828667cc6687949511f55a95f26d5cc7848aae2d288",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.resize-finestra": {
+    "impronta": "9caae69cf122d7378fe232435fb54a7a567f75921cd311da159f1cd831445450",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.raycaster-layer": {
+    "impronta": "32d2ed6cb89c8da335fd579d70581c88889b1188abb0dff8e2fc19d1e25ab5e1",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.dispose": {
+    "impronta": "187eafdcc3f3bd4e56a6272ae6a15a0e915646427b442c375ad08c4090eb6dd9",
+    "stato": "eseguito",
+    "uscita": "liberata",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.rimuovi-risorse": {
+    "impronta": "fd5c9462982e7a4cdc67cca568784c247c6e98c5fdca312366ca7700a6a1975c",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.instanced-mesh": {
+    "impronta": "72c46b9ebbd9a5d24dbc93a4df3ebde7cd1929a87171c95cbf3d7db466b4f2f9",
+    "stato": "eseguito",
+    "uscita": "100 6",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.riusa-risorse": {
+    "impronta": "360b84660deb06b5c893870db2808c07f5d8de0b0fdfced95b5ff1ea32143614",
+    "stato": "eseguito",
+    "uscita": "true true ff0000",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "threejs.pixel-ratio": {
+    "impronta": "f1d6eef94dc20a400465869e0f5fdc35dbafb486c00a84e6ddedac984f9c551f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "threejs.renderer-info": {
+    "impronta": "ca6c243eafef79bd43fe2a0d9915a265633acc496c25e5e6ca5c7e49ea4252db",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  }
+}

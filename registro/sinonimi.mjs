@@ -1,0 +1,295 @@
+// Sinonimi per la ricerca: parole diverse per la stessa cosa (italiano, inglese, gergo).
+// Ogni gruppo è un elenco di parole minuscole, senza accenti (il motore li toglie comunque),
+// senza spazi. Regola: ogni parola compare in UN solo gruppo.
+// Controllo: `node registro/sinonimi.mjs`.
+// Fonti fuse: gruppo SIMILI di React Pratico (lettore/tabelle.js) e alias di Prontuario-Linguaggi.
+// In `cerca:` delle voci vanno solo le parole specifiche: queste sono già coperte.
+
+export const sinonimi = [
+  // ── Strutture dati ──
+  ['elenco', 'lista', 'array', 'vettore', 'sequenza', 'vec', 'arraylist', 'slice'],
+  ['dizionario', 'mappa', 'map', 'dict', 'dictionary', 'hashmap', 'associativo'],
+  ['insieme', 'set', 'hashset'],
+  ['tupla', 'tuple'],
+  ['oggetto', 'object', 'obj', 'istanza', 'instance'],
+  ['struttura', 'struct', 'record', 'dataclass'],
+  ['enumerazione', 'enum', 'enumerato'],
+  ['coda', 'queue', 'fifo', 'deque'],
+  ['pila', 'stack', 'lifo'],
+  ['albero', 'tree', 'nodo', 'foglia'],
+
+  // ── Tipi e valori ──
+  ['stringa', 'testo', 'string', 'str', 'text'],
+  ['numero', 'number', 'num', 'numerico'],
+  ['intero', 'int', 'integer', 'long'],
+  ['decimale', 'float', 'double', 'virgola', 'reale'],
+  ['booleano', 'bool', 'boolean', 'logico', 'vero', 'true', 'truthy', 'falso', 'false', 'falsy'],
+  ['nullo', 'null', 'nil', 'none', 'undefined', 'nulla', 'niente', 'void', 'vuoto', 'empty', 'blank'],
+  ['opzionale', 'optional', 'option', 'maybe'],
+  ['bit', 'bitwise', 'binario', 'binary', 'byte', 'bytes', 'ottetto', 'esadecimale', 'hex', 'hexadecimal'],
+  ['tipo', 'tipi', 'type', 'types', 'tipizzazione', 'typing'],
+  ['variabile', 'var', 'variable', 'let'],
+  ['costante', 'const', 'constant', 'final', 'readonly'],
+
+  // ── Azioni sulle raccolte ──
+  ['cancellare', 'eliminare', 'rimuovere', 'togliere', 'delete', 'remove', 'drop', 'erase'],
+  ['aggiungere', 'inserire', 'append', 'push', 'add', 'insert', 'accodare'],
+  ['modificare', 'cambiare', 'aggiornare', 'update', 'edit', 'alterare', 'alter'],
+  ['creare', 'crea', 'create', 'nuovo', 'new', 'make', 'generare', 'generate'],
+  ['leggere', 'lettura', 'read', 'caricare', 'load'],
+  ['scrivere', 'scrittura', 'write', 'salvare', 'save', 'store', 'memorizzare', 'conservare', 'persistere'],
+  ['trovare', 'cercare', 'find', 'search', 'lookup', 'ricerca'],
+  ['filtrare', 'filtro', 'filter', 'selezionare'],
+  ['ordinare', 'ordine', 'sort', 'order', 'ordinamento'],
+  ['trasformare', 'trasforma', 'mappare', 'transform', 'convertire', 'conversione', 'convert', 'cast'],
+  ['ridurre', 'riduzione', 'reduce', 'fold', 'aggregare', 'aggregazione'],
+  ['contare', 'conta', 'count', 'conteggio', 'occorrenze'],
+  ['somma', 'sum', 'totale', 'sommare', 'total'],
+  ['media', 'average', 'mean', 'avg'],
+  ['massimo', 'max', 'maggiore', 'maximum'],
+  ['minimo', 'min', 'minore', 'minimum'],
+  ['doppioni', 'duplicati', 'ripetizioni', 'unici', 'distinct', 'unique', 'dedup', 'duplicates'],
+  ['dividere', 'split', 'separare', 'spezzare', 'partizionare'],
+  ['unire', 'join', 'concatenare', 'concatenazione', 'merge', 'concat', 'accorpare'],
+  ['sostituire', 'replace', 'rimpiazzare'],
+  ['confrontare', 'confronto', 'compare', 'paragonare', 'comparare'],
+  ['uguale', 'equal', 'eguale', 'uguaglianza', 'equality'],
+  ['copiare', 'copia', 'copy', 'clonare', 'clone', 'duplicare', 'cp', 'profonda', 'deepcopy', 'deep', 'structuredclone'],
+  ['spostare', 'sposta', 'move', 'rinominare', 'rename', 'mv'],
+  ['invertire', 'inverti', 'reverse', 'rovesciare'],
+  ['raggruppare', 'group', 'groupby', 'raggruppamento'],
+  ['primo', 'first', 'head', 'testa'],
+  ['ultimo', 'last', 'tail'],
+  ['indice', 'index', 'indici', 'indexes', 'posizione', 'position', 'indexof'],
+  ['chiave', 'key', 'chiavi', 'keys'],
+  ['valore', 'value', 'valori', 'values'],
+  ['lunghezza', 'length', 'len', 'size', 'dimensione', 'grandezza', 'sizeof'],
+  ['contiene', 'includes', 'contains', 'has', 'membership'],
+
+  // ── Controllo del flusso ──
+  ['ciclo', 'loop', 'iterare', 'iterazione', 'ripetere', 'ripetizione', 'foreach', 'enumerate'],
+  ['condizione', 'condition', 'if', 'altrimenti', 'else', 'condizionale'],
+  ['switch', 'case', 'match', 'matching', 'pattern-matching'],
+  ['interrompere', 'break', 'uscire', 'esci', 'exit', 'stop'],
+  ['continuare', 'continue', 'saltare', 'skip'],
+  ['ritornare', 'return', 'restituire'],
+  ['iteratore', 'iterator', 'generatore', 'generator', 'yield', 'iterabile', 'iterable', 'intervallo', 'range', 'xrange'],
+  ['ricorsione', 'recursion', 'ricorsiva', 'recursive', 'ricorsivo'],
+  ['attesa', 'aspettare', 'await', 'attendere', 'sleep', 'pausa', 'delay', 'ritardo', 'wait'],
+
+  // ── Funzioni, classi, moduli ──
+  ['funzione', 'function', 'func', 'fn', 'procedura', 'subroutine'],
+  ['metodo', 'method', 'membro', 'member'],
+  ['parametro', 'argomento', 'param', 'argument', 'arg', 'args', 'parametri', 'argomenti'],
+  ['anonima', 'lambda', 'arrow', 'freccia', 'closure', 'chiusura', 'callback', 'richiamo'],
+  ['decoratore', 'decorator', 'annotazione', 'annotation'],
+  ['classe', 'class'],
+  ['interfaccia', 'interface', 'protocollo', 'protocol', 'trait', 'contratto'],
+  ['ereditare', 'ereditarieta', 'extends', 'inherit', 'inheritance', 'sottoclasse', 'polimorfismo', 'polymorphism', 'override', 'sovrascrivere'],
+  ['generico', 'generics', 'generici', 'parametrico'],
+  ['costruttore', 'constructor', 'ctor', 'init', 'inizializzare', 'distruttore', 'destructor', 'dispose'],
+  ['privato', 'private', 'nascosto', 'hidden', 'incapsulamento', 'encapsulation', 'pubblico', 'public', 'astratto', 'abstract', 'statico', 'static'],
+  ['riferimento', 'reference', 'ref', 'puntatore', 'pointer', 'ptr'],
+  ['riflessione', 'reflection', 'introspezione', 'introspection', 'ispezionare', 'inspect'],
+  // «modulo» resta fuori dai gruppi: in italiano vale sia «form» sia «module».
+  ['form', 'formulario'],
+  ['pacchetto', 'package', 'crate', 'libreria', 'library', 'lib', 'module', 'namespace', 'assembly'],
+  ['importare', 'import', 'require', 'include', 'use', 'using'],
+  ['esportare', 'export'],
+  ['dipendenza', 'dependency', 'dependencies', 'dipendenze', 'deps', 'dep'],
+
+  // ── Errori e diagnostica ──
+  ['errore', 'error', 'eccezione', 'exception', 'fallimento', 'failure', 'bug', 'difetto'],
+  ['avviso', 'avvisi', 'warning', 'warnings', 'warn'],
+  ['gestire', 'catch', 'intercettare', 'try', 'except', 'rescue', 'handle'],
+  ['lanciare', 'throw', 'sollevare', 'raise', 'panic', 'panico'],
+  ['debug', 'debugger', 'debuggare', 'gdb', 'lldb', 'pdb', 'breakpoint'],
+  ['test', 'testare', 'testing', 'unittest', 'prova', 'collaudo', 'coverage', 'copertura', 'fixture', 'snapshot'],
+  ['asserzione', 'assert', 'assertion', 'expect', 'verifica'],
+  ['finto', 'mock', 'fake', 'stub', 'spy', 'spia'],
+  ['stampare', 'print', 'stampa', 'println', 'echo', 'output', 'console', 'printf', 'cout'],
+  ['log', 'logging', 'registro', 'logger', 'diario', 'traccia'],
+  ['profilare', 'profile', 'profiling', 'prestazioni', 'performance', 'benchmark', 'bench'],
+  ['ottimizzare', 'optimize', 'ottimizzazione', 'optimization', 'velocizzare', 'lento', 'slow'],
+  ['cache', 'memoizzare', 'memoize', 'memoizzazione', 'memoization'],
+  ['lint', 'linter', 'eslint', 'clippy', 'ruff', 'pylint', 'valgrind', 'sanitizer', 'asan'],
+  ['formattare', 'format', 'formatter', 'formattazione', 'prettier', 'rustfmt', 'gofmt', 'fmt'],
+  ['commento', 'comment', 'commentare', 'docstring', 'javadoc', 'rustdoc'],
+  ['documentazione', 'docs', 'doc', 'documentation', 'manuale', 'guida', 'help', 'aiuto', 'man'],
+
+  // ── Numeri, testi, date ──
+  ['arrotondare', 'round', 'arrotondamento', 'rounding', 'ceil', 'floor', 'trunc', 'troncare'],
+  ['casuale', 'caso', 'random', 'rand', 'aleatorio', 'seed', 'seme'],
+  ['potenza', 'power', 'pow', 'esponente', 'exponent', 'radice', 'sqrt'],
+  ['resto', 'remainder', 'mod', 'modulus', 'divisione'],
+  ['maiuscolo', 'uppercase', 'upper', 'maiuscole', 'capitalize', 'capitalizzare'],
+  ['minuscolo', 'lowercase', 'lower', 'minuscole'],
+  ['trim', 'pulire', 'strip', 'ritagliare', 'spazi'],
+  ['sottostringa', 'substring', 'substr'],
+  ['inizia', 'startswith', 'prefisso', 'prefix', 'finisce', 'endswith', 'suffisso', 'suffix'],
+  ['interpolazione', 'interpolare', 'fstring', 'placeholder', 'segnaposto'],
+  ['riga', 'line', 'righe', 'lines', 'linea', 'newline', 'accapo', 'multilinea', 'multiline', 'heredoc'],
+  ['codifica', 'encoding', 'encode', 'decodifica', 'decode', 'utf8', 'unicode', 'charset', 'ascii'],
+  ['data', 'date', 'giorno', 'day', 'calendario', 'calendar'],
+  ['ora', 'time', 'orario', 'tempo', 'clock', 'adesso', 'now', 'oggi', 'today'],
+  ['timestamp', 'epoch', 'unix', 'millisecondi', 'millis', 'timezone', 'tz', 'utc', 'gmt', 'fuso'],
+  ['timer', 'settimeout', 'setinterval', 'cron', 'schedulare', 'scheduler', 'schedulazione', 'periodico'],
+  ['regex', 'regexp', 'regolare', 'pattern', 'modello', 'glob', 'wildcard'],
+
+  // ── File, cartelle, sistema ──
+  ['file', 'documento'],
+  ['cartella', 'directory', 'dir', 'folder', 'ls'],
+  ['percorso', 'path', 'pathname', 'cwd'],
+  ['aprire', 'open', 'apri', 'fopen', 'chiudere', 'close', 'chiudi', 'fclose'],
+  ['permessi', 'permission', 'permesso', 'chmod', 'chown', 'acl', 'ruolo', 'role'],
+  ['archivio', 'archive', 'zip', 'tar', 'compresso', 'comprimere', 'compress', 'gzip', 'estrarre', 'extract', 'unzip'],
+  ['scaricare', 'download', 'scarica', 'wget', 'curl', 'upload', 'caricamento'],
+  ['json', 'jsonc', 'serializzare', 'serialize', 'serializzazione', 'deserializzare', 'deserialize', 'marshal', 'unmarshal'],
+  ['yaml', 'yml'],
+  ['ini', 'cfg', 'conf', 'configurazione', 'config', 'configuration', 'impostazioni', 'settings', 'preferenze'],
+  ['ambiente', 'env', 'environment', 'dotenv', 'envvar'],
+  ['processo', 'process', 'pid', 'sottoprocesso', 'subprocess', 'spawn', 'fork'],
+  ['eseguire', 'esecuzione', 'run', 'exec', 'execute', 'avviare', 'avvio', 'start'],
+  ['compilare', 'compilazione', 'compile', 'compilatore', 'compiler', 'build'],
+  ['sistema', 'os', 'windows', 'linux', 'macos', 'piattaforma', 'platform'],
+  ['segnale', 'signal', 'sigterm', 'sigint', 'kill', 'terminare', 'terminate'],
+  ['tastiera', 'tasto', 'input', 'stdin', 'readline', 'scanf', 'keydown', 'keyup', 'keyboard'],
+  ['terminale', 'shell', 'prompt', 'cli'],
+  ['pipe', 'tubo', 'pipeline', 'reindirizzamento', 'redirect', 'redirezione', 'redirigere', 'stderr', 'stdout'],
+  ['sfondo', 'background', 'bg'],
+
+  // ── Concorrenza e rete ──
+  ['asincrono', 'async', 'asincrona', 'promise', 'promessa', 'future', 'deferred'],
+  ['thread', 'filo', 'threading', 'fibra', 'fiber', 'goroutine', 'coroutine'],
+  ['parallelo', 'concorrenza', 'concurrency', 'parallelismo', 'parallel', 'multithreading'],
+  ['bloccare', 'mutex', 'lock', 'semaforo', 'semaphore', 'sincronizzazione', 'synchronize', 'atomico', 'atomic'],
+  ['canale', 'channel', 'messaggio', 'message', 'actor'],
+  ['rete', 'network', 'networking', 'internet', 'online'],
+  ['richiesta', 'request', 'req', 'fetch', 'chiamata', 'xhr', 'axios'],
+  ['risposta', 'response', 'res', 'reply'],
+  ['server', 'backend', 'servizio', 'service', 'daemon'],
+  ['client', 'frontend', 'browser'],
+  ['api', 'endpoint', 'rest', 'restful', 'graphql', 'rpc', 'webhook'],
+  ['rotta', 'route', 'routing', 'router', 'instradamento'],
+  ['url', 'indirizzo', 'uri', 'link', 'collegamento', 'href', 'hyperlink', 'ancora'],
+  ['http', 'https', 'tls', 'ssl'],
+  ['intestazione', 'header', 'intestazioni', 'headers'],
+  ['cookie', 'biscotto', 'cookies', 'sessione', 'session'],
+  ['websocket', 'ws', 'socket', 'tcp', 'udp', 'porta', 'port'],
+  ['email', 'mail', 'posta', 'smtp', 'imap'],
+  ['streaming', 'flusso', 'stream', 'sse', 'chunk', 'buffer'],
+
+  // ── Sicurezza ──
+  ['autenticazione', 'login', 'auth', 'accesso', 'credenziali', 'credentials', 'signin', 'accedere', 'password'],
+  ['token', 'jwt', 'bearer', 'oauth', 'gettone'],
+  ['cifrare', 'crittografare', 'encrypt', 'cifratura', 'crittografia', 'encryption', 'decrypt', 'decifrare', 'aes', 'rsa'],
+  ['hash', 'digest', 'checksum', 'sha', 'md5', 'bcrypt', 'argon2', 'sale', 'salt'],
+  ['uuid', 'guid', 'identificatore', 'identifier', 'id'],
+  ['sicurezza', 'security', 'sicuro', 'secure', 'protezione', 'vulnerabilita', 'vulnerability', 'cve', 'audit'],
+  ['sanificare', 'sanitize', 'escape', 'neutralizzare', 'escaping', 'iniezione', 'injection', 'sqli', 'xss', 'csrf'],
+
+  // ── Database ──
+  ['database', 'db', 'basedati', 'datastore', 'rdbms'],
+  ['sqlite', 'sqlite3'],
+  ['tabella', 'table', 'relazione', 'relation', 'collection', 'collezione'],
+  ['colonna', 'column', 'campo', 'field', 'attributo', 'attribute', 'proprieta', 'property', 'props'],
+  ['pk', 'primaria', 'primary', 'primarykey'],
+  ['fk', 'esterna', 'foreign', 'foreignkey'],
+  ['transazione', 'transaction', 'acid', 'atomicita'],
+  ['query', 'interrogazione', 'sql', 'statement', 'istruzione'],
+  ['tendina', 'dropdown', 'select', 'combobox'],
+  ['limite', 'limit', 'top'],
+  ['pagina', 'paginazione', 'pagination', 'page', 'offset', 'paginare', 'cursore'],
+  ['migrazione', 'migration', 'schema', 'ddl'],
+  ['orm', 'prisma', 'sequelize', 'sqlalchemy', 'hibernate', 'diesel', 'entityframework'],
+  ['scadenza', 'scadere', 'expire', 'ttl', 'expiration', 'expiry'],
+  ['keyvalue', 'kv', 'chiave-valore'],
+  ['mongo', 'mongodb'],
+  ['connessione', 'connection', 'connettere', 'connect', 'pool', 'connessioni'],
+
+  // ── Git e build ──
+  ['repository', 'repo', 'deposito'],
+  ['ramo', 'branch', 'branching', 'diramazione'],
+  ['commit', 'consolidamento', 'revisione', 'changeset'],
+  ['annullare', 'undo', 'revert', 'ripristinare', 'restore', 'rollback', 'reset', 'checkout'],
+  ['conflitto', 'conflict', 'conflitti', 'rebase', 'riposizionare', 'cherry-pick', 'cherrypick', 'stash', 'accantonare'],
+  ['etichetta', 'tag', 'label', 'badge'],
+  ['remoto', 'remote', 'origin', 'upstream', 'github', 'gitlab'],
+  ['ignorare', 'ignore', 'gitignore', 'escludere', 'exclude'],
+  ['inviare', 'send', 'spedire', 'trasmettere', 'emettere', 'emit'],
+  ['installare', 'install', 'installazione'],
+  ['versione', 'version', 'semver', 'ver'],
+  ['aggiornamento', 'upgrade', 'bump', 'aggiornamenti'],
+  ['pubblicare', 'publish', 'deploy', 'distribuire', 'release', 'distribuzione', 'rilascio'],
+  ['pulizia', 'clean', 'pulisci', 'purge', 'svuotare', 'clear', 'azzerare'],
+  ['script', 'task', 'makefile'],
+  ['workspace', 'monorepo', 'workspaces', 'lockfile', 'pinned', 'fissare', 'virtualenv', 'venv', 'isolato', 'isolamento', 'sandbox'],
+  ['container', 'podman', 'kubernetes', 'k8s'],
+  ['volume', 'mount', 'montare', 'bindmount'],
+
+  // ── Web e interfacce ──
+  ['componente', 'component', 'widget'],
+  ['stato', 'state', 'status'],
+  ['evento', 'event', 'eventi', 'events', 'trigger'],
+  ['ascoltatore', 'listener', 'handler', 'gestore', 'subscribe', 'iscrivere', 'osservatore', 'observer'],
+  ['rendering', 'render', 'disegnare', 'disegno', 'rendere', 'paint', 'draw'],
+  ['immagine', 'foto', 'img', 'image', 'picture', 'figura', 'icona', 'icon'],
+  ['colore', 'color', 'colour', 'tinta', 'rgb', 'hsl'],
+  ['bottone', 'pulsante', 'button', 'btn'],
+  ['disabilitare', 'disattivare', 'disabled', 'inattivo'],
+  ['finestra', 'window', 'dialog', 'modale', 'modal', 'popup', 'dialogo'],
+  ['spunta', 'checkbox', 'casella', 'radio', 'toggle', 'interruttore'],
+  ['stile', 'style', 'stilizzare', 'classname'],
+  ['layout', 'impaginazione', 'disposizione', 'flex', 'flexbox'],
+  ['griglia', 'grid', 'griglie'],
+  ['sottogriglia', 'subgrid'],
+  ['centrare', 'centratura', 'center', 'centro', 'allineare', 'align', 'allineamento'],
+  ['margine', 'margin', 'padding', 'gap', 'interno', 'distanza', 'spaziatura', 'spazio', 'whitespace'],
+  ['rotondo', 'tondo', 'arrotondato', 'border-radius', 'bordo', 'border', 'angolo'],
+  ['scorrere', 'scroll', 'scorrimento', 'overflow'],
+  ['animazione', 'animation', 'transizione', 'transition', 'animare', 'animate', 'keyframes'],
+  ['trascinare', 'drag', 'trascina', 'draggable'],
+  ['responsive', 'adattivo', 'mobile', 'smartphone', 'mediaquery'],
+  ['accessibilita', 'accessibility', 'aria', 'a11y', 'screenreader'],
+  ['navigare', 'navigazione', 'navigation', 'navigate', 'vai'],
+  ['validare', 'validazione', 'validate', 'validation', 'validatore', 'validator', 'controllare', 'verificare'],
+  ['localstorage', 'sessionstorage', 'indexeddb', 'storage', 'persistenza', 'persistence'],
+  ['sviluppo', 'dev', 'development', 'hotreload', 'hmr', 'watch', 'osservare'],
+  ['produzione', 'prod', 'production', 'minificare', 'bundle', 'bundler'],
+  ['hook', 'hooks'],
+  ['effetto', 'effetti', 'effect', 'sideeffect', 'useeffect'],
+  ['contesto', 'context', 'usecontext'],
+  ['desktop', 'nativo', 'native'],
+  ['ipc', 'invoke', 'bridge', 'preload', 'contextbridge'],
+  // ── Aggiunti provando la ricerca sui dati veri ──
+  ['veloce', 'rapido', 'quick', 'fast'],
+  ['intelligente', 'smart'],
+  ['classifica', 'graduatoria', 'rank', 'ranking'],
+  ['scorciatoia', 'scorciatoie', 'shortcut', 'accelerator', 'hotkey'],
+  ['notifica', 'notifiche', 'notification', 'toast'],
+  ['appunti', 'clipboard'],
+  ['sottoquery', 'subquery', 'subselect'],
+]
+
+// Controllo: `node registro/sinonimi.mjs`
+import { pathToFileURL } from 'node:url'
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const errori = []
+  const dove = new Map()
+  sinonimi.forEach((gruppo, i) => {
+    if (!Array.isArray(gruppo) || gruppo.length < 2) errori.push(`gruppo ${i + 1} con meno di due parole: ${JSON.stringify(gruppo)}`)
+    for (const p of gruppo ?? []) {
+      if (typeof p !== 'string' || p !== p.toLowerCase().trim() || /\s/.test(p)) errori.push(`parola non valida nel gruppo ${i + 1}: «${p}»`)
+      else if (p !== p.normalize('NFD').replace(/[̀-ͯ]/g, '')) errori.push(`parola con accenti nel gruppo ${i + 1}: «${p}»`)
+      if (dove.has(p)) errori.push(`«${p}» è in due gruppi: ${dove.get(p) + 1} e ${i + 1}`)
+      else dove.set(p, i)
+    }
+  })
+  console.log(`${sinonimi.length} gruppi, ${dove.size} parole`)
+  if (errori.length) {
+    console.error(`\n${errori.length} errori:\n- ${errori.join('\n- ')}`)
+    process.exit(1)
+  }
+  console.log('OK')
+}

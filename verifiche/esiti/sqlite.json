@@ -1,0 +1,912 @@
+{
+  "sqlite.cerca-senza-maiuscole": {
+    "impronta": "4df7f2aae4a3688839f3dbf0a0a7f65df8e58bf77d6bed18d671c1b04e265518",
+    "stato": "eseguito",
+    "uscita": "nome | cognome\nAnna | Bianchi",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-di-oggi": {
+    "impronta": "440b14dbeec524c795b689e91ea4afeb059e3c3e1df41654a732c02a63012a41",
+    "stato": "eseguito",
+    "uscita": "oggi_utc   | oggi       | adesso\n2026-12-05 | 2026-12-05 | 2026-12-05 18:43:05",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.eta-da-nascita": {
+    "impronta": "506b320a79d53992a8c82e6d92335969a4a16fc011a815ee32e1e516abeaa21b",
+    "stato": "eseguito",
+    "uscita": "nome   | eta\nAnna   | 37\nDavide | 34\nElena  | 25\nGiulia | 29\nLuca   | 47\nMarco  | 41\nPaolo  | 61",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.esporta-json": {
+    "impronta": "d5e8fd967abcf9fe6116eba03e61acccba0bd65c50fe249487e98bc05a6d40e0",
+    "stato": "eseguito",
+    "uscita": "dati\n[{\"id\":1,\"nome\":\"Famiglia\"},{\"id\":2,\"nome\":\"Amici\"},{\"id\":3,\"nome\":\"Lavoro\"}]",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.contatore-upsert": {
+    "impronta": "b48167223f86a4fcf98d6a20a519ad836d81481d594ba89c3250d89fe940f14f",
+    "stato": "eseguito",
+    "uscita": "chiave  | valore\naccessi | 1\nvisite  | 2",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.ricerca-testo-pieno": {
+    "impronta": "43a82ce3a4a50a9dbef1644c19084d3a3acb863dfd4d233e89bed58068338185",
+    "stato": "eseguito",
+    "uscita": "titolo\nSpesa\nIdee",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.minuti-per-mese": {
+    "impronta": "599586c8aaf2416ca7d31e64708b1c33152690b1f482a629b3e005b412008bc1",
+    "stato": "eseguito",
+    "uscita": "mese    | minuti\n2027-05 | 16\n2027-06 | 35\n2027-07 | 27",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.elimina-doppioni": {
+    "impronta": "dd959e9d8c71489711f4ac706089b81c2604a6eb46a24b919c707dc199b6f0ef",
+    "stato": "eseguito",
+    "uscita": "rowid | email         | nome\n1     | a@example.com | Anna\n2     | b@example.com | Marco",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.ultimo-id": {
+    "impronta": "4519f027d614cd72e71be68c54843a4a69bcae9e1d2b29dc5108b6d2a91869db",
+    "stato": "eseguito",
+    "uscita": "id\n4",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.impostazioni-json": {
+    "impronta": "f961f5790684234ba96fdecf79a4317f8c37f8f77a4ddffa28e06d2aa76836da",
+    "stato": "eseguito",
+    "uscita": "tema   | corpo\nchiaro | 14",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.riga-casuale": {
+    "impronta": "fda4a976a89b34ac5725bd88b3430ed43d93d59d690f855738db72f0f98344c1",
+    "stato": "eseguito",
+    "uscita": "nome\nMarco",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.ricrea-tabella": {
+    "impronta": "beafbb14c4a7ce91b2fc0749bef4bcaf143d308d87bab9effc74ddd7ea70e78c",
+    "stato": "eseguito",
+    "uscita": "id | nome     | colore\n1  | Famiglia | grigio\n2  | Amici    | grigio\n3  | Lavoro   | grigio",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-apri": {
+    "impronta": "b1c502cac33dafe091975bc609bc3c8a86435115f4ed4fec1709ea4466f5b2fe",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-intestazioni": {
+    "impronta": "ff6908fa2faf9a6ffcc60742f2fcecb7d9a36191025d9c963706365b3ee8b59c",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-modi": {
+    "impronta": "b68a636d36a8f5a2b14e8c94264602e90bfa372b556edc2accdf875e578c7fae",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-read": {
+    "impronta": "96a00b3bdb157505230cc19c5450563afcd2e8ce4570a4725b746a5f0d76d90b",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-dump": {
+    "impronta": "990549ce5823d50caa12967137da09dc0821607c4b03408f500564acd3c21722",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-comando-singolo": {
+    "impronta": "d5cae8047df8c7b0933e44e3e058b39287559735aa9e6d3620e18b276c7fd446",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-classi": {
+    "impronta": "eebe41ba46b37e8b3da1f21ea52c5f246b8f683e8090ef237b48802a8e68955f",
+    "stato": "eseguito",
+    "uscita": "a       | b    | c    | d    | e\ninteger | real | text | blob | null",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-affinita": {
+    "impronta": "57301a913968840e610ba77c3b3948199a99a15a7d3c67ef469108621a73ccfb",
+    "stato": "eseguito",
+    "uscita": "euro   | tipo\n12     | integer\n3      | integer\n3.5    | real\ngratis | text",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-nomi-affinita": {
+    "impronta": "4c9d4b399c810dc401235c94a2cb92a4ee02dda0d4b6e6ad81253df11e1d2ab5",
+    "stato": "eseguito",
+    "uscita": "a    | b    | c       | d    | e\ntext | real | integer | real | text",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-testo-senza-limite": {
+    "impronta": "7975406f676a2ff1610afc2934824a083a243ce6054f26d8076a42672c95365a",
+    "stato": "eseguito",
+    "uscita": "nome     | lunghezza\nabcdefgh | 8",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-date-testo": {
+    "impronta": "38513673ff769a1eea4ec514320455610accac75407528b583566025a318ccaa",
+    "stato": "eseguito",
+    "uscita": "nome  | nato       | tipo\nPaolo | 1965-12-01 | text\nLuca  | 1979-07-30 | text\nMarco | 1985-11-03 | text",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-date-unix": {
+    "impronta": "20036c17f0a8f9e373ef851b75be94e14489ad3c07b53c70c39b4a6cce83674b",
+    "stato": "eseguito",
+    "uscita": "secondi    | testo               | tipo\n1810080000 | 2027-05-12 00:00:00 | integer",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-booleani": {
+    "impronta": "d364a63a061629fcb7290a856c93fa031745f423a5ec2d364e83080459ce4c87",
+    "stato": "eseguito",
+    "uscita": "vero | falso | tipo    | confronto\n1    | 0     | integer | 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-confronto": {
+    "impronta": "63847664f47a2275ede8da2cd6a6b48d8d9da738453f77b42bf934dff59ed7a7",
+    "stato": "eseguito",
+    "uscita": "v    | tipo\nNULL | null\n2.5  | real\n10   | integer\na    | text\nb    | text\n\\x00 | blob",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-decimali": {
+    "impronta": "eda9dfdb96f847a3d65aa93701406e57c25009274356286a3302701e979aa994",
+    "stato": "eseguito",
+    "uscita": "uguale | somma               | in_centesimi\n0      | 0.30000000000000004 | 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-rowid": {
+    "impronta": "ffbf96fa74c2c865b12064d8e72748cefbe6aff4de39e2f7a6196f7fa66f8b0b",
+    "stato": "eseguito",
+    "uscita": "rowid | testo\n2     | due\n3     | tre",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-integer-primary-key": {
+    "impronta": "eba747e07d94c84a1bff47b334b6b61b48f119ab0d8c96c56fe0140f1d174d7c",
+    "stato": "eseguito",
+    "uscita": "con_integer | con_int\n1           | NULL",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.tipi-autoincrement": {
+    "impronta": "54f1c3640ef6e723c2de92005d937eb614958853573a69ac39e28d782ebe2f4c",
+    "stato": "eseguito",
+    "uscita": "id | a\n1  | x\n3  | z",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-foreign-keys": {
+    "impronta": "7e040dc3454b949edde089016152d18517ff2ecdfed52d6cd38e743d005adbb4",
+    "stato": "eseguito",
+    "uscita": "foreign_keys\n1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-violazione-fk": {
+    "impronta": "09e6b57f06b7c6688cfbf8d4fd24bf3557c9fa40260e53201bb6943d2ba49ce5",
+    "stato": "eseguito",
+    "uscita": "FOREIGN KEY constraint failed",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-table-info": {
+    "impronta": "d71aa1ef35d2d24c056a3ed5d3fd447ddd5937eac283bbe07099ca7f5fec4cb3",
+    "stato": "eseguito",
+    "uscita": "cid | name | type    | notnull | dflt_value | pk\n0   | id   | INTEGER | 0       | NULL       | 1\n1   | nome | TEXT    | 1       | NULL       | 0",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-funzione": {
+    "impronta": "ea2584242ae5e55b74ab498c74cc3e6dc27b8b98ea5da3465614b93a94f26914",
+    "stato": "eseguito",
+    "uscita": "name     | type\nnome     | TEXT\ncognome  | TEXT\ntelefono | TEXT\nemail    | TEXT\ncitta    | TEXT\nnato     | TEXT",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-index-list": {
+    "impronta": "fafc8fe096c93ba4c2a1edb79d42420367f62a0ea65c02952c366afbca9f96e8",
+    "stato": "eseguito",
+    "uscita": "seq | name                      | unique | origin | partial\n0   | sqlite_autoindex_gruppi_1 | 1      | u      | 0",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-journal-mode": {
+    "impronta": "4e4cae2f3ee6ce7712a73b0ede56f910a61e6e61d4f91072dfa26713b3385919",
+    "stato": "eseguito",
+    "uscita": "journal_mode\nmemory",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-user-version": {
+    "impronta": "062d169568318d6dfabc951da5c41fd3f91b8903a25d87c32856a3214796e677",
+    "stato": "eseguito",
+    "uscita": "user_version\n3",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-integrity-check": {
+    "impronta": "c0c112863bd6a94a9be3c292ac1307436a6e8ea744eb76a9449b0400fd345e95",
+    "stato": "eseguito",
+    "uscita": "integrity_check\nok",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-busy-timeout": {
+    "impronta": "4d288a7a1297ef96970127d89aeb3e902b86b65ab51a8d48f8645b561cf5d21f",
+    "stato": "eseguito",
+    "uscita": "timeout\n5000",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-optimize": {
+    "impronta": "de5b15a1f000e0bf7fb2ffb0d4d431c5448b000075f507d53dc79cb7dab7a4b8",
+    "stato": "eseguito",
+    "uscita": "optimize\nANALYZE \"main\".\"contatti\"\nANALYZE \"main\".\"gruppi\"",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.pragma-compile-options": {
+    "impronta": "7a56dc2c0b6d46134fc99f984dc4d04a33ffd7b268186269e7d60b44e0d0dc26",
+    "stato": "eseguito",
+    "uscita": "fts5 | matematica\n1    | 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.versione-sqlite": {
+    "impronta": "659d07b22083cb4ad8376454aae0e5d80e30d4ce3f0d438a2036afdc55176bbc",
+    "stato": "eseguito",
+    "uscita": "versione\n3.54.1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-modificatori": {
+    "impronta": "36528a8fb65b7c37f164f14c1c584a11836c619bdd0de4c406fec41b635cd65c",
+    "stato": "eseguito",
+    "uscita": "dopo       | mese_prima | anno_dopo\n2027-06-04 | 2027-04-28 | 2028-05-28",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-inizio-fine": {
+    "impronta": "fa9486f48af1d6e6f97923140a9e3171879846d5f9749fed056175dee28840b1",
+    "stato": "eseguito",
+    "uscita": "primo      | ultimo     | anno\n2027-05-01 | 2027-05-31 | 2027-01-01",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-giorno-settimana": {
+    "impronta": "f5d632bf2a1be544427688b6bad68d1129ca4e0172e92b277e74761c76338fb5",
+    "stato": "eseguito",
+    "uscita": "numero | prossimo_lunedi\n3      | 2027-05-17",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-differenza": {
+    "impronta": "3021169e6b0fc91d893911a178ef4cd097f89a9bc2b7c9886c2f3db20aef9729",
+    "stato": "eseguito",
+    "uscita": "giorni\n11",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-formato-it": {
+    "impronta": "1a1578fc5a416aece642ccaf5753c4d03c69c3dd2ca1cddd307d9089f0b923ad",
+    "stato": "eseguito",
+    "uscita": "giorno     | ora\n12/05/2027 | 10:30",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-locale": {
+    "impronta": "91b8d3f7efbe9e03adc6654fecfd07c041bed1f551647c27b2fa72ea47db0f55",
+    "stato": "eseguito",
+    "uscita": "locale              | utc\n2027-05-12 12:00:00 | 2027-05-12 08:00:00",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.data-ultimi-giorni": {
+    "impronta": "766a30afcb9deb0c7051edfb1e03d5050211031938ae878a60f67f5f51ac37c6",
+    "stato": "eseguito",
+    "uscita": "giorno     | minuti\n2027-06-10 | 7\n2027-06-11 | 25\n2027-06-12 | 3\n2027-07-01 | 18\n2027-07-02 | 9",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.json-estrai": {
+    "impronta": "fe4958f6439886db02959bf21293391adff2da494f59e42a280c32b6fa4a6e15",
+    "stato": "eseguito",
+    "uscita": "estratto | pezzo      | valore\n20       | [10,20,30] | 30",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.json-costruisci": {
+    "impronta": "ebe4575ae6f4db6e418f7828cd6602bd468de230a76e1d771b46359a43d58f58",
+    "stato": "eseguito",
+    "uscita": "riga\n{\"nome\":\"Anna\",\"tag\":[\"a\",1]}",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.json-each": {
+    "impronta": "e30f88f5c57f0ed91b09e6b366178141abadce4f845f5eee30edbb2e916576bc",
+    "stato": "eseguito",
+    "uscita": "chiave | valore\ncorpo  | 14\ntema   | scuro",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.json-modifica": {
+    "impronta": "8a1971319fe5418ddf279c4f61f6bbe69b9f5842b9aab564ce8d31935f2314cb",
+    "stato": "eseguito",
+    "uscita": "imposta       | inserisci     | sostituisci | rimuovi\n{\"a\":9,\"b\":2} | {\"a\":1,\"b\":2} | {\"a\":9}     | {\"b\":2}",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.json-aggrega": {
+    "impronta": "afffd5b6cc576a8b54369573b196cccea36ed68be72d72378ed100d224550ffe",
+    "stato": "eseguito",
+    "uscita": "mappa\n{\"Anna\":\"Roma\",\"Marco\":\"Milano\",\"Giulia\":\"Torino\"}",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.json-controlla": {
+    "impronta": "173945c0689f5ac115bb3946a8ffba3e14807b4410e326dd75aba1b077af9ccd",
+    "stato": "eseguito",
+    "uscita": "valido | rotto | tipo  | lunghezza\n1      | 0     | array | 3",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.testo-printf": {
+    "impronta": "1f460e8f9ad11257c72599cd038652d4b51b1b9b64b98ffb4016f7207c84ba87",
+    "stato": "eseguito",
+    "uscita": "reale    | interi       | frase\n0003.142 |    42|42   | | Anna ha 37 anni",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.testo-instr": {
+    "impronta": "56dfaba558555e2a3cbe806cf9a531684cc15b83e1eb65f4d9810ae7d0dbeb89",
+    "stato": "eseguito",
+    "uscita": "posizione | utente | dominio\n5         | anna   | example.com",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.nulli-iif": {
+    "impronta": "aa2ea3bc56d044a6846dad5df5a68b54b2c1fa87c30f636ccf291564d57b98c4",
+    "stato": "eseguito",
+    "uscita": "nome   | citta       | email\nAnna   | Roma        | ok\nSara   | sconosciuta | ok\nDavide | Roma        | manca",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.aggrega-group-concat": {
+    "impronta": "72d4a42be4a85df488d9ae51327827b92514c5d99b4e8d48516d7247d986e6b1",
+    "stato": "eseguito",
+    "uscita": "gruppo   | persone\nFamiglia | Anna, Paolo\nAmici    | Elena, Giulia, Sara\nLavoro   | Luca, Marco",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.matematica": {
+    "impronta": "8c742fc4de9dbe5f9326fa31670ec35ca7595c4b4cfaa2b3e85fa44a3d1f5dfb",
+    "stato": "eseguito",
+    "uscita": "arrotondato | massimo | intero | reale | resto\n2.6         | 9       | 3      | 3.5   | 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.like-glob": {
+    "impronta": "cccd2e4aefad83f19c22eaee531144551e194daf2cdf7441fe570ea1bbe79c47",
+    "stato": "eseguito",
+    "uscita": "come | glob_minuscolo | glob_stella\n1    | 0              | 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.upsert-aggiorna": {
+    "impronta": "f5bacaf0903c043877fbcd42c354f273efb600a03b7b67c5c30233554abf8eda",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Parenti\n2  | Amici\n3  | Lavoro",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.upsert-ignora": {
+    "impronta": "bb8bb51076f227122aa19aa51ec263496c94b0a04a0b61a62dbc5903a0f4f14f",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro\n4  | Vicini",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.insert-or-ignore": {
+    "impronta": "eb561e2e0570c50bc94d8a8cd7ed4636400ed9dad20e4aba22ad8e8b8550717d",
+    "stato": "eseguito",
+    "uscita": "righe_inserite\n0",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.insert-or-replace": {
+    "impronta": "242ef6293316acd7093fbaeca720fb37d93c630d4f1034da8b7acd45f0f4fdbf",
+    "stato": "eseguito",
+    "uscita": "id | nome | cognome | email\n1  | Anna | NULL    | NULL",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.upsert-mantiene": {
+    "impronta": "59195cc84b54f2e1462bbf6c5324484a11989af0c212835f7316ad427f5636b2",
+    "stato": "eseguito",
+    "uscita": "id | nome | cognome | email\n1  | Anna | Bianchi | anna@example.com",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.upsert-condizione": {
+    "impronta": "f8074331863de23164653d434f24628c6c7ae62cb221568b1d51c5d402764bb3",
+    "stato": "eseguito",
+    "uscita": "giocatore | punti\nAnna      | 50",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.upsert-da-select": {
+    "impronta": "9f03bad39101f14cc60cc714613e9c883ea19f8aff0a275918ad84ddfa24f563",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.returning-insert": {
+    "impronta": "fae267d82c07ccfae4d164e20d0ece756da55ba95235592b9376ca2dc59a2843",
+    "stato": "eseguito",
+    "uscita": "id | nome\n4  | Vicini\n5  | Colleghi",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.returning-update-delete": {
+    "impronta": "ad1bf795ed27aa53599a2254535cadf4de859a6a21036897dee7a066efd6b70c",
+    "stato": "eseguito",
+    "uscita": "id | nome   | preferito\n1  | Anna   | 1\n8  | Davide | 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.changes-conteggio": {
+    "impronta": "0a9b73cd51da30a555361d915e7c92be8609097d70e96e8fa9112520eeb2a1ce",
+    "stato": "eseguito",
+    "uscita": "modificate\n2",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-crea": {
+    "impronta": "9c95b0b2ccc6285df4c2e27e854d8ee67801c7711c7fa646496d8c0c30936980",
+    "stato": "eseguito",
+    "uscita": "rowid | titolo\n1     | Spesa\n2     | Idee",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-match": {
+    "impronta": "7d622eb38bfd4d607d8086bf7843064759a2315ed553c58363e5c44f0048ae70",
+    "stato": "eseguito",
+    "uscita": "titolo\nSpesa",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-operatori": {
+    "impronta": "e92546eac79498d391943c418f6381b9c0066fe8015b0729848c85274b043813",
+    "stato": "eseguito",
+    "uscita": "titolo\nIdee",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-frase": {
+    "impronta": "ca8425d0b6af035409174bd3cede790198b91ee80b5516e59e8fee7a2d24cf1f",
+    "stato": "eseguito",
+    "uscita": "titolo\nIdee",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-prefisso": {
+    "impronta": "a17c94c26cecec8f426d55e2f890b324c8a02402765705be2a3b35835be4d6b4",
+    "stato": "eseguito",
+    "uscita": "titolo\nTelefonate",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-colonna": {
+    "impronta": "58014e05712bd97885a55b536149d2eabb1f230eb1d5f900a2ff23459b62a38b",
+    "stato": "eseguito",
+    "uscita": "titolo\nPane",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-ordina": {
+    "impronta": "07ceb503a3c4a54a8fd973c79403804187aea2ff1bf71a26dc9cd4d58cfbe03e",
+    "stato": "eseguito",
+    "uscita": "titolo\nPane\nTelefonate",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-evidenzia": {
+    "impronta": "d684161380e897313c9e12b72686f40fe20acda0418347be52d7e505bd6196ad",
+    "stato": "eseguito",
+    "uscita": "evidenziato                 | estratto\nchiamare [Anna] per la cena | chiamare [Anna] per…",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-contenuto-esterno": {
+    "impronta": "9053ec9a9d091c7bd3754044b6b43759edd814392e42f3ef366feebf454fb71d",
+    "stato": "eseguito",
+    "uscita": "rowid | nome  | cognome\n2     | Marco | Conti",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-accenti": {
+    "impronta": "31f3338533a97e977f993b896118c6255d0eaa6281752782e0e6232b213412a6",
+    "stato": "eseguito",
+    "uscita": "testo\nun caffè al bar",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.fts5-trigram": {
+    "impronta": "6155f95415f507a02dbbb0e57c3589eab60b10d95f371bee1e8a62faed4c9e21",
+    "stato": "eseguito",
+    "uscita": "testo\ncappuccino",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.explain-query-plan": {
+    "impronta": "f86b2b0bd3d9ffab2d5c1d3d0ca29ff9422b1d181d5aa4c1eee2113862c5759a",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n2  | 0      | 216     | SCAN contatti",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.indice-crea": {
+    "impronta": "21b2cbd7585fc20c0350e9defc01986f706ad45f51b1db124c2bee9eb54dc118",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n3  | 0      | 61      | SEARCH contatti USING INDEX idx_cognome (cognome=?)",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.indice-composto": {
+    "impronta": "7e1b6bb2bbb0025b70c0435997bfd23eae70884f02258ccc7a2e76ee0d760f80",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n4  | 0      | 62      | SEARCH contatti USING INDEX idx_citta_cognome (citta=?)",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.indice-coprente": {
+    "impronta": "93877dea5bd4259967c297554986658e00b41b4b8292f11d82b25dc8851f9ace",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n2  | 0      | 54      | SEARCH contatti USING COVERING INDEX idx_cognome_nome (cognome=?)",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.indice-parziale": {
+    "impronta": "0c3c567ba4ae2124c13824494c6b47b4d4869c54293075d232547372a767f0c0",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n3  | 0      | 200     | SCAN contatti USING COVERING INDEX idx_preferiti",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.indice-espressione": {
+    "impronta": "a7b499789988755f580c8c1c0d513758aef5becee7c02d2865811ad3bb92a96c",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n3  | 0      | 61      | SEARCH contatti USING INDEX idx_email_minuscola (<expr>=?)",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.indice-nocase": {
+    "impronta": "a0e58d43ce277bc954be8cfd184ff23f4b34d2c73124c09b4a2f27b304ccd1a5",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n3  | 0      | 61      | SEARCH contatti USING INDEX idx_nome_nocase (nome=?)",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.piano-ordinamento": {
+    "impronta": "56987a421a177c04658dd1fe347af41372dc5fd7971a0799545058a116280162",
+    "stato": "eseguito",
+    "uscita": "id | parent | notused | detail\n3  | 0      | 216     | SCAN contatti\n17 | 0      | 0       | USE TEMP B-TREE FOR ORDER BY",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.analyze-statistiche": {
+    "impronta": "d3c68cb1eb60de07d0ab586749e057afe10448d66e6acdf136f7b05ddb993f25",
+    "stato": "eseguito",
+    "uscita": "tbl      | idx                       | stat\nchiamate | NULL                      | 7\ncontatti | idx_cognome               | 8 1\ngruppi   | sqlite_autoindex_gruppi_1 | 3 1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-after-insert": {
+    "impronta": "c1158fad48b661cf7c512d7068344ac7084c4c098b80ee6bc523f1bc11e2e2bb",
+    "stato": "eseguito",
+    "uscita": "cosa\naggiunto Vicini",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-after-update": {
+    "impronta": "a3de0d214c5e3576e4d722fcf0f77aeb6cf7d641aee6b3b4048f0c20ce207bf2",
+    "stato": "eseguito",
+    "uscita": "cosa\nAnna diventa Anna Maria",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-after-delete": {
+    "impronta": "fafee646e02bd52a8999f7b06eb6d1ee8067a3323974b0927602d0ea439c0255",
+    "stato": "eseguito",
+    "uscita": "id | nome\n8  | Davide",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-modificato": {
+    "impronta": "68d4c8ebc7b242c4d197c69c98cc7dd566e488b4dbedc67ce7e3ed04b6347ec1",
+    "stato": "eseguito",
+    "uscita": "nome  | aggiornato\nAnna  | 1\nMarco | 0",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-before-raise": {
+    "impronta": "f03778435eafe605c27fc5b4024846b6c745b7853a0d210297be1083bce30840",
+    "stato": "eseguito",
+    "uscita": "minuti deve essere positivo",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-when": {
+    "impronta": "b2688c8276f9cc9300ce7b103893fc86ddcfb10445a8e2db0d7231b42b4fff41",
+    "stato": "eseguito",
+    "uscita": "cosa\ntelefono di Marco",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-instead-of": {
+    "impronta": "06b1200cc038c6577d9d308a1f0c4bc7022f0585904a02a495628371b5fe71fc",
+    "stato": "eseguito",
+    "uscita": "id | nome\n1  | Famiglia\n2  | Amici\n3  | Lavoro\n4  | Vicini",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-totale": {
+    "impronta": "b7ac3c885e99b840aa6dc3cb4794b0b58eb32ba3dcea64cabe862ef2fd638653",
+    "stato": "eseguito",
+    "uscita": "minuti\n10",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.trigger-elenca": {
+    "impronta": "4c72b2e2b6448c76c92a8fef00896483556634b999daeed1eda7551f7f127879",
+    "stato": "eseguito",
+    "uscita": "name           | tbl_name\nnuova_chiamata | chiamate",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.esporta-csv-cli": {
+    "impronta": "eebded945ebee968d04170b68680eabe0b6c16256c1f5404eeefbc8a12db81a3",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.esporta-json-cli": {
+    "impronta": "9a973d534d16ae24c1868ce770538dbbe6c9ef96a7c8b09ef3270af261cc2615",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.cli-backup": {
+    "impronta": "9045d6bb7c3c0e9853594ec1767ddca4293f6c827513f3191ddc4dd2d6fb211a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.attach-database": {
+    "impronta": "e117f87f889b5930c10a79935db7553b4b94eb3db3d3bc35f0c59ab76f8e9ee0",
+    "stato": "eseguito",
+    "uscita": "nome  | cognome\nAnna  | Bianchi\nMarco | Conti",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.vacuum-compatta": {
+    "impronta": "88af37800a828fc7b8737e3c5aefc546b2a5e1f6c979bace3102a6c9476dcad7",
+    "stato": "eseguito",
+    "uscita": "Fatto",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.transazione-immediate": {
+    "impronta": "111192c49a0ef0a68b80aa5a54c408ec4aec8d1f8b99cf02f3006b94d6c4fb1f",
+    "stato": "eseguito",
+    "uscita": "gruppi\n4",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.transazioni-batch": {
+    "impronta": "d884e7b6e71792dbf35ba1da90ae28322718be9acda4970132ebc27535fe3c36",
+    "stato": "eseguito",
+    "uscita": "chiamate\n10",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.wal-synchronous": {
+    "impronta": "4cf51852b5251f575d80afb6220a16c3738b86e714012fc10cf16aed08a414e3",
+    "stato": "eseguito",
+    "uscita": "synchronous\n1",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.sola-lettura": {
+    "impronta": "74ba6fa0107541bbafef584ed8faba189ee4f15ddcafe608becab8203411eb02",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.strict-tabella": {
+    "impronta": "954d8671a28ba08ef8d1e8d4e1f87270cb571cbb48a213517458113d6e8ab813",
+    "stato": "eseguito",
+    "uscita": "cannot store TEXT value in INTEGER column prezzi.euro",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.strict-any": {
+    "impronta": "007c0cf235f6f51b7406f5f989f83b18700a4c34e6c0f792ce38411b4c87e8a2",
+    "stato": "eseguito",
+    "uscita": "id | dati | tipo\n1  | x    | text\n2  | 5    | integer",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.generata-virtuale": {
+    "impronta": "17266d231612aa65b3de2978480bb9a49f45909236f410ebedcda6f5ff1f1792",
+    "stato": "eseguito",
+    "uscita": "completo\nAnna Bianchi",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.generata-stored": {
+    "impronta": "43bd4525a72f077946ef6da8cee3cd068a2f31bcffb899ded787a8e823a7da68",
+    "stato": "eseguito",
+    "uscita": "prezzo | quanti | totale\n2.5    | 4      | 10",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.generata-json": {
+    "impronta": "0e5b171efea8300e679f7f0817cb012e94e5f492c0fbae056f6c1ea8c7f85c48",
+    "stato": "eseguito",
+    "uscita": "id | tema\n1  | scuro",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "sqlite.without-rowid": {
+    "impronta": "7ab6b299cf3b3678f26d680f2aef3f8b8dab43d568a3a5c0a8f4c34570531c7f",
+    "stato": "eseguito",
+    "uscita": "codice | nome\nFR     | Francia\nIT     | Italia",
+    "strumento": "SQLite 3.54.1",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  }
+}

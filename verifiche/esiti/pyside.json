@@ -1,0 +1,918 @@
+{
+  "pyside.ric-rubrica-ricerca": {
+    "impronta": "c7d59a0f477bbc2d3868bc8bca4def3c7492c3643a25ffbf976188107ee45414",
+    "stato": "eseguito",
+    "uscita": "['Anna Bianchi', 'Giulia Amato']\nscelto Anna Bianchi",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-modulo-contatto": {
+    "impronta": "956443ab61d3ca889aac64cfbe4ccbaa2922537a299769fa8b81cb4ecc6396a6",
+    "stato": "eseguito",
+    "uscita": "[QMessageBox.warning] Dati non validi: Email non valida\nTrue {'nome': 'Elena Costa', 'email': 'elena@example.com', 'telefono': '333 000 0107', 'gruppo': 'Amici'}",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-tabella-filtro": {
+    "impronta": "fcd4a45a6b3b40a814ddb359a51fefaf922f69b5d7df9da37c795646385445d1",
+    "stato": "eseguito",
+    "uscita": "2\napro Luca Ferri",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-rubrica-sqlite": {
+    "impronta": "71d574e5bbfc3e7fbd171bf8c2528097d2b7c3a832f12d8284be13fee1bb0802",
+    "stato": "eseguito",
+    "uscita": "[('Anna Bianchi', 'Roma'), ('Marco Conti', 'Milano')]\n[('Anna Bianchi', 'Napoli'), ('Giulia Amato', 'Torino')]",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-lavoro-progresso": {
+    "impronta": "3a1f7a8bdc24cbc623435aada2876dc7c9d3cdbb7d08e29f1653318e72544e53",
+    "stato": "eseguito",
+    "uscita": "finito dopo 10 passi\n10",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-cronometro": {
+    "impronta": "c95dbab8e12ea7a4816b08616cf6399cffdb135aaeffb03ef8c66c54f35898f0",
+    "stato": "eseguito",
+    "uscita": "00:00.3 Avvia",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-impostazioni-finestra": {
+    "impronta": "cfc1e4db1e9d382cd0a7c7d3ec364ca8e8d2f595613bde1af82a2b7c8f2fcbd1",
+    "stato": "eseguito",
+    "uscita": "500 320 True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-esporta-csv": {
+    "impronta": "2929d98aefb4a16901a9d88a810f3b01bcd966164cada8d3fa3bab70fd6462e2",
+    "stato": "eseguito",
+    "uscita": "[QFileDialog.getSaveFileName] Esporta contatti\n['Nome,Email', 'Anna Bianchi,anna@example.com', 'Marco Conti,marco@example.com']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-editor-note": {
+    "impronta": "d49feee158c5deb8dafebb91ac18576f82cabda06ec28854b42b1a660ca05452",
+    "stato": "eseguito",
+    "uscita": "Senza titolo* - Note\n[QFileDialog.getSaveFileName] Salva con nome\nnote.txt - Note\n21 caratteri",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-accesso": {
+    "impronta": "87b219e1409d52da3889363b59badf31c472f8b8792c30b344dcf597727673eb",
+    "stato": "eseguito",
+    "uscita": "Credenziali errate: 2 tentativi\nTrue 2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ric-processo-output": {
+    "impronta": "29f5f5f9b17f03dc9de9fb9e5d817d03b56c144ea3302e2cd20485d04f4b7e5d",
+    "stato": "eseguito",
+    "uscita": "uscito con 0\n['riga 0', 'riga 1', 'riga 2']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.versione": {
+    "impronta": "1fd67ac3a856a3ee12287cac6ee041b39596ac8bfa5638b94773152c932d8dd3",
+    "stato": "eseguito",
+    "uscita": "PySide6 6\nQt 6",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.prima-finestra": {
+    "impronta": "a0b36449eefc2a52058fa28bcb158c6f53d1af87f1959ab131e27f54e66e84e9",
+    "stato": "eseguito",
+    "uscita": "Rubrica True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ciclo-eventi": {
+    "impronta": "eb5cd0bd9f68818785774078aa7dbae4233575948f57c2018a1347cd0fe7c487",
+    "stato": "eseguito",
+    "uscita": "prima del ciclo\nuscito con 0",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.mainwindow": {
+    "impronta": "d0f8be5fdc2fd059ded6f5b602a9b8b24d33f59ee809895d750279d43e128087",
+    "stato": "eseguito",
+    "uscita": "QLabel Pronto",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.classe-finestra": {
+    "impronta": "c8a4f0288dd3642ed85e045da733bcec89adca7f6cca49d005f605439704ba41",
+    "stato": "eseguito",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.titolo-dimensioni": {
+    "impronta": "2838316926a5301c33ae9ac02cee32f1ac68923f15365ccddc5cf994a906458a",
+    "stato": "eseguito",
+    "uscita": "400 300 200\n250 120",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.chiudi-app": {
+    "impronta": "45d9e97bcf78a27be1321bdc1ece5d7e245263452cd8e54cb212e7f71629145b",
+    "stato": "eseguito",
+    "uscita": "codice 0",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.etichetta": {
+    "impronta": "4ae04887f92061db465c4a1b1e87357c5a16b330be6b31a4734f06082d486620",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi (Famiglia) True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.pulsante": {
+    "impronta": "3e81cbe52b581aa90f098c1412e5e9487e2dad30f2babaacca52055b5f1bbc4e",
+    "stato": "eseguito",
+    "uscita": "attivo: True\nattivo: False\nFalse",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.campo-testo": {
+    "impronta": "f3aba259a0cc7b43a3d4cb297fbce05d468856c265981e4f5ec8119df9ed9506",
+    "stato": "eseguito",
+    "uscita": "Giulia Ama 10\n'' Nome del contatto",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.testo-cambiato": {
+    "impronta": "ed96cbdc702d3f0bf920740326d26636b1f234283344d321e6762bf6068ff8b6",
+    "stato": "eseguito",
+    "uscita": "textChanged: Anna\ntextEdited: AnnaB\ntextChanged: AnnaB",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.validatore": {
+    "impronta": "6d1760a49a21ecb511c42747c330170273f0895117f456a162f087ce13791d64",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.area-testo": {
+    "impronta": "169ed149bdb2c2634e24c41db4c97edec4d701e116a64e5fe78133468bf02cb3",
+    "stato": "eseguito",
+    "uscita": "['Chiamare Marco', 'Portare i documenti']\n2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.casella": {
+    "impronta": "6400257c045f93beb6a51820b68b8d8c9475d01248f61d6919f4eb51b7c67ed4",
+    "stato": "eseguito",
+    "uscita": "preferito: True\npreferito: False\nFalse",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.scelta-singola": {
+    "impronta": "f8ae3c915d9f7aad15edf6581f3087cfd91ee09b5afc1e4f868ea693585dfdb0",
+    "stato": "eseguito",
+    "uscita": "Lavoro False",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.combo": {
+    "impronta": "98248c6c2cbbd3d472f134ebc0f4c8a8c178ba1d0a005ec48542ccce620f45e2",
+    "stato": "eseguito",
+    "uscita": "indice 2\nLavoro 3 3",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.spinbox": {
+    "impronta": "140622c1d86585fe95f9b23a89c7deccf298f3143acb70b3d81db3f82a20d5da",
+    "stato": "eseguito",
+    "uscita": "120 120 anni",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.cursore": {
+    "impronta": "e699434cc41a14d7071317d0aa8d25336ec7297a9e460db32f4a51dc36e52500",
+    "stato": "eseguito",
+    "uscita": "volume 40\n40",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.barra-progresso": {
+    "impronta": "9639242021dc8824e8bec5bf5a42273e5cc040a3f0fdc4b55845ef9914309700",
+    "stato": "eseguito",
+    "uscita": "2 di 8 contatti 2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.elenco": {
+    "impronta": "57bac446962eb149e0fa2900eb64edf58e3d19e07b9947c566225524570a5823",
+    "stato": "eseguito",
+    "uscita": "Marco Conti 3\nMarco Conti 2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.schede": {
+    "impronta": "3237f7a780488794f275dc4a5a8594a7721ad2d158d152651f6c2ebdee973215",
+    "stato": "eseguito",
+    "uscita": "scheda Lavoro\n2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.data": {
+    "impronta": "d47acd10d86d414794d49273e307779a1b9c9c4d6cdadca2838fb354e202fe2a",
+    "stato": "eseguito",
+    "uscita": "14/03/1990 1990 1990-03-14",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.abilita": {
+    "impronta": "3678ede55460728c743dcb35b1dc7a84c576b7bf48ffd4a64ac82f42e7260bdb",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-colonna": {
+    "impronta": "c170238f88929a464fdbacd963ce443a8a6a6bda38cefc576454125221e62d64",
+    "stato": "eseguito",
+    "uscita": "3 True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-riga": {
+    "impronta": "c07021d08ca89ef7d77502cb6d18976e7ef49a384efa85a545a0224a6fc105ba",
+    "stato": "eseguito",
+    "uscita": "2 Annulla",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-griglia": {
+    "impronta": "54d5355c07cd7144f12566d8d1c0ea95d3ba883ca88845fb296c8a2a81e16948",
+    "stato": "eseguito",
+    "uscita": "2 2\nNome",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-form": {
+    "impronta": "0bd6da1864bc1ea2605ed5e1c04a07add79be10f328582429d69a9ce4b3e0912",
+    "stato": "eseguito",
+    "uscita": "2 Nome",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-annida": {
+    "impronta": "34c2a486bf9742ac9c50a7bcc37aae2383b1a5d43dd759f4e52c017041c70745",
+    "stato": "eseguito",
+    "uscita": "2 True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-stretch": {
+    "impronta": "84fad8782684bd54f4596648520db83c032924fcaa03c67ab51a841ddff52ecd",
+    "stato": "eseguito",
+    "uscita": "3 1 3",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.layout-margini": {
+    "impronta": "5636bace4239d77652cd7a14bacbb33000474b56a150c820357618b517be08ea",
+    "stato": "eseguito",
+    "uscita": "20 10 8",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.riquadro": {
+    "impronta": "746134ff4d6dfefb8cb4eb15e60b4b6851151c4babe3ca2093a7a60038fdd216",
+    "stato": "eseguito",
+    "uscita": "Gruppi True 2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.splitter": {
+    "impronta": "9ea5d039dcc6a873c1be5a26829100577b87bb6e04f921e192975983823872f3",
+    "stato": "eseguito",
+    "uscita": "2 True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.connect": {
+    "impronta": "ccc83d301d1f67e14995144ad5130530a7c41f58ba53d42675f67a7bb92aa0e3",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.segnale-widget": {
+    "impronta": "150418d54db0cce88afbb3843ba5d5c76abff688616d71f2e1f7ea0e98cd47dc",
+    "stato": "eseguito",
+    "uscita": "30",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.slot-decoratore": {
+    "impronta": "05cb848a4c60d740b83b79141b6a157fb1603a022c0c55f38ad1ca555d377301",
+    "stato": "eseguito",
+    "uscita": "aggiunto Luca Ferri",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.segnale-proprio": {
+    "impronta": "0f6df2592ce0e920afad87ffd792de332453091c41e27c41eb35581fbbae9faf",
+    "stato": "eseguito",
+    "uscita": "nuovo nome: Marco Conti",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.segnale-argomenti": {
+    "impronta": "818d98777a989ed351ec07c9d988525509e429f9fb4b842bbd306be0d3a68bca",
+    "stato": "eseguito",
+    "uscita": "Sara Bruni 4\nLavoro 2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.lambda": {
+    "impronta": "8889bb71a3bbc62e02bc7d6442d794ed7cb0edf908386cd87d45edb7551e41f3",
+    "stato": "eseguito",
+    "uscita": "scelto Anna\nscelto Marco",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.partial": {
+    "impronta": "87cf3d9c9392e1c15dab61620a52c0e4707e37d888b172b0f1f3f40404b66e4b",
+    "stato": "eseguito",
+    "uscita": "scelto Anna",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.disconnect": {
+    "impronta": "e4032edfacb25b27dd310ee6c57297fc6ebfb3096f6a4896687ad04d8384b635",
+    "stato": "eseguito",
+    "uscita": "Ciao\nfine",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.blocca-segnali": {
+    "impronta": "d563605cf01eaa4de856504fec31dd42252997b127cabd8003dcff6b9a21d490",
+    "stato": "eseguito",
+    "uscita": "cambiato: Anna\ncambiato: Giulia",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sender": {
+    "impronta": "442e175a0f439d014995a80f964c2dbdd85fa3df8d99f87d5a5b3958b273ec56",
+    "stato": "eseguito",
+    "uscita": "premuto Anna\npremuto Marco",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.msg-info": {
+    "impronta": "05d081574be09ed44b2e5ae0cddb0e63032bd3964ba980f3e2720539ffb3c1fa",
+    "stato": "eseguito",
+    "uscita": "[QMessageBox.information] Rubrica: Contatto salvato.\nTrue",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.msg-conferma": {
+    "impronta": "6bb77cfcd1ea67491b17f8af41dd15bd0e3e3316d8644a1dc4b554e682cfa32e",
+    "stato": "eseguito",
+    "uscita": "[QMessageBox.question] Elimina: Eliminare Marco Conti?\nelimino Marco Conti",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.msg-pulsanti": {
+    "impronta": "7ae7d0dd19f5c1d540b0aa1ceb5753f85b03fff6d14728c92dba805539f6f975",
+    "stato": "eseguito",
+    "uscita": "Salva",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.input-testo": {
+    "impronta": "cd668ba1b3f086c229b237ffec23ecbcbc04216fb3db1223eb1fbfa2990158c4",
+    "stato": "eseguito",
+    "uscita": "[QInputDialog.getText] Nuovo contatto: Nome:\naggiungo Anna Bianchi",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.file-apri": {
+    "impronta": "155e18c4d26f6fee4a2577ac9ca5b94254de68eadb0b0042e4da74570681429c",
+    "stato": "eseguito",
+    "uscita": "[QFileDialog.getOpenFileName] Apri contatti\napro contatti.txt Testi (*.txt)",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.file-salva": {
+    "impronta": "89438d39e5fa7092ed338b28c50e32f4416b95c079e6352e341a9cd7f9bf9172",
+    "stato": "eseguito",
+    "uscita": "[QFileDialog.getSaveFileName] Esporta\nsalvo in rubrica.csv",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.dialogo-pulsanti": {
+    "impronta": "427beffbfbbcb3b5080d4141f28457267d00f555391efc525703567b018cef98",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.dialogo-modale": {
+    "impronta": "9e862905e56a1dd5d5dfddcab1ef6f6f8b5d1927e0b2602def5f61b8fb230376",
+    "stato": "eseguito",
+    "uscita": "confermato",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.chiusura-conferma": {
+    "impronta": "54d94ba100ab2fc2323e341ad9021032425d9dbf77a3d7864611640f067122ce",
+    "stato": "eseguito",
+    "uscita": "[QMessageBox.question] Esci: Chiudere la rubrica?\nTrue",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.menu-crea": {
+    "impronta": "7676c8980e6aa6fd69d890c6830f6773a9f488499278e7c8d5b86a0ac9ca9b50",
+    "stato": "eseguito",
+    "uscita": "&File ['Esci']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.azione": {
+    "impronta": "4b67134e075f5c79924bf4cfb5c05a072d2bb5be3dc3898246b414155048661a",
+    "stato": "eseguito",
+    "uscita": "salvato\nCtrl+S",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.scorciatoia": {
+    "impronta": "d88fcf2aa5ce3f50a87c495baaad4d587c7595f6ab0f60ea1a5d29131f3517f6",
+    "stato": "eseguito",
+    "uscita": "apri la ricerca\nCtrl+F",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.barra-strumenti": {
+    "impronta": "de6d4ceb080bcb6923e33901adf2388228b7ec19c88283404fef5ce8176b5b5e",
+    "stato": "eseguito",
+    "uscita": "Principale 3",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.barra-stato": {
+    "impronta": "8f0d7f56c8bc2fc7ae0a03ecf95a6dcb8d2accc4dd008d46c6d485e324d40512",
+    "stato": "eseguito",
+    "uscita": "Rubrica salvata\n''",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.menu-contestuale": {
+    "impronta": "5bff07275024187ecd1df8aededcc46173a03ac47aa92b7ff5b4f9d0fe2c2add",
+    "stato": "eseguito",
+    "uscita": "1 ActionsContextMenu",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.tray-icona": {
+    "impronta": "3228488c3e99285aa13dc6aebf069064fee0bfc643fc766a0a0f0705c1881810",
+    "stato": "eseguito",
+    "uscita": "Rubrica True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.tabella-semplice": {
+    "impronta": "63accf224a1c87a42ae390425a10804faaced2101507cd9c20452d0f6800b0f0",
+    "stato": "eseguito",
+    "uscita": "2 Marco Conti\n3",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.modello-lista": {
+    "impronta": "79f6f3ec903172edf723e699b5b9740e951867e82ea7d8606eaceef5c876516b",
+    "stato": "eseguito",
+    "uscita": "3 ['Anna Bianchi', 'Marco Conti', 'Giulia Amato']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.modello-standard": {
+    "impronta": "eb15690b9fcf103754f3c706bffb520f46cdf4a3a3daf151c18d02692a44d020",
+    "stato": "eseguito",
+    "uscita": "2 2\nMarco Conti Amici",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.modello-contatti": {
+    "impronta": "a8d316ea83ad55730869be66c0ad7c5c3ee5ae9196f64081baae29f859a89476",
+    "stato": "eseguito",
+    "uscita": "modificato\n4 Anna Bianchi-Rossi Email",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.vista-tabella": {
+    "impronta": "f07d4849dfa884817ed42440af32f8cc971946e05819a90bed2de583112939ed",
+    "stato": "eseguito",
+    "uscita": "SelectRows True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.selezione": {
+    "impronta": "cc8dfad799aa3a53884a6dab2fb640788a50a04f1df04a86dc54367bb54be60a",
+    "stato": "eseguito",
+    "uscita": "1 Marco Conti Amici",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.doppio-clic": {
+    "impronta": "962a782a176ec2572ce780ad2ca75980289c27be58dae82df7db38f12e5484ce",
+    "stato": "eseguito",
+    "uscita": "aperto 1 Marco Conti",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.dati-ruoli": {
+    "impronta": "fc6cfc18ed930947585e30089917bb3835ce7d1aedbd32baf7496e93168ba9e9",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi 101 anna@example.com\n#2e7d32",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.filtro-proxy": {
+    "impronta": "2b32c0f4d08a959c8ca1769c80def9ba81c08cd3e28c946a1c982a683bf133d3",
+    "stato": "eseguito",
+    "uscita": "2 ['Anna Bianchi', 'Giulia Amato']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ordina-proxy": {
+    "impronta": "44f9a490dfb96a4325cde5c6674a6601ce842561c70468af24541df90b598797",
+    "stato": "eseguito",
+    "uscita": "['anna Bianchi', 'Luca Ferri', 'Marco Conti']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.mappa-indici": {
+    "impronta": "5866d71103017950b035bc9af0493228c9437f1267f33e608e630774e299f05b",
+    "stato": "eseguito",
+    "uscita": "0 3 Luca Ferri",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-connetti": {
+    "impronta": "24ff99dac4be4047d5ddf19c94632d5559d5568b15b9bfd700c36f403768ce32",
+    "stato": "eseguito",
+    "uscita": "aperto QSQLITE :memory:",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-crea-tabella": {
+    "impronta": "e416e2085dbdbe7db19b560326cb2e7f06f311617fc0ab0876c01a44df6358fd",
+    "stato": "eseguito",
+    "uscita": "True ['contatti']",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-inserisci": {
+    "impronta": "26c4aba859a21f42e86f898df74b25ec0c8a81dee583e2fd947933a5e37680f2",
+    "stato": "eseguito",
+    "uscita": "1 2",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-leggi": {
+    "impronta": "6ffb2479dd978b5a40722b15e6c985f8ddcebdc2eca9ffa0fc057e99aa4cb5be",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi Roma False\nSara Bruni - True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-parametri": {
+    "impronta": "81a804029cbe417ac7e7aa71ae6951262b774914ce584fa9742bd5071d23eeda",
+    "stato": "eseguito",
+    "uscita": "Luca Ferri\nMarco Conti",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-aggiorna": {
+    "impronta": "5f4a97ab7a26c209134166b65bde35bf4b0390425353d954f58c3700dba4b191",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-elimina": {
+    "impronta": "6cee07cafb50b481a75f0df1df5577e396c32b2174d3fbf6fe63c2439e235d4f",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-transazione": {
+    "impronta": "c6ce5affbceeebee868ef8498961014b9dd609c34ac1e4e5ed72c145177fd2bd",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-errore": {
+    "impronta": "824c7962054dda84a364ae36c20af0bb586d651b62f2198e01cb68e1c8aa8206",
+    "stato": "eseguito",
+    "uscita": "query fallita: no such table: inesistente\nTrue False",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-modello-tabella": {
+    "impronta": "61fd9b6895ba9e1539c6d4648b3e2e34cf7bd4e6c745eaf0631be3813d7a1883",
+    "stato": "eseguito",
+    "uscita": "1 Marco Conti",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.sql-sqlite3-modello": {
+    "impronta": "08bf30107b0a5bcbf00b91274515da458e17cf5ae89dace06b67726914fabd69",
+    "stato": "eseguito",
+    "uscita": "2 Milano",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.settings-scrivi": {
+    "impronta": "11a36dcc39a24b65bb26dfa94af646e191e28ffbd72ab9c54c2f2961aa2112c7",
+    "stato": "eseguito",
+    "uscita": "scuro ['Anna Bianchi', 'Marco Conti']\nit",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.settings-tipi": {
+    "impronta": "3a447f14bada26234ac4edbfb12d22f90a96eab28ab511b6fd76b76afe97a8b3",
+    "stato": "eseguito",
+    "uscita": "130 False",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.settings-gruppi": {
+    "impronta": "8bb33aad7ea1ff43c0faadbd3a18967a5665b12f7fd53564be19d50f6705c5d3",
+    "stato": "eseguito",
+    "uscita": "['finestra/larghezza'] ['finestra']\n800",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.settings-finestra": {
+    "impronta": "96d894778fe849224d9c7adb3a3a9ad50b7e284aa341f419bc4a8ecaa721bcd3",
+    "stato": "eseguito",
+    "uscita": "500 300",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.percorsi-standard": {
+    "impronta": "87e9e5023be8e7113e5b44e86feb2793038c312bd72ee273d9ad991f84e9a5b9",
+    "stato": "eseguito",
+    "uscita": "Rubrica",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.file-json": {
+    "impronta": "b3e106b42e90ccc819cc539f7a0e62cc661f00dc26b4dc21dc0cdc3fdc68e16f",
+    "stato": "eseguito",
+    "uscita": "contatti.json Anna Bianchi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.url-percorso": {
+    "impronta": "8e7380ffa596af671d2657004ecc1093f2a459aa632754521d0199431598a741",
+    "stato": "eseguito",
+    "uscita": "file:///contatti/rubrica.csv\nrubrica.csv True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.timer-ripeti": {
+    "impronta": "f698c5f2f170e599e4ea78c5bee12f376dc9b723939b678584c0714cd6f0c169",
+    "stato": "eseguito",
+    "uscita": "tic\ntic",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.timer-una-volta": {
+    "impronta": "f91d61973e45ac9b589e4581e94b5c35d25060311db8a4c5b0dfe2f97686d331",
+    "stato": "eseguito",
+    "uscita": "salvo tra poco\nsalvato",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.timer-debounce": {
+    "impronta": "357bf49176f2cb75bbde1559ee9db4316260d672e846810d5349f1d22ace5f10",
+    "stato": "eseguito",
+    "uscita": "cerco ann",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.thread-qthread": {
+    "impronta": "ac53442bc6a4157c9da5d6891ce7dede9665afd951a2b3f7f3ad16f82195266f",
+    "stato": "eseguito",
+    "uscita": "nel thread secondario\nfinito True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.thread-worker": {
+    "impronta": "4b0070cb6f0448e11ebd05bd34613e786aceeecea1e9bd67ac9b338cf9428055",
+    "stato": "eseguito",
+    "uscita": "nel thread secondario: True",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.thread-segnale": {
+    "impronta": "d0674a9e3f2da2c092f67d2e57e9de883ee49ff35ff2ddec0e670acdde734263",
+    "stato": "eseguito",
+    "uscita": "ricevuto Anna Bianchi",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.thread-pool": {
+    "impronta": "8c914201f5b9cb80857cbb62b8eccdd4d6d55618ab681d5ba9cab858d03a1b88",
+    "stato": "eseguito",
+    "uscita": "elaboro Anna Bianchi",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.thread-processo": {
+    "impronta": "ac9c1b22ef54936346f5a565c103a662ff83412bc4fd56fd4332f944d39e5099",
+    "stato": "eseguito",
+    "uscita": "ciao da Python 0",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.stile-qss": {
+    "impronta": "a3e4758295b4b85b0802e0699296e7e56016e085855e9c6b81e4085ddd927ffc",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.tema-scuro": {
+    "impronta": "47d96d00793264df8280513faf73df86235710d8799ab1e4dbc0a0cf4357d39e",
+    "stato": "eseguito",
+    "uscita": "fusion #2d2d2d",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.icona": {
+    "impronta": "bf28895878c62c424d2e8de8438a78c03db1d28364b4ce19c81ae799cd508542",
+    "stato": "eseguito",
+    "uscita": "False 16",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.pixmap": {
+    "impronta": "b4a3c6c376c94697d002ce131f0804f964985114db25307d6aed158762018d34",
+    "stato": "eseguito",
+    "uscita": "64 32 16",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.disegno": {
+    "impronta": "7fe85be4b4a4919c9f2cd2b5d2f9b505f1c248cc407cf0759a5e97b547a91395",
+    "stato": "eseguito",
+    "uscita": "#c62828 #ffffff",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.qml-avvio": {
+    "impronta": "be831104222db9c0a85229365b132c476781b2df354f1bbb1a4d36d40bb5e9f5",
+    "stato": "compilato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.qml-oggetto": {
+    "impronta": "15847c2a8087eacb3982527450f59228e907616803d0ce8ab269e81e36e54fb6",
+    "stato": "compilato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.qml-tipo": {
+    "impronta": "b0702740cb1fa612bee8573fda1782564572ad15de4252d3d8a588403906432c",
+    "stato": "compilato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "pyside.ui-carica": {
+    "impronta": "8948f18abcd5a1dc102bfa8e66464ba2180b6535cc1169031d7db8a07aa0246e",
+    "stato": "eseguito",
+    "uscita": "Rubrica Salva",
+    "strumento": "Python 3.13.17 + PySide6 6.12.1",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

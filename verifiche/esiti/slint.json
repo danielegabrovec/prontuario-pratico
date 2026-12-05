@@ -1,0 +1,512 @@
+{
+  "slint.ricetta-contatore": {
+    "impronta": "0b37557de32ee5242fe547dd34073aadc53bdc69a6bb26c9d3fc4a646cd9f1e1",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.ricetta-modulo": {
+    "impronta": "c70e6f2324664f378d637b05461dfd8db52dcbedf880abd4f3a7863615eefa48",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.ricetta-ricerca": {
+    "impronta": "135406936d25e141ae57f23eca9675dc303b52853a79fc98324a8c7a6ec3f93e",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.ricetta-conferma": {
+    "impronta": "0fe6bd8159b0f60caa99a1e979340024b797f31414637e32540e95686377c34c",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.ricetta-avanzamento": {
+    "impronta": "4ab4314556be20d566d0c8c9c10ac61f7f8307472a83afe8d977983d752f3a04",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.ricetta-tema": {
+    "impronta": "6f7b324d7fdf098d0693d8ca3f2da670f128f2275c77c6a8d00b64af2e777f52",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.cargo-toml": {
+    "impronta": "749f6833fde0c822afd1757da2d79a4840bcac478787e72fd1cd44bf8971d3a0",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "slint.macro": {
+    "impronta": "1d761ddd7ad98c5ca9b25d020427475a97be60669f98d8c8e68a24b421f2c90d",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.run-finestra": {
+    "impronta": "94829214c87c1b0835ad41d165269465507eebd7ea6d8ad23203b7391e7cbd75",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.componente-nuovo": {
+    "impronta": "a642d09fe5640cac57eba9990d7c2e7af543d5c401f7957ec05b8770be86ccb8",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.proprieta-in-out": {
+    "impronta": "d89ac7ea6fa0465c38a9fe65064bb65eebb54c30e56a7bd2f71e6f6c23026d4d",
+    "stato": "eseguito",
+    "uscita": "42 true",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.tipi-proprieta": {
+    "impronta": "46e1783e9cc22fc5285235a661b0f8ce9b6d4202b4fb31d029e8e0984d6698b4",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.binding": {
+    "impronta": "7e9057c72d4b56592d2a669a6f0b21620ea5d8986cbb84d0fe6b76b72185b078",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.collegamento-due-vie": {
+    "impronta": "bbd06bac0e7483fd477a911a50bdc769cd58821c8517b74bfdb228dac59c13ce",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.espressioni": {
+    "impronta": "48d89bacd58d01c53084f13b2e412e6f7c0e54de9b33553ffd665513118718bf",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.condizione-if": {
+    "impronta": "113a77af76c199b1c928810b919b0f0b9656e15b47bcdeeadec9906ba3993033",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.ciclo-for": {
+    "impronta": "b0e08cb4b770c92817e44faa660e2141a22658b8dc5b0f6ff72c77669bbd9f2b",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.funzione": {
+    "impronta": "9fdcc2333cb5c5e232a987cbd231e468420877d04c4b3ed87f6a69204d124bfd",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.enum": {
+    "impronta": "91cf1d5828d537f92243565a1f95431f91a7b5f10e81572c6eee07c494cdecb9",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.stati": {
+    "impronta": "2071c6b66af288ccc0080c73aceab1100e86a5a13cc19667aa6310f85d828f78",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.globale": {
+    "impronta": "ff391171a087d0e5de59bd17ebb35802604f84fd8d134db7140f7f742dd00f3d",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.finestra-radice": {
+    "impronta": "47e0fd6e78ea592cc2665ca4739433205af2352e2370f37bedf67ad7061bd81b",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.text": {
+    "impronta": "86b6fbc9eb80a6e6ddb6836ed3aad4a04abb628cb35028a51cbdbbcbdcda0dd4",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.rectangle": {
+    "impronta": "9d717f7fa47f25bf2ab8c54839316ead5d048401962d6e34f1bbb7e57ab27d72",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.image": {
+    "impronta": "06af92bc9fd312dd28559c8343126b6b5294c9d90010d9db4ecbbb0c6d20f0d5",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.touch-area": {
+    "impronta": "c4c5e810c58865001c0d85527140b5c8c7923df1dff04e992a2fa15d4c1d93eb",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.button": {
+    "impronta": "6afb3d72b52249e4e77f4a170cbf01e2bf9c66f3da7a792824e7bfb4b642ee7b",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.line-edit": {
+    "impronta": "ef560ce9a49620f6cb1313eb64753b8856dd7be37263ef6f746ad110afe466f2",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.text-edit": {
+    "impronta": "2eec45bcfd3417710159119e0bbbfd2e927b0180d91bd78455fd4004c4f4903f",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.check-box": {
+    "impronta": "0c94db13d88d68a1b9ff4d2f4d9ab1299bc193ab17ad3a150826aed51df66429",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.combo-box": {
+    "impronta": "d6432da61a9305f8b71e4ad1e26aba2922bdffa4fd2a8123a90937e10fff9560",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.radio-group": {
+    "impronta": "bc6a0f5a2297fd6fba95f915669128a55e712047470bb9a488f1a7f4a548f80c",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.slider": {
+    "impronta": "a912aaf82a2f66a503cf7d30ed2cc92e8b9e2166619ab53ac45c3b214ce1e8bd",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.spin-box": {
+    "impronta": "daaacb6d53f8cd9240e5ab23884a29e6e82c4ed5d4b645b4bdc45618b1b08287",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.progress-indicator": {
+    "impronta": "398889eb3c0c8cde2b1e9607ef255fa223efad7a9509b0487fc03c2ff04e6226",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.list-view": {
+    "impronta": "b645222ca55a4e938fd439ebdeb95c82913c0cd3b1394700bbfa6f686b5d318b",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.standard-table-view": {
+    "impronta": "a04538c964658a8f34b0567d1304a19308c0c851e35a20f1031af25b5e41900c",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.tab-widget": {
+    "impronta": "bf215c98d436343f92dfbafc81b3527d4c98702b2ff142ef9a5a3dd0b806612a",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.popup-window": {
+    "impronta": "55adac5967b842ca02548196381dfd35549fca3a3d6326351081130d0d71f5a4",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.vertical-layout": {
+    "impronta": "fcb561beef831d72e823be0f1e957cdfefc9f39cadd630eb986571b56a2aca60",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.horizontal-layout": {
+    "impronta": "6b1a1d6733ec5816e5776983c99a6e62461f2dcd141f50b4f209069bdfecaf63",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.grid-layout": {
+    "impronta": "546a32df3277ac2599b40328c3fd7b2c0173b3b0cba7426b6e618686c2bbd20d",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.alignment": {
+    "impronta": "49cd603707a68fd6fcd6b983a340e14b7e19ccf1b62ddd00a02e2a72a0af518d",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.centra-elemento": {
+    "impronta": "51ffd4c41e9b3997109d3b49c09250aeb89c61ea11d1aae50c1dbd7987e0be67",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.dimensioni-stretch": {
+    "impronta": "f3d7dae5cf4e457e9bfcc7b1127d7aafae492c5cbc3658da8275b33207dd4b34",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.callback-nel-slint": {
+    "impronta": "c43c1b5f35563823b469423ea6577dfa7ef35c4efc2b87c4de39964437a806ea",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.callback-rust": {
+    "impronta": "4cd16987045c3ef85fcebc971ed9f1681d0d04568c7466136292970dfc322c58",
+    "stato": "eseguito",
+    "uscita": "5\nCiao Anna",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.callback-puri": {
+    "impronta": "fb19a795065396088008c6ed0b8ee2595a3cd756b8edcc2af955afeedb5127df",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.invoca-callback": {
+    "impronta": "1f16d313e06b4fddb87f0cea54817a7730cefa467ab184b2490e26a3b0c0837f",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.callback-figlio": {
+    "impronta": "f0f1c64f9fa9ba74edd81d1c4c42ae9bf7006faace34fcb989a1cfdbb2c37a19",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.callback-globale": {
+    "impronta": "7e9264e5861ee644bded1f38a0be4b1f4580dce70f3c6d72648aaa00b138594e",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.tasti": {
+    "impronta": "38f876df50da3c4934e9b950a9479a2b2866d9e3d5b70ea76560f21d7214e1eb",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.struct-slint": {
+    "impronta": "881bd740561719cd05282fd006879bb218fd869550ceca68d9eb1497066743f6",
+    "stato": "eseguito",
+    "uscita": "Marco",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.modello-vec": {
+    "impronta": "2a0a4b2a687654772ec839fc8dae3e0a0aa94b112dfd100efe635c9934dd070b",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.aggiungi-riga": {
+    "impronta": "bcb7c9c3750dd55bc31b894393978a345a46e326b9833174b8f00e3a475038f2",
+    "stato": "eseguito",
+    "uscita": "Giulia\nAnna\nMarco",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.rimuovi-riga": {
+    "impronta": "0c0596ab5f0f53fef76d8235e6b404878fbdb5e74fbb2d7fd24dee0fd7734a47",
+    "stato": "eseguito",
+    "uscita": "tolto Marco, restano 2\nrighe: 0",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.modifica-riga": {
+    "impronta": "46d9b2383468ba97cc34b7b9df39d038dedf5a133a5e08ed7ffe5ee6fee00884",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.modello-filtrato": {
+    "impronta": "425c224f3f210e7af62e38a37dd466d7b47c9129e57dc4df55cb2c087fc085d7",
+    "stato": "eseguito",
+    "uscita": "Anna\nDavide",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.modello-ordinato": {
+    "impronta": "247b899e425b93a1d70e5370ea383ab0ec5cf73bb9a949299514347463451531",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nMarco",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.palette": {
+    "impronta": "47cf82e72fffbfbc2e0d7a7539ee6ab31855581080908385c7881cb4965ca7e4",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.colori-sfumature": {
+    "impronta": "90e5810fc1b7138d917790e0e81e607ed80fd0ff3aa7b0ffe8534a01ffb4a83f",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.font-testo": {
+    "impronta": "60cce10a196fcef1cb62e32b5c6a1c5a8a7d70f48bec33310513d19f167b8571",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.animate": {
+    "impronta": "0c24fb968d3ad8d9032cd5a8e5d03553e3afd0da470b4e7630088e6ea609adbc",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.as-weak": {
+    "impronta": "516ec228b9eee8b06d83aeeda1a6a3cb67dd175ee0e4c3428a67d0e1025eeab8",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.upgrade-in-event-loop": {
+    "impronta": "b36e7638deb23b2b4003eace7ff473fa3c69f4a604c69adfcb66d45e8e68fe13",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.invoke-from-event-loop": {
+    "impronta": "cd7495217c93a2efbcb58775d4085a9705c38252d42ae2f887d7b387ecc1d6dc",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.timer": {
+    "impronta": "93ef6e10a575a6716171e0726522d2391a6f70231185ad2558353f4551942f3b",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.timer-singolo": {
+    "impronta": "816b29964bc7c97c4ba7bba99262b777e4aeb460f53105890a1ded25c3a44fe1",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.mostra-nascondi": {
+    "impronta": "da06e34814a3e7a53a3ec857c8ffffc470c257129d896ddd60b20614c7281fde",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  },
+  "slint.backend-renderer": {
+    "impronta": "a906e309fcd9f4b4280f8d65486c015b4a07d2464cb3a144d22d48eb7c3f592e",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "slint.windows-senza-console": {
+    "impronta": "cc1338e60e1188c42cc2b6fd46ff2d93c74c3995191d721699cf7a196de238e3",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
+    "adattatore": "slint/1",
+    "quando": "2026-12-05"
+  }
+}

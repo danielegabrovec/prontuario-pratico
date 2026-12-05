@@ -1,0 +1,925 @@
+{
+  "cmake.ricetta-progetto-minimo": {
+    "impronta": "6caef0916b8349ed582a119252a634be24c11008430cbb05011bb07b389eb949",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-libreria": {
+    "impronta": "eea1880aaffa9cbebd7311b69114abadf22f8d46d579020d88f0b4d2b73eae00",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-opzione": {
+    "impronta": "601eb422c3ba55d00fe23449896cf35323db21312ba466c373b68dcf18226aee",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-debug-release": {
+    "impronta": "6dec53505c2dd703d6b83c87ffa60188be5c67b7ea06d6459eda5593c4850b2f",
+    "stato": "eseguito",
+    "uscita": "-- Tipo di build: Release",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-risorse": {
+    "impronta": "5954877b57110178a6e460f7cee8a24dfedd40597cc2bdda52cbf40f88fbffd8",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-ctest": {
+    "impronta": "3b06c5f9d471f97eabfe7d986238d009a047140d70bbe683d2f3808f69b37f6b",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-sottocartelle": {
+    "impronta": "3f314090bee846d3c01cce0db465d6bc73c62534b832d0cb2e734894b6a089d8",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-versione": {
+    "impronta": "432bc7836f3bf9cbf2f74e3a352191011e7202bd275c2998800223973feb5583",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-compile-commands": {
+    "impronta": "9d559ccd65fc4a1eb497a05d7281ba2a92be9fc3b0a5de67391f6034b8920b97",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-avvisi": {
+    "impronta": "6c7a87ec75818a8a74c9cceb4e97c8d02824e1450eb3daea35718b0ce18c050b",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.ricetta-esegui": {
+    "impronta": "d7bef0c57a9543585d4defd83605ba2f8f11086fb117e087385cb09fb3849339",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-versione-minima": {
+    "impronta": "2ac4c33b0e458dae22cd30bee495986d109504527cf76be1e6f39e9068eba297",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-project": {
+    "impronta": "f85f84d390eae1b12716e5780f98f5b09153d9b2b8507fcc94289c78c3c3daa7",
+    "stato": "eseguito",
+    "uscita": "-- Rubrica 1.2.0",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-configura": {
+    "impronta": "d4586a586a67f6eea78ba6761fed21a216f639f118b923bda47fa77ccf7cdf67",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-compila": {
+    "impronta": "af26ce99945b87adf9b628b60622bfbe0037c49d9916f7f5af6d34522494889b",
+    "stato": "eseguito",
+    "uscita": "[1/2] Building CXX object CMakeFiles/rubrica.dir/main.cpp.obj\n[2/2] Linking CXX executable rubrica.exe",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-esegui": {
+    "impronta": "9274411f3930cf14b6a2ba509e9acd395215011cf6802c8e8ba5d544e35797cb",
+    "stato": "eseguito",
+    "uscita": "Ciao dalla rubrica",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-fresh": {
+    "impronta": "93eda8e8b4356d417cfd73b0d67b5ca10ed678766164134eb52112f7d051e230",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-pulisci": {
+    "impronta": "9e4dd97721a413a2f2541cba31511572b87e54447a7dd6ab9b081e2bf41a3f87",
+    "stato": "eseguito",
+    "uscita": "[1/1] Cleaning all built files...\nCleaning... 2 files.",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-parallelo": {
+    "impronta": "f79d80098c28c53d5eeb8e0ae095b35d701011fa73844146b9a8f0fd7ac3e263",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-versione": {
+    "impronta": "f3d75d514d8338ac2a2c09f39facf242648b925ca7c95c090ebca0c00b54ade0",
+    "stato": "eseguito",
+    "uscita": "cmake version 4.4.4\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.avvio-tre-comandi": {
+    "impronta": "157f11bd76cbc1aa981f15c0ee59b1fb586ea72c26023e0873589ae46737bc1a",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi, Marco Conti",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-eseguibile": {
+    "impronta": "2ac4c33b0e458dae22cd30bee495986d109504527cf76be1e6f39e9068eba297",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-piu-sorgenti": {
+    "impronta": "e91672f0b06eb0e33d2c63ed4bc04408afefee3108083f0a8caa4f73d697e6b2",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-statica": {
+    "impronta": "7ace4c91b172475082d779a4cd5451b90ce240ce24c3920b1552dad04b13e609",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-condivisa": {
+    "impronta": "5cff4ecf583cbede27ace667b638977f48543dc9cb7ea1890bd752f1baa3650a",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-interface": {
+    "impronta": "2371a04b64823b88d118bf8752e8fb2cb1c11b7add884cee3f3a68f4ceb77b09",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-oggetti": {
+    "impronta": "fbb162357348beafcd90c7668422bcaae17ebc004581af4b21bc3125bfe1dbd0",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-sorgenti-dopo": {
+    "impronta": "1ba41ac733776d88a3ac88b8ad3aa22d88477962b4991bf4020c91977299f2a7",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-alias": {
+    "impronta": "07ab1e2bae333787c764c6b8e2eb7c2ca4b8d5231aea12a1648a7f827ab95f9a",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-piu-eseguibili": {
+    "impronta": "d0eeae89a3c74b04ceb69b6d4e4ea844638c7ca87e3d8f587d86ef0221956858",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-personalizzato": {
+    "impronta": "998f7e4087e306eba27ab3d90f6d78505ebfc379cbd591cbe361dc388371d3bf",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-ordine": {
+    "impronta": "24eb6309d50875115d93f8a3ed69480a229e792ce0c8bf423ca4052ec2bd7ea1",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.bersaglio-costruisci-uno": {
+    "impronta": "2a3197e46bbd2cd080e6f08216ceb15512a3bf6d741bc3f3a67bdc147beb295b",
+    "stato": "eseguito",
+    "uscita": "[1/2] Building CXX object CMakeFiles/cerca.dir/cerca.cpp.obj\n[2/2] Linking CXX executable cerca.exe",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-include": {
+    "impronta": "548c0e0b3c2aa89183ff3f1b7953fa95adea6d736e322a1f947ece0a14ccccd0",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-collega": {
+    "impronta": "d9b9af7162a7d977e67fcdbdd939fb25d80587a091b52240e71c385795f5932f",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-visibilita": {
+    "impronta": "3ba1878ab1a42b3d6471c22eb5df762517f68c06c743501b9e1b092ac2f86245",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-standard": {
+    "impronta": "11e42f395998eb4bf736cced082ebaaeb7f78e6f98507a14a627c66a072704d5",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-opzioni": {
+    "impronta": "4f1971393e6093dc181a7670fa081f2119d89dce202c7ced4f48dcb29d5fbede",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-definizioni": {
+    "impronta": "96c07e9e6c76b546dff0dd49ddaa27b19ea7e7e67a2d23d4baa51a5bc3b9c59c",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-thread": {
+    "impronta": "fb440890873e0ab34b48914af91edaa125e7898ea87e5436010829c6876e6cab",
+    "stato": "eseguito",
+    "uscita": "-- Found Threads: TRUE",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-imposta": {
+    "impronta": "2b310f71c82fce6e18a4cb89d6952a07a29fc136db23f30160ec13f2aff8ea83",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-estensioni": {
+    "impronta": "360c71834cce18badd87f99765b20e56ee600b5d6e1d9c361a0753e7d2cf9d03",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-cartella-uscita": {
+    "impronta": "6bdd818e6cbbbc67e044890cd117d48a27719df9284102cc69b36ee5fdfee7b6",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-leggi": {
+    "impronta": "3443999dc45f089a07826c2d6035df92a13fd5b1b542f76885425d9cdcfc6796",
+    "stato": "eseguito",
+    "uscita": "-- File prodotto: rubrica-cli",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-opzioni-link": {
+    "impronta": "01201f48dede76c44119715286fef24e436b014cf8898c56aa9e1eb850ba4828",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-pch": {
+    "impronta": "e2b84de72af8b76ad77f15e4efa0a5f0831a485b77973b15fabaf092a1839cd2",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-lto": {
+    "impronta": "4a3672918d3c874678f1baba0da7a0a46ade2651fd7ad3ee2e3d469b27c82d40",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.proprieta-esporta-simboli": {
+    "impronta": "b1b4e323c8e821b70f84310aea7cf95ac5072df18ab6b82b0f0d74ceacffaee7",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.dipendenze-find-modulo": {
+    "impronta": "51d7894914e441688d6e70294b6fcbebf326b6fe2eeef828445fb39325194f6b",
+    "stato": "eseguito",
+    "uscita": "-- Python 3",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.dipendenze-versione": {
+    "impronta": "1d413b1528dab7f3359dc63a8fb90513ccc51e64477524d3cded776728da948f",
+    "stato": "eseguito",
+    "uscita": "-- Trovato: TRUE",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.dipendenze-facoltativa": {
+    "impronta": "fa4dab2783ed46e200cc3dd78c34e46be28b741620be65c10c6780d4a966c2e8",
+    "stato": "eseguito",
+    "uscita": "-- Compressione disattivata",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.dipendenze-prefisso": {
+    "impronta": "14f500df20e7770b28de6817eacca657b056a6c26f1b23757b480c05514e5329",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.dipendenze-sottocartella": {
+    "impronta": "f43521e7a2e78b2410cac644b9e016219ad3b91a06a7257598b10afe13768d1b",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.dipendenze-vcpkg-manifest": {
+    "impronta": "ad9111a808db485c6a316cf8499c6054c33e3e908b58cad3a4196156d1b072b2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-set": {
+    "impronta": "91df21bd744c52a9a05a74d8793233220c395202f77d94593a12946832b29d81",
+    "stato": "eseguito",
+    "uscita": "-- Autore: Anna Bianchi",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-lista": {
+    "impronta": "ee4257ed6f3e010886fecd48330f122b3c333b4eee42cab3dbf1e12e531039b3",
+    "stato": "eseguito",
+    "uscita": "-- Anna;Marco;Giulia",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-cache": {
+    "impronta": "dcb42ff135230143eaf17e177d208540f083b67d48ba6e0b76ffe6bc6006d854",
+    "stato": "eseguito",
+    "uscita": "-- Massimo: 100",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-opzione": {
+    "impronta": "a78db9edecf96c67c8bc755c3dc010c12550106b5f280570d194eb73e61b7ca9",
+    "stato": "eseguito",
+    "uscita": "-- Colori attivi",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-riga-comando": {
+    "impronta": "b93ee0102ff027cbfc9e483515101467b4e8893ddf4387ea647a54b8d0d189e0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-tipo-build": {
+    "impronta": "a09fc66aa6b990ef0a75c9e57341b71b69924c10aa3c1fea93240fbde592f9ce",
+    "stato": "eseguito",
+    "uscita": "-- Tipo: []",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-standard": {
+    "impronta": "c9e2c84705554dc3770d2c7bac9a20c84c5b9e89938016a82a3ac02b5eea048a",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-ambiente": {
+    "impronta": "13fe4bb4e44d6363a88c15a890fce3f7ba6b4cd98ae4d890ad2c4080b89b733d",
+    "stato": "eseguito",
+    "uscita": "-- Modalità: demo",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-messaggio": {
+    "impronta": "bf1a5c6a568e020ab9f65ad800f1d709c2b5755d07b15047931fdbce4bd9301a",
+    "stato": "eseguito",
+    "uscita": "-- Configurazione in corso\nTesto senza prefisso",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-avviso": {
+    "impronta": "ac9635cabe34b645cae312c912ed987a6c2d8e0492acf83c90a91817b6ea5cf8",
+    "stato": "eseguito",
+    "uscita": "CMake Warning at CMakeLists.txt:3 (message):\n  Il file contatti.csv è vuoto",
+    "avvisi": "CMake Warning at CMakeLists.txt:3 (message):\n  Il file contatti.csv è vuoto",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-errore-fatale": {
+    "impronta": "2ae647af84dea30b0023a5cb73737972358b1c2565cbb726bc8a02c9fca17b84",
+    "stato": "eseguito",
+    "uscita": "CMake Error at CMakeLists.txt:4 (message):\n  Serve CMake 99 o più recente\nCMake Error at CMakeLists.txt:4 (message):\n  Serve CMake 99 o più recente",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-percorsi": {
+    "impronta": "476438325a342e2fa408b4c92cddb902a02a7473408987233ab440aa3612f366",
+    "stato": "eseguito",
+    "uscita": "-- Sorgenti: <tmp>\n-- Build: <tmp>/build",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-versione": {
+    "impronta": "01ab3e6941d56177706295eb1bbb9325b3b68beee93110703da173189751e10e",
+    "stato": "eseguito",
+    "uscita": "-- Rubrica 1.2",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-sparisci": {
+    "impronta": "2e2ca97ac89a75ba0c9a15429ec88f4c31007696c45a91baa9055ecd8ac20caf",
+    "stato": "eseguito",
+    "uscita": "-- Variabile eliminata",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.variabile-stampa": {
+    "impronta": "9cac8478c834e908680780e387b3689cea04935e0046ac1dbb2212c607a900d3",
+    "stato": "eseguito",
+    "uscita": "-- PROJECT_NAME=\"Rubrica\" ; PROJECT_VERSION=\"1.2.3\"",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-if": {
+    "impronta": "946a09d25a0a87e93bfd865b233a0e83133b0d854274af2576209fd7088c856a",
+    "stato": "eseguito",
+    "uscita": "-- Modalità demo",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-confronti": {
+    "impronta": "37b9a30098213e8a0e77462210b3a7342a01bab31bbf09d4929489f9a10b9bfe",
+    "stato": "eseguito",
+    "uscita": "-- Comincia con Anna\n-- CMake recente",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-esiste": {
+    "impronta": "49082792b8a946bb77faaa09f04e6f346b020aa97939131f0f72e3b4e1da65a3",
+    "stato": "eseguito",
+    "uscita": "-- Il bersaglio esiste\n-- main.cpp è presente",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-piattaforma": {
+    "impronta": "b9d2189c1e26066938c3eb3a2624d7fdce518a031012b171edc4d3f70056eedf",
+    "stato": "eseguito",
+    "uscita": "-- Windows",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-compilatore": {
+    "impronta": "db578db1b3615b2f70da7a8d0cb0d2400851e8336a2ae21c227349d886bea354",
+    "stato": "eseguito",
+    "uscita": "-- Compilatore: GNU",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-foreach": {
+    "impronta": "70b5744f2541880a7f489bca38708a0bb52df30e800a85a97078ca70af191c39",
+    "stato": "eseguito",
+    "uscita": "-- Contatto: Anna\n-- Contatto: Marco\n-- Contatto: Giulia",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-range": {
+    "impronta": "8033894759327c66404f9180cd95689835498af6fb8e3f97175b921ab3288a92",
+    "stato": "eseguito",
+    "uscita": "-- Passo 1\n-- Passo 2\n-- Passo 3",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-funzione": {
+    "impronta": "f3d10a907a85eda8846ae3f25575267111c575026a1bb9e8d1b1ee31edff3b29",
+    "stato": "eseguito",
+    "uscita": "-- Somma: 5",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-macro": {
+    "impronta": "1ab7c71e2069c17e930635b146de23f713b3fbc0cde93da27caf8a82eed34055",
+    "stato": "eseguito",
+    "uscita": "-- x=[] y=[2]",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-list": {
+    "impronta": "45949c286c2581f544391a0da846a9d816291d40c6fff9db91ee0fdc4262176a",
+    "stato": "eseguito",
+    "uscita": "-- 3 nomi, primo Anna",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-list-ordina": {
+    "impronta": "1f35f47acda33676f353a6f4547641f903649639496cb943ed2cbc301876b7d0",
+    "stato": "eseguito",
+    "uscita": "-- Anna, Giulia, Luca, Marco\n-- Anna;Giulia;Luca",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-string": {
+    "impronta": "7b5ceadd23f2f4bfe95f4cdd86ad34e9c1b0fa501e07b5ebbccc05edb49c3665",
+    "stato": "eseguito",
+    "uscita": "-- ANNA nome_completo 7 Rub",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-regex": {
+    "impronta": "3715f0428a3d46f500dea1b2024b53f01c3daff32b4a243c9d5aadfe2fb2fcad",
+    "stato": "eseguito",
+    "uscita": "-- 16.2 abc",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-glob": {
+    "impronta": "e300c97be71bbfbe91fafc07bb79256e6d34104447f5e31e9a77491e4dd16787",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-generatrici": {
+    "impronta": "47273b64425cf855e12719453b72086cc63b73162610126ab10ca3a6ef6096b5",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.condizione-generatrici-percorso": {
+    "impronta": "00364cf33757ee49bbc55b81be7cfb7c9adb76089729323ae2a51d3a947e36fb",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-ninja": {
+    "impronta": "52216082ebeef6eb6826e0cc5bc0d9e9c6e81d9518918c78ee524ba92295bc3a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-vs": {
+    "impronta": "9959421a62a3e9694d70c418d1368b3bb77dc238088ca807bcb01a784dac2062",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatori-tipi": {
+    "impronta": "c0b81a5e4576e90b1f7b8fa40f9c7f5cf59ed791e08d45abf6b3332cbe091f1e",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-multi": {
+    "impronta": "185aedda9e70e8e4b575b279f42767bc008519266c2c06ecfd1a1b5a41fd4c16",
+    "stato": "eseguito",
+    "uscita": "[1/2] Building CXX object CMakeFiles/rubrica.dir/Release/main.cpp.obj\n[2/2] Linking CXX executable Release\\rubrica.exe",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-release": {
+    "impronta": "953034dc265c8cec20a0033cc6de81ece1d5cc6da70b890d5bca416caf6c0345",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-tipi-elenco": {
+    "impronta": "77abc0bedcf2358a39686c1fa3e3083c96ed809ce454c2cf828c5d4e5a943d80",
+    "stato": "eseguito",
+    "uscita": "-- Debug;Release",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-compile-commands": {
+    "impronta": "4e2ab5d8bab644bc0862511424ccaf09dcafd788b2c777a523bf3833a41df205",
+    "stato": "eseguito",
+    "uscita": "build/compile_commands.json",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-variabile": {
+    "impronta": "eaa1c24d79cfbdee9f68bbabfca917c7cec14fb022a1ac49a0dacb7a40429472",
+    "stato": "eseguito",
+    "uscita": "build/build.ninja",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.generatore-compilatore": {
+    "impronta": "9f9ee375967f196fe087b13928086f235cc8885d5a5bb803204ecd9271b936ac",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-bersaglio": {
+    "impronta": "593151e8d50f99b92bb0efadda4cc5723ca6e2279b6db856640358b64855907e",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-file": {
+    "impronta": "9ee63cfece6008821ec70e02f765fbd0a8f4eec322f141ddf17afc1769f7aff8",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-comando": {
+    "impronta": "cd117da0e3d3a0bfbbbf8424191e300b4510e583aeb2660215150a927f82b080",
+    "stato": "eseguito",
+    "uscita": "-- Install configuration: \"\"\n-- Installing: <tmp>/dist/bin/rubrica.exe",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-cartelle-standard": {
+    "impronta": "459bdf8a7853bcc60fc943060a7b6e76aecea9d7477eec5a5b6b346d196f2c17",
+    "stato": "eseguito",
+    "uscita": "-- bin = bin",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-libreria": {
+    "impronta": "e36b101bc8afe0c2344167fc6483b09a87da79b66fe1e120cee2bc1bf6bdc7e2",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-prefisso": {
+    "impronta": "1a464ffcff90af4183db1390f8f44a8932ee94c7c75052f9987554ef98895051",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.installa-cpack": {
+    "impronta": "cff395bedfc50eea5f8e8d59724eb6ac9e8b91befca472cd2cac9a93c3c0d3ca",
+    "stato": "sintassi",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-abilita": {
+    "impronta": "2e24f55bfa7f4dab89ff8cf00450318fab4e116c64698ee391cb1e9aa93c3617",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-aggiungi": {
+    "impronta": "c6d37207538112c8e9388dbfe8df72c1134f635e99e2fbd64271cf31d36eeaf3",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-esegui": {
+    "impronta": "d0ccf94f00028c3b81737efb94fc088c2c7e538c5effcb5ed424f3cfa9634341",
+    "stato": "eseguito",
+    "uscita": "Test project <tmp>/build\n    Start 1: somma\n1/1 Test #1: somma ............................   Passed    0.03 sec\n\n100% tests passed out of 1\n\nTotal Test time (real) =   0.04 sec",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-filtra": {
+    "impronta": "15a1958644b00afa05e77f79fbe8c5795fdafb2e8d5585362760f87590678de6",
+    "stato": "eseguito",
+    "uscita": "Test project <tmp>/build\n    Start 1: somma\n1/1 Test #1: somma ............................   Passed    0.04 sec\n\n100% tests passed out of 1\n\nTotal Test time (real) =   0.05 sec",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-config": {
+    "impronta": "e73742e4eef5dd589478d66c36bb53c4487dc812430002e86fcfb7add0c75847",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-proprieta": {
+    "impronta": "6665d4b7360a63339ed1bd8c6d8f9e2f19b6ce23f4b9b2a909c11fc67cdcb452",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.test-opzione": {
+    "impronta": "3adaccc092386e2f87e52fc315b1ce690f91d0beb806ab4c4b3934ea7644a4fd",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-configure": {
+    "impronta": "a10b7ea1f77e36b1d6af82abe913a800c97aebc7ddd5a5e69ecfbba80ff0d9fd",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-cmakedefine": {
+    "impronta": "14194d250fdb658941c01f12ca28bd7d19c3543ee9ce40f6ea809043ae4d1b5a",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-scrivi": {
+    "impronta": "982982683e7a2677a003a38180c1d4daadf3116b0fd17444520febf5a049b77e",
+    "stato": "eseguito",
+    "uscita": "-- Rubrica pronta",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-righe": {
+    "impronta": "627ff4892e1047164ca79f8d4c27f88564d2a875786c5716cc6ff98891c4897e",
+    "stato": "eseguito",
+    "uscita": "-- 2 righe: Anna Bianchi;Marco Conti",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-custom-command": {
+    "impronta": "9edb128bd2d5a0174e3d37ab62dd8dd8136a5230b3123d356005e1907ffbdc0a",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-post-build": {
+    "impronta": "88ebf60f459ed3c6b4ddd0a1c6f2e7f0481c179c596619c034d25309c020def3",
+    "stato": "eseguito",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-execute": {
+    "impronta": "19576093ccd8fa8f7109229ce1bf052fb4fb1bcf3c0d1e68d635ab98ffd3ab6d",
+    "stato": "eseguito",
+    "uscita": "-- Risposta: pronto",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.file-comandi-portabili": {
+    "impronta": "dc321ca40b8605889e3ec88e748dc673899c20d8151241fdee44905074ff9fcf",
+    "stato": "eseguito",
+    "uscita": "due.txt\nuno.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-base": {
+    "impronta": "2824b81d5fb0c26710ef4dd75a87beb921a85a4cdb6cb7f431ff50a804a89861",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-configura": {
+    "impronta": "87b11fb3e17307015e5e6deb1905f95c7cb36f0726f8c6272afec59c845532cc",
+    "stato": "eseguito",
+    "uscita": "build/debug/build.ninja",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-build": {
+    "impronta": "a0f7aaf310f6af0c5f656b761b11abf1dff3d487b78896cc91344ff52e3f7dc9",
+    "stato": "eseguito",
+    "uscita": "[1/2] Building CXX object CMakeFiles/rubrica.dir/main.cpp.obj\n[2/2] Linking CXX executable rubrica.exe",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-test": {
+    "impronta": "99c0ea352c494ffbfb833ba093ebc9c622d5e5adfb8bfb5336973fa28dc48c6e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-eredita": {
+    "impronta": "ddc66ff5cee558420c12f239785444b029fd6b53c8612612e0dfb0f62b6ad142",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-elenco": {
+    "impronta": "70d7116840510fda207e2d2f48d931c1e1c2e3cf70e6c71a7536afa6a22a5647",
+    "stato": "eseguito",
+    "uscita": "Available configure presets:\n\n  \"debug\"   - Debug con Ninja\n  \"release\" - Release con Ninja",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-utente": {
+    "impronta": "93c8db2730981d01274f1ab37d8349411701a7902ff9452dd986e536072ce687",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "cmake.presets-workflow": {
+    "impronta": "b0b765b2c2afc30924d0e2719a6944b7e5e0748494c253ed62d106536df74b25",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "json.oggetto": {
+    "impronta": "98191624cdbe242d14040301ac4f510e92491323437ea277101af00f12eec48d",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.array": {
+    "impronta": "f5ec46e14f482a5e1977e0556f6d14a931421756b4fc7661d416dfce1cab6058",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.stringhe-escape": {
+    "impronta": "57175ecea28fb3d052e8083b4698a509be5150feb3ba8955d2c9b26fd73e9ef5",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.numeri": {
+    "impronta": "5d0b13505997e8c00c066960b9038dbdb02ab3fa8b5b67e3a6259e578be825f9",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.vero-falso-null": {
+    "impronta": "e68de4635310e4a6c3703ddc7976ec01f209ed85f2b1c614f2be41b2954182de",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.annidare": {
+    "impronta": "ec257e120c4053d517accd5316b0048c7b10a185a533d6dd2bdc75176d0e4385",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.radice": {
+    "impronta": "b3020ac83b9dc6e86b7ff670b69139b68e08598101f7e34090b72d9d179c4d01",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.virgola-finale": {
+    "impronta": "defba1d7d86eec4a521790fd6ad31d94a1a1c9b95286d1c8eff17c34c0083c57",
+    "stato": "sintassi",
+    "uscita": "Expected double-quoted property name in JSON at position 51 (line 4 column 1)",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.commenti": {
+    "impronta": "4f8279810953455890e204cdc544ee155976357369920e8ce7a97ce5f79aa181",
+    "stato": "sintassi",
+    "uscita": "Expected property name or '}' in JSON at position 4 (line 2 column 3)",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.virgolette-doppie": {
+    "impronta": "b4ba83d1f5de5a1567fd6400e8925c15b5ddafa90d2262929d2a077f33f54890",
+    "stato": "sintassi",
+    "uscita": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.spazi": {
+    "impronta": "6fed75243f668a5b5d21f77015fa83301f3d4c1d6d9b2cc1ac0132fd84b244be",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.data-iso": {
+    "impronta": "5f5a3f97cb497089c7e0e7339aa5f11fdc1d8424c8840055c47b7a96b5d1e312",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.undefined": {
+    "impronta": "c195c985d32e4ddf8ff0166b4661d32277441d9765e4b78ca75c5a4add57d628",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna\",\"telefono\":null}\n[null,null]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.nan-infinity": {
+    "impronta": "019122e5416d444e95bc0aa76b45ff8371faa24c1c087d9010eb9024f7dab3d2",
+    "stato": "eseguito",
+    "uscita": "{\"a\":null,\"b\":null}\nSyntaxError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.bigint": {
+    "impronta": "d9f8145c5e7a103ec236a4e57cb050174a360c4d8d756e27757c9383fcd4548e",
+    "stato": "eseguito",
+    "uscita": "TypeError\n{\"id\":\"12345678901234567890\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.null-assente-vuoto": {
+    "impronta": "58c88080a286d04e6c519ee1643d18303a45a69eb3212a84f9d001c192b0e96f",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.set-array": {
+    "impronta": "c55f8765ced383b167cc84d657b022147dc4e84a5acb640534b137825c5902b7",
+    "stato": "eseguito",
+    "uscita": "{\"gruppi\":{}}\n{\"gruppi\":[\"Famiglia\",\"Amici\"]}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.binario-base64": {
+    "impronta": "5a6000b221ef07321ce58cda150e6718d991aba274c30ccc8a189dc7747879f8",
+    "stato": "eseguito",
+    "uscita": "{\"allegato\":\"Q2lhbw==\"}\nCiao",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.denaro": {
+    "impronta": "aa7de03e96b4c67640d74509500a729ec31d2134be83783c0309c42735ff3120",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.reviver-elimina": {
+    "impronta": "4a064d2c83b34dbded5bac784f3d081d394c81301fb74ac34f736d4af21116d7",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', gruppi: [ 'Famiglia' ] }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.reviver-source": {
+    "impronta": "030cc5879f755ef217c2cb981cfa8bcfab20b0d9f049f52c504982e203c830d8",
+    "stato": "eseguito",
+    "uscita": "12345678901234567890n 31",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.replacer-funzione": {
+    "impronta": "ad742af2eb3fddf6d8b512d21d44d80ed0899c5b66ba7219168e2a314744d547",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna\",\"eta\":31}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.rientro": {
+    "impronta": "a7e4390cc4ffdf9515d37c8df803f8a31271d8167ea9d8b38ad7969a443773a2",
+    "stato": "eseguito",
+    "uscita": "{\n    \"nome\": \"Anna\",\n    \"gruppi\": [\n        \"Famiglia\"\n    ]\n}\n[\n..1\n]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.tojson": {
+    "impronta": "541f9653248465bc46d36b4d85efc0304cd4b8a2a4483da8a39ab27e66ded2e0",
+    "stato": "eseguito",
+    "uscita": "[{\"nome\":\"Anna\"}]\n{\"quando\":\"2026-01-15T00:00:00.000Z\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.clona-json": {
+    "impronta": "aafb488cb2942355f26ceaa5ff0c5ad570fabec107e4cded19d51df43fbcae5c",
+    "stato": "eseguito",
+    "uscita": "string false\ntrue true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.response-json-crea": {
+    "impronta": "055a51f6517e4df87858b69a3be194a6ad8aae5bd00c62094474d7d947dd8f8e",
+    "stato": "eseguito",
+    "uscita": "201 application/json\n{\"nome\":\"Anna\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.response-json-leggi": {
+    "impronta": "1edd1fc936a0708c85788a9fc81d288189e4ff630c3075eaccc458548edc5ca3",
+    "stato": "eseguito",
+    "uscita": "Famiglia\nSyntaxError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.errore-parse": {
+    "impronta": "fd4895e90275963543d9facd22886b44fbb963a2b07fbe7d440d2113b9fcce29",
+    "stato": "eseguito",
+    "uscita": "true Expected double-quoted property name in JSON at position 8 (line 1 column 9)\ntrue Unexpected end of JSON input\ntrue Unexpected non-whitespace character after JSON at position 9 (line 1 column 10)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.valida-testo": {
+    "impronta": "829f22457acdd68937abd3a5d2aed7b44d61d7b4dc1025406ccf6f1fdddda66b",
+    "stato": "eseguito",
+    "uscita": "true false false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.import-dinamico": {
+    "impronta": "488333c0e36df9e4c67696def76b35951d2edf3284082385e6d7feeebd1e7e3b",
+    "stato": "eseguito",
+    "uscita": "2 Marco",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.campo-opzionale": {
+    "impronta": "3320d60e3a849e8024f3f119536841c10aa6e1bb47dac9253772ebfcac8c4071",
+    "stato": "eseguito",
+    "uscita": "Anna\nnon indicata\n0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.percorso-punti": {
+    "impronta": "9b32920f1696d79e6d4a3ae9992cd01d3fa2b00c987fa53c8e5f0dc4f8d4d94d",
+    "stato": "eseguito",
+    "uscita": "Roma 2 undefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.riferimento-circolare": {
+    "impronta": "025c510a9e6443dc88fb1988fba740398a5b3feb8c4c3a9333b0fa2b111568bd",
+    "stato": "eseguito",
+    "uscita": "TypeError\n{\"nome\":\"Anna\",\"amica\":{\"nome\":\"Sara\"}}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.python-loads": {
+    "impronta": "69369f6f54c943881e2ed22344e4814d7bf10caa8430754abff5134fcecab8fa",
+    "stato": "eseguito",
+    "uscita": "Anna Amici True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "json.python-dumps": {
+    "impronta": "cb0893091d4a03374b627a470a51a324566053bdc0c5949392b1203f7b8e3195",
+    "stato": "eseguito",
+    "uscita": "{\"nome\": \"Anna\", \"preferito\": true, \"nota\": null}\n{\n  \"nome\": \"Anna\",\n  \"nota\": null,\n  \"preferito\": true\n}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "json.python-ensure-ascii": {
+    "impronta": "33926e426726270bb8ce40e2df7e35f569a416a9b0a6f612fa2364753549b990",
+    "stato": "eseguito",
+    "uscita": "{\"nome\": \"Niccol\\u00f2\", \"citta\": \"Forl\\u00ec\"}\n{\"nome\": \"Niccolò\", \"citta\": \"Forlì\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "json.python-default": {
+    "impronta": "6ea6a4a50ded8e5e7bb089191f77faf51d7d5a938031031933f54c15fae2d039",
+    "stato": "eseguito",
+    "uscita": "{\"iscritta\": \"2026-01-15\", \"saldo\": \"12.50\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "json.python-errore": {
+    "impronta": "97a5fcb9cdc5fe70990a64f640bf65bd87d9054f1344a8fe30e6419b4a029927",
+    "stato": "eseguito",
+    "uscita": "Expecting property name enclosed in double quotes 1 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "json.python-tool": {
+    "impronta": "1b0bf3020d41db151c78cd60dc27cd734ef66ed8fadf6350cde1dedd21bc466e",
+    "stato": "eseguito",
+    "uscita": "{\n  \"nome\": \"Anna\",\n  \"gruppi\": [\n    \"Famiglia\"\n  ]\n}",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "json.csharp-serialize": {
+    "impronta": "b429f34f0412cc15882d609077e89dab5533cc6a67fedfade71127231eba2bda",
+    "stato": "eseguito",
+    "uscita": "{\n  \"nome\": \"Anna\",\n  \"email\": \"anna@example.com\"\n}",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "json.csharp-deserialize": {
+    "impronta": "d77552bce4b1cd5f642ac63ba64b362f476cbd405e5958c7d20e14901d77513a",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "json.csharp-jsondocument": {
+    "impronta": "ee8c58998816db9f6d6843c7a5038b426611010ad0b5ba21b43985f9ae8bd3b7",
+    "stato": "eseguito",
+    "uscita": "Anna\n2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "json.go-any": {
+    "impronta": "17117aee4cb368c9b2bcfb59bab951fc069671e6b7cc9f6aa6ca0d78debd6151",
+    "stato": "eseguito",
+    "uscita": "Anna 31 [Famiglia] <nil>\nfloat64",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "json.go-sconosciuti": {
+    "impronta": "c9bbd8841f2f3c12b7ffd558bc4acf90ffb741d5ea449ef7e33753e9ac99db95",
+    "stato": "eseguito",
+    "uscita": "json: unknown field \"eta\"",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "json.rust-serde-json": {
+    "impronta": "bb8598757b36b5fd01300735cd8f8e1502466125894392e9a3857d4b47a3961f",
+    "stato": "eseguito",
+    "uscita": "Anna\n{\"gruppi\":[\"Lavoro\"],\"nome\":\"Marco\"}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "json.ps-hashtable": {
+    "impronta": "6518ba8ffd863d090f9d1223111d27b4181b9ad3c84761dba7661202194decaf",
+    "stato": "eseguito",
+    "uscita": "Anna\nTrue\n32",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "json.ps-array-singolo": {
+    "impronta": "015c842f844db613345d21700d3a5ab43d2b1b28079c83924e5802857c110ece",
+    "stato": "eseguito",
+    "uscita": "\"Famiglia\"\n[\"Famiglia\"]",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-base": {
+    "impronta": "5d43bfb5f4f5724eb11bab24b10ab9928c743881eef6e5d91e7e2b74c2b7ddb1",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-required": {
+    "impronta": "cf4e07ce837017721e891230c869a92f5952afd7a71a2f8a127b9e615f6766cb",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-additional": {
+    "impronta": "32d6e5d3164908cf0498ce15c778493531e41ef867bf42ba505159381c8705c8",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-enum": {
+    "impronta": "d0c046f89d944f2e18a18eee81e2d944e30e5c2c68c2fdd7bbaf306853c0e3a7",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-testo": {
+    "impronta": "9665649489d8ded24136bc6ca021a9426bdc70721d2428d20ae5fcb964a747aa",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-array": {
+    "impronta": "b0ca19d061625e5308a940edab9284eea90963c01f626e53ead2d1dce5520243",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.schema-ref": {
+    "impronta": "ebaff4ea23b7a4f22d39c7225303f42fe5298b525b863e6f7f8adabf923e06b7",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "json.numeri-grandi": {
+    "impronta": "24f844a364a6f0315e2d86ef6b40ca3e7adf74d7bb90139ee08b01e527379d9a",
+    "stato": "eseguito",
+    "uscita": "9007199254740992\n9007199254740993\n9007199254740991",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.date-testo": {
+    "impronta": "95b411f716d3dc3ed24e083a08a3e82c8d024f69273d78116f0541c6ac114d9d",
+    "stato": "eseguito",
+    "uscita": "{\"quando\":\"2026-01-15T09:30:00.000Z\"}\nstring 9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.ordine-chiavi": {
+    "impronta": "fd481f1395a5cf9f617d999ca546d9cb3a197e7f5d63ed6ae8488a436ebb9c50",
+    "stato": "eseguito",
+    "uscita": "[ '2', '10', 'b', 'a' ]\n{\"2\":\"y\",\"10\":\"x\",\"b\":1,\"a\":2}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.chiavi-ordinate": {
+    "impronta": "e47d22a6899ca2dd210c186b6f43ac8cae4493641fafa5e89d39c2304bafc427",
+    "stato": "eseguito",
+    "uscita": "{\"a\":{\"c\":3,\"d\":4},\"b\":1}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.bom-utf8": {
+    "impronta": "46196f53ae2e5f73ef0fc956523c2ee41a7db092ef4d5f7340c6a3da8bb1d399",
+    "stato": "eseguito",
+    "uscita": "SyntaxError\nAnna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.eval-pericoloso": {
+    "impronta": "c77051b5c601149701df0d4561bbba3aa96bf5d6c647c488803b4580876078b0",
+    "stato": "eseguito",
+    "uscita": "rifiutato: SyntaxError",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.chiavi-duplicate": {
+    "impronta": "84b4be25635658828dbeabf325ae0e21e2eedbb795d9096521b1b99d6817c236",
+    "stato": "eseguito",
+    "uscita": "8080 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.json-in-json": {
+    "impronta": "59e80ef7eac697c83e3462ebb84f61680c2d463782408ca17b5885dfebcb500c",
+    "stato": "eseguito",
+    "uscita": "string\nAnna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.chiave-proto": {
+    "impronta": "4c907359f44cb0d8a8bc192124cb21d07e34e95fe146e5427873b8b431fa11ae",
+    "stato": "eseguito",
+    "uscita": "undefined true\ntrue",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.jsonl-leggi": {
+    "impronta": "a8dac7dbd066383ff292ef5ba6a7085431b7108c14a31658743afe3aa6fcc6b2",
+    "stato": "eseguito",
+    "uscita": "2 Marco",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.jsonl-scrivi": {
+    "impronta": "d2db31c93b4bf29419b7192c2552fdf43cd660697ee04351460fab380b011a50",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna\",\"eta\":31}\n{\"nome\":\"Marco\",\"eta\":25}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "json.jsonl-flusso": {
+    "impronta": "2aa8cf2e724ca2fa8a4db92b31074b3ebd318b5dfaae60d873006e56d9c243b8",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "json.togli-commenti": {
+    "impronta": "56c98c74a465899d8f41a9b7f8623d9083db283ad34493728d51feae6c832b33",
+    "stato": "eseguito",
+    "uscita": "8080",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  }
+}

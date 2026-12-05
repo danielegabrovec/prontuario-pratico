@@ -1,0 +1,569 @@
+{
+  "npm.init-domande": {
+    "impronta": "cf34bb6f05cbf83ad0f8d7782b1bb7dfc8be0473fc24c570de26099967c96bdb",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.init-veloce": {
+    "impronta": "84a97458f9360e86063851868ce8e4d33edce4a80723f579755aea8c0c85e265",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.package-minimo": {
+    "impronta": "bc88c599a07d8b9dcf236313b71df38a58f21d10888e062f8525110cc3831c3b",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.name-version": {
+    "impronta": "5a64332fca6c1a96cf5c74f0258397f998272d1b15ea4c7632e787e9f388cc0f",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.type-module": {
+    "impronta": "1e5f34e1abb7eb369b0d89fb9bdaeba673d00388d523527021ee41c72d625f7a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.main": {
+    "impronta": "60585f2b32570776c7abd9c1d135f4f1af44912a0891be957175ea7fee6e02f6",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.exports": {
+    "impronta": "59d44f84042315c59196a26ccc0969ee906b60bf58676d1aa821010f3022c1e0",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.engines": {
+    "impronta": "f67586fff175d1d1d061a61d4ad224f7cff98e5147d6f73e41002e0144d2d972",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.private": {
+    "impronta": "d42eb7eeb7ead8444e719eb3d3c294ca96854cae113951d58255c69cf2fd793e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.metadati": {
+    "impronta": "a710afbb9370da4e35d24a663a3c0168510ec99c9699483e9eb2c05d6d079679",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pkg": {
+    "impronta": "24faa7219b298b718eb04e3171006eb7e55a9f03b062ae818d3b2a4b23452b26",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.install": {
+    "impronta": "9d4a696c3bf388e4ad5795f8d9b8b1b772cbc8b3f27b68c9fdf23988463f835f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.install-pacchetto": {
+    "impronta": "4d1ea0fb6a128d12cb9c8ce057016db9865a418fb8286d7f85377a0ba155b5be",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.install-versione": {
+    "impronta": "a29b0dac69af2c449a4dbefb052c5f6406105431321769c752f53b139d73d388",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.install-dev": {
+    "impronta": "7db63f7ca452077ff0400e4cf27c0a0a4af932102d25d7e113593bcb979d6b5a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.dependencies-campi": {
+    "impronta": "b627d0b7e9a90a7733c4219cae9730a4b2e3a92aaf8ebc4cfb69eaad0480f3c1",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.uninstall": {
+    "impronta": "12ffb09c20d661043d6b45c2e21a0dec4cc8de73fdda2ef64f89073ddab8cba7",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.update": {
+    "impronta": "055dabd12b6b9cca9254abe63f9cd2445da2037ca9ab52ae8c52520f32c1dce7",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.outdated": {
+    "impronta": "e3395fb4ad3734fec02cd39b2a9603e3f91bb49a9d1ce755a211c1061ca32f27",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.ls": {
+    "impronta": "7befcca15e74bd4673df7456e9f78c31aad4b407181bb1def1163974960cf2b2",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.ci": {
+    "impronta": "f3b8b2d64f58aeb2dac98de134599ceaf9bb6e9bfd8ae45153f99c6052a3fe7a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.package-lock": {
+    "impronta": "6e44f65bb98f56ea09c63c39e56b69fe71223f93d61a43bc725d557855fc7a1e",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.peer": {
+    "impronta": "7e512513a7963defc4a52637f67a4fb18055a626f6c73eb3af4c5e3f9671053f",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.legacy-peer-deps": {
+    "impronta": "c04824381f3583761c84a6bbb75c9dec693203cb6a69610b61bb7a1bb6a4301b",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.scripts": {
+    "impronta": "61b86e812300d4e29ea9df9b91af320fbb1527306e83bbab3712d862149b5ae6",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.run": {
+    "impronta": "853343b09178d86c1b1458e263663a087022607e6e13fa6542814b8356d297be",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.start": {
+    "impronta": "2cff9f381323ab6e5e7b9f525f9400690205f314639313e400ac71bb73a4c16c",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.test": {
+    "impronta": "f93b2c0739b8b58f7629044193c6a404cae65e7079f16e8cf1e87caf721cfb6f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pre-post": {
+    "impronta": "88e7b0e8bd8aa13f6329100348fef3affe4f9ae2526c2ab80768dc50d2f8277e",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.run-argomenti": {
+    "impronta": "643019783a128ca830c9336d73e293fa68aa92eee33e32aa7a98c335f41ec1fd",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.concatena": {
+    "impronta": "fec2321a238d8e1b1a5d766948077c469279fc021bce7f33e4002c901e448dfe",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.npm-run-all": {
+    "impronta": "a27169894f525b7b14af3c4c9b73ffa228d4e4b0d353536e79d0310010a9c6a4",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.cross-env": {
+    "impronta": "cf6f605bd1156c429c2e39a3a1ad71cc92ae3998613000847687f80c734c178d",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.caret": {
+    "impronta": "78a0eace872ade14a4be9b11bc0733fbf2ef28ffe31e9044c981468e37e149a3",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.tilde": {
+    "impronta": "c4806d8ab1b1beb0c51cc05631d738338c83fa3a0c2719c20562355d369b34bc",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.esatta": {
+    "impronta": "5a65c32620cd82931bc1a3fcc7471726c87545c9e83342ef91853ce24f9492a7",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.intervalli": {
+    "impronta": "cb3e008221f86626018fdd529527b40bb9e7b70313ba1e813016f5ccd1a564bf",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.version": {
+    "impronta": "fbbc17db4e27145880b63781989e556dc346f474f5c7abb646bb9bea2dd83290",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.overrides": {
+    "impronta": "155e23f824384e9dfe867b9755660525334dd9dbf6c368e5f9dd4fb0ffd8aa8c",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.versione-npm": {
+    "impronta": "cc6e31bcd2703f9dd2fa87a526c181b4cd4ff7a34b369f95ed682a8867beeae0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.npx": {
+    "impronta": "1862e9f8eaa199f4b5367b555a990821c935701d596e31c388c05371b0ed181a",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.npx-yes": {
+    "impronta": "f6a1e77bee93cb6129d955392ffd197e7e660505671258d38dba0d04dc7bc1df",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.npx-versione": {
+    "impronta": "933c3607696b7fd444b21152ab443493b20449429996bcf8cc5567dfd1a1d22c",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.npm-create": {
+    "impronta": "988b37953ec815be943cf001b7c7347c56d94770392bb1cba9b3e6af1fedd1fd",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.npx-locale": {
+    "impronta": "885a23b3144c1bed15d7fbb52501fe2950e45fbfde4aa510b68a33984c509994",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pnpm-install": {
+    "impronta": "3e949bb82a0bd4d0dafd373820fbc41cbd4cf4a592045b1ff53b62b01dd949e8",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pnpm-add": {
+    "impronta": "9ee99449add72c307028f778daf7a97e629e4e177e1d7d2a5f5db64e8d59aeb9",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pnpm-dlx": {
+    "impronta": "7dc9d8a45905a32e14f4eba42fb71a6e8e57fb61a80c2551cfc7fe4c09877ceb",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pnpm-store": {
+    "impronta": "304eefbfd3bd5db12e4c6e3c7a1baa38895da32f86d59db7debefb652b8621ab",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.yarn-base": {
+    "impronta": "259682676d001ca3f2ac97b6e7761ac88d4508a9e6a985130d1da803bc292917",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.package-manager": {
+    "impronta": "52d49a0f4550cd647bc9682b28ce6248045f5b9a7f3d067878e4fb5ba99bc318",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.bun": {
+    "impronta": "7e7b748ecad799a73e7dc948e23d82132aa898059beaebe879f702282a44c80f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-crea": {
+    "impronta": "27fada153e0d3c029b7d33471874596b5b15a88dbfac4d950acc3cb1a84fa6e1",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-template": {
+    "impronta": "0742d93a80329d947ebb63b37c3cf816526cfbc30859911ae9eff2ac9530a026",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-dev": {
+    "impronta": "b7d5fb20b144940e83b95f898524a2fb37e0f93b8168173589d40e35af52be9f",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-porta-cli": {
+    "impronta": "c86d4d73229ffe26dc1172b692340a043a126f4e0a3b7c2fac1451a8e19532bb",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-build": {
+    "impronta": "b686df37afd9ed50412bde1041c408496afb72f46f97247cbb835e022586e4dd",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-preview": {
+    "impronta": "a025aa26f3637b2270c2962d039aacc17661e1dffa4648fcfd486170ec2799e4",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-scripts": {
+    "impronta": "673eb85a583beb8b6f4c6a5a978bf0163750df40c86e4a3942bd7512b12025cd",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-config": {
+    "impronta": "392c95aab2157a2e0e9ff6126493af90effcbcde3e3e531f874b225be7b6f61d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-plugin": {
+    "impronta": "ecd0f55a9eefa7ed3766def3b89a649022f8bae3a8722b626e3c0efbf522f850",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-alias": {
+    "impronta": "89f2584ee9081801f0a3e3b33e72fc85e9f655e9bc217bdfa4695acccadeb9cd",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-porta": {
+    "impronta": "27c86c30108b08cfb8dec77560ce9285d22eeb180bb5c92fced32f3f59d23561",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-proxy": {
+    "impronta": "72d40e959af479ff78f6194feae40a0fd6c1a5ab720d93da21753e9644b45dfc",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-base": {
+    "impronta": "361c085e096d21afaa6f8d5b33286bda86ba5f73d7201279b61c967f3b34d96c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-env": {
+    "impronta": "557acfcbfcdc4ff19fbe63e65b1f6d96a8fa7bf6b28d2ddcb0be714d2e6f057a",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-modalita": {
+    "impronta": "171a3de5c436ddfd427d301f721764f87709a85439cda507d2ab149b95ecbcbe",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.vite-outdir": {
+    "impronta": "d51a966adc4c3baae4ebf8dea4e9385ad85ece82b97d7a83fb57cdd33d57e252",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "npm.files": {
+    "impronta": "fd9563ee5a09dae55699f5cf613a3ba4d87455d8b5ecd5cb236522c2c7236443",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.pack": {
+    "impronta": "430646dcbde01c7b875fa1a130837c33c535fcaa02b29b7f4c4c6496ea6416a1",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.scope": {
+    "impronta": "1c3e80ae3df368da97b38931bbc96b4914be9705d80ae80bedf9603c7af27c5f",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.audit": {
+    "impronta": "c3b4d5ca29e22a95cd55a49e6e4e8827de1b3901cb9085cfe1f6c51a39300f6d",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.audit-fix": {
+    "impronta": "3e82385230f146a436d218d1d7a4fd436d5a8d08bc51816f5151fbb97ef0bc17",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.ignore-scripts": {
+    "impronta": "2630c6cc56bfb1ae6737eddb616419445955f90a76272775904b42c54cd0ae34",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.signatures": {
+    "impronta": "3e006dd16ec3d90eeb472e9fefb9e2e146c9f5f6d565493ace588632ec51ceee",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.workspaces": {
+    "impronta": "714b7f7b982e77fd6934cafd89d79b2801dadf5aae44ecafed6fcfc506a109b6",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.workspace-w": {
+    "impronta": "da261a9769ade43bc405a2f5fd440f2464f731e4cc019414877899496ef9fbd0",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.workspaces-tutti": {
+    "impronta": "e023b19d0249afebf92361f16e5b89fd977a867a7cd4490cb28ee14322062886",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.workspace-install": {
+    "impronta": "2873cf6b6a246fcf8c1404ece83b2fea7d6219883ebfe7887a827367ad38a6e1",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "npm.workspace-locale": {
+    "impronta": "71efbb4d3ee52273f210bfc307775aa85e456badd9af3eed0eb461216f687806",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "npm.workspace-exec": {
+    "impronta": "febbf58b2bfc4f1bf2437be18070a9d48f244d19f3c301b67c4dbc814ffa2078",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  }
+}

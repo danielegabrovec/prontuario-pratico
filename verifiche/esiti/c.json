@@ -1,0 +1,2102 @@
+{
+  "c.leggi-riga-sicura": {
+    "impronta": "12089a1a10d3ec17d1291b01fe02aa098217534ec939f93717761e2e56917c41",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.testo-in-numero-controllo": {
+    "impronta": "668a9ca358f2b2ce43ea835df769250274301746b0bb53c4d6877e685796d2a9",
+    "stato": "eseguito",
+    "uscita": "[42] -> 42\n[-7] -> -7\n[12abc] -> non valido\n[] -> non valido\n[99999999999999999999] -> non valido",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.ordina-array-qsort": {
+    "impronta": "38d0b83f2ec52b3735dd01827ad8e04c65846ac33384f1a7fd4e5e02a8f04391",
+    "stato": "eseguito",
+    "uscita": "19 25 33 41 52",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.conta-parole": {
+    "impronta": "81e9f62fa867d3cbc2cea2a25827270eaa0b94fec0db79168d9b0ec9fad1ed4f",
+    "stato": "eseguito",
+    "uscita": "5\n0\n0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-dinamico-cresce": {
+    "impronta": "dfacd1a5c2f95d27d14803408a4a91f55ddf3571c9b84b2d526f4923e85a37f8",
+    "stato": "eseguito",
+    "uscita": "elementi: 10, capacita: 16\nultimo: 100",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.inverti-stringa": {
+    "impronta": "52ab636774674cf3a3239a9065b6ed2b6ba99e811a4c0bd3ff94ab16f313e09d",
+    "stato": "eseguito",
+    "uscita": "amoR anna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-contatti": {
+    "impronta": "3e699b501848e5e3e6c70632229c0b3e3c9ec162eeb82b99ea57f4ddbc051d08",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi   Roma     333 000 0101\nMarco Conti    Milano   333 000 0102\nGiulia Amato   Torino   333 000 0103",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.conta-lettere": {
+    "impronta": "7f9cab33ac8b94a7cadd84be20becd2ddaeeab0acec66ad6422b8b1dbe23401e",
+    "stato": "eseguito",
+    "uscita": "a: 6\nb: 1\ne: 1\nn: 4\ns: 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.min-max-media": {
+    "impronta": "37ce49892a66857946f0f11a5f2e119dd125dbc205bd9a76f0317fd73ba1ead7",
+    "stato": "eseguito",
+    "uscita": "minimo 22, massimo 30, media 26.2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.crivello-primi": {
+    "impronta": "d1ebf13bcfc8e764fc06b6ee6f93508ff54369f6ac65bdbc6d1784c066fa95c1",
+    "stato": "eseguito",
+    "uscita": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.numero-in-binario": {
+    "impronta": "41fc4e345b39c6b089471010e3b559ac8c27a6d45bfd5998f13e1be9b3472819",
+    "stato": "eseguito",
+    "uscita": "00000101\n11001000\n11111111",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.componi-testo": {
+    "impronta": "6fabc5d3bb060f269111f59c74c598a07e375d692b2dbedb9a67e8c41281eb0b",
+    "stato": "eseguito",
+    "uscita": "ok: Anna Bianchi\ntroppo lungo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.dividi-csv": {
+    "impronta": "902aaeb5c20a60c0c0914316fe5f61279a0565efff291e76402da12947f32b8d",
+    "stato": "eseguito",
+    "uscita": "1: Anna\n2: Bianchi\n3: Roma\n4: 333 000 0101",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.cerca-contatto": {
+    "impronta": "bbb5ece5b4aa0711cc974c1bf2ca022aab81f9830cb3991578002ed6a51bcaee",
+    "stato": "eseguito",
+    "uscita": "Marco: 333 000 0102\nZoe: non trovato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.matrice-trasposta": {
+    "impronta": "096f7854382a92fb4ee6134eefaf020f606e26004dcde4d1d8ca847b5d14ff02",
+    "stato": "eseguito",
+    "uscita": "1 4\n2 5\n3 6",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.data-di-oggi": {
+    "impronta": "fbded8af2b49ca2de534fc634c3d5aa1732d1ff5147b288765c0acef6b2bc1f1",
+    "stato": "eseguito",
+    "uscita": "Oggi: 05/12/2026 18:39",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.programma-minimo": {
+    "impronta": "4162e7ed7606f625df5fde0d25a5986e55be50df9bf987ed55ce3ae38b0f95cb",
+    "stato": "eseguito",
+    "uscita": "Programma avviato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.stampa-messaggio": {
+    "impronta": "4825c8d2b792d989dcd70e6739085cc21af8c6236aedc3ad5a532706826e0660",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna!\nSeconda riga",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.compila-gcc": {
+    "impronta": "863c73ea2678c98905885e3ee2ad45446aca4f28a9e6171f01728d9048d1ecc1",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "c.avvisi-compilatore": {
+    "impronta": "fd996feed6c1d67db88a84df0890083aecf39f6f811d5423a1fd71862241d492",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "c.esegui-programma": {
+    "impronta": "a62f4258f1c528c2b28560b5783aafa899f095af97f41aecf027a96c8ffc1837",
+    "stato": "sintassi",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "c.standard-versione": {
+    "impronta": "7795f0b1e478f8287946488af82617c952be12c5a29ba93fe2484e951b2545e7",
+    "stato": "eseguito",
+    "uscita": "202311",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.printf-formati": {
+    "impronta": "1fe1f8293cddd3a01cd8cc72d5072fccb0375b6bb08f0443302837142631e33c",
+    "stato": "eseguito",
+    "uscita": "34 anni, 9.50 euro, iniziale A, Anna\nsconto: 50%",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.printf-larghezza": {
+    "impronta": "0645ac3451f7b4e8cfb2047674d3a642aa12eee1972b019488f5f7bb35660146",
+    "stato": "eseguito",
+    "uscita": "[   42]\n[Anna    ]\n[00042]\n[    3.14]",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.commenti": {
+    "impronta": "12514a9572fc7829f11fdf6a8157edcc35f0d831fa5a36d54d84f77bef9269ed",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.argc-argv": {
+    "impronta": "871baed3f257d5552e1788fdc241aca47feb44b8fcba7beac1d79b10cd9d8451",
+    "stato": "eseguito",
+    "uscita": "argomenti passati: 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.leggi-scanf": {
+    "impronta": "4b59e7a5b0289c41c1aee25fd9be4822d945fd452415f34e86721068d9f2d209",
+    "stato": "compilato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.esci-exit": {
+    "impronta": "ff818b6eb332043f9bfd02d43c57d3212f02f74b8aeed9b30be37221755480d4",
+    "stato": "eseguito",
+    "uscita": "Fine anticipata",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.stampa-errore": {
+    "impronta": "9b32b0a4ba29d79328774f60f526d9b07cde09b9b6dfac32540cc9332db1d67f",
+    "stato": "eseguito",
+    "uscita": "Fine",
+    "avvisi": "Errore: file non trovato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.variabile-dichiara": {
+    "impronta": "a4b0b24092355357277d358f08a21099fd2bc7e4d22a4811ebe265a3e5bd4e8c",
+    "stato": "eseguito",
+    "uscita": "3 1.5 A",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.tipi-interi": {
+    "impronta": "f408b50ae6c056882b17feb11270cde40b9c010dae46cd2f7b0d40354823e3b1",
+    "stato": "eseguito",
+    "uscita": "char: 1\nshort: 2\nint: 4\nlong long: 8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.stdint-larghezza-fissa": {
+    "impronta": "ddeaf92524d3fd1cbdfe68cc3d54db9e7733ef8ca65211a81add8885e7b7201c",
+    "stato": "eseguito",
+    "uscita": "255 -42 10000000000",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.float-double": {
+    "impronta": "0cca2db6d4ffc4094705c098298d58b5b3873a9a18615e40d0a0ed59acc1f642",
+    "stato": "eseguito",
+    "uscita": "0.1000000015\n0.1000000000\n0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.char-carattere": {
+    "impronta": "e323e2493e1a5034db1a5a21f1fb12bc88813b12573189ce85a33a63b7550e6b",
+    "stato": "eseguito",
+    "uscita": "A 65\nC",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.bool-c23": {
+    "impronta": "7f2795a0d209de9b2566fde02a786e2040b478bb6345f8d77f119838a4bbe441",
+    "stato": "eseguito",
+    "uscita": "1 0\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.costante-const": {
+    "impronta": "27fd6cdaa511d8020742a3a2af5f6552b2d3e849801eea16894e68f1f0dc05ef",
+    "stato": "eseguito",
+    "uscita": "28",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.costante-constexpr": {
+    "impronta": "1c4fce4d1c85a3d84541024de91e1e1a153071e2212ff0db5422792133e543af",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.auto-c23": {
+    "impronta": "4ca926ca0b2ecd077cea3b32566108c343b4004475b88612c2c1fd978921365c",
+    "stato": "eseguito",
+    "uscita": "5 2.5 Anna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.typeof-c23": {
+    "impronta": "43af5ca182d92c4abfaebdae0e5b468cf8e00a53717cd768ca4f9da51c8fa421",
+    "stato": "eseguito",
+    "uscita": "7 2.5 8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.sizeof-misura": {
+    "impronta": "d96003810b79adfdd0688423146707306afb39695995c3cf3ef94b23c7468282",
+    "stato": "eseguito",
+    "uscita": "4 8 40",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.cast-conversioni": {
+    "impronta": "221c0e3666c705b30485559bc4fe756e18751f8a1ded6300af4c9e1b4563e4b6",
+    "stato": "eseguito",
+    "uscita": "3\n3.50\n3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.limiti-tipi": {
+    "impronta": "aa99144d0a2f2ce971854918de1d698493b300bca99423937e1762483be6943f",
+    "stato": "eseguito",
+    "uscita": "2147483647\n-2147483648\n4294967295\n8\n1.797693e+308",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.valore-iniziale": {
+    "impronta": "c9bde73719bab49c7f50614c05e3cc125203983f5ab3870294b947bd3d359051",
+    "stato": "eseguito",
+    "uscita": "0 0.0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.nullptr-c23": {
+    "impronta": "b37a31d6d3c8b9ebd9f30329199e9e9acf961c53586a9a32745fc0faec838cca",
+    "stato": "eseguito",
+    "uscita": "puntatore vuoto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.controlla-null": {
+    "impronta": "eef2a3fdf1b159ee19c5d8759f92444412a02d5ca59883e1a56c77b099920067",
+    "stato": "eseguito",
+    "uscita": "non impostata",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.letterali-numerici": {
+    "impronta": "7a42d1ba12215ca94bba5c5e2ec5af68197c801f82428639a32b3091980358b6",
+    "stato": "eseguito",
+    "uscita": "10 255 15 1000000",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.unsigned-riavvolgimento": {
+    "impronta": "7b8b71604d376a033a374dc4b0a25cbadee04ca9e1b22e7c0da8826088c76c55",
+    "stato": "eseguito",
+    "uscita": "4294967295",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.aritmetici": {
+    "impronta": "fa3a270c157cd103a7cde860ce4201ca986f988c89b39442a14c76ca5043b4b6",
+    "stato": "eseguito",
+    "uscita": "22 12 85 3 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.divisione-intera": {
+    "impronta": "e1ceb7f5289866f83a6b6d390b342ecbe23399c93712bae1b83567123ae87592",
+    "stato": "eseguito",
+    "uscita": "3\n3.5\n-3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.resto": {
+    "impronta": "8eb56d4ecba30496b1e0e596ffdba449fd80745c3f30ec7bcb7f94d1bd632048",
+    "stato": "eseguito",
+    "uscita": "2 -1 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.incremento": {
+    "impronta": "b7e165e6a3feb29e64087e634eaf73738f710a8f861dd26448a631be66b8f0be",
+    "stato": "eseguito",
+    "uscita": "5\n6\n7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.assegnazione-composta": {
+    "impronta": "c5e533102b1892f7285c7821632ec65ec8a07396985602e294cc0c5d655d0ddd",
+    "stato": "eseguito",
+    "uscita": "24",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.confronto": {
+    "impronta": "295f496e40ce54289ac75709e7fdcc11fe0c5085036a0c701c445d18a94849ea",
+    "stato": "eseguito",
+    "uscita": "0 1 1 0 1 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.logici": {
+    "impronta": "6192e8ccb6e6c01b65378d13dd4acabf8b18b72cb531bc8705790e9e691a7368",
+    "stato": "eseguito",
+    "uscita": "0 1 1\n0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.bit-a-bit": {
+    "impronta": "145766df5e79f1e4706a7c4d2c6826c0382eeed01ebc0961dfd5c90b0c57965d",
+    "stato": "eseguito",
+    "uscita": "8 14 6\n48 3\n3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.flag-bit": {
+    "impronta": "f193f035e0e5f5c850060ebbdc5e3c1a423691259d947cb05358c37714986f11",
+    "stato": "eseguito",
+    "uscita": "6 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.ternario": {
+    "impronta": "3338b61bdee313da130c68f9da7ca0e20fe203cb813fdaa0783e60cb0d3c1541",
+    "stato": "eseguito",
+    "uscita": "minorenne",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.precedenza": {
+    "impronta": "25ef1102f4c4fd2dff79a6500dad63300951aae6047213b9042a3014f1b5b0c8",
+    "stato": "eseguito",
+    "uscita": "14\n20\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.stringa-array": {
+    "impronta": "c3111b534bb23f92533cbcad89eebc271a7cd39329473111934b74dae4c1dcca",
+    "stato": "eseguito",
+    "uscita": "Anna: lunghezza 4, spazio 5\nanna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.lunghezza-strlen": {
+    "impronta": "95f66a47a9e229dddfe1133ac8e3d4551d7c3cb96010aa29fad05819b8f8c6cf",
+    "stato": "eseguito",
+    "uscita": "6\n0\n6",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.carattere-posizione": {
+    "impronta": "05416e2b08ad68fd144f12c1a984b9e848ac104f0599bd1182eb9eb60b67507f",
+    "stato": "eseguito",
+    "uscita": "R a\na",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.copia-strcpy": {
+    "impronta": "8384b0dde9913b132266a4d1761c838b5370ab0dc8d2d97ed37d3f1248c10f25",
+    "stato": "eseguito",
+    "uscita": "Anna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.copia-strncpy": {
+    "impronta": "009ca30a524b0be93249ece1ef85532fac550fd7c060c230ed25111cfcf8b23d",
+    "stato": "eseguito",
+    "uscita": "Giuli",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.concatena-strcat": {
+    "impronta": "234c619438c13a641a3a5652500e89352f903c9c255d68f86dd04fd29a5acde3",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna!",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.snprintf-formatta": {
+    "impronta": "22db5fcf37dba98d75158e9ebb37dda7ec63de703126cb829b904ca4ef31d5ee",
+    "stato": "eseguito",
+    "uscita": "Marco (41 anni) - 3.5 km",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.snprintf-troncamento": {
+    "impronta": "48dd211c1b6d4f64aa08b4ada6d72ba640eb6e4b1904f9835e19a8636d726e51",
+    "stato": "eseguito",
+    "uscita": "[Giulia ] servivano 12 caratteri\ntesto troncato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.confronta-strcmp": {
+    "impronta": "3f47257b6ad7f6117fa27ae9873b136839667c5b7887c8f1f21f8a25b1a8e8a4",
+    "stato": "eseguito",
+    "uscita": "1\n1\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.cerca-carattere": {
+    "impronta": "d2038fdb3ea1caef5f44cee52114044dc207735c75cc057ecfd12d3c82f95294",
+    "stato": "eseguito",
+    "uscita": "posizione 4, valore Anna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.cerca-sottostringa": {
+    "impronta": "488996b461bf787bfa53ea81d856b4fb24d241f50b510923a1c9b0a25caaeef0",
+    "stato": "eseguito",
+    "uscita": "contiene dorme\n0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.inizia-con": {
+    "impronta": "c372303b0ced3eccf2e67fc09d233413198daad33af723a71b377c2780039354",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.finisce-con": {
+    "impronta": "50443d24df9f0878a9f01aed35e7827dbb5b2e3036556e60a03adeb765686b2a",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.dividi-strtok": {
+    "impronta": "3f01968bcf90bbc29b07a34d6991ede7d238ec298193baa82729d4c86ce3811c",
+    "stato": "eseguito",
+    "uscita": "rosso\nverde\nblu",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.maiuscolo-toupper": {
+    "impronta": "5c22a02b1d8f5c1273459f9d540e15b1f769c7ce3a8510bbd30ec0fd267faa28",
+    "stato": "eseguito",
+    "uscita": "ANNA",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.minuscolo-tolower": {
+    "impronta": "cb0a11ba0e75e3750d8814c160c4250160ddf8879aec45387ede20e0cfde9400",
+    "stato": "eseguito",
+    "uscita": "roma-01",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.classifica-caratteri": {
+    "impronta": "7658bc649ac7dbd39cbe196f13989a69367b3a619364332df12db6a30f218638",
+    "stato": "eseguito",
+    "uscita": "10 3 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.estrai-sscanf": {
+    "impronta": "bdb09fda1959fdaf38cd6d6c0a2ec4dee7b347e522f2931366346b119adff4b1",
+    "stato": "eseguito",
+    "uscita": "Anna: 1990-05-12",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.sottostringa": {
+    "impronta": "03d41fe4eeccf5e23531a0fd1bf46813c8fd9aac1e4aa9c0d216183ef26c5e4a",
+    "stato": "eseguito",
+    "uscita": "ngio",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.rimuovi-spazi": {
+    "impronta": "2e05bd9d44a023c9a8baeed7b145b7db78ea179dbc14edd2927419fa11ef4377",
+    "stato": "eseguito",
+    "uscita": "[Anna Bianchi]",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.togli-newline": {
+    "impronta": "ab75f3af9b23e693cc6cb8eda6e2d4c6c4d92782dbb1434942981f1a9b8108fb",
+    "stato": "eseguito",
+    "uscita": "[Anna Bianchi]",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.testo-in-intero": {
+    "impronta": "81e23d04f2ceda00d82c1accd5a88bd4f4284eabc44116bd7bb3aaa5a3d8b67f",
+    "stato": "eseguito",
+    "uscita": "42 [ anni] 3.75",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.numero-in-testo": {
+    "impronta": "d214bbd987f234aded7833739437c66d9069c59903ad8dc2a0216024315c0b8c",
+    "stato": "eseguito",
+    "uscita": "[1250] 4 caratteri\n[3.14]",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.duplica-strdup": {
+    "impronta": "edc784a584717113f0e0c16dbe270d5732ab7929f92f109799ef05e3bbdfe5d7",
+    "stato": "eseguito",
+    "uscita": "giulia",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.testo-multiriga": {
+    "impronta": "53c64005094e45ade82f7a3a3e2af113d2ff56a3912bd77b1a5dd89afa18c4f1",
+    "stato": "eseguito",
+    "uscita": "Prima riga\nSeconda riga\nTerza riga",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.testo-vuoto": {
+    "impronta": "dd74ff88bf60c3fcb35665e69544a2815f85dbbe252d8ae01f8b39c17f754b5e",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.sostituisci-carattere": {
+    "impronta": "57e09e62a8da6a562bb5559de821c4acd2c301ae55127bbb7df48d860d45441b",
+    "stato": "eseguito",
+    "uscita": "333 000 0101",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.radice-sqrt": {
+    "impronta": "80b293a3c20dcd9f79eb5d57fe406f35f60b5b3ceca1f538d5a1bcdb6ff68fbc",
+    "stato": "eseguito",
+    "uscita": "1.41\n9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.potenza-pow": {
+    "impronta": "fd20c44f66b47fad23229244cdc7a0e32bee09b8711a617f9491cb321c0c4e4e",
+    "stato": "eseguito",
+    "uscita": "1024\n3.000\n0.01",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.valore-assoluto": {
+    "impronta": "e8ba3f30f1452f29c5c4f6629ed972562a1a90a1b7e48fa7e1e389e1e09f58cc",
+    "stato": "eseguito",
+    "uscita": "7 2.5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.arrotonda-round": {
+    "impronta": "032f5be281dd976f3503eb92a34d129f1b869ea4f7d9f9c95fe0500d68bd0bbe",
+    "stato": "eseguito",
+    "uscita": "3 -3 2\n8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.arrotonda-giu": {
+    "impronta": "f54c4b7ee01744a9717e34cbe1af85476af0b79aa3754bce61608bb391158482",
+    "stato": "eseguito",
+    "uscita": "2 -3 -2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.arrotonda-su": {
+    "impronta": "6763dbbfa6a4ae40ca22113288755640c57bc3cf6c14279d76f7c8b14c21d5a6",
+    "stato": "eseguito",
+    "uscita": "3 -2\n3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.decimali-printf": {
+    "impronta": "2738e5ae31ed3e0532d582b7d08c3f7d72fbf620a13dd66b4f13ecbb58eae2bc",
+    "stato": "eseguito",
+    "uscita": "19.99\n19.99",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.minimo-massimo": {
+    "impronta": "e94fc6c65f3019dfe338b5ea02218439a09e3fe8af3806448fc7060340111278",
+    "stato": "eseguito",
+    "uscita": "7 12\n1.5 2.5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.limita-valore": {
+    "impronta": "33f8320c265a0f71c437bc1a365d80c79880bada8e5fce23fe4dd84b60b9c450",
+    "stato": "eseguito",
+    "uscita": "0\n50\n100",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.numero-pari": {
+    "impronta": "b2271322d5262cce786ac6202183e3e6ad969a037672a5e5cceb339a13d26093",
+    "stato": "eseguito",
+    "uscita": "1: dispari\n2: pari\n3: dispari\n4: pari",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.numero-casuale": {
+    "impronta": "521f7b93b4bc5d691c79e9232f8fa87237837bf241d1393065179ec6e6253a75",
+    "stato": "eseguito",
+    "uscita": "0.066",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.casuale-intervallo": {
+    "impronta": "6d028e79cb9d29f2fff2ffe7237fd5d1a29f2da4b254ceecb172e3ad01e9bb7f",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.overflow-controllato": {
+    "impronta": "eb66aa5a4d20687a598329a8a6f79b63566e42b8ac2dc02117f6b33e8307cbfe",
+    "stato": "eseguito",
+    "uscita": "overflow",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.divisione-eccesso": {
+    "impronta": "269d39c103163f6901ade189f525fb613e88ee5a8e40f2033380d4f46d73b70c",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.timestamp-time": {
+    "impronta": "f06001e6f1f476b9c9165be463f27a48e998bc0503ea1ea234e12d26223891d2",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.data-oggi-localtime": {
+    "impronta": "733e0884f347a0e2d24325d2b42d3763190cd9b75f018055fdcfd8801225fc99",
+    "stato": "eseguito",
+    "uscita": "05/12/2026",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.formatta-strftime": {
+    "impronta": "88c711181efe2e9a351a0934193621ce0969c56cf670963230747ff7be9c44ec",
+    "stato": "eseguito",
+    "uscita": "03/05/2027 alle 14:30",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.giorno-settimana": {
+    "impronta": "1095ccc4b94a5cc476ab3459091b748ada72e3923f9d6c87593c7cb94d3ad310",
+    "stato": "eseguito",
+    "uscita": "lunedì",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.aggiungi-giorni": {
+    "impronta": "f3159524b33bc50b73b464aa21357e90bf1a6b5dba329af1159d70a4ad0412d1",
+    "stato": "eseguito",
+    "uscita": "02/06/2027",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.differenza-date": {
+    "impronta": "eaf4bd8493030dc86e65bb0a6f56ef46ad5ebb8e6a6db6e9f355de1ee4a1326d",
+    "stato": "eseguito",
+    "uscita": "38 giorni",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.eta-da-nascita": {
+    "impronta": "fca00fedd99b53fa274f615f342842e38b0966152889d1dd5baf5749b0cfc0e4",
+    "stato": "eseguito",
+    "uscita": "36\n37",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.giorni-nel-mese": {
+    "impronta": "fab0e531cc61c3467313b483c12a1b93323992277ccbbb387645b4992c14186e",
+    "stato": "eseguito",
+    "uscita": "29",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.misura-tempo-clock": {
+    "impronta": "ec80fc0a6b35f32e98ba8657aa96679296eba3c829b1f05c947393e4aeb854f6",
+    "stato": "eseguito",
+    "uscita": "somma 4999999950000000 in 0.038 s",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.se": {
+    "impronta": "736cfed3c24da6b9bbc776310d4549426abf9c5796f2d160621a59d0259b7e35",
+    "stato": "eseguito",
+    "uscita": "Fa caldo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.se-altrimenti": {
+    "impronta": "78148f4da5045c248dd3fd2d6baf1fd1bd10855aa3399d9843503fc2964e3b30",
+    "stato": "eseguito",
+    "uscita": "Minorenne",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.catena-else-if": {
+    "impronta": "dd512a16c9a56fefeb90e0f1c135fbbf8738b6b83bd0f35ebf00f248d97754d1",
+    "stato": "eseguito",
+    "uscita": "buono",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.vero-falso": {
+    "impronta": "39fdd952b733b90c8ea98036868ddac3929df10ac80ee7b15dbd87077ea749d4",
+    "stato": "eseguito",
+    "uscita": "-5 è vero\n0.0 è falso\nun puntatore non nullo è vero",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.switch": {
+    "impronta": "2e8ba0790601ae54f356896491721a7b4e5a155b2d36efcfd37ef311d0899c83",
+    "stato": "eseguito",
+    "uscita": "mercoledì",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.switch-raggruppa": {
+    "impronta": "8f3e7ba5485f05a259ce24ea7d4047a0ae8799234c87b9df1cbd3fb1abe93e68",
+    "stato": "eseguito",
+    "uscita": "30 giorni",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.fallthrough-attributo": {
+    "impronta": "55f7b180f7a883e3076ea4379a6511a8308f02977bb75389a17e61443c2da831",
+    "stato": "eseguito",
+    "uscita": "accesso avanzato\naccesso base",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.intervallo": {
+    "impronta": "fe48369f46648b3bc2e3ad0d6c8108c3153116db3954db50a181a989105d3f56",
+    "stato": "eseguito",
+    "uscita": "fuori intervallo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.confronta-decimali": {
+    "impronta": "7f423dd86179502267005a57fd99b1eeda9dec5277474dcc344df93d1e2d6fca",
+    "stato": "eseguito",
+    "uscita": "0\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.for": {
+    "impronta": "dc1b5c6b2ee6008994d02495e90210a9b1a2631e47270ffa3ab5af6608b2b9c0",
+    "stato": "eseguito",
+    "uscita": "giro 1\ngiro 2\ngiro 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.for-passo": {
+    "impronta": "b98d730dc3858acda63ba8973ad7a053d41eb32fb851f02cf174932b0dc07905",
+    "stato": "eseguito",
+    "uscita": "10\n7\n4\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.while": {
+    "impronta": "8614ce71e0785391377137d848bdf755829dae7ffb9a6a1f05fe65ae22becf8d",
+    "stato": "eseguito",
+    "uscita": "128",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.do-while": {
+    "impronta": "38f17cc93d8671e49710fc7dcef0bc611c78bcf4770dec54e8e26610924ab2b2",
+    "stato": "eseguito",
+    "uscita": "tentativo 1\ntentativo 2\ntentativo 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.break": {
+    "impronta": "d45973b90d22211967988b80164f5e0fa6337ca5756c69b25070a3f7d75dfcfc",
+    "stato": "eseguito",
+    "uscita": "primo multiplo di 7: 21",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.continue": {
+    "impronta": "70447e63063366bc9ff1d542f7d2fbf4c5188287e545240cbc9d72eaa006912e",
+    "stato": "eseguito",
+    "uscita": "1\n3\n5\n7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.cicli-annidati": {
+    "impronta": "a5713a261c9f9a4d57ecba08d2c3ff224eb98f04cfece5c078f2ed86afa21370",
+    "stato": "eseguito",
+    "uscita": "1 2 3\n2 4 6\n3 6 9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.scorri-array": {
+    "impronta": "262fd695149d14da0f46d684933233f5e7b45e000afcb1ed9d657e0bbd6cfcf3",
+    "stato": "eseguito",
+    "uscita": "0: 27\n1: 30\n2: 24",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.scorri-stringa": {
+    "impronta": "8265f57ed512f1c4f6d84507b35e8f22299c35a6b8f3798cd7c870efc92111bf",
+    "stato": "eseguito",
+    "uscita": "A-n-n-a-",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.scorri-due-array": {
+    "impronta": "89af44373fcf50eeaf4d7ecfd763c8f2f4530b90a7c0a01da6dbb5b53039053c",
+    "stato": "eseguito",
+    "uscita": "Anna: 34\nMarco: 41\nGiulia: 26",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.ciclo-infinito": {
+    "impronta": "7dcdff83fd4634d920b0d1feb73867cca8a7de16fc61d358d30598da826d022c",
+    "stato": "eseguito",
+    "uscita": "50",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.esci-cicli-annidati": {
+    "impronta": "7873d250208bb38f27cccb694a791bf7969e452a94135fa43bb96ebb8f7f0b81",
+    "stato": "eseguito",
+    "uscita": "trovato: riga 2, colonna 3\nricerca terminata",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.for-due-contatori": {
+    "impronta": "36b376d36e7b2e5be430b6a59936d38355bdad6e10c2f0545018f4bee38cc90c",
+    "stato": "eseguito",
+    "uscita": "5 4 3 2 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.funzione-definisci": {
+    "impronta": "732345fb98b051ba81a5de574c9211779cb9355d477b0a285c671e931f597a48",
+    "stato": "eseguito",
+    "uscita": "7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.funzione-void": {
+    "impronta": "8187f2b83d47e768cb222dee0ad2aed5e35ba86e708f25c2c5630d27602d2c2a",
+    "stato": "eseguito",
+    "uscita": "Ciao, Anna!",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prototipo": {
+    "impronta": "c94e4f4756f757bd9c20fc8f9f6c8a72e49b595577fcaca15e4eb13da866ea77",
+    "stato": "eseguito",
+    "uscita": "49",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.passaggio-per-valore": {
+    "impronta": "fab37273aa9652684979ddf427a641a90dbdf603137c64fb39857d972a23e6cf",
+    "stato": "eseguito",
+    "uscita": "dentro: 10\nfuori: 5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.parametro-puntatore": {
+    "impronta": "7c34bfa1d0290948aa90410e9c1313571fb309a3899a7e26e88cc7838340a573",
+    "stato": "eseguito",
+    "uscita": "10",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.restituisci-piu-puntatori": {
+    "impronta": "83a144baa08372dc8c37409546297fd2e396cd627196823d20dfc2a9f98045fe",
+    "stato": "eseguito",
+    "uscita": "3 resto 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.restituisci-struct": {
+    "impronta": "b5af07740e80f001014ca773a7d2394031457231d9652f985997f2afa2e7f251",
+    "stato": "eseguito",
+    "uscita": "24 30",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.static-locale": {
+    "impronta": "1eeecc39c94d1fc860850e48b3510fe0471f47ad7bd9858202f75c9340e8bed5",
+    "stato": "eseguito",
+    "uscita": "1\n2\n3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.funzione-ricorsiva": {
+    "impronta": "1f2165a420c775e5ce3fba0ccce5f3e55aa0c089e75a130bf556a8d0521a36ef",
+    "stato": "eseguito",
+    "uscita": "120\n2432902008176640000",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.funzione-inline": {
+    "impronta": "783875df141e3ded61090e819497a4182f21e9f7fccef1074cb9258c2b09e218",
+    "stato": "eseguito",
+    "uscita": "81",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.parametro-const": {
+    "impronta": "abb0a42d222bb1c416cc1102c5841554ef580c4b614973f33f3b8ade0b0bf678",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.funzione-variadica": {
+    "impronta": "664804bc85772dc3934724ed53b092ab0b34ad854650bb279c647967ff2b3347",
+    "stato": "eseguito",
+    "uscita": "60",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.funzione-nodiscard": {
+    "impronta": "aaa26a236926306ea8caea23321fe8c140d4265216f9d2ec7bd6482e25bb0c48",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-crea": {
+    "impronta": "962a16d42e8a04ae59212fc74a76565d0c952cdd07c2dc4347a203c524c70fb4",
+    "stato": "eseguito",
+    "uscita": "3 4\n0.00",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-inizializza": {
+    "impronta": "e9cb6ab3bd493d9a383a42eed6bc48a50118de6162af31738aae726ac2d033d5",
+    "stato": "eseguito",
+    "uscita": "0 10 0 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-leggi": {
+    "impronta": "6234ab73a744c7121ffc6c7716208c7fb374894c1755be9a7fb3b0c1485cb034",
+    "stato": "eseguito",
+    "uscita": "27 24",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-modifica": {
+    "impronta": "6149b40e01c636df2612fb94ebaa7e059f362faa6ec0c427bd2d67ee350a2620",
+    "stato": "eseguito",
+    "uscita": "27 28 24",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-lunghezza": {
+    "impronta": "3f9bb5694d618584fc1c05fe76b8d0e9d5e3e330251a51e49e59427089e346ed",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-ultimo": {
+    "impronta": "9d0b048ade31cb985b2287de38ad9bb85510e6cb300aa6c9e079bf27188eb57d",
+    "stato": "eseguito",
+    "uscita": "28",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-2d": {
+    "impronta": "899d02f9edbef5cc345fc14eb56ed2a5ca20da47f043c5f28f54ae54d07b1d4c",
+    "stato": "eseguito",
+    "uscita": "6 2\n2 x 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-a-funzione": {
+    "impronta": "2abdcb85a0e7b6f2d872e7eb20317703ce8f78b1873ef6596dac294a78c95171",
+    "stato": "eseguito",
+    "uscita": "81",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-fuori-limiti": {
+    "impronta": "dee819ce538a5bdc20e4cca398a88701ae5d88869137b19918db3791a25d144f",
+    "stato": "eseguito",
+    "uscita": "indice fuori dai limiti",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-cerca-posizione": {
+    "impronta": "ceb31a852ae69d942f7b96c77a262fe4bbd9eee2dfc18eb0270abbe6deed50b2",
+    "stato": "eseguito",
+    "uscita": "posizione 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-contiene": {
+    "impronta": "950d26bbad9bb59a2779233c5634d3146bb4e0476858ee074dcefac675037016",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-massimo": {
+    "impronta": "3631cbf3cf2ba3429b80fea546daf3d857dcdffc737ebf6b6bd59f93cdbacce4",
+    "stato": "eseguito",
+    "uscita": "30",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-somma": {
+    "impronta": "c5cc9a3f9b485f5fd360fe5147ab53a50d43f240847d494620c2f39989495873",
+    "stato": "eseguito",
+    "uscita": "109",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-conta": {
+    "impronta": "7ed774452bda7dbd72f5cb5832a161f9c449d3ebf3364fd2ffd1cfffd7e287f4",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-filtra": {
+    "impronta": "a9e90e0a2ea45487e32cd1b108978d2b921e122d0ef05146b193d13fa669b032",
+    "stato": "eseguito",
+    "uscita": "4: 27 30 24 28",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-trasforma": {
+    "impronta": "2b7a73d85f0565581110138afb8a99b2970d6e73eebd28abc9b6ff6e26f54e5e",
+    "stato": "eseguito",
+    "uscita": "12.20 31.11 9.76",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-copia": {
+    "impronta": "92bb6d66a05f6078298296982a19caca511c490ae49353977f86d71193f6f238",
+    "stato": "eseguito",
+    "uscita": "1 99",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-azzera": {
+    "impronta": "d0fcb637c463e6ed4a115cc77e159dc6895523699375090a3cd635488b9d3237",
+    "stato": "eseguito",
+    "uscita": "0 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.qsort-interi": {
+    "impronta": "bab4133bcf5efd17b90c57675e444bc64908edcdbc7309ca3eedff3ada997539",
+    "stato": "eseguito",
+    "uscita": "24 27 28 30",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.qsort-stringhe": {
+    "impronta": "5311f477c5fa7d9d97e672e63d5424fcff8f18a2d5d6a8eece046aaa2115aa83",
+    "stato": "eseguito",
+    "uscita": "Anna Giulia Marco",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.qsort-struct": {
+    "impronta": "47f874604b11db5d224b697e3e7c13d56fc5f5cd51851e7f49f6ce188537fe04",
+    "stato": "eseguito",
+    "uscita": "Giulia Anna Marco",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.bsearch": {
+    "impronta": "77bd23b9046c44c138fe09505aec1a96e30f548621e87a60e54598d9afd5a5b3",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-di-stringhe": {
+    "impronta": "70574550d94371dd270160c6211295ab820349f0484a59cc3c572d9d92410fb9",
+    "stato": "eseguito",
+    "uscita": "1: lunedì\n2: martedì\n3: mercoledì",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-definisci": {
+    "impronta": "b0c3a3580379cadb0531edc47b01d16555c6c814ee861e7413c3f0fde169b37c",
+    "stato": "eseguito",
+    "uscita": "(1.5, 4.0)",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-designati": {
+    "impronta": "c0c40d89e421d18f83806a36ba971a1cbeac74f42286b91f1ffbf59931b801a8",
+    "stato": "eseguito",
+    "uscita": "Anna Roma 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.typedef-alias": {
+    "impronta": "0b847c1d3db852110ddc4fbc1102ea84d27845e4c6834da3aa87a220b84497a1",
+    "stato": "eseguito",
+    "uscita": "Anna ha 34 anni",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-annidate": {
+    "impronta": "ebf9bff8d538a3ed36206d6a685bcc14ea0dbb924ce0f88962aafaccafeba917",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Torino, Via Roma 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.array-di-struct": {
+    "impronta": "f6977ccbe8262645a85608e871bf07c0371d944973cb99f55fc7dd32cf4b606e",
+    "stato": "eseguito",
+    "uscita": "Anna: 34\nMarco: 41\nGiulia: 26",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-puntatore": {
+    "impronta": "b7a2631b38222e3bd51cfa0ff3f05c2393d2d0161a74c66ec0f715ccf0a30d97",
+    "stato": "eseguito",
+    "uscita": "Anna 35 35",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-metodo": {
+    "impronta": "27c3760fd8c13b16b273f6e83671acf93afaac310b25b9a7ad73c290839ec14a",
+    "stato": "eseguito",
+    "uscita": "Anna ha 35 anni",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-costruttore": {
+    "impronta": "19c5883be346a80877281120bc3e29fdee53390c91982773ae9bd022df8e998a",
+    "stato": "eseguito",
+    "uscita": "Marco 41",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-in-testo": {
+    "impronta": "1b5af3fadc255109a0cdb0ef8c7ada5cf5c6a5a7592402578d0d1386d12e3021",
+    "stato": "eseguito",
+    "uscita": "Giulia (26 anni)",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-copia": {
+    "impronta": "0774a294ad38f87b738a54e2ce3a4ba260e64d30cddbbbeca0cbd5370b7f4634",
+    "stato": "eseguito",
+    "uscita": "34 35",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-uguaglianza": {
+    "impronta": "1c8e045d0912c6420b8021cd1ae43344593fd8a87e52d441acc47c3e0db3944f",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.struct-padding": {
+    "impronta": "6f1b2d0ec08b5bcc05177404a99e83c20016fcced8aab5b0b449240b24cca628",
+    "stato": "eseguito",
+    "uscita": "12 8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.union-definisci": {
+    "impronta": "fc867f460bf51345437ac0f84087c23f55a2bc7d4189577be2c586b44ea90f66",
+    "stato": "eseguito",
+    "uscita": "42\n2.5 8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.union-etichettata": {
+    "impronta": "0d2cf652814967d237b7f80fad3c1d1759fa58529cc436c7725e5867e755f108",
+    "stato": "eseguito",
+    "uscita": "decimale 2.5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.enum-definisci": {
+    "impronta": "e1b437dec080660a2dd07815214da8ff33681505e1f054862d20e4309c842be7",
+    "stato": "eseguito",
+    "uscita": "1\noggi è martedì",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.enum-valori": {
+    "impronta": "be71c9810fecda1f326af6d52ebde0abf1d91bdfe20ee3ab42c92020a9708e6b",
+    "stato": "eseguito",
+    "uscita": "20 21",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.enum-tipo-c23": {
+    "impronta": "548cce8e8151129dd8b8ae613c11f8bcf8d5cf9523f2f4aa20ae06865ddad895",
+    "stato": "eseguito",
+    "uscita": "1 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.enum-nomi": {
+    "impronta": "7071aa57bb1df78ca9b8b0d014e39f29a4ab2d1f61090942dd3046e4e59dc6f8",
+    "stato": "eseguito",
+    "uscita": "martedì",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-void-puntatore": {
+    "impronta": "80a5b38a48c3e59b81cb2b806283c0aed42d321b7276f108660220fc54c16a6e",
+    "stato": "eseguito",
+    "uscita": "2 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-puntatore-funzione": {
+    "impronta": "02bd294ad44d98d44c8950c6e4a2ee736ca76607e990e354b16866893802a655",
+    "stato": "eseguito",
+    "uscita": "7\n12",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-typedef-funzione": {
+    "impronta": "96d59e5bf5438c405d2a8b9b665b3fce13453dba84db4cebf4367335c79eb22e",
+    "stato": "eseguito",
+    "uscita": "14\n6",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-callback": {
+    "impronta": "c97ff29ec00e0ee43e621f0f79899394c3c7ac840a30f35e72895a15e843a9e6",
+    "stato": "eseguito",
+    "uscita": "2 4 6",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-qsort": {
+    "impronta": "b9782f0e635bec9987fc135156758ecb14f55d930e06a7e19449f615b4cccd45",
+    "stato": "eseguito",
+    "uscita": "42 19 7 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-generic": {
+    "impronta": "58f705e18825695d9d03414e9dbba6019c333ae02cf9c17512fcf03fa2fd1c04",
+    "stato": "eseguito",
+    "uscita": "int\ndouble\ntesto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.generici-macro-generica": {
+    "impronta": "e7d93ca443f8695ed1e67d8873732e80677ceb4e6535fa951bbd34a8f994a5b6",
+    "stato": "eseguito",
+    "uscita": "intero 7\nreale 2.5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errore-codice-ritorno": {
+    "impronta": "d74af5c2c5cc3b4dc50f46ae605f4c26a5961f586d41131b4980fc6cc1976a5d",
+    "stato": "eseguito",
+    "uscita": "divisione per zero\n5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errno-perror": {
+    "impronta": "690e41aba70b508876a8f3b775fe2cee6d0f0836a268d49a4b7a2aefd0872195",
+    "stato": "eseguito",
+    "uscita": "errno = 2",
+    "avvisi": "manca.txt: No such file or directory",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errno-strerror": {
+    "impronta": "8781175098d2480c01be2d3f197df48fe39de693ac6b32685d9e773de1ca1152",
+    "stato": "eseguito",
+    "uscita": "No such file or directory",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errno-azzera": {
+    "impronta": "3056453e5a2d77364844cfd857706997c1040eefe9ed09189d2d715f72f6fc7a",
+    "stato": "eseguito",
+    "uscita": "numero fuori intervallo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errore-assert": {
+    "impronta": "3322291efed4411d200d8a77c438a17b2a570e807e1145a7233083600423f7c2",
+    "stato": "eseguito",
+    "uscita": "Assertion failed: quantita > 0, file voce.c, line 6",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errore-static-assert": {
+    "impronta": "59894b1a9c38798e7a7e830de837fe4d108ed80159f88bb53c0cc1cbec4bfbd5",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.errore-goto-pulizia": {
+    "impronta": "df2bb63bcf72f8108c273378ecee51c0fc6778a275483bec9515e4906d4c1d91",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.modulo-h-c": {
+    "impronta": "42ce6ede6bac940e779c0dbfcf0ec54724baa07b589d413fb78b2330143ea92c",
+    "stato": "sintassi",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.modulo-header-guard": {
+    "impronta": "699237e90920fb200b769ef7f96f3b0c622f83440b58e1604041baf3eeaa1757",
+    "stato": "eseguito",
+    "uscita": "Ciao",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.modulo-pragma-once": {
+    "impronta": "c7c91ace763c65d1f8d45beebb11b4a3425f172a2b98714567a841c15fe5bc54",
+    "stato": "eseguito",
+    "uscita": "Ciao",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.modulo-extern": {
+    "impronta": "d01bc9c26deea93e5373b5ba5823a010ada6ee31674f35b911db4b98e212d9b4",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.modulo-static-nascondi": {
+    "impronta": "2ee2f31f2318b07a11e7148111dc8be6ad332d1790cb51913f36447f2155bdb6",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fopen-fclose": {
+    "impronta": "e20419027c3e0f6c12eb2a2e2317f51286ece433e2d71bfa10a47e1b525c5f3b",
+    "stato": "eseguito",
+    "uscita": "file scritto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fgets-righe": {
+    "impronta": "0e81c8ef6bcd01bf83e4c848ca29c0e058eb2209028616cb0aae8ee9b8b3b2d6",
+    "stato": "eseguito",
+    "uscita": "1: Anna\n2: Marco\n3: Giulia",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-leggi-tutto-memoria": {
+    "impronta": "b13a870adaf1770dbe0324be48dc5ecb31674fc5da93cef00f91d7e0e387f4c4",
+    "stato": "eseguito",
+    "uscita": "Chiamare Anna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fprintf": {
+    "impronta": "d991b9017fa92a6213788a2192b3682ec3264ea7cf13a0b18d6e082a01bdc7b0",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco 42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-aggiungi": {
+    "impronta": "59bad503a5bfb19b4607398215ed288aca47678e4c61c71c15ce2e85c78c1ee8",
+    "stato": "eseguito",
+    "uscita": "prima riga\nseconda riga",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fscanf": {
+    "impronta": "5f96fdef45565609ed36eba3f400733f7520e80fe9104e3ef6681d1d6f4725b0",
+    "stato": "eseguito",
+    "uscita": "Anna ha 30 anni\nMarco ha 25 anni",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fwrite-binario": {
+    "impronta": "0683b036b0bc21edc7ee2d23df06268ec995578fce5ee0fb4001c09f358e5c81",
+    "stato": "eseguito",
+    "uscita": "3 valori scritti",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fread-binario": {
+    "impronta": "a78f7c6a1359c7c0ca42f99dc9ee5bf239b74657abd9bc2d54c8f11066f5dd6d",
+    "stato": "eseguito",
+    "uscita": "3 valori: 18 25 30",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-feof-ferror": {
+    "impronta": "e281588cfe501b745228683359aba190c3b5fb1e462b4fd6761ba65e3cbb7954",
+    "stato": "eseguito",
+    "uscita": "fine del file\n5 caratteri",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-fseek-ftell": {
+    "impronta": "0bfa58887c333a5b5dfedd4fdf9911bebfc42cfb06074522084b18f2ba09eade",
+    "stato": "eseguito",
+    "uscita": "4\n5\n9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-remove": {
+    "impronta": "fabe2684824c78dfb9cb8f2cf719e55402229cddd2dd7ae1d58ea578b2029268",
+    "stato": "eseguito",
+    "uscita": "eliminato\nnon esiste più",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-rename": {
+    "impronta": "95fe96444e9908c515e2344aa5f2470a54a812bb95d00ba05f45d0b689656704",
+    "stato": "eseguito",
+    "uscita": "rinominato\ntesto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-esiste": {
+    "impronta": "d1f9065017e070ba2dab10957085f4e6a63069521a3844762aa5837faff5f6bc",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-dimensione": {
+    "impronta": "657e8355d0b174f32681d3f3273978efb4d3261b1cc4ec71dcf13ae5cffb94e3",
+    "stato": "eseguito",
+    "uscita": "11 byte",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-copia": {
+    "impronta": "e03c48ba4119e6ee802cc2664a68e3ad1a8d6a5ee714f1dfd66fc04360092abd",
+    "stato": "eseguito",
+    "uscita": "copiati 11 byte",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.file-tmpfile": {
+    "impronta": "204ec40c1218187ad8305433685997fecbf48172398d30502ed51b645fe7f801",
+    "stato": "eseguito",
+    "uscita": "dato provvisorio",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.thread-pthread-crea": {
+    "impronta": "b6d76c60652ccf7426e2662d91b2303ed03284e313b3c44b69bcf968dcd2f897",
+    "stato": "eseguito",
+    "uscita": "ciao da Anna",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.thread-pthread-attendi-piu": {
+    "impronta": "3322b598376a86ab4bd274c1e17f8a4b28a4e80e9d2b54a057ccb69783e8fc52",
+    "stato": "eseguito",
+    "uscita": "4 9 16",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.thread-mutex": {
+    "impronta": "b117ade1206c99a2bdc19bb03539a6373494f7268a77d8de12b33c758ee0d79c",
+    "stato": "eseguito",
+    "uscita": "100000",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.thread-condizione": {
+    "impronta": "1a08c152520d43f9419cd183accd249d5af51b95567b83c56054a3eec3b1c3f6",
+    "stato": "eseguito",
+    "uscita": "dato pronto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.thread-atomic": {
+    "impronta": "d7e913800d87eb71a607225fdd4aa8d6eb9ce3db679235d02f4fbbf595b13d2a",
+    "stato": "eseguito",
+    "uscita": "100000",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.db-sqlite-apri-chiudi": {
+    "impronta": "670295b37c2a2b616b7931df03c3e9009e5408c0eb8a8f39aa90d0f1ba5dac84",
+    "stato": "eseguito",
+    "uscita": "database aperto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.db-sqlite-exec": {
+    "impronta": "6660a99b689395e8649e00f961d5f4eaef55814311197f872490e18d7a32698d",
+    "stato": "eseguito",
+    "uscita": "esito 0, righe inserite 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.db-sqlite-prepare-step": {
+    "impronta": "8e4e836bd42b45030cbb38e270ee42646157c021c71bc93f52e89a812ee8322e",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.db-sqlite-bind": {
+    "impronta": "7127eb65bb3167de399e36a6d351d2667f5ff12681521e0b29efae82f6ff7c3a",
+    "stato": "eseguito",
+    "uscita": "2 Marco",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.db-sqlite-transazione": {
+    "impronta": "d77f9974dd9b9ac0f7a80f3d798cdf9b94baa07d1cf62ea2462b25a6963455da",
+    "stato": "eseguito",
+    "uscita": "aperta: 1\naperta: 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.db-sqlite-errori": {
+    "impronta": "1f6024860671b99796f8b31ab074d720cd23c2264bd1bed78dd598d54173bc54",
+    "stato": "eseguito",
+    "uscita": "errore: near \"SELEC\": syntax error",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.test-assert-base": {
+    "impronta": "e5235953cec5410693e204f98d587cd4351292fba0242e8fd06929d9203acf8a",
+    "stato": "eseguito",
+    "uscita": "test superati",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.test-macro-uguale": {
+    "impronta": "631d17f6362c1e44f4b01a9c8a09bc7f314e8a9dd954d8446d173536afce488e",
+    "stato": "eseguito",
+    "uscita": "riga 11: atteso 5, ottenuto 4\n1 falliti",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.test-esegui-piu": {
+    "impronta": "c43838a091e80ff4633a70a9baa5c715ad322ba9ebf3daf2c7ca70db2cc9cb76",
+    "stato": "eseguito",
+    "uscita": "fallito: test_resto\n2 eseguiti, 1 falliti",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.debug-stampa-posizione": {
+    "impronta": "282d5b004e12eb0eb81f5b34244c4043918252bbd10a351ab53fe5a042b2e337",
+    "stato": "eseguito",
+    "uscita": "[main:5] totale = 42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-base": {
+    "impronta": "b962600bcef846ebdcc69862a81833f9ff41a59b0f0cbbed15e588a0411100ef",
+    "stato": "eseguito",
+    "uscita": "5\n8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-array": {
+    "impronta": "8167a1d777906388f9eaf08d5bc86f4f8a3026cdd86b9dde74d3f7304972dd85",
+    "stato": "eseguito",
+    "uscita": "20 30\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-aritmetica": {
+    "impronta": "2906e431be233d1a99cae3140603c7354e8249646d5b1c1df8e13b2913abac8e",
+    "stato": "eseguito",
+    "uscita": "30\n3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-scorri": {
+    "impronta": "0ff8ae853ccab6acf0630b2267860348ea9f14a146da4a04a1e1c40efe2c2595",
+    "stato": "eseguito",
+    "uscita": "16",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-doppio": {
+    "impronta": "8df139974a7f4284a2249e0f5ea3c2698a0c90c70c6d11b2ca50addcc7593085",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-a-const": {
+    "impronta": "3a9597f5c955f5cb1a752f062d8846ab42fb3436aba10cf128aa946398224259",
+    "stato": "eseguito",
+    "uscita": "73",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-const-indirizzo": {
+    "impronta": "93b842769af848d75a3d5d9f78d4d1ccd02a6719198b5e8f994ee9b65d31eed3",
+    "stato": "eseguito",
+    "uscita": "10 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-restrict": {
+    "impronta": "f3386470069d68e007a3601824e88acbc8de1cb8b428a135c40d953b390f1c94",
+    "stato": "eseguito",
+    "uscita": "1 2 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-sizeof": {
+    "impronta": "598976ba05c67baaa26af1ff38c6d767a6a3dc4528c4e6aa37173621f9556341",
+    "stato": "eseguito",
+    "uscita": "array: 12\nparametro: 8",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.puntatore-restituisci-elemento": {
+    "impronta": "7f084b81440e830ebe22d8689e001a7c5ee686f59a56bd91135a3149b111fbc7",
+    "stato": "eseguito",
+    "uscita": "80",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-malloc": {
+    "impronta": "35176a942c7d4668da7bb7b5a416cefa4e2fb836408a560293831bc7eb9cfb34",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-malloc-array": {
+    "impronta": "85ef9a3443c4b50486ad315c102666db12e0ef08bb9fe188ae75e9684990cb28",
+    "stato": "eseguito",
+    "uscita": "4 16",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-calloc": {
+    "impronta": "8253743ceecf1e753be53dce344e62f825577b24be371165ee6ec772c1d68a98",
+    "stato": "eseguito",
+    "uscita": "0 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-realloc": {
+    "impronta": "481f78a2b867f3a5aaf5c25b1165e02691d85a8887b70cbc080ddb7596bce878",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-controlla-null": {
+    "impronta": "282b6abf8f3d3b23bc6040bc0f322fae253254418ae299483e37dc7063669661",
+    "stato": "eseguito",
+    "uscita": "memoria esaurita: operazione annullata",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-free": {
+    "impronta": "f641e10b37ffed4c966a3f1fa87894a97003789eb99a7168c906b857933ad64b",
+    "stato": "eseguito",
+    "uscita": "liberato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-memcpy": {
+    "impronta": "d4bbdf00d8f97f3ba034c45065113a8be19e021674c1295ff5d0e64f494eb17b",
+    "stato": "eseguito",
+    "uscita": "2 3 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-memmove": {
+    "impronta": "dd37bbf12018fbb40eb67ef9f8a98261d22bea0b3bb52518688a187ecbd1450f",
+    "stato": "eseguito",
+    "uscita": "ababcd",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.memoria-memset": {
+    "impronta": "24fff92992c8da42d17a2104953040b683b879f22d46903f2e6a9c7e993ac8a7",
+    "stato": "eseguito",
+    "uscita": "*******",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-define-costante": {
+    "impronta": "a5501ccc9c124f2d7f63087ce46d0ff91438748c71ee2f2f83fdd492c233c842",
+    "stato": "eseguito",
+    "uscita": "Ciao, posti: 100",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-macro-parametri": {
+    "impronta": "9a618886c7fb6dc06beeee999f38aa3a143cd00877a78efa18744f30f29c579b",
+    "stato": "eseguito",
+    "uscita": "5\n9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-macro-doppia-valutazione": {
+    "impronta": "bd3fb297f8eff9f09867369605fc5247cd9612d8b16e4c07cb85fa14dca4e40c",
+    "stato": "eseguito",
+    "uscita": "6 7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-ifdef": {
+    "impronta": "3076b13a75edd9012b7cf92048948510dfa278adaf5266a3e956128456bde72e",
+    "stato": "eseguito",
+    "uscita": "debug attivo\nalmeno C23",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-piattaforma": {
+    "impronta": "8accc525234ff11ff403158e5e2df1d88f87402554d1328d391e703a2ae3471f",
+    "stato": "eseguito",
+    "uscita": "Windows",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-file-line": {
+    "impronta": "f252a60a76a103e376698c6c7e44b4397d113f6a95fbe77a1f383fc504ae318b",
+    "stato": "eseguito",
+    "uscita": "main riga 6: avvio\nmain riga 7: fine",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-stringify": {
+    "impronta": "bc84c5275785aaae218a129141a8624295eafcbcf8244e0ac3ffd370c378d202",
+    "stato": "eseguito",
+    "uscita": "eta = 30\neta * 2 = 60",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-variadica": {
+    "impronta": "373c3134030898273653b2f19a339e2be1fabd990f3af48254aff2ef82c3065d",
+    "stato": "eseguito",
+    "uscita": "[log] avvio\n[log] totale = 42",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.prep-embed": {
+    "impronta": "ab879cc891303db0a6c707b380e9ac18a79953c4f64888ce4ba2092ed887f4a7",
+    "stato": "eseguito",
+    "uscita": "Ciao dal file",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "c.lib-getenv": {
+    "impronta": "4dc787094955c2391deb8ff4f5b208de9d55d749608b007cd9721a90be4efd36",
+    "stato": "eseguito",
+    "uscita": "PATH definita",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  }
+}

@@ -1,0 +1,1665 @@
+{
+  "ps.rinomina-blocco": {
+    "impronta": "a68cfe643cbf9ae0186a32fea108d36bc9cc9ee089daabb23593972ea06023c4",
+    "stato": "eseguito",
+    "uscita": "vacanza-001.jpg\nvacanza-002.jpg\nvacanza-003.jpg",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.file-grandi": {
+    "impronta": "65a99588f86f9ff48b01c14084cefa34d09abbcbccaab48461c44ddc7b01d777",
+    "stato": "eseguito",
+    "uscita": "   20000 enorme.bin\n    5000 grande.bin\n     300 medio.bin",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sostituisci-in-file": {
+    "impronta": "5c5ff3db5bb8886c09ed6c7dec2027e1e63d6de1cfb228ff646280c56b1f080a",
+    "stato": "eseguito",
+    "uscita": "aggiornato a.txt\naggiornato b.txt\nContatto: nuovo@example.com",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.backup-data": {
+    "impronta": "14673287511240ceb51697a4ee63660f4bc183d8af1c634afbfff2b0e419b7f2",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.csv-filtra-esporta": {
+    "impronta": "2421f4d5370430c369ec5111e7bdac0e9bc9de8d60911400d18e222c7deb8fbd",
+    "stato": "eseguito",
+    "uscita": "nome,cognome,email\nAnna,Bianchi,anna@example.com\nMarco,Conti,marco@example.com\nLuca,Ferri,luca@example.com\nDavide,Marini,",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.json-modifica": {
+    "impronta": "7b788e8b5a0d1bd5682b1f21943af06ec5e04be190c2374c3f4d5b0f58bc9eea",
+    "stato": "eseguito",
+    "uscita": "scuro\nanna, marco, giulia",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.registro-log": {
+    "impronta": "9357e2dbe86b0af031ddcf371007715dd16c559bbc620a76b9db2545a033e63b",
+    "stato": "eseguito",
+    "uscita": "3\nelaboro 3 file",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.conta-estensioni": {
+    "impronta": "171fb7b7b0a8278162bc3da4a65ce7be34bf9cdc74ed86a310137260dcdeac5e",
+    "stato": "eseguito",
+    "uscita": ".txt 3\n.csv 2\n.log 1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.elimina-vecchi": {
+    "impronta": "ce235b0e06699288158c02719b237ba18ff3ec8f8521ae2c0ec0334b1b31a845",
+    "stato": "eseguito",
+    "uscita": "da eliminare: 2\nnuovo.log",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.unisci-testi": {
+    "impronta": "537016caf39946604108789d014592634f50dc17753d9d15d5d01dab08377c11",
+    "stato": "eseguito",
+    "uscita": "uno\ndue\ntre\n3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.totali-csv": {
+    "impronta": "e0754d4c02f9df7550ffad36e3841630b50165f56a2097fcebbba7a9bd1ad287",
+    "stato": "eseguito",
+    "uscita": "Giulia    25\nMarco     22\nAnna      19\nLuca       9\nPaolo      3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.duplicati": {
+    "impronta": "374bfd147d60e5ecc8528768cfaf66d346e0bee6c5574096aa7c48a4bb351a6e",
+    "stato": "eseguito",
+    "uscita": "a.txt = b.txt = d.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.csv-per-gruppo": {
+    "impronta": "600d7519f9427fd4adc19ac2bcfdd4135eba5a58b5b0b16513ab006d8f28a82c",
+    "stato": "eseguito",
+    "uscita": "Amici.csv\nFamiglia.csv\nLavoro.csv\nnome,cognome,gruppo\nMarco,Conti,Lavoro\nLuca,Ferri,Lavoro",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.riprova": {
+    "impronta": "1abcfc7424160ec1f3c0d8efa5f565303a04a7da1b9523085f86245da184ef5a",
+    "stato": "eseguito",
+    "uscita": "tentativo 1 fallito: servizio non disponibile\ntentativo 2 fallito: servizio non disponibile\ndati ricevuti",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.misura-tempo": {
+    "impronta": "88823f3c0afe2d7a9f56ef984000661fb2e7c55eb306ffe3114f61fd84d3343f",
+    "stato": "eseguito",
+    "uscita": "lento",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cartella-corrente": {
+    "impronta": "0a080d27245ac05a4f1c21e2c50cda7ec4c69fe813949051c8ce82375e36dda9",
+    "stato": "eseguito",
+    "uscita": "progetto\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cambia-cartella": {
+    "impronta": "7a527bfba7cdcfb1779428d0a739af81143dc89f8b159baa8c82a38cf6e01b0d",
+    "stato": "eseguito",
+    "uscita": "export\nrubrica",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.push-pop-location": {
+    "impronta": "89dd959562168f6e72af567abf8dad70476be272d74a6f4879f6fe5f048b85ec",
+    "stato": "eseguito",
+    "uscita": "dentro: lavori\ntornato alla partenza: True",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.elenca-cartella": {
+    "impronta": "ece808376af0261d0b0f90b9a434adb5c9f2c3bb006ea876829cc769c9188ea2",
+    "stato": "eseguito",
+    "uscita": "note.txt\nrubrica.csv\n--\nimmagini",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.alias-comuni": {
+    "impronta": "89f75ccb0c5af92bfee72a76034eddf860c7179f238b779f1431fcd5ad839b4a",
+    "stato": "eseguito",
+    "uscita": "gc -> Get-Content\ngci -> Get-ChildItem\ngl -> Get-Location\nsl -> Set-Location",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.nascosti-force": {
+    "impronta": "2a1bcd2fb783f5c11739227deeb4f709c88f36cc18bd626bdbe6a100a4af931e",
+    "stato": "eseguito",
+    "uscita": "1\n2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.percorso-unisci": {
+    "impronta": "740e6b3ed77eabe0542e5f4c877d70e96a63fd3c9f131105d9e2d64d3a26351f",
+    "stato": "eseguito",
+    "uscita": "dati/contatti.csv\ndati/archivio/2027",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.percorso-assoluto": {
+    "impronta": "6051287f93182020d2d2c2aea7b1448d57f1af3ebaadc8cf25c47076587b17fd",
+    "stato": "eseguito",
+    "uscita": "note.txt\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.percorso-nome-file": {
+    "impronta": "dc241150718a161c0265b3ded16f72d07d6bc7983b963236971ac81290dc5bbe",
+    "stato": "eseguito",
+    "uscita": "rubrica.csv\nesporta",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.percorso-estensione": {
+    "impronta": "17a5515497d7a8cd3348027ce1b65ab5eb7e90d1f614be444cbf81ed2d5d359d",
+    "stato": "eseguito",
+    "uscita": ".csv\n.gz",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.percorso-senza-estensione": {
+    "impronta": "a3b5aa37106945564925bb19db8ef5dfec131baf9eaa08d3e18bd365f216d0d0",
+    "stato": "eseguito",
+    "uscita": "rubrica\nrubrica.json",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.nuovo-file": {
+    "impronta": "36bbcb1b0e4d4e57e968880755a26cb6a41de4e97661fc4c311828a0562cf271",
+    "stato": "eseguito",
+    "uscita": "True\n0",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.nuova-cartella": {
+    "impronta": "b110398d3ace09ed4960ccdd66450529d52494858286d5705fd4411c7cdb8a91",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cartelle-annidate": {
+    "impronta": "bd4b69bfc99d524bf65835a6ab3341dd8f9add1d73cf3c8a83536c14c5798020",
+    "stato": "eseguito",
+    "uscita": "2027\ngiugno",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.copia-file": {
+    "impronta": "11145d92055ef6f0117384feae11dc141f19081d78b299669a93e64364fa5b36",
+    "stato": "eseguito",
+    "uscita": "ciao",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.copia-cartella": {
+    "impronta": "79722878aaddda66811cf20936df33f40b629835e0821e3b83422f54d9fa000a",
+    "stato": "eseguito",
+    "uscita": "a.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sposta-file": {
+    "impronta": "2564d915239c287b2eb4a3283b2ba57e8e46c691e54f56f7d45226c7efbcbd57",
+    "stato": "eseguito",
+    "uscita": "False\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.rinomina": {
+    "impronta": "38846d880da251ab60d31fe1f50edd10016e1490c0199b635c2fc8a6cd58b5ac",
+    "stato": "eseguito",
+    "uscita": "nuovo.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.elimina-file": {
+    "impronta": "a1295af9bec8d15d0d9ca04f58d4cabfad9507bfba48735923e7fe062c018803",
+    "stato": "eseguito",
+    "uscita": "False",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.elimina-cartella": {
+    "impronta": "21ee2975563d88cad03bc666458db8cd4c436f5c9ab0bf0b8623bb225ca16597",
+    "stato": "eseguito",
+    "uscita": "False",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.whatif": {
+    "impronta": "4c971e641b4303e518e2ad1cb0cc0f4e50564740943c568039a40cdcdab84461",
+    "stato": "eseguito",
+    "uscita": "What if: Esecuzione dell'operazione \"Rimuovi file\" sulla destinazione \"<tmp>\\dati.txt\".\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.test-path": {
+    "impronta": "9bb850bfeb49cd483154d62ee101dfb6f7301b88028d4aee332fd8b797d01019",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.info-file": {
+    "impronta": "31df75165ce3c1fb1dfcb39a1910a14f9fac8c8c169d4f88c4fa1872a9959bc1",
+    "stato": "eseguito",
+    "uscita": "note.txt\n.txt\n4\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.dimensione-cartella": {
+    "impronta": "933156dfb89e8e09a64844871bbcc95af375a0308d8cc10ceb38aa028bc2f1c3",
+    "stato": "eseguito",
+    "uscita": "15",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.file-temporaneo": {
+    "impronta": "2f01c429abb9fe426bdd881da877f7f1066549e3752c9f8fa4b7130b23b537fb",
+    "stato": "eseguito",
+    "uscita": "dati di passaggio",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.leggi-file": {
+    "impronta": "05588d60505f4e5e36360042b0f3aaeff459169aff674e22d3a39f50dfa45dcf",
+    "stato": "eseguito",
+    "uscita": "Comprare il latte\nTODO chiamare Anna\nRiunione alle 10\nTODO scrivere a Marco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.leggi-raw": {
+    "impronta": "e94b91924977d5cbd2b856f67d19e3c1338ef32300b776ede21db7e57d6bb563",
+    "stato": "eseguito",
+    "uscita": "4\nString",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.leggi-righe": {
+    "impronta": "2fe73c988005056f83e419a903008392fa20a1296ff0ad74cc4c0016f6387dd1",
+    "stato": "eseguito",
+    "uscita": "1. Comprare il latte\n2. TODO chiamare Anna\n3. Riunione alle 10\n4. TODO scrivere a Marco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.prime-righe": {
+    "impronta": "61b92e0088d1d51b0b906829f1871e1c36fea47c7e9cddcd439d1be64881418a",
+    "stato": "eseguito",
+    "uscita": "Comprare il latte\nTODO chiamare Anna",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ultime-righe": {
+    "impronta": "d0430228055f3032b493a01be8c36b8c2be607c97bc322c0d33f52067bb6ea74",
+    "stato": "eseguito",
+    "uscita": "Riunione alle 10\nTODO scrivere a Marco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.conta-righe": {
+    "impronta": "72c2c86f1f4f4519e708bc48e64734d738b280263f5fc23de137078871007c7f",
+    "stato": "eseguito",
+    "uscita": "4\n13\n72",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.scrivi-file": {
+    "impronta": "f729400f4cb9569a89481603e9e4657ee98a15954bc93d5361af8bc1ea27a46c",
+    "stato": "eseguito",
+    "uscita": "Ciao\nmondo",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.aggiungi-file": {
+    "impronta": "db776474993eb851b27d249313cb7b6e4a6a55dac3a0d1ad5aa79fe95315f7d0",
+    "stato": "eseguito",
+    "uscita": "lunedì\nmartedì",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-testo": {
+    "impronta": "5f58033c18816d2d017e19ab7605ce9aa0fd5b07eb322c33c6a5ba8e4a43f454",
+    "stato": "eseguito",
+    "uscita": "2: TODO chiamare Anna\n4: TODO scrivere a Marco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-letterale": {
+    "impronta": "0d9eb4164961571fc17a44fb4248a823eeac7c8bd586962cf8191fdaad698a9b",
+    "stato": "eseguito",
+    "uscita": "3\n1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-maiuscole": {
+    "impronta": "9ea601bf54fad5347fa6847f9fa83b0e8ee3afa8d67bebdd7d78782a414780ae",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-righe": {
+    "impronta": "f9351ac3a2502caae1cee7057b09777e61d27238eb5c79e6a596c8d09961e761",
+    "stato": "eseguito",
+    "uscita": "TODO chiamare Anna\nTODO scrivere a Marco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-piu-file": {
+    "impronta": "e940018c359ecfb4d1e631acc5e253037ddecd47f674c06e4c725d8b2e386805",
+    "stato": "eseguito",
+    "uscita": "a.txt:2\nb.txt:1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-escludi": {
+    "impronta": "223cab240e609272e8a4ad254704b7f1649a864bbb843c1e1fae029f9d432e5e",
+    "stato": "eseguito",
+    "uscita": "Comprare il latte\nRiunione alle 10",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-gruppi": {
+    "impronta": "695d194507ed1c42b043c6e73e834ae637e21ef16f95fe2bd67aa8e4303c14eb",
+    "stato": "eseguito",
+    "uscita": "chiamare\nscrivere",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cerca-ricorsivo": {
+    "impronta": "6d5c93081bd5c0c28d5fc8c8577722d0c2d288fd40b98eea064f9195cc3038da",
+    "stato": "eseguito",
+    "uscita": "a.txt:1\nb.txt:2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.trova-per-nome": {
+    "impronta": "2c673de79671117d6ec0b0543976344f7faf93b0ba6fa38b568e78fb3c3d7431",
+    "stato": "eseguito",
+    "uscita": "a.csv\nc.csv",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.trova-estensioni": {
+    "impronta": "a0b16679577788182455503f6a3a77fc94dcc2f1a8f6055045a4991a668a3e31",
+    "stato": "eseguito",
+    "uscita": "a.csv\nb.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.trova-recenti": {
+    "impronta": "95d5ae7ff29aec6c7ea77f89b3629c3e3ec6dccc04d79a9c88af4bc23ed5de14",
+    "stato": "eseguito",
+    "uscita": "nuovo.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.trova-grandi": {
+    "impronta": "bf9ab465ded7b1c2a351133a7b1376a968bc1b9b355897cd2da0f1ba6cc2f0ed",
+    "stato": "eseguito",
+    "uscita": "grande.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ordina-righe": {
+    "impronta": "d722dff6eb090354218a245146096e2ad9bf890d655a5d0e49555482159945dd",
+    "stato": "eseguito",
+    "uscita": "Anna\nGiulia\nLuca\nMarco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ordina-proprieta": {
+    "impronta": "9d061b65042ffd259b93d116aa8144795846336c0dc8b011a4e78f183cc0ff30",
+    "stato": "eseguito",
+    "uscita": "Milano Luca\nMilano Marco\nRoma Anna\nTorino Giulia",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.unici": {
+    "impronta": "e0becbaa4bf0e0c6efe9c510878a42303c02c86014701e89b8a06ac74f011aee",
+    "stato": "eseguito",
+    "uscita": "Milano\nRoma\nTorino\nRoma\nMilano\nTorino",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.primi-n": {
+    "impronta": "14c994d49f56af4e2df5454f76f6d0f6c272fc41d0911cf42b3bf985be09bf87",
+    "stato": "eseguito",
+    "uscita": "1,2,3\n9,10\n3,4,5",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.scegli-colonne": {
+    "impronta": "7854b066ec8e8073d24554065449e5c5875fbd3d81f8c54798ae737422a058ad",
+    "stato": "eseguito",
+    "uscita": "nome   citta\n----   -----\nAnna   Roma\nMarco  Milano\nGiulia Torino",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.raggruppa": {
+    "impronta": "7abde478fdc30981d982641d165260609a408d0f930db70b1ddaa67b7b1f39b7",
+    "stato": "eseguito",
+    "uscita": "Amici: Giulia\nFamiglia: Anna, Paolo\nLavoro: Marco, Luca",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.conta-occorrenze": {
+    "impronta": "004ae7238a4b40c268986f20fe084d1882611ecdc25e3b41026f9ba54d938070",
+    "stato": "eseguito",
+    "uscita": "rosso 3\nblu 2\nverde 1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.somma-proprieta": {
+    "impronta": "f94072bc870c5b8abefce81fcb4c49eb424274414a801e846f9e02afcf1e7232",
+    "stato": "eseguito",
+    "uscita": "48",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.statistiche": {
+    "impronta": "6df9af190e029c260691c5b2bbaa4f1287affd49fd7f819a84dc200d4965c271",
+    "stato": "eseguito",
+    "uscita": "media 12, minimo 4, massimo 25",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.format-table": {
+    "impronta": "7a4d37cc304c641c57e5dc09adb7889e2da47f4f3bb86ecbf1635de66562dcb0",
+    "stato": "eseguito",
+    "uscita": "contatto minuti\n-------- ------\nAnna     12\nMarco    4",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.format-list": {
+    "impronta": "bf4446d4d0fbd585c0f4a47ad7b53aa44e5c6495ccfd97febccea61f280fbafc",
+    "stato": "eseguito",
+    "uscita": "nome    : Anna\ncognome : Bianchi\ncitta   : Roma",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sostituisci": {
+    "impronta": "5270a906f65fc9f07265b7bce241d7bc2c5ce36e86b9e526dc5ec716058d73fb",
+    "stato": "eseguito",
+    "uscita": "addio mondo, addio a tutti\na-b-c\na-b-c",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sostituisci-regex": {
+    "impronta": "59a296b9cf23662b847a91187bd8d1998e3dd91e990b0eab891c11cb9b57357b",
+    "stato": "eseguito",
+    "uscita": "10/06/2027\ntroppi spazi",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.dividi": {
+    "impronta": "72e1b79b6c05cd9c7291eb3d582887cf791308e86a49bde23fb84e1cbe86d1b6",
+    "stato": "eseguito",
+    "uscita": "3\nMarco\nuno\ndue\ntre",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.unisci": {
+    "impronta": "a62f245bceda46181b9b4852368d09cabb71d3c05f8134c17a54d48b8e9123fc",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia\nabc",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.importa-csv": {
+    "impronta": "91bc92b393e1107ce496c1e83ce88007e062d92f23c4b3694de8add5e89c7b98",
+    "stato": "eseguito",
+    "uscita": "4\nAnna\nString\n13",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.esporta-csv": {
+    "impronta": "735a666e21a2aca2e35499de93b213dec8861f5834f33a9dd613569f09718915",
+    "stato": "eseguito",
+    "uscita": "nome,citta\nAnna,Roma\nMarco,Milano",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.csv-delimitatore": {
+    "impronta": "d876cb4e39bdbbb6463f57c6449e712219c8775864527f5f9c1a2905d8e93a4e",
+    "stato": "eseguito",
+    "uscita": "Anna abita a Roma\nMarco abita a Milano",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.da-json": {
+    "impronta": "d14cb06377518433476e11ad3423c2f4ba8c12f8993a822c3a0f9ab6193bdbd8",
+    "stato": "eseguito",
+    "uscita": "Anna\n29\n2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.in-json": {
+    "impronta": "f5000ed648104bdf59d9e4523b233b6abda8652d9bd3ed8db3d24198fb69cbd4",
+    "stato": "eseguito",
+    "uscita": "{\"nome\":\"Anna\",\"lingue\":[\"it\",\"en\"],\"indirizzo\":{\"citta\":\"Roma\"}}",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.json-campo": {
+    "impronta": "089ff0295df65539739d0a949a7b27f8a08640fa08ca98e5df1b6493c30f988d",
+    "stato": "eseguito",
+    "uscita": "Anna\nlibro\n2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.file-json": {
+    "impronta": "72759e85ff97db1010363be2f1f3020eaaafeb9b47143cca3fb931322cece707",
+    "stato": "eseguito",
+    "uscita": "scuro\n8080",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.pipeline": {
+    "impronta": "023b4ab4ebfdc55a4b5a6fd1b4172d93f9242cdd592cc422e04329c060db9be4",
+    "stato": "eseguito",
+    "uscita": "medio.txt\ngrande.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ridirezione": {
+    "impronta": "98572a5130d50c285454e1fd7dc6fd4736eacbd23585e6daa90ce35b5e55a07b",
+    "stato": "eseguito",
+    "uscita": "seconda riga",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ridirezione-aggiungi": {
+    "impronta": "3493582a9329e76a244f80dc0b1c56ee5faa75b3d51d2cf1c89fa006da291acd",
+    "stato": "eseguito",
+    "uscita": "prima riga\nseconda riga",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ridirezione-errori": {
+    "impronta": "fff90fe44c91ee372b3ec7882b52f6e7acaf27d503e213586f471e4ad5e0ee38",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ridirezione-tutto": {
+    "impronta": "3bc5bc39600b4081c71723392ca4d9377d53a53045d8efdffa4ae3f7f164ac30",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.out-file": {
+    "impronta": "b993ecc237ccecd063f8ce89d0f53a7e08736653cd9ceea22fd73f99ca8b2050",
+    "stato": "eseguito",
+    "uscita": "caffè\ntè",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.scarta-output": {
+    "impronta": "eb7fcebb0e21847adc50055604221b4e140aca75bf1fee269e423cdfaa94a276",
+    "stato": "eseguito",
+    "uscita": "a.txt,b.txt,c.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.tee-object": {
+    "impronta": "c3a11ae7e1ab9f907ea20a1854a9b226f6eb37f6f9fe8e95e4b4ceb2230cec14",
+    "stato": "eseguito",
+    "uscita": "3\n3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.here-string": {
+    "impronta": "43d3d80b4160dcff4eef597e2e590695fb1eb1fa08c8ccd4cda2493589d93598",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna,\nla riunione è alle 10.\nIl testo $nome resta uguale.",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sottoespressione": {
+    "impronta": "57f7dfbbe65c9d89e93cf58bb86b40d1a206760651ef6192356e3f03a8bfd200",
+    "stato": "eseguito",
+    "uscita": "Ci sono 2 file\nIl primo è a.txt\n3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.stampa-messaggio": {
+    "impronta": "9e0b1e8cd0cd695c6d3277905abbf57082200cad4249030ec777b6419f758eae",
+    "stato": "eseguito",
+    "uscita": "nella pipeline\nsolo a schermo\nnon catturato\na=catturato b=",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.variabile": {
+    "impronta": "99f59e9e108ddadfd285ce135594b3db0ccfe43261dba3a6233ac146849c370b",
+    "stato": "eseguito",
+    "uscita": "Anna ha 28 anni\n29",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.costante": {
+    "impronta": "adc77cc5af1ca7630767563cde86246258438606a5ea6523bdd8fbde836222d2",
+    "stato": "eseguito",
+    "uscita": "22\nvalore non modificabile\n22",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.tipo-di": {
+    "impronta": "2932906d6f711831e8af06e21f8a8428f71c90d9871797c0a88513229760a3dc",
+    "stato": "eseguito",
+    "uscita": "Int32\nString\nObject[]\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.converti-tipo": {
+    "impronta": "f17490518ff5362210964c456380c66440a9a5ce9bcd17fce33404ff1e9d4a65",
+    "stato": "eseguito",
+    "uscita": "Int32\n29\n7",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.testo-in-numero": {
+    "impronta": "3eb1e30c47ae1582ccb91ea2c3524ca460bef596c90b7eb0029240839c303609",
+    "stato": "eseguito",
+    "uscita": "True 42\nFalse\n8",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.array": {
+    "impronta": "7364c69f5b45cc607d6384ae4c4998ef4bab099da073b2a987c470f10016d0b1",
+    "stato": "eseguito",
+    "uscita": "3\nAnna\nMarco\nGiulia\n0",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.array-indice": {
+    "impronta": "7887f4d346f89c9db3b38878d829789520de6f8fd84232435010fa2516f4ecdf",
+    "stato": "eseguito",
+    "uscita": "Anna\nLuca\nMarco,Giulia",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.array-aggiungi": {
+    "impronta": "29ba75f52719457b87da74a5e913123d29a78063bccd639300939d7a18e4156b",
+    "stato": "eseguito",
+    "uscita": "Anna, Marco, Giulia\n1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.hashtable": {
+    "impronta": "0ab8f4981944555c38e6cb87d7587abc994d6203a9b414e1db8a7a01d2cf0a79",
+    "stato": "eseguito",
+    "uscita": "Anna\n28\nFalse\n2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.hashtable-scorri": {
+    "impronta": "fad226b428a6e16b265a2166d1313e96db097482966de0d0e7228bc049d193b1",
+    "stato": "eseguito",
+    "uscita": "pane = 2\nuova = 3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ordered": {
+    "impronta": "37951a56f92f6374be69a5ad7ade1894b75e6a4da5c69b5717c348dc1f6179fa",
+    "stato": "eseguito",
+    "uscita": "primo > secondo > terzo\ncottura",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.pscustomobject": {
+    "impronta": "5395d7e99471d97ba1cba6230823a8cf887f9dbf4feccc709470d8ed4011c237",
+    "stato": "eseguito",
+    "uscita": "Anna\nMilano",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.env": {
+    "impronta": "99519b9c4b15760264a2c132fefb808f62cd8d0857fd6ec99e2bbeade70f4597",
+    "stato": "eseguito",
+    "uscita": "ciao\nciao\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.controlla-nullo": {
+    "impronta": "794bd50b08223b2118a2bb376e5895edaf5cb40fdff8876071a15688c6e49d01",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.destruttura": {
+    "impronta": "8ac1f10d8806904f7e7046616c2f75a851378bceb77e725a7d86b4fd61c6e0e8",
+    "stato": "eseguito",
+    "uscita": "20 10\n2,3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.se": {
+    "impronta": "11395b0612fa6f67e1ac6f116807250eec79f0d465d747702c9848021c8b017f",
+    "stato": "eseguito",
+    "uscita": "Maggiorenne\nfine",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.catena": {
+    "impronta": "53256c1e8a8584512398a060b62e3fccaa7d1c57c81ba94726399065ab9ca5bc",
+    "stato": "eseguito",
+    "uscita": "buono",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.confronto": {
+    "impronta": "c34fdccca3640617369fe57dca3cefa0edc47d74f00f0ba4f809573879f720fd",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nFalse\nTrue\nTrue\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.logici": {
+    "impronta": "754d8aad40532d0c5a889072afe7990f298fb46de2d6d1a5f930a22566577276",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nFalse\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.like": {
+    "impronta": "c87d12a5089b05acc8aa7ab8b22e89be0a6a31938062385b68f794d45288cce3",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.match": {
+    "impronta": "da7207dfc2427539e02ac9da0ceef685518bd5ba12d7a9ce6c51f907f8561823",
+    "stato": "eseguito",
+    "uscita": "True\n42\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.contains-in": {
+    "impronta": "2a93e70570634505138c13bc0ee5c7698612ef9c3cd277cd46a414f579471317",
+    "stato": "eseguito",
+    "uscita": "True\nFalse\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.switch": {
+    "impronta": "20b3c514ecb63e76f8b09eec66c17083b148f2165419ef95fe3cb0dbf6a10c32",
+    "stato": "eseguito",
+    "uscita": "mercoledì",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.switch-wildcard": {
+    "impronta": "8a70d7ee1bb5b14c1cc81a55e8c02f808ce2bac81e595733d9de266303dccfb0",
+    "stato": "eseguito",
+    "uscita": "foto.jpg: immagine\nnote.txt: testo\ndati.csv: altro",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.ternario": {
+    "impronta": "1bba3a805d7ada38484620b5e6747e2bc069953a9070ed159d78561829916a65",
+    "stato": "eseguito",
+    "uscita": "maggiorenne",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.valore-riserva": {
+    "impronta": "aba75980794978462fc694d0f8f5d5ff1eb9a7780eb4ceebecc2c7745c79ee68",
+    "stato": "eseguito",
+    "uscita": "sconosciuta\nRoma\nAnna",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.tutti-qualcuno": {
+    "impronta": "a0058d8fe3137c8ebe09cff4c4fd85e70afe090ad1464579d2416323674ea347",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.per-ogni": {
+    "impronta": "093a847f439040e276193796c9f4fc15688f7b721dabad857c93101913675438",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nCiao Marco\nCiao Giulia",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.for": {
+    "impronta": "74f882bb21cca456dbd7f460368bad440e779388495fb4eb26f9812aa7a73f66",
+    "stato": "eseguito",
+    "uscita": "giro 1\ngiro 2\ngiro 3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.per-indice": {
+    "impronta": "90aa0eacf6acf6e50100a82c82b42adc2f72b1caf5a7b85e05f34c2298ae86bc",
+    "stato": "eseguito",
+    "uscita": "1. Anna\n2. Marco\n3. Giulia",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.intervallo": {
+    "impronta": "0b9b84f5e4e25590787d4d00d944374cfcf298c0031c153e3852f94131b026f3",
+    "stato": "eseguito",
+    "uscita": "1,2,3,4,5\n5,4,3,2,1\n3,6,9",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.foreach-oggetto": {
+    "impronta": "2d43298d56ce7a35b7b213b707579d449384177da74ea8e01437b9c5fe479686",
+    "stato": "eseguito",
+    "uscita": "2\n4\n6\nANNA\nMARCO",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.while": {
+    "impronta": "cc6ff06e01c9d2d528e7afd24eb921ecafd64399f846de54470113f12c54f314",
+    "stato": "eseguito",
+    "uscita": "mancano 3\nmancano 2\nmancano 1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.do-until": {
+    "impronta": "14f4af769d9d0b86105de689b7da1a6e7ea0ea37f0504b02034793dedf8a239b",
+    "stato": "eseguito",
+    "uscita": "n = 11\nn = 12",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.break": {
+    "impronta": "449439b8d5bf1da98df9a44594ca37494a1ded41afa6cfc74e2c0f47a8c09eee",
+    "stato": "eseguito",
+    "uscita": "1\n2\n3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.continue": {
+    "impronta": "745de37f6cf49f4ab68ef200f2b528e978743d3ab86b4eeb80e2b6dbd8f29d19",
+    "stato": "eseguito",
+    "uscita": "1\n3\n5",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.pausa": {
+    "impronta": "90f756aeba5fb7cd3b9ffa853f2ddefc471028b3501cd854bfbac2e64c3a79d1",
+    "stato": "eseguito",
+    "uscita": "attendo...\nfatto",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.funzione": {
+    "impronta": "07a9f2a9465cd8c0077a4036d5f3641bca3657ecc22d335bb545d451891cd85f",
+    "stato": "eseguito",
+    "uscita": "Ciao mondo\nCiao Anna",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.restituisci": {
+    "impronta": "ea19151cc4e44be4d494362671bd4376a6a38a43c615b82804842323794e6e2d",
+    "stato": "eseguito",
+    "uscita": "2\n42",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.restituisci-piu": {
+    "impronta": "964d12ac340480bca545bc5f13826da25cf307e9bc259135a486a8d3629cb485",
+    "stato": "eseguito",
+    "uscita": "2\n9",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.funzione-anonima": {
+    "impronta": "7e7a19e5d649f54b88055a764e89276760c8ee0ef17506f8ba6ce5950c4d6e6b",
+    "stato": "eseguito",
+    "uscita": "42\n10",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.passa-funzione": {
+    "impronta": "e5ed1970073ef4f900bb244a1d77e0b2d3ce7f3a3fa202d881110a428fdc9164",
+    "stato": "eseguito",
+    "uscita": "10\n20\n30",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cmdletbinding": {
+    "impronta": "93a6ace260f87f88c6bba5abf35955e117a7608f75e6f3f8837ce6b57c65a09d",
+    "stato": "eseguito",
+    "uscita": "True\nCIAO\nDETTAGLIATO: elaboro ciao\nCIAO",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.commento": {
+    "impronta": "b399b6aa878dca23880b1f3ac8e616b26f7b0eb428aa00ebfc9527c709acecfb",
+    "stato": "eseguito",
+    "uscita": "visibile\nfine",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.script-ps1": {
+    "impronta": "f5dc1ce7ee63b843bcc845e852a7b3cf269ff56ca3e79fc0921531153a29e46c",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nCiao mondo",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.intercetta-errore": {
+    "impronta": "dd749c37efb0a04678e4907d4a5aefe8756c072f5226c9d9f6153776ca6843b9",
+    "stato": "eseguito",
+    "uscita": "file non trovato",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.finally": {
+    "impronta": "14bc3212b000e31f6eeca20d6653e5339e74aaae57fcb50f98f955e1acc730da",
+    "stato": "eseguito",
+    "uscita": "apro la risorsa\ngestito: errore a metà\nchiudo la risorsa",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.lancia-errore": {
+    "impronta": "cf90e2824d62b6712a75bb25f31fa94a9c3a36a697f997f00bdaa5e9ca3b8d7c",
+    "stato": "eseguito",
+    "uscita": "errore: divisione per zero\n2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.error-action": {
+    "impronta": "bd5fd7eecd1d4dfedb072fa6a50e0a74013b137fd8c61fc53edd54a029d19d6c",
+    "stato": "eseguito",
+    "uscita": "prosegue\nfermato",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.errore-dettagli": {
+    "impronta": "cc66bf0932e324d8e8880495c2e4803a13faea66035622ec349d2d3ef96f329a",
+    "stato": "eseguito",
+    "uscita": "PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand\nItemNotFoundException\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.tipo-errore": {
+    "impronta": "76d2baeb8a9b0e45827440f8f4c824d01b956d27f10d0bd72dc18ee75e024e4a",
+    "stato": "eseguito",
+    "uscita": "file mancante",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.predefiniti": {
+    "impronta": "93c392215b8cef5f1ca250ebaad80ac923c427c976bd8a70319e1ffc6d413cdf",
+    "stato": "eseguito",
+    "uscita": "1\n12\n10",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.obbligatorio": {
+    "impronta": "782228923c627c1f786ec614db83b4902832c1e1b9d8c47035e79421459b8219",
+    "stato": "eseguito",
+    "uscita": "Auguri Anna\nmanca il parametro Nome",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.parametro-switch": {
+    "impronta": "6b412294f867ddc77266889fe3d2c7963cba6d2c5c28cad1089919facc8445cb",
+    "stato": "eseguito",
+    "uscita": "chiedo conferma per a.txt\nelimino a.txt senza chiedere",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.parametro-array": {
+    "impronta": "cf0ce0b09077e22e7f1087315156e0870e2f34cfd768839969eb438075c0ac87",
+    "stato": "eseguito",
+    "uscita": "- Anna\n- Marco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.args": {
+    "impronta": "7c43b1dfbf75f69156f628d5f4b805ae179d971c070f38558a573af0248db493",
+    "stato": "eseguito",
+    "uscita": "ricevuti: 3\nprimo: Anna",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.psboundparameters": {
+    "impronta": "f518ceefb13a8764c414dbf39c5d95653fc77492b9881beb9ac3e2ac8ccf32b3",
+    "stato": "eseguito",
+    "uscita": "Nome passato: True\nEta passata: False\nEta usata: 18",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.splatting": {
+    "impronta": "983b727a46ea8a9bdd3b56c5bbc8734b0905da50b992dd06f4e9845b31d8a1dd",
+    "stato": "eseguito",
+    "uscita": "a.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.validazione": {
+    "impronta": "9831a18c4180d7c0aa122235f4369c7742d7cc883dc1f1696c7097a10c5a3490",
+    "stato": "eseguito",
+    "uscita": "alto 7\nvalore non ammesso",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.script-parametri": {
+    "impronta": "0c0bb0dfd9c1fc43a07eb8106cefd4c337f164c48fda1484b3ccfda5c4947292",
+    "stato": "eseguito",
+    "uscita": "CIAO ANNA\nCiao mondo",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.start-process": {
+    "impronta": "b6c1c94e0be829b3e4fb9339ea29708f01e430d312e180ee780f693e3807d2de",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.operatore-chiamata": {
+    "impronta": "fd604775751205aaeeadb01abe0253d3c2f4848c380e6122c7d8c4ee38ef4e7b",
+    "stato": "eseguito",
+    "uscita": "dal programma\n3",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cattura-output": {
+    "impronta": "2e56da1f5cab0eb4aeae49f2e0a799ce70cc61d42865e120f2020a996838a0ea",
+    "stato": "eseguito",
+    "uscita": "2\ndue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.lastexitcode": {
+    "impronta": "0d1f137bc831a241e2b205b60c2148ff550eed51e3b54b6e4b37de387b8c57f4",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.esci-script": {
+    "impronta": "23fc2e19dbe031e6a15961f96fcdc208778d15ec179f836e9e25866d0cfe6ea8",
+    "stato": "eseguito",
+    "uscita": "controllo in corso\n5",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.pipeline-chain": {
+    "impronta": "b12f9aaa28215dc106553f4cfe5ae60a76c9b9fd6f56ad5eb24e3c0be2acc897",
+    "stato": "eseguito",
+    "uscita": "primo riuscito\nsecondo fallito",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-process": {
+    "impronta": "31f9cf3cb336accacfbea40524e2eafd9ee304c554ff6dd98a5d9cc442535f85",
+    "stato": "eseguito",
+    "uscita": "pwsh\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.stop-process": {
+    "impronta": "f93beb64b2d04a38118f71e3e83150f0faa968de6713fad741709b48a8d46a30",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.start-job": {
+    "impronta": "7437716547c5de92cbe1e65cd3e7aa85ebc0b7f9c2290ca2ef453fcc45416e44",
+    "stato": "eseguito",
+    "uscita": "10\n20\n30",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.measure-command": {
+    "impronta": "9ee2a6f1ecc280d1c88f9d490b383f5e6e23c8fd6bbd28eef728fd8455bb0512",
+    "stato": "eseguito",
+    "uscita": "TimeSpan\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-acl": {
+    "impronta": "ef60ae22a3e28dc8be4676a782dfc1df2ed7b37c92099ee6b02b9278d97de15a",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sola-lettura": {
+    "impronta": "5fe83a3bf6bae39efa926434b47076de35ce8b2ae5484f784224aaf1482974f1",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.query": {
+    "impronta": "bcb962cd03fe7e951aaeb357c76687c8f59d008277e647ab8a7206a68a03eb0a",
+    "stato": "eseguito",
+    "uscita": "https://example.com/cerca?testo=rosso%20e%20blu&pagina=2",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.url": {
+    "impronta": "6fd7c05708e5715f543f314f2fc7e8e2f8a5a0412f1a10b3a959777fa051b136",
+    "stato": "eseguito",
+    "uscita": "example.com\n8080\n/rubrica/anna\n?citta=roma\n#top",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.compress-archive": {
+    "impronta": "bb5a019caf6c03fcf23b58ec886a3d1aa713f6f87ea88a97e4df2923cd057763",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.expand-archive": {
+    "impronta": "dc4092c084a949f02c3d56d8cb1425f2799341f6e8a3f12645c9204576fb4b02",
+    "stato": "eseguito",
+    "uscita": "a.txt\nb.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.aggiorna-archivio": {
+    "impronta": "4f708a5fd5620e7450d7072444002b21180a89c4417ae6fff6c739cd888418e5",
+    "stato": "eseguito",
+    "uscita": "a.txt,b.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.elenca-zip": {
+    "impronta": "306039568177d3b70487e1d022260497b879e4870aeda8dd059749b61dbfa80e",
+    "stato": "eseguito",
+    "uscita": "a.txt\nb.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.profilo": {
+    "impronta": "c23afcdcb9a92a66c42fa3a67c324f5b555bfb46fe52333aee0192e686dcfd0a",
+    "stato": "eseguito",
+    "uscita": "Microsoft.PowerShell_profile.ps1\nprofile.ps1",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.imposta-alias": {
+    "impronta": "c0b274808c1730b088f6b6046c066a10c041a5b1729bca4b48c0170c4225bcf3",
+    "stato": "eseguito",
+    "uscita": "a.txt\nGet-ChildItem",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.percorso-ambiente": {
+    "impronta": "d9e6253c8781cd338af9da88a3e086a69087c807ac0bef7a77e33967da8523f9",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-command": {
+    "impronta": "279f8e2da79fd3335f34debb5f15dc82188ac43b1d3ec39465a9e76f59640637",
+    "stato": "eseguito",
+    "uscita": "Add-Content\nClear-Content\nGet-Content\nSet-Content\nMicrosoft.PowerShell.Management",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.info-sessione": {
+    "impronta": "34e53fe73dd1a47f6f3ff60b5c55e3f703b9a3a0d92a45b8a68592f344d61e74",
+    "stato": "eseguito",
+    "uscita": "True\nCore\nTrue\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.cartella-utente": {
+    "impronta": "d33341b741830400484688395f6488f0ee57544b9a29755a626dab655eba77de",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.interpola": {
+    "impronta": "0ab5641cbf44d40f8f5c0ca6cd01bec8f53db5918f85142519519fdd6b8bd9f1",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nContatto: Marco Conti\nCosto: $5 per Anna\nApici singoli: $nome",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.formato-f": {
+    "impronta": "0aacb28b049567e4f9ff3020587fbf1f8c535c17e96619c13d338f2c5cb8a8b1",
+    "stato": "eseguito",
+    "uscita": "Anna ha 28 anni\n00042\n[ab      ]\n[      ab]",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.maiuscole": {
+    "impronta": "26c796b517cc8fd8fd5b62e628c4e1a80545c1f058c5a80e3f9f7ddd464bf476",
+    "stato": "eseguito",
+    "uscita": "10\nCIAO MONDO\nciao mondo",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.trim": {
+    "impronta": "af0e44834194a340fe64c114f352db4e33fb6c743d4ccb84c6a19fb0f808b255",
+    "stato": "eseguito",
+    "uscita": "[ciao]\n[ciao  ]\n[  ciao]\nciao",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.contiene": {
+    "impronta": "462ad23784554f77c3b7eb9aaa89105338eae2629c7bb2120ef0942f2a98aaff",
+    "stato": "eseguito",
+    "uscita": "True\nTrue\nTrue\n7",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.sottostringa": {
+    "impronta": "b3a0e5e097a287c4e4ed0ba7525d9f92a6a58d2ff966401205bbf9ccf73a4917",
+    "stato": "eseguito",
+    "uscita": "2027\nABC\nID",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.math": {
+    "impronta": "130f8f7b011d1d42493d003695337cc204720f0097f9809445620de29bf7f8a1",
+    "stato": "eseguito",
+    "uscita": "7\n2\n3\n2\n3\n4\n1024",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.numero-formatta": {
+    "impronta": "f4da2fb2fbb354e21af30dbcd6399c7b55318255c8e54384b70271ecc225149f",
+    "stato": "eseguito",
+    "uscita": "1.234,50\n1,234.50\n25.6%",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.casuale": {
+    "impronta": "27edc3af11bcab3b6c6e81c838b1b6143b353e87696e1bdc50184751004a09ed",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.adesso": {
+    "impronta": "559135def66c9e3995f8636b93760f575d7cd47cc885453ccde0d43b59ad6a16",
+    "stato": "eseguito",
+    "uscita": "2026-12-05 18:43\n2026",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.formatta-data": {
+    "impronta": "3ad8e45fcdd45fbc98ad37a039d214bf48a97561a08c1540c94e16ed07b5180a",
+    "stato": "eseguito",
+    "uscita": "2027-06-10 14:30\n10/06/2027\ngiovedì 10 giugno 2027",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.aggiungi-giorni": {
+    "impronta": "28f88215bb4d6adf508ebe7527d1cb391fd4bc2bf146b2cc11a728267386d933",
+    "stato": "eseguito",
+    "uscita": "2027-07-10\n2027-05-10\n2027-06-11 12:00",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.differenza-date": {
+    "impronta": "77fc6e235d0a88b7baa8de207369612958f388b026434634204d2bd521164be7",
+    "stato": "eseguito",
+    "uscita": "21\n504",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.membri": {
+    "impronta": "9dfa9bb09c1c49a88a2de92a996ba918ceb45264ace5be95e29cdaa69d5b72fa",
+    "stato": "eseguito",
+    "uscita": "Eta\nNome\nToUpper",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.oggetto-corrente": {
+    "impronta": "a7166a1c669ee68c37b1ddbf8816ff57ce01aa5e8bd61e68e84c00788eda901d",
+    "stato": "eseguito",
+    "uscita": "2\n4\n6\nANNA\nMARCO\nmarco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.filtra-oggetti": {
+    "impronta": "5da17682ff2691bc6cd45111b79002a20a539cee7475416689fe2b3a5f64316d",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.proprieta-calcolate": {
+    "impronta": "59b3fc5720f695d75bbb185047d42be6d70accb4dee04a96d896e11c38bd03cc",
+    "stato": "eseguito",
+    "uscita": "Completo     citta\n--------     -----\nAnna Bianchi Roma\nMarco Conti  Milano",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.espandi-proprieta": {
+    "impronta": "329e93eb7b20c381e4f74fde75646cf10b39f0c56954f816e20deac4e0e32e22",
+    "stato": "eseguito",
+    "uscita": "Object[]\nAnna, Marco, Giulia, Luca",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.metodi-where-foreach": {
+    "impronta": "fac10ffcc988a4f687200ebac92710561259badd1e280553a19bb5ef1ba5876c",
+    "stato": "eseguito",
+    "uscita": "2,4,6\n10,20,30,40,50,60\n4",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.foreach-parallel": {
+    "impronta": "4d7e75a396871e1e58c3f10e296aa77f077a3fb7a1e367baecbfe02df551d029",
+    "stato": "eseguito",
+    "uscita": "2\n4\n6\n8\n10\n20\n30",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.compare-object": {
+    "impronta": "51c354e48132b77d154386875862113a391e0ef58e08703c647f0ca52b9d03f4",
+    "stato": "eseguito",
+    "uscita": "Anna\nLuca",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.massimo-oggetto": {
+    "impronta": "3ecc1a552125d18192d21e5865f4ef917e9a3c47b4162a4cc3c9c7fb9530ae96",
+    "stato": "eseguito",
+    "uscita": "Giulia: 25 minuti",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.parametro-pipeline": {
+    "impronta": "194cb9a2952890411f3141744e43ea40cb6146ac91b3b17f5dac001fccd620a0",
+    "stato": "eseguito",
+    "uscita": "2\n4\n6",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-module": {
+    "impronta": "ccf30121a5c8016fb5489b4f224a974c792fa9afc2e78c1fe5728f792cdca873",
+    "stato": "eseguito",
+    "uscita": "Microsoft.PowerShell.Utility",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.import-modulo": {
+    "impronta": "9c607efc08eeb3a95a719d1bf58a4a5bfae81c3b568ff398120f137a9749c315",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nGet-Saluto",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.importa-funzioni": {
+    "impronta": "0a185d4a99a2e5c85113e650e2c6855e4ac4bdfeb92f3082b347731708ede25a",
+    "stato": "eseguito",
+    "uscita": "ciao\n0",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.modulo-psm1": {
+    "impronta": "8eba0992120da5b2723cf2e80273945cc162d15572e21f7e59251e9098e7c51d",
+    "stato": "sintassi",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-service": {
+    "impronta": "05e260ba41d771268a00fe932a8733566179c9a61be9eb3f80b5b64fcbf5ff86",
+    "stato": "eseguito",
+    "uscita": "Spooler\nTrue\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-ciminstance": {
+    "impronta": "f127ffd61f9c428b2d3e9fca17bc9340a70efd53ec942cae60b3d65434a77a5d",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-psdrive": {
+    "impronta": "f7e3896285269f67cb485da4709471d6a49154ca0a9cb7e0ed3a1ca3fdc30b50",
+    "stato": "eseguito",
+    "uscita": "Name LiberoGB\n---- --------\nC     1692,00\nG     1608,00\nTemp  1692,00",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ps.get-uptime": {
+    "impronta": "8b483ac002fc4b5d0c857be76ca72a4fc6c925ddd8f697a2075437ee4d69734a",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  }
+}

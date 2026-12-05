@@ -1,0 +1,390 @@
+{
+  "formati.mappa": {
+    "impronta": "964d97d8438f1019a797482d30c469b01eed8c97a7ef8c9a7ec9841a12df5a92",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.indentazione": {
+    "impronta": "2e9bace8637089e196ee4a9151295514cb49038d45324919c212ce251275a2ec",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.lista": {
+    "impronta": "6261fec934a17ace13d76aa10bc43427a76e2af96eac33615683abaa88375a4f",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.lista-di-mappe": {
+    "impronta": "1c4042fc4b2e25d40170fa662bb98bebe8cf98c6343776aaeede7ba2f83deb66",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.stringhe": {
+    "impronta": "193ccc196044f2d4f656dce3e38ad76351fa74a04502dfc5205c197fbb80ffff",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.virgolette": {
+    "impronta": "b332df598105ecde157020204537c91fd70ee668254b904145c50b6583219f3f",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.numeri-booleani": {
+    "impronta": "a01a0afdbf383a51ad9a86a28934579ba7d11089671cd6b47503e197920a96f9",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.null": {
+    "impronta": "214a5b436c226b166f7a532fd1c09c20daf178f8264447bf71fd8109552a3e28",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.commenti": {
+    "impronta": "610eaf0dc4ddaa30e70ff496c1a72f681c43a73865890aff02de8e5642c4fa24",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.documenti": {
+    "impronta": "6e56a424fbb58294c7f3b59b1b5aa027f6093d7fbc880d580768c30a61915b24",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.flow": {
+    "impronta": "2c1d5626fd739db7889f7e8d5b881b4499e67f6ac1ff965ff5ab5cd1671135c0",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.yaml-python-leggi": {
+    "impronta": "a0fa23fb10cfeb649331bb13c64341f3a93f7ff588a6b6cace24a86a3b3e37aa",
+    "stato": "eseguito",
+    "uscita": "Anna ['Famiglia', 'Amici'] True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.blocco-letterale": {
+    "impronta": "b1021acd7a89dc9e40c20ba4f193f2818c9a57866220a2d7d31b30787a393975",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.blocco-piegato": {
+    "impronta": "ecfc4a173fc8adcb4b5f4ac5725485ee7164c733db06ffd6fe50c3f8accde3de",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.blocco-chomping": {
+    "impronta": "8a47e367392e169bcbbb9a51cc3366fd410f586936ba75a65c1256bd2948d5de",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.ancora-alias": {
+    "impronta": "7f2549df5fb152b0226ac43b410914299382416bec5b5a2cbf1ae2b83f362b8f",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.merge": {
+    "impronta": "a2e9bad73df2dfa3b7a3fcd33d9756ad03381423cd69c38a6b9305c11a5534d1",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.norvegia": {
+    "impronta": "eca39e86642c8a8c6593ea8c1bea4e59c9426cf7cbc9106e7d87c409da6bd697",
+    "stato": "eseguito",
+    "uscita": "{'paese': False}\n{'paese': 'no'}\n['si', False, True, False]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.tabulazioni": {
+    "impronta": "4228a7b39dc3638c3b60395cad7fe41924b911fa703d3abbd745a8baa6e2a78c",
+    "stato": "sintassi",
+    "uscita": "Tabs are not allowed as indentation at line 2, column 1:\n\ncontatto:\n\tnome: Anna\n^",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.versione-numero": {
+    "impronta": "58d82de6db38e31b3504f6dcf7b93882afecd259318e18b5ae8078d902e39fa2",
+    "stato": "eseguito",
+    "uscita": "{'python': 3.1}\n{'python': '3.10'}\n{'immagine': '3.10.1'}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.coppie": {
+    "impronta": "8b67e564b5ee9e6f68ab2f88c276b8d077329002edaf0fc879f3e51dcaaeb19c",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.tabelle": {
+    "impronta": "666a1965b4ddfd10f74b7c583cc99a482ffe0c788cece9e17d58948c36fcb6bc",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.tabelle-annidate": {
+    "impronta": "e098b1df934d031ffb0498d28e5dea191bb93d2bdf4f35a463b054e5f83d3173",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.array": {
+    "impronta": "ad3dbee713a81691ef98c8ef109ef0bbe69066f47f503fe3b0345eba168c9475",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.array-di-tabelle": {
+    "impronta": "6e3f5a32279c9a0ff69fd5fd2a29e2c3eaa3ccbd08c4c625af831451f214c826",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.stringhe-toml": {
+    "impronta": "6455f67e5803713ac0997c67ee69ce2d60599131dce2ffa065f555cba58df1bc",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.numeri": {
+    "impronta": "f68cc1cb30ef7defce5a134ec4ac6b56c490d3e8d9f3130f5b3da6bb191eccf6",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.date": {
+    "impronta": "c6ea73436d2b6e22d05fd248d1fcbbdabb01bb51ff9fbdca2b2ffae395e453af",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.cargo-toml": {
+    "impronta": "c07e16569d2586ad119d27b8d78980c6a2a19e847fca7b13677acb1cea7be00f",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.pyproject-toml": {
+    "impronta": "b83e9bb19fc23b6c312e5bb02858973cfb1e14f22c3e580132408cbbef59db62",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.toml-python-leggi": {
+    "impronta": "1bf0e4e56e8207a8c7bee9cbde7412f6235548f396567716c5de6538c76aa0ae",
+    "stato": "eseguito",
+    "uscita": "8080 {'server': {'host': 'localhost', 'porta': 8080}}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.elementi-attributi": {
+    "impronta": "73310a9a0e4147dfd20493d030dc62f45f8bf2f497ebc01f24e037b4919ea8ad",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.prologo": {
+    "impronta": "c1f5a791d6ce8672e9cd519afe858e08d0ca3d32963edf054b3c9dcc836503a7",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.vuoti-commenti": {
+    "impronta": "1b9be6de3792a03499a60dd6c908f2b6cd14cc72feac7844f751bf9d2f6a6fb9",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.namespace": {
+    "impronta": "0b5a8e64613612675b2c37f340f57f7bb449aa14c641d613ba1ee8baadab3ce6",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.cdata": {
+    "impronta": "d5f032ab3b8948f168237711bd36b31d4c580d00128f6eca4421153984050614",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.entita": {
+    "impronta": "475c1bb5eb4b4597348c5e3387a2adf585f1a1898fe2f5173ad59483a6028a60",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.errore-chiusura": {
+    "impronta": "29c72dd3e83e7de469dc0f13a0ce92fe99344e7a7c486e0e9cc397d888fae55c",
+    "stato": "sintassi",
+    "uscita": "riga 3, colonna 1: Expected closing tag 'contatto' (opened in line 2, col 3) instead of closing tag 'rubrica'.",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.js-domparser": {
+    "impronta": "6ea936035c0ce69fb5c04667741dadd2c2c16c8f3fa4e95ef312d226c9ecee1a",
+    "stato": "eseguito",
+    "uscita": "2 Marco 1",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "formati.xml-python-leggi": {
+    "impronta": "1216c90d0698a85fa3f67c7859e23987251af512decbba160a4aaf905dee3cc0",
+    "stato": "eseguito",
+    "uscita": "1 Anna\n2 Marco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.xml-python-scrivi": {
+    "impronta": "4205177329c6b91aaa8366544e30ff641ddd140d08f496526c71e87552347031",
+    "stato": "eseguito",
+    "uscita": "<rubrica><contatto id=\"1\">Anna &amp; Marco</contatto></rubrica>",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.ini-python": {
+    "impronta": "9f1ee0a6b5e6f590e2e8c62b680121b4ec6b677ae4e8cb7931981e13d098f32b",
+    "stato": "eseguito",
+    "uscita": "localhost 8081",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.env-node-flag": {
+    "impronta": "7ee67bea981f4a011e940ad0586216df6cc8313a0425c762460fa8862e63c93b",
+    "stato": "eseguito",
+    "uscita": "ciao a tutti 8080",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "formati.env-loadenvfile": {
+    "impronta": "576a6f9c9e48fbc81b198aed95f5779e5f16ebe2191edb4b1b67b95ee6caab1a",
+    "stato": "eseguito",
+    "uscita": "8080 8081",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "formati.csv-python-leggi": {
+    "impronta": "ff6320694be5750e430e983c2d8619d4000b167d487760f44eff6ca0b4c8dce2",
+    "stato": "eseguito",
+    "uscita": "Anna | Via Roma 1; Milano\nMarco | Via Verdi 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.csv-python-scrivi": {
+    "impronta": "c2e3e19b8a9ec36a4f649c5827fc1c19adbd471dee67a98d18c5d6a1c1892618",
+    "stato": "eseguito",
+    "uscita": "nome,indirizzo\nAnna,\"Via Roma 1, Milano\"\nMarco,\"dice \"\"ciao\"\"\"",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "formati.js-a-mano": {
+    "impronta": "fe462710c884f20f8d2f57981535645202a8936672c27b706714aaaa82923ca4",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', '\"Via Roma 1', ' Milano\"', '31' ]\n[ 'Anna', 'Via Roma 1, Milano', '31' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "formati.powershell-import": {
+    "impronta": "f41c293c4e0f6c69a2997f72aa48b38e924007fdf44c6b3a6be414b2fe6d6406",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco\nAnna",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "formati.quando-json": {
+    "impronta": "7e8b8f500a1b3703fa7cf0ddad78993bd28e9bc0de0be8ac383b257cedc9466b",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.quando-yaml": {
+    "impronta": "d3e4c4331f90c180d386af37e7b039a1c0273eb69843080c07cc3a2b94adcaa1",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.quando-toml": {
+    "impronta": "74a892c628da380ebc212bffcb3f6f47ba89d15e003998884e2463a3f4df0184",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.quando-xml": {
+    "impronta": "ca639dda930c1ce9b50377b983984e897cd551c5d86c07c9400a699a674983df",
+    "stato": "sintassi",
+    "strumento": "fast-xml-parser 5.12.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "formati.conversione-yaml-json": {
+    "impronta": "4734a3a86a64533847b9d030df2295a801855bc1da9403a90ea09ea98e41d4ca",
+    "stato": "eseguito",
+    "uscita": "{\"app\": \"rubrica\", \"porta\": 8080, \"gruppi\": [\"Famiglia\", \"Amici\"]}\napp: rubrica\nporta: 8080\ngruppi:\n- Famiglia\n- Amici",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

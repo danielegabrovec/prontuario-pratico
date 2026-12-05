@@ -1,0 +1,997 @@
+{
+  "dbcodice.node-sqlite-apri": {
+    "impronta": "1d01a6ad1de469ca311eb3f6c90296fbbab7b8b4f91d4e44a709c65f0d6414d2",
+    "stato": "eseguito",
+    "uscita": "aperto: true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-crea-tabella": {
+    "impronta": "5b5b2658e223fd46c3fa482e6b6ac5ce1fc01a8ffd952b0f7c667d8c978b5400",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-inserisci": {
+    "impronta": "a74ec4539f2d8604b9fd63b7d20d45c9e22d2a36d33de09f96053cdc67208697",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-tutte": {
+    "impronta": "d9e1dcd59b811a711f2330cbcde2328b415659a03bbcbf0e4d41a38fa6259ab9",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Anna', citta: 'Roma' }\n{ nome: 'Giulia', citta: 'Torino' }\n{ nome: 'Marco', citta: 'Milano' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-per-id": {
+    "impronta": "e79681a8ee82114c2c2876ee8b6f401c416b9206a51b3ffea1ef8715663b62cd",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Marco', telefono: '333 000 0102' }\nundefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-aggiorna": {
+    "impronta": "c6c03c7801e69b56891ab30fdede31e0d9941a0eaed1496beab312703660cd5a",
+    "stato": "eseguito",
+    "uscita": "modificate: 1\nmodificate: 0\nTorino",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-elimina": {
+    "impronta": "70b5c7748415b9126d19e4a414c870d37e94ed7d681d67d470b746eb817d05ad",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1 - rimaste: 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-transazione": {
+    "impronta": "a65ee82dea42d8bae9c3415922831f43a0295c9502e7a1d441fd0c71645f9ee5",
+    "stato": "eseguito",
+    "uscita": "annullato: UNIQUE constraint failed: contatti.nome\n0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-errore": {
+    "impronta": "c0efe648ec54748133249796b179c6e52ecffc2cac3c6cdb6ee34a3920b93532",
+    "stato": "eseguito",
+    "uscita": "NOT NULL constraint failed: contatti.nome\ncodice: 1299",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-sqlite-chiudi": {
+    "impronta": "052bfd292d0189bd457c3bc6bd4958ad33fd8dc68b99ce249957d4d72e7882cb",
+    "stato": "eseguito",
+    "uscita": "2\naperto: false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-apri": {
+    "impronta": "0c2ae4b00e7fcc0b836546cd955ef77303573df07e4be99b5f480a68b6a31f88",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-crea-tabella": {
+    "impronta": "41192d8898c92f272deb92329af3f40f2ace0147f41450acbffbf20899d3cd2c",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-inserisci": {
+    "impronta": "c3ad1057a337e76ba65c6dfe925216c9947217124122d62ecfe0d3a1fe75e022",
+    "stato": "eseguito",
+    "uscita": "{ id: 9, nome: 'Chiara' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-tutte": {
+    "impronta": "c9129b0c30828833f1f8392f7ca028422dc519053cee508d84cb1a30500b4520",
+    "stato": "eseguito",
+    "uscita": "[ 'Luca (Milano)', 'Marco (Milano)' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-per-id": {
+    "impronta": "9bcd78c895847085464154fb56382e3f6e60e78607412bd37c423a8ccdd52e1e",
+    "stato": "eseguito",
+    "uscita": "{ nome: 'Giulia', telefono: '333 000 0103' } undefined",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-aggiorna": {
+    "impronta": "afccdc7fc9c26fbb23b43828550322457535860e1e134987ad34156458b05a05",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-elimina": {
+    "impronta": "1e6c81a7469c399e8e12e097a802f449cc5e82b216f90efdf74c1003cf4f1541",
+    "stato": "eseguito",
+    "uscita": "1 Davide",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-transazione": {
+    "impronta": "ba22d4f7959eb9ad4b24ca56f545b3329e8aa0d08c10038502787076f353113d",
+    "stato": "eseguito",
+    "uscita": "confermato",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-errore": {
+    "impronta": "e4cbfdabeb02cee6bf443d4fc02297d962ce34b1a4d1f7a748f5eab9f1dbb640",
+    "stato": "eseguito",
+    "uscita": "23505 gruppi_nome_key",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-any": {
+    "impronta": "33c2c072b69970ab10feb40cadcc488bba72f4c2294380588dd2d0db3c272a41",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Luca', 'Elena' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-pool": {
+    "impronta": "5fdddcf3ea6ab0ddf03330f81b9d35b9e3301a9b9064e1969b03450369f9a239",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Marco', 'Giulia', 'Luca' ]\nconnessioni aperte al massimo: true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-pg-chiudi": {
+    "impronta": "dc4fe8397b8ad5ae2a918a0a02800f85fabd0a0186a32dbdfd3384df863aabc6",
+    "stato": "eseguito",
+    "uscita": "8 contatti\npool chiuso",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-apri": {
+    "impronta": "711909d3b3bf90edb93aa2b8688a995523d148d0565421fcd484cf0f6e136014",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-crea-tabella": {
+    "impronta": "1b1f84242c2283f9f06604cd5d48cc2ba3d38d9f5ad18e8ba1e89a1d736b1293",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-inserisci": {
+    "impronta": "318aa610e9d2e89c95eacbb291af96fb3cee880f11487aedece7d8ceec503ea2",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-tutte": {
+    "impronta": "2a27fe78346022608000f6c90e83db498b062108378f516093133dd5993f7b95",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-per-id": {
+    "impronta": "f508f5198d34ef23f787a59d4e6017f9da18a183bdec87c54b2957eb4ec3a3e1",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-aggiorna": {
+    "impronta": "16da43599e50d5e47ab5a43d9f37598ee359ef9592c52c01f4994e960ef900ac",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-elimina": {
+    "impronta": "de7317958affee25387fb67b04424dea95653b047d89738c2e959b368d0efb7c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-transazione": {
+    "impronta": "4282e0e1653c79858ea137216b7ce53735d2db2c3f14186d3d3724a293e54512",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-errore": {
+    "impronta": "be3c59c7b5baf34f90ddb436851f5481745dd5e6361adbadbe8ba0ef2450346c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-pool": {
+    "impronta": "3423a890849ae196f35c405a90978f5d1921b64b6d1c7a97d42f2fb8caba629f",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.node-mysql-chiudi": {
+    "impronta": "386001f363a95edb49187e61e274a496f614a6f780ecbb547259388917abe009",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.orm-drizzle-modello": {
+    "impronta": "c55ccc12dcb5483c03d3037232e5357e9ed1304d041ae1e38374100c2654ab54",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.orm-drizzle-inserisci": {
+    "impronta": "d3a71caf91b5a2f7831079a9fcb8b3dd3923f670d9df92fcd8aba4a57a2570f4",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.orm-drizzle-leggi": {
+    "impronta": "47ad52c9b774ba475c8957be89004513f1901ba102b08e7f2d31451d4a77194d",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.orm-drizzle-aggiorna": {
+    "impronta": "87db006096e078190e115c1a091377168ae640a02860f96d8201209ebd023728",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.orm-drizzle-transazione": {
+    "impronta": "c152798efc1b961fde8e50892cc556eafdb89fe07172f2be68c9f76706426639",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-apri": {
+    "impronta": "e4ee7149c497afae0842b38518d0c58ead7bed5c83a404d86ea7c94c7497ec9d",
+    "stato": "eseguito",
+    "uscita": "aperto, SQLite 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-crea-tabella": {
+    "impronta": "b856c00445fb9a1e32634af378e6e1bfd1c22e58018a6556bfece1a4b696f603",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-inserisci": {
+    "impronta": "d9aaa9659cdf0622a1121223d9b1f2f484328f11ddc212be1e1557d53b9b6e18",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-tutte": {
+    "impronta": "c9d086a378f8bd36e1ca2cac3daf51964f20391485353e913bdb59db3df27da7",
+    "stato": "eseguito",
+    "uscita": "Anna Roma\nGiulia Torino\nMarco Milano",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-per-id": {
+    "impronta": "f59dd679a7e206e84cae5f50b2ca382d4f7f97e0c88ca7a7e99161cc0ee1728e",
+    "stato": "eseguito",
+    "uscita": "('Marco', '333 000 0102')\nNone",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-aggiorna": {
+    "impronta": "bd1d4affa78d27b308ace528f0601f7d8e286a140b9f2ff767f485ea9d5e0518",
+    "stato": "eseguito",
+    "uscita": "modificate: 1\nmodificate: 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-elimina": {
+    "impronta": "1909c6490e08df2d2c1572f1c2bf66d07803d013b9c703b65f1d6acc4982a21c",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1 - rimaste: 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-transazione": {
+    "impronta": "6c927be92e957d73f8050b335ee461a8fc3679bb92438ac5611385c9d4bf5f4a",
+    "stato": "eseguito",
+    "uscita": "annullato: UNIQUE constraint failed: contatti.nome\n0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-errore": {
+    "impronta": "256698654439d22e788ebd3f3589eb9547fea16f7748d49fdf776fe16849cacc",
+    "stato": "eseguito",
+    "uscita": "IntegrityError - NOT NULL constraint failed: contatti.nome\nSQLITE_CONSTRAINT_NOTNULL",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-sqlite-chiudi": {
+    "impronta": "8e54c063a48543205c1a33a075acda487e5cd3a1de6860b033b1b32eefa1afe3",
+    "stato": "eseguito",
+    "uscita": "2\nCannot operate on a closed database.",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-apri": {
+    "impronta": "af5fb26f3b666afd4279cac43b5a4dc6999d5c27155a907bb753b78c9c95d7e9",
+    "stato": "eseguito",
+    "uscita": "PostgreSQL",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-crea-tabella": {
+    "impronta": "1e8af3271e0c449e2b2599b066cdd1f64b89e5a6dafa939fd8395d81ab44d9b5",
+    "stato": "eseguito",
+    "uscita": "tabella pronta",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-inserisci": {
+    "impronta": "bdfa252461f10713a68efd2e6e91014b291603ab48a78eb8ced41a0a65ce2d87",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 9",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-tutte": {
+    "impronta": "889fd971945082d110435432a1f90d03cb36c65ff03be06eeea0125f09e7d08b",
+    "stato": "eseguito",
+    "uscita": "Luca Milano\nMarco Milano",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-per-id": {
+    "impronta": "4853ed92f4fa6ea65de3667b797ee16c1e843bec0520b54c9a04a686b41abe64",
+    "stato": "eseguito",
+    "uscita": "('Giulia', '333 000 0103')\nNone",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-aggiorna": {
+    "impronta": "fc9d2d5f1e949034becfc7c9373937782391445c4390a1fe78efb0f4908822c6",
+    "stato": "eseguito",
+    "uscita": "modificate: 1",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-elimina": {
+    "impronta": "c05a9e5413c3bbaa0082823b32dd306640e051fbd1df1c3824999cb9f7058118",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-transazione": {
+    "impronta": "0216f1fa6dc14683368e0da77a0304e7b7ada9b5a277e8120dc7e3d34847ead0",
+    "stato": "eseguito",
+    "uscita": "confermato",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-errore": {
+    "impronta": "9246b76d9268be036ae6430280ad044b807924a914c9c04c1dd3e9b0d454d832",
+    "stato": "eseguito",
+    "uscita": "23505 gruppi_nome_key",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.py-pg-chiudi": {
+    "impronta": "b943b9784c746321b7328eb804b990c403f7b43583cdb47f0fb43dbfc32dc2ac",
+    "stato": "eseguito",
+    "uscita": "8\nchiusa: True",
+    "strumento": "Python 3.13.17 + psycopg 3.3.9",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-apri": {
+    "impronta": "28b70899a4ce7fc0ad1cff94d2899d48635df8238b952eb7ac26ed4ef5c741ac",
+    "stato": "eseguito",
+    "uscita": "Open",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-crea-tabella": {
+    "impronta": "82bea9b01026c370b04faed2a022f16439bc114ea0f60e67359b3e8e3836db35",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-inserisci": {
+    "impronta": "ca008771a53eedc4bd24328d198b788b0b53854891091644357ab1bb71d003d2",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-tutte": {
+    "impronta": "bcb34d5ee3a40b9e34876ea2dae9dc8ec9aa523a692ff8e01b97b1df29b39b38",
+    "stato": "eseguito",
+    "uscita": "Anna (Roma)\nGiulia (Torino)\nMarco (Milano)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-per-id": {
+    "impronta": "fb6a67ee13c63f0c2a7f9343ea01b80e2691d6c6c7cc4f0acb35a8503b2e2712",
+    "stato": "eseguito",
+    "uscita": "Marco\nnon trovato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-aggiorna": {
+    "impronta": "2f1a9585deacb9ede8fa1d912afd222dc41da0d34fa81249c82e8fbca761f52b",
+    "stato": "eseguito",
+    "uscita": "modificate: 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-elimina": {
+    "impronta": "cf8ee9b0fced71828475276ff8c687f8738f56f42a64b3d89b8fb9f15d470261",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-transazione": {
+    "impronta": "0bff9ba523da19d99bf23753b263bf605e1c632e2481c457837f1ad2d07aadd0",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-errore": {
+    "impronta": "a19eb6304063075bf5f736040a20bf8a902dfd3fc2fd432217c7714e13b75a49",
+    "stato": "eseguito",
+    "uscita": "19 2067\nSQLite Error 19: 'UNIQUE constraint failed: contatti.nome'.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ado-chiudi": {
+    "impronta": "26c2585e510c39d6ac3e609e233dd62026be136ce6fc76e4a694691319dfd5c3",
+    "stato": "eseguito",
+    "uscita": "Open\nClosed",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-modello": {
+    "impronta": "2f5e771e43d2db19f4952e1edcecf6458573415603206b72cbab71770f704ae3",
+    "stato": "eseguito",
+    "uscita": "Contatti",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-apri": {
+    "impronta": "984c92236f831b8e8802a669a1ed335f281fc0ccd79d22a4f990d6737d387762",
+    "stato": "eseguito",
+    "uscita": "creato: True\ncreato: False",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-inserisci": {
+    "impronta": "63a3dbda4c8075b2e6ecf7fedae0b9a5f8bc2e596ea2e6a82d0da2a51f0dc9fb",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-tutte": {
+    "impronta": "f9c8719d22fd032a896639e8575ace5ab5cb6f4b1a5dc6e3bc4d055393482083",
+    "stato": "eseguito",
+    "uscita": "Anna (Roma)\nGiulia (Torino)\nMarco (Milano)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-per-id": {
+    "impronta": "a4427d47fe282ea2ea9294b30ff7a5e2f01adda21744240098eaa26b0bfca2ec",
+    "stato": "eseguito",
+    "uscita": "Marco\nnon trovato",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-aggiorna": {
+    "impronta": "95e278af06f4784d25612cc92bbadb4b2658a1289590359f5f44c3fd70257298",
+    "stato": "eseguito",
+    "uscita": "righe scritte: 1",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-elimina": {
+    "impronta": "108ddc1189e312f6c97da210b8d83d6f17048ceefb3494171da3ebf4a5a3e0c4",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1, rimaste: 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-transazione": {
+    "impronta": "c9ac2bef40829bab6a4d5a39c82e4306648943139ab5404cc0cd00772e426d81",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cs-ef-errore": {
+    "impronta": "5924fa4a92051a9fd00f1e932df5585c22219096d28cd8105bdb73595bd3c01e",
+    "stato": "eseguito",
+    "uscita": "SQLite Error 19: 'UNIQUE constraint failed: Contatti.Id'.",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-apri": {
+    "impronta": "319a4469dc96c09f36deb1d097bc186c934f2255372c0f9a61b2386ebf8e6a7d",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-crea-tabella": {
+    "impronta": "6ecdbce791463400fd3104e37a8f349da81dd28520e014b072065788d4448a46",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-inserisci": {
+    "impronta": "98896822d125be0f470090675ffc984210746a0c55626c2453796069b562adb6",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-tutte": {
+    "impronta": "ef185f865a8055a4eb271acb10ee46d8bd64769756f57198ebdefc8ca1561e56",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-per-id": {
+    "impronta": "63d2c28a39fc145c7a6cee129ec6bce0764441deaa10a3874468c087f873e21f",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-aggiorna": {
+    "impronta": "f2819576db0b0f1ed9c09e6b57618466a70a2bcc4058ed9b28220082782c7004",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-elimina": {
+    "impronta": "87ed29fe844f7349a13414061eabea68c8d654ed7f67c04b01b9617537af38a4",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-transazione": {
+    "impronta": "6049578d5c8fbf20a62531d99c33f2bee88c6b6ef620b229d9586cc79ed6264c",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-errore": {
+    "impronta": "186237fd45808ae0540edf4a1f54cb0bced8359ecb1dcdb262708f1d61e7b752",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.java-chiudi": {
+    "impronta": "8983c1f99c1fcb151dafdb492cf309fd33343facb0bdc4748d309e938a9c4b66",
+    "stato": "compilato",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-apri": {
+    "impronta": "3db25f95743122537fa493497bf65ab70d5abef8ab3f03dfbe654b09cdbe83bf",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-crea-tabella": {
+    "impronta": "c94258ac459d3f5afacd44ec9dbcbca49096272fe943515c2a6f538e6916ca58",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-inserisci": {
+    "impronta": "8bd7129e6d9a2429e1aec0970c39184fb71e55e8e613c4a1ac302c1e577ea162",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-tutte": {
+    "impronta": "2afbc4d9c4f3c712ed9c119dc0e2557491c778e372da93da911a4f2411906452",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-per-id": {
+    "impronta": "023e8846128b5a6765aa996b385a4ecd723b757f57144cb3e959ea6e53e5dbb2",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-aggiorna": {
+    "impronta": "15bf65975449f08d2c7501f731df87de695573d850f7b3fbaba8af678d878496",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-elimina": {
+    "impronta": "c7d3446a30f252f21598543e91174888272d4627fa6da75bfc03f5ffb4ae9820",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-transazione": {
+    "impronta": "3cd41664ed5567d68d325df31c9fb34551d4336db42c2ab8e693f314cab5fe21",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-errore": {
+    "impronta": "a3d75338fff3603c0d7bdb8c4995cc62fa2c9298c4969026f72fbf3e8600b8ee",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-pool": {
+    "impronta": "0578854177d26f90ea1b0a8ff74adc6f16189b5716fe755355fed64d4c186e28",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.go-chiudi": {
+    "impronta": "949d9c9de22305645688ed81fe7d018dbd76b80e8ab5a1a6ba854778bd70d156",
+    "stato": "compilato",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-apri": {
+    "impronta": "afadf2f884d8dba586f5adc388c77b3dfd7a4171537a6c32d7775c3f4117a964",
+    "stato": "eseguito",
+    "uscita": "SQLite 3.46.0",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-crea-tabella": {
+    "impronta": "f4efcd2d59d1d22377f2b7db2f83f56ae07adf723928149e2727a96ac0106228",
+    "stato": "eseguito",
+    "uscita": "tabella pronta",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-inserisci": {
+    "impronta": "700e9496a53904433697ae528d91461705c2dcaabba1570b163da824a0faf759",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-tutte": {
+    "impronta": "06e893bf22304c3db822b9fd7cabef79a6e6a3e57c047529e8221c6bd00af2df",
+    "stato": "eseguito",
+    "uscita": "Anna (Roma)\nDavide (Roma)\nElena (Bologna)\nGiulia (Torino)\nLuca (Milano)\nMarco (Milano)\nPaolo (Napoli)\nSara ()",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-per-id": {
+    "impronta": "16c18fcd6ab390247a0f5922145da53784f7ad292a2972d4e7fe5fe29433fb8d",
+    "stato": "eseguito",
+    "uscita": "non trovato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-aggiorna": {
+    "impronta": "463e3a6a265a343386b08056c8e998200d4041c47e702662ff979401008c416c",
+    "stato": "eseguito",
+    "uscita": "modificate: 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-elimina": {
+    "impronta": "96b2183309c78facb4ed1cb3000960b6092183d081f4a7672d7a1545f4563ecb",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-transazione": {
+    "impronta": "bd372bd420dd3250be63bc49cb3008b1ae639e3f44914bcea05e495fd42dc2f8",
+    "stato": "eseguito",
+    "uscita": "confermato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-errore": {
+    "impronta": "3860608920d292762c8155c8601e4cf531bde49a3f8290ff04e737105e7273f5",
+    "stato": "eseguito",
+    "uscita": "nome già presente",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.rust-chiudi": {
+    "impronta": "ef17db4d09c78c40de215138abb7c5f22fcb184e2a3bb79ce562cacd9d044caf",
+    "stato": "eseguito",
+    "uscita": "chiusa",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-apri": {
+    "impronta": "f0e91215ecbb8dc93e239f51c70aab996596d2b94b4f7c0a6e5ff8d2de2629e0",
+    "stato": "eseguito",
+    "uscita": "SQLite 3 aperto",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-crea-tabella": {
+    "impronta": "34196d7b0284e1c2e38a4deb43476b98bfeb19fe51b98f7a09f5fb29aba1ccd4",
+    "stato": "eseguito",
+    "uscita": "tabella creata",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-inserisci": {
+    "impronta": "0119b8dda6131aeb475a61986f49910d3da2dd0d85832ac892547c1f028af06d",
+    "stato": "eseguito",
+    "uscita": "id nuovo: 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-tutte": {
+    "impronta": "466cf24c7bc9215c5a2b7d69a5dde1c732890fddfa994e24e080de129d92ed6a",
+    "stato": "eseguito",
+    "uscita": "Anna (Roma)\nGiulia (Torino)\nMarco (Milano)",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-per-id": {
+    "impronta": "45ee001f66949182ba89a08c1fd241ecd34ee6f9cf09cc9aa60d40f8298e6e63",
+    "stato": "eseguito",
+    "uscita": "2: Marco\n99: non trovato",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-aggiorna": {
+    "impronta": "0660c50d755f56e5a0fe64f94861391b41894803ae056e653a2e874c7ee6436f",
+    "stato": "eseguito",
+    "uscita": "modificate: 1\nmodificate: 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-elimina": {
+    "impronta": "7f6395d7a22d4498123a5b5d0e18d0c985919de46106d6d3fca321758ff3d4a1",
+    "stato": "eseguito",
+    "uscita": "eliminate: 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-transazione": {
+    "impronta": "1d9f7dddb2765722661c4a2dd9660e335ccacaab54fa721bc8c7944c6df817ab",
+    "stato": "eseguito",
+    "uscita": "contatti: 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-errore": {
+    "impronta": "9dcb8656dba44b04f9292f5fbfb162fce3d3743209a447ccf21326758333281c",
+    "stato": "eseguito",
+    "uscita": "19 2067\nUNIQUE constraint failed: contatti.nome",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.c-chiudi": {
+    "impronta": "67d185019e03a85cedb12c90d39ea2fd534afec28d91c75a3caecf0e889851ad",
+    "stato": "eseguito",
+    "uscita": "close con statement aperto: 5\nclose dopo finalize: 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cpp-apri": {
+    "impronta": "b5c696431042fe39a112125f39702ee987212f1dfab50f8f529b2858f8d284c0",
+    "stato": "eseguito",
+    "uscita": "database aperto, si chiude da solo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.cpp-tutte": {
+    "impronta": "325dfe00c96699a8815978e8113fabbbd50b1f927c23444e6d2955102589cf18",
+    "stato": "eseguito",
+    "uscita": "Anna\nMarco",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-injection": {
+    "impronta": "3cae480baf60d65630552bbeb9a9bed6e2f3b38e575db35d723bf5ac516c45fb",
+    "stato": "eseguito",
+    "uscita": "SELECT nome FROM contatti WHERE nome = 'x' OR '1'='1'\n3 righe restituite",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-parametri": {
+    "impronta": "e1821a6586d121e3ca53bd238906ca20192882b66d44b0978641b83c3049d350",
+    "stato": "eseguito",
+    "uscita": "0 righe restituite\n1 riga per Anna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-nomi": {
+    "impronta": "00c3e65d0cd2c6df234b48509bc7274ee03bf61559763248563a4a1a2b5f8a85",
+    "stato": "eseguito",
+    "uscita": "citta -> ORDER BY citta\ncitta; DROP TABLE contatti -> ORDER BY nome",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-lista-in": {
+    "impronta": "eae97e7aad4f4f477b3bdbc42425e542f5c485c7709d2c5399689c394174e201",
+    "stato": "eseguito",
+    "uscita": "[ 'Anna', 'Giulia', 'Luca' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-segreti": {
+    "impronta": "bdba7009badab1e1cd7fec85a13606d51e1040b7b1fdaeb50028ac5149ece477",
+    "stato": "eseguito",
+    "uscita": "mi collego a postgres://rubrica:***@localhost:5432/rubrica",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-versione": {
+    "impronta": "3a66aa1b54bf449c6babbcc551d7aaadfb6b460688a200effd47dfd848fea54e",
+    "stato": "eseguito",
+    "uscita": "prima: 0\ndopo: 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-migrazioni": {
+    "impronta": "b6b8711ba10bfc1a9c5881bacf88d4a4247db4415c0e6d4db3b72330099e57eb",
+    "stato": "eseguito",
+    "uscita": "3 migrazioni applicate",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-pool": {
+    "impronta": "a30e2182bb1913d18231ff957a9570b9ca35d44ee303de9e54a2f36ff3a90bd1",
+    "stato": "eseguito",
+    "uscita": "connessioni aperte al massimo: 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "dbcodice.sicurezza-chiudere": {
+    "impronta": "08766ac9215278e6c428daae8e3731f9618a0ab82a0a28eed1addac587c4a00c",
+    "stato": "eseguito",
+    "uscita": "errore: 42P01\nconnessioni libere: 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  }
+}

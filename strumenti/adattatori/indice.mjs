@@ -1,0 +1,103 @@
+// Quale adattatore prova un esempio, in base alla lingua del blocco e al catalogo.
+//
+//   python                          → python.mjs   (python -I -X utf8)
+//   js        esegui                → js.mjs       (node, modulo ES)
+//             esegui + browser (*)  → browser.mjs  (Chromium con Playwright)
+//             compila, o cataloghi electron/tauri → ts.mjs (controllo dei tipi in JavaScript)
+//             sintassi              → js.mjs       (node --check)
+//   ts tsx jsx                      → ts.mjs       (tsc --strict in lotto, poi node o renderToString)
+//   html css                        → browser.mjs
+//   c / cpp                         → c.mjs / cpp.mjs (gcc / g++)
+//   csharp                          → csharp.mjs   (dotnet run voce.cs)
+//   java                            → java.mjs     (java Voce.java)
+//   go                              → go.mjs       (go run)
+//   rust                            → rust.mjs     (rustc; cargo per tokio, axum, tauri e crate esterni)
+//   sql                             → sql.mjs      (SQLite e/o PostgreSQL 18, MariaDB per mysql)
+//   bash                            → bash.mjs     (Git Bash; catalogo git → git.mjs)
+//   powershell / cmd                → powershell.mjs / cmd.mjs
+//   cmake                           → cmake.mjs
+//   json yaml toml xml              → dati.mjs
+//   mongo                           → mongo.mjs    (sintassi JavaScript della shell)
+//   altre (redis http dockerfile make kotlin swift php dart cypher ini text) → nessuno: come «doc»
+//
+// Cataloghi dei framework (regole per gli autori: _lavoro/PROVE-FRAMEWORK.md):
+//   tailwind  html css js   → tailwind.mjs (compila Tailwind v4, classi senza CSS = errore, browser)
+//   htmx      html js       → htmx.mjs     (htmx.min.js nella pagina, server finto dai prepara)
+//   threejs   js            → come js (Node o browser con mappa di import per `three`), compila → tipi
+//   qt        cpp           → qt.mjs       (CMake + Ninja + MinGW di Qt, offscreen)
+//   ftxui     cpp           → ftxui.mjs    (g++ con le librerie di FTXUI)
+//   slint     rust          → slint.mjs    (cargo, pacchetto prove-slint, piattaforma senza finestre)
+//   pyside, tkinter: python.mjs con il preludio senza finestre · aspnet: csharp.mjs
+//
+// (*) va nel browser un esempio js del catalogo dom, oppure con un blocco `html prepara` o
+//     `css prepara`, oppure che usa document, window, localStorage, sessionStorage,
+//     indexedDB, customElements, HTMLElement, requestAnimationFrame o alert (commenti esclusi).
+
+const MODULI = {
+  python: './python.mjs', js: './js.mjs', tipi: './ts.mjs', browser: './browser.mjs',
+  c: './c.mjs', cpp: './cpp.mjs', csharp: './csharp.mjs', java: './java.mjs', go: './go.mjs',
+  rust: './rust.mjs', sql: './sql.mjs', bash: './bash.mjs', git: './git.mjs',
+  powershell: './powershell.mjs', cmd: './cmd.mjs', cmake: './cmake.mjs', dati: './dati.mjs', mongo: './mongo.mjs',
+  tailwind: './tailwind.mjs', htmx: './htmx.mjs', qt: './qt.mjs', ftxui: './ftxui.mjs', slint: './slint.mjs',
+}
+// cataloghi le cui pagine (html, css, js) hanno un adattatore proprio
+const PAGINE = { tailwind: 'tailwind', htmx: 'htmx' }
+
+const BROWSER = /\b(document|window|localStorage|sessionStorage|indexedDB|customElements|HTMLElement|requestAnimationFrame|alert)\b/
+const senzaCommenti = (t) => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:'"`])\/\/.*$/gm, '$1')
+
+export function vaNelBrowser(el) {
+  return el.catalogo === 'dom' || el.prepara.some((p) => p.lingua === 'html' || p.lingua === 'css') || BROWSER.test(senzaCommenti(el.testo))
+}
+
+export function scegli(el) {
+  switch (el.lingua) {
+    case 'python': return 'python'
+    case 'js':
+      if (PAGINE[el.catalogo] && el.prova !== 'sintassi') return PAGINE[el.catalogo]
+      if (el.catalogo === 'electron' || el.catalogo === 'tauri' || el.prova === 'compila') return 'tipi'
+      if (el.prova === 'sintassi') return 'js'
+      return vaNelBrowser(el) ? 'browser' : 'js'
+    case 'ts': case 'tsx': case 'jsx': return 'tipi'
+    case 'html': case 'css': return PAGINE[el.catalogo] ?? 'browser'
+    case 'c': return 'c'
+    case 'cpp': return el.catalogo === 'qt' ? 'qt' : el.catalogo === 'ftxui' ? 'ftxui' : 'cpp'
+    case 'csharp': return 'csharp'
+    case 'java': return 'java'
+    case 'go': return 'go'
+    case 'rust': return el.catalogo === 'slint' ? 'slint' : 'rust'
+    case 'sql': return 'sql'
+    case 'bash': return el.catalogo === 'git' ? 'git' : 'bash'
+    case 'powershell': return 'powershell'
+    case 'cmd': return 'cmd'
+    case 'cmake': return 'cmake'
+    case 'json': case 'yaml': case 'toml': case 'xml': return 'dati'
+    case 'mongo': return 'mongo'
+    default: return null
+  }
+}
+
+const caricati = new Map()
+export const nonCaricati = new Map() // nome → motivo (modulo mancante o rotto)
+
+// Carica un adattatore solo quando serve. Se il modulo manca o non si carica restituisce null:
+// gli esempi di quella lingua finiscono fra i «senza prova» e gli altri vengono provati lo stesso.
+export async function carica(nome) {
+  if (!MODULI[nome]) throw new Error(`Adattatore sconosciuto «${nome}»`)
+  if (nonCaricati.has(nome)) return null
+  if (!caricati.has(nome)) {
+    try {
+      caricati.set(nome, (await import(MODULI[nome])).default)
+    } catch (e) {
+      nonCaricati.set(nome, e.code === 'ERR_MODULE_NOT_FOUND' ? `manca ${MODULI[nome].slice(2)}` : e.message.split('\n')[0])
+      return null
+    }
+  }
+  return caricati.get(nome)
+}
+
+export async function chiudiTutti() {
+  for (const ad of caricati.values()) if (ad.chiudi) try { await ad.chiudi() } catch {}
+}
+
+export const nomiAdattatori = Object.keys(MODULI)

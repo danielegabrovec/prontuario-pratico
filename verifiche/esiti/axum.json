@@ -1,0 +1,938 @@
+{
+  "axum.ricetta-crud": {
+    "impronta": "8f3a3240c829a1c75752fc65e425200cdbd81ca8ee73607a0c57d5da7a712918",
+    "stato": "eseguito",
+    "uscita": "POST /contatti -> 201 {\"id\":1,\"nome\":\"Anna Bianchi\",\"citta\":\"Roma\"}\nGET /contatti -> 200 [{\"id\":1,\"nome\":\"Anna Bianchi\",\"citta\":\"Roma\"}]\nPUT /contatti/1 -> 200 {\"id\":1,\"nome\":\"Anna Bianchi\",\"citta\":\"Torino\"}\nDELETE /contatti/1 -> 204\nGET /contatti/1 -> 404",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-parametro": {
+    "impronta": "b5ec520d4fa5feae95377bf8ebf292fa8384388341f3ed65a9334dd6c1642efa",
+    "stato": "eseguito",
+    "uscita": "/contatti/2 -> 200 {\"id\":2,\"nome\":\"Marco Conti\",\"citta\":\"Milano\"}\n/contatti/99 -> 404 {\"errore\":\"contatto 99 non trovato\"}\n/contatti/abc -> 400 Invalid URL: Cannot parse `abc` to a `u32`",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-query": {
+    "impronta": "8f17e97492a12bdf17e44a3dfd1f88055e98e96cf8e36909e839aef0fde2022c",
+    "stato": "eseguito",
+    "uscita": "/contatti -> 200 [\"Anna Bianchi\",\"Marco Conti\",\"Giulia Amato\"]\n/contatti?citta=Roma -> 200 [\"Anna Bianchi\",\"Davide Marini\"]\n/contatti?pagina=3&per_pagina=3 -> 200 [\"Elena Costa\",\"Davide Marini\"]\n/contatti?pagina=x -> 400 Failed to deserialize query string: pagina: invalid digit found in string",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-errori": {
+    "impronta": "638aba30a814576cbf1924e1fa77cad11ae260c21dfbe87b0bd77dfcb61ca506",
+    "stato": "eseguito",
+    "uscita": "/contatti/1 -> 200 {\"id\":1,\"nome\":\"Anna Bianchi\"}\n/contatti/7 -> 404 {\"errore\":\"contatto 7 non trovato\"}\n/contatti/xyz -> 400 {\"errore\":\"numero non valido: invalid digit found in string\"}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-cors": {
+    "impronta": "40a968e7ccee22165a001b4d36489eb3dbbbeea707404373e93778a9e379f531",
+    "stato": "eseguito",
+    "uscita": "verifica: 200 OK\norigine: \"https://rubrica.example.com\"\nmetodi: \"GET,POST\"\nsito estraneo: false",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-statici": {
+    "impronta": "7c59df9e2cedf36a5673aeb40be53f183ea4c326801bb1d256b188c1bf68177b",
+    "stato": "eseguito",
+    "uscita": "/ -> 200 text/html 16 byte\n/stile.css -> 200 text/css 18 byte\n/api/contatti -> 200 application/json 16 byte\n/manca.png -> 404 - 0 byte",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-salute": {
+    "impronta": "b5ae70c05a1d3e6b2598f799ecde62e63ef633f841fb65164f220a3692059ae3",
+    "stato": "eseguito",
+    "uscita": "/salute -> 200 {\"stato\":\"ok\"}\n/pronto -> 503 {\"pronto\":false}\n/pronto -> 200 {\"pronto\":true}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-server-reale": {
+    "impronta": "6ca55ee82f93fafe15232578bf1196adf8b7ad6eb80df1e4aa4ec899f518bb99",
+    "stato": "eseguito",
+    "uscita": "HTTP/1.1 200 OK {\"stato\":\"ok\"}\nHTTP/1.1 201 Created {\"nome\":\"Elena Costa\"}\nserver chiuso",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-token": {
+    "impronta": "97c3450d6e0e1c586fa1e41886dddb8115166fc4a066f0ad69d7d0293f8fb841",
+    "stato": "eseguito",
+    "uscita": "/pubblico [] -> 200 ciao\n/contatti [] -> 401 {\"errore\":\"token mancante o non valido\"}\n/contatti [Bearer sbagliato] -> 401 {\"errore\":\"token mancante o non valido\"}\n/contatti [Bearer segreto123] -> 200 [\"Anna Bianchi\",\"Marco Conti\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-log": {
+    "impronta": "760945f202d70e6abba2287b2e5ce3868bb3bbc027545b775d7e6f3bc63e8c3a",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200\nintestazione presente: true\nGET /manca -> 404\nintestazione presente: true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-limite-corpo": {
+    "impronta": "ea1c954a9ab22394acbdfcc751918b974e8b6a4e37e38af8a2357fcbcbc38815",
+    "stato": "eseguito",
+    "uscita": "nota di 10 caratteri\n10 byte -> 201 Created\n200 byte -> 413 Payload Too Large",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-versioni": {
+    "impronta": "c70719a0e3598326eac35908b75921b9c526b46e5937c77a516cfbcda8cffd89",
+    "stato": "eseguito",
+    "uscita": "/api/v1/contatti -> 200 [\"Anna Bianchi\"]\n/api/v2/contatti -> 200 {\"contatti\":[{\"citta\":\"Roma\",\"nome\":\"Anna Bianchi\"}],\"totale\":1}\n/api/v3/contatti -> 404",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-form": {
+    "impronta": "8dc684a504378f19e2397fc65df1499ad79b3e71fa6413066819717012a968fd",
+    "stato": "eseguito",
+    "uscita": "POST Marco+Conti -> 303 verso \"/\"\nPOST Sara+%3CBruni%3E -> 303 verso \"/\"\n<h1>Rubrica</h1><ul><li>Marco Conti</li><li>Sara &lt;Bruni&gt;</li>",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ricetta-ctrlc": {
+    "impronta": "27283cb36049a8b4449ded2b66018d5d57ad946fe3f09e23f208a33ad08642c5",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.cargo-dipendenze": {
+    "impronta": "715aa004a0408014759c3de1f22399a60f998fbf59875a2ec075fe63a21f2928",
+    "stato": "sintassi",
+    "strumento": "smol-toml 1.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "axum.router-minimo": {
+    "impronta": "733a81500f93bfa1079b5754b1bd6a866fdd18b705cac0e42afe603c5b712124",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.serve-prova": {
+    "impronta": "e58aa690ee24ec472ba1a46249f93c916eb3d4cea4f7ec5a76ea2ac955668a5e",
+    "stato": "eseguito",
+    "uscita": "Rubrica attiva",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.indirizzo-porta": {
+    "impronta": "ad93a6ed24f3fb107484e3f1fa6b1fbf9a4785e7af9f0e871f631792e65ec716",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.main-async": {
+    "impronta": "62cc8ad6d55102f002025187b3fa448ce0745eccf627c865ed14b057aeff3aad",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.arresto-ordinato": {
+    "impronta": "846f4e7554a2beac16c672448a5283c82007e51dbfe36cfcab70fceff451c45f",
+    "stato": "eseguito",
+    "uscita": "server chiuso",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.avvio-tracing": {
+    "impronta": "545316ed0f601145a875fda2598f04f728847265c3c39d4c00ab8dce365d58cf",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-metodi": {
+    "impronta": "f17ffeab673e84cdcacd92ac9f708a7a57e2eedc72760f647511e4adc4455525",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-stesso-percorso": {
+    "impronta": "3e8019e8f8056a1a93f25d1ddef72d224aa8bf671ca18e90df7265e8ec2793dd",
+    "stato": "eseguito",
+    "uscita": "POST 200 OK\nDELETE 405 Method Not Allowed",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-parametro": {
+    "impronta": "2b4ebc468220432a5b2388559d1af8cea4af913df8dd387ec26d5a5e08c769ef",
+    "stato": "eseguito",
+    "uscita": "200 OK\n400 Bad Request",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-parametri-tupla": {
+    "impronta": "d471bec6fdd315632ebbd1075d9785b56de72699bd98d10adc37321bb5c05663",
+    "stato": "eseguito",
+    "uscita": "città Roma, contatto 3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-wildcard": {
+    "impronta": "0ff2c7dd172b1ffed4fb014e55c9e8af73fe5f5522e5dc2bf59f76a5b4e04fa7",
+    "stato": "eseguito",
+    "uscita": "richiesto: foto/anna.png",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotte-nest": {
+    "impronta": "09d07887e1ca3eae0b5169dc34d95fffb333734efb122a1d400720b7890d7110",
+    "stato": "eseguito",
+    "uscita": "/contatti 200 OK\n/contatti/7 200 OK\n/7 404 Not Found",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotte-merge": {
+    "impronta": "473c2bb62cbeb0531b502fe59d8858666d4187d4f0702f5c6f863e996f3cdf46",
+    "stato": "eseguito",
+    "uscita": "200 OK\n200 OK",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-fallback": {
+    "impronta": "135a14ff038c8105a37e9045acf48a84bd49ec3032f498848d81dad0fe1ef890",
+    "stato": "eseguito",
+    "uscita": "404 Not Found",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-405": {
+    "impronta": "98268c9dec8d35c5057cd6aee3faaf52c08adcf303d33c89a4007474447493f1",
+    "stato": "eseguito",
+    "uscita": "405 Method Not Allowed",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.rotta-qualsiasi-metodo": {
+    "impronta": "3f75acf73fc7de078ffcc81edbbf8d4133d22a5b8b70ec4d57893611eee2bd2b",
+    "stato": "eseguito",
+    "uscita": "200 OK\n405 Method Not Allowed",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-path": {
+    "impronta": "cd9a77ee69de9f7d7262fdf6e80183edeb6c9cbb75c7cfeeadcf395b3048df5c",
+    "stato": "eseguito",
+    "uscita": "Roma 3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-query": {
+    "impronta": "5bf4ce77863b641df6cb5cfc8e43a23fe56e5a470d83586b309953b006671311",
+    "stato": "eseguito",
+    "uscita": "Some(\"Roma\") None",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-json": {
+    "impronta": "082136209f142936ca1d955123d6056fef3a0294378f960d7feca03b04d19c63",
+    "stato": "eseguito",
+    "uscita": "nuovo: Anna Bianchi",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-form": {
+    "impronta": "c05cd69174f26616b95814308ed5de2d15a4670d2fe69eeee21fb37ca8f342d2",
+    "stato": "eseguito",
+    "uscita": "Marco Conti da Milano",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-state": {
+    "impronta": "f03ee20168f46760fa01b09ccad70e68d21c24b05eccd8c14bc9eb4b6529fff5",
+    "stato": "eseguito",
+    "uscita": "rubrica di Anna",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-headermap": {
+    "impronta": "7d52b829e65b63f692addf4b8194ccba94ccad3b88339d3569bc2f35af3deb46",
+    "stato": "eseguito",
+    "uscita": "prova/1.0",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-typedheader": {
+    "impronta": "f34f6d94a19f9262c40a31cea4efbe63fe821d37917a92c74693b8f98e26a879",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-extension": {
+    "impronta": "05d9de0339241c2ffe5208933b94b740c9a5915171908507b3658856de3d034d",
+    "stato": "eseguito",
+    "uscita": "versione 1.2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-ordine": {
+    "impronta": "d8bb75bc1050aa2893738f1ce40b50364715620b36def6185b90b8d621f59ca8",
+    "stato": "eseguito",
+    "uscita": "contatto 7: {\"citta\":\"Roma\"}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-option": {
+    "impronta": "4fc68755bf0f5d29ded3723f48d71379dbf9b0cd57b64a4fbb0b83186ad67c3d",
+    "stato": "eseguito",
+    "uscita": "nessun filtro",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-result": {
+    "impronta": "e35ef3560015013c41b850400dad8001d455598c60f07c15067277930095eb47",
+    "stato": "eseguito",
+    "uscita": "rifiutato: 400 Bad Request",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-personalizzato": {
+    "impronta": "461175ca67892cbbbcae2213d7daf5b92b54f7fc0bfc7f25a8ef02646e480b40",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-connectinfo": {
+    "impronta": "a9efbf52ceaf8454518682878866142912befca2c6cf6ff03ecdbd6febfa8cf5",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-corpo-testo": {
+    "impronta": "59b78e09a6a4bd0175da2d35b3204d4fc76c69b389901573f5b5689502ece647",
+    "stato": "eseguito",
+    "uscita": "22 caratteri",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.estr-matchedpath": {
+    "impronta": "eb550cb79192007d3f13836e71d715377727c11f3cdac3069f0ed3d005a99f95",
+    "stato": "eseguito",
+    "uscita": "rotta: /contatti/{id}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-testo": {
+    "impronta": "bb65ffb02f49d59b192552fd2ddcf03b4c5f3dd29f5841e7272832dbfa1c1172",
+    "stato": "eseguito",
+    "uscita": "200 OK \"text/plain; charset=utf-8\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-html": {
+    "impronta": "50b5da4cf2fab3f32299b7c02df315bf6c3865070b82aa3b3f3499468b375a7b",
+    "stato": "eseguito",
+    "uscita": "\"text/html; charset=utf-8\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-json": {
+    "impronta": "d7e8ef3449f653450e57c85ad011cc2f740e348d7fa513a96cb5daa94fe478e3",
+    "stato": "eseguito",
+    "uscita": "{\"id\":1,\"nome\":\"Anna Bianchi\"}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-stato-json": {
+    "impronta": "ea95f8f5e74457580d8a6842c9f7c3542082b32c8dcc3daf08e9a549109fc878",
+    "stato": "eseguito",
+    "uscita": "201 Created {\"id\":9}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-senza-corpo": {
+    "impronta": "804551b568e55a64e3de63e4fb4ec735dd8c066c193434299f6bf47bb1588c08",
+    "stato": "eseguito",
+    "uscita": "204 No Content",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-intestazioni": {
+    "impronta": "c6934bb14be1887a1395b8ad488a156fc7ccae69d98a3b1d5039cd34c1ece2cc",
+    "stato": "eseguito",
+    "uscita": "\"text/csv\" \"no-store\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-redirect": {
+    "impronta": "a897ea786f0cda04ccab738c2f44c7e70ebfa390264f880cd81cf6176c472456",
+    "stato": "eseguito",
+    "uscita": "308 Permanent Redirect \"/contatti\"\n303 See Other \"/grazie\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-into-response": {
+    "impronta": "3efe47f47b21765b75f5d51c25f6a934a854ab848b20556d5c39dc050389e38c",
+    "stato": "eseguito",
+    "uscita": "201 Created",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-builder": {
+    "impronta": "de8667818c0fb75922fc1b934242f98dc955c5da1bcd0fdd0561b6f002293105",
+    "stato": "eseguito",
+    "uscita": "202 Accepted \"text/plain\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-scarica": {
+    "impronta": "2c5d21d86d83b25c22a0720b72471a17c57e454b304974a5bb797c996a0e9905",
+    "stato": "eseguito",
+    "uscita": "attachment; filename=\"rubrica.csv\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.risp-stream": {
+    "impronta": "78f708e96eb016b9397a71bffff59625504f841e22aa9c0e3c44deda26045f20",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-with-state": {
+    "impronta": "ba32843c6685f07692f6b97504ab1f8f203d8e4aeebe11d20893956a91503220",
+    "stato": "eseguito",
+    "uscita": "Rubrica",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-arc": {
+    "impronta": "1603f8dff219ed6e36832de7b63a4a13be734f4bdc0422ac1462988e79e30142",
+    "stato": "eseguito",
+    "uscita": "Rubrica (max 8)",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-mutex": {
+    "impronta": "8f00812de628842064c0123c477ee92ed57e53bae6966107f9ad990639dc872a",
+    "stato": "eseguito",
+    "uscita": "1 contatti\n2 contatti",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-mutex-tokio": {
+    "impronta": "26c8f885fe58f8029a27dd382404d689568aca2d7bb8b41649f8227b3b6c63c9",
+    "stato": "eseguito",
+    "uscita": "valore 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-rwlock": {
+    "impronta": "5ffcfa5ff56e3853e7f23d2b21acbf1e872e97564a83e9db5dc157cda0090e4b",
+    "stato": "eseguito",
+    "uscita": "Some(\"333 000 0101\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-atomico": {
+    "impronta": "0b26d32455b68431728e75e015c5b045511a2bdf2517048aba554fe73575e662",
+    "stato": "eseguito",
+    "uscita": "visite: 3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-fromref": {
+    "impronta": "49c54fdbc3e35838758a4bff2545bd6517b9a95c6d168f72e0516f92873287ca",
+    "stato": "eseguito",
+    "uscita": "Rubrica",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-fromref-derive": {
+    "impronta": "2ca84e898e7780390e0c463466f95e780e39a83bf2d26839c1eb82bcf18219d7",
+    "stato": "eseguito",
+    "uscita": "Rubrica 8",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stato-router-modulo": {
+    "impronta": "f003080a2e4084712410540a3dcd02a4059396bea0dec31c4fb1ebec7b5038fe",
+    "stato": "eseguito",
+    "uscita": "rubrica Anna",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-apperror": {
+    "impronta": "f8bba7974aa6ce75bb40e639e66fb798e81bf2f7715a09acc85aebe3d62a973a",
+    "stato": "eseguito",
+    "uscita": "404 Not Found",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-from": {
+    "impronta": "c6a5fec86436aa2cee7e97e2d43ebb2058ff8e47eb610382a19434e8ab66098e",
+    "stato": "eseguito",
+    "uscita": "400 Bad Request",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-non-trovato": {
+    "impronta": "7a56b734303147d092d2a59dfdd4cec4adef9b5b44a55cd005f5f7331242ab7d",
+    "stato": "eseguito",
+    "uscita": "Ok(Json(\"Anna Bianchi\"))\nErr(404)",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-tupla": {
+    "impronta": "c7e0f4588b4eb34a67cd5caed0af9a49822faa20bcf2e97b6725dbf5ffd6f120",
+    "stato": "eseguito",
+    "uscita": "Err((404, \"contatto 9 non trovato\"))",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-fallback-404": {
+    "impronta": "7b79ba5a6dc3abfc0aea832db2ab18be33b3a0be72871d2d247a55cf4d162c35",
+    "stato": "eseguito",
+    "uscita": "{\"errore\":\"non trovato\",\"percorso\":\"/manca\"}",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-rifiuto-json": {
+    "impronta": "9cc28e5c1ea389e3659e813c66b3fd5ebcec883035b8c1f4f631a925173d455c",
+    "stato": "eseguito",
+    "uscita": "(400, \"JSON scritto male\")\n(422, \"tipo o campi sbagliati\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-rifiuto-derive": {
+    "impronta": "f060c0b9257e0e60e322786cec6af83952e6f859876d7135a5c5c65c461c4fc3",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-thiserror": {
+    "impronta": "328ceea247f04a8e041a6c0b9c5df861c2566fbfb7e305c710a09fb5d2401664",
+    "stato": "eseguito",
+    "uscita": "numero non valido: invalid digit found in string",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.err-handle-error": {
+    "impronta": "abea5e9608eece00941c0a3b447e4b7cfd05716e9c3307a23241e6ea115d6e58",
+    "stato": "eseguito",
+    "uscita": "408 Request Timeout",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-from-fn": {
+    "impronta": "9508444ce8793582f00b9bd2cb3178e70f3a1fa392f6172625e311745bb8518a",
+    "stato": "eseguito",
+    "uscita": "GET /contatti",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-from-fn-stato": {
+    "impronta": "c5dc4dae6433481ad1904d06a9dcbc3f2e23cefe9102e95bbd6aa1b149d4911a",
+    "stato": "eseguito",
+    "uscita": "richieste: 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-layer": {
+    "impronta": "293ee3303d884616fda137f4c43ec5a4b175cdf5d749c070c198257e9b6a33a3",
+    "stato": "eseguito",
+    "uscita": "/a true\n/b false",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-route-layer": {
+    "impronta": "a0de5133006f1b62755b1f185c0a8ec9e84dfd681d0ae7e03b240c0372911afb",
+    "stato": "eseguito",
+    "uscita": "/privato 401 Unauthorized\n/manca 404 Not Found",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-servicebuilder": {
+    "impronta": "348b2129ce926d524ca86f552a714be806efe628d7a36d29921567af7fa39d01",
+    "stato": "eseguito",
+    "uscita": "primo\nsecondo\ngestore",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-extensions": {
+    "impronta": "3a0ee80757f76ec1d35614f01f3a594c869a8d8459b7e2af329bada283d0102f",
+    "stato": "eseguito",
+    "uscita": "utente Anna Bianchi",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-intestazione-risposta": {
+    "impronta": "508b813334ee7b391e9037c1f4eb6696fa32a429c424efa0d3c8e195c0073bd7",
+    "stato": "eseguito",
+    "uscita": "\"no-store\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-trace": {
+    "impronta": "6dff6467e52b7f02fb1fb9c9d69c11fe5ccc2242bd9bb46123a736bec8643ed4",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-cors": {
+    "impronta": "7b16612bac44d0cdf01eb65bc306fb90f9969b940680d04e05d5614fb9b2390d",
+    "stato": "eseguito",
+    "uscita": "\"https://rubrica.example.com\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-timeout": {
+    "impronta": "d62bb05dbb71ef3c609f5da717f8ae066e52bb0489a1f9904cf9708b2059d114",
+    "stato": "eseguito",
+    "uscita": "408 Request Timeout",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.mw-compressione": {
+    "impronta": "c44756b54f585c5c7a715cacf6a24f17fd0f7ac5ed9004bbe0d0691be81b8db7",
+    "stato": "eseguito",
+    "uscita": "\"gzip\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stat-servedir": {
+    "impronta": "8aca253adddf688ade660b60644c9a36f70aff531e9481414315ff09710101ed",
+    "stato": "eseguito",
+    "uscita": "200 OK \"text/css\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stat-nest-service": {
+    "impronta": "5e96c8e42aa818602d61ea5f8051bfcce5860f5acec533532627dd970b7969dc",
+    "stato": "eseguito",
+    "uscita": "200 OK",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stat-servefile": {
+    "impronta": "f9bdb072c1526ef5b749e98bda3e1ba447b4e59545ab9966a1b94e320b6860be",
+    "stato": "eseguito",
+    "uscita": "200 OK \"text/html\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stat-spa": {
+    "impronta": "29f907dba061549f0d4af0a3e2d7aefe295b574dd36a9a7216dcd411fa5383ec",
+    "stato": "eseguito",
+    "uscita": "200 OK <h1>App</h1>",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.stat-precompresso": {
+    "impronta": "ff6699b1c5e21bedb7a9919dc521ce429394d4425aebb1d649bf64fdf29e84b5",
+    "stato": "eseguito",
+    "uscita": "\"gzip\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-pool-sqlx": {
+    "impronta": "0841f4075f9154f553c6acf4e8044827c015d4bd4104f954ceafd41247d51bb3",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-query-sqlx": {
+    "impronta": "fa39a806f9d8feed1b41940eb5e903413dfd2ae44fc697b4e5c232aa0e9ae922",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Contatto` is never constructed\n --> voce.rs:4:8\n  |\n4 | struct Contatto {\n  |        ^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `mostra` is never used\n  --> voce.rs:8:10\n   |\n 8 | async fn mostra(State(pool): State<SqlitePool>, Path(id): Path<i64>) -> Result<Json<Contatto>, StatusCode> {\n   |          ^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-insert-sqlx": {
+    "impronta": "0d7f60c3adc703873a25888bf887827f55331b24193d91941e9766ffdfb02ab8",
+    "stato": "compilato",
+    "avvisi": "warning: struct `NuovoContatto` is never constructed\n --> voce.rs:5:8\n  |\n5 | struct NuovoContatto {\n  |        ^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `crea` is never used\n  --> voce.rs:8:10\n   |\n 8 | async fn crea(State(pool): State<SqlitePool>, Json(dati): Json<NuovoContatto>) -> Result<(StatusCode, Json<i64>), StatusCode> {\n   |          ^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-transazione-sqlx": {
+    "impronta": "98fe309c8131fc13770fcde92895a30035f6e592603e49d71b1c06f02c304c32",
+    "stato": "compilato",
+    "avvisi": "warning: function `sposta_in_gruppo` is never used\n --> voce.rs:2:10\n  |\n2 | async fn sposta_in_gruppo(pool: &SqlitePool, contatto: i64, gruppo: &str) -> Result<(), sqlx::Error> {\n  |          ^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-migrazioni-sqlx": {
+    "impronta": "8a5022bae64751e07ea95769cd5fb77eff7e0bd9f93bda8d5954f3298bb2d3bc",
+    "stato": "eseguito",
+    "uscita": "database pronto",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-rusqlite-blocking": {
+    "impronta": "6270ac9eb2542b149abb71631b50cbfca69fa39351e9ff7d26f70da361963d32",
+    "stato": "compilato",
+    "avvisi": "warning: function `conta` is never used\n --> voce.rs:4:10\n  |\n4 | async fn conta(State(db): State<Arc<Mutex<Connection>>>) -> Result<String, StatusCode> {\n  |          ^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-rusqlite-query": {
+    "impronta": "848c06d3833a2ac03f27468d18bc6ee34a3b1c3510faab62e0f92d64dead2e21",
+    "stato": "eseguito",
+    "uscita": "[\"Anna\", \"Davide\"]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-spawn-blocking": {
+    "impronta": "a77262b04e4d4247e6aad790bb7780f849fe6965fb640bddf8c9fe008a3fed3b",
+    "stato": "eseguito",
+    "uscita": "somma 500000500000",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.db-repository": {
+    "impronta": "ea42f6224bb3dae9c9f29882d79436330c39bea8e8b114b887a2334a3e2ff339",
+    "stato": "eseguito",
+    "uscita": "Some(\"Anna Bianchi\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.auth-bearer": {
+    "impronta": "dd6986d16ea4f9b2e7a7610cdab67a77eaca933b7893c16c6d9164326f49bd80",
+    "stato": "eseguito",
+    "uscita": "token abc123",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.auth-401": {
+    "impronta": "53985c229276c11eecfa872a8295ebbd2199ab394ea565ad9781ed9343b96b06",
+    "stato": "eseguito",
+    "uscita": "401 Unauthorized \"Bearer\"",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.auth-route-layer": {
+    "impronta": "935716272e0e922ede9da03f6f20d44da5c7845bd483a857aae9963177e0879c",
+    "stato": "eseguito",
+    "uscita": "401 Unauthorized\n200 OK",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.auth-ruolo": {
+    "impronta": "80b27932bd1988cfa1af7188bf9ccf8915add2ee5e21cede6210cd5763552c5e",
+    "stato": "eseguito",
+    "uscita": "403 Forbidden\n204 No Content",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.auth-cookie": {
+    "impronta": "e846c251a19a42b2e5179752ec61051780b6c7075a2211c138b9a974204f2bd9",
+    "stato": "eseguito",
+    "uscita": "Some(\"abc123\")",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.auth-chiave-api": {
+    "impronta": "3cea26ed601807a4f428a1372a7af9c9280fae97e5ecaad2ba9ec404b65dfec1",
+    "stato": "eseguito",
+    "uscita": "401 Unauthorized",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ws-upgrade": {
+    "impronta": "005806e7c0e35e4e7b034d23f2176e2262394edeb59246b55e3f08f1a1591a91",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ws-eco": {
+    "impronta": "4d3ef0aeb7399fa9864d1b15c08bd9a7a5a2bbae82f3f18fa18cd2f5e48162ee",
+    "stato": "compilato",
+    "avvisi": "warning: function `eco` is never used\n --> voce.rs:3:10\n  |\n3 | async fn eco(mut socket: WebSocket) {\n  |          ^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ws-stato": {
+    "impronta": "731442282658bc4d089ac81ad457524ae32f15f513389fa2147e8f5161761066",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ws-json": {
+    "impronta": "6ae8e1618369adf63b3ecf048580b7f385c365fdaac035084f127893e0419ae6",
+    "stato": "compilato",
+    "avvisi": "warning: struct `Comando` is never constructed\n --> voce.rs:4:8\n  |\n4 | struct Comando {\n  |        ^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\nwarning: function `comandi` is never used\n --> voce.rs:7:10\n  |\n7 | async fn comandi(mut socket: WebSocket) {\n  |          ^^^^^^^",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ws-broadcast": {
+    "impronta": "504ef6051ee76ad706cf5ebd180704b8768851724baa6af7b097084d37354ed4",
+    "stato": "compilato",
+    "avvisi": "warning: function `partecipa` is never used\n --> voce.rs:4:10\n  |\n4 | async fn partecipa(socket: WebSocket, canale: Sender<String>) {\n  |          ^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.ws-chiusura": {
+    "impronta": "236abf60a2ffad47b40f8cc30980535363441d0fa4cb09cafbae10563d1251d5",
+    "stato": "compilato",
+    "avvisi": "warning: function `saluta_e_chiudi` is never used\n --> voce.rs:3:10\n  |\n3 | async fn saluta_e_chiudi(mut socket: WebSocket) {\n  |          ^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-oneshot": {
+    "impronta": "768d8782042a71d35dce14bf400842a6ff0a3bff5075280ab089b4e2a43bc760",
+    "stato": "eseguito",
+    "uscita": "200 OK",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-post-json": {
+    "impronta": "9f55d19068a15cedc43524f15df029e73729f61b76a92f8e48ddf3136e5a638f",
+    "stato": "eseguito",
+    "uscita": "201 Created",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-corpo": {
+    "impronta": "e59997511d3cdd44ee549461c5f351f666008032f93a945f507bdb97b8f2b7a4",
+    "stato": "eseguito",
+    "uscita": "corpo di 14 byte",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-json-risposta": {
+    "impronta": "65f62a39a1125f10ae638df61abbb35435aa995915f481b04cf093123fcc716a",
+    "stato": "eseguito",
+    "uscita": "id 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-stato-condiviso": {
+    "impronta": "afe9aa7aaab3906dc11010cfa61154372fc672675ff44bda8e77eb7ed3b2842a",
+    "stato": "eseguito",
+    "uscita": "2 nomi",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-tokio-test": {
+    "impronta": "1abca4376aa2d434bfe3023706c78a32557753b58808bd60961d77891b252a83",
+    "stato": "compilato",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "axum.test-tabella": {
+    "impronta": "31708b3aca4d522bf4b31f413197ac9ac25ebeaf7c6099ee9ecd4a03360cb996",
+    "stato": "eseguito",
+    "uscita": "tutti i casi sono corretti",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  }
+}

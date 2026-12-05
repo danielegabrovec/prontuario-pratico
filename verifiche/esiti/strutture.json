@@ -1,0 +1,1394 @@
+{
+  "strutture.sd-array-js": {
+    "impronta": "fc9fa86b51ea688c5a372f20fbc81748c7b004cf96e0e37dfcd6ef80c2b58247",
+    "stato": "eseguito",
+    "uscita": "[ 1, 3, 5, 8 ] 4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-python": {
+    "impronta": "93006f0da52271f01d56014a0b45c7c92c4c753df8b4fa89439bf278454efa54",
+    "stato": "eseguito",
+    "uscita": "[1, 3, 5, 8] 4",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-java": {
+    "impronta": "29f93e574720f32b05a2fca203b61e4480403f2164dee656dbe5e9764ec9dc4e",
+    "stato": "eseguito",
+    "uscita": "[1, 3, 5, 8] 4",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-csharp": {
+    "impronta": "8d5032d5788f256a4a10408171bb11bc06023f3018817d13452b83a86dfacd6b",
+    "stato": "eseguito",
+    "uscita": "[1, 3, 5, 8] 4",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-cpp": {
+    "impronta": "bffdeb6a171744f9a8624425294bef67c55cab33d187094374be39bd3318f56f",
+    "stato": "eseguito",
+    "uscita": "1 3 5 8 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-rust": {
+    "impronta": "bdcb0fd95824cf0327b5862b84e15bcc0c62003f3ac3bf7082c6e2cfc8e5fa50",
+    "stato": "eseguito",
+    "uscita": "[1, 3, 5, 8] 4",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-go": {
+    "impronta": "807bf39f95ddbf7268db24939a43eae40ee1daf6358b29f3771aff6134236e02",
+    "stato": "eseguito",
+    "uscita": "[1 3 5 8] 4",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-c": {
+    "impronta": "b2dab1eccaa1c25d59a05221211ee283096977ad0f7c130d74d401eb5f0443e0",
+    "stato": "eseguito",
+    "uscita": "3 5 8 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-capacita-cpp": {
+    "impronta": "38ab0c63c5cb5222ce6f55d6dba6f5ae963328382a7dc8cd6cca2a988761c08e",
+    "stato": "eseguito",
+    "uscita": "100 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-capacita-rust": {
+    "impronta": "205c2f7a67572bde3ea1a01cf4819ea0b545d8bc444ceede3184d5ba8e84db4f",
+    "stato": "eseguito",
+    "uscita": "100 true",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-capacita-go": {
+    "impronta": "ebf6fa16eb39c22a23bf546cc2d84a47f91f401073d0bc67eb41a21d33f649c6",
+    "stato": "eseguito",
+    "uscita": "100 true",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-dinamico-impl@js": {
+    "impronta": "442331ac19b3b6df2fcfdd583593365cadfc2f4e52f403c2d282a705adf7ddfa",
+    "stato": "eseguito",
+    "uscita": "1 1\n2 2\n3 4\n4 4\n5 8\n10 20 30 40 50",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-dinamico-impl@python": {
+    "impronta": "1afe288654b694fb5b7d730a7d7cee80d0079b75c89e7decf44335332030dbef",
+    "stato": "eseguito",
+    "uscita": "1 1\n2 2\n3 4\n4 4\n5 8\n10 20 30 40 50",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-array-dinamico-impl@c": {
+    "impronta": "c719dac2d3582e554b46ab1643b6631ed96f481215f20d6d360b75bc54600550",
+    "stato": "eseguito",
+    "uscita": "1 1\n2 2\n3 4\n4 4\n5 8\n10 20 30 40 50",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-java": {
+    "impronta": "ef416522ed95d192287436378bb4f91549bc6da56488bc7c945c722b996369bd",
+    "stato": "eseguito",
+    "uscita": "[b, c] b",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-csharp": {
+    "impronta": "c81ae94943871e8d0e82ed29db336e444056be4f8b79b303648e6cc4125f1c21",
+    "stato": "eseguito",
+    "uscita": "a x b",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-cpp": {
+    "impronta": "422c99947bf70f2a6a12966451a50bed4654ef01318ac52751f66eabd77c843a",
+    "stato": "eseguito",
+    "uscita": "1 2 4 -> 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-cpp-forward": {
+    "impronta": "92a3443e427f2a9cbb93a57a682b5a845deb56ad489dda67a665b73737703c20",
+    "stato": "eseguito",
+    "uscita": "1 9 2 3 fine",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-splice": {
+    "impronta": "947eb48f38ec7e045c15229c9a7ac72fa5090205ea2fc7931530aef3915fd505",
+    "stato": "eseguito",
+    "uscita": "4 0",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-rust": {
+    "impronta": "ec1c191989d9b3f602318ade982305676c864547a778572bd8b039840cee76ac",
+    "stato": "eseguito",
+    "uscita": "Some(1) [2, 3]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-go": {
+    "impronta": "76717b9380093cfd15e7caf1949348d1748db1f31e6f385aa799af2b977b7f9c",
+    "stato": "eseguito",
+    "uscita": "1 2 3 3",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-python": {
+    "impronta": "88fb6edd149604206fc813bac462f9ce5f9abc8fe7150aab84b6c871ac7b29f6",
+    "stato": "eseguito",
+    "uscita": "['b', 'c', 'd'] 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-collegata-impl@js": {
+    "impronta": "3843af1a2792b5eee035538d9cad1d24141f62d986ded2d54d2c0686ef0e9136",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4\n2 -1\n1 3 4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-collegata-impl@python": {
+    "impronta": "efdcf52bd95c22f921b7e8ed41a17ac78a5b648355ab3ef77d55040bf1739694",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4\n2 -1\n1 3 4",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-collegata-impl@c": {
+    "impronta": "654a2fa3f1fdcd9fe8f4ee8cd1dcbcf5619c20f12158066ae56e58647db5a079",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4\n2 -1\n1 3 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-inverti@js": {
+    "impronta": "9bc61983d19eb0f01ed73b0ac4ffd6d7f1cad2727386dc90d274ce9663cb4d1c",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4\n4 3 2 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-inverti@python": {
+    "impronta": "80511b47ad452a99b99a606a8241761be6d8b59736c239205eb849b0d6a50274",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4\n4 3 2 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lista-inverti@c": {
+    "impronta": "1932ed25f16141a2490959213ff614d3d7acad6f97af1e8079b697a491b3d228",
+    "stato": "eseguito",
+    "uscita": "1 2 3 4\n4 3 2 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-js": {
+    "impronta": "0b63f74d7d81e522895f31eca4f188e99bab0748c6686a715df331a81647c85e",
+    "stato": "eseguito",
+    "uscita": "3 3 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-python": {
+    "impronta": "e9660055c7ae07df5775b2185b7c948c691f5965dadbaf15b7768ccd97c15c5d",
+    "stato": "eseguito",
+    "uscita": "3 3 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-java": {
+    "impronta": "83852ebade98b48d580a5bc1a64d67837ca401e232a954679a0332c4bbadfeeb",
+    "stato": "eseguito",
+    "uscita": "3 3 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-csharp": {
+    "impronta": "1982936e88e79876a4a169b7898a37a0e5b8e656000631e3980544b658ed064f",
+    "stato": "eseguito",
+    "uscita": "3 3 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-cpp": {
+    "impronta": "b7f4297006052256d645d31dbf26b9696151914fc84473beab85b01b26b58dec",
+    "stato": "eseguito",
+    "uscita": "3 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-rust": {
+    "impronta": "7e33056903c581f1eb1c1b7c839271d04f9ac81b7fbf168e33a9579d4712aa8a",
+    "stato": "eseguito",
+    "uscita": "Some(3) Some(3) 2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-go": {
+    "impronta": "11a7c35b5ce0642253500c59fc324d4bef8f0eeb32c1170610ebf424eb36dba6",
+    "stato": "eseguito",
+    "uscita": "3 2",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-c": {
+    "impronta": "cd879ff7976999f4201cd0d730647c01695627bc13700b16b42f9bece63713d5",
+    "stato": "eseguito",
+    "uscita": "3 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-svuota-python": {
+    "impronta": "9ca997b045059136d29c22ee8431efe0d98beac4ce59de11c51ef320709edc47",
+    "stato": "eseguito",
+    "uscita": "3 2 1 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-impl@js": {
+    "impronta": "a51cf67d7e091175125a94c386dcfbbecd58582f15584e259ac800234504e701",
+    "stato": "eseguito",
+    "uscita": "30\n30 20\n1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-impl@python": {
+    "impronta": "7bac6b8b5709e4ced494c93abc6f27ee663d18fda156ba61d06d8ccb64f76846",
+    "stato": "eseguito",
+    "uscita": "30\n30 20\n1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-impl@c": {
+    "impronta": "ef72b07b368df11d879ed48406587132cdb341d81253eac809784ea625b6df3d",
+    "stato": "eseguito",
+    "uscita": "30\n30 20\n1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-impl@java": {
+    "impronta": "7b1294c2fb81e65ded1ab484169b9e19b0a9a9f7cbe635ec1effab3c5e8544d5",
+    "stato": "eseguito",
+    "uscita": "30\n30 20\n1",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-impl@rust": {
+    "impronta": "2d5c9b576ad18557e713f0ade3766f57f40efe600460996b5160a3e3e0057d9c",
+    "stato": "eseguito",
+    "uscita": "30\n30 20\n1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-parentesi@js": {
+    "impronta": "b4eb1387f9e3fb099ac2082a60d445f3fc08b9da7227c3f28979617509b90156",
+    "stato": "eseguito",
+    "uscita": "([]{}) vero\n([)] falso\n(( falso",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-parentesi@python": {
+    "impronta": "9213ca446334fd04b68c08a7773122accea6116ed0f0285b4016d3ddaa269206",
+    "stato": "eseguito",
+    "uscita": "([]{}) vero\n([)] falso\n(( falso",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-pila-parentesi@c": {
+    "impronta": "996a2a84b77658f56f5ff3aa38dffd0228db7f88d089d870c308a49756542bb8",
+    "stato": "eseguito",
+    "uscita": "([]{}) vero\n([)] falso\n(( falso",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-js": {
+    "impronta": "dc7f81dab34f62825de515edba6663b6c4d00048aba79541498894cec96fb356",
+    "stato": "eseguito",
+    "uscita": "1 1 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-python": {
+    "impronta": "a7b8b4d7dcc4dc45453069de4c30809a602e51cf14aea9138cf55cadad3f1440",
+    "stato": "eseguito",
+    "uscita": "1 1 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-java": {
+    "impronta": "9e8fc0c7ebce9d19170ce54374b377052532405a8cfe8c09a6f30ee5df19ca48",
+    "stato": "eseguito",
+    "uscita": "1 1 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-csharp": {
+    "impronta": "196b3d1925c144d274ca4ae862d22b6a818c1af9b53bed3fe87f4ce559b37dbb",
+    "stato": "eseguito",
+    "uscita": "1 1 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-cpp": {
+    "impronta": "de0ce106568103aa73728a49dc329dbca11ec25a6b870ceabee2534c88a78897",
+    "stato": "eseguito",
+    "uscita": "1 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-rust": {
+    "impronta": "e2065ff68ad1fef2c5e45d25462419b4056aa13efaf7469ab75b00de4d074f37",
+    "stato": "eseguito",
+    "uscita": "Some(1) Some(1) 2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-go": {
+    "impronta": "144a0e204e4d0739a9a0a23567ae9da281222f607b953bda8f3de5d9bf907885",
+    "stato": "eseguito",
+    "uscita": "1 2",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-deque-python": {
+    "impronta": "a81a8130c150bc075613646489b7be8539af02109935b8ee93a555518d306025",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 3, 4] 4 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-deque-java": {
+    "impronta": "8510737d42f8882d3d138e18855d6e8ed3e9d0fd856f9473d593eae6ce4def93",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 3, 4] 4 1",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-deque-cpp": {
+    "impronta": "3cede9f55d91e444d47e6daed52239c6f229c3ceb298941413e774b812caf79b",
+    "stato": "eseguito",
+    "uscita": "4 1 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-deque-rust": {
+    "impronta": "94ccc3058f62d52433f4b9138352626fa687bfe9c069e0a3d141762c66a442a6",
+    "stato": "eseguito",
+    "uscita": "Some(1) Some(4) [2, 3]",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-maxlen": {
+    "impronta": "8e93140ccf84ab0e97766f3490c861523e764d61181e8cc33d8d13e34058902f",
+    "stato": "eseguito",
+    "uscita": "[3, 4, 5]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-circolare@js": {
+    "impronta": "e966e9cee2774cbdb8a8ff2f4ac480c70c2c048f2968c7a24a228760e6f460b0",
+    "stato": "eseguito",
+    "uscita": "1 2\nok ok piena\n3 4 5 6",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-circolare@python": {
+    "impronta": "9fa4de571485dab3be519e14d11a9cda18385ee3b8212c7fe797f4a018b084de",
+    "stato": "eseguito",
+    "uscita": "1 2\nok ok piena\n3 4 5 6",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-circolare@c": {
+    "impronta": "3827b15ba6b2d5122835f1457df3a29c40102d0054fee15934d5562d198e0c6b",
+    "stato": "eseguito",
+    "uscita": "1 2\nok ok piena\n3 4 5 6",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-circolare@java": {
+    "impronta": "980ebafdaa6b09e678c3406cd8e50090562b5d05a9f02084a1d53aeda0898cb3",
+    "stato": "eseguito",
+    "uscita": "1 2\nok ok piena\n3 4 5 6",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-coda-circolare@rust": {
+    "impronta": "2417499dfe9933c6b2af25ebd7336882a67014d05a03caf898f697f04bca1611",
+    "stato": "eseguito",
+    "uscita": "1 2\nok ok piena\n3 4 5 6",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-python": {
+    "impronta": "6adcf88ad4d4d410d902b7f896797085a0aa9c60d7828bf87f13a28624ec9edb",
+    "stato": "eseguito",
+    "uscita": "1 1 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-python-max": {
+    "impronta": "798e54f371c2323a7192fab8ab79a7a31c672e39101ad89ca3c43c572e245427",
+    "stato": "eseguito",
+    "uscita": "5 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-nsmallest": {
+    "impronta": "0712e76f35c156b14b321009856b648bc91f2b98e12f6f41b66fe90df1cd067c",
+    "stato": "eseguito",
+    "uscita": "[3, 7]\n[88, 42]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-heapify": {
+    "impronta": "782cd08f2e749e28f3e54a9d680d533f3154c903dac225357756495bb60c60a0",
+    "stato": "eseguito",
+    "uscita": "[3, 7, 19, 25, 42, 88]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-java": {
+    "impronta": "f86bdf9e9bac9073315a458cad203f637044e21e668227f08c7cd0164c0b05ff",
+    "stato": "eseguito",
+    "uscita": "1 1 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-java-max": {
+    "impronta": "0348bafaeb8e0185e0db6d996335417a9b64c015e18325af86794ee46cffc0c8",
+    "stato": "eseguito",
+    "uscita": "5 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-csharp": {
+    "impronta": "a6a395fd9b46168596ef6d789afa80c3b43da2a14cf42064016ef50a93d4bcf4",
+    "stato": "eseguito",
+    "uscita": "uno uno 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-cpp-max": {
+    "impronta": "e6fc6c2326c5de2b948d1d353d2d62fbc9f535bd16ac6a351a8d2ad28831c272",
+    "stato": "eseguito",
+    "uscita": "5 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-cpp-min": {
+    "impronta": "83a5a2ccb32cef2566c23e54eb7086a6b5fdc16a7ea163ae195ce2d85b351e05",
+    "stato": "eseguito",
+    "uscita": "1 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-rust-max": {
+    "impronta": "7e28a5e9309b3bf37e7d27de807f29d62e5ae9a4b401497d83b2b2fc2741d1ad",
+    "stato": "eseguito",
+    "uscita": "Some(5) Some(5) 2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-rust-min": {
+    "impronta": "2e93974f486f48afba9bf79b0f1ad2f0aa08e79aaeaf8a5823be317cee705c2e",
+    "stato": "eseguito",
+    "uscita": "1 2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-go": {
+    "impronta": "f0e94df25a9da7b09ee512edc6868c45293f9155f55d408aae0ed864e6d2f1ed",
+    "stato": "eseguito",
+    "uscita": "1 2",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-impl@js": {
+    "impronta": "3c9f387fca4d998e7fa251e1e778fcaad66a20b290f0781cf9df03480f30f5bf",
+    "stato": "eseguito",
+    "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-impl@python": {
+    "impronta": "b402ee694fa30269563001f742b2faed66d4b13c0f2f6adcb6a2eba7f60c11ac",
+    "stato": "eseguito",
+    "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-impl@c": {
+    "impronta": "229d8f43be91bc60a42705453dbabda61bb96307381f64897584a712e8d087db",
+    "stato": "eseguito",
+    "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-impl@java": {
+    "impronta": "0a787c5080da11c3c4824328ac174c9cb42b659ebfd9e3611bca84937ec8158e",
+    "stato": "eseguito",
+    "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-impl@rust": {
+    "impronta": "07298d967ec4c01c883cb84c481801a034d1eac865fe5274bec99fd0827c5339",
+    "stato": "eseguito",
+    "uscita": "1 3 2 5 9 8\n1 2 3 5 8 9",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-sort@js": {
+    "impronta": "2f7eef95414235adc787c409e2396a54a512c40292953ec7339436b266573e9a",
+    "stato": "eseguito",
+    "uscita": "1 2 3 5 7 9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-sort@python": {
+    "impronta": "10dba18f5d5b38a7461c9f9e7ab65ab14bf874f2664f88f3184311bb2e152fd7",
+    "stato": "eseguito",
+    "uscita": "1 2 3 5 7 9",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-heap-sort@c": {
+    "impronta": "a2089bd0c500c9fe39cd23da5a4c3e70ab37d26bbcc5b09ebdcfb33f5c1a169c",
+    "stato": "eseguito",
+    "uscita": "1 2 3 5 7 9",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-js": {
+    "impronta": "f2e82fd860d8fe050febcdf38a0a79e8faa36ffc250f5a9493af9b6b9753d4dd",
+    "stato": "eseguito",
+    "uscita": "35 false 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-python": {
+    "impronta": "b17b75c4e5179e51076784770c2b2230e2f7c097b2fc1cb6b31ba208de9936d5",
+    "stato": "eseguito",
+    "uscita": "35 False 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-java": {
+    "impronta": "b13c5e4420b6e6a8457c2c2d67657de06b540a7725eaf6c78a7be8fbe997a0b0",
+    "stato": "eseguito",
+    "uscita": "35 false 2",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-csharp": {
+    "impronta": "71a87be561410aecece23bfe8d65b439c1e1b4db4b8a4af02af99b16c6b6a53a",
+    "stato": "eseguito",
+    "uscita": "35 False 2",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-cpp": {
+    "impronta": "2c398f6b9c490fcdd938642f7bf0ef291620834aa748c5481bb58e86fd5bcccf",
+    "stato": "eseguito",
+    "uscita": "35 false 2",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-rust": {
+    "impronta": "a8c3e2f23ce954eadbd61624826c9c810d0f1d8a236d952bd51e23cf5767a0f7",
+    "stato": "eseguito",
+    "uscita": "Some(35) false 2",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-go": {
+    "impronta": "41b2290571738b5b1cec5c5cc2d92a2b547c389fb4eec019df2f92cd0fe3cc81",
+    "stato": "eseguito",
+    "uscita": "35 false 2",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-java": {
+    "impronta": "a6e4344bd1b41a2f1f7b87d54dc5a245daee6ac8f5690db9d61d71b8db52f55b",
+    "stato": "eseguito",
+    "uscita": "{Anna=34, Giulia=41, Marco=29} Anna Anna",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-cpp": {
+    "impronta": "88981d0a3559446e26e4e35f12269a7a16b3ce19ee5a8889b6fa0305cfc69c3a",
+    "stato": "eseguito",
+    "uscita": "Anna=34 Giulia=41 Marco=29 Giulia",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-rust": {
+    "impronta": "08d649d8f4cdd5f4a3bc4ae06bc63602cee3021bcfef6978562485fced5af23f",
+    "stato": "eseguito",
+    "uscita": "{\"Anna\": 34, \"Giulia\": 41, \"Marco\": 29}\nSome((\"Giulia\", 41))",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-ordine-js": {
+    "impronta": "745800e38e3678f3049b661ad57573bf65a955b0753701a8af032acee26ef030",
+    "stato": "eseguito",
+    "uscita": "Anna=34 Giulia=41 Marco=29",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-ordine-python": {
+    "impronta": "1e6797420d4f82a890f17ee3b9af4b8b421a2c59a88ed65c71f2bc8c2471689c",
+    "stato": "eseguito",
+    "uscita": "[('Anna', 34), ('Giulia', 41), ('Marco', 29)]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-hash-ordine-go": {
+    "impronta": "a87400199e48f70ef371e7e9a2489f5b60ad534656ef4422961f5ae1e4e3af76",
+    "stato": "eseguito",
+    "uscita": "Anna=34 Giulia=41 Marco=29 3",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-tabella-hash-impl@js": {
+    "impronta": "3018f7d693c3c99f65b64219f7385dea39a56a44c3e83335695442334fa81f21",
+    "stato": "eseguito",
+    "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-tabella-hash-impl@python": {
+    "impronta": "a8af49049b1d8f33af44b7abab93b9093a1bb5ada9acdaaf93142f6a7fb3fca4",
+    "stato": "eseguito",
+    "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-tabella-hash-impl@c": {
+    "impronta": "ee4382226073c61a1ca88eaef01a1bcbc26284432ee8c88f36a71e3745da5728",
+    "stato": "eseguito",
+    "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-tabella-hash-impl@java": {
+    "impronta": "b734dc2a8adaebee01fd9e4a633aa18d9a886838bb4beaf26f9718e291b00636",
+    "stato": "eseguito",
+    "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-tabella-hash-impl@rust": {
+    "impronta": "6550769dbf596303722a13a449e0bc92aa790db71837392119588f86ce090032",
+    "stato": "eseguito",
+    "uscita": "35 -1\n3 0 0 2 1\n2 0 0 1 1",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-js": {
+    "impronta": "343b4150b06119b6d27145925074e8bcdec290d1b5efcb0c9fd940c9b5b5ff89",
+    "stato": "eseguito",
+    "uscita": "true false 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-python": {
+    "impronta": "08b94ac6b38b3c415e68083c95103351bc8ae4dcf05ddbf560293930c5a59bca",
+    "stato": "eseguito",
+    "uscita": "True False 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-java": {
+    "impronta": "4a59686b35f8de765e89dd9d6a4a180987f7d08ac3d31391ad953041a6b99ed3",
+    "stato": "eseguito",
+    "uscita": "false true 3",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-csharp": {
+    "impronta": "49ed98fe38c29775877a43c291e04787884d66c99dd4291b181e4e15f773599c",
+    "stato": "eseguito",
+    "uscita": "False True 3",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-cpp": {
+    "impronta": "e85b0a833ccb816fe7474a894334cf0ee6b40dabe3a239e9723e14f6fe0137e4",
+    "stato": "eseguito",
+    "uscita": "false true 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-rust": {
+    "impronta": "5b5eba8a0c29ebcf32095ab7e63e52906a7f8f43014696c530b2acf1f72fd46d",
+    "stato": "eseguito",
+    "uscita": "false true 3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-go": {
+    "impronta": "0134ff6e4bf2c7dc22e6ba929f12ad4afe898f64502f92e3f7c0fd2a0a22ca50",
+    "stato": "eseguito",
+    "uscita": "true 3",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-ordinato-java": {
+    "impronta": "67f5facb0115fc1f9230cbf0ec62dcf106efe67a40000c983f54b4257db6f214",
+    "stato": "eseguito",
+    "uscita": "[1, 3, 7] 1 7",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-ordinato-cpp": {
+    "impronta": "afe6cb6c985f98ee7c4f045b6b5f23bf8a2e5d2a7a019f5d95f1ba4bab1e2da0",
+    "stato": "eseguito",
+    "uscita": "1 3 7 1 7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-insieme-ordinato-rust": {
+    "impronta": "8913db4d9c99cf5d2fd384ecb1caf533178e7a2a1bd525976ea1c3c53e10c18b",
+    "stato": "eseguito",
+    "uscita": "{1, 3, 7} Some(1) Some(7)",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-successivo-java": {
+    "impronta": "b0c38d0502f7c8d921fe56df2f21a48c7040def8bdd26231b164332942456891",
+    "stato": "eseguito",
+    "uscita": "30 20 null",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-successivo-cpp": {
+    "impronta": "f5a133fb43da7aa32a8077d3c4b7855e7b52231784b8be1944caea8db9e70ed7",
+    "stato": "eseguito",
+    "uscita": "30 1",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-successivo-rust": {
+    "impronta": "ab59ab818fbe0150aabd24ea16c2fcec8b82890d291728b84e6efb195cbdc42b",
+    "stato": "eseguito",
+    "uscita": "Some(30) Some(20)",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-successivo-python": {
+    "impronta": "59863f251c37efca060e244fb311f2a561adf6c0189ffd7e73b2cd314c9c61c4",
+    "stato": "eseguito",
+    "uscita": "30 20",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-bst-impl@js": {
+    "impronta": "86138f5e185a440018fdfd4fd0fad126f9b682dcd76471c31cb571488ebe0b03",
+    "stato": "eseguito",
+    "uscita": "20 30 40 50 60 70 80\nvero falso",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-bst-impl@python": {
+    "impronta": "d7ad832f3e7d220816e6eb119a437441bb7f20804a7fd7ed3dc8e4799eb43309",
+    "stato": "eseguito",
+    "uscita": "20 30 40 50 60 70 80\nvero falso",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-bst-impl@c": {
+    "impronta": "4886321e26957bb723817b99be8e02bc243836199ce5f4e53c1e6d114982e293",
+    "stato": "eseguito",
+    "uscita": "20 30 40 50 60 70 80\nvero falso",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-bst-impl@java": {
+    "impronta": "856bee0a32e3a12f802fb7ae0de4b4775307b144034bdcf3d0c87316c6779f1d",
+    "stato": "eseguito",
+    "uscita": "20 30 40 50 60 70 80\nvero falso",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-bst-impl@rust": {
+    "impronta": "5880049f6bff57bcb81a2f7195845239463767fb6941b116578c772f211a8075",
+    "stato": "eseguito",
+    "uscita": "20 30 40 50 60 70 80\nvero falso",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-livelli@js": {
+    "impronta": "52e46e9db3dba4507c24b70221ce4635d68dc224a79886c7793fe338b1ae5800",
+    "stato": "eseguito",
+    "uscita": "50\n30 70\n20 40 60 80",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-livelli@python": {
+    "impronta": "678c3afa2a3756f0c60566cac4f5e559093dc3b483c82ad2b1db74e28e216c9b",
+    "stato": "eseguito",
+    "uscita": "50\n30 70\n20 40 60 80",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-livelli@c": {
+    "impronta": "09f35b62de970e66123ab62bf79fe54a97094a0834d73f42396394cc5240c202",
+    "stato": "eseguito",
+    "uscita": "50\n30 70\n20 40 60 80",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-altezza@js": {
+    "impronta": "fb3857b8ae7213fd79c87ce019b14f29783e031eaf9b5863603ed52db68a4fe9",
+    "stato": "eseguito",
+    "uscita": "3 7",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-altezza@python": {
+    "impronta": "aba86e272bd279ac345d72c8dc9e6e59bf968ff0fb2cb82402a7642c0fa31344",
+    "stato": "eseguito",
+    "uscita": "3 7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-albero-altezza@c": {
+    "impronta": "eb941bf416b7dce892dd8af1bfa07ec0246326fa9666c4572a109bc7bac6decf",
+    "stato": "eseguito",
+    "uscita": "3 7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-prefisso-js": {
+    "impronta": "c5e2c2017e66026f7b12ad408dd5cd10a351e4cfdd16e5bf6a59e028d27887b5",
+    "stato": "eseguito",
+    "uscita": "[ 'casa', 'caso', 'cane' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-prefisso-python": {
+    "impronta": "67493710a4a80234913aab93277d794fdc497900f837ae969c28abeebf178d9c",
+    "stato": "eseguito",
+    "uscita": "['cane', 'casa', 'caso']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-trie-impl@js": {
+    "impronta": "ddcc60c372a6c8489cab90caa2fd21476c052891c2ae1f848d1d1b7ba98462dd",
+    "stato": "eseguito",
+    "uscita": "vero falso\nvero falso",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-trie-impl@python": {
+    "impronta": "eb683458ac7501c801c615ff2129ea6cb7c71fadd3b17f214d738ee40f6096ab",
+    "stato": "eseguito",
+    "uscita": "vero falso\nvero falso",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-trie-impl@c": {
+    "impronta": "9731384c12d94bbdcb2062d8f4cc4fbacbc9c68645bede63f14af1c880ba243e",
+    "stato": "eseguito",
+    "uscita": "vero falso\nvero falso",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-trie-completa@js": {
+    "impronta": "7950cae48638e70955efbe6e9d1fe9d508adc98f5187c7cd467fba9e7640fb8a",
+    "stato": "eseguito",
+    "uscita": "cane casa caso\nciao cielo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-trie-completa@python": {
+    "impronta": "62864f2fcd27b82efc9f38e45167dc8568629515454b287b232bb1d8e8166c3a",
+    "stato": "eseguito",
+    "uscita": "cane casa caso\nciao cielo",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-trie-completa@c": {
+    "impronta": "1e22f0456dfc3fff8933cc74dc9c5b257c944a887d08809c4144239dc8c1c233",
+    "stato": "eseguito",
+    "uscita": "cane casa caso\nciao cielo",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-js": {
+    "impronta": "dfb49a5b283203e8269d130c85650b89783830f00cee7392bb50a767afc3c71f",
+    "stato": "eseguito",
+    "uscita": "[ 1, 2, 4 ] 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-python": {
+    "impronta": "4a9817e0d2cf9a4ba462710af573745f4bb7c525415974e33e3c2f7fa454ba18",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 4] 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-java": {
+    "impronta": "07879469b2aa420f27e3a9a529aa12918d6d7b921a7f8ba6e17e2e1be7c61dfd",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 4] 3",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-cpp": {
+    "impronta": "a95c7d2501471c13531bbc208ef0bb9bc721898fa182682d2b97aa2242180e89",
+    "stato": "eseguito",
+    "uscita": "1 2 4 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "cpp/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-rust": {
+    "impronta": "68e3602ec03357108fa29c506c59818477794a710ed58a96b2b5765eb3f2a5b2",
+    "stato": "eseguito",
+    "uscita": "[1, 2, 4] 3",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-go": {
+    "impronta": "c59e8c266a6f23bf1b23d4c1ebedfeb4d97e8ed0e74abdce085427a16e643a0d",
+    "stato": "eseguito",
+    "uscita": "[1 2 4] 3",
+    "strumento": "Go 1.27.4",
+    "adattatore": "go/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-matrice-c": {
+    "impronta": "3257f5dd5ee476591c612f98f36ad8afe6a20c9d9693fa8b4c7f62f43d6fb491",
+    "stato": "eseguito",
+    "uscita": "1 2 4 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-impl@js": {
+    "impronta": "3c31d3d501a1d56899f66ca2341506f96eaaa14225817c856bc4260d91323e6a",
+    "stato": "eseguito",
+    "uscita": "0: 1 2\n1: 0 3\n2: 0 3\n3: 1 2 4\n4: 3\ngrado di 3: 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-impl@python": {
+    "impronta": "0ccf63b71f977f5295db0dffa6cf162b2ce5158991fe05ae299a24e91df6043b",
+    "stato": "eseguito",
+    "uscita": "0: 1 2\n1: 0 3\n2: 0 3\n3: 1 2 4\n4: 3\ngrado di 3: 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-impl@c": {
+    "impronta": "66a19166cf40ca667aa2c41836f48fb1de773d4128b61a60aef18d4ed11a82a2",
+    "stato": "eseguito",
+    "uscita": "0: 1 2\n1: 0 3\n2: 0 3\n3: 1 2 4\n4: 3\ngrado di 3: 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-bfs@js": {
+    "impronta": "73e52cc86a927f953cb73f77aeda163eb43d5d9946d58b596507534331e88d89",
+    "stato": "eseguito",
+    "uscita": "0 1 2 3 4\n0 1 1 2 3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-bfs@python": {
+    "impronta": "7a27644eb9a72275ceb83ae518569f62fd8bde3684f1ef66f4166cd1252c0a26",
+    "stato": "eseguito",
+    "uscita": "0 1 2 3 4\n0 1 1 2 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-bfs@c": {
+    "impronta": "b436957273f90338e6d6f0b7ac1c0a22602644d0901919713239c6ba74357e4d",
+    "stato": "eseguito",
+    "uscita": "0 1 2 3 4\n0 1 1 2 3",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-dfs@js": {
+    "impronta": "598a5f844c0cb8992c29d7c434a2b5ad9863f3315d9ec2db2b8d634513e85614",
+    "stato": "eseguito",
+    "uscita": "0 1 3 2 4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-dfs@python": {
+    "impronta": "5d9affec82b275d3530911bcfdfee1d0c3ba3daf4c59185306bdaba5f04b956c",
+    "stato": "eseguito",
+    "uscita": "0 1 3 2 4",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-grafo-dfs@c": {
+    "impronta": "1e2d4438e8273b08d690d671582e0a138ce5d72cc8ff311d0589f1cc0154bbde",
+    "stato": "eseguito",
+    "uscita": "0 1 3 2 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-union-find-impl@js": {
+    "impronta": "f2ea0dfeadf1c981ae0f10b8e59362bd076cd972f5638b2d1ab1eac97541418a",
+    "stato": "eseguito",
+    "uscita": "vero falso\n4\n0 0 0 0 4 4 6 7",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-union-find-impl@python": {
+    "impronta": "573c351546e4578fc4e7fcc0abacc455c28c512c06a3b644764fc3e8759059f7",
+    "stato": "eseguito",
+    "uscita": "vero falso\n4\n0 0 0 0 4 4 6 7",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-union-find-impl@c": {
+    "impronta": "fcc05ceb87a20044596eff4b65799a8f82545f83e485232e685697e4a2745dde",
+    "stato": "eseguito",
+    "uscita": "vero falso\n4\n0 0 0 0 4 4 6 7",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-union-find-cicli@js": {
+    "impronta": "533d4cef49fd3da29b70a07e1e947ed2d09c83cb85970a24699c7d379dbe79b7",
+    "stato": "eseguito",
+    "uscita": "ciclo: 2-0\ncomponenti: 4",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-union-find-cicli@python": {
+    "impronta": "4d14f68bb5564d6f264c34e8abd420a2b07679dcfe0f3214bacee60dd3945e45",
+    "stato": "eseguito",
+    "uscita": "ciclo: 2-0\ncomponenti: 4",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-union-find-cicli@c": {
+    "impronta": "694a2bf38d4de76cb6c4d984ca10aa88009723d09ebfcf3a99b5bac9e5c7dc97",
+    "stato": "eseguito",
+    "uscita": "ciclo: 2-0\ncomponenti: 4",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-ordereddict": {
+    "impronta": "62824a1719d5bda5bc71bac6780b66f500f644119ec699f8065a4701db84199f",
+    "stato": "eseguito",
+    "uscita": "['c', 'a', 'd']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-java": {
+    "impronta": "de69358fe35ad543fd7569114da0d9a11e0a1b0af94994d91da7fe605f2a9570",
+    "stato": "eseguito",
+    "uscita": "[a, c]",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-js": {
+    "impronta": "36ab6f5020f68c532e64dbdc8a7a0c2c869e1df7d78e50c28823c44a58305dbd",
+    "stato": "eseguito",
+    "uscita": "[ 'a', 'c' ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-cache-python": {
+    "impronta": "22928560fc431e7faaa8bcf4bcaa01ced0d1defdd6ab1d133ffe539a6bd0e38c",
+    "stato": "eseguito",
+    "uscita": "calcolo 2\ncalcolo 3\ncalcolo 4\ncalcolo 2\n1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-impl@js": {
+    "impronta": "1f039425246edd6f45009342c3330a852f3b6bc474de92ccbd4387e7b5dc35be",
+    "stato": "eseguito",
+    "uscita": "10\n-1\n30\n-1 30 40",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-impl@python": {
+    "impronta": "9533bf9d27bd0c965fc22a179e85751fc0285452382d5941136f9dd48282673e",
+    "stato": "eseguito",
+    "uscita": "10\n-1\n30\n-1 30 40",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-impl@c": {
+    "impronta": "c1faa594e8548177cdaee44a4801ad1f8af81dce8a3f0f93fdce74ac4b3bdea6",
+    "stato": "eseguito",
+    "uscita": "10\n-1\n30\n-1 30 40",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-impl@java": {
+    "impronta": "d15fbfaace7013472ec5d444ac8b2829937f9763046d2bbfbf175595fb689502",
+    "stato": "eseguito",
+    "uscita": "10\n-1\n30\n-1 30 40",
+    "strumento": "Java 25.0.5.1",
+    "adattatore": "java/1",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-lru-impl@rust": {
+    "impronta": "7eef5766e9e2209f87e1776a1caf09cb3018a74555deb204a3f6c329f14cd53c",
+    "stato": "eseguito",
+    "uscita": "10\n-1\n30\n-1 30 40",
+    "strumento": "Rust 1.100.0 (cargo)",
+    "adattatore": "rust/2",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-grande": {
+    "impronta": "290983cacd9fd642cf52d4210ecf1da93f1b4d32a0fea492783f70631ae13ba2",
+    "stato": "eseguito",
+    "uscita": "100 100 10000\n200 200 40000",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-1": {
+    "impronta": "07c1e929c887cc7539a9949508df64d1d85be163fab8155aa068e38b59a23d6c",
+    "stato": "eseguito",
+    "uscita": "(0, 1) (0, 1)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-log-n": {
+    "impronta": "5c9a0f73838399a8873cca8ab529d8599d8a538a7b570509c45c57a952b5e145",
+    "stato": "eseguito",
+    "uscita": "10 11",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-n": {
+    "impronta": "537ce713344c7016f2fe519cbd65e2aacc9a5ae0af7cdee0393d979cb666d3a7",
+    "stato": "eseguito",
+    "uscita": "1000 2000",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-n-log-n": {
+    "impronta": "c5dd26adc7b9a4e727be59787a1906716891ecc09c9f98abdcb9a781a4cd5bff",
+    "stato": "eseguito",
+    "uscita": "10240 22528",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-n-quadro": {
+    "impronta": "444403d533e7207938010269eccdcccfd214e1bd7a867e609e3ec345619fa08f",
+    "stato": "eseguito",
+    "uscita": "4950 19900",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-esponenziale": {
+    "impronta": "708205fd032a8b38b5bf35625ab4e52cbfe4f0843bc3b12db731b48a68a3e50f",
+    "stato": "eseguito",
+    "uscita": "21891 35421",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-caso-peggiore": {
+    "impronta": "5c8f5ebe28b97e74b618cf74876efdd1a603fb4a2481ceaaefefce9a4f1dbf20",
+    "stato": "eseguito",
+    "uscita": "1 500 1000",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-ammortizzato": {
+    "impronta": "78396aadf3acb27357a225d9ef6538532244906e2ac28d6e256700fa66f3e558",
+    "stato": "eseguito",
+    "uscita": "1023 1.02",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "strutture.sd-o-spazio-tempo": {
+    "impronta": "b82fc161df05fce6525ddee608e85a1c8baea8bb9f5df3f940568574e1d9d590",
+    "stato": "eseguito",
+    "uscita": "{'semplice': 21891, 'memo': 21}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

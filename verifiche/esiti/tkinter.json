@@ -1,0 +1,818 @@
+{
+  "tkinter.ricetta-rubrica": {
+    "impronta": "a16e3ba133aa719ecb5db1a94a7d3e01beae3ec91b935268e84abf7fe93dc81a",
+    "stato": "eseguito",
+    "uscita": "['Anna Bianchi', 'Marco Conti']\n['Anna Bianchi']\n['Marco Conti']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-modulo": {
+    "impronta": "73ff5a0e264000eeb2fb1e3b1f08015c59279f6344aa2e8c15a6012c4dfa72b4",
+    "stato": "eseguito",
+    "uscita": "['Scrivi il nome', 'Email non valida', 'L’età va da 1 a 119']\nDati validi: Anna Bianchi anna@example.com 34\n''",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-calcolatrice": {
+    "impronta": "eb5bc03a2caf05d5d5ae13245d399fd04b55234cdfb96b4d9a68676584e62db9",
+    "stato": "eseguito",
+    "uscita": "7+5= -> 12\n12/4= -> 3\nC5/0= -> Errore\nC9-10= -> -1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-ricerca": {
+    "impronta": "809c441071c3a98587c6ee9d48a7a28951fc5fb045215f89eb68a15273fe13f9",
+    "stato": "eseguito",
+    "uscita": "8 di 8 contatti\n('Anna Bianchi',) 1 di 8 contatti\nNessuno",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-conto-rovescia": {
+    "impronta": "2db08330e25458f1385d06fad6bba85925c46bc27f9be9ba26ae2853f90148ce",
+    "stato": "eseguito",
+    "uscita": "01:15\nScaduto None",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-cose-da-fare": {
+    "impronta": "094fddf496c212dee528d25cb3c0ae0e353cbe7fca3ca308df26cef6f65299ea",
+    "stato": "eseguito",
+    "uscita": "('Chiamare Marco Conti', 'Preparare la riunione')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-accesso": {
+    "impronta": "8ccb9485f658f3bc7f4efe8d481ffcff94f6e5cfbe721dc1d131799f77c45379",
+    "stato": "eseguito",
+    "uscita": "Utente o password errati\nAccesso riuscito: anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-convertitore": {
+    "impronta": "4f70c262fa32760c6c7bfca12e26a0e253a14eee15c79e59f239092fc055001f",
+    "stato": "eseguito",
+    "uscita": "212.0\n37.8\n–",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-avanzamento": {
+    "impronta": "1653f9aa2e650d46d6c39491e71c7d506a3b268a68c79c5fa027f42db1c3d9c2",
+    "stato": "eseguito",
+    "uscita": "Elaborati 4 contatti 100",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ricetta-blocco-note": {
+    "impronta": "baf16b6dc27320a209d32bc11207833e26cde43d11ebef7b09e3801ca6e11524",
+    "stato": "eseguito",
+    "uscita": "* Senza nome\nnota.txt\nChiamare Anna Bianchi | nota.txt",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.finestra-crea": {
+    "impronta": "f89c1d530ec8f72b315b7a2f5ff107d96487929b90620a36c99740e1bc02062c",
+    "stato": "eseguito",
+    "uscita": "Tk Ciao, Tkinter",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.titolo-dimensione": {
+    "impronta": "1e9711f43fb521872a6a9af528f12059d6ac3c85538138ebaf94ef6b1aede4e4",
+    "stato": "eseguito",
+    "uscita": "Rubrica 400x300",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.finestra-centra": {
+    "impronta": "a290d7d0a64bce71785bdecff14668f31269cc7f345db8caaf167d8ac6aae73d",
+    "stato": "eseguito",
+    "uscita": "400x300+760+390",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.ttk-import": {
+    "impronta": "d255e7759e29bdbd130660a31aa800d8e751d4531cd282f06dc875a48fb547dd",
+    "stato": "eseguito",
+    "uscita": "Button TButton",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.struttura-classe": {
+    "impronta": "74c611a62cea5d52b24bd23191f32b1e46063f1c0f1e26e082ee6d1ae64533e7",
+    "stato": "eseguito",
+    "uscita": "salvato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.finestra-chiudi": {
+    "impronta": "10cdbf3f822f2b452715df08fcfdcf932fc17725a857a8d8cbbfaebdafe45505",
+    "stato": "eseguito",
+    "uscita": "finestra chiusa",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.in-primo-piano": {
+    "impronta": "4451efe717838e7a3c16e625c2adff746b00f3130587ddcef062b9e4e3f45f42",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.label": {
+    "impronta": "c618ae17a064565a64574653427b253946f5a5a3e7f805fdc0981cac9b0ba6c2",
+    "stato": "eseguito",
+    "uscita": "Ciao Marco navy",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.button": {
+    "impronta": "dab0ff57db0246a62b0a6af63135f251deaae9252fcc96b2095dd9a153e32963",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nCiao Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.entry": {
+    "impronta": "de1447d0369d4ec2618188095a3d6c5cde22417e15752ff7b55863131ec75264",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\n''",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.entry-password": {
+    "impronta": "44ddf14a8488b48cd0a36e6faaa4117d8a62168da84fd4159aea044d244beaf6",
+    "stato": "eseguito",
+    "uscita": "segreta *",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.text": {
+    "impronta": "baa8135f387febc9fe29a2891ad758ef09d8381f64b7d3d349801dc01aa462ab",
+    "stato": "eseguito",
+    "uscita": "Chiamare Marco\nPortare il libro\n0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.checkbutton": {
+    "impronta": "e049d7dec801a08aafcaff43cb1d37378e713efe5993195734ffbdd9ccc45cf8",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.radiobutton": {
+    "impronta": "6a295a51660fc94411cc8b342a57b2c67e59a5d13ba80a9b5faefff710e19167",
+    "stato": "eseguito",
+    "uscita": "Lavoro",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.combobox": {
+    "impronta": "66402f796fd4d566ca013a5717ad35ab2c1f643eaf4989343f02326b87db385d",
+    "stato": "eseguito",
+    "uscita": "Milano\n2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.spinbox": {
+    "impronta": "7c9aa651ce2cbcd08cb0475ddad148d3b624721ac505327b356c85d6dabac09d",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.scale": {
+    "impronta": "0a5e4653ddad37d7d1b9b141c42357bbc6e8d0bbb9dc450b4ae28bfbc942a8fb",
+    "stato": "eseguito",
+    "uscita": "volume 40.0\n40",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.progressbar": {
+    "impronta": "70ae6587d0b2e1111ab6197d41b01e1fcfe72b0733bd0857307f0d4979a616eb",
+    "stato": "eseguito",
+    "uscita": "50.0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.photoimage": {
+    "impronta": "27478ad0657ad49f957b8814a45a2242ba04380ad3438fb154d02c109d4bf764",
+    "stato": "eseguito",
+    "uscita": "60 30 (42, 127, 255)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.stato-disabilitato": {
+    "impronta": "ada47abf34c1f10894050d7ff2f78d78d3b0deac7fa026cb3713418061cffcaf",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.notebook": {
+    "impronta": "aa2a4c0944bd4124b834d56bededc171a4b9db4675f1b2964cc416eec2b2b13a",
+    "stato": "eseguito",
+    "uscita": "1 Dettagli",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.pack-colonna": {
+    "impronta": "797575cc31dacb6d38a7d8b12880360d89cbcc23148a74a282505543fb108586",
+    "stato": "eseguito",
+    "uscita": "['TLabel', 'TEntry', 'TButton']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.pack-riga": {
+    "impronta": "6e1acd585b66facc2c560bae816e307b16b85fe52aae81f71f71733a99947260",
+    "stato": "eseguito",
+    "uscita": "['OK', 'Annulla']\nright",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.grid": {
+    "impronta": "f8b49f884465d59a5246414fc9e0c786522b01ba53700400f03f86cf7ec6c129",
+    "stato": "eseguito",
+    "uscita": "2 (2, 4)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.grid-sticky": {
+    "impronta": "9db2b48b0a3574544540fecb062c3f15f2c3451f5e73cbcb15e47d684c4e8c48",
+    "stato": "eseguito",
+    "uscita": "e ew",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.grid-weight": {
+    "impronta": "651628ed17004ff82025326ccfb59e14813c1aa5ff3725d06b81f429efd6565a",
+    "stato": "eseguito",
+    "uscita": "1 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.place": {
+    "impronta": "9e6340dbdab9e1b852d88af77e05d4ce65eee4bd48d8765a8aab4794516d4355",
+    "stato": "eseguito",
+    "uscita": "0.5 0.5 center",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.frame-contenitore": {
+    "impronta": "e1b00ffd25367794967001db9744ab7251f55794696dd5eb82b4bbd7bede4ece",
+    "stato": "eseguito",
+    "uscita": "TFrame 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.labelframe": {
+    "impronta": "3248e6a97634ce61ac705c6188a8c36d009a4915aad76a2e495db9d06745baf6",
+    "stato": "eseguito",
+    "uscita": "Contatto 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.panedwindow": {
+    "impronta": "85ff91c60a8bcbc235ef80726cdbc88a869b979c894049b9c4fb62dda7658d39",
+    "stato": "eseguito",
+    "uscita": "2 horizontal",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.stringvar": {
+    "impronta": "f15e42881ee0e0cc8e0f6572215b0fc9a63e9a842aaa7c769737fd18fe751038",
+    "stato": "eseguito",
+    "uscita": "Marco Marco\nGiulia",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.intvar": {
+    "impronta": "500b881e914b56df1fef638acfe1054181a9435a9cbfe46fb5f904b3400a7d9f",
+    "stato": "eseguito",
+    "uscita": "7 14",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.doublevar": {
+    "impronta": "83ddcfc5ea43aa9b1687433c15a7c73ba1abd3c5ab71671dab409b73bea0dc3c",
+    "stato": "eseguito",
+    "uscita": "12.5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.booleanvar": {
+    "impronta": "977ae5248fdd96e2003cb2e3161ed4b8538facfbb255ae43e6ee6e94bb14d0d4",
+    "stato": "eseguito",
+    "uscita": "True\nFalse",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.textvariable": {
+    "impronta": "0286f5ec1c9c82fd8f2808d8c77d433ea70408481473d3345db491ae89cbbc9f",
+    "stato": "eseguito",
+    "uscita": "Salvato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.trace-add": {
+    "impronta": "2f712e1a11635097827ee3fc9be83d7ff679256d94b6e4c70f5128cecffabf36",
+    "stato": "eseguito",
+    "uscita": "cerco: Ann\ncerco: Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.trace-remove": {
+    "impronta": "840270e91a3a98b5d411df17bbbab452646cc1f8a9d11158b8e632907f0b294f",
+    "stato": "eseguito",
+    "uscita": "['Anna'] Marco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.intvar-errore": {
+    "impronta": "065fc7fad10fd4ec745bd438cb49fffeb1f93d5aa65497bdad502657950ae4b0",
+    "stato": "eseguito",
+    "uscita": "Inserisci un numero intero\n34",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.evento-command-argomenti": {
+    "impronta": "da96e6da2aa714b2a3521a2c1cfdd9cd5c49508abfa134431b565a339dfd39ac",
+    "stato": "eseguito",
+    "uscita": "Apro Marco\nApro Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.bind": {
+    "impronta": "4f33c145545d3c0f606182db8cb086d682c0317c8ca185e9057a78392c2135b8",
+    "stato": "eseguito",
+    "uscita": "clic in 10 5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.evento-tastiera": {
+    "impronta": "832046efc4dc736a155b52716964c3e97a19ff61d803bab5fa9e43c5a20f6bb3",
+    "stato": "eseguito",
+    "uscita": "tasto a\nesco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.evento-invio": {
+    "impronta": "cb9fa5b8c99aa9632b1ec170c6701c36b43545fb16817892fa10a8d09fc115a0",
+    "stato": "eseguito",
+    "uscita": "Cerco Anna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.evento-mouse": {
+    "impronta": "71821f2c2dbd0685ee23b8ada1a68678666850d7d5ad519b78a9e71a6bacb390",
+    "stato": "eseguito",
+    "uscita": "doppio clic\ntasto destro",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.event-generate": {
+    "impronta": "902879bd9ff84a717d71ca8d34dd853092b36a25b7c85b26122cba2b04130fab",
+    "stato": "eseguito",
+    "uscita": "[(20, 30), (40, 50)]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.evento-virtuale": {
+    "impronta": "1baec48bb97b2b1824d7738d4d6f48fd32ca8b29ec1c2e0b220eb38a2ad77c29",
+    "stato": "eseguito",
+    "uscita": "salvataggio\nsalvataggio",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.evento-combobox": {
+    "impronta": "202416aed13ad4db322adee3cc14a815d5fc15d11ecdc3721c7ac02be9ee789e",
+    "stato": "eseguito",
+    "uscita": "dopo set\nscelta: Milano",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.chiusura-protocollo": {
+    "impronta": "9212f2ca1cc5ab6b64b5349a493f524a4cf9ced1514bb356a5bb7ce282e4439e",
+    "stato": "eseguito",
+    "uscita": "salvo e chiudo",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.unbind": {
+    "impronta": "c3ebb6e32aad92855fffb5fb307b1885ea02d3c2bfcc528e460ffe2741d08b8c",
+    "stato": "eseguito",
+    "uscita": "premuto\nfine",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.messagebox-info": {
+    "impronta": "ddde7f7dc1469bfe6ee9ecd5bb74266c90600e991dfcdfe795541ba889ffc4a7",
+    "stato": "eseguito",
+    "uscita": "[showinfo] Rubrica: Contatto salvato\nmessaggio chiuso",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.messagebox-errore": {
+    "impronta": "5b884f1c2587a64cecb7d1b4e59c717af8223398a58215ff8e4093a6739cb716",
+    "stato": "eseguito",
+    "uscita": "[showwarning] Dati mancanti: Scrivi il nome del contatto\n[showerror] Errore: Impossibile aprire rubrica.db\nfatto",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.messagebox-conferma": {
+    "impronta": "c9d09dfea69d96729ab5e006cfd39450ac9ca99ae7a9c9811a8627cdd2237909",
+    "stato": "eseguito",
+    "uscita": "[askyesno] Elimina: Eliminare Anna Bianchi dalla rubrica?\ncontatto eliminato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.filedialog-apri": {
+    "impronta": "3361ef172069f26dad4ac71419036daa2468fad07c55dae7359f114ca970209f",
+    "stato": "eseguito",
+    "uscita": "[askopenfilename] Apri la rubrica\nApro contatti.txt",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.filedialog-salva": {
+    "impronta": "54bb6a44e9d06555fa9f7bd50d560dddc4a759cc506f6620d6f4ad6af05a4a8b",
+    "stato": "eseguito",
+    "uscita": "[asksaveasfilename]\nSalvo in rubrica.csv",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.filedialog-cartella": {
+    "impronta": "4435781b60177571ba171b8816813770653d7c0243f12ce4fbb31e05f7da943a",
+    "stato": "eseguito",
+    "uscita": "[askdirectory] Cartella dei backup\nBackup in .",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.simpledialog": {
+    "impronta": "e77eed2c9f554728ba16c81254d2d5d9c92d8213722ec42f825ade46de47a0ad",
+    "stato": "eseguito",
+    "uscita": "[askstring] Nuovo gruppo: Come si chiama il gruppo?\nCreo il gruppo Anna Bianchi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.toplevel-modale": {
+    "impronta": "8aa4817c86925d3968b4b21f0f3d6feb50c20685cfa9396458c087e45f94d83f",
+    "stato": "eseguito",
+    "uscita": "dialogo chiuso",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.menu-barra": {
+    "impronta": "74d549e62f24dafc632921a602eca470567b2496014cf1d70d8c359ffafc7aaa",
+    "stato": "eseguito",
+    "uscita": "nuovo contatto\n2 Nuovo",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.menu-sottomenu": {
+    "impronta": "cb95eeeb43c821255e84191fcc886783e48b653d28f58aa63eb62443f7a8c6df",
+    "stato": "eseguito",
+    "uscita": "esporto in JSON\ncascade 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.menu-scorciatoie": {
+    "impronta": "6d245d361dff4a004376d464a27b368ccc3c0f9ee69c82551314097c10e431e9",
+    "stato": "eseguito",
+    "uscita": "salvato\nsalvato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.menu-spunta": {
+    "impronta": "dc6d2168eec164f66f31b802d5ec28380397cfc6f8f29842ebebf127b0a12c9b",
+    "stato": "eseguito",
+    "uscita": "False scuro",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.menu-stato": {
+    "impronta": "79bacfc8e28a47e26a1a196a6592c7f7165d91d688a5d46c0ec41dbe1dbaacf9",
+    "stato": "eseguito",
+    "uscita": "disabled\nnormal",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.menu-contestuale": {
+    "impronta": "22068808469cbac84f2eb94c7400e9507c7ad4582fa0e0ae713d4e2bc17608cb",
+    "stato": "eseguito",
+    "uscita": "True 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.listbox": {
+    "impronta": "bf7eca5df718cc744123c23baeffddbf527868f8ad09bdd5f5a1e37b0a2bff1c",
+    "stato": "eseguito",
+    "uscita": "3 ('Anna', 'Marco', 'Giulia')\n('Marco', 'Giulia')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.listbox-selezione": {
+    "impronta": "f52cd61603da9d8311bd255a49011da8e3c888110d6a1566ac8963d68db1aa73",
+    "stato": "eseguito",
+    "uscita": "Scelto Marco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.scrollbar": {
+    "impronta": "1e6d902f57e5d56f902a79f20a4b0e90d2fe4ac906608f8b5714125c9af1ba33",
+    "stato": "eseguito",
+    "uscita": "0.5",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.treeview-colonne": {
+    "impronta": "2a6927cd0dd7f9e53fb8fb58aedf45419a9708b7ecd53ec75c4931b322633cd4",
+    "stato": "eseguito",
+    "uscita": "('nome', 'cognome', 'telefono') Cognome",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.treeview-righe": {
+    "impronta": "d05e8c9b3625424606d93357c1c1d7067b16cb52d90ad6103c6b2a8248c1ad26",
+    "stato": "eseguito",
+    "uscita": "('1', '2')\n('Marco', 'Conti', '333 000 0102')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.treeview-selezione": {
+    "impronta": "9c0cf09aeb57ca1d2ff6d4eda74131a2d27e237ed7d37b42ce5b8d31cb832013",
+    "stato": "eseguito",
+    "uscita": "Scelto Marco",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.treeview-modifica": {
+    "impronta": "5572148037bcc2ebffe1a78d8ed48a43cda743297971ca5f711492f85e59184c",
+    "stato": "eseguito",
+    "uscita": "('Anna', '333 000 0199')\nAnna B.",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.treeview-ordina": {
+    "impronta": "5317aa68f92ad6acad30e0f817734a4e46717f6daadd93f6dcee57f9d776a7af",
+    "stato": "eseguito",
+    "uscita": "['Anna', 'Giulia', 'Marco']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.treeview-elimina": {
+    "impronta": "46c64cf6f6d6a20f9692a41a9c6c6d89b1491e633aa7e28855857eb97f2d8a53",
+    "stato": "eseguito",
+    "uscita": "('1', '3')\n0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.canvas-forme": {
+    "impronta": "9dc73f1f1914d4df22a13c463da2dd04bb04b2f0b4e2c7f63885d47ad7e09904",
+    "stato": "eseguito",
+    "uscita": "1 2 3 [20.0, 20.0, 120.0, 80.0]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.canvas-testo": {
+    "impronta": "4a39aa391f732ffd734c5784892472ce2ff9b0e4634125a3d7fa58994ee54ee1",
+    "stato": "eseguito",
+    "uscita": "text Rubrica 2027",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.canvas-immagine": {
+    "impronta": "f8c66801982e34239d66f1b7710016fe290b009d794c89ee53e5c91da5a72cd0",
+    "stato": "eseguito",
+    "uscita": "image (10, 10, 70, 40)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.canvas-sposta": {
+    "impronta": "a217acc4c88414bf0bddd010a06d783ddd6ecc8d6a0782ffb81c2c3ddc43400e",
+    "stato": "eseguito",
+    "uscita": "[40.0, 30.0, 80.0, 70.0]\ngreen",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.canvas-eventi": {
+    "impronta": "9c4da69607c01819881e956fae895541d01d09822fcb6db839761a523780bd0a",
+    "stato": "eseguito",
+    "uscita": "True\nTrue",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.canvas-tag": {
+    "impronta": "24048b54aadec62463fbf9f89c731c47caacd27892b35d5ee4f6abed25996f67",
+    "stato": "eseguito",
+    "uscita": "3\n1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.stile-tema": {
+    "impronta": "b1392a6b579e0eb68a5792bca129d38fa68a633e1dedede0e397a76ec3c5a74b",
+    "stato": "eseguito",
+    "uscita": "True\nclam",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.stile-configure": {
+    "impronta": "7fdb443b8df488c46689378c83ecdb51cd87f9763636d0f8c0a0d6fe9a4ec7ae",
+    "stato": "eseguito",
+    "uscita": "darkgreen navy",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.stile-map": {
+    "impronta": "71e0278baa754a802cb0ea055e8408efd1c63d07d538635c3caed8c326e57c55",
+    "stato": "eseguito",
+    "uscita": "[('disabled', 'gray'), ('active', 'blue')]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.stile-nome": {
+    "impronta": "0e1d8366b26a4de66777a7c2b628ace2b73e56cd5f562b35fb0389b6f9b5165e",
+    "stato": "eseguito",
+    "uscita": "Allarme.TButton red",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.font-predefinito": {
+    "impronta": "3172360914fb19f9d696895394af8a45091188ad0f8a8ea6ba51137c049e3875",
+    "stato": "eseguito",
+    "uscita": "12 12",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.sqlite-connetti": {
+    "impronta": "515068e20ee3122335aba9bf2c0f032a8ce6c069db9c344708438f26d2541f93",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.sqlite-treeview": {
+    "impronta": "f9faa29cc8f4daa4174771df24c0c5d9f8429aa9ef9b88340f98d725eb46361d",
+    "stato": "eseguito",
+    "uscita": "3 ('Anna', '333 000 0101')",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.sqlite-inserisci": {
+    "impronta": "60b7c56d8809f4d1ab1982a3fb91f64cdd3487054022836319b625a705577e35",
+    "stato": "eseguito",
+    "uscita": "[('Sara Bruni',)] ''",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.json-salva": {
+    "impronta": "69c28a5d5ce58bcab99b60e9b2fc5c318cb0807f78399c256821d7eefca066aa",
+    "stato": "eseguito",
+    "uscita": "[['Anna', 'Roma'], ['Giulia', 'Torino']]",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.csv-esporta": {
+    "impronta": "bf74fd27f5b8a891b1b187bfb17bd5deada240bfc09150638d6aec6ccc5ae032",
+    "stato": "eseguito",
+    "uscita": "['nome,telefono', 'Anna,333 000 0101', 'Marco,333 000 0102']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.after": {
+    "impronta": "ab85bb2019bdc11ef023c9b9db98795ae2ed88379fdd4ca3dedc939d96cbb999",
+    "stato": "eseguito",
+    "uscita": "Sono passati 100 ms",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.after-ripeti": {
+    "impronta": "4233e1658e536e3f948d6484d1b0ceb168089c338082c46e76ab84b665846ed8",
+    "stato": "eseguito",
+    "uscita": "mancano 3\nmancano 2\nmancano 1\nmancano 0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.after-cancel": {
+    "impronta": "1cae3d5170396b83fd9f4437189455a35de68547d10889d7c6778f42b95beec3",
+    "stato": "eseguito",
+    "uscita": "annullato",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.thread-queue": {
+    "impronta": "d4169cd130cb63f3b261298b133d81a5fea9732b623954977e6ea32f23c0fddb",
+    "stato": "eseguito",
+    "uscita": "risultato 499999500000",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "tkinter.after-animazione": {
+    "impronta": "ed6e642898c30d489ed99c8efb36f8c06650efc820792d14eb9b0a9508fe9a33",
+    "stato": "eseguito",
+    "uscita": "arrivata a 290.0",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  }
+}

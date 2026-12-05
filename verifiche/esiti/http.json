@@ -1,0 +1,23 @@
+{
+  "http.json-corpo": {
+    "impronta": "157204df67b08171705ba11a192c0ba805229e921e6fba4dc080bbf362cf776a",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "http.rest-errori-problem": {
+    "impronta": "5a3ff47f541b5fb3954ed90781f51af4ae0037282c398c6398a933d84fb790ec",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "http.auth-jwt": {
+    "impronta": "5a5223681a12ed65050d069482b994e6d924410ea8292b6137142e2e92a83cf2",
+    "stato": "sintassi",
+    "strumento": "JSON.parse (Node 24.22.3)",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  }
+}

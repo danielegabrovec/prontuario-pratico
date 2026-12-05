@@ -1,0 +1,1178 @@
+{
+  "mongo.ricetta-nome-inizia-con": {
+    "impronta": "c44e5ee4ded1495c179f637a0a5c7dda2402ea18dfed79e915ca0e235b39ac65",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-conta-per-citta": {
+    "impronta": "71889f6de2395986b5fad7aa51c4bee825888e50e42e0f8c9904b2734e24d90b",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-aggiungi-chiamata": {
+    "impronta": "7e60b0763ebeccf19b11dd60db503f91f9f1bb9c8d549eff65bf9fcfa71baf05",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-tre-piu-minuti": {
+    "impronta": "c899e25f6429636f002951c264fb5da3adeb7ee3a9c067ef44b33a9cafae9a23",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-aggiorna-molti": {
+    "impronta": "8bb76a98f3b47330e76f90f1b4fdd583dffb2c023675b064d87853cb6e7bf919",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-upsert-email": {
+    "impronta": "72c9c15e7df9b21b938acb11a1b9a281e3965c9d849eb5edc4044ad3cd95e257",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-paginare": {
+    "impronta": "1ed193916ba31033816906d1bb31987a69d2e9abc28f2fc5f37cf3e5869bc187",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-senza-email": {
+    "impronta": "5f689f64f239eca122ec27330572d688690e16015eed3495e91ae8ca83fc05d4",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-nati-anni-novanta": {
+    "impronta": "d6eb502d56c555112ebfc8dae4d35f168437fbdbaa5ba27eba2ffe1e04477431",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-minuti-totali": {
+    "impronta": "b0d990953496476a3952f5540a9780415abe8bc6e5c5436897b6583deb1b2d70",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-senza-chiamate": {
+    "impronta": "25333fb66790b6a7b40c0be24400f311939bb7b7a1d6d0315255e69083472b86",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-rinomina-campo": {
+    "impronta": "918b86519f08e7a3bef07bf55c9a0a5458a2ef0096f31cf25339a27a326d4d9e",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-elimina-con-chiamate": {
+    "impronta": "249424731ab6d964a18adbf131861399552ee65dc4610887b3fe794b423a01f4",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.ricetta-chiamate-giugno": {
+    "impronta": "025b6cd5b970ea438219c9733025b1b3e5a63b27d81d1ec959178509d21f9ec3",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.show-dbs": {
+    "impronta": "6f0e048a6943e68eefa2df441fd8eba7dfe7dee9d3c502ad332f6886d682720e",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.use-database": {
+    "impronta": "1a03ec5266b03ebcb5754f9cf03aaa884cedbcd154e8329943b0ccbc609c93f0",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.show-collections": {
+    "impronta": "9e4857dfadb6b27d6caae65a9a29af2ab6aa01fcb5ec79fd5ba9ac913cbe06bf",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.help-collezione": {
+    "impronta": "2aa5a89d7603375aea179f129e1bad0e4293a052dd37a20a1665c69471861d12",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.display-batch-size": {
+    "impronta": "570f2bfe0fa87d3c2b2c563934101064989964a424dcfe8056b52899c47dd10b",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.mongosh-esci": {
+    "impronta": "d119bfbc48f1efe70bc38c7f07ec75768bcad6a97b4f84c4b8ac688a001dc3a2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.crea-database": {
+    "impronta": "2d8d56da877e047d2b6f7bf575ddbcea7c2937f6f0e794a3c81af52c9df6ebfe",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.crea-collezione-implicita": {
+    "impronta": "b13b38342901e516cddc2fbacb88a62b76d4cca7d429d87fbcdd4d8c2e8358f8",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.create-collection": {
+    "impronta": "180945299e26eceb55e80ed62c0ba212b906c50ae2286cec7e0144021fd88bde",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.create-view": {
+    "impronta": "46187c2f4633ca6d41ccdbe8c000928dd86bfcc80618e739a4bc73d51ae63fff",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.drop-collezione": {
+    "impronta": "914dfdd7c03694f342232672b22e994f93007080ccc2e72fbcb22376b7f82c6b",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.drop-database": {
+    "impronta": "b40717d739d7447454a48e3059a582174f3c71d9d9ec0b02bdb04a576b4f27bd",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.rename-collezione": {
+    "impronta": "56d50f429f8bcd1ddf70e591a2ab337674afc6e2498706cb3885b9b054ef757b",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.id-obbligatorio": {
+    "impronta": "ee75999756b9c184bf670ce5f84935fc0fbad6c4df3b21c852dce2ca987bfbaa",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.objectid": {
+    "impronta": "f0ddd3341c5a7fdb49a6bac035862100fb25b69ecc532a28986cbf494be6b111",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.objectid-data": {
+    "impronta": "4f83de1d99670074f0efa9371cea6c2f119af690f675e04bedef4822b2dc921c",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-one": {
+    "impronta": "8aaf02c9a41274ce28a2ac0f55847bca1097302892db935a4c65717783e3f484",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-many": {
+    "impronta": "14bdf0f4080f18034a74cad39aa06474a7d723bc809f03a4f782232da9b04126",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-ordered": {
+    "impronta": "7261f8232ac2c9f4268aa5ddeaa824b3011e8c15047c8bf2ee08af35da75cf56",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-id-proprio": {
+    "impronta": "fa016156346bda93aa45d07d1ed5408099c1059459f51bb27c993dbbc512c6b9",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-annidato": {
+    "impronta": "78d9934b1230135be6f3dd41d897e5af5377245412529157c016343189cf2185",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-array": {
+    "impronta": "60d1bc655b895dbd813815f407fbad41cc2b120a8d5fd154997e5ffdf5df6f74",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-date": {
+    "impronta": "385885562dd8b452154b78f10c751de22b53b89f7e1bcc2569d47b8d52442d5d",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-adesso": {
+    "impronta": "1eae52e09d928eb8e1ce0e6f40ee8f07891a8bc8eaaa7b576bc83993c5f57306",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-numeri": {
+    "impronta": "c0014d8ce1246c546cdf1eea88237b5f1f5bf9c81be709db3e2f3201f4d16ba2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.insert-duplicato": {
+    "impronta": "14717f5a9c7b23d426b82e7ff33245c5a9b2bd662ef4280822f5bd8cea4f8868",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-tutti": {
+    "impronta": "0aea7b6971ad00d1dec47f1fa4663090b9093e37e35ccdda38d1a343243d4af6",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-filtro": {
+    "impronta": "14dce9eea34759a12a441d68b7692b5cfa79d9482cf6142cf7ee5b2ab42a0b68",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-one": {
+    "impronta": "9ebe702a923a02129a18d17b17d54aae070ab370c4277ae705604dd377100211",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-confronti": {
+    "impronta": "4bc6213855479214235ac5015e2e693ffde900b071b127a7a71bf5b4d408f2d5",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-ne": {
+    "impronta": "5a73123ce118b93ec6ec1d0e5276b8fbcd0be020029a2ad4cfd4cbeb4937a7fc",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-in": {
+    "impronta": "188316a9f21c6129bf3607d996201c31c65245cd5db182b08c244140eda588bf",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-nin": {
+    "impronta": "dfa78e5ac72cfb0202a18f92af418f22116adac56411d41dac0f1aed8f7fb7e8",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-and": {
+    "impronta": "f40522d3f3c07ca230d9f7318931e8c0802c3a749c0c127b6476228ec01636d2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-and-implicito": {
+    "impronta": "3c1a020c356ba70f6a6d97cf761e603dcc5032f0549c113144f9927a474bcae5",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-or": {
+    "impronta": "ddd7bb6cff7c2662b5b99532eefd0facb66c7544bd1f153d14bdcb25f754c5be",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-not": {
+    "impronta": "c51236f216ca7af820117233b5b8c87e8e55f3b1a458ce873a5833092a741b6a",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-exists": {
+    "impronta": "11a0884d5ad875a183eb6d1eb47a8e85ddfff14f6c6d2403da8e24c14aada754",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-null": {
+    "impronta": "c117880e51173dd02356d946f249a1de7aa976c4660a35cb34a7b233222f8357",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-regex": {
+    "impronta": "a515e88c9d108f4445b964cdce3f074039893c6ea05a45f84d303451932e74d4",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-regex-i": {
+    "impronta": "89d55969e4922247b451356f770285969105dccf4a57b196700b8cd3245d35d3",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-punto": {
+    "impronta": "20d2dc959be2232a06ca0c4d6a7406458e16bd0122171c2aa280a254da9fe92a",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-array-contiene": {
+    "impronta": "d6233e1d5bc107101e1af5c26aacd99ecaa4b13778b30f23c974197a220bfd14",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-all": {
+    "impronta": "5b92ac1e5e8b3fd641dbd3d6218872beebb50715dff1c1bfa5b3cb1f8e563f19",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-elemmatch": {
+    "impronta": "6912ba7619d62eb0f81c931454f3635c27b014de4981dc187f6058c28925124c",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-size": {
+    "impronta": "fa1a2f9f7c971b49cf97ecec058e3f21b46950146d1c5ee2d8afb3bdc3b36a83",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-date": {
+    "impronta": "a44a3ae6fde9ae44be7680406d05e6ec18c7deeef802cbbe7aa1e262b32f8313",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-expr": {
+    "impronta": "d11bcf35d5e16c8990861fa978fc4d4c18f12cdbd6c3eb4e50e97f32cad251ad",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.proiezione-includi": {
+    "impronta": "bf6d2a02505a21536fd767e61947102806a18ef3e3d6c0dc2a1b774f80f12d46",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.proiezione-escludi": {
+    "impronta": "c8c164a6534c6676604048eb30f01807169f945b3825daabdbf616348c0d8b61",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.proiezione-senza-id": {
+    "impronta": "225949843712b06b4c7d96b92ff9ee74d699834a15ef9ee16a2efb26ff58d2ad",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.proiezione-slice": {
+    "impronta": "eafd71562cee66c3bc3e73d53a257c55e93668f136bfbf7cbec889f7f9b1edec",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.proiezione-calcolata": {
+    "impronta": "0a6233c8a1f3411f07d3da3f12ecf0c1f0e26d3422829aae8eb670510e9a1675",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.sort": {
+    "impronta": "76f55942e674ec54a033967bc124f23ee258443646fe33a79ad05374c77297fa",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.sort-piu-campi": {
+    "impronta": "3879d2a5fec3840ab8be79e0c0ff7931ec18c38f91b70c5e0fea4c3bff72fc16",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.sort-collation": {
+    "impronta": "bb32fe9868a259a755e5e607c300bdb5df800c5ff9c429fe57578b6ba51da9b4",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.limit": {
+    "impronta": "9b4cf918827568c2ed11053af6168ec57f9f9f286ac0877b5c5bdbabe3d2feab",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.sort-limit-uno": {
+    "impronta": "d2a3fb5b64e9c4b0eb02a79f1998a8c550222592af5e8d09c4f58dd28554f6fc",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.skip": {
+    "impronta": "96e037a860bb533a4976238f068c66b60d5b4b1b2554a7a981aa670f457fc16f",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.count-documents": {
+    "impronta": "95ddeb79bc02a8fa7879c406aad6de6c245c4637d4cbc4c426409b90fa473bb3",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.distinct": {
+    "impronta": "d8759d8972b086e11ff43e03c216f90d13f3665a0404f46f5004fb86ce77d42f",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.cursore-foreach": {
+    "impronta": "1308ac7f2591e951dcb299ae4ff0fa2bc67a6a6bea397549f460f67d4c67ff7d",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.update-one": {
+    "impronta": "7f89222942ad978dfdea793aca6b56ab7a2f921c5b9ef88a1d01de61e5ca19d0",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.update-many": {
+    "impronta": "c742e6bada00b065e0d245d000018b2f390b20f355b57a86cbb8dd8960c585a3",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.set-annidato": {
+    "impronta": "57c4416fae1ef25c86c43216da5109c2f12811961a1b3c5eb10654aed9e6e131",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.unset": {
+    "impronta": "c21d4180eb40d05052c82d693e775dd74bc2f4216d29407080de46cab104a195",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.inc": {
+    "impronta": "ab0e5343fbdbba0dbebb58e096a7a9e29a1e5e778b14144b9e7d39331fd4c785",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.rename": {
+    "impronta": "3657fe7ccb3ec1f530daefa1d4e17f86700ef293b6b5656da5646b62ce159c63",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.current-date": {
+    "impronta": "6cd2c110c99104e3c428edb3116d849dd1acb1f64dcfad2203a9a45be951b653",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.push": {
+    "impronta": "8a83f1c5bf459fa4e4d5e3852b876336e476020e0c3f75ebafad92468f70f97f",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.push-each": {
+    "impronta": "60f5f5d784611c527e929410224ea112f6887e3e81495b1bad924ecf3718dc38",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.add-to-set": {
+    "impronta": "c7f78d46ccedbb5feae6af707d9b3359ef3e25e1aeef12c6261d34b881f27924",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.pull": {
+    "impronta": "4664615728b0f1202320787c527cec91bc40cbbcb3c0ab408f92920ada8ea347",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.posizionale": {
+    "impronta": "a7dfef9e0bbbb95c0483921f3a347afda7b6e2a2ba742ea3f404ae0c634be69d",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.array-filters": {
+    "impronta": "692e606fee342b50b8eff7c1ecc1057ec1f3b9dcf929701b1d0faa28d4c17476",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.upsert": {
+    "impronta": "82127ddad7e1374a63bca2d7df2274d5357701fd849daf00cebf856e9fa0c9d9",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.set-on-insert": {
+    "impronta": "f110b1a363870e97b402aee1eeebfa781b10b2488fe5dfe2913c057e1a99b92b",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.replace-one": {
+    "impronta": "0de1b6d50e8c816f3ff744096fbc5357a9548bfb0313cd8fd9765754ccf3d25e",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-one-and-update": {
+    "impronta": "8f3bd648eaf4ce50d4623e7dbce1039f1a34ef239b0b807bdf50b5ef2f37d5f6",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.update-pipeline": {
+    "impronta": "fc933256c87a7291273b6073d008afec83f620416f8ff09a62724d4de6da2321",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.bulk-write": {
+    "impronta": "73545eb7cfa7def6c824e8ad947cd0e0ff818135d408b6f55a714cadf81c9c7f",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.delete-one": {
+    "impronta": "77772a36d058940c6c9c8c6b5c1025c2c5eb1527ccb2a648e5b5e3713d073602",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.delete-many": {
+    "impronta": "97b4de34d6066dc01f9f408e376ab39fff5a88c8ae5dee2cb0ae14f33379bd32",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.delete-controlla": {
+    "impronta": "b8fcdb6dfbdb87f2ae8f38c1b6b4549a4967e655267f9204dee3c1d975a73826",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.find-one-and-delete": {
+    "impronta": "183c255b3a1ca1c7551454da5a7e522a81e034aa6aa306fc31429441acc0b007",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.delete-svuota": {
+    "impronta": "543ba200bcd87599e3a6b40511031c2cfc9eaceda06d0766912f505d20f78804",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.delete-vecchi": {
+    "impronta": "bfc80cf0189cedaa7008b3c2468504833711e57431b905d204f27b4dbe280dc2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.aggregate-base": {
+    "impronta": "6ec15e66c7f606330de94922624693518a0febb67cfb2686e8307552bfbbc7df",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.agg-match": {
+    "impronta": "2bce4206110766babdee053ee9135c912026bf0140610325bc22ea2f8a80a096",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.group-conta": {
+    "impronta": "56b1cf8bd348007e59aa3056513274a0bc712f066a8242e0f72b350b5dc1e901",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.group-sum": {
+    "impronta": "2b506a267c463c2db4bbbc74e7e9ea1b764d5099d6bd962c285e8fcaf079af38",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.group-avg": {
+    "impronta": "9b5a287c1a4c1e1f96d2fa723b5ee7dfac44f87d54d6581bb61a07c674b81ad5",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.group-max-min": {
+    "impronta": "706b7baf343f8d68bc71e9d9d6018decc91c221f677d43101f570979e8420015",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.agg-sort-limit": {
+    "impronta": "7aa4bcb7bbb9f1d6691ad116d92c63445cdeac637fd14d7c14ed25ed1b082d34",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.agg-project": {
+    "impronta": "dfac8db877e6d62eeff4becbb85327cc7e5979b8980b356f3819f72c6301beae",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.add-fields": {
+    "impronta": "fee21498f8663a0a4589a437233e248984060779aec6d6f83cf566a3d1579d76",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.unwind": {
+    "impronta": "c152e7dd8d84903dd4a7bd3806a4bb1f0ab0c6a46794f80fcd797ff09de6e5f8",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.unwind-vuoti": {
+    "impronta": "10935046745480b6af1d1bc4abaa46ab651a5256622c2609a645fdd34f6041d3",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.lookup": {
+    "impronta": "580a42073bdac328b9f66b9e98e97cf5eded474bdad9c3eb5de3153794e1ea4d",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.lookup-interno": {
+    "impronta": "c88898dc74e731c2d3f8a6589274a460f4b16abed5a39941c92b42a2c11563b9",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.lookup-pipeline": {
+    "impronta": "0e2a84abb502aaa72d4f423e8a691faac526b4d3bb5c544de84fe5c27b3ddd0f",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.agg-count": {
+    "impronta": "1fba66efcc4c0cd1b0e12a5400bc98953814eaf029f6967fd9d59adbc27027e1",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.group-filtra": {
+    "impronta": "571afea09b4c731f5a444b3ead06c67d89e8a9194862ea73c40db61a9ccb510a",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.group-per-mese": {
+    "impronta": "a1c34a3bc3b243bed4c20925b79b6da0029607286c2cd8a32dc7699c32a59c98",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.agg-cond": {
+    "impronta": "de3c615b589f74fd884b570ca3856a8b1a58c38bbc622e056c881f2ee124cc17",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.facet": {
+    "impronta": "3900e1004d371e29a0eba0b682de7f788a29098e2681c0ced9f4cdb64e77c355",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.bucket": {
+    "impronta": "74eee2d69d18478e5c7f1f92dd10c66fea9c182526c355deb95d70953ff3cd70",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.create-index": {
+    "impronta": "022a77b4b9423e07867c40a409e8f792cd5769b0ffb03abcda76a251135c6ff4",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.index-composto": {
+    "impronta": "8a574bcfb1687db150d8bb3548d8d24c87c08dfd2cd00dc319d78e205a705d92",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.index-unique": {
+    "impronta": "29567f948faea7f2979be642e9144bf53f5164757d18f8163e321ac77f964181",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.index-ttl": {
+    "impronta": "2d6eec7c936799adfa537584541b983c1daf228d29d918ed604218dba2b4334e",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.index-text": {
+    "impronta": "ecaf8b3a11dae8ff8b4abbf914c00f8fb5b90ad68e59604ad54b21f898ca8d9b",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.text-search": {
+    "impronta": "a4430f1802588e54c288238910c31336161deb8436d4ed9f57123878866e42a8",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.get-indexes": {
+    "impronta": "220a41b9f296d03f192b2cd2191383af49175553eb5fbffb32501ef11dbc18cd",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.drop-index": {
+    "impronta": "8d6357c635b0abbb361caaa5f52d0fbec7b7ff46b21cc88a98ae9abaa9395e76",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.explain": {
+    "impronta": "9e94e2560915200032bbe96cdccd5315977d8b6458c2b93f572943b6e447eacb",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.index-partial": {
+    "impronta": "f8f4ef939349dd1af4f91043fa166da4b71cd4f5876383dfd1b7cb15f4fe28d2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.hint": {
+    "impronta": "45a8fe2edaa47a3d6efc1c40f05927ca636afaf782da8f39684990b68ffa22dc",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validator-create": {
+    "impronta": "4017743bdbd641d1ed0ab5a58a8c4c8fb9aac52d0145673a8b5e52fce304d9ef",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validator-limiti": {
+    "impronta": "99504232518fe13560ac4168cf3f388783ff98962782fbf30fed08f8c47cfd38",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validator-collmod": {
+    "impronta": "0ee8df2f09bf648a0d3713d1f8a12fd18ab2d40827dd783ed4fe50c36b1f8943",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validation-level": {
+    "impronta": "fe0d21fbf3d3c80c5b4d1b121779c5b060e1aafcbcf70a1b7fdab77b506d3e02",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validation-action": {
+    "impronta": "7ca45adb104053d36697e48ba68575a8396309f01dd8c17e28c22ef8b1fd720e",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validator-leggi": {
+    "impronta": "4d54ad175c90a39a58e43956c8cb3c0302ea2cd8caa22438a8ee217d97f3e097",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.validator-errore": {
+    "impronta": "a738f8393e217f74fef9c0738fd29381247683da315d7df17fd0c1fc9fecb1cf",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.transazione-quando": {
+    "impronta": "ae91042955b13fffee2fef61e499c06d6559be9a2ec915123399908b4041f372",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.replica-set-locale": {
+    "impronta": "7d29b969b082c969c16c6682f500c6581c3054965d1693a13b151fc06d3ffa81",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.transazione-esegui": {
+    "impronta": "8f48f2180eff420c275edc306e2fbcc28cddab79e16a0a1141fa9aea5021b981",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.transazione-abort": {
+    "impronta": "7d4b228f87c94f5cfc0d173ad3435f13de221c207ccddb2e39d143128e7a9fcc",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.transazione-opzioni": {
+    "impronta": "add0adf3627ff0389b72b938758dd8f3364e82808ac1608d97737000872cf9dd",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-connetti": {
+    "impronta": "89cd6ec516b685f70634b0f11d0d8a127eb5af850a353eb7ce20753de966d84b",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-pool": {
+    "impronta": "9b6a4f60945f9f8beb79d4652e3959659969c9d7a45cd351dc48f73f096c33d0",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-insert-one": {
+    "impronta": "3ed640928a6468efbbbd4077be61d00fc6b8e00494fb814bb5677c84e2660f09",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-find": {
+    "impronta": "28d50a7fa326ecafca2163b445675c1f762a94a0ddb41af81645bf57a2d24906",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-find-one": {
+    "impronta": "f4df134a9fa328e1668db692928f6618a70e20eefcc1f61ca4755cb21ec574ef",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-parametri": {
+    "impronta": "6a55d634c8adb2e1ce572fbe8eb9b655793f6fa740fcba9edcb9da4a63715d27",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-update-one": {
+    "impronta": "8de91b68a93676d935e446aeba7e9fa16513c6ab9eb712f02c565f1c10e51e41",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-delete": {
+    "impronta": "a38b8dbc7452f6963d8365a845bdab638154146c1dca37de458dc11544e37a91",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-aggregate": {
+    "impronta": "5536b983bd95bce283030e0f55c7a9b20c5035b42df6236105cc10df03153b07",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-cursore": {
+    "impronta": "52ebb2b9a2568a151bf4e0e9570c47961bad4005a722bd2197db992fd6253dcd",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-chiudi": {
+    "impronta": "efa93cf242c81e1e6b5ef1c597baf77a6b72206d8856e6285a8372cf426eaa04",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.driver-transazione": {
+    "impronta": "4033fe1a3420772c8dcf2420b099cbf962d76a27c69734dad8573e0d880db491",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "mongo.mongoose-modello": {
+    "impronta": "88e08ff403d428024137b25231848767de5cd6783460c5237f8bfcd606fefb18",
+    "stato": "sintassi",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.pymongo-inserisci": {
+    "impronta": "54c24b51ab5f239ee67e5b0d9960672a3bfbaed9825c32eac5376821fa5effc1",
+    "stato": "sintassi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "mongo.pymongo-find": {
+    "impronta": "8119d9437c6a090b923d0c1d1d500255f4dcf3492586698c627cba5b28e604ae",
+    "stato": "sintassi",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-incorpora-riferisci": {
+    "impronta": "9d0bd48d0e92307502b5f1298bedc9951d0ce2559174bbbfc5d92b61d2ae1f02",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-uno-a-molti-incorporato": {
+    "impronta": "465a8dd376d7735fa32a2e402c6b4a851fb6f19805388ecc6112764cfcf51aed",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-uno-a-molti-riferimento": {
+    "impronta": "28644f6e44bb8ba23a5579b729a1294d0504b9df88e97417d73fc22f756cf8b5",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-molti-a-molti": {
+    "impronta": "f5d84cb8eec8d9e46754a027ff396f13f5e23bced952aa3744c1f49cf0ba5a90",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-schema-flessibile": {
+    "impronta": "27f3429b0341371b4c18256d5b8bc878322e5d055c3d3128fe54694b6c726b16",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-limite-16mb": {
+    "impronta": "3c2daa03834f190f59b3d59cbc38c72ae7c02c9fb7f6b8019fe325f02bebcb19",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-array-illimitati": {
+    "impronta": "3c2951156648e31ca90a079b1903726837e7e59b4de204b69bd90f8a63f03cf2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-duplica": {
+    "impronta": "13f20bcbf22259aee3aa6a91f0d0c1d9c29377a238fa3c6e982e4db9a757313f",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  },
+  "mongo.modello-quando-sql": {
+    "impronta": "fd7cd6dad6feae45ad2847094dd906d827cd4e29bf317fec758edf7169ad1af2",
+    "stato": "sintassi",
+    "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
+    "adattatore": "mongo/1",
+    "quando": "2026-12-05"
+  }
+}

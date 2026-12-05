@@ -1,0 +1,953 @@
+{
+  "ricette.dati-indexeddb-rubrica": {
+    "impronta": "c168b0d2d60621d86ead595d0629fa762a8202b022db6848949da1e5b78541d6",
+    "stato": "eseguito",
+    "uscita": "Nuovo id: 4\nId 1: Anna\nA Milano: Marco, Luca\nPer cognome: Giulia, Anna, Marco, Luca\nContatti: 3\nEmail doppia rifiutata: ConstraintError\nDopo lo svuotamento: 0\nDopo l’importazione: Anna (Roma), Marco (Bologna), Luca (Milano)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-node-sqlite-rubrica": {
+    "impronta": "4525145a92b6129a5144b1496db1fa59d60907bb3feb9f8a0907ecc3a8e50a13",
+    "stato": "eseguito",
+    "uscita": "Migrazioni: { da: 0, a: 3 }\nSeconda volta: { da: 3, a: 3 }\nNuovo id: 5\nId 2: { id: 2, nome: 'Marco', cognome: 'Conti', citta: 'Milano' }\nCerca «ar»: [ 'Sara Bruni', 'Marco Conti' ]\nSpostati: 1\nEliminati: 1\nAnnullata: FOREIGN KEY constraint failed\nPer gruppo: Famiglia 1, Amici 1, Lavoro 2\nEsportati: 4 contatti, il primo è Anna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-archivio-memoria": {
+    "impronta": "a0ed57eb6ef41918a723a8b7b520ee40c5d645e6806c27285be1186a25546eea",
+    "stato": "eseguito",
+    "uscita": "Id 3: Giulia\nA Milano: Marco, Luca\nNati dopo il 1988, per cognome: Giulia, Anna, Davide\nA Milano dopo lo spostamento: Luca\nRiaperta: 5 contatti, nuovo id 6\nGruppo Amici: Giulia, Sara",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-impostazioni-versione": {
+    "impronta": "c82969d7bf2be6b5a0c6f51aba5c25809ef6bf6648a03cb55d78c735e967a535",
+    "stato": "eseguito",
+    "uscita": "Primo avvio: {\"tema\":\"chiaro\",\"lingua\":\"it\",\"perPagina\":20,\"notifiche\":{\"email\":true,\"suono\":false}}\nDalla versione 1: {\"tema\":\"scuro\",\"lingua\":\"en\",\"perPagina\":20,\"notifiche\":{\"email\":false,\"suono\":false}}\nPagina: scuro en\nSalvato: {\"versione\":3,\"tema\":\"scuro\",\"lingua\":\"en\",\"perPagina\":50,\"notifiche\":{\"email\":false,\"suono\":false}}\nDati illeggibili: uso i predefiniti\nTema: chiaro",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-react-localstorage": {
+    "impronta": "d50720630e8cc38047c4abfaf62f96b6c0658e99c2e4f88094bc472ae5f028cb",
+    "stato": "eseguito",
+    "uscita": "<section><label><input type=\"checkbox\"/>Solo preferiti</label><ul><li><button type=\"button\" aria-pressed=\"true\">★</button>Anna Bianchi</li><li><button type=\"button\" aria-pressed=\"false\">☆</button>Marco Conti</li><li><button type=\"button\" aria-pressed=\"true\">★</button>Giulia Amato</li></ul><p>2 preferiti</p></section>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-cache-scadenza": {
+    "impronta": "777faf0951e777e297b8bdb4acd9768d41b54aa5d8240d20b78de4d28c81f4fb",
+    "stato": "eseguito",
+    "uscita": "Insieme: Anna Anna - chiamate: 1\nDopo 0,5 s - chiamate: 1\nDopo 1,5 s - chiamate: 2\nVoci: 2 - contatto 1 ancora in cache: false\nErrore: rete non disponibile - in cache: false",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-python-dataclass-json": {
+    "impronta": "8e3f33857f26fe0b1f1756a0161a18f25e510ad29068595fe3db7d780b9d064d",
+    "stato": "eseguito",
+    "uscita": "Contatto(nome='Marco', cognome='Conti', citta='Milano', email='marco@example.com', preferito=False, id=2)\nA Milano: ['Marco', 'Luca']\nPreferiti: ['Anna', 'Giulia']\nCampo sconosciuto: telefono\nRiaperta: 4 contatti, nuovo id 5\nMarco ora vive a Bologna",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-python-shelve": {
+    "impronta": "3960f38bc9e5fd574eda3b83b4595ee469f173050ce9b3ad7aabdee6fc001a7a",
+    "stato": "eseguito",
+    "uscita": "['anna', 'marco']\nContatto(nome='Marco Conti', citta='Milano', chiamate=[4, 18])\nFalse nessuno\nRimasti: 1\nMinuti di Marco: [4, 18, 1] totale 23",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-json-atomico": {
+    "impronta": "d1c6db716e07022e17d36eb0820083ab9bed688ed424e04777785a8b62e7dd92",
+    "stato": "eseguito",
+    "uscita": "All’avvio: { versione: 0, contatti: [] }\nDopo tre salvataggi insieme: { versione: 3, contatti: [ 'Anna', 'Marco', 'Giulia' ] }\nFile rovinato: { versione: 0, contatti: [] }\nCopia messa da parte: true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-csharp-json": {
+    "impronta": "7588a76d8ff970171d8fed92c000c85335fe17ade8fec707ed7cf7d06653707d",
+    "stato": "eseguito",
+    "uscita": "All'avvio: 0 contatti\nRiaperta: 3 contatti, nuovo id 4\n  1 Anna Bianchi (Roma) *\n  2 Marco Conti (Bologna)\n  4 Sara Bruni (città sconosciuta)\nNel file: \"contatti\": [",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-esporta-importa": {
+    "impronta": "2ba89f81ae090b2a07b32df664a8f7043dad8f62352294b5429c75e657977215",
+    "stato": "eseguito",
+    "uscita": "Backup: rubrica.json application/json\nImportati 2 contatti\nNel browser: Anna, Marco\nImportazione non riuscita: Non è un backup della rubrica\nImportazione non riuscita: Il file non è un JSON valido",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.dati-coda-offline": {
+    "impronta": "3cf9fd0cfb99917237f5886e2425e2ed80e608785991a6f0b057ec88dbab282d",
+    "stato": "eseguito",
+    "uscita": "Riprovo più tardi: rete non disponibile\nRiprovo più tardi: rete non disponibile\nIn attesa: 2\nRicevute: crea Anna, modifica Marco\nIn attesa: 0",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-python-crud": {
+    "impronta": "7148d533d468897187372c8824791d16972b47c3b9ce885857cbe74867b1fec8",
+    "stato": "eseguito",
+    "uscita": "Letto: {'id': 2, 'nome': 'Marco', 'cognome': 'Conti', 'email': 'marco@example.com', 'citta': 'Milano', 'gruppo_id': 3}\nA Milano: ['Marco', 'Luca']\nAggiornati: 1\nRifiutato: UNIQUE constraint failed: contatti.email\nRifiutato: campi non ammessi: ['telefono']\nEliminati: 1 poi 0\n  2 Marco Conti, Bologna (Amici)\n  3 Luca Ferri, Milano (Lavoro)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-csharp-crud": {
+    "impronta": "c8c683e31d7d5fe5b8f3da3f75b92f0809f3c22cadda6e08799411f158ebd1f3",
+    "stato": "eseguito",
+    "uscita": "Nuovo id: 4\nId 2: Contatto { Id = 2, Nome = Marco, Cognome = Conti, Email = marco@example.com, Citta = Milano }\nA Milano: Marco, Luca\nAggiornati: 1\nEliminati: 1\nEmail già usata\n  2 Marco Conti marco@example.com Bologna\n  3 Luca Ferri luca@example.com Milano\n  4 Davide Marini (senza email) Roma",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-c-crud": {
+    "impronta": "d48aa0ed5244be9b2292b06f734102bcbafbab192bd19f2ac109d795b27bd443",
+    "stato": "eseguito",
+    "uscita": "Nuovo id: 4\nA Milano:\n  2 Marco Conti (Milano)\n  4 Luca Ferri (Milano)\nSpostati: 1\nEliminati: 1, poi 0\nTutti:\n  3 Sara Bruni (-)\n  2 Marco Conti (Bologna)\n  4 Luca Ferri (Milano)\nRifiutato: NOT NULL constraint failed: contatti.nome",
+    "strumento": "GCC 16.2.0",
+    "adattatore": "c/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-paginazione-ricerca": {
+    "impronta": "5c3159998c6413523f137db719736713a47bba12d14a0bbf97b0f323d384a8bb",
+    "stato": "eseguito",
+    "uscita": "Pagina 1/3 (8): Giulia Amato, Anna Bianchi, Sara Bruni\nPagina 3/3 (8): Paolo Galli, Davide Marini\nPagina 3/3 (8): Paolo Galli, Davide Marini\nPagina 1/1 (2): Anna Bianchi, Davide Marini\nPagina 1/1 (2): Marco Conti, Elena Costa\nPagina 1/1 (0): nessuno\nBlocco 1: Giulia Amato, Anna Bianchi, Sara Bruni, Marco Conti\nBlocco 2: Elena Costa, Luca Ferri, Paolo Galli, Davide Marini",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-python-migrazioni": {
+    "impronta": "c89165184194a4cbd6d0dd6cbac246471765a699227a4b1271b91a53545e5389",
+    "stato": "eseguito",
+    "uscita": "Vecchia versione dell'app:\n  applicata 1: crea contatti\n  applicata 2: aggiungi email\nversioni [1, 2], colonne ['id', 'nome_completo', 'email']\nApp aggiornata:\n  applicata 3: dividi nome e cognome\nversioni [1, 2, 3], colonne ['id', 'email', 'nome', 'cognome']\n[('Anna', 'Bianchi', 'anna@example.com'), ('Marco', 'Conti', None)]\nDi nuovo, non cambia niente:\nUna migrazione sbagliata:\n  fallita 4: aggiungi telefono (no such column: numero_che_non_esiste), annullata\nversioni [1, 2, 3], colonne ['id', 'email', 'nome', 'cognome']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-seed": {
+    "impronta": "e2385180f754e6db5f77e2918f1214fb476106fe9ce4c99474eb80cab2951853",
+    "stato": "eseguito",
+    "uscita": "Primo giro:   { gruppi: 3, contatti: 8, chiamate: 200, minuti: 2953 }\nSecondo giro: { gruppi: 3, contatti: 8, chiamate: 200, minuti: 2953 }\nChi parla di più: Marco 537, Giulia 433, Davide 403",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-trasferimento": {
+    "impronta": "bd692fb0f233edeffe793133ded3996c28c07d0c10c582565a7ac17a6d5fbb21",
+    "stato": "eseguito",
+    "uscita": "All'inizio: Anna 100,00 €, Marco 20,50 € (totale 120,50 €)\nAnna dà 30,25 € a Marco: Anna 69,75 €, Marco 50,75 € (totale 120,50 €)\nRifiutato (SaldoInsufficiente): conto 2: saldo insufficiente o conto inesistente\nRifiutato (LookupError): conto 99 inesistente\nRifiutato (ValueError): trasferimento non valido\nDopo i rifiuti: Anna 69,75 €, Marco 50,75 € (totale 120,50 €)\nMovimenti registrati: 1",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-sql-report": {
+    "impronta": "d45a5589f0e5a75b4551c278f03227655637b341ec3615f7136ca6802d60ff88",
+    "stato": "eseguito",
+    "uscita": "gruppo         | contatti | chiamate | minuti | record\nLavoro         | 2        | 3        | 31     | 22\nAmici          | 3        | 1        | 25     | 25\nFamiglia       | 2        | 3        | 22     | 19\n(senza gruppo) | 1        | 0        | 0      | 0",
+    "strumento": "SQLite 3.54.1 + PostgreSQL 18.6",
+    "adattatore": "sql/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-postgres-node": {
+    "impronta": "674dd58aee1853d7b2ac16cc6ad2f847ca905e095edbfb7676977ea160579a8b",
+    "stato": "eseguito",
+    "uscita": "A Milano: Marco Conti, Luca Ferri\nCOUNT: string 8 | number 8\nNel gruppo Palestra: Sara, Elena\nAnnullata: 23505 gruppi_nome_key\nGruppi: Famiglia 2, Amici 1, Lavoro 2, Palestra 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-repository": {
+    "impronta": "ba08b59115b73224d943c813e242d425f3f259de565ae6ff2a1e88bd55db8a84",
+    "stato": "eseguito",
+    "uscita": "Con SQLite:\n  sqlite: Troppi preferiti\n  sqlite: Contatto 99 inesistente\n  sqlite: La città non può essere vuota\n  sqlite: preferiti Anna, Giulia, Luca; Marco a Bologna\nIn memoria, come in un test:\n  memoria: Troppi preferiti\n  memoria: Contatto 99 inesistente\n  memoria: La città non può essere vuota\n  memoria: preferiti Anna, Giulia, Luca; Marco a Bologna\nRiga vera: { id: 4, nome: 'Luca', citta: 'Milano', gruppo_id: 3, preferito: 1 }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-python-backup": {
+    "impronta": "cb345bc1998374d0fb32be84e816cb0862136d39e3a5b8358044351c0b8c046f",
+    "stato": "eseguito",
+    "uscita": "Backup:\n  rubrica-001.db: 4 pagine\n  rubrica-002.db: 4 pagine\n  rubrica-003.db: 4 pagine\n  rubrica-004.db: 5 pagine\n  rubrica-005.db: 5 pagine\nRimasti: ['rubrica-003.db', 'rubrica-004.db', 'rubrica-005.db']\nDopo l'errore: 0 contatti\nDopo il ripristino: 9 contatti",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.db-fts-ricerca": {
+    "impronta": "76eecb61279fd11b4ebe59c010129a0e0bc48fafd109be2bac2e762d710831a4",
+    "stato": "eseguito",
+    "uscita": "«caffe»: 2 risultati\n  4. [Caffè] con Luca - Lunedì in centro a Milano, parlare…\n  1. Cena da Anna - …portare il dolce e il [caffè].\n«milano riun»: 1 risultati\n  2. [Riunione] con Marco - …cliente di [Milano] prima della [riunione].\n«regal»: 1 risultati\n  3. Compleanno di Giulia - [Regalo]: un libro di cucina. Chiedere…\n«\"OR -»: 0 risultati\n«cucina»: 0 risultati\n«caffe»: 1 risultati\n  4. [Caffè] con Luca - Lunedì in centro a Milano, parlare…",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-csv-report-js": {
+    "impronta": "ae32e3c427561f3b9aca25a27a3483bcddffb936a2eccdf085f324a7b5678a46",
+    "stato": "eseguito",
+    "uscita": "Lette 8 righe\nNota di Davide: Ufficio: via Roma 1, \"scala B\"\nValidi: 7, minuti: 78\n  Milano: 2 contatti, 31 minuti\n  Torino: 1 contatti, 25 minuti\n  Roma: 2 contatti, 19 minuti\n  Napoli: 1 contatti, 3 minuti\n  (nessuna): 1 contatti, 0 minuti\nScartata la riga 8: minuti non validi «n.d.»",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-csv-report-py": {
+    "impronta": "7a00d40c92ced942c0f04322e989e3638a9970e9e6643198827ba44864b60577",
+    "stato": "eseguito",
+    "uscita": "Lette 8 righe\nNota di Davide: Ufficio: via Roma 1, \"scala B\"\nValidi: 7, minuti: 78\n  Milano: 2 contatti, 31 minuti\n  Torino: 1 contatti, 25 minuti\n  Roma: 2 contatti, 19 minuti\n  Napoli: 1 contatti, 3 minuti\n  (nessuna): 1 contatti, 0 minuti\nScartata la riga 8: minuti non validi «n.d.»",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-csv-report-cs": {
+    "impronta": "9886319a14c8b4eedd6ae4674b3097dcbf4e3bf0de1cc4b977fc9e74f176d260",
+    "stato": "eseguito",
+    "uscita": "Lette 8 righe\nNota di Davide: Ufficio: via Roma 1, \"scala B\"\nValidi: 7, minuti: 78\n  Milano: 2 contatti, 31 minuti\n  Torino: 1 contatti, 25 minuti\n  Roma: 2 contatti, 19 minuti\n  Napoli: 1 contatti, 3 minuti\n  (nessuna): 1 contatti, 0 minuti\nScartata la riga 8: minuti non validi «n.d.»",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-unisci-log": {
+    "impronta": "d280c7ee5490effe350c05cd83b7066ece10a56c312dd87c0b19be1d4cd4ca2b",
+    "stato": "eseguito",
+    "uscita": "Tutto: 8 voci\n[   web] 2027-05-03T10:00:01 INFO richiesta GET /contatti\n[    db] 2027-05-03T10:00:02 DEBUG connessione aperta\n[worker] 2027-05-03T10:00:03 INFO backup avviato\n[   web] 2027-05-03T10:00:05 WARNING risposta lenta: 1200 ms\n[worker] 2027-05-03T10:00:07 INFO backup finito\n[    db] 2027-05-03T10:00:08 ERROR inserimento fallito\n    Traceback (most recent call last):\n    sqlite3.IntegrityError: UNIQUE constraint failed: contatti.email\n[   web] 2027-05-03T10:00:09 INFO richiesta POST /contatti\n[    db] 2027-05-03T10:00:10 INFO connessione chiusa\nSolo i problemi: 2 voci\n[   web] 2027-05-03T10:00:05 WARNING risposta lenta: 1200 ms\n[    db] 2027-05-03T10:00:08 ERROR inserimento fallito\n    Traceback (most recent call last):\n    sqlite3.IntegrityError: UNIQUE constraint failed: contatti.email",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-grande-righe": {
+    "impronta": "5394d5ca744f89cc19d5bfbc6a7e2ce8e1312349153d6f6f6b6f3fa2d40fadfe",
+    "stato": "eseguito",
+    "uscita": "File di 3,8 MB\nRighe lette: 200001, errori: 0\n  Giulia: 25201 chiamate, 767960 minuti\n  Anna: 25085 chiamate, 766678 minuti\n  Paolo: 25121 chiamate, 764331 minuti\nPrima chiamata da 60 minuti: { contatto: 'Davide', giorno: '2027-12-28', minuti: 60 }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-grande-python": {
+    "impronta": "67ecd5b1341bde2b3efb27d96609604a50d8d421b7787ee53889ff2b49a41a55",
+    "stato": "eseguito",
+    "uscita": "File di 7,6 MB\nPrime 2 voci: [{'livello': 'INFO', 'percorso': '/contatti/1', 'ms': 147}, {'livello': 'INFO', 'percorso': '/cerca', 'ms': 94}]\nVoci valide: 299994, tempo medio 452 ms\nPer livello: {'INFO': 269946, 'WARNING': 24147, 'ERROR': 5901}\nOltre 800 ms: [('/gruppi', 6805), ('/contatti', 6691)]\nSHA-256: 0eccecea0e5d6e41",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-organizza-data": {
+    "impronta": "4205ecbe95fb11d098d9104b4558712b7b574860f42dcb8852a9d7fed6894171",
+    "stato": "eseguito",
+    "uscita": "Prova a vuoto:\n  foto-cena.jpg -> 2027/05/2027-05-21 foto-cena.jpg\n  note.txt -> 2026/12/2026-12-31 note.txt\n  preventivo.pdf -> 2027/05/2027-05-03 preventivo (2).pdf\n  rubrica.csv -> 2027/06/2027-06-10 rubrica.csv\nSpostati: 4\nRimasti in scaricati: 0\n  2026/12/2026-12-31 note.txt\n  2027/05/2027-05-03 preventivo (2).pdf\n  2027/05/2027-05-03 preventivo.pdf\n  2027/05/2027-05-21 foto-cena.jpg\n  2027/06/2027-06-10 rubrica.csv",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-confronta-cartelle": {
+    "impronta": "0af6b90fd613e87c13b7434bd7c3325f2e91846a240ab0ef3720e647f7a1a8d0",
+    "stato": "eseguito",
+    "uscita": "Solo in progetto: [ 'note/cena.txt' ]\nSolo in copia:    [ 'vecchio.txt' ]\nDiversi:          [ 'foto/logo.png', 'rubrica.csv' ]\nUguali:           [ 'note/riunione.txt' ]\nImpronte calcolate: 6",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-cerca-testo": {
+    "impronta": "eee1ae4df15efbc2dcb876813542fa27b44896ae3d17a33184a695251b61bc2b",
+    "stato": "eseguito",
+    "uscita": "«milano»: 4 righe\n  note/riunione.md:2: Preventivo per il cliente di [Milano]\n  rubrica.csv:2: Marco,[Milano]\n  rubrica.csv:3: Luca,[Milano]\n  vecchio.txt:1: Citt�: [Milano]\n«\\bcen\\w*»: 1 righe\n  note/cena.txt:1: [Cena] da Anna venerdì",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-json-csv": {
+    "impronta": "d4dedb11a09d034471c63cdc03dd59b39113327720761da006fc6d502dc08458",
+    "stato": "eseguito",
+    "uscita": "Inizia con il BOM: True\nid;nome;indirizzo.citta;indirizzo.cap;gruppi\n1;Anna Bianchi;Roma;00100;Famiglia\n2;Marco Conti;Milano;20100;Lavoro|Amici\n3;\"Giulia Amato; detta Giuly\";Torino;10100;\nUguale all'originale: True\n{\"id\": 2, \"nome\": \"Marco Conti\", \"indirizzo\": {\"citta\": \"Milano\", \"cap\": \"20100\"}, \"gruppi\": [\"Lavoro\", \"Amici\"]}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-spazio-cartella": {
+    "impronta": "f97f5b18c11c3375aaf29be6a4dd9de50a67cb7c10cadfabef77fed39c311461",
+    "stato": "eseguito",
+    "uscita": "Totale: 4,6 MB in 6 file\n  video/             4,1 MB   89%\n  foto/            427,7 KB    9%\n  documenti/        93,8 KB    2%\n  (file sciolti)   512 byte    0%\nI più grandi:\n     3,3 MB  video/presentazione.mp4\n   781,3 KB  video/prova.mp4\n   410,2 KB  foto/cena.jpg",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.file-zip-cartella": {
+    "impronta": "dcc303adaaeca7d0f18b0228b6deb265455e62912fd4c21d72c524846530766c",
+    "stato": "eseguito",
+    "uscita": "Nello zip: ['app.py', 'dati/rubrica.csv', 'LEGGIMI.md']\nVerifica: ok\n  rubrica/app.py              3400 byte, ridotto a meno della metà\n  rubrica/dati/rubrica.csv      34 byte\n  rubrica/LEGGIMI.md            10 byte\nEstratti: ['rubrica/app.py', 'rubrica/dati/rubrica.csv', 'rubrica/LEGGIMI.md']",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-rest-node": {
+    "impronta": "7a2d75e3d65362430558cde6df5074d1d0d4df3edc5fcbfa4460c4a1140dc36b",
+    "stato": "eseguito",
+    "uscita": "GET /contatti?citta=Milano -> 200 [{\"id\":2,\"nome\":\"Marco\",\"cognome\":\"Conti\",\"citta\":\"Milano\"}]\nPOST /contatti -> 201 {\"id\":4,\"nome\":\"Luca\",\"cognome\":\"Ferri\",\"citta\":\"Milano\"}\nGET /contatti/4 -> 200 {\"id\":4,\"nome\":\"Luca\",\"cognome\":\"Ferri\",\"citta\":\"Milano\"}\nPATCH /contatti/2 -> 200 {\"id\":2,\"nome\":\"Marco\",\"cognome\":\"Conti\",\"citta\":\"Bologna\"}\nDELETE /contatti/3 -> 204\nGET /contatti/3 -> 404 {\"errore\":\"Contatto 3 inesistente\"}\nPOST /contatti -> 422 {\"errore\":\"Il nome è obbligatorio\"}\nPOST /contatti -> 400 {\"errore\":\"JSON non valido\"}\nDELETE /contatti -> 405 {\"errore\":\"Metodo non ammesso\"}\nGET /gruppi -> 404 {\"errore\":\"Risorsa inesistente\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-rest-python": {
+    "impronta": "143803ae8a7cf427bcdfabf6cdf070753beb2d64fd74f0a0d549232e4821cc01",
+    "stato": "eseguito",
+    "uscita": "GET /contatti?citta=Milano -> 200 [{\"id\": 2, \"nome\": \"Marco\", \"cognome\": \"Conti\", \"citta\": \"Milano\"}]\nPOST /contatti -> 201 {\"id\": 4, \"nome\": \"Luca\", \"cognome\": \"Ferri\", \"citta\": \"Milano\"}\nDELETE /contatti/3 -> 204\nGET /contatti/3 -> 404 {\"errore\": \"Contatto 3 inesistente\"}\nPOST /contatti -> 422 {\"errore\": \"Il nome è obbligatorio\"}\nPOST /contatti -> 400 {\"errore\": \"JSON non valido\"}\nGET /gruppi -> 404 {\"errore\": \"Risorsa inesistente\"}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-client-retry": {
+    "impronta": "a88e3836acb3eb0160da21fbe9243a9457b2904eb99147467b629e0a7c6cd66d",
+    "stato": "eseguito",
+    "uscita": "instabile:\n  tentativo 1: HTTP 503, riprovo\n  tentativo 2: HTTP 503, riprovo\n  ok { percorso: '/instabile', nome: 'Anna' }\nlento:\n  tentativo 1: tempo scaduto, riprovo\n  Fallito dopo 2 tentativi (tempo scaduto)\nmanca:\n  HTTP 404: nessun contatto\nspento:\n  tentativo 1: rete: ECONNREFUSED, riprovo\n  Fallito dopo 2 tentativi (rete: ECONNREFUSED)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-valida-input": {
+    "impronta": "c55518286dbcd3fcea8e28a5338a2b6f9d2fd5a8119149a5607896b44f8ed2df",
+    "stato": "eseguito",
+    "uscita": "201 {\"id\":9,\"nome\":\"Elena\",\"cognome\":\"Costa\",\"email\":\"elena@example.com\",\"nato\":\"2001-09-15\"}\n422 ruolo: campo non previsto; nome: obbligatorio; cognome: al massimo 50 caratteri; email: email non valida; nato: data inesistente (AAAA-MM-GG); gruppoId: deve essere un intero\n422 preferito: deve essere di tipo boolean; gruppoId: almeno 1\n422 null: serve un oggetto JSON\n400 {\"errore\":\"JSON non valido\"}\n415 {\"errore\":\"Serve application/json\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-paginazione": {
+    "impronta": "d1bfa89500672a37fe51ba959497994516681a56817461d9fc97f5306461caba",
+    "stato": "eseguito",
+    "uscita": "Link: </contatti?pagina=2&perPagina=3>; rel=\"next\"\nCorpo: {\"dati\":[{\"id\":1,\"nome\":\"Anna Bianchi\"},{\"id\":2,\"nome\":\"Marco Conti\"},{\"id\":3,\"nome\":\"Giulia Amato\"}],\"pagina\":1,\"perPagina\":3,\"totale\":8,\"pagine\":3}\nTutti, 3 per pagina:\n  pagina 1/3: 3 contatti\n  pagina 2/3: 3 contatti\n  pagina 3/3: 2 contatti\nAnna, Marco, Giulia, Luca, Sara, Paolo, Elena, Davide (3 richieste)\nSolo i primi 4:\n  pagina 1/3: 3 contatti\n  pagina 2/3: 3 contatti\n1, 2, 3, 4 (2 richieste)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-client-python": {
+    "impronta": "3bf41308ae6f60de936dfa27c6fffc731d14c9192db9931be6a2f6348371beb4",
+    "stato": "eseguito",
+    "uscita": "A Milano: ['Marco', 'Luca']\nInstabile:\n  503, riprovo\n  503, riprovo\n  {'ok': True}\nErrore 401: token mancante o sbagliato\nCreato: {'id': 4, 'nome': 'Giulia', 'citta': 'Torino'}\nServer spento: True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-csharp-minimal": {
+    "impronta": "1a43960bf2e307111c08ca4bd470ad6f2ea5f3cdba8f5a5771b581d02a58692e",
+    "stato": "eseguito",
+    "uscita": "GET /contatti?citta=Milano -> 200 [{\"id\":2,\"nome\":\"Marco\",\"citta\":\"Milano\"}]\nPOST /contatti -> 201 {\"id\":4,\"nome\":\"Luca\",\"citta\":\"Milano\"}\n  Location: /contatti/4\nGET /contatti/4 -> 200 {\"id\":4,\"nome\":\"Luca\",\"citta\":\"Milano\"}\nDELETE /contatti/3 -> 204\nGET /contatti/3 -> 404 {\"errore\":\"Contatto 3 inesistente\"}\nPOST /contatti -> 422 {\"errore\":\"Serve il nome\"}\nRimasti: Anna (Roma), Marco (Milano), Luca (Milano)",
+    "strumento": ".NET SDK 10.0.404",
+    "adattatore": "csharp/2",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-errori-json": {
+    "impronta": "51e2362b85193f8c2e4aa2c9297889fcbbaa43f2561077137ddc2b6b4d598c9b",
+    "stato": "eseguito",
+    "uscita": "GET /contatti -> 200 application/json\n  [{\"id\":1,\"nome\":\"Anna\"},{\"id\":2,\"nome\":\"Marco\"}]\nGET /gruppi -> 404 application/problem+json\n  {\"type\":\"about:blank\",\"title\":\"Risorsa inesistente\",\"status\":404,\"detail\":\"Nessuna risorsa in /gruppi\",\"instance\":\"/gruppi\"}\nDELETE /contatti -> 405 application/problem+json (Allow: GET, POST)\n  {\"type\":\"about:blank\",\"title\":\"Metodo non ammesso\",\"status\":405,\"instance\":\"/contatti\"}\nPOST /contatti -> 400 application/problem+json\n  {\"type\":\"about:blank\",\"title\":\"JSON non valido\",\"status\":400,\"detail\":\"Unexpected end of JSON input\",\"instance\":\"/contatti\"}\nPOST /contatti -> 422 application/problem+json\n  {\"type\":\"about:blank\",\"title\":\"Dati non validi\",\"status\":422,\"detail\":\"Il campo nome è obbligatorio\",\"instance\":\"/contatti\"}\nGET /statistiche -> 500 application/problem+json\n  {\"type\":\"about:blank\",\"title\":\"Errore interno\",\"status\":500,\"detail\":\"Comunica il codice E1 all’assistenza\",\"instance\":\"/statistiche\"}\nRegistro del server: E1 TypeError: Cannot read properties of undefined (reading 'totale')",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-token": {
+    "impronta": "1a8778ed04069e56f1530420bfc0ab9c7360e41bb93043d37d6327ede7b57ea9",
+    "stato": "eseguito",
+    "uscita": "pubblica, senza token        200 {\"ok\":\"GET /stato\"}\nsenza token                  401 {\"errore\":\"Accesso richiesto\"} [WWW-Authenticate: Bearer]\nMarco                        200 {\"ok\":\"GET /contatti\",\"utente\":\"marco\"}\nMarco cancella               403 {\"errore\":\"Permesso negato\"}\nMarco si fa admin da solo    401 {\"errore\":\"Accesso richiesto\"} [WWW-Authenticate: Bearer]\nAnna cancella                200 {\"ok\":\"DELETE /contatti\",\"utente\":\"anna\"}\nAnna con token scaduto       401 {\"errore\":\"Accesso richiesto\"} [WWW-Authenticate: Bearer]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-limite-richieste": {
+    "impronta": "d07d540ae3cb1f60482e14802decd87fa6fc45c9218348e966b22bf58c1a4570",
+    "stato": "eseguito",
+    "uscita": "app-a 200(4) 200(3) 200(2) 200(1) 200(0) 429(0, riprova tra 2 s) 429(0, riprova tra 2 s)\napp-b 200(4) 200(3)\napp-a 200(0) 429(0, riprova tra 1 s)\napp-a 200(4) 200(3) 200(2) 200(1) 200(0) 429(0, riprova tra 2 s)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-etag": {
+    "impronta": "212f12ad6aea4b7b56b41417287b71b91e0b4f5e6ce6b3879c9d7d43cafce9f7",
+    "stato": "eseguito",
+    "uscita": "Prima lettura:\n  200: 37 byte scaricati\nSeconda lettura:\n  304: uso la copia, 0 byte scaricati\nDue persone modificano partendo dalla stessa versione:\n  PATCH {\"citta\":\"Bologna\"} -> 200 {\"id\":1,\"nome\":\"Anna\",\"citta\":\"Bologna\"}\n  PATCH {\"citta\":\"Torino\"} -> 412 {\"errore\":\"Dati cambiati nel frattempo: rileggi e riprova\"}\nDopo la modifica:\n  200: 40 byte scaricati\n  città: Bologna",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.api-sse": {
+    "impronta": "960e2d9a885a0299e8045f29749563ecde3bb9281b9fdb8c004e8bed82689163",
+    "stato": "eseguito",
+    "uscita": "Connessione 1\n  #1 chiamata: {\"da\":\"Anna\",\"minuti\":12}\n  #2 chiamata: {\"da\":\"Marco\",\"minuti\":4}\n  connessione caduta, mi riconnetto\nConnessione 2 (Last-Event-ID: 2)\n  #3 messaggio: {\"da\":\"Giulia\",\"testo\":\"Ci vediamo alle 8?\"}\nConnessioni aperte dal server: 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-react-ricerca-filtro": {
+    "impronta": "34f8bf1a3eb7b3b4ae88ae916bd671b9f22b4f53db7f869fdbff064d9fc0aaec",
+    "stato": "eseguito",
+    "uscita": "<section><input type=\"search\" placeholder=\"Nome o città\" aria-label=\"Cerca\" value=\"mi\"/><select aria-label=\"Gruppo\"><option>Tutti</option><option>Famiglia</option><option selected=\"\">Lavoro</option><option>Amici</option></select><label><input type=\"checkbox\"/>Solo preferiti</label><p role=\"status\">2 di 7</p><ul><li>Marco Conti (Milano)</li><li>Luca Ferri (Milano)</li></ul></section>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-react-form-validazione": {
+    "impronta": "05a7c73027b2f5cfbfc68af1096b53842f9e844b91be7f57f7a3cc8469d054c0",
+    "stato": "eseguito",
+    "uscita": "<form noValidate=\"\"><p><label for=\"_R_5_\">Nome</label><input id=\"_R_5_\" type=\"text\" name=\"nome\" value=\"Anna\"/></p><p><label for=\"_R_9_\">Email</label><input id=\"_R_9_\" type=\"email\" aria-invalid=\"true\" aria-describedby=\"_R_9_-errore\" name=\"email\" value=\"anna@\"/><span id=\"_R_9_-errore\">Email non valida</span></p><p><label for=\"_R_d_\">Telefono</label><input id=\"_R_d_\" type=\"tel\" aria-invalid=\"true\" aria-describedby=\"_R_d_-errore\" name=\"telefono\" value=\"333\"/><span id=\"_R_d_-errore\">Solo cifre e spazi, da 9 a 13</span></p><button type=\"submit\">Salva</button></form>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-react-tabella-ordinabile": {
+    "impronta": "750b79d9a662268d4f9dc280fc334c245704ae8d4262fd9eec599df13220a8a2",
+    "stato": "eseguito",
+    "uscita": "<table><thead><tr><th scope=\"col\" aria-sort=\"none\"><button type=\"button\">Nome</button></th><th scope=\"col\" aria-sort=\"none\"><button type=\"button\">Città</button></th><th scope=\"col\" aria-sort=\"descending\"><button type=\"button\">Minuti ▼</button></th></tr></thead><tbody><tr><td>Giulia</td><td>Torino</td><td>25</td></tr><tr><td>Marco</td><td>Milano</td><td>22</td></tr><tr><td>Anna</td><td>Roma</td><td>19</td></tr><tr><td>Sara</td><td>–</td><td>0</td></tr><tr><td>Elena</td><td>Bologna</td><td>–</td></tr></tbody></table>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-react-paginazione": {
+    "impronta": "ba782f45b5b42fa510aef2ee765af63eb89d97cc8f6674cfa40122bf0626b40e",
+    "stato": "eseguito",
+    "uscita": "<section><ul><li>Chiamata 10</li><li>Chiamata 11</li><li>Chiamata 12</li></ul><nav aria-label=\"Pagine\"><button type=\"button\">‹ Precedente</button><button type=\"button\">1</button><span>…</span><button type=\"button\">3</button><button type=\"button\" aria-current=\"page\">4</button><button type=\"button\">5</button><span>…</span><button type=\"button\">8</button><button type=\"button\">Successiva ›</button></nav><label>Per pagina <select><option value=\"3\" selected=\"\">3</option><option value=\"5\">5</option><option value=\"10\">10</option></select></label><p>10–12 di 23</p></section>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-react-undo-redo": {
+    "impronta": "ea5c203d8963b47254673d111659c43f6073e55c0afa9ce234c341f86411fdc1",
+    "stato": "eseguito",
+    "uscita": "<section><button type=\"button\">Annulla (2)</button><button type=\"button\">Ripeti (1)</button><ul><li>Anna <button type=\"button\">Elimina</button></li><li>Marco C. <button type=\"button\">Elimina</button></li><li>Giulia <button type=\"button\">Elimina</button></li></ul><form><input aria-label=\"Nuovo contatto\" value=\"\"/><button type=\"submit\">Aggiungi</button></form></section>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-react-tema-scuro": {
+    "impronta": "28e135c1c7c42d49d5b8959c33c6723fb280e4c1a3b4bc91a620409842bb552e",
+    "stato": "eseguito",
+    "uscita": "<style>:root { --sfondo: #fff; --testo: #1a1a1a; }\n[data-tema=scuro] { --sfondo: #121212; --testo: #eee; }\nbody { background: var(--sfondo); color: var(--testo); }</style><fieldset><legend>Tema (ora scuro)</legend><label><input type=\"radio\" name=\"tema\" value=\"chiaro\"/>Chiaro</label><label><input type=\"radio\" name=\"tema\" checked=\"\" value=\"scuro\"/>Scuro</label><label><input type=\"radio\" name=\"tema\" value=\"auto\"/>Come il sistema</label></fieldset>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-modale-accessibile": {
+    "impronta": "c173d420aff05a34184c4ab35943e682a649a62fd14886ee2e04b1569f961f17",
+    "stato": "eseguito",
+    "uscita": "Pulsante Elimina - aperta: true, modale: true, fuoco su: Annulla\n  scelta: elimina, esito: Contatto eliminato, fuoco su: Elimina Anna\nClic sullo sfondo - aperta: true, modale: true, fuoco su: Annulla\n  scelta: annulla, esito: Nessuna modifica, fuoco su: Elimina Anna\nPulsante Annulla - aperta: true, modale: true, fuoco su: Annulla\n  scelta: annulla, esito: Nessuna modifica, fuoco su: Elimina Anna",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-schede-accessibili": {
+    "impronta": "d0b8aca1cc82bb03e37420048065f66be0bb50d05efb76a75326bd135ed7d127",
+    "stato": "eseguito",
+    "uscita": "All’apertura    scheda: Contatti  pannello: Anna, Marco, Giulia     fuoco: -         -\nClic su Gruppi  scheda: Gruppi    pannello: Famiglia, Amici, Lavoro fuoco: Gruppi    #tab-gruppi\nFreccia destra  scheda: Chiamate  pannello: 7 chiamate              fuoco: Chiamate  #tab-chiamate\nAncora destra   scheda: Contatti  pannello: Anna, Marco, Giulia     fuoco: Contatti  #tab-contatti\nFine            scheda: Chiamate  pannello: 7 chiamate              fuoco: Chiamate  #tab-chiamate\nInizio          scheda: Contatti  pannello: Anna, Marco, Giulia     fuoco: Contatti  #tab-contatti\nNel giro del Tab: [\"Contatti\"]",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-menu-popover": {
+    "impronta": "3d185132f0ade6224173cb28dd494ef32037142e559b627a4ee2f3523c09c3ea",
+    "stato": "eseguito",
+    "uscita": "Clic sul pulsante    aperto: true, aria-expanded: true, fuoco: Modifica\nDue frecce giù       aperto: true, aria-expanded: true, fuoco: Elimina\nAncora giù           aperto: true, aria-expanded: true, fuoco: Modifica\nFine                 aperto: true, aria-expanded: true, fuoco: Elimina\nScelta Elimina       aperto: false, aria-expanded: false, fuoco: Azioni\nScelto: elimina\nAperto e richiuso    aperto: false, aria-expanded: false, fuoco: Azioni",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-notifiche-toast": {
+    "impronta": "d501660a55d2c3cbd8689e5462b4a0263f937b81b8ee4dbcd0c03646aba0e710",
+    "stato": "eseguito",
+    "uscita": "Subito: Marco modificato | Giulia eliminata | Salvataggio non riuscito\nChiusa la prima: Giulia eliminata | Salvataggio non riuscito\nDopo 300 ms: Salvataggio non riuscito | <b>Luca</b> & co. aggiunti\nDopo altri 250 ms: (nessuna)\nHTML iniettato: false",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-validazione-nativa": {
+    "impronta": "bce28dcdfbc8829f02f823a3f1ae4f780134b1f9c22e56007404cdb6835ba19d",
+    "stato": "eseguito",
+    "uscita": "Errori: nome (Solo spazi non valgono), email (Campo obbligatorio)\nFuoco su: nome\nErrori: nome (Almeno 2 lettere), email (Formato non valido), telefono (Usa il formato 333 000 0000), nato (La data non può essere nel futuro)\nFuoco su: nome\nInviato: {\"nome\":\"Anna\",\"email\":\"anna@example.com\",\"telefono\":\"333 000 0101\",\"nato\":\"1990-05-12\"}",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.ui-autocompletamento": {
+    "impronta": "76c1276449e419c7866377d8087f8ab6ad13215998c2e1a8fd51a7174ef672a7",
+    "stato": "eseguito",
+    "uscita": "Scritto «ar»   expanded=true attiva=- Marco Conti, Sara Bruni, Davide Marini\nPrima voce: M<mark>ar</mark>co Conti\nGiù due volte  expanded=true attiva=suggerimento-1 Marco Conti, [Sara Bruni], Davide Marini\nSu due volte   expanded=true attiva=suggerimento-2 Marco Conti, Sara Bruni, [Davide Marini]\nInvio          expanded=false attiva=- (chiuso)\nScelto: Davide Marini - nella casella: Davide Marini\nScritto «zzz»  expanded=false attiva=- (chiuso)\nEsc            expanded=false attiva=- (chiuso)",
+    "strumento": "Chromium 149.0.7827.55",
+    "adattatore": "browser/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-electron-leggi-file": {
+    "impronta": "016aabdcf57d19ee1900d59d572d144ef4427036e91264832bed1c459304d3c4",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-electron-impostazioni": {
+    "impronta": "4f9dc649cf14bd0b21cbb585231faacff9ca314e8a16a9b1e94318e76fb98151",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-electron-menu": {
+    "impronta": "ff056013c57616513bf8c6a4dd46511c7ec0029794b8d736965670855cfbb421",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-electron-salva-con-nome": {
+    "impronta": "bbdb48be8100a5b6a617663e1978a85e22032c3ae88b0c3bf8128ee9d077a61c",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-electron-navigazione-sicura": {
+    "impronta": "001278f5575f598baadf86cb836428c47787651ecbf77158ab864d4bbb0ef04e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-tauri-comando-errore": {
+    "impronta": "2b92708e552dfc6842c2f106e871d24ee1312813c335ac92123b419e20c91c1e",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-tauri-leggi-file": {
+    "impronta": "e1a1f68a1ad95281e0029fd55ba6554b13f0f5fe028da882a101a55069521bd6",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.desktop-tauri-menu": {
+    "impronta": "c68163693083d2cf2f9c605380083c152d48e489206d252044622cccffc28b81",
+    "stato": "compilato",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-bash-backup-rotazione": {
+    "impronta": "7b25c7c067d94bc8a40e0689d1709414328cc7b53094301e375faa05717573d4",
+    "stato": "eseguito",
+    "uscita": "creato: backup/dati-2027-05-03.tar.gz\neliminato: backup/dati-2027-04-28.tar.gz\neliminato: backup/dati-2027-04-29.tar.gz\neliminato: backup/dati-2027-04-30.tar.gz\nrimasti:\ndati-2027-05-01.tar.gz\ndati-2027-05-02.tar.gz\ndati-2027-05-03.tar.gz\ncontenuto dell’ultimo:\ndati/\ndati/anna.txt",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-ps-rinomina-foto": {
+    "impronta": "40e6f0f3918459665015bb4b18e20a24f0c53f731e94f01d1a0ddf9d61371aeb",
+    "stato": "eseguito",
+    "uscita": "--- prova con -WhatIf ---\nWhat if: Performing the operation \"Rinomina in 2027-05-03_001.jpg\" on target \"IMG_0007.JPG\".\nWhat if: Performing the operation \"Rinomina in 2027-05-03_002.jpg\" on target \"IMG_0008.JPG\".\nWhat if: Performing the operation \"Rinomina in 2027-05-04_001.png\" on target \"IMG_0009.png\".\nWhat if: Performing the operation \"Rinomina in 2027-05-04_002.jpeg\" on target \"scansione.jpeg\".\n--- rinomina vera ---\n2027-05-03_001.jpg, 2027-05-03_002.jpg, 2027-05-04_001.png, 2027-05-04_002.jpeg, appunti.txt",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-ps-pulisci-download": {
+    "impronta": "3924f55e0bf8816e983d6dbe95284eca38479a9f74e9a94c69b47611c938351d",
+    "stato": "eseguito",
+    "uscita": "--- prova con -WhatIf ---\nWhat if: Performing the operation \"Eliminare\" on target \"fattura.pdf\".\nWhat if: Performing the operation \"Eliminare\" on target \"installer.zip\".\nWhat if: Performing the operation \"Eliminare\" on target \"vecchi/bozza.txt\".\nEliminati: 0 su 3 candidati\n--- eliminazione vera ---\nEliminati: 3 su 3 candidati\nRimasti:\n  appunti.txt\n  foto.jpg\n  scarico.part",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-python-argparse-cartella": {
+    "impronta": "9256a3388fc73348a02b2700304d116844ff7fb0e7de443ef3034ca32103c8ed",
+    "stato": "eseguito",
+    "uscita": "estensione    file      byte\n.jpg             1      5000\n.txt             2       200\n.md              1        40\n(nessuna)        1        10\ntotale           5      5250\n\nestensione    file      byte\n.csv             1       300\n.txt             2       200\ntotale           3       500\n\n{\"file\": 3, \"byte\": 5420, \"per_estensione\": {\".jpg\": {\"file\": 1, \"byte\": 5000}, \".csv\": {\"file\": 1, \"byte\": 300}, \".txt\": {\"file\": 1, \"byte\": 120}}}",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-node-controlla-link": {
+    "impronta": "b7031b17a58f512c46e1a083f79bce5fe97c9f850f1480ec464e0b988d11ea47",
+    "stato": "eseguito",
+    "uscita": "riga 2  ok     file    immagini/logo.png\nriga 2  ROTTO  file    manuale.pdf (file non trovato)\nriga 3  ok     web     https://example.com/rubrica\nriga 3  ROTTO  web     https:// (indirizzo non valido)\nriga 4  ok     altro   mailto:anna@example.com\nriga 4  ok     ancora  #guida\n2 link da correggere",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-git-pre-commit-console-log": {
+    "impronta": "70fc9acf8cb77f36777844cb94b199ce0858149d4ed8137a81b1d3c3f80c8752",
+    "stato": "eseguito",
+    "uscita": "Commit bloccato: righe con console.log in staging:\n+  console.log(a, b)\nprimo tentativo rifiutato\nsecondo tentativo riuscito\nAggiunge somma",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-pianifica-compito": {
+    "impronta": "6f1628d68e412688c16e98fba345a9396306dfa68a6bbb62f097f99b4418dc14",
+    "stato": "eseguito",
+    "uscita": "prima esecuzione, esito 0\nseconda esecuzione, esito 0\nterza esecuzione con compito che fallisce, esito 1\n--- compito.log ---\n2027-05-03 02:30:00 inizio\n2027-05-03 02:30:00 fine (codice 0)\n2027-05-03 02:30:00 saltato: esecuzione precedente ancora in corso\n2027-05-03 02:30:00 inizio\n2027-05-03 02:30:00 fine (codice 1)",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-bash-riepilogo-log": {
+    "impronta": "200893b8a2de707f0658075d890a6eb9c14d3224f00a616733060888d2209e7b",
+    "stato": "eseguito",
+    "uscita": "== righe per livello ==\nERROR  3\nINFO   2\nWARN   2\n== errori per ora ==\nore 10: 2\nore 11: 1\n== messaggi di errore più frequenti ==\n2 pagamento rifiutato\n1 database non raggiungibile\n== ultimo errore ==\n2027-05-03 11:20:07 ERROR pagamento rifiutato",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-python-ordina-per-estensione": {
+    "impronta": "3be7b6a26c5559ebd2e6a10db5763bc2be81c4b4a963b30f5c837a457048d99a",
+    "stato": "eseguito",
+    "uscita": "Prova (non sposta niente):\n  LEGGIMI -> altro/LEGGIMI\n  backup.zip -> archivi/backup.zip\n  foto.jpg -> immagini/foto_1.jpg\n  logo.PNG -> immagini/logo.PNG\n  note.txt -> documenti/note.txt\n  scheda.pdf -> documenti/scheda.pdf\nDopo lo spostamento:\n  altro/LEGGIMI\n  archivi/backup.zip\n  documenti/note.txt\n  documenti/scheda.pdf\n  immagini/foto.jpg\n  immagini/foto_1.jpg\n  immagini/logo.PNG",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-node-csv-json": {
+    "impronta": "6ab3f561aec5a6a8592259b422d652e5aff325b526c1357b92731ac46e5fc377",
+    "stato": "eseguito",
+    "uscita": "[{\"nome\":\"Anna\",\"citta\":\"Roma\"},{\"nome\":\"Marco\",\"citta\":\"Milano\"},{\"nome\":\"Giulia\",\"citta\":\"Torino; centro\"}]\nscritte 3 righe in contatti.json\nGiulia Torino; centro\nerrore: ERR_PARSE_ARGS_UNKNOWN_OPTION",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-ps-archivia-log": {
+    "impronta": "d0cf1550704bc97e44ea2dbae7e758e343bdb75bf6a6a987b08a528ff65139fb",
+    "stato": "eseguito",
+    "uscita": "Archiviati 2 file: app-01.log, app-02.log\nRimasti: app-03.log, errori.log\nNiente da archiviare",
+    "strumento": "PowerShell 7.7.0",
+    "adattatore": "powershell/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.auto-bash-ritenta": {
+    "impronta": "b7133178b87c2d9cf3b851d0822bbb0582b0c83ed7f4b27dc3a1c6ff07ba3e9d",
+    "stato": "eseguito",
+    "uscita": "tentativo 1 di 5: fallito, riprovo tra 0s\ntentativo 2 di 5: fallito, riprovo tra 0s\ntentativo 3 di 5: riuscito\nesito: 0\ntentativo 1 di 3: fallito, riprovo tra 0s\ntentativo 2 di 3: fallito, riprovo tra 0s\ntentativo 3 di 3: fallito, rinuncio\nesito: 1",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-parole-frequenti-js": {
+    "impronta": "121758f35f030f7c65477a15295a2463d6fd839cc14ff5137e2c7266b8059b72",
+    "stato": "eseguito",
+    "uscita": "24 parole in tutto\nanna       ### 3\nchiama     ## 2\nmarco      ## 2\npiena      ## 2\nrubrica    ## 2\ngiulia     # 1",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-parole-frequenti-python": {
+    "impronta": "f29cf117e0b33bb32154025fa2afa7a7e5237cfa21831cbc7cf1df45440402d2",
+    "stato": "eseguito",
+    "uscita": "17 parole in tutto\nanna       #### 4\nchiama     ### 3\nl’agenda   ## 2\nmarco      ## 2\npiena      ## 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-estrai-contatti-js": {
+    "impronta": "8d5232eeec1dbe81d282c4577ff832c23ce727acd5e623bcd7a19ad63235754b",
+    "stato": "eseguito",
+    "uscita": "email: anna@example.com, marco@example.com, info@esempio.it\ntelefoni: 333 000 0101, 333 000 0102",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-estrai-contatti-python": {
+    "impronta": "4f1b0c122a5672038d8cee8a73357e8dda9e119866d13cd381e7d3d0d3fbb315",
+    "stato": "eseguito",
+    "uscita": "email: giulia@example.com, luca@example.com\ntelefoni: 333 000 0103, 333 000 0104, 333 000 0105",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-template-segnaposto-js": {
+    "impronta": "5bd3a611b99c2f77e61590bb1ca4de0d7ec36012b3bf6978e4dc730219e10864",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna Bianchi, città: sconosciuta. Chiamate: 0.\nCiao Marco Conti, città: Milano. Chiamate: 2.\nManca il valore di {{cognome}}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-normalizza-python": {
+    "impronta": "774c7911449ac610b52307da5d098018da84223ca7407c3e282e5ffdd704da36",
+    "stato": "eseguito",
+    "uscita": "'citta di peru'\n'città di perù'\n'Città di Perù'\n4 5 False\nTrue True False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-slug-js": {
+    "impronta": "dd47896c82d2bed767d1175f75929bfe7ce226285df5422106e9db57b385cf51",
+    "stato": "eseguito",
+    "uscita": "perche-i-cafe-italiani-sono-cosi-buoni\nrubrica-e-contatti-guida-rapida-2027\nstrasse-nach-zurich\ncome-organizzare-la\nguida_rapida\nguida-rapida-3",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-confronto-righe-python": {
+    "impronta": "cf09daadbc1bb9ccee91425d70611ba3c8f66331f87ef62827baa2e03752d1de",
+    "stato": "eseguito",
+    "uscita": "--- prima.txt\n+++ dopo.txt\n@@ -1,4 +1,5 @@\n Anna Bianchi 333 000 0101\n-Marco Conti 333 000 0102\n+Marco Conti 333 000 0199\n Giulia Amato 333 000 0103\n+Sara Bruni 333 000 0105\n Luca Ferri 333 000 0104\n\nmodificate: nel vecchio righe 2-2, nel nuovo righe 2-2\naggiunte: nel vecchio dopo la riga 3, nel nuovo righe 4-4\nsomiglianza: 0.67",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-tabella-js": {
+    "impronta": "d91a2755ca0dab84a0f8f940646e3c3a034f71f0481f2d9e3d609fc6826d0e72",
+    "stato": "eseguito",
+    "uscita": "Nome          Città   Minuti\n------------  ------  ------\nAnna Bianchi  Roma        19\nMarco Conti   Milano      22\nGiulia Amato  Torino      25\nPaolo Galli   Napoli       3\nLuca Ferri    Milano       9\nTotale                    78",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.testo-tabella-python": {
+    "impronta": "31afa87f46fc6780177cc1430c28601b4aa67bfb7d79fb47834ac2a7463f7daf",
+    "stato": "eseguito",
+    "uscita": "Gruppo     Contatti  Minuti   Quota\n---------  --------  ------  ------\nFamiglia          2      22   28.2%\nAmici             3      25   32.1%\nLavoro            2      31   39.7%\n(nessuno)         1       0    0.0%\nTotale            8      78  100.0%",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-password-scrypt-node": {
+    "impronta": "87c673e14a36f6a68519f3969d820b7098dc468ba8e03e7475fd0fbe0410a780",
+    "stato": "eseguito",
+    "uscita": "formato: scrypt$16384$8$1 (6 campi)\nstessa password, hash diversi: true\npassword giusta: true\npassword sbagliata: false\nda aggiornare: false true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-password-scrypt-python": {
+    "impronta": "f2f0027b0ce030e070612a0bae33d80c8ee425591a5a613fd2abb4972cd60de1",
+    "stato": "eseguito",
+    "uscita": "formato: scrypt$16384$8$1 (6 campi)\nstessa password, hash diversi: True\npassword giusta: True\npassword sbagliata: False\nda aggiornare: False True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-token-casuali-python": {
+    "impronta": "e0597248654e8d3b6b813070593bdee99680367f76f21a9831b46a5e0f29996c",
+    "stato": "eseguito",
+    "uscita": "token: 43 caratteri, indirizzo-sicuro: True\nchiave: 32 cifre esadecimali: True\ninvito: 9 caratteri, formato giusto: True\npin: 6 cifre: True\n100 token tutti diversi: True\nconfronto: True False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-token-reset-node": {
+    "impronta": "3e0645122d4aff35bce26424e38c3f6c4ecd9e253004b7cdc39814630d4eef8d",
+    "stato": "eseguito",
+    "uscita": "lunghezza token: 43\nnell’archivio c’è il testo del token: false\ndopo 5 minuti: { ok: true, utente: 'anna@example.com' }\nsecondo uso: { ok: false, motivo: 'sconosciuto' }\ndopo 16 minuti: { ok: false, motivo: 'scaduto' }\ntoken inventato: { ok: false, motivo: 'sconosciuto' }",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-hmac-node": {
+    "impronta": "1afe33e14225b431b52f3931a6dff4b39833bb2b61879a56cac3f6559a8c2631",
+    "stato": "eseguito",
+    "uscita": "intestazione: t=1809000000,v1=b964ff…\ncorpo originale: valido\ncorpo modificato: firma errata\nsegreto sbagliato: firma errata\ndopo 10 minuti: scaduto\nintestazione rovinata: intestazione non valida",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-hmac-python": {
+    "impronta": "98c16da88a5ae3c7fb2bc83e697843497776f64a2f2030f80fe81a31ef600693",
+    "stato": "eseguito",
+    "uscita": "token valido: {'utente': 'anna@example.com', 'scopo': 'conferma', 'scade': 1809000900}\nscaduto: None\nsegreto diverso: None\ndati modificati: None\nrovinato: None",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-aes-gcm-node": {
+    "impronta": "3295083d08a6cf4ac14e9e0e820edd69e25454864011cb180ff33f5a2a8e5fb3",
+    "stato": "eseguito",
+    "uscita": "uguale all’originale: true\ndue cifrature diverse: true\ndati alterati: rifiutato (manomissione o chiave sbagliata)\nchiave sbagliata: rifiutato (manomissione o chiave sbagliata)\ncontesto diverso: rifiutato (manomissione o chiave sbagliata)",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-sql-injection-python": {
+    "impronta": "7e504f72f9acbdd0d9b3c63eb4e246c6ca1bead8ee3f0d42869899d434b6067f",
+    "stato": "eseguito",
+    "uscita": "normale: ['Anna']\nvulnerabile con attacco: ['Anna', 'Marco', 'Giulia']\nsicura con attacco: []\nsicura con nome vero: ['Anna']\nordinamento: ['Giulia', 'Anna', 'Marco']\nrifiutato: colonna non ammessa: riservato; DROP TABLE contatti",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-xss-escape-html": {
+    "impronta": "5a91b755b2ea96f7e42ed9f7bb173f15b2a3239ed73b101b76948468a1fbbd7d",
+    "stato": "eseguito",
+    "uscita": "<p>&lt;img src=x onerror=x()&gt; Ciao &quot;Anna&quot; &amp; Marco</p>\n<a href=\"#\">sito</a>\n<a href=\"https://example.com/anna?a=1&amp;b=2\">sito</a>\n<input value=\"&quot; onfocus=&quot;x()\">",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.sicurezza-segreti-env": {
+    "impronta": "1fd906314862846f66379339ae2695206a4e711d27e4f152ce4a7e9167a9cd13",
+    "stato": "eseguito",
+    "uscita": "Variabili mancanti: DB_URL, API_CHIAVE\n{ dbUrl: 'post…ca', apiChiave: 'sk_t…ef', porta: 8080, debug: false }\nporta come numero: number 8081",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-debounce-throttle": {
+    "impronta": "27f753cad0d99936468ca4b45660c6b2bec40b0e594719257d32bd87bfe6119b",
+    "stato": "eseguito",
+    "uscita": "t=400 dopo la digitazione, ancora niente\nt=600 cerco anna\nt=0 evento 0\nt=400 evento 3\nt=800 evento 7\nt=1200 evento 9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-memoizzazione": {
+    "impronta": "809e54dbc74bca6b4e7386dbb2a1e9070642dc6025efa67e3addbdecbaf4c591",
+    "stato": "eseguito",
+    "uscita": "fib(50) = 12586269025\nmancati: 51 successi: 48\narea: mancati 4 successi 1\nrichieste fatte: 1 - risposte uguali: true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-cache-lru-js": {
+    "impronta": "890a76a3cab8e7f333e64eb768620c10bfa0bc66fac5df4055139a167fb944b7",
+    "stato": "eseguito",
+    "uscita": "dal meno al più recente: c a d\nb presente: false - a presente: true\n107 107 208 107\ncalcoli: 2 - successi: 3 - mancati: 2\nRangeError: massimo deve essere un intero positivo",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-cache-lru-python": {
+    "impronta": "f3aabd161ecbc4aa6902d4b434c5a0d94fbca421300a62a260e1e430ad643747",
+    "stato": "eseguito",
+    "uscita": "chiavi: ['anna', 'giulia']\nmarco presente: False - anna presente: True\ndopo 11 secondi: scaduto 1\nCacheInfo(hits=2, misses=4, maxsize=2, currsize=2)",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-misura-js": {
+    "impronta": "dc43e4bde752777b5cc572468d049296b5763b0d315bba9b4ddcb136fcf27e62",
+    "stato": "eseguito",
+    "uscita": "array.includes: mediana 3.080 ms, trovati 1000\nset.has:        mediana 0.030 ms, trovati 1000\nil Set è più veloce: true",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-misura-python": {
+    "impronta": "8ae9258eb1cb42eb7d429f39e27dc75268b4155e79ae81ef60df464c93f26618",
+    "stato": "eseguito",
+    "uscita": "concatenazione con +=:  64.1 µs\njoin:                   3.0 µs\nin lista: 15.470 µs, in set: 0.014 µs, il set è più veloce: True",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-concorrenza-limitata-js": {
+    "impronta": "37f6bcda38dc147ce3604cd64c0d629bde4659396f2b324934e9edb793148444",
+    "stato": "eseguito",
+    "uscita": "risultati in ordine: 0 1 4 9 16 25 36 49 64 81 100 121\nal massimo insieme: 3\nerrore: elemento 4 non riuscito",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-parallelo-python": {
+    "impronta": "888c4d4b487f71d8838ec04ac754107f02a4c55ddf10b49862ebab35a29a08a0",
+    "stato": "eseguito",
+    "uscita": "map in ordine: [0, 1, 4, 9, 25, 36]\nriusciti: [0, 1, 4, 9, 25, 36, 49, 64, 81]\nerrori: {4: 'elemento 4 non riuscito'}\nal massimo insieme: 3",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-caricamento-pigro": {
+    "impronta": "4537b665f6e2ae84e00311a5d7efcbda65fae6a89f987e5443eef7fa41a118c4",
+    "stato": "eseguito",
+    "uscita": "calcoli prima dell’uso: 0\ncalcoli dopo due letture: 1\nMarco Anna - calcoli: 2\nprima di import()\nmodulo caricato\nCONTATTI\n[ 1, 9, 25, 49 ]",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.prestazioni-paginazione-cursore": {
+    "impronta": "37e67f14f102ed28071e5828046ac5898b24916467338eac0f1e3620e85325cb",
+    "stato": "eseguito",
+    "uscita": "pagina 1: ['Amato', 'Bianchi', 'Bruni'] - altre: True\npagina 2 con cursore: ['Conti', 'Costa', 'Ferri']\npagina 2 con OFFSET:  ['Bruni', 'Conti', 'Costa']\npagina 3: ['Galli', 'Marini'] - altre: False",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-node-test-script": {
+    "impronta": "1f33f1dd5b3be8388ec1edef7d7dd1c05ba24a783af1483e2d9e56e71d6e4d17",
+    "stato": "eseguito",
+    "uscita": "ℹ tests 3\nℹ pass 3\nℹ fail 0\nnpm test, esito: riuscito\nnpm start: Contatti con email: 1 su 2",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-python-pyproject": {
+    "impronta": "8d5b324fd72f7bdcb6e8f868918ee6a917a0301d257f0db611c778cd16b5165b",
+    "stato": "eseguito",
+    "uscita": "pyproject valido: rubrica 1.0.0\nambiente virtuale creato: True\ntest: ran 2 tests - esito: riuscito\npython -m rubrica: Contatti con email: 1 su 2",
+    "strumento": "Python 3.13.17",
+    "adattatore": "python/3",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-cpp-cmake": {
+    "impronta": "16fd7f26899aaed41f53e27efa09e6261cb40ee89bd5f7418ad3e7a7c539af61",
+    "stato": "eseguito",
+    "uscita": "-- Progetto rubrica 1.0.0, C++23",
+    "strumento": "CMake 4.4.4 + Ninja 1.13.2",
+    "adattatore": "cmake/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-react-vite": {
+    "impronta": "443ba44b93e07b574d8e303fdbb3855ed2f2afb36681751f3cc3b2ce31866589",
+    "stato": "eseguito",
+    "uscita": "<main><h1>Rubrica</h1><section><h2>Elenco</h2><ul><li><button>Anna Bianchi</button><span> (preferito)</span></li><li><button>Marco Conti</button></li><li><button>Sara Bruni</button></li></ul></section></main>",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-gitignore-readme": {
+    "impronta": "acd202c42731e9778683035d22f776bad6613003dca834a85b3f87e2822647f7",
+    "stato": "eseguito",
+    "uscita": "--- da aggiungere ---\n?? .env.example\n?? .gitignore\n?? README.md\n?? src/\n--- ignorati ---\n.env\ndist/app.js\ndebug.log\nnode_modules/x/indice.js\n--- regola che esclude .env ---\n.gitignore:10:.env",
+    "strumento": "Bash 5.3.15 (Git for Windows)",
+    "adattatore": "bash/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-formatter-linter": {
+    "impronta": "9f9bdc16c3e2883e8ea0de0b48fab1e3e97ab4d530cc5c3c53c99ee16e72a3a0",
+    "stato": "eseguito",
+    "uscita": "script: lint, lint:fix, format, format:check, check\nprettier: semi=false singleQuote=true printWidth=100 trailingComma=all\neslint: configurazioni 2 - regole 4\neditorconfig, righe: 9",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-typescript-node": {
+    "impronta": "57700e24ead4c5c460986ae384289b3a11db3358254b9614963484135bcb800a",
+    "stato": "eseguito",
+    "uscita": "✔ raggruppa i nomi per città (1.2911ms)\n✔ chi non ha città finisce in «sconosciuta» (0.0949ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5.3454",
+    "strumento": "TypeScript 7.0.2 + React 19.3.1",
+    "adattatore": "tipi/4",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-api-node-http": {
+    "impronta": "66c3ce138a9317458ff1c46c36b85f1e26fc8a762acf7d044a20b631b3933044",
+    "stato": "eseguito",
+    "uscita": "GET /contatti 200 [{\"id\":1,\"nome\":\"Anna\"},{\"id\":2,\"nome\":\"Marco\"}]\nGET /contatti/2 200 {\"id\":2,\"nome\":\"Marco\"}\nGET /contatti/9 404 {\"errore\":\"contatto non trovato\"}\nPOST /contatti 201 {\"id\":3,\"nome\":\"Giulia\"}\nPOST /contatti 400 {\"errore\":\"nome obbligatorio\"}\nPOST /contatti 400 {\"errore\":\"richiesta non valida\"}\nGET /altro 404 {\"errore\":\"percorso sconosciuto\"}",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-docker-compose": {
+    "impronta": "8d00647352c4d3db937da8272abfe0a724ab0bc17bb47315cbb825784771c516",
+    "stato": "sintassi",
+    "strumento": "yaml 2.9.1",
+    "adattatore": "dati/1",
+    "quando": "2026-12-05"
+  },
+  "ricette.progetto-config-ambienti": {
+    "impronta": "e63dc1c6d5ef21c1ccd493c57c7270baa23d87f7e745d5cbc71b507d36d86933",
+    "stato": "eseguito",
+    "uscita": "{\n  ambiente: 'development',\n  porta: 3000,\n  database: { host: 'localhost', nome: 'rubrica' },\n  log: 'info'\n}\n{\n  ambiente: 'test',\n  porta: 0,\n  database: { host: 'localhost', nome: 'rubrica_test' },\n  log: 'silenzioso'\n}\n{\n  ambiente: 'production',\n  porta: 8080,\n  database: { host: 'db-esterno', nome: 'rubrica' },\n  log: 'avvisi'\n}\nerrore: porta non valida",
+    "strumento": "Node 24.22.3",
+    "adattatore": "js/1",
+    "quando": "2026-12-05"
+  }
+}

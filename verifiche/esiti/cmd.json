@@ -1,0 +1,490 @@
+{
+  "cmd.ricetta-elenca-txt": {
+    "impronta": "ae0a6d3e0233f8018f38806ea7673c92eb140c1ad83bc97483aa2a9b0ab97d38",
+    "stato": "eseguito",
+    "uscita": "a.txt\nb.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-copia-cartella": {
+    "impronta": "a9d44de5c16a6a005ffd00af7e9fdaf94fe4114a7d24bb19d4e1052baf638db1",
+    "stato": "eseguito",
+    "uscita": "Copia riuscita\na.txt\nsotto",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-rinomina-blocco": {
+    "impronta": "fce876f31fc28f8a25de07fe1e0d25015eeca107c113d05b9a47d42f4216de6a",
+    "stato": "eseguito",
+    "uscita": "vacanza_1.jpg\nvacanza_2.jpg\nvacanza_3.jpg",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-data-nel-nome": {
+    "impronta": "bd5033f13005acdddb3625f07973036fb9acfe94b2dad99ac5d726de89291aa9",
+    "stato": "eseguito",
+    "uscita": "rubrica.txt\nrubrica_2026-12-05.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-zip": {
+    "impronta": "97746be456bc4cf320092f0bcfa32b68d4f73ed3bd84618b8175c0375f56c22d",
+    "stato": "eseguito",
+    "uscita": "rubrica.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-conta-file": {
+    "impronta": "d4e4aeacc64e4397418b42c6dffba6d6ede633d5d4934abecb4d42869a64cd55",
+    "stato": "eseguito",
+    "uscita": "File: 3",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-cerca-testo": {
+    "impronta": "aff30449724219c593a198523bff40947b486e8f9bb8b3ac6d22da23a2c4eb4c",
+    "stato": "eseguito",
+    "uscita": "relazioni\\marzo.txt:1:Contratto firmato da Anna Bianchi",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ricetta-log": {
+    "impronta": "224fe93ba1fa3214997294584537faa31f2fc13e57f6fc50de12e201979a1a35",
+    "stato": "eseguito",
+    "uscita": "05/12/2026 18:43:35 Avvio del backup\n05/12/2026 18:43:35 Backup terminato",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.cd-corrente": {
+    "impronta": "48875ddbfcb1b9bdac03885b59b19faa5a1120f05641c31a67d48ee087401ecc",
+    "stato": "eseguito",
+    "uscita": "<tmp>\nSono in <tmp>",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.cd-entra": {
+    "impronta": "3a8ccb213eb8464d4be0dafa595e402f0c1d64a2bab8e7a9c0af06dc926bbc78",
+    "stato": "eseguito",
+    "uscita": "app",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.cd-unita": {
+    "impronta": "e04e121a5ec7c5b3c4ee0251229eeb8fa166d9b30f6942ab9b12616471402a53",
+    "stato": "eseguito",
+    "uscita": "C:\\Windows\\System32",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.dir-elenca": {
+    "impronta": "cc7f3ad4e66a6dc20c9bfdeed9d33e693893c03e07c57fa0bcd0a91413cb6aaa",
+    "stato": "eseguito",
+    "uscita": "foto\nlista.csv\nnote.txt\nfoto\nlista.csv\nnote.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.dir-ordina": {
+    "impronta": "883c847cdf56c469c7490d744e0e4474a5603bd000da9b4453b8babc6dd3f183",
+    "stato": "eseguito",
+    "uscita": "piccolo.txt\nmedio.txt\ngrande.txt\ngrande.txt\nmedio.txt\npiccolo.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.dir-ricorsivo": {
+    "impronta": "8b9145270b88fa231722b5e9a6aa238cfee30ba7eb3e58de5019f749a6b96d8f",
+    "stato": "eseguito",
+    "uscita": "<tmp>\\src\\main.c\n<tmp>\\src\\util\\aiuto.c",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.pushd-popd": {
+    "impronta": "f86fb420c2016cc265dfca45220e4a079be1b2561688a922eab28703b37e69ec",
+    "stato": "eseguito",
+    "uscita": "prova.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.tree-albero": {
+    "impronta": "c5f78e7285711ccda34bc9e6671e84de7de891e14dd71a2bda1e021c38dedc3c",
+    "stato": "eseguito",
+    "uscita": "Elenco del percorso delle cartelle\nNumero di serie del volume: 43E7-450E\nC:.\n\\---src\n    |   main.c\n    |\n    \\---util\n            aiuto.c",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.copy-file": {
+    "impronta": "697353f28885173f19de5a385c261d263a38f555a7857ba709e575a67f56cbb6",
+    "stato": "eseguito",
+    "uscita": "copia.txt\nnota.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.xcopy-cartella": {
+    "impronta": "32a77a94d103e317a81fe452d36bfcc6a6d5287232197290eff65aaa3247907c",
+    "stato": "eseguito",
+    "uscita": "a.txt\nsotto",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.move-file": {
+    "impronta": "082788338347897a45dea421f8787c661c9c56b4625b7b5829529f5293aff979",
+    "stato": "eseguito",
+    "uscita": "relazione.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ren-rinomina": {
+    "impronta": "9a1d58c967a0b9466427221f2713cb06a3d8d6caabeb1d21f4848537314f81a2",
+    "stato": "eseguito",
+    "uscita": "a.bak\nb.bak",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.del-elimina": {
+    "impronta": "2f057782ab56040b487877dcdd593d273926b17954c5468ec3bb892da3b679fa",
+    "stato": "eseguito",
+    "uscita": "tieni.txt",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.mkdir-crea": {
+    "impronta": "643eed350959919fe26af6edb51915149c46382d8c0946a7a41f84e006ffcf23",
+    "stato": "eseguito",
+    "uscita": "Documenti nuovi",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.mkdir-annidate": {
+    "impronta": "0d3ef537e9fed84a7a3bb93e70edcef541117a3e11c00bdc6ebfebd41e898043",
+    "stato": "eseguito",
+    "uscita": "util",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.rmdir-cartella": {
+    "impronta": "5c7e912564f7451d34b7835ceb573fa486448fbee75301adf123ba900bd620da",
+    "stato": "eseguito",
+    "uscita": "Cartella eliminata",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.type-mostra": {
+    "impronta": "4c8f552ead44bbcb7c6878b1623dae2fbf16d88957d8e50e3eb17853f6bd88ff",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.more-pagine": {
+    "impronta": "601e10f2d7e997b3b29fc969a125cdc3a4a1c30b8aea786ad439a0eb5675b918",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.findstr-cerca": {
+    "impronta": "1ccdd5aed421a98343e5472393ae798acc1b629506f255c8f3d4a763d57ce02d",
+    "stato": "eseguito",
+    "uscita": "2:Marco Conti,333 000 0102",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.redir-scrivi": {
+    "impronta": "c8bab667868ff31baf96f5595f722d0ca460c204ae5a02a0237c161adda8f576",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.redir-aggiungi": {
+    "impronta": "98784c198eb29201239ce4dcd9a13f73a510e6922c644e660c57f2186d96a311",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi\nMarco Conti",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.redir-errori": {
+    "impronta": "2d95852f3e8f74d7ba485091bf63f1e31e7774a7c6206bab394eb216974320f1",
+    "stato": "eseguito",
+    "uscita": "Errori salvati: 1",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.variabile-imposta": {
+    "impronta": "56f4b2a973a404baee7285fcd4a2ee69f499a81031e0601f2aa32c33e5c5d559",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna Bianchi",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.variabili-sistema": {
+    "impronta": "e30a9cef23d5e207de58315a6d6de11cdc55f90d3ca11c147ba06677d03b7a15",
+    "stato": "eseguito",
+    "uscita": "Utente: danie\nCartella temporanea: <temp>\nSistema: Windows_NT\nNumero casuale: 2888",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.set-elenca": {
+    "impronta": "9d4c33231402b67f3b1d20577a84bbd53fcb0836113b2fea39dbf60c25095767",
+    "stato": "eseguito",
+    "uscita": "app_nome=Rubrica\napp_versione=2",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.set-a-calcola": {
+    "impronta": "bb997f8143d4910e89dfbb0e2c5482a52fe908adca63478018c8cd4003695ddb",
+    "stato": "eseguito",
+    "uscita": "14 7 2",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.espansione-ritardata": {
+    "impronta": "9c55176459afef53b4ad52fc14d11d5a3c0dd11a1e49793c0cd9a4d44232e6cf",
+    "stato": "eseguito",
+    "uscita": "Dopo 1: 1\nDopo 2: 3\nDopo 3: 6",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.setlocal-endlocal": {
+    "impronta": "f29507035cdd082c483b0c947253cd225adffbe9a5e0cbf5a50d44847e912b00",
+    "stato": "eseguito",
+    "uscita": "dentro\nfuori",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.testo-sostituisci": {
+    "impronta": "9c97fa30766558226144443182c0854a10713299ad0331011c14cfda99e33309",
+    "stato": "eseguito",
+    "uscita": "salve Anna, salve Marco\nAnna\nMarco",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.percorso-script": {
+    "impronta": "4c98bec3daa97c820ee9d4bb296db0ed0eedca669ea427cc2ee693401a6fbbd5",
+    "stato": "eseguito",
+    "uscita": "Cartella: <tmp>\\\nScript:   voce.cmd\nCompleto: <tmp>\\voce.cmd",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.modificatori-percorso": {
+    "impronta": "7cc762065e500e20beab557aa97efb6a62127bb56996b98b7351d0c6bb0e6a51",
+    "stato": "eseguito",
+    "uscita": "nome: relazione\nestensione: .txt\ndimensione: 6 byte",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.if-confronto": {
+    "impronta": "8ec8d0342efcdb1744efdd57a77757a75c34a29c3547557a85881f21b05b56e1",
+    "stato": "eseguito",
+    "uscita": "Minorenne",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.if-exist": {
+    "impronta": "3f22e8fb9af44ef3799d8de8af12063d4d73ea45ca2e2fa4d0274a15c826a1b7",
+    "stato": "eseguito",
+    "uscita": "Il file esiste\nLa cartella backup esiste",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.if-defined": {
+    "impronta": "b466856031ac5643d6bb4ae4eb9b5f24497695443eadf2534fce84f579531cc1",
+    "stato": "eseguito",
+    "uscita": "Cliente: sconosciuto",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.errorlevel-esito": {
+    "impronta": "8780cbb7438c1de8c6c1b0e247cb993faf253dd529ffa0ef7ed7be545199fc1e",
+    "stato": "eseguito",
+    "uscita": "Trovata",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.for-in-file": {
+    "impronta": "97eee84ffcf091edf3d0fa58de30bd4c4bd9a270d27b79c0be18172e8c647f9b",
+    "stato": "eseguito",
+    "uscita": "File: a.txt\nFile: b.txt\nGruppo: Famiglia\nGruppo: Amici\nGruppo: Lavoro",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.for-f-righe": {
+    "impronta": "2b6c0dda54edc4d849538c67bd57feb9c7ab081d7c6d3eb905fdecf661609a13",
+    "stato": "eseguito",
+    "uscita": "Anna Bianchi - 333 000 0101\nMarco Conti - 333 000 0102",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.for-f-comando": {
+    "impronta": "19eab2b41475fb63c8a10e34868114327b80b513dbb5ff71d5c1dd9627f2063c",
+    "stato": "eseguito",
+    "uscita": "Ultima riga: Giulia Amato",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.for-l-conta": {
+    "impronta": "7a6227e2b9aabec3b1c9815601eb765ffd680903a196b018dd9e052208d5a217",
+    "stato": "eseguito",
+    "uscita": "Giro 1\nGiro 2\nGiro 3\nConto alla rovescia: 3\nConto alla rovescia: 2\nConto alla rovescia: 1",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.for-ricorsivo": {
+    "impronta": "648f40e9f737f0abcc9c78c1d7bfc9d5d4cea425cd5196e7de059527b86d10ad",
+    "stato": "eseguito",
+    "uscita": "Cartella: src\nFile: main.c\nFile: aiuto.c",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.and-or-concatena": {
+    "impronta": "6da89ffc8c77f8682d778d8899d86250298b907febf0cf6675b5729af5600e26",
+    "stato": "eseguito",
+    "uscita": "Creata\nEsiste gia\nPrimo\nSecondo",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.echo-messaggio": {
+    "impronta": "61a9410445803646b0a46e1958542a5157c343e6a06899885ed287ac209c2077",
+    "stato": "eseguito",
+    "uscita": "Ciao dal Prompt dei comandi\n\nFine",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.rem-commento": {
+    "impronta": "58086574f44302a3733a06de5be4f7d6824b926a5eaf31fc022fa10337579446",
+    "stato": "eseguito",
+    "uscita": "Visibile",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.call-etichetta": {
+    "impronta": "fa746ae35c1c51db9b6fa9191f4424f5752698a97ce6345d49d057f5fd718437",
+    "stato": "eseguito",
+    "uscita": "Ciao Anna\nCiao Marco",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.call-script": {
+    "impronta": "86b07aaffbd66f7fbd183c046e00f66a5db5a62d08236101051884c0e77e8fc4",
+    "stato": "eseguito",
+    "uscita": "Dentro saluta.cmd\nTornato nello script",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.goto-etichetta": {
+    "impronta": "85071914b042cf9e33ddcc222d8c067afa105479bfb9cc9d19d2ce189bfdc2a3",
+    "stato": "eseguito",
+    "uscita": "Giro 1\nGiro 2\nGiro 3\nFine",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.exit-b-esci": {
+    "impronta": "51dbd674332751fc74e61bc94254dc291b6b8ca96bef19cedd7e44133493cd5b",
+    "stato": "eseguito",
+    "uscita": "Codice: 3",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.argomenti-script": {
+    "impronta": "b4ece81809624e9db20ca259b59f8fe704481e8f5530be3960a2e8106f976513",
+    "stato": "eseguito",
+    "uscita": "Uso: saluta nome",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.shift-argomenti": {
+    "impronta": "f79f574cd0d386e228db8d8eaf9a6796762d4ad8fa6926c820ed50e31750b35a",
+    "stato": "eseguito",
+    "uscita": "Contatto: Anna\nContatto: Marco\nContatto: Giulia",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.ping-risposta": {
+    "impronta": "1d7bb616fa341af1ccd093f63a5dfcb962fd0754c3f923b7c263993ec557eddc",
+    "stato": "eseguito",
+    "uscita": "Il computer risponde",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.where-percorso": {
+    "impronta": "7955efe40f19a5799165e1f0e868270bdf37ea453e232a81ff5be9b957513b6c",
+    "stato": "eseguito",
+    "uscita": "C:\\Windows\\System32\\cmd.exe",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.tasklist-processi": {
+    "impronta": "b21fb4c5900c61e5c6a12b27cf24ea1e8bfd5368bc70bebcfd98ee732a8d90f3",
+    "stato": "eseguito",
+    "uscita": "cmd.exe                      30624 Console                    1      6.832 K\ncmd.exe                      32696 Console                    1      1.740 K\ncmd.exe                      14696 Console                    1      7.956 K\ncmd.exe                      16968 Console                    1      7.504 K\ncmd.exe                       3320 Console                    1      7.372 K\ncmd.exe                      29652 Console                    1      7.344 K\ncmd.exe                      16516 Console                    1      7.224 K\ncmd.exe                      11936 Console                    1      7.200 K\ncmd.exe                       5324 Console                    1      8.208 K\ncmd.exe                      19636 Console                    1      7.228 K\ncmd.exe                      25848 Console                    1      7.232 K\ncmd.exe                       2628 Console                    1      7.220 K\ncmd.exe                       6928 Console                    1      7.336 K\ncmd.exe                      24896 Console                    1      7.312 K\ncmd.exe                      24368 Console                    1      7.944 K\ncmd.exe                       9320 Console                    1      7.324 K\ncmd.exe                      11716 Console                    1      7.228 K\ncmd.exe                      20684 Console                    1      8.140 K\ncmd.exe                      13008 Console                    1      7.856 K\ncmd.exe                       6216 Console                    1      8.120 K\ncmd.exe                      35416 Console                    1     10.440 K\ncmd.exe                       5908 Console                    1      5.644 K\ncmd.exe                      37208 Console                    1     11.336 K\ncmd.exe                       7212 Console                    1     11.156 K\ncmd.exe                       4040 Console                    1     11.384 K\ncmd.exe                      28784 Console                    1     11.212 K\ncmd.exe                      38180 Console                    1      8.424 K\ncmd.exe                       8456 Console                    1     10.908 K\ncmd.exe                      40928 Console                    1      8.240 K\ncmd.exe                      34188 Console                    1     11.060 K\ncmd.exe                      18128 Console                    1     11.112 K",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  },
+  "cmd.help-guida": {
+    "impronta": "95476aa601fb0ea4048b666ab6fc06ef3b661446e614333e36148e3e7e64f6d0",
+    "stato": "eseguito",
+    "uscita": "DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]",
+    "strumento": "Microsoft Windows [Versione 10.0.26300.9974]",
+    "adattatore": "cmd/1",
+    "quando": "2026-12-05"
+  }
+}
