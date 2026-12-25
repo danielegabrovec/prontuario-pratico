@@ -1,0 +1,716 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Laboratorio Frontend · Repository</title>
+  <style>
+  *{box-sizing:border-box}body{margin:0;color:#163552;background:#f2f6fa;font:16px/1.5 system-ui,sans-serif}
+  main,header>div{max-width:1080px;margin:auto;padding:22px clamp(14px,4vw,36px)}
+  header{color:white;background:#14395b;border-bottom:5px solid #148477}header p{margin:0;color:#cae7ff}
+  h1{margin:4px 0;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em}
+  nav,.fonte{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  nav a{color:white}a{color:#14509a;overflow-wrap:anywhere}
+  form{display:grid;grid-template-columns:2fr repeat(3,1fr) auto;align-items:end;gap:10px}
+  label{display:grid;gap:5px;min-width:0;font-weight:600;font-size:.92rem}
+  input,select,button{color:inherit;background:white;border:1px solid #7990a3;border-radius:7px;padding:9px;min-height:42px;width:100%;min-width:0;font:inherit}
+  button{cursor:pointer;background:#006456;color:white;border:0;width:auto;padding-inline:16px}
+  :focus-visible{outline:3px solid #cd6500;outline-offset:3px}
+  details{background:white;border:1px solid #cad7e4;border-radius:10px;margin-bottom:8px;overflow-wrap:anywhere}
+  summary{cursor:pointer;padding:14px}summary span{display:inline-block;width:245px;max-width:92%;color:#006456;font-size:.9rem}
+  details[open]{border-color:#087a70}details[open] summary{border-bottom:1px solid #cad7e4}
+  section{padding:0 20px 20px}pre{padding:16px;border-radius:8px;background:#102e48;color:#f5fbff;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+  .fonte{justify-content:space-between}.esito{background:#e5f6ef;color:#075044;border-left:4px solid #006456;padding:12px}
+  @media(max-width:840px){form{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}summary span{display:block;width:auto}}
+  @media(max-width:420px){form{grid-template-columns:1fr}}
+  </style></head>
+  <body><header><div><p>Prontuario Pratico · Daniele Gabrovec</p>
+  <h1>Laboratorio Frontend</h1><nav><a href="LEGGIMI.md">Primo avvio</a><a href="AVVIO.md">Configurazioni</a>
+  <a href="ALGORITMI.md">Indice dei file</a></nav></div></header>
+  <main><form role="search">
+  <label>Cerca nel codice<input id="testo" type="search" placeholder="signal, onMount, filtro…"></label>
+  <label>Sezione<select id="gruppo"><option value="">Tutte</option><option value="avvio">Montare il componente</option><option value="stato">Aggiornare lo stato</option><option value="cerca">Cercare con Invio</option><option value="modo">Scegliere il filtro</option><option value="limiti">Filtrare per quantità</option><option value="righe">Selezionare un prodotto</option><option value="totale">Calcolare il valore della pagina</option><option value="pagine">Scorrere le pagine</option><option value="codice">Creare o modificare</option><option value="prezzo">Correggere quantità e prezzo</option><option value="azioni">Salvare, annullare o eliminare</option><option value="esito">Mostrare la risposta HTTP</option><option value="logica">Sessione TypeScript</option></select></label>
+  <label>Vista o logica<select id="db"><option value="">Tutti</option><option value="vue">Vue 3</option><option value="angular">Angular</option><option value="svelte">Svelte 5</option><option value="ts">TypeScript</option></select></label>
+  <label>Linguaggio<select id="lingua"><option value="">Tutti</option><option value="JavaScript">JavaScript</option><option value="Vue">Vue</option><option value="TypeScript">TypeScript</option><option value="HTML">HTML</option><option value="Svelte">Svelte</option></select></label>
+  <button type="reset">Azzera</button></form>
+  <p id="numero" role="status"></p><p>Apri una scheda e copia il frammento. Per eseguirlo usa il file completo su un archivio di prova. I comandi di avvio sono nelle configurazioni.</p>
+  <details id="vue.vista-avvio" data-gruppo="avvio" data-db="vue" data-lingua="JavaScript">
+    <summary><span>Vue 3 · JavaScript</span><b>Montare la vista Vue con createApp</b></summary>
+    <section><p>Importa il componente dal file .vue e montalo nel contenitore della pagina.</p><p>Il compilatore trasforma il template nella funzione di disegno durante la build.</p><div class="fonte"><a href="vue/main.js">vue/main.js · 1–4</a><button type="button">Copia</button></div>
+      <pre><code>import {createApp} from 'vue'
+import Scorte from './Scorte.vue'
+
+createApp(Scorte).mount('atlante-scorte')</code></pre>
+    <a href="#vue.vista-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-stato" data-gruppo="stato" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Conservare la sessione con shallowRef</b></summary>
+    <section><p>Assegna il nuovo oggetto a stato.value quando il modello segnala una modifica.</p><p>Con shallowRef la sostituzione del riferimento è importante perché una mutazione interna isolata non notifica la vista.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 1–9</a><button type="button">Copia</button></div>
+      <pre><code>&lt;script setup&gt;
+import {shallowRef,onMounted} from 'vue'
+import {iniziale,Sessione} from '../comune/sessione'
+import {euro} from '../comune/dominio'
+
+const stato=shallowRef(iniziale())
+const app=new Sessione(s=&gt;{stato.value=s},testo=&gt;window.confirm(testo))
+onMounted(()=&gt;app.pagina())
+&lt;/script&gt;</code></pre>
+    <a href="#vue.vista-stato">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-cerca" data-gruppo="cerca" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Cercare con submit.prevent in Vue</b></summary>
+    <section><p>Intercetta la conferma del form senza ricaricare la pagina.</p><p>La pressione di Invio e il pulsante Cerca applicano lo stesso filtro.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 12–19</a><button type="button">Copia</button></div>
+      <pre><code>&lt;fieldset id=&quot;comandi&quot; :disabled=&quot;stato.attesa&quot;&gt;
+  &lt;legend&gt;Archivio di esercizio · SQLite&lt;/legend&gt;
+  &lt;form id=&quot;filtri&quot; @submit.prevent=&quot;app.pagina()&quot;&gt;
+    &lt;label&gt;Nome prodotto
+      &lt;input type=&quot;search&quot; name=&quot;q&quot; placeholder=&quot;Prova PEN&quot; maxlength=&quot;80&quot;
+          :value=&quot;stato.filtri.q&quot;
+          @input=&quot;app.filtro('q', $event.target.value)&quot;&gt;
+    &lt;/label&gt;</code></pre>
+    <a href="#vue.vista-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-modo" data-gruppo="modo" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Aggiornare il criterio di ricerca Vue</b></summary>
+    <section><p>Associa il valore corrente al select e inoltra la scelta alla sessione.</p><p>Prova il criterio Simile con pena per ritrovare Penna.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 20–28</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Ricerca
+  &lt;select name=&quot;modo&quot; :value=&quot;stato.filtri.modo&quot;
+      @change=&quot;app.filtro('modo', $event.target.value)&quot;&gt;
+    &lt;option value=&quot;prefisso&quot;&gt;Inizia con&lt;/option&gt;
+    &lt;option value=&quot;contiene&quot;&gt;Contiene&lt;/option&gt;
+    &lt;option value=&quot;parole&quot;&gt;Tutte le parole&lt;/option&gt;
+    &lt;option value=&quot;simile&quot;&gt;Simile&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#vue.vista-modo">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-limiti" data-gruppo="limiti" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Collegare due soglie numeriche in Vue</b></summary>
+    <section><p>Usa due campi vincolati allo stato.</p><p>Il controllo comune confronta gli estremi anche quando entrambi sono numeri validi.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 29–38</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Pezzi da
+  &lt;input name=&quot;minimo&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required
+      :value=&quot;stato.filtri.minimo&quot;
+      @input=&quot;app.filtro('minimo', $event.target.value)&quot;&gt;
+&lt;/label&gt;
+&lt;label&gt;Fino a
+  &lt;input name=&quot;massimo&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required
+      :value=&quot;stato.filtri.massimo&quot;
+      @input=&quot;app.filtro('massimo', $event.target.value)&quot;&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#vue.vista-limiti">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-righe" data-gruppo="righe" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Selezionare una riga con v-for e key</b></summary>
+    <section><p>La chiave è il codice del prodotto e rimane stabile quando cambia la posizione.</p><p>Se la ricerca non restituisce righe, v-if rende visibile il messaggio.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 48–54</a><button type="button">Copia</button></div>
+      <pre><code>&lt;tr v-for=&quot;p in stato.righe&quot; :key=&quot;p.id&quot;&gt;
+  &lt;td&gt;&lt;button type=&quot;button&quot; :aria-pressed=&quot;stato.corrente?.id === p.id&quot;
+    @click=&quot;app.apri(p.id)&quot;&gt;{{ p.nome }}&lt;/button&gt;&lt;/td&gt;
+  &lt;td&gt;{{ p.pezzi }}&lt;/td&gt;
+  &lt;td&gt;{{ euro(p.centesimi) }} €&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr v-if=&quot;!stato.righe.length&quot;&gt;&lt;td colspan=&quot;3&quot;&gt;Nessun prodotto&lt;/td&gt;&lt;/tr&gt;</code></pre>
+    <a href="#vue.vista-righe">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-totale" data-gruppo="totale" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Mostrare il totale della pagina in Vue</b></summary>
+    <section><p>Leggi il totale già calcolato dalla sessione e il numero di cursori visitati.</p><p>Cercando PEN il totale iniziale si riduce da 12,40 a 2,40 euro.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 57–60</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga&quot;&gt;
+  &lt;span&gt;Pagina {{ stato.cursori.length }}&lt;/span&gt;
+  &lt;strong id=&quot;totale&quot;&gt;Valore pagina · {{ stato.totale }}&lt;/strong&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#vue.vista-totale">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-pagine" data-gruppo="pagine" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Abilitare la navigazione a cursore in Vue</b></summary>
+    <section><p>Con una sola pagina visitata disabilita Prima e Precedente.</p><p>L’azione Successiva è disponibile solo se il server ha restituito una riga aggiuntiva.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 61–65</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga pagine&quot;&gt;
+  &lt;button type=&quot;button&quot; id=&quot;prima&quot; @click=&quot;app.pagina('prima')&quot; :disabled=&quot;stato.cursori.length === 1&quot;&gt;Prima pagina&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;indietro&quot; @click=&quot;app.pagina('indietro')&quot; :disabled=&quot;stato.cursori.length === 1&quot;&gt;Precedente&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;avanti&quot; @click=&quot;app.pagina('avanti')&quot; :disabled=&quot;!stato.avanti&quot;&gt;Successiva&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#vue.vista-pagine">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-codice" data-gruppo="codice" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Bloccare il codice durante la modifica in Vue</b></summary>
+    <section><p>Distingui la creazione dalla modifica tramite il prodotto corrente.</p><p>Nuovo svuota il codice e consente di specificare una chiave diversa.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 67–73</a><button type="button">Copia</button></div>
+      <pre><code>&lt;form id=&quot;editor&quot; @submit.prevent=&quot;app.salva()&quot;&gt;
+  &lt;h2&gt;{{ stato.corrente ? 'Modifica articolo' : 'Nuovo articolo' }}&lt;/h2&gt;
+  &lt;label&gt;Codice
+    &lt;input id=&quot;id&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;2147483647&quot; required
+      :readonly=&quot;!!stato.corrente&quot; :value=&quot;stato.bozza.id&quot;
+      @input=&quot;app.campo('id', $event.target.value)&quot;&gt;
+  &lt;/label&gt;</code></pre>
+    <a href="#vue.vista-codice">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-prezzo" data-gruppo="prezzo" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Mantenere una bozza del prezzo in Vue</b></summary>
+    <section><p>Conserva i centesimi scritti con la virgola fino al submit.</p><p>Un valore come 1,009 rimane disponibile per la correzione.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 78–85</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Pezzi
+  &lt;input id=&quot;pezzi&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required :value=&quot;stato.bozza.pezzi&quot;
+    @input=&quot;app.campo('pezzi', $event.target.value)&quot;&gt;
+&lt;/label&gt;
+&lt;label&gt;Prezzo in euro
+  &lt;input id=&quot;euro&quot; inputmode=&quot;decimal&quot; required :value=&quot;stato.bozza.euro&quot;
+    @input=&quot;app.campo('euro', $event.target.value)&quot;&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#vue.vista-prezzo">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-azioni" data-gruppo="azioni" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Separare salvataggio e annullamento in Vue</b></summary>
+    <section><p>Solo Salva invia il modulo.</p><p>Gli altri pulsanti richiamano comandi espliciti, quindi Rileggi non può avviare anche una scrittura.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 86–91</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga&quot;&gt;
+  &lt;button id=&quot;salva&quot; type=&quot;submit&quot;&gt;Salva&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;annulla&quot; @click=&quot;app.annulla()&quot;&gt;Annulla&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;rileggi&quot; @click=&quot;app.rileggi()&quot;&gt;Rileggi&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;elimina&quot; @click=&quot;app.elimina()&quot; :disabled=&quot;!stato.corrente&quot;&gt;Elimina&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#vue.vista-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="vue.vista-esito" data-gruppo="esito" data-db="vue" data-lingua="Vue">
+    <summary><span>Vue 3 · Vue</span><b>Mostrare stato ed errore HTTP in Vue</b></summary>
+    <section><p>Cambia lo stile insieme al testo e al codice di risposta.</p><p>Dopo 412 il messaggio orienta alla rilettura e la bozza rimane nel campo.</p><div class="fonte"><a href="vue/Scorte.vue">vue/Scorte.vue · 95–98</a><button type="button">Copia</button></div>
+      <pre><code>&lt;p id=&quot;stato&quot; role=&quot;status&quot; :class=&quot;stato.errore ? 'errore' : 'ok'&quot;&gt;
+  {{ stato.messaggio }}
+  &lt;strong&gt;{{ stato.stato ? 'HTTP ' + stato.stato : '' }}&lt;/strong&gt;
+&lt;/p&gt;</code></pre>
+    <a href="#vue.vista-esito">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-avvio" data-gruppo="avvio" data-db="angular" data-lingua="TypeScript">
+    <summary><span>Angular · TypeScript</span><b>Definire un componente Angular standalone</b></summary>
+    <section><p>Usa un selettore coerente con la pagina HTML e collega il file esterno del template.</p><p>Entrambe le versioni Angular compilano lo stesso componente.</p><div class="fonte"><a href="angular/main.ts">angular/main.ts · 6–10</a><button type="button">Copia</button></div>
+      <pre><code>@Component({
+  selector:'atlante-scorte',
+  standalone:true,
+  templateUrl:'./scorte.html'
+})</code></pre>
+    <a href="#angular.vista-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-stato" data-gruppo="stato" data-db="angular" data-lingua="TypeScript">
+    <summary><span>Angular · TypeScript</span><b>Aggiornare un signal da una risposta API</b></summary>
+    <section><p>All’avvio ngOnInit richiede la prima pagina.</p><p>Ogni risposta aggiorna il signal con set e il template legge il nuovo stato tramite una chiamata.</p><div class="fonte"><a href="angular/main.ts">angular/main.ts · 11–18</a><button type="button">Copia</button></div>
+      <pre><code>export class Scorte implements OnInit {
+  readonly stato=signal(iniziale())
+  readonly euro=euro
+  readonly app=new Sessione(s=&gt;this.stato.set(s),testo=&gt;window.confirm(testo))
+  ngOnInit(){void this.app.pagina()}
+}
+
+bootstrapApplication(Scorte).catch(e=&gt;console.error(e))</code></pre>
+    <a href="#angular.vista-stato">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-cerca" data-gruppo="cerca" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Gestire il submit di ricerca in Angular</b></summary>
+    <section><p>Impedisci il comportamento predefinito e richiedi i prodotti.</p><p>Il campo usa la proprietà value e l’evento input per mantenere separata la ricerca in preparazione.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 1–8</a><button type="button">Copia</button></div>
+      <pre><code>&lt;fieldset id=&quot;comandi&quot; [disabled]=&quot;stato().attesa&quot;&gt;
+  &lt;legend&gt;Archivio di esercizio · SQLite&lt;/legend&gt;
+  &lt;form id=&quot;filtri&quot; (submit)=&quot;$event.preventDefault(); app.pagina()&quot;&gt;
+    &lt;label&gt;Nome prodotto
+      &lt;input type=&quot;search&quot; name=&quot;q&quot; placeholder=&quot;Prova PEN&quot; maxlength=&quot;80&quot;
+          [value]=&quot;stato().filtri.q&quot;
+          (input)=&quot;app.filtro('q', $any($event.target).value)&quot;&gt;
+    &lt;/label&gt;</code></pre>
+    <a href="#angular.vista-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-modo" data-gruppo="modo" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Leggere un select Angular al cambio</b></summary>
+    <section><p>Estrai il valore dal target dell’evento.</p><p>In questa vista $any limita al solo target il punto in cui il template rinuncia alla verifica del tipo.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 9–17</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Ricerca
+  &lt;select name=&quot;modo&quot; [value]=&quot;stato().filtri.modo&quot;
+      (change)=&quot;app.filtro('modo', $any($event.target).value)&quot;&gt;
+    &lt;option value=&quot;prefisso&quot;&gt;Inizia con&lt;/option&gt;
+    &lt;option value=&quot;contiene&quot;&gt;Contiene&lt;/option&gt;
+    &lt;option value=&quot;parole&quot;&gt;Tutte le parole&lt;/option&gt;
+    &lt;option value=&quot;simile&quot;&gt;Simile&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#angular.vista-modo">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-limiti" data-gruppo="limiti" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Filtrare le scorte con due input Angular</b></summary>
+    <section><p>Aggiorna minimo e massimo indipendentemente.</p><p>Il dominio rifiuta l’intervallo invertito prima di contattare il servizio.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 18–27</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Pezzi da
+  &lt;input name=&quot;minimo&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required
+      [value]=&quot;stato().filtri.minimo&quot;
+      (input)=&quot;app.filtro('minimo', $any($event.target).value)&quot;&gt;
+&lt;/label&gt;
+&lt;label&gt;Fino a
+  &lt;input name=&quot;massimo&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required
+      [value]=&quot;stato().filtri.massimo&quot;
+      (input)=&quot;app.filtro('massimo', $any($event.target).value)&quot;&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#angular.vista-limiti">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-righe" data-gruppo="righe" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Elencare le righe con @for, track e @empty</b></summary>
+    <section><p>Usa track p.id per identificare la riga e @empty per la lista vuota.</p><p>La selezione è leggibile anche con aria-pressed.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 37–46</a><button type="button">Copia</button></div>
+      <pre><code>@for (p of stato().righe; track p.id) {
+&lt;tr&gt;
+  &lt;td&gt;&lt;button type=&quot;button&quot; [attr.aria-pressed]=&quot;stato().corrente?.id === p.id&quot;
+    (click)=&quot;app.apri(p.id)&quot;&gt;{{ p.nome }}&lt;/button&gt;&lt;/td&gt;
+  &lt;td&gt;{{ p.pezzi }}&lt;/td&gt;
+  &lt;td&gt;{{ euro(p.centesimi) }} €&lt;/td&gt;
+&lt;/tr&gt;
+} @empty {
+&lt;tr&gt;&lt;td colspan=&quot;3&quot;&gt;Nessun prodotto&lt;/td&gt;&lt;/tr&gt;
+}</code></pre>
+    <a href="#angular.vista-righe">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-totale" data-gruppo="totale" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Leggere i valori derivati in Angular</b></summary>
+    <section><p>Il signal contiene il valore delle sole righe visibili.</p><p>Il sesto prodotto serve alla paginazione e non entra nel totale.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 49–52</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga&quot;&gt;
+  &lt;span&gt;Pagina {{ stato().cursori.length }}&lt;/span&gt;
+  &lt;strong id=&quot;totale&quot;&gt;Valore pagina · {{ stato().totale }}&lt;/strong&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#angular.vista-totale">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-pagine" data-gruppo="pagine" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Associare disabled alla pila dei cursori</b></summary>
+    <section><p>La cronologia conserva l’ID di partenza di ogni pagina.</p><p>Precedente rimuove un cursore e Prima pagina torna direttamente a zero.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 53–57</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga pagine&quot;&gt;
+  &lt;button type=&quot;button&quot; id=&quot;prima&quot; (click)=&quot;app.pagina('prima')&quot; [disabled]=&quot;stato().cursori.length === 1&quot;&gt;Prima pagina&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;indietro&quot; (click)=&quot;app.pagina('indietro')&quot; [disabled]=&quot;stato().cursori.length === 1&quot;&gt;Precedente&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;avanti&quot; (click)=&quot;app.pagina('avanti')&quot; [disabled]=&quot;!stato().avanti&quot;&gt;Successiva&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#angular.vista-pagine">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-codice" data-gruppo="codice" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Proteggere il codice con readOnly in Angular</b></summary>
+    <section><p>Imposta la proprietà DOM del campo e non un attributo testuale.</p><p>Quando esiste una riga selezionata la chiave viene mostrata senza consentire modifiche.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 59–65</a><button type="button">Copia</button></div>
+      <pre><code>&lt;form id=&quot;editor&quot; (submit)=&quot;$event.preventDefault(); app.salva()&quot;&gt;
+  &lt;h2&gt;{{ stato().corrente ? 'Modifica articolo' : 'Nuovo articolo' }}&lt;/h2&gt;
+  &lt;label&gt;Codice
+    &lt;input id=&quot;id&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;2147483647&quot; required
+      [readOnly]=&quot;!!stato().corrente&quot; [value]=&quot;stato().bozza.id&quot;
+      (input)=&quot;app.campo('id', $any($event.target).value)&quot;&gt;
+  &lt;/label&gt;</code></pre>
+    <a href="#angular.vista-codice">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-prezzo" data-gruppo="prezzo" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Leggere quantità e prezzo da Angular</b></summary>
+    <section><p>Usa la tastiera numerica per la quantità e l’indicazione decimal per il prezzo.</p><p>La conversione definitiva avviene solo alla conferma.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 70–77</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Pezzi
+  &lt;input id=&quot;pezzi&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required [value]=&quot;stato().bozza.pezzi&quot;
+    (input)=&quot;app.campo('pezzi', $any($event.target).value)&quot;&gt;
+&lt;/label&gt;
+&lt;label&gt;Prezzo in euro
+  &lt;input id=&quot;euro&quot; inputmode=&quot;decimal&quot; required [value]=&quot;stato().bozza.euro&quot;
+    (input)=&quot;app.campo('euro', $any($event.target).value)&quot;&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#angular.vista-prezzo">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-azioni" data-gruppo="azioni" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Collegare il modulo ai comandi Angular</b></summary>
+    <section><p>Annulla ripristina la copia in memoria.</p><p>Rileggi interroga il servizio e richiede il consenso se ci sono modifiche da perdere.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 78–83</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga&quot;&gt;
+  &lt;button id=&quot;salva&quot; type=&quot;submit&quot;&gt;Salva&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;annulla&quot; (click)=&quot;app.annulla()&quot;&gt;Annulla&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;rileggi&quot; (click)=&quot;app.rileggi()&quot;&gt;Rileggi&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;elimina&quot; (click)=&quot;app.elimina()&quot; [disabled]=&quot;!stato().corrente&quot;&gt;Elimina&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#angular.vista-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="angular.vista-esito" data-gruppo="esito" data-db="angular" data-lingua="HTML">
+    <summary><span>Angular · HTML</span><b>Visualizzare l’esito di una API in Angular</b></summary>
+    <section><p>Aggiorna messaggio e classe con lo stato della sessione.</p><p>Il test attende il messaggio della nuova operazione prima di confrontare il campo ripristinato.</p><div class="fonte"><a href="angular/scorte.html">angular/scorte.html · 87–90</a><button type="button">Copia</button></div>
+      <pre><code>&lt;p id=&quot;stato&quot; role=&quot;status&quot; [class]=&quot;stato().errore ? 'errore' : 'ok'&quot;&gt;
+  {{ stato().messaggio }}
+  &lt;strong&gt;{{ stato().stato ? 'HTTP ' + stato().stato : '' }}&lt;/strong&gt;
+&lt;/p&gt;</code></pre>
+    <a href="#angular.vista-esito">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-avvio" data-gruppo="avvio" data-db="svelte" data-lingua="JavaScript">
+    <summary><span>Svelte 5 · JavaScript</span><b>Montare un componente con Svelte 5</b></summary>
+    <section><p>Indica il componente compilato e il nodo in cui inserirlo.</p><p>Lo script è un modulo e trova il contenitore dopo il parsing della pagina.</p><div class="fonte"><a href="svelte/main.js">svelte/main.js · 1–4</a><button type="button">Copia</button></div>
+      <pre><code>import {mount} from 'svelte'
+import Scorte from './Scorte.svelte'
+
+mount(Scorte,{target:document.querySelector('atlante-scorte')})</code></pre>
+    <a href="#svelte.vista-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-stato" data-gruppo="stato" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Inizializzare la vista con $state.raw e onMount</b></summary>
+    <section><p>Sostituisci lo stato intero alla notifica della sessione.</p><p>onMount richiede l’elenco e non restituisce la promessa come funzione di pulizia.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 1–9</a><button type="button">Copia</button></div>
+      <pre><code>&lt;script&gt;
+  import {onMount} from 'svelte'
+  import {iniziale,Sessione} from '../comune/sessione'
+  import {euro} from '../comune/dominio'
+
+  let stato=$state.raw(iniziale())
+  const app=new Sessione(s=&gt;{stato=s},testo=&gt;window.confirm(testo))
+  onMount(()=&gt;{void app.pagina()})
+&lt;/script&gt;</code></pre>
+    <a href="#svelte.vista-stato">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-cerca" data-gruppo="cerca" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Intercettare Invio nel form Svelte</b></summary>
+    <section><p>Ferma la navigazione del form e invoca la ricerca.</p><p>Il gestore oninput salva il testo del campo senza interrogare il server a ogni carattere.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 11–18</a><button type="button">Copia</button></div>
+      <pre><code>&lt;fieldset id=&quot;comandi&quot; disabled={stato.attesa}&gt;
+  &lt;legend&gt;Archivio di esercizio · SQLite&lt;/legend&gt;
+  &lt;form id=&quot;filtri&quot; onsubmit={e =&gt; { e.preventDefault(); app.pagina() }}&gt;
+    &lt;label&gt;Nome prodotto
+      &lt;input type=&quot;search&quot; name=&quot;q&quot; placeholder=&quot;Prova PEN&quot; maxlength=&quot;80&quot;
+          value={stato.filtri.q}
+          oninput={e =&gt; app.filtro('q', e.currentTarget.value)}&gt;
+    &lt;/label&gt;</code></pre>
+    <a href="#svelte.vista-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-modo" data-gruppo="modo" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Leggere il modo di ricerca in Svelte</b></summary>
+    <section><p>Usa currentTarget per risalire al select che ha registrato il gestore.</p><p>La scelta modifica il criterio in preparazione.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 19–27</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Ricerca
+  &lt;select name=&quot;modo&quot; value={stato.filtri.modo}
+      onchange={e =&gt; app.filtro('modo', e.currentTarget.value)}&gt;
+    &lt;option value=&quot;prefisso&quot;&gt;Inizia con&lt;/option&gt;
+    &lt;option value=&quot;contiene&quot;&gt;Contiene&lt;/option&gt;
+    &lt;option value=&quot;parole&quot;&gt;Tutte le parole&lt;/option&gt;
+    &lt;option value=&quot;simile&quot;&gt;Simile&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#svelte.vista-modo">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-limiti" data-gruppo="limiti" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Gestire i limiti di quantità in Svelte</b></summary>
+    <section><p>Conserva le due soglie finché l’utente conferma la ricerca.</p><p>Un intervallo da due a quattro pezzi esclude la Gomma con giacenza zero.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 28–37</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Pezzi da
+  &lt;input name=&quot;minimo&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required
+      value={stato.filtri.minimo}
+      oninput={e =&gt; app.filtro('minimo', e.currentTarget.value)}&gt;
+&lt;/label&gt;
+&lt;label&gt;Fino a
+  &lt;input name=&quot;massimo&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required
+      value={stato.filtri.massimo}
+      oninput={e =&gt; app.filtro('massimo', e.currentTarget.value)}&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#svelte.vista-limiti">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-righe" data-gruppo="righe" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Ripetere le righe con #each in Svelte</b></summary>
+    <section><p>Usa il codice tra parentesi come chiave e il ramo else quando il risultato è vuoto.</p><p>Il pulsante di ogni prodotto richiama il dettaglio corretto.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 47–56</a><button type="button">Copia</button></div>
+      <pre><code>{#each stato.righe as p (p.id)}
+&lt;tr&gt;
+  &lt;td&gt;&lt;button type=&quot;button&quot; aria-pressed={stato.corrente?.id === p.id}
+    onclick={() =&gt; app.apri(p.id)}&gt;{p.nome}&lt;/button&gt;&lt;/td&gt;
+  &lt;td&gt;{p.pezzi}&lt;/td&gt;
+  &lt;td&gt;{euro(p.centesimi)} €&lt;/td&gt;
+&lt;/tr&gt;
+{:else}
+&lt;tr&gt;&lt;td colspan=&quot;3&quot;&gt;Nessun prodotto&lt;/td&gt;&lt;/tr&gt;
+{/each}</code></pre>
+    <a href="#svelte.vista-righe">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-totale" data-gruppo="totale" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Aggiornare il totale della pagina in Svelte</b></summary>
+    <section><p>Leggi il totale e la pagina dallo stesso aggiornamento.</p><p>La cifra si riferisce ai prodotti visibili dopo il filtro.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 59–62</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga&quot;&gt;
+  &lt;span&gt;Pagina {stato.cursori.length}&lt;/span&gt;
+  &lt;strong id=&quot;totale&quot;&gt;Valore pagina · {stato.totale}&lt;/strong&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#svelte.vista-totale">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-pagine" data-gruppo="pagine" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Tornare alla pagina precedente in Svelte</b></summary>
+    <section><p>Al clic invia il nome del comando alla sessione.</p><p>Il pulsante per avanzare dipende dall’esistenza della riga aggiuntiva.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 63–67</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga pagine&quot;&gt;
+  &lt;button type=&quot;button&quot; id=&quot;prima&quot; onclick={() =&gt; app.pagina('prima')} disabled={stato.cursori.length === 1}&gt;Prima pagina&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;indietro&quot; onclick={() =&gt; app.pagina('indietro')} disabled={stato.cursori.length === 1}&gt;Precedente&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;avanti&quot; onclick={() =&gt; app.pagina('avanti')} disabled={!stato.avanti}&gt;Successiva&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#svelte.vista-pagine">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-codice" data-gruppo="codice" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Cambiare fra inserimento e modifica in Svelte</b></summary>
+    <section><p>Mostra Nuovo articolo quando manca la selezione.</p><p>Il codice si può inserire una sola volta prima della creazione.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 69–75</a><button type="button">Copia</button></div>
+      <pre><code>&lt;form id=&quot;editor&quot; onsubmit={e =&gt; { e.preventDefault(); app.salva() }}&gt;
+  &lt;h2&gt;{stato.corrente ? 'Modifica articolo' : 'Nuovo articolo'}&lt;/h2&gt;
+  &lt;label&gt;Codice
+    &lt;input id=&quot;id&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;2147483647&quot; required
+      readonly={!!stato.corrente} value={stato.bozza.id}
+      oninput={e =&gt; app.campo('id', e.currentTarget.value)}&gt;
+  &lt;/label&gt;</code></pre>
+    <a href="#svelte.vista-codice">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-prezzo" data-gruppo="prezzo" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Editare quantità e prezzo in Svelte</b></summary>
+    <section><p>Scegli il tipo di input in base al dato.</p><p>Il prezzo rimane testuale per accettare sia 1.50 sia 1,50.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 80–87</a><button type="button">Copia</button></div>
+      <pre><code>&lt;label&gt;Pezzi
+  &lt;input id=&quot;pezzi&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;1000000&quot; required value={stato.bozza.pezzi}
+    oninput={e =&gt; app.campo('pezzi', e.currentTarget.value)}&gt;
+&lt;/label&gt;
+&lt;label&gt;Prezzo in euro
+  &lt;input id=&quot;euro&quot; inputmode=&quot;decimal&quot; required value={stato.bozza.euro}
+    oninput={e =&gt; app.campo('euro', e.currentTarget.value)}&gt;
+&lt;/label&gt;</code></pre>
+    <a href="#svelte.vista-prezzo">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-azioni" data-gruppo="azioni" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Collegare azioni distinte in Svelte</b></summary>
+    <section><p>Invia il form soltanto con Salva.</p><p>Disabilita Elimina quando la bozza non ha ancora un corrispondente in archivio.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 88–93</a><button type="button">Copia</button></div>
+      <pre><code>&lt;div class=&quot;riga&quot;&gt;
+  &lt;button id=&quot;salva&quot; type=&quot;submit&quot;&gt;Salva&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;annulla&quot; onclick={() =&gt; app.annulla()}&gt;Annulla&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;rileggi&quot; onclick={() =&gt; app.rileggi()}&gt;Rileggi&lt;/button&gt;
+  &lt;button type=&quot;button&quot; id=&quot;elimina&quot; onclick={() =&gt; app.elimina()} disabled={!stato.corrente}&gt;Elimina&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    <a href="#svelte.vista-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="svelte.vista-esito" data-gruppo="esito" data-db="svelte" data-lingua="Svelte">
+    <summary><span>Svelte 5 · Svelte</span><b>Mostrare errori e conferme in Svelte</b></summary>
+    <section><p>Associa il messaggio alla zona di stato.</p><p>Quando il controllo del prezzo avviene sul client non viene indicato un codice HTTP inventato.</p><div class="fonte"><a href="svelte/Scorte.svelte">svelte/Scorte.svelte · 97–100</a><button type="button">Copia</button></div>
+      <pre><code>&lt;p id=&quot;stato&quot; role=&quot;status&quot; class={stato.errore ? 'errore' : 'ok'}&gt;
+  {stato.messaggio}
+  &lt;strong&gt;{stato.stato ? 'HTTP ' + stato.stato : ''}&lt;/strong&gt;
+&lt;/p&gt;</code></pre>
+    <a href="#svelte.vista-esito">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-bozza" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Preparare la bozza senza mutare il prodotto</b></summary>
+    <section><p>Trasforma i dati ricevuti in stringhe adatte al modulo.</p><p>Il prezzo nasce dai centesimi e la riga originale resta separata.</p><div class="fonte"><a href="comune/dominio.ts">comune/dominio.ts · 9–11</a><button type="button">Copia</button></div>
+      <pre><code>export const bozza=(p?:Prodotto):Bozza=&gt;({
+  id:p?String(p.id):'', nome:p?.nome??'', pezzi:String(p?.pezzi??0), euro:euro(p?.centesimi??0)
+})</code></pre>
+    <a href="#ts.vista-bozza">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-modifiche" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Rilevare modifiche in sospeso nel form</b></summary>
+    <section><p>Confronta ogni campo con la sua rappresentazione originale.</p><p>Anche una variazione soltanto nella formattazione del prezzo richiede conferma.</p><div class="fonte"><a href="comune/dominio.ts">comune/dominio.ts · 13–16</a><button type="button">Copia</button></div>
+      <pre><code>export function cambiata(b:Bozza,p?:Prodotto){
+  const prima=bozza(p)
+  return b.nome!==prima.nome||b.pezzi!==prima.pezzi||b.euro!==prima.euro||b.id!==prima.id
+}</code></pre>
+    <a href="#ts.vista-modifiche">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-valida" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Convalidare il prezzo e calcolare i centesimi</b></summary>
+    <section><p>Accetta al massimo due decimali e costruisci i centesimi dalle cifre.</p><p>La versione viene inviata nella richiesta HTTP e rimane fuori dal corpo.</p><div class="fonte"><a href="comune/dominio.ts">comune/dominio.ts · 24–34</a><button type="button">Copia</button></div>
+      <pre><code>export function articolo(b:Bozza){
+  const id=intero(b.id,1,2147483647,'Il codice')
+  const nome=b.nome.trim()
+  if(!nome||Array.from(nome).length&gt;80)throw Error('Indica un nome fra 1 e 80 caratteri.')
+  const pezzi=intero(b.pezzi,0,1000000,'La quantità')
+  const m=/^([0-9]{1,7})(?:[,.]([0-9]{1,2}))?$/.exec(b.euro.trim())
+  if(!m)throw Error('Il prezzo ammette al massimo due decimali.')
+  const centesimi=Number(m[1])*100+Number((m[2]??'').padEnd(2,'0'))
+  if(centesimi&gt;100000000)throw Error('Prezzo oltre il limite di un milione di euro.')
+  return {id,nome,pezzi,centesimi}
+}</code></pre>
+    <a href="#ts.vista-valida">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-percorso" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Costruire il percorso di ricerca</b></summary>
+    <section><p>Codifica il filtro con URLSearchParams per preservare percentuali, spazi e simboli.</p><p>Controlla che il minimo non superi il massimo.</p><div class="fonte"><a href="comune/dominio.ts">comune/dominio.ts · 36–42</a><button type="button">Copia</button></div>
+      <pre><code>export function percorso(f:Ricerca,dopo:number){
+  const min=intero(f.minimo,0,1000000,'Il minimo')
+  const max=intero(f.massimo,0,1000000,'Il massimo')
+  if(min&gt;max)throw Error('Il minimo deve essere minore o uguale al massimo.')
+  const parametri=new URLSearchParams({...f,dopo:String(dopo),limite:String(dimensione+1)})
+  return '/articoli?'+parametri
+}</code></pre>
+    <a href="#ts.vista-percorso">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-somma" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Sommare il valore delle sole righe visibili</b></summary>
+    <section><p>Moltiplica quantità per centesimi su ciascuna riga e formatta soltanto alla fine.</p><p>Il limite di cinque prodotti e le soglie del dominio mantengono il totale entro gli interi esatti.</p><div class="fonte"><a href="comune/dominio.ts">comune/dominio.ts · 44–47</a><button type="button">Copia</button></div>
+      <pre><code>export function totale(righe:Prodotto[]){
+  const somma=righe.reduce((n,p)=&gt;n+p.pezzi*p.centesimi,0)
+  return euro(somma)+' €'
+}</code></pre>
+    <a href="#ts.vista-somma">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-http" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Inviare If-Match e leggere ETag con fetch</b></summary>
+    <section><p>Unisci token e richiesta senza passare al browser la chiave del servizio.</p><p>Una risposta 204 non ha un corpo da convertire in JSON.</p><div class="fonte"><a href="comune/api.ts">comune/api.ts · 17–25</a><button type="button">Copia</button></div>
+      <pre><code>export async function invia&lt;T=Prodotto&gt;(metodo:string,path:string,corpo?:unknown,etag?:string){
+  const headers:Record&lt;string,string&gt;={'X-Vista':'scorte','Content-Type':'application/json'}
+  if(etag)headers['If-Match']=etag
+  const r=await fetch(path,{method:metodo,headers,body:JSON.stringify(corpo),
+    redirect:'error',signal:AbortSignal.timeout(10000)})
+  if(!r.ok)throw new ErroreHttp(r.status,spiegazioni[r.status]??'Operazione non confermata. Rileggi i dati.')
+  const dati:T|null=r.status===204?null:await r.json()
+  return {dati,etag:r.headers.get('etag')??'',stato:r.status}
+}</code></pre>
+    <a href="#ts.vista-http">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-stato" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Pubblicare lo stato alle tre viste</b></summary>
+    <section><p>Crea ogni volta un oggetto nuovo e consegnalo alla funzione della vista.</p><p>Vue, Angular e Svelte possono rilevare la sostituzione del riferimento.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 19–22</a><button type="button">Copia</button></div>
+      <pre><code>private mostra(p:Partial&lt;Stato&gt;){
+  this.s={...this.s,...p}
+  this.pubblica(this.s)
+}</code></pre>
+    <a href="#ts.vista-stato">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-attesa" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Bloccare il doppio invio e sbloccare il form</b></summary>
+    <section><p>Controlla attesa prima di avviare il lavoro e azzerala anche dopo un errore.</p><p>Un problema di rete lascia disponibile la bozza.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 31–40</a><button type="button">Copia</button></div>
+      <pre><code>private async azione(f:()=&gt;Promise&lt;void&gt;){
+  if(this.s.attesa)return
+  this.mostra({attesa:true,errore:false,messaggio:'Operazione in corso…',stato:0})
+  try{await f()}
+  catch(e){
+    const stato=e instanceof ErroreHttp?e.stato:0
+    const testo=e instanceof Error&amp;&amp;e.name==='Error'?e.message:'Risposta mancante. Rileggi prima di riprovare.'
+    this.mostra({messaggio:testo,errore:true,stato})
+  }finally{this.mostra({attesa:false})}
+}</code></pre>
+    <a href="#ts.vista-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-conferma" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Chiedere conferma prima di cambiare riga</b></summary>
+    <section><p>Se ci sono modifiche, usa la funzione di conferma fornita dalla vista.</p><p>Nel test puoi sostituirla con una scelta ripetibile.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 42–47</a><button type="button">Copia</button></div>
+      <pre><code>private lascia(){
+  return !this.s.attesa&amp;&amp;(!cambiata(this.s.bozza,this.s.corrente)||this.conferma('Scartare la bozza non salvata?'))
+}
+private seleziona(p?:Prodotto,etag=''){
+  this.mostra({corrente:p,etag,bozza:bozza(p)})
+}</code></pre>
+    <a href="#ts.vista-conferma">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-annulla" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Annullare senza interrogare il server</b></summary>
+    <section><p>Ripristina l’ultima copia letta e cancella il messaggio di errore.</p><p>Dopo una modifica esterna serve Rileggi per ottenere i dati correnti.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 53–56</a><button type="button">Copia</button></div>
+      <pre><code>annulla(){
+  if(this.s.attesa)return
+  this.mostra({bozza:bozza(this.s.corrente),messaggio:'Bozza annullata.',errore:false,stato:0})
+}</code></pre>
+    <a href="#ts.vista-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-dettaglio" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Richiedere un articolo con la versione</b></summary>
+    <section><p>La sessione conserva separatamente il corpo e il valore completo dell’intestazione ETag.</p><p>Senza token interrompe la selezione.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 58–62</a><button type="button">Copia</button></div>
+      <pre><code>private async leggi(id:number){
+  const r=await invia('GET','/articoli/'+id)
+  if(!r.dati||!r.etag)throw Error('Riga priva di versione.')
+  return {p:r.dati,etag:r.etag}
+}</code></pre>
+    <a href="#ts.vista-dettaglio">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-sesta" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Riconoscere la sesta riga di una pagina</b></summary>
+    <section><p>Chiedi una riga di controllo in più ma presenta solo cinque articoli.</p><p>Calcola il totale e lo stato del pulsante Successiva su due insiemi distinti.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 72–77</a><button type="button">Copia</button></div>
+      <pre><code>private async elenco(f:Ricerca,cursori:number[]){
+  const r=await invia&lt;Prodotto[]&gt;('GET',percorso(f,cursori[cursori.length-1]))
+  if(!Array.isArray(r.dati))throw Error('Elenco non valido.')
+  const righe=r.dati.slice(0,dimensione)
+  return {righe,totale:totale(righe),avanti:r.dati.length&gt;dimensione,cursori,applicati:f,filtri:f}
+}</code></pre>
+    <a href="#ts.vista-sesta">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-cronologia" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Conservare la cronologia dei cursori</b></summary>
+    <section><p>Per avanzare aggiungi l’ultimo ID visibile e per tornare rimuovi l’ultimo cursore.</p><p>Una nuova ricerca riparte dal codice zero.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 79–92</a><button type="button">Copia</button></div>
+      <pre><code>pagina(modo:'cerca'|'tutti'|'prima'|'avanti'|'indietro'='cerca'){
+  if(!this.lascia())return
+  const f=modo==='tutti'?filtri():modo==='cerca'?this.s.filtri:this.s.applicati
+  const c=this.s.cursori
+  const cursori=modo==='avanti'&amp;&amp;this.s.avanti?[...c,this.s.righe[dimensione-1].id]:
+    modo==='indietro'&amp;&amp;c.length&gt;1?c.slice(0,-1):[0]
+  return this.azione(async()=&gt;{
+    const lista=await this.elenco(f,cursori)
+    const prima=lista.righe[0]
+    const r=prima?await this.leggi(prima.id):null
+    this.mostra({...lista,stato:200,messaggio:prima?'Articolo '+prima.id+' caricato.':'Nessun risultato.'})
+    this.seleziona(r?.p,r?.etag)
+  })
+}</code></pre>
+    <a href="#ts.vista-cronologia">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-rileggi" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Rileggere la bozza dopo un conflitto HTTP</b></summary>
+    <section><p>Aggiorna elenco e dettaglio soltanto dopo la conferma.</p><p>Se l’utente rifiuta, il valore digitato resta disponibile.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 94–104</a><button type="button">Copia</button></div>
+      <pre><code>rileggi(){
+  const id=this.s.corrente?.id
+  if(!id)return this.pagina('prima')
+  if(!this.lascia())return
+  return this.azione(async()=&gt;{
+    const lista=await this.elenco(this.s.applicati,this.s.cursori)
+    const r=await this.leggi(id)
+    this.mostra({...lista,stato:200,messaggio:'Articolo '+id+' caricato.'})
+    this.seleziona(r.p,r.etag)
+  })
+}</code></pre>
+    <a href="#ts.vista-rileggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-interruzione" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Gestire una scrittura seguita da errore di rete</b></summary>
+    <section><p>Se la scrittura è riuscita ma il caricamento fallisce, mantieni il token ricevuto.</p><p>Indica che la lista è da aggiornare senza ripetere il salvataggio.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 106–113</a><button type="button">Copia</button></div>
+      <pre><code>private async confermata(stato:number,messaggio:string){
+  try{
+    const lista=await this.elenco(filtri(),[0])
+    this.mostra({...lista,messaggio,stato})
+  }catch{
+    this.mostra({stato,messaggio:messaggio+' Elenco da aggiornare.',errore:true})
+  }
+}</code></pre>
+    <a href="#ts.vista-interruzione">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-salva" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Creare o modificare con una sola azione</b></summary>
+    <section><p>Seleziona POST o PUT a partire dall’ID della riga corrente.</p><p>Conserva subito la nuova versione prima di ricaricare la lista.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 114–123</a><button type="button">Copia</button></div>
+      <pre><code>salva(){
+  return this.azione(async()=&gt;{
+    const p=articolo(this.s.bozza)
+    const id=this.s.corrente?.id
+    const r=await invia(id?'PUT':'POST',id?'/articoli/'+id:'/articoli',p,this.s.etag)
+    if(!r.dati||!r.etag)throw Error('Risposta senza versione. Rileggi prima di riprovare.')
+    this.seleziona(r.dati,r.etag)
+    await this.confermata(r.stato,'Articolo '+p.id+' salvato.')
+  })
+}</code></pre>
+    <a href="#ts.vista-salva">Collegamento alla scheda</a></section>
+  </details>
+<details id="ts.vista-elimina" data-gruppo="logica" data-db="ts" data-lingua="TypeScript">
+    <summary><span>TypeScript · TypeScript</span><b>Eliminare con conferma e versione</b></summary>
+    <section><p>Chiedi una decisione esplicita sul nome selezionato.</p><p>Dopo la conferma del server azzera la selezione e aggiorna la prima pagina.</p><div class="fonte"><a href="comune/sessione.ts">comune/sessione.ts · 124–132</a><button type="button">Copia</button></div>
+      <pre><code>elimina(){
+  const p=this.s.corrente
+  if(!p||this.s.attesa||!this.conferma('Eliminare '+p.nome+' e la relativa bozza?'))return
+  return this.azione(async()=&gt;{
+    const r=await invia('DELETE','/articoli/'+p.id,undefined,this.s.etag)
+    this.seleziona()
+    await this.confermata(r.stato,'Articolo eliminato.')
+  })
+}</code></pre>
+    <a href="#ts.vista-elimina">Collegamento alla scheda</a></section>
+  </details></main><script>(function avvia(){
+  const campo=id=>document.getElementById(id)
+  const normalizza=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+  const el=[...document.querySelectorAll('details')].map(d=>({d,testo:normalizza(d.textContent+' '+d.id)}))
+  const form=document.querySelector('form')
+  function cerca(){
+    const termini=normalizza(campo('testo').value).split(/\s+/).filter(Boolean)
+    const richiesti=['gruppo','db','lingua'].map(k=>[k,campo(k).value])
+    let n=0
+    for(const {d,testo} of el){
+      d.hidden=!richiesti.every(([k,v])=>!v||d.dataset[k]===v)||!termini.every(k=>testo.includes(k))
+      if(!d.hidden)n++
+    }
+    campo('numero').textContent=n?n+(n===1?' scheda su ':' schede su ')+el.length:'Nessuna scheda. Prova a rimuovere un filtro.'
+  }
+  form.addEventListener('input',cerca)
+  form.addEventListener('submit',e=>e.preventDefault())
+  form.addEventListener('reset',()=>{setTimeout(cerca);campo('testo').focus()})
+  document.addEventListener('click',async e=>{
+    const b=e.target.closest('.fonte button')
+    if(!b)return
+    const pre=b.parentNode.nextElementSibling
+    try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copiato'}
+    catch{
+      const r=document.createRange()
+      r.selectNodeContents(pre)
+      const s=getSelection()
+      s.removeAllRanges()
+      s.addRange(r)
+      b.textContent='Premi Ctrl+C'
+    }
+    setTimeout(()=>b.textContent='Copia',1800)
+  })
+  function apri(){
+    const d=campo(location.hash.slice(1))
+    if(d?.tagName!=='DETAILS')return
+    if(d.hidden){form.reset();cerca()}
+    d.open=true
+    d.scrollIntoView()
+  }
+  window.addEventListener('hashchange',apri)
+  cerca()
+  apri()
+})()</script></body></html>

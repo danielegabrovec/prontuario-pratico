@@ -323,6 +323,22 @@ const DOMANDE = [
 // Le voci attese sono quelle che rispondono davvero alla domanda: dove la domanda non nomina un
 // linguaggio vanno bene le voci di tutti i linguaggi. `{ cat: 'dom' }`: basta una voce di quel catalogo.
 const NUOVE = [
+  ['vue shallowref', 'vue.vista-stato', { imp: true }],
+  ['vue v-for key', 'vue.vista-righe', { imp: true }],
+  ['vue submit prevent', 'vue.vista-cerca', { imp: true }],
+  ['vue prezzo bozza', 'vue.vista-prezzo', { imp: true }],
+  ['angular signal', 'angular.vista-stato', { imp: true }],
+  ['angular track empty', 'angular.vista-righe', { imp: true }],
+  ['angular readonly codice', 'angular.vista-codice', { imp: true }],
+  ['angular precedente cursori', 'angular.vista-pagine', { imp: true }],
+  ['svelte mount', 'svelte.vista-avvio', { imp: true }],
+  ['svelte state raw', 'svelte.vista-stato', { imp: true }],
+  ['svelte each righe', 'svelte.vista-righe', { imp: true }],
+  ['svelte onclick inventario', 'svelte.vista-azioni', { imp: true }],
+  ['typescript cursori cronologia', 'ts.vista-cronologia', { imp: true }],
+  ['typescript prezzo centesimi', 'ts.vista-valida', { imp: true }],
+  ['typescript comunicazione if-match', 'ts.vista-http', { imp: true }],
+  ['typescript scrittura errore rete', 'ts.vista-interruzione', { imp: true }],
   ['django sqlite connessione', 'django.servizi-connessione', { imp: true }],
   ['django filtro queryset', 'django.servizi-filtro', { imp: true }],
   ['django versione if match', 'django.servizi-modifica', { imp: true }],

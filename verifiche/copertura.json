@@ -1,16 +1,16 @@
 {
   "riferimento": "951b313464b03b92776d86dfc9a7b253d44b0a02",
-  "sha256": "d2f6acd5f02e1b15a4e85b80e94fa65ac5ca444093d1e16e808488a79456e754",
-  "voci": 16752,
+  "sha256": "de0c929ce5d4a7e7d79facd0c7ae6d32969fc246ab05634e2b6a72c5e55e477a",
+  "voci": 16805,
   "duplicati": 0,
   "persi": [],
   "perse": [],
-  "legami": 930,
+  "legami": 936,
   "assenti": [],
   "cataloghi": 135,
-  "moduli": 114,
-  "conIndice": 68,
-  "righe": 1001813,
+  "moduli": 118,
+  "conIndice": 71,
+  "righe": 1005859,
   "dettaglio": [
     {
       "id": "html",
@@ -101,11 +101,11 @@
       "titolo": "TypeScript",
       "area": "Web",
       "precedenti": 492,
-      "voci": 512,
+      "voci": 529,
       "introduttivo": false,
-      "argomenti": 27,
+      "argomenti": 28,
       "esiti": {
-        "E": 385,
+        "E": 402,
         "C": 69,
         "S": 44,
         "D": 14
@@ -204,57 +204,64 @@
       "titolo": "Vue",
       "area": "Web",
       "precedenti": 0,
-      "voci": 1,
-      "introduttivo": true,
-      "argomenti": 1,
+      "voci": 13,
+      "introduttivo": false,
+      "argomenti": 2,
       "esiti": {
-        "E": 0,
+        "E": 12,
         "C": 0,
         "S": 0,
         "D": 1
       },
       "sottogruppi": 0,
-      "versioni": [],
-      "nomi": 0,
-      "righe": 0
+      "versioni": [
+        "3.5.48"
+      ],
+      "nomi": 1588,
+      "righe": 1641
     },
     {
       "id": "angular",
       "titolo": "Angular",
       "area": "Web",
       "precedenti": 0,
-      "voci": 1,
-      "introduttivo": true,
-      "argomenti": 1,
+      "voci": 13,
+      "introduttivo": false,
+      "argomenti": 2,
       "esiti": {
-        "E": 0,
+        "E": 12,
         "C": 0,
         "S": 0,
         "D": 1
       },
       "sottogruppi": 0,
-      "versioni": [],
-      "nomi": 0,
-      "righe": 0
+      "versioni": [
+        "22.3.4",
+        "21.2.28"
+      ],
+      "nomi": 1150,
+      "righe": 2337
     },
     {
       "id": "svelte",
       "titolo": "Svelte",
       "area": "Web",
       "precedenti": 0,
-      "voci": 1,
-      "introduttivo": true,
-      "argomenti": 1,
+      "voci": 13,
+      "introduttivo": false,
+      "argomenti": 2,
       "esiti": {
-        "E": 0,
+        "E": 12,
         "C": 0,
         "S": 0,
         "D": 1
       },
       "sottogruppi": 0,
-      "versioni": [],
-      "nomi": 0,
-      "righe": 0
+      "versioni": [
+        "5.63.0"
+      ],
+      "nomi": 68,
+      "righe": 68
     },
     {
       "id": "jsx",

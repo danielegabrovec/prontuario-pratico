@@ -1,7 +1,7 @@
 ---
 catalogo: svelte
 titolo: Svelte
-descrizione: Usa lo stato locale del componente per aggiornare il testo del pulsante.
+descrizione: Svelte 5 con rune, eventi e righe con chiave per un inventario collegato alle API.
 ---
 
 ## Scheda
@@ -11,7 +11,7 @@ descrizione: Usa lo stato locale del componente per aggiornare il testo del puls
 | Ambiente | Componente Contatore.svelte in un progetto Svelte 5. |
 | Punto di ingresso | Stato reattivo |
 | Verifica | Confronta il comportamento con il risultato indicato nella voce. |
-| Copertura | Prima scheda pratica. Riferimento API in corso di verifica. |
+| Copertura | Laboratorio Frontend con sessione TypeScript, backend locali e indice delle API estratte. |
 
 ## Fonti
 

@@ -1,0 +1,22 @@
+{
+  "nomi": {
+    "vue": "Vue 3",
+    "angular": "Angular",
+    "svelte": "Svelte 5",
+    "ts": "TypeScript"
+  },
+  "passi": {
+    "avvio": "Montare il componente",
+    "stato": "Aggiornare lo stato",
+    "cerca": "Cercare con Invio",
+    "modo": "Scegliere il filtro",
+    "limiti": "Filtrare per quantità",
+    "righe": "Selezionare un prodotto",
+    "totale": "Calcolare il valore della pagina",
+    "pagine": "Scorrere le pagine",
+    "codice": "Creare o modificare",
+    "prezzo": "Correggere quantità e prezzo",
+    "azioni": "Salvare, annullare o eliminare",
+    "esito": "Mostrare la risposta HTTP"
+  }
+}

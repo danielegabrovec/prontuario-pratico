@@ -12,6 +12,7 @@
 // lettore (IIFE) → caratteri incorporati + stile → riempie lettore/modello.html.
 // Esce con 1 se ci sono errori.
 
+import { pacchettoFrontend } from './frontend/progetto.mjs'
 import { pacchettoBackend } from './backend/progetto.mjs'
 import { pacchettoGui } from './gui/progetto.mjs'
 import { pacchettoAvanzato } from './avanzati/progetto.mjs'
@@ -289,6 +290,7 @@ export async function costruisci({
       await pacchettoAvanzato(dati)
       await pacchettoGui(dati)
       await pacchettoBackend(dati)
+      await pacchettoFrontend(dati)
     }
     writeFileSync(uscita, r.html)
     writeFileSync(fileLicenze, testoLicenze)

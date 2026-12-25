@@ -107,7 +107,7 @@ export function confrontoBackend(chiave,ui){
   <div class="modi">${filtri}<a href="${indietro}">Indietro</a><a href="${avanti}">Avanti</a></div>
   ${prova}</header>
   <div class="lab-coppia ${coppia?'':'av-singola'}">${contenuto}</div>
-  <nav class="modi"><a href="#confronta/gui.base.dbcodice.invia">Client desktop</a>
+  <nav class="modi"><a href="#confronta/client.righe.vue.angular">Confronta i frontend</a><a href="#confronta/gui.base.dbcodice.invia">Client desktop</a>
   <a href="#confronta/av.api.modifica.fastapi.axum">FastAPI e Axum</a>
   <a href="#confronta/av.api.modifica.node.aspnet">Node e ASP.NET Core</a>
   <a href="#confronta/av.contratto.gara">Simula un conflitto</a></nav></div>`

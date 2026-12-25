@@ -495,7 +495,7 @@ document.addEventListener('click', (ev) => {
 
 document.addEventListener('change', (ev) => {
   const t = ev.target
-  if(t.matches('select[data-dati-vai]')&&/^#confronta\/(dati|av|gui|server)\./.test(t.value)){
+  if(t.matches('select[data-dati-vai]')&&/^#confronta\/(dati|av|gui|server|client)\./.test(t.value)){
     const tipo=t.dataset.datiVai
     location.hash=t.value
     requestAnimationFrame(()=>document.querySelector('.lab-dati select[data-dati-vai="'+CSS.escape(tipo)+'"]')?.focus({preventScroll:true}))

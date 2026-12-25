@@ -11,7 +11,7 @@ root=Path(__file__).resolve().parents[1]
 dist=root/'tmp'/'distribuzione'
 dist.mkdir(exist_ok=True,parents=True)
 indici=json.loads((root/'registro/api.json').read_text(encoding='utf8'))
-file=['manuale.html','moduli/laboratori-desktop.zip','moduli/laboratori-maui-blazor.zip','moduli/laboratori-python.zip','moduli/laboratori-servizi.zip','moduli/laboratori-rust.zip','moduli/laboratori-qt.zip','moduli/laboratori-net.zip','moduli/laboratori-web.zip','moduli/laboratori-dati.zip','moduli/dati-avanzati.zip','moduli/laboratori-gui.zip','moduli/laboratori-backend.zip','LICENSE','LICENZE-TERZE-PARTI.md','LEGGIMI-OFFLINE.md']
+file=['manuale.html','moduli/laboratori-desktop.zip','moduli/laboratori-maui-blazor.zip','moduli/laboratori-python.zip','moduli/laboratori-servizi.zip','moduli/laboratori-rust.zip','moduli/laboratori-qt.zip','moduli/laboratori-net.zip','moduli/laboratori-web.zip','moduli/laboratori-dati.zip','moduli/dati-avanzati.zip','moduli/laboratori-gui.zip','moduli/laboratori-backend.zip','moduli/laboratori-frontend.zip','LICENSE','LICENZE-TERZE-PARTI.md','LEGGIMI-OFFLINE.md']
 for pack in indici:
     assert re.fullmatch(r'[\w.-]+',pack['id'])
     nome='moduli/'+pack['id']+'.js'

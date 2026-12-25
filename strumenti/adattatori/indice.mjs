@@ -41,10 +41,12 @@
 //     `css prepara`, oppure che usa document, window, localStorage, sessionStorage,
 //     indexedDB, customElements, HTMLElement, requestAnimationFrame o alert (commenti esclusi).
 
+import frontendLab from '../../registro/frontend.json' with {type:'json'}
 import backendLab from '../../registro/backend.json' with {type:'json'}
 import scorte from '../../registro/scorte.json' with {type:'json'}
 import avanzati from '../../registro/avanzati.json' with {type:'json'}
 const MODULI = {
+  frontendLab:'./frontend.mjs',
   backendLab:'./backend.mjs',
   scorte:'./scorte.mjs',
   avanzati:'./avanzati.mjs',
@@ -73,6 +75,7 @@ export function vaNelBrowser(el) {
 }
 
 export function scegli(el) {
+  if(Object.hasOwn(frontendLab,el.id))return 'frontendLab'
   if(Object.hasOwn(backendLab,el.id))return 'backendLab'
   if(Object.hasOwn(scorte,el.id))return 'scorte'
   if(Object.hasOwn(avanzati,el.id))return 'avanzati'

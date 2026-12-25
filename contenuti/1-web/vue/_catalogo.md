@@ -1,7 +1,7 @@
 ---
 catalogo: vue
 titolo: Vue
-descrizione: Incrementa un valore reattivo dal modello di un componente.
+descrizione: Componenti Vue 3, shallowRef e direttive per cercare, selezionare e modificare un inventario via HTTP.
 ---
 
 ## Scheda
@@ -11,7 +11,7 @@ descrizione: Incrementa un valore reattivo dal modello di un componente.
 | Ambiente | File Contatore.vue in un progetto Vue 3, importato nella pagina principale. |
 | Punto di ingresso | Reattività ed eventi |
 | Verifica | Confronta il comportamento con il risultato indicato nella voce. |
-| Copertura | Prima scheda pratica. Riferimento API in corso di verifica. |
+| Copertura | Laboratorio Frontend con sessione TypeScript, backend locali e indice delle API estratte. |
 
 ## Fonti
 

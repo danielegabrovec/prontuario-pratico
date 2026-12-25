@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target":"ES2022", "module":"ESNext", "moduleResolution":"bundler",
+    "strict":true, "experimentalDecorators":true, "skipLibCheck":true,
+    "types":[], "outDir":"../uscita", "rootDir":".."
+  },
+  "angularCompilerOptions": {"strictTemplates":true},
+  "files":["main.ts"]
+}

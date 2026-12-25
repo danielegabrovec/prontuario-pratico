@@ -27,7 +27,7 @@ mkdirSync(statici, { recursive: true })
 
 copyFileSync(manuale, join(statici, 'index.html'))
 mkdirSync(join(statici,'moduli'),{recursive:true})
-for(const zip of ['laboratori-desktop.zip','laboratori-maui-blazor.zip','laboratori-python.zip','laboratori-servizi.zip','laboratori-rust.zip','laboratori-qt.zip','laboratori-net.zip','laboratori-web.zip','laboratori-dati.zip','dati-avanzati.zip','laboratori-gui.zip','laboratori-backend.zip']){
+for(const zip of ['laboratori-desktop.zip','laboratori-maui-blazor.zip','laboratori-python.zip','laboratori-servizi.zip','laboratori-rust.zip','laboratori-qt.zip','laboratori-net.zip','laboratori-web.zip','laboratori-dati.zip','dati-avanzati.zip','laboratori-gui.zip','laboratori-backend.zip','laboratori-frontend.zip']){
   copyFileSync(join(radice,'moduli',zip),join(statici,'moduli',zip))
 }
 for (const p of pacchetti) {

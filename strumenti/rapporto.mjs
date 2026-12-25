@@ -29,7 +29,7 @@ td,th{padding:10px;text-align:left;border-bottom:1px solid #dfe7ef}th{background
 small{display:block;color:#51667f}tr:hover{background:#f0fafb}code{overflow-wrap:anywhere}
 @media print{body{background:white}header{color:#123;background:white}main{width:100%}nav,header a{display:none}div{overflow:visible}table{font-size:10px}td,th{padding:4px}tr{break-inside:avoid}}
 </style>
-<header>Prontuario Pratico · 2.0 · anteprima 12<h1>Copertura dei cataloghi</h1>
+<header>Prontuario Pratico · 2.0 · sviluppo locale 13<h1>Copertura dei cataloghi</h1>
 <a href="../manuale.html">Apri il lettore</a> · <a href="../ROADMAP.md">Roadmap</a> · <a href="RILASCIO-12.md">Rilascio 12</a> · <a href="copertura.json">Dati della verifica</a></header>
 <main><section><article><strong>${n(rapporto.voci)}</strong>Voci pratiche</article>
 <article><strong>${righe.length}</strong>Cataloghi</article>

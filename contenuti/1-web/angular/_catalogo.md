@@ -1,7 +1,7 @@
 ---
 catalogo: angular
 titolo: Angular
-descrizione: Collega il clic sul pulsante a un campo del componente.
+descrizione: Componente standalone, signal e template compilato con Angular 22 e 21 LTS. Filtri, pagine e salvataggio.
 ---
 
 ## Scheda
@@ -11,7 +11,7 @@ descrizione: Collega il clic sul pulsante a un campo del componente.
 | Ambiente | File TypeScript in un’applicazione Angular. Importa il componente nel genitore e inserisci il tag app-conta. |
 | Punto di ingresso | Associazione di eventi |
 | Verifica | Confronta il comportamento con il risultato indicato nella voce. |
-| Copertura | Prima scheda pratica. Riferimento API in corso di verifica. |
+| Copertura | Laboratorio Frontend con sessione TypeScript, backend locali e indice delle API estratte. |
 
 ## Fonti
 

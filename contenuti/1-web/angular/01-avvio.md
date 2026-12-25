@@ -9,6 +9,7 @@ sintassi: (click)="numero = numero + 1"
 cosa: Collega il clic sul pulsante a un campo del componente.
 cerca: Angular Aggiornare un contatore nel template Associazione di eventi
 livello: base
+prova: doc
 concetto: gui.pulsante
 
 Il testo passa da 0 a 1 al primo clic. Il nome dell’evento va fra parentesi tonde.

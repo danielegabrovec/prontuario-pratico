@@ -1,3 +1,4 @@
+import { linkFrontend } from '../atlante/frontend.js'
 import { linkBackend } from '../atlante/backend.js'
 import { linkGui } from '../atlante/scorte.js'
 // Area (#area/<id>), catalogo (#c/<id>) e argomento (#a/<id>).
@@ -53,7 +54,7 @@ export function catalogo(r) {
   const ancheIn = collegati.length ? `<p class="anche-in">Qui sotto anche ${collegati.map((k) => `<a href="#c/${e(k.id)}">${e(k.titolo)}</a>`).join(' e ')}.</p>` : ''
   return `<div class="vista-catalogo" style="--tinta:${tinta(c.id)}">
 ${briciole([[a?.titolo ?? '', a ? `#area/${a.id}` : ''], [c.titolo]].filter(([t]) => t))}
-<header class="testata"><div class="titolo-cat">${sigla(c, true)}<h1>${e(c.titolo)}</h1></div>${linkBackend(c)}${linkGui(c)}${linkAvanzato(c)}${linkDati(c)}${linkWeb(c)}${linkNet(c)}${linkBanco(c)}${linkMagazzino(c)}${pulsantiLaboratorio(c)}${azioniDesktop(c)}${catalogoApi(c.id)}${c.descrizione ? `<p class="intro">${e(c.descrizione)}</p>` : ''}
+<header class="testata"><div class="titolo-cat">${sigla(c, true)}<h1>${e(c.titolo)}</h1></div>${linkFrontend(c)}${linkBackend(c)}${linkGui(c)}${linkAvanzato(c)}${linkDati(c)}${linkWeb(c)}${linkNet(c)}${linkBanco(c)}${linkMagazzino(c)}${pulsantiLaboratorio(c)}${azioniDesktop(c)}${catalogoApi(c.id)}${c.descrizione ? `<p class="intro">${e(c.descrizione)}</p>` : ''}
 <p class="numeri"><span><b>${numero(voci.length)}</b> voci</span><span><b>${numero(argomenti.length)}</b> argomenti</span>${voci.length ? `<span><b>${Math.round((provate / voci.length) * 100)}%</b> eseguite o compilate</span>` : ''}${conConcetti ? `<a class="bottone" href="#confronta">${icona('confronta')}Confronta con altri linguaggi</a>` : ''}</p></header>
 <div class="cat-griglia">
   <section class="argomenti-cat" aria-label="Argomenti">

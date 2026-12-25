@@ -2,6 +2,7 @@
 import { e } from '../util.js'
 import { hashDi } from '../stato.js'
 
+import frontendLab from '../../registro/frontend.json' with {type:'json'}
 import backendLab from '../../registro/backend.json' with {type:'json'}
 import scorte from '../../registro/scorte.json' with {type:'json'}
 import avanzati from '../../registro/avanzati.json' with {type:'json'}
@@ -15,7 +16,7 @@ import { apiInterfacce } from '../../registro/interfacce.mjs'
 import { apiDesktop } from '../../registro/desktop.mjs'
 
 const dati={
-  ...Object.fromEntries(Object.entries({...magazzino,...banco,...magazzinoNet,...magazzinoWeb,...archivioDati,...avanzati,...scorte,...backendLab}).filter(([,v])=>v.api).map(([id,v])=>[id,v.api])),
+  ...Object.fromEntries(Object.entries({...magazzino,...banco,...magazzinoNet,...magazzinoWeb,...archivioDati,...avanzati,...scorte,...backendLab,...frontendLab}).filter(([,v])=>v.api).map(([id,v])=>[id,v.api])),
   ...apiDesktop, ...apiInterfacce, ...legamiPython,
   'py.tupla-count':'tuple.count','py.tupla-index':'tuple.index',
   'py.tupla-len':'len','py.lista-len':'len','py.dizionario-len':'len',

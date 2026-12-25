@@ -1,3 +1,4 @@
+import { titoloFrontend } from '../atlante/frontend.js'
 import { titoloBackend } from '../atlante/backend.js'
 import { titoloGui } from '../atlante/scorte.js'
 // Home (#/): ricerca grande, le aree con i cataloghi, «Riprendi», recenti e preferiti.
@@ -27,7 +28,8 @@ export function titoloRotta(r) {
     case 'argomento': { const a = arg(r.id); return a ? `${cat(a.cat)?.titolo} › ${a.titolo}` : 'Argomento' }
     case 'voce': { const v = D.perId.get(r.id); return v ? `${cat(v.cat)?.titolo} › ${v.t}` : 'Voce' }
     case 'cerca': return r.testo ? `Ricerca «${r.testo}»` : 'Ricerca'
-    case 'confronta': if(titoloBackend(r.chiave))return titoloBackend(r.chiave)
+    case 'confronta': if(titoloFrontend(r.chiave))return titoloFrontend(r.chiave)
+      if(titoloBackend(r.chiave))return titoloBackend(r.chiave)
       if(titoloGui(r.chiave))return titoloGui(r.chiave)
       if(titoloAvanzato(r.chiave))return titoloAvanzato(r.chiave)
       if(titoloDati(r.chiave))return titoloDati(r.chiave)
@@ -66,7 +68,7 @@ export function home() {
 <section class="eroe">
   <div class="eroe-testa"><img class="eroe-icona" src="${e(ctx.icona)}" alt="" width="76" height="76"><div><h1>${e(D.titolo)}</h1><p class="sotto">${numero(k.voci)} voci schematiche in ${numero(k.cataloghi)} cataloghi. Cerca un compito, confronta i linguaggi, salva quello che usi.</p></div></div>
   <form class="cerca-grande" role="search" data-fa="cerca-grande"><label class="vh" for="q-grande">Cerca nel prontuario</label>${icona('cerca')}<input id="q-grande" name="q" type="search" placeholder="Che cosa vuoi fare? Per esempio: leggere un file riga per riga" autocomplete="off" spellcheck="false" enterkeyhint="search"><kbd title="Premi / per cercare da qualsiasi pagina">/</kbd></form>
-  <nav class="modi" aria-label="Accessi rapidi"><a href="#confronta/server.modifica.django.flask">Laboratorio backend</a><a href="#confronta/gui.elenco.tkinter.pyside">Scorte desktop</a><a href="#confronta/av.api.modifica.fastapi.aspnet">Dati avanzati</a><a href="#confronta/dati.connessioni.sqlite.py">Atlante dati</a><a href="#confronta/webreact.react.scorta-stato">Magazzino web</a><a href="#confronta/netapi.lista">Tre API a confronto</a><a href="#confronta/banco.avvio">Magazzino Qt</a><a href="#confronta/rust.scarico">Magazzino Rust</a><a href="#confronta/python.saluto">Interfacce Python</a><a href="#a/py.collezioni">Collezioni Python</a><a href="#cerca/?modo=api">Riferimento API</a><a href="#confronta">Confronta</a><a href="#confronta/desktop.saluto">WPF e Avalonia</a><a href="#confronta/interfacce.saluto">MAUI e Blazor</a><button data-lavoro="apri">Il mio spazio</button></nav>
+  <nav class="modi" aria-label="Accessi rapidi"><a href="#confronta/client.righe.vue.angular">Laboratorio frontend</a><a href="#confronta/server.modifica.django.flask">Laboratorio backend</a><a href="#confronta/gui.elenco.tkinter.pyside">Scorte desktop</a><a href="#confronta/av.api.modifica.fastapi.aspnet">Dati avanzati</a><a href="#confronta/dati.connessioni.sqlite.py">Atlante dati</a><a href="#confronta/webreact.react.scorta-stato">Magazzino web</a><a href="#confronta/netapi.lista">Tre API a confronto</a><a href="#confronta/banco.avvio">Magazzino Qt</a><a href="#confronta/rust.scarico">Magazzino Rust</a><a href="#confronta/python.saluto">Interfacce Python</a><a href="#a/py.collezioni">Collezioni Python</a><a href="#cerca/?modo=api">Riferimento API</a><a href="#confronta">Confronta</a><a href="#confronta/desktop.saluto">WPF e Avalonia</a><a href="#confronta/interfacce.saluto">MAUI e Blazor</a><button data-lavoro="apri">Il mio spazio</button></nav>
   <p class="esempi"><span>Prova con</span>${ESEMPI.map((x) => `<a href="#cerca/${encodeURIComponent(x)}">${e(x)}</a>`).join('')}</p>
   ${riprendi}
 </section>

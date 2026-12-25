@@ -1,0 +1,432 @@
+{
+  "vue.vista-avvio": {
+    "via": "avvio",
+    "db": "vue",
+    "k": "avvio",
+    "file": "vue/main.js",
+    "da": 1,
+    "a": 4,
+    "api": "createApp"
+  },
+  "vue.vista-stato": {
+    "via": "stato",
+    "db": "vue",
+    "k": "stato",
+    "file": "vue/Scorte.vue",
+    "da": 1,
+    "a": 9,
+    "api": "shallowRef"
+  },
+  "vue.vista-cerca": {
+    "via": "cerca",
+    "db": "vue",
+    "k": "cerca",
+    "file": "vue/Scorte.vue",
+    "da": 12,
+    "a": 19
+  },
+  "vue.vista-modo": {
+    "via": "modo",
+    "db": "vue",
+    "k": "modo",
+    "file": "vue/Scorte.vue",
+    "da": 20,
+    "a": 28
+  },
+  "vue.vista-limiti": {
+    "via": "limiti",
+    "db": "vue",
+    "k": "limiti",
+    "file": "vue/Scorte.vue",
+    "da": 29,
+    "a": 38
+  },
+  "vue.vista-righe": {
+    "via": "righe",
+    "db": "vue",
+    "k": "righe",
+    "file": "vue/Scorte.vue",
+    "da": 48,
+    "a": 54
+  },
+  "vue.vista-totale": {
+    "via": "totale",
+    "db": "vue",
+    "k": "totale",
+    "file": "vue/Scorte.vue",
+    "da": 57,
+    "a": 60
+  },
+  "vue.vista-pagine": {
+    "via": "pagine",
+    "db": "vue",
+    "k": "pagine",
+    "file": "vue/Scorte.vue",
+    "da": 61,
+    "a": 65
+  },
+  "vue.vista-codice": {
+    "via": "codice",
+    "db": "vue",
+    "k": "codice",
+    "file": "vue/Scorte.vue",
+    "da": 67,
+    "a": 73
+  },
+  "vue.vista-prezzo": {
+    "via": "prezzo",
+    "db": "vue",
+    "k": "prezzo",
+    "file": "vue/Scorte.vue",
+    "da": 78,
+    "a": 85
+  },
+  "vue.vista-azioni": {
+    "via": "azioni",
+    "db": "vue",
+    "k": "azioni",
+    "file": "vue/Scorte.vue",
+    "da": 86,
+    "a": 91
+  },
+  "vue.vista-esito": {
+    "via": "esito",
+    "db": "vue",
+    "k": "esito",
+    "file": "vue/Scorte.vue",
+    "da": 95,
+    "a": 98
+  },
+  "angular.vista-avvio": {
+    "via": "avvio",
+    "db": "angular",
+    "k": "avvio",
+    "file": "angular/main.ts",
+    "da": 6,
+    "a": 10,
+    "api": "Component"
+  },
+  "angular.vista-stato": {
+    "via": "stato",
+    "db": "angular",
+    "k": "stato",
+    "file": "angular/main.ts",
+    "da": 11,
+    "a": 18,
+    "api": "signal"
+  },
+  "angular.vista-cerca": {
+    "via": "cerca",
+    "db": "angular",
+    "k": "cerca",
+    "file": "angular/scorte.html",
+    "da": 1,
+    "a": 8
+  },
+  "angular.vista-modo": {
+    "via": "modo",
+    "db": "angular",
+    "k": "modo",
+    "file": "angular/scorte.html",
+    "da": 9,
+    "a": 17
+  },
+  "angular.vista-limiti": {
+    "via": "limiti",
+    "db": "angular",
+    "k": "limiti",
+    "file": "angular/scorte.html",
+    "da": 18,
+    "a": 27
+  },
+  "angular.vista-righe": {
+    "via": "righe",
+    "db": "angular",
+    "k": "righe",
+    "file": "angular/scorte.html",
+    "da": 37,
+    "a": 46
+  },
+  "angular.vista-totale": {
+    "via": "totale",
+    "db": "angular",
+    "k": "totale",
+    "file": "angular/scorte.html",
+    "da": 49,
+    "a": 52
+  },
+  "angular.vista-pagine": {
+    "via": "pagine",
+    "db": "angular",
+    "k": "pagine",
+    "file": "angular/scorte.html",
+    "da": 53,
+    "a": 57
+  },
+  "angular.vista-codice": {
+    "via": "codice",
+    "db": "angular",
+    "k": "codice",
+    "file": "angular/scorte.html",
+    "da": 59,
+    "a": 65
+  },
+  "angular.vista-prezzo": {
+    "via": "prezzo",
+    "db": "angular",
+    "k": "prezzo",
+    "file": "angular/scorte.html",
+    "da": 70,
+    "a": 77
+  },
+  "angular.vista-azioni": {
+    "via": "azioni",
+    "db": "angular",
+    "k": "azioni",
+    "file": "angular/scorte.html",
+    "da": 78,
+    "a": 83
+  },
+  "angular.vista-esito": {
+    "via": "esito",
+    "db": "angular",
+    "k": "esito",
+    "file": "angular/scorte.html",
+    "da": 87,
+    "a": 90
+  },
+  "svelte.vista-avvio": {
+    "via": "avvio",
+    "db": "svelte",
+    "k": "avvio",
+    "file": "svelte/main.js",
+    "da": 1,
+    "a": 4,
+    "api": "mount"
+  },
+  "svelte.vista-stato": {
+    "via": "stato",
+    "db": "svelte",
+    "k": "stato",
+    "file": "svelte/Scorte.svelte",
+    "da": 1,
+    "a": 9,
+    "api": "onMount"
+  },
+  "svelte.vista-cerca": {
+    "via": "cerca",
+    "db": "svelte",
+    "k": "cerca",
+    "file": "svelte/Scorte.svelte",
+    "da": 11,
+    "a": 18
+  },
+  "svelte.vista-modo": {
+    "via": "modo",
+    "db": "svelte",
+    "k": "modo",
+    "file": "svelte/Scorte.svelte",
+    "da": 19,
+    "a": 27
+  },
+  "svelte.vista-limiti": {
+    "via": "limiti",
+    "db": "svelte",
+    "k": "limiti",
+    "file": "svelte/Scorte.svelte",
+    "da": 28,
+    "a": 37
+  },
+  "svelte.vista-righe": {
+    "via": "righe",
+    "db": "svelte",
+    "k": "righe",
+    "file": "svelte/Scorte.svelte",
+    "da": 47,
+    "a": 56
+  },
+  "svelte.vista-totale": {
+    "via": "totale",
+    "db": "svelte",
+    "k": "totale",
+    "file": "svelte/Scorte.svelte",
+    "da": 59,
+    "a": 62
+  },
+  "svelte.vista-pagine": {
+    "via": "pagine",
+    "db": "svelte",
+    "k": "pagine",
+    "file": "svelte/Scorte.svelte",
+    "da": 63,
+    "a": 67
+  },
+  "svelte.vista-codice": {
+    "via": "codice",
+    "db": "svelte",
+    "k": "codice",
+    "file": "svelte/Scorte.svelte",
+    "da": 69,
+    "a": 75
+  },
+  "svelte.vista-prezzo": {
+    "via": "prezzo",
+    "db": "svelte",
+    "k": "prezzo",
+    "file": "svelte/Scorte.svelte",
+    "da": 80,
+    "a": 87
+  },
+  "svelte.vista-azioni": {
+    "via": "azioni",
+    "db": "svelte",
+    "k": "azioni",
+    "file": "svelte/Scorte.svelte",
+    "da": 88,
+    "a": 93
+  },
+  "svelte.vista-esito": {
+    "via": "esito",
+    "db": "svelte",
+    "k": "esito",
+    "file": "svelte/Scorte.svelte",
+    "da": 97,
+    "a": 100
+  },
+  "ts.vista-bozza": {
+    "via": "logica",
+    "db": "ts",
+    "k": "bozza",
+    "file": "comune/dominio.ts",
+    "da": 9,
+    "a": 11
+  },
+  "ts.vista-modifiche": {
+    "via": "logica",
+    "db": "ts",
+    "k": "modifiche",
+    "file": "comune/dominio.ts",
+    "da": 13,
+    "a": 16
+  },
+  "ts.vista-valida": {
+    "via": "logica",
+    "db": "ts",
+    "k": "valida",
+    "file": "comune/dominio.ts",
+    "da": 24,
+    "a": 34
+  },
+  "ts.vista-percorso": {
+    "via": "logica",
+    "db": "ts",
+    "k": "percorso",
+    "file": "comune/dominio.ts",
+    "da": 36,
+    "a": 42
+  },
+  "ts.vista-somma": {
+    "via": "logica",
+    "db": "ts",
+    "k": "somma",
+    "file": "comune/dominio.ts",
+    "da": 44,
+    "a": 47
+  },
+  "ts.vista-http": {
+    "via": "logica",
+    "db": "ts",
+    "k": "http",
+    "file": "comune/api.ts",
+    "da": 17,
+    "a": 25
+  },
+  "ts.vista-stato": {
+    "via": "logica",
+    "db": "ts",
+    "k": "stato",
+    "file": "comune/sessione.ts",
+    "da": 19,
+    "a": 22
+  },
+  "ts.vista-attesa": {
+    "via": "logica",
+    "db": "ts",
+    "k": "attesa",
+    "file": "comune/sessione.ts",
+    "da": 31,
+    "a": 40
+  },
+  "ts.vista-conferma": {
+    "via": "logica",
+    "db": "ts",
+    "k": "conferma",
+    "file": "comune/sessione.ts",
+    "da": 42,
+    "a": 47
+  },
+  "ts.vista-annulla": {
+    "via": "logica",
+    "db": "ts",
+    "k": "annulla",
+    "file": "comune/sessione.ts",
+    "da": 53,
+    "a": 56
+  },
+  "ts.vista-dettaglio": {
+    "via": "logica",
+    "db": "ts",
+    "k": "dettaglio",
+    "file": "comune/sessione.ts",
+    "da": 58,
+    "a": 62
+  },
+  "ts.vista-sesta": {
+    "via": "logica",
+    "db": "ts",
+    "k": "sesta",
+    "file": "comune/sessione.ts",
+    "da": 72,
+    "a": 77
+  },
+  "ts.vista-cronologia": {
+    "via": "logica",
+    "db": "ts",
+    "k": "cronologia",
+    "file": "comune/sessione.ts",
+    "da": 79,
+    "a": 92
+  },
+  "ts.vista-rileggi": {
+    "via": "logica",
+    "db": "ts",
+    "k": "rileggi",
+    "file": "comune/sessione.ts",
+    "da": 94,
+    "a": 104
+  },
+  "ts.vista-interruzione": {
+    "via": "logica",
+    "db": "ts",
+    "k": "interruzione",
+    "file": "comune/sessione.ts",
+    "da": 106,
+    "a": 113
+  },
+  "ts.vista-salva": {
+    "via": "logica",
+    "db": "ts",
+    "k": "salva",
+    "file": "comune/sessione.ts",
+    "da": 114,
+    "a": 123
+  },
+  "ts.vista-elimina": {
+    "via": "logica",
+    "db": "ts",
+    "k": "elimina",
+    "file": "comune/sessione.ts",
+    "da": 124,
+    "a": 132
+  }
+}

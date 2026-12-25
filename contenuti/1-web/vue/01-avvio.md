@@ -9,6 +9,7 @@ sintassi: @click="numero++"
 cosa: Incrementa un valore reattivo dal modello di un componente.
 cerca: Vue Aggiornare un ref al clic Reattività ed eventi
 livello: base
+prova: doc
 concetto: gui.pulsante
 
 Dopo due clic compare 2. Nello script si usa numero.value, nel template Vue espone il valore del ref.

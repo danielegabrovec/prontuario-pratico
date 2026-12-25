@@ -1,3 +1,4 @@
+import { titoloFrontend,confrontoFrontend } from '../atlante/frontend.js'
 import { titoloBackend,confrontoBackend } from '../atlante/backend.js'
 import { titoloGui,confrontoGui } from '../atlante/scorte.js'
 // Confronta: #confronta (scelta), #confronta/<dominio> (matrice concetti × linguaggi scelti),
@@ -43,7 +44,7 @@ ${briciole([['Confronta']])}<header class="testata"><h1>Confronta i linguaggi</h
   return `<div class="vista-confronta">
 ${briciole([['Confronta']])}
 <header class="testata"><h1>Confronta i linguaggi</h1><p class="intro">La stessa operazione scritta in linguaggi diversi, una accanto all’altra. Scegli i linguaggi e un dominio.</p></header>
-<nav class="modi"><a href="#confronta/server.modifica.django.flask">Laboratorio backend</a><a href="#confronta/gui.elenco.tkinter.pyside">Scorte desktop</a><a href="#confronta/av.api.modifica.fastapi.aspnet">Dati avanzati</a><a href="#confronta/dati.connessioni.sqlite.py">Atlante dati</a><a href="#confronta/webreact.react.scorta-stato">Magazzino web</a><a href="#confronta/netapi.lista">Tre API a confronto</a><a href="#confronta/banco.avvio">Magazzino Qt</a><a href="#confronta/viste.eventi">GPUI e Slint</a><a href="#confronta/python.saluto">Interfacce Python</a><a href="#confronta/desktop.saluto">WPF e Avalonia a confronto</a><a href="#confronta/interfacce.saluto">.NET MAUI e Blazor a confronto</a></nav>
+<nav class="modi"><a href="#confronta/client.righe.vue.angular">Laboratorio frontend</a><a href="#confronta/server.modifica.django.flask">Laboratorio backend</a><a href="#confronta/gui.elenco.tkinter.pyside">Scorte desktop</a><a href="#confronta/av.api.modifica.fastapi.aspnet">Dati avanzati</a><a href="#confronta/dati.connessioni.sqlite.py">Atlante dati</a><a href="#confronta/webreact.react.scorta-stato">Magazzino web</a><a href="#confronta/netapi.lista">Tre API a confronto</a><a href="#confronta/banco.avvio">Magazzino Qt</a><a href="#confronta/viste.eventi">GPUI e Slint</a><a href="#confronta/python.saluto">Interfacce Python</a><a href="#confronta/desktop.saluto">WPF e Avalonia a confronto</a><a href="#confronta/interfacce.saluto">.NET MAUI e Blazor a confronto</a></nav>
 ${sceltaLingue(scelte)}
 <div class="griglia-domini">${[...D.perDominio].map(([d, concetti]) => `<a class="carta-dominio" href="#confronta/${e(d)}"><span class="t">${e(nomeDominio(d))}</span><small>${plurale(concetti.length, 'concetto', 'concetti')}</small><span class="esempi-concetti">${concetti.slice(0, 4).map((k) => e(D.concetti[k]?.t ?? k)).join(' · ')}${concetti.length > 4 ? ' …' : ''}</span></a>`).join('')}</div>
 </div>`
@@ -89,6 +90,7 @@ ${tabellaVoci(ordinate, { dove: 'cat', classe: 'per-linguaggio' })}
 
 export function confronta(r) {
   const chiave = r.chiave
+  if (titoloFrontend(chiave)) return confrontoFrontend(chiave,{briciole,figura,badge})
   if (titoloBackend(chiave)) return confrontoBackend(chiave,{briciole,figura,badge})
   if (titoloGui(chiave)) return confrontoGui(chiave,{briciole,figura,badge})
   if (titoloAvanzato(chiave)) return avanzati(chiave,{briciole,figura,badge})

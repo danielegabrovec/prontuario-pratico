@@ -8,7 +8,7 @@ const progetti = {
   'Rust con API e interfaccia':[['egui e iced','#confronta/gui.attesa.egui.iced'],['Magazzino · esercizi','#confronta/rust.scarico'],['GPUI e Slint','#confronta/viste.eventi'],['Axum e SQLx','#confronta/servizio.axum.mag-rotte'],'rust','axum','tokio','http','gpui','slint','cargo','pg'],
   'C++ con Qt Quick':[['Widgets e Quick','#confronta/gui.avvio.qt.quick'],'cpp','qt','qml','cmake'],
   'Gestionale desktop':[['Scorte · confronta 15 viste','#confronta/gui.elenco.tkinter.pyside'],['Modifica e salvataggio','#confronta/gui.prova.10'],['Rubrica · gestione dei contatti','#v/pyside.ric-rubrica-sqlite'],'pyside','tkinter','wpf','avalonia','qt','sqlite','slint','gpui'],
-  'Sito web':[['Dal modulo alla API','#confronta/server.browser.salva'],'html','css','js','dom','ts','react','next','vue','angular','svelte','blazor'],
+  'Sito web':[['Vue, Angular e Svelte','#confronta/client.righe.vue.angular'],['Dal modulo alla API','#confronta/server.browser.salva'],'html','css','js','dom','ts','react','next','vue','angular','svelte','blazor'],
   'App mobile':['rn','maui','flutter','swiftui','compose'],
   'Servizio backend':[['Confronta Django, Flask, Spring Boot e Laravel','#confronta/server.connessione.django.spring'],['Client web CRUD','#confronta/server.browser.fetch'],['Collegare i database alle API','#confronta/dati.backend.sqlite.fastapi.lettura'],'http','aspnet','razor','node','axum','fastapi','flask','django','spring','laravel','sql'],
   'Strumento da terminale':['bash','ps','cmd','py','rust','go','ftxui'],

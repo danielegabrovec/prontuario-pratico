@@ -6,11 +6,19 @@
 
 **[Apri online](https://prontuario-pratico.vercel.app/)** · **[Scarica lo ZIP offline](https://github.com/danielegabrovec/prontuario-pratico/releases/download/v2.0.0-preview.12/Prontuario-Pratico.zip)** · [Note di rilascio](verifiche/RILASCIO-12.md)
 
-Il lettore online e lo ZIP condividono 114 moduli API e 12 archivi di progetti. Per provare un servizio o un’interfaccia nativa, estrai il laboratorio e segui le sue istruzioni. Il sito è statico.
+Nella versione pubblicata il lettore online e lo ZIP condividono 114 moduli API e 12 archivi di progetti. Per provare un servizio o un’interfaccia nativa, estrai il laboratorio e segui le sue istruzioni. Il sito è statico.
 
 Apri [manuale.html](manuale.html) con la cartella `moduli` accanto. Per trasferirlo, usa lo ZIP completo ed estrailo prima di aprirlo. Leggi la [guida offline](LEGGIMI-OFFLINE.md) per salvare lo spazio di lavoro.
 
-Il lettore contiene 16.752 voci in 135 cataloghi e 19 aree. Restano 36 cataloghi introduttivi. Gli indici API sono parziali. Il [rapporto di copertura](verifiche/copertura.html) consente di filtrare i cataloghi per stato, versione e disponibilità del riferimento. Le fonti degli indici sono elencate in [registro/api.json](registro/api.json).
+## Sviluppo locale · ciclo 13
+
+Il lettore di questo ramo contiene 16.805 voci in 135 cataloghi e 19 aree. Restano 33 cataloghi introduttivi. Gli indici API sono parziali. Il [rapporto di copertura](verifiche/copertura.html) consente di filtrare i cataloghi per stato, versione e disponibilità del riferimento. Le fonti degli indici sono elencate in [registro/api.json](registro/api.json).
+
+### Laboratorio frontend
+
+[Registro e verifiche](verifiche/FRONTEND.md) · [Indice delle schede](strumenti/laboratori-frontend/INDICE.html) · [Progetto ZIP](moduli/laboratori-frontend.zip)
+
+Confronta Vue 3, Angular 22 e 21 LTS e Svelte 5. Ogni vista usa la stessa sessione TypeScript. Estrai anche il laboratorio Backend nella cartella sorella indicata in AVVIO.md. Il pacchetto di sviluppo comprende 118 moduli API e 13 archivi di progetti.
 
 ### Laboratorio backend
 

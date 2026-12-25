@@ -76,5 +76,9 @@ Il [dodicesimo ciclo](verifiche/BACKEND.md) aggiunge 82 schede, dieci operazioni
 
 Restano 36 cataloghi introduttivi. Fra i prossimi interventi figurano Vue, Angular e Svelte sul contratto HTTP già verificato, con filtri, gestione della bozza, errori e persistenza. Restano da completare il censimento di stabili e LTS, le verifiche di redistribuzione e le prove native prima della consegna finale al punto 8.
 
+## Fase 6 · Frontend, ciclo 13 locale
+
+La produzione resta al ciclo 12. Il [laboratorio Frontend](verifiche/FRONTEND.md) aggiunge 53 schede su Vue, Angular, Svelte e TypeScript, con quattro build, cinque servizi e venti combinazioni per lettura e ricerca. Restano 33 cataloghi introduttivi e la verifica generale delle versioni e delle piattaforme. Fra i prossimi interventi rientrano Flutter, Compose e SwiftUI. Separare le prove dei modelli dalle prove su dispositivi nativi e segnalare le piattaforme non disponibili.
+
 ## Misure iniziali
 Edge headless Windows, rete disabilitata, 1360 × 840, cinque avvii. Primo disegno mediano 178 ms, p95 215,3 ms. Indice mediano 601 ms, p95 679,5 ms. Il p95 su cinque campioni coincide con il massimo. Soglie mediane 600 e 1.500 ms. Per la ricerca almeno il 95% delle domande nei primi cinque risultati e media inferiore a 60 ms.

@@ -1,0 +1,126 @@
+{
+  "firma": "745e36da9cd57bfe73bbaa6f17e4fa44a71d8a23e77b4d78a34fd1834c6d09c5",
+  "backend": "79eaf7c5088b413e0ffaf47bb4db0b0f1d55dfaed59b7b4f2edf30bb1eade28d",
+  "campioni": [
+    {
+      "servizio": "django",
+      "vista": "vue",
+      "apertura": 213,
+      "ricerca": 74
+    },
+    {
+      "servizio": "django",
+      "vista": "angular",
+      "apertura": 181,
+      "ricerca": 43
+    },
+    {
+      "servizio": "django",
+      "vista": "svelte",
+      "apertura": 243,
+      "ricerca": 244
+    },
+    {
+      "servizio": "django",
+      "vista": "lts",
+      "apertura": 121,
+      "ricerca": 42
+    },
+    {
+      "servizio": "lts",
+      "vista": "vue",
+      "apertura": 144,
+      "ricerca": 184
+    },
+    {
+      "servizio": "lts",
+      "vista": "angular",
+      "apertura": 254,
+      "ricerca": 160
+    },
+    {
+      "servizio": "lts",
+      "vista": "svelte",
+      "apertura": 91,
+      "ricerca": 41
+    },
+    {
+      "servizio": "lts",
+      "vista": "lts",
+      "apertura": 87,
+      "ricerca": 109
+    },
+    {
+      "servizio": "flask",
+      "vista": "vue",
+      "apertura": 68,
+      "ricerca": 31
+    },
+    {
+      "servizio": "flask",
+      "vista": "angular",
+      "apertura": 76,
+      "ricerca": 94
+    },
+    {
+      "servizio": "flask",
+      "vista": "svelte",
+      "apertura": 63,
+      "ricerca": 34
+    },
+    {
+      "servizio": "flask",
+      "vista": "lts",
+      "apertura": 170,
+      "ricerca": 233
+    },
+    {
+      "servizio": "spring",
+      "vista": "vue",
+      "apertura": 250,
+      "ricerca": 34
+    },
+    {
+      "servizio": "spring",
+      "vista": "angular",
+      "apertura": 144,
+      "ricerca": 28
+    },
+    {
+      "servizio": "spring",
+      "vista": "svelte",
+      "apertura": 78,
+      "ricerca": 32
+    },
+    {
+      "servizio": "spring",
+      "vista": "lts",
+      "apertura": 67,
+      "ricerca": 34
+    },
+    {
+      "servizio": "laravel",
+      "vista": "vue",
+      "apertura": 207,
+      "ricerca": 216
+    },
+    {
+      "servizio": "laravel",
+      "vista": "angular",
+      "apertura": 162,
+      "ricerca": 131
+    },
+    {
+      "servizio": "laravel",
+      "vista": "svelte",
+      "apertura": 169,
+      "ricerca": 195
+    },
+    {
+      "servizio": "laravel",
+      "vista": "lts",
+      "apertura": 590,
+      "ricerca": 451
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+atlante-scorte{display:block}
+.pagine{margin-top:16px}
+#totale{color:#006457}
+#stato{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;background:white}
+#stato strong{font-variant-numeric:tabular-nums}
+#filtri label:first-child{flex-basis:190px}
+#editor .riga{justify-content:flex-start}
+#editor button{flex:1}
+@media(max-width:480px){.pagine button{font-size:.875rem;flex:1}.pagine{gap:4px}#filtri button{flex:1}}

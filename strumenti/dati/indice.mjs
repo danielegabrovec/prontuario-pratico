@@ -8,7 +8,7 @@ const linguaggi={cs:'C#',cpp:'C++',rs:'Rust',py:'Python',sql:'SQL',mjs:'JavaScri
 const opzioni=valori=>valori.map(([id,n])=>`<option value="${e(id)}">${e(n)}</option>`).join('')
 const nome=db=>info.motori[db]?.titolo||'Multimotore'
 
-const estensioni={java:'Java',php:'PHP',cjs:'JavaScript',html:'HTML',qml:'QML',xaml:'XAML',axaml:'AXAML',slint:'Slint',ui:'Qt Designer'}
+const estensioni={vue:'Vue',svelte:'Svelte',java:'Java',php:'PHP',cjs:'JavaScript',html:'HTML',qml:'QML',xaml:'XAML',axaml:'AXAML',slint:'Slint',ui:'Qt Designer'}
 function scheda(id,f,v,files,viste){
   const righe=files.get(f.file).split('\n')
   const blocchi=[[f.da,f.a],...(f.extra||[])].map(([da,a])=>{

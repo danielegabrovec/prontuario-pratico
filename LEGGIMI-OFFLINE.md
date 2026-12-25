@@ -8,6 +8,10 @@ Estrai l’intero archivio in una cartella e apri `manuale.html` in Edge o Chrom
 - Il pulsante **Dettaglio** sposta l’approfondimento tra riga e pannello laterale sugli schermi larghi. Nelle finestre piccole il dettaglio resta sotto la riga.
 - Da **Personale** crea un progetto. Le azioni della voce permettono di aggiungere una scheda, fissarla nello spazio, annotarla o conservare codice. Da due schede in poi puoi affiancarle.
 
+## Laboratorio frontend
+
+Apri **Laboratorio frontend** per affiancare Vue, Angular e Svelte. Cambia operazione e scegli **Logica TypeScript** per raggiungere la funzione che riceve i valori dalla vista. Per provare l’applicazione estrai `moduli/laboratori-frontend.zip` e `moduli/laboratori-backend.zip` in due cartelle sorelle con i rispettivi nomi. Inizia da AVVIO.md del frontend. Il ripristino iniziale degli strumenti richiede la rete o una cache completa.
+
 ## Laboratorio backend
 
 Scegli **Laboratorio backend** dalla home. Confronta la stessa operazione in due framework e apri **Vedi il test** per capire il risultato della richiesta registrata. Prova anche **Client web** e **Dal browser al servizio**. Il lettore mostra gli esiti ottenuti in locale. Per avviare i servizi estrai `moduli/laboratori-backend.zip`, apri `INDICE.html` e segui `AVVIO.md`. Occorrono Node e Python per la preparazione comune e gli strumenti della variante scelta.

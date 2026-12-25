@@ -166,6 +166,7 @@ if __name__ == '__main__':
     runpy.run_path(str(ROOT/'strumenti/avanzati/indici.py'))['estrai'](scrivi)
     runpy.run_path(str(ROOT/'strumenti/gui/indici.py'))['estrai'](scrivi)
     runpy.run_path(str(ROOT/'strumenti/backend/indici.py'))['estrai'](scrivi)
+    runpy.run_path(str(ROOT/'strumenti/frontend/indici.py'))['estrai'](scrivi)
     vecchi={p['id'] for p in json.loads((ROOT/'registro/api.json').read_text(encoding='utf8'))}
     mancanti=vecchi-{p['id'] for p in indici}
     if mancanti:

@@ -1,3 +1,4 @@
+import { delFrontend,dettaglioFrontend } from '../atlante/frontend.js'
 import { deiBackend,dettaglioBackend } from '../atlante/backend.js'
 import { diScorte,dettaglioGui } from '../atlante/scorte.js'
 // Pezzi di interfaccia usati da più viste: righe delle tabelle, dettaglio di una voce,
@@ -151,6 +152,7 @@ export function dettaglio(v, { pagina = false } = {}) {
   if (v.n) parti.push(`<div class="nota">${v.n}</div>`)
   if (v.tp === 'r') parti.push(ricetta(v))
   else if (v.tp === 'a') parti.push(algoritmo(v))
+  else if (delFrontend(v)) parti.push(dettaglioFrontend(v,figura))
   else if (deiBackend(v)) parti.push(dettaglioBackend(v,figura))
   else if (diScorte(v)) parti.push(dettaglioGui(v,figura))
   else if (avanzata(v)) parti.push(dettaglioAvanzato(v,figura))

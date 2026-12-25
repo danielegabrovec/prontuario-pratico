@@ -9,6 +9,7 @@ sintassi: let numero = $state(0)
 cosa: Usa lo stato locale del componente per aggiornare il testo del pulsante.
 cerca: Svelte Incrementare con onclick Stato reattivo
 livello: base
+prova: doc
 concetto: gui.pulsante
 
 Premi tre volte per vedere «Totale: 3». La sintassi usa le rune di Svelte 5.
