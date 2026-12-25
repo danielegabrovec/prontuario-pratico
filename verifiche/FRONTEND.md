@@ -1,8 +1,8 @@
 # Tredicesimo ciclo · Laboratorio frontend
 
-Sviluppo locale del 25 dicembre 2026 sul ramo `sviluppo/frontend-13`. [Manuale locale](../manuale.html) · [Sorgenti delle viste](../moduli/laboratori-frontend.zip) · [Backend necessario](../moduli/laboratori-backend.zip) · [Indice](../strumenti/laboratori-frontend/INDICE.html) · [Primo giro](../strumenti/laboratori-frontend/LEGGIMI.md) · [Avvio](../strumenti/laboratori-frontend/AVVIO.md)
+Sviluppo del 25 dicembre 2026 sul ramo `sviluppo/frontend-13`. [Manuale locale](../manuale.html) · [Sorgenti delle viste](../moduli/laboratori-frontend.zip) · [Backend necessario](../moduli/laboratori-backend.zip) · [Indice](../strumenti/laboratori-frontend/INDICE.html) · [Primo giro](../strumenti/laboratori-frontend/LEGGIMI.md) · [Avvio](../strumenti/laboratori-frontend/AVVIO.md)
 
-La [versione in produzione](https://prontuario-pratico.vercel.app/) e la cartella Drive corrispondono al [ciclo 12](RILASCIO-12.md), commit ec45e03. Dopo la pubblicazione ho verificato 19 interazioni su 19 sul dominio, l’HTML e 126 file statici riscaricati, lo ZIP della release GitHub e le impronte remote dello ZIP e del manuale su Drive. Vercel ha indicato dpl_6fPrKNjtpxvHKrAs6kVuxZjPzzjJ come deployment di produzione.
+La [pubblicazione del ciclo 13](RILASCIO-13.md) segue il [ciclo 12](RILASCIO-12.md), commit ec45e03. Il ciclo 12 è il riferimento di ripristino e l’ultima copia sincronizzata su Drive.
 
 ## Percorso
 
@@ -64,10 +64,10 @@ node --test strumenti/test/*.test.mjs lettore/test/*.test.mjs
 
 Per il collaudo sullo ZIP passa come argomento di prova-frontend-browser.mjs la cartella di estrazione stampata da pacchetto.py.
 
-## Consegna locale
+## Pacchetto di rilascio
 
 16.805 schede, 1.400 argomenti, 135 cataloghi. 118 moduli per 71 cataloghi e 1.005.859 righe incluse alternative e versioni. 936 collegamenti ad API senza destinazioni mancanti. Nessuna perdita di voce o argomento rispetto alla 1.1. L’HTML e i 131 file della cartella moduli coincidono fra pacchetto estratto, file locali e sito di collaudo. Gli archivi storici completi restano nella cartella locale Distribuzione.
 
 - Manuale `de0c929ce5d4a7e7d79facd0c7ae6d32969fc246ab05634e2b6a72c5e55e477a`
 - Progetto `3873948971e51918333ea5450495b91aad7b87bc073ec4cdb254f096ba811e68`
-- Prontuario-Pratico-2.0-anteprima-frontend.zip `5b91d9cc0d823062d8f599921f41ea20e3ce5c23561bbb000b28bd48178d465c`
+- Prontuario-Pratico.zip (copia locale Prontuario-Pratico-2.0-anteprima-frontend.zip) `5b91d9cc0d823062d8f599921f41ea20e3ce5c23561bbb000b28bd48178d465c`

@@ -1,10 +1,10 @@
 # Prontuario Pratico 2.0 · piano approvato
 
-Il riferimento 1.1 è il commit 951b313. La pagina pubblicata e il file locale iniziale hanno SHA-256 80EFA29A95FC6A076CEEC3A0A7314DBB1625CF4F8F76635F903122D424151981. La release v1.1 comprende HTML e ZIP. Drive conserva 14 elementi alla radice.
+Il riferimento 1.1 è il commit 951b313. La pagina pubblicata e il file locale iniziale hanno SHA-256 80EFA29A95FC6A076CEEC3A0A7314DBB1625CF4F8F76635F903122D424151981. La release v1.1 comprende HTML e ZIP. Al momento della rilevazione iniziale la cartella Drive conteneva 14 elementi alla radice.
 
 ## Pubblicazione intermedia autorizzata · 25 dicembre 2026
 
-Il titolare ha chiesto di pubblicare il dodicesimo ciclo su main e in produzione prima di iniziare il successivo. Il [rilascio v2.0.0-preview.12](verifiche/RILASCIO-12.md) conserva i limiti documentati della fase 6. Il punto 8 rimane il criterio di consegna della 2.0 completa. La versione successiva parte in locale dopo il controllo del dominio pubblico.
+Il [ciclo 12](verifiche/RILASCIO-12.md) ha introdotto il laboratorio backend. Su richiesta del titolare, il [ciclo 13](verifiche/RILASCIO-13.md) porta su main e in produzione le viste Vue, Angular e Svelte. La consegna della 2.0 completa rimane subordinata alle verifiche del punto 8.
 
 ## Decisioni
 Vista dichiarativa HTML e CSS, moduli JavaScript per navigazione, ricerca, spazio di lavoro e adattatori di memoria. Generazione locale Node. Nessun servizio per la consultazione. Un identificatore per scheda anche quando cambia il percorso, come nel banco di lavoro a gruppi di riferimento. I dati personali restano nel browser o nel backup scelto dal lettore.
@@ -74,11 +74,11 @@ L’[undicesimo ciclo](verifiche/INTERFACCE-DESKTOP.md) collega il modulo di mod
 
 Il [dodicesimo ciclo](verifiche/BACKEND.md) aggiunge 82 schede, dieci operazioni a confronto e un gestionale web collegato a Django, Flask, Spring Boot e Laravel. La variante LTS di Django condivide lo stesso sorgente. Tutti i servizi sono stati provati su SQLite con il client web e con Scorte, comprese scritture concorrenti da processi diversi. Il riferimento locale è stato esteso a Flask, Spring e Laravel.
 
-Restano 36 cataloghi introduttivi. Fra i prossimi interventi figurano Vue, Angular e Svelte sul contratto HTTP già verificato, con filtri, gestione della bozza, errori e persistenza. Restano da completare il censimento di stabili e LTS, le verifiche di redistribuzione e le prove native prima della consegna finale al punto 8.
+Alla fine del ciclo 12 restavano 36 cataloghi introduttivi.
 
-## Fase 6 · Frontend, ciclo 13 locale
+## Fase 6 · Frontend, ciclo 13
 
-La produzione resta al ciclo 12. Il [laboratorio Frontend](verifiche/FRONTEND.md) aggiunge 53 schede su Vue, Angular, Svelte e TypeScript, con quattro build, cinque servizi e venti combinazioni per lettura e ricerca. Restano 33 cataloghi introduttivi e la verifica generale delle versioni e delle piattaforme. Fra i prossimi interventi rientrano Flutter, Compose e SwiftUI. Separare le prove dei modelli dalle prove su dispositivi nativi e segnalare le piattaforme non disponibili.
+Il [laboratorio Frontend](verifiche/FRONTEND.md) aggiunge 53 schede su Vue, Angular, Svelte e TypeScript, con quattro build, cinque servizi e venti combinazioni per lettura e ricerca. Restano 33 cataloghi introduttivi e la verifica generale delle versioni e delle piattaforme. Fra i prossimi interventi rientrano Flutter, Compose e SwiftUI. Separare le prove dei modelli dalle prove su dispositivi nativi e segnalare le piattaforme non disponibili.
 
 ## Misure iniziali
 Edge headless Windows, rete disabilitata, 1360 × 840, cinque avvii. Primo disegno mediano 178 ms, p95 215,3 ms. Indice mediano 601 ms, p95 679,5 ms. Il p95 su cinque campioni coincide con il massimo. Soglie mediane 600 e 1.500 ms. Per la ricerca almeno il 95% delle domande nei primi cinque risultati e media inferiore a 60 ms.

@@ -1,6 +1,6 @@
 # Prontuario Pratico 2.0 · verifica locale del 25 dicembre 2026
 
-Per lo stato corrente vedi il [rilascio intermedio del ciclo 12](RILASCIO-12.md). Le informazioni seguenti descrivono il primo ciclo. Questa prima rilevazione precede il [secondo ciclo dedicato a WPF e Avalonia](LABORATORI-DESKTOP.md), che aggiorna i conteggi. Il [rapporto interattivo](copertura.html) mostra ciò che è disponibile catalogo per catalogo, con i collegamenti alle voci e agli indici delle API.
+Per lo stato corrente vedi il [rilascio intermedio del ciclo 13](RILASCIO-13.md). Le informazioni seguenti descrivono il primo ciclo. Questa prima rilevazione precede il [secondo ciclo dedicato a WPF e Avalonia](LABORATORI-DESKTOP.md), che aggiorna i conteggi. Il [rapporto interattivo](copertura.html) mostra ciò che è disponibile catalogo per catalogo, con i collegamenti alle voci e agli indici delle API.
 
 ## Versioni e provenienza
 
