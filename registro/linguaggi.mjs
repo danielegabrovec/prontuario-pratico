@@ -11,6 +11,8 @@ export const linguaggi = {
   tsx: { nome: 'TSX', breve: 'TSX' },
   html: { nome: 'HTML', breve: 'HTML' },
   css: { nome: 'CSS', breve: 'CSS' },
+  slint: { nome: 'Slint', breve: 'Sl' },
+  qml: { nome: 'QML', breve: 'QML' },
   python: { nome: 'Python', breve: 'Py' },
   c: { nome: 'C', breve: 'C' },
   cpp: { nome: 'C++', breve: 'C++' },
@@ -47,7 +49,7 @@ export const linguaggi = {
 import { pathToFileURL } from 'node:url'
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const ammessi = 'js ts jsx tsx html css python c cpp csharp java go rust kotlin swift php dart sql bash powershell cmd json yaml toml xml ini cmake make dockerfile http redis mongo cypher cuda markdown text'.split(' ')
+  const ammessi = 'js ts jsx tsx html css python qml slint c cpp csharp java go rust kotlin swift php dart sql bash powershell cmd json yaml toml xml ini cmake make dockerfile http redis mongo cypher cuda markdown text'.split(' ')
   const errori = []
   for (const l of ammessi) if (!(l in linguaggi)) errori.push(`manca il linguaggio: ${l}`)
   for (const [l, v] of Object.entries(linguaggi)) {

@@ -1,9 +1,10 @@
 // Prova veloce della versione online: node strumenti/prova-online.mjs [indirizzo]
 // Apre il sito in Chromium (Playwright), cerca, apre una voce, prova «Prova», conta gli errori.
+import { aree as areePreviste } from '../registro/aree.mjs'
 import { chromium } from 'playwright'
 
 const url = process.argv[2] ?? 'https://prontuario-pratico.vercel.app/'
-const browser = await chromium.launch()
+const browser = await chromium.launch(process.env.PP_BROWSER ? {channel:process.env.PP_BROWSER} : {})
 const esiti = []
 const ok = (cond, msg, extra = '') => { esiti.push(!!cond); console.log(`${cond ? '✔' : '✖'} ${msg}${extra ? ` — ${extra}` : ''}`) }
 try {
@@ -21,7 +22,8 @@ try {
     await P.waitForSelector('.carta-area', { timeout: 15000 })
     ok(true, `${nome}: pagina iniziale disegnata`, `${Date.now() - t0} ms`)
     const aree = await P.$$eval('.carta-area', (a) => a.length)
-    ok(aree === 11, `${nome}: undici aree`, String(aree))
+    const attese = areePreviste.length
+    ok(aree === attese, `${nome}: aree previste`, String(aree))
     await P.goto(`${url}#c/js`)
     const collegati = await P.waitForSelector('section.collegato', { timeout: 15000 }).then(() => P.$$eval('section.collegato .testa-collegato .t', (t) => t.map((x) => x.textContent))).catch(() => [])
     ok(collegati.includes('DOM e API del browser'), `${nome}: la pagina di JavaScript mostra anche il DOM`, collegati.join(', '))
@@ -29,6 +31,9 @@ try {
     await P.waitForSelector('.vista-cerca .gruppo', { timeout: 15000 })
     const primo = await P.$eval('.vista-cerca .riga[data-id]', (r) => r.dataset.id).catch(() => '')
     ok(/py\./.test(primo), `${nome}: la ricerca trova la voce di Python per prima`, primo)
+    await P.goto(`${url}#cerca/QPushButton.clicked?modo=api&cat=pyside`)
+    const api = await P.waitForSelector('.firma summary', {timeout: 10000}).then(el=>el.textContent()).catch(()=>null)
+    ok(api?.includes('QAbstractButton.clicked'), `${nome}: riferimento ereditato nel modulo PySide6`)
     await P.goto(`${url}#v/js.promise-all`)
     const dettaglio = await P.waitForSelector('.vista-voce', { timeout: 15000 }).then(() => true).catch(() => false)
     ok(dettaglio, `${nome}: il collegamento diretto apre la voce`)

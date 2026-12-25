@@ -814,5 +814,374 @@
     "strumento": "Python 3.13.17",
     "adattatore": "python/3",
     "quando": "2026-12-05"
+  },
+  "tkinter.lab-saluto": {
+    "impronta": "8a411dbeba504630068f2d6ca10a751421c7ea24459f1172e4f1e0964bb0e4c3",
+    "stato": "eseguito",
+    "uscita": "Ciao Ada Rossi\nCompleta i campi",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-testo": {
+    "impronta": "c161a44aef98781750448a29184ecff76585a1518df70b53f70d41f129da3d63",
+    "stato": "eseguito",
+    "uscita": "Ada Maria",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-lunghezza": {
+    "impronta": "ea22fb778f5785fb0026d7b30d8aa7163eaf4ac73b6536eba2f4072e4e354d00",
+    "stato": "eseguito",
+    "uscita": "3\n0",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-multiriga": {
+    "impronta": "e832340f46dc07c475d52b1016aba92b8d803e8f5cbfcaab1599206d60189dd1",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-svuota": {
+    "impronta": "d11b425bc79b71edcef05fba70a4e29121d32901401ddd42331fe39ce0d64759",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-spunta": {
+    "impronta": "82af2e49484fff1dbe7ae1aff46f913b8a0761cb09197beb8368da2e9f1ed48d",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nConfermato",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-menu": {
+    "impronta": "b34012d4c96c146e54caf8f26e0ec41b39fac93e98fe0e85063d5d0d07d20395",
+    "stato": "eseguito",
+    "uscita": "Formato: PDF\nFormato: CSV",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-scala": {
+    "impronta": "dc32e96977cdbb2a22865ec8c6f62928105a8823c195b6a54f6821a9bc8436ec",
+    "stato": "eseguito",
+    "uscita": "25%\n100%",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-intero": {
+    "impronta": "29d597e9b68308910eb561361d8bcd8ba67b74a6b754294f1494f13c33c3dc1a",
+    "stato": "eseguito",
+    "uscita": "12\nNon positiva\nNon numerica",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-decimale": {
+    "impronta": "7f725a3e400f6df5407088abc8db8753d09a501c18bb0b5d7efb7ade22ad2e6c",
+    "stato": "eseguito",
+    "uscita": "12,50\nFormato errato\n7,00",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-data": {
+    "impronta": "dde211031380d8d949bf85496b430d008485ccb471778c277e192769e547c32c",
+    "stato": "eseguito",
+    "uscita": "2024-02-29\nData non valida",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-ora": {
+    "impronta": "d58a81f6196f05a86c81a8fc3d628636f8fedebefcd92448e6bdc26e95332541",
+    "stato": "eseguito",
+    "uscita": "570\nOra non valida",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-codice": {
+    "impronta": "33d511946acc1ee0bcc96ac105fefcb5c771911d88b13d2fedb9da6eb58bd83f",
+    "stato": "eseguito",
+    "uscita": "0042\nServono quattro cifre\nServono quattro cifre",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-intervallo": {
+    "impronta": "d837be13c147a2048fe32275f5aff7cb1338e2c84e2a93cec645edab5e9c5237",
+    "stato": "eseguito",
+    "uscita": "1\n4\n10",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-obbligatori": {
+    "impronta": "80ff22f4fd07d1965714b01795afa60e69b40880158fbbd2ef91ba55b3287938",
+    "stato": "eseguito",
+    "uscita": "nome, città\ncittà\nCompleto",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-soglia": {
+    "impronta": "7ffc1945d979775d8b51138c132fb8334b65424c5465f2affb4e367f96199984",
+    "stato": "eseguito",
+    "uscita": "Mancano: 1\nValido\nMancano: 3",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-filtro": {
+    "impronta": "ce5a15cd5d6a17b746edf4005e7448cbb1d4245847743d44ca91b81b2f05175a",
+    "stato": "eseguito",
+    "uscita": "2\n0\n3",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-aggiungi": {
+    "impronta": "d98e7a2a9437fa2cb34df5487fa6cba010cba5bd179ae411df8d371c9f7578fc",
+    "stato": "eseguito",
+    "uscita": "Ada\nAda\nAda, Leo",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-rimuovi": {
+    "impronta": "03c72421c4827cc3e4138c239cbad4f96e9a3c923f2f8962f55a7ac63462b786",
+    "stato": "eseguito",
+    "uscita": "1\n0\n0",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-ordina": {
+    "impronta": "efb35c28e6786f3534c55efa2222eb52a74a251d2b7216efca96bb367ef4e35d",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo, Ugo\nUgo, Leo, Ada",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-pagine": {
+    "impronta": "a1afda159be459e886cc287d224a35bf67ab20ad57df2730b97bdf3ffcb40c57",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo\nNora\nAda, Leo",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-unici": {
+    "impronta": "944e7a1a0132840b6ef73b55a168ef8ed71a31b23537e53959bca50a8eb00bd5",
+    "stato": "eseguito",
+    "uscita": "A, B, C\nB, D",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-cerca-id": {
+    "impronta": "ed2929fa6055a84b0287cc1e3b0242dc8411167272aa02f86996916323f91d26",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-raggruppa": {
+    "impronta": "7e64e253a0969d4a0b10907de9593bad216a8a2696ffee4a4bb656ea9dcf55a7",
+    "stato": "eseguito",
+    "uscita": "A: 2, B: 1\nB: 3",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-contatore": {
+    "impronta": "23621076bfc84379f8fced828a0a592bf4071564472bea0c1c8a3e0a7624cbfb",
+    "stato": "eseguito",
+    "uscita": "Totale: 1\nTotale: 2",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-alterna": {
+    "impronta": "f1e881afc761c804153f2489642ef08bf98a2f3dc56e7271b5d42c8930451d1a",
+    "stato": "eseguito",
+    "uscita": "Attivo\nIn pausa",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-annulla": {
+    "impronta": "94f5d197bd2e2f8b38b19ec620e9251c614efb726853a098c13e883e0bde496a",
+    "stato": "eseguito",
+    "uscita": "Nessun valore\nAda\nNora",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-riepilogo": {
+    "impronta": "847a4a64d0fed30eb3ae3e6e4e13a2a57048d119480c86fd592955e0e382370f",
+    "stato": "eseguito",
+    "uscita": "Anna · PDF · senza titolo\nAnna · CSV · con titolo",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-ripeti": {
+    "impronta": "5d939918961319c22834f510bceedcc9a4c20baebe59ed5f86ae97fbde118cde",
+    "stato": "eseguito",
+    "uscita": "Ciao · Ciao\nCiao · Ciao · Ciao",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-percentuale": {
+    "impronta": "4841d1465dc38fa040f65c4418e555100af7ad9565294a65dc53cfc4873718ee",
+    "stato": "eseguito",
+    "uscita": "60,00\n40,00",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-parole": {
+    "impronta": "1e5c5de6b5102f39579c30267b6895040f51e746a285775e6a5db176b8f1a590",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-identita": {
+    "impronta": "a96bbc3e337cb61c9499bc123c4487b543d0477bf2ab39c8dd29ecd8841ced35",
+    "stato": "eseguito",
+    "uscita": "Ciao, Ada!\nHello, Ada!",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-inserisci": {
+    "impronta": "90cd2550981a60fca0b5fc8c98ff5731bc3cb49a2a4a1274600dec098abce1b8",
+    "stato": "eseguito",
+    "uscita": "ID: 1\nNome già presente\nID: 2",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-leggi": {
+    "impronta": "3214ec3a7066e106a54db25a7f170bc90e8c1588f4b954601448cec5f0ec272d",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-modifica": {
+    "impronta": "2e18cecc307630ce66dcf98ed81286d5a503cd25148443b3ea9d17b63d54f43a",
+    "stato": "eseguito",
+    "uscita": "Righe aggiornate: 1\nRighe aggiornate: 0\nNome già presente",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-elimina": {
+    "impronta": "45dcaf6f63ee1bf917835fb52f65b098c8f85504ceaadd7b6fa866a3055578d5",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nEliminate: 1\nEliminate: 0",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-elenco": {
+    "impronta": "36f620b9080f860519c9c17722b433d077984e5b3d57c826926fc0cb8b3f4bc3",
+    "stato": "eseguito",
+    "uscita": "Leo, Ada",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-ricerca": {
+    "impronta": "7ecf7296de979975ceb4d5825751d61000eb5c15ce208df0cc3710c7930c3dc0",
+    "stato": "eseguito",
+    "uscita": "1\n0\n2",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-rollback": {
+    "impronta": "087d44b35e4d8fac450372152e56caa6e5df947261dfcf1c323ceffe984d12f7",
+    "stato": "eseguito",
+    "uscita": "Contatti: 2\nContatti: 4",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.lab-sql-riapri": {
+    "impronta": "98e02e33aee664e0cc667758cca9c2d5571ae9e6849db5b44905fd842db2eb46",
+    "stato": "eseguito",
+    "uscita": "Prima nota\nSeconda nota",
+    "strumento": "Python · tkinter · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-avvio": {
+    "impronta": "564686da21a3adb725e8a73b617b226bfb524ef63d2c69cf61babf69895b8d23",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-cerca": {
+    "impronta": "909b654c4af4e9b7640e5810559f79d2d0a2bb40dc8bc1b5a83e7b70b7825f17",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-elenco": {
+    "impronta": "7572d70940108ad02de6b876fe951f7bc6ea5175a01071b7413e52d80c18e708",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-editor": {
+    "impronta": "cf94c897f18f402865e127b9d5cf68b78cbd427710db7841d50f522272411652",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-azioni": {
+    "impronta": "f1d102d08040b4d5a67a60f0f9fb68524be9d84bca3fa2ba46b2b9666292a517",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-attesa": {
+    "impronta": "a364c0133759fcb9612b427f51f611939373924b37a4453a26222741f4292baa",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tkinter.scorte-test": {
+    "impronta": "42957842422f0fd09372aba4fbbad6f7ba8a5cdb7e1ca38a4d36fda2de84f93b",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

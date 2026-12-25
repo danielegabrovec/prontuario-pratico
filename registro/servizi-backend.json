@@ -1,0 +1,26 @@
+{
+  "nomi": {
+    "django": "Django",
+    "flask": "Flask",
+    "spring": "Spring Boot",
+    "laravel": "Laravel"
+  },
+  "passi": {
+    "connessione": "Configurare SQLite",
+    "modello": "Descrivere il prodotto",
+    "rotte": "Definire le rotte HTTP",
+    "accesso": "Controllare la chiave",
+    "filtro": "Cercare e paginare",
+    "lettura": "Leggere un articolo",
+    "creazione": "Inserire un articolo",
+    "modifica": "Aggiornare con la versione",
+    "elimina": "Eliminare con la versione",
+    "risposta": "Restituire JSON ed ETag"
+  },
+  "extra": {
+    "regole": "Regole e filtri",
+    "browser": "Client web",
+    "ponte": "Dal browser al servizio",
+    "prove": "Test di integrazione"
+  }
+}

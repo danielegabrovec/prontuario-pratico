@@ -1,0 +1,26 @@
+{
+  "name": "atlante-dati",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24.16"
+  },
+  "scripts": {
+    "tipi": "tsc --noEmit",
+    "test": "node --test prove/*.test.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1",
+    "mysql2": "3.27.0",
+    "msnodesqlv8": "6.3.1",
+    "mongodb": "8.0.0",
+    "redis": "6.4.0",
+    "@supabase/supabase-js": "2.121.0"
+  },
+  "devDependencies": {
+    "@types/pg": "8.23.1",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
+  }
+}

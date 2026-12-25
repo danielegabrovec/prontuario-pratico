@@ -1,0 +1,43 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="VistaWpf.Finestra"
+        Title="Scorte · Wpf" Width="680" Height="750" MinWidth="450" MinHeight="460">
+    <ScrollViewer x:Name="Radice" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="22" IsEnabled="{Binding Pronto}">
+            <TextBlock Text="{Binding Totale}" FontSize="26" FontWeight="Bold" Margin="4" />
+            <TextBlock Text="Cerca un prodotto" Margin="4,6,0,2" />
+            <TextBox x:Name="Filtro" Margin="4" AutomationProperties.Name="Cerca un prodotto"
+                     Text="{Binding Filtro, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Cerca" Command="{Binding Comando}" CommandParameter="cerca" Padding="12,7" Margin="4" />
+                <Button Content="Tutti" Command="{Binding Comando}" CommandParameter="tutti" Padding="12,7" Margin="4" />
+            </StackPanel>
+            <ItemsControl ItemsSource="{Binding Righe}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Button Content="{Binding Testo}" Command="{Binding Apri}" HorizontalAlignment="Stretch"
+                                HorizontalContentAlignment="Left" Padding="12,8" Margin="4" />
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Precedente" Command="{Binding Comando}" CommandParameter="precedente" Padding="12,7" Margin="4" />
+                <Button Content="Successivo" Command="{Binding Comando}" CommandParameter="successivo" Padding="12,7" Margin="4" />
+            </StackPanel>
+            <TextBlock Text="Nome" Margin="4,6,0,2" />
+            <TextBox x:Name="Nome" Margin="4" AutomationProperties.Name="Nome"
+                     Text="{Binding Nome, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            <TextBlock Text="Pezzi" Margin="4,6,0,2" />
+            <TextBox x:Name="Pezzi" Margin="4" AutomationProperties.Name="Pezzi"
+                     Text="{Binding Pezzi, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            <TextBlock Text="Prezzo in euro" Margin="4,6,0,2" />
+            <TextBox x:Name="Prezzo" Margin="4" AutomationProperties.Name="Prezzo in euro"
+                     Text="{Binding Prezzo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Annulla" Command="{Binding Comando}" CommandParameter="annulla" Padding="12,7" Margin="4" />
+                <Button Content="Rileggi" Command="{Binding Comando}" CommandParameter="rileggi" Padding="12,7" Margin="4" />
+                <Button Content="Salva" Command="{Binding Comando}" CommandParameter="salva" Padding="12,7" Margin="4" />
+            </StackPanel>
+            <TextBlock Text="{Binding Messaggio}" TextWrapping="Wrap" Margin="4,10" />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

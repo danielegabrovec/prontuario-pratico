@@ -44,7 +44,9 @@ test('memoria: prefisso, valori rovinati e archivio che non funziona', () => {
   const rotto = { getItem() { throw new Error('vietato') }, setItem() { throw new Error('pieno') }, removeItem() {} }
   const m2 = creaMemoria(rotto)
   m2.scrivi('x', 1)
-  assert.equal(m2.leggi('x', 0), 0, 'se l’archivio non legge, il libro va avanti')
+  assert.equal(m2.leggi('x', 0), 1, 'l’ultima modifica resta disponibile in memoria')
+  assert.equal(m2.temporanea(), true)
+  assert.equal(m2.leggi('mai-scritto', 0), 0)
   const m3 = creaMemoria(null)
   m3.scrivi('y', [1])
   assert.deepEqual(m3.leggi('y'), [1], 'senza archivio si tiene tutto in memoria')

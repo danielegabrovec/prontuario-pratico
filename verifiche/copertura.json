@@ -1,0 +1,2754 @@
+{
+  "riferimento": "951b313464b03b92776d86dfc9a7b253d44b0a02",
+  "sha256": "d2f6acd5f02e1b15a4e85b80e94fa65ac5ca444093d1e16e808488a79456e754",
+  "voci": 16752,
+  "duplicati": 0,
+  "persi": [],
+  "perse": [],
+  "legami": 930,
+  "assenti": [],
+  "cataloghi": 135,
+  "moduli": 114,
+  "conIndice": 68,
+  "righe": 1001813,
+  "dettaglio": [
+    {
+      "id": "html",
+      "titolo": "HTML",
+      "area": "Web",
+      "precedenti": 364,
+      "voci": 374,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 340,
+        "C": 0,
+        "S": 11,
+        "D": 23
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "7.1.2"
+      ],
+      "nomi": 871,
+      "righe": 1035
+    },
+    {
+      "id": "css",
+      "titolo": "CSS",
+      "area": "Web",
+      "precedenti": 406,
+      "voci": 417,
+      "introduttivo": false,
+      "argomenti": 18,
+      "esiti": {
+        "E": 406,
+        "C": 11,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.2.4"
+      ],
+      "nomi": 721,
+      "righe": 721
+    },
+    {
+      "id": "js",
+      "titolo": "JavaScript",
+      "area": "Web",
+      "precedenti": 744,
+      "voci": 776,
+      "introduttivo": false,
+      "argomenti": 34,
+      "esiti": {
+        "E": 762,
+        "C": 0,
+        "S": 6,
+        "D": 8
+      },
+      "sottogruppi": 5,
+      "versioni": [
+        "7.1.2"
+      ],
+      "nomi": 1875,
+      "righe": 2092
+    },
+    {
+      "id": "dom",
+      "titolo": "DOM e API del browser",
+      "area": "Web",
+      "precedenti": 628,
+      "voci": 638,
+      "introduttivo": false,
+      "argomenti": 35,
+      "esiti": {
+        "E": 586,
+        "C": 20,
+        "S": 1,
+        "D": 31
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "7.1.2"
+      ],
+      "nomi": 11666,
+      "righe": 12497
+    },
+    {
+      "id": "ts",
+      "titolo": "TypeScript",
+      "area": "Web",
+      "precedenti": 492,
+      "voci": 512,
+      "introduttivo": false,
+      "argomenti": 27,
+      "esiti": {
+        "E": 385,
+        "C": 69,
+        "S": 44,
+        "D": 14
+      },
+      "sottogruppi": 6,
+      "versioni": [
+        "7.1.2"
+      ],
+      "nomi": 91,
+      "righe": 91
+    },
+    {
+      "id": "tailwind",
+      "titolo": "Tailwind CSS",
+      "area": "Web",
+      "precedenti": 109,
+      "voci": 109,
+      "introduttivo": false,
+      "argomenti": 11,
+      "esiti": {
+        "E": 100,
+        "C": 0,
+        "S": 0,
+        "D": 9
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "htmx",
+      "titolo": "HTMX",
+      "area": "Web",
+      "precedenti": 83,
+      "voci": 83,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 81,
+        "C": 0,
+        "S": 0,
+        "D": 2
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "threejs",
+      "titolo": "Three.js",
+      "area": "Web",
+      "precedenti": 87,
+      "voci": 87,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 46,
+        "C": 39,
+        "S": 0,
+        "D": 2
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.187.0"
+      ],
+      "nomi": 12285,
+      "righe": 12733
+    },
+    {
+      "id": "blazor",
+      "titolo": "Blazor",
+      "area": "Web",
+      "precedenti": 0,
+      "voci": 47,
+      "introduttivo": false,
+      "argomenti": 6,
+      "esiti": {
+        "E": 40,
+        "C": 7,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "8.0.34",
+        "10.0.16",
+        "11.0.1"
+      ],
+      "nomi": 2279,
+      "righe": 6600
+    },
+    {
+      "id": "vue",
+      "titolo": "Vue",
+      "area": "Web",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "angular",
+      "titolo": "Angular",
+      "area": "Web",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "svelte",
+      "titolo": "Svelte",
+      "area": "Web",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "jsx",
+      "titolo": "JSX",
+      "area": "Interfacce con React",
+      "precedenti": 196,
+      "voci": 196,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 186,
+        "C": 2,
+        "S": 7,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "tsx",
+      "titolo": "TSX",
+      "area": "Interfacce con React",
+      "precedenti": 195,
+      "voci": 195,
+      "introduttivo": false,
+      "argomenti": 18,
+      "esiti": {
+        "E": 159,
+        "C": 36,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "react",
+      "titolo": "React",
+      "area": "Interfacce con React",
+      "precedenti": 499,
+      "voci": 511,
+      "introduttivo": false,
+      "argomenti": 32,
+      "esiti": {
+        "E": 170,
+        "C": 326,
+        "S": 0,
+        "D": 15
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "19.3.3",
+        "19.3.4"
+      ],
+      "nomi": 1543,
+      "righe": 3130
+    },
+    {
+      "id": "next",
+      "titolo": "Next.js",
+      "area": "Interfacce con React",
+      "precedenti": 397,
+      "voci": 407,
+      "introduttivo": false,
+      "argomenti": 23,
+      "esiti": {
+        "E": 0,
+        "C": 355,
+        "S": 3,
+        "D": 49
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "16.5.3"
+      ],
+      "nomi": 99,
+      "righe": 111
+    },
+    {
+      "id": "rn",
+      "titolo": "React Native",
+      "area": "Interfacce con React",
+      "precedenti": 173,
+      "voci": 173,
+      "introduttivo": false,
+      "argomenti": 12,
+      "esiti": {
+        "E": 0,
+        "C": 148,
+        "S": 5,
+        "D": 20
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.88.1"
+      ],
+      "nomi": 3682,
+      "righe": 4099
+    },
+    {
+      "id": "electron",
+      "titolo": "Electron",
+      "area": "App desktop e interfacce",
+      "precedenti": 269,
+      "voci": 287,
+      "introduttivo": false,
+      "argomenti": 25,
+      "esiti": {
+        "E": 10,
+        "C": 248,
+        "S": 17,
+        "D": 12
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "45.6.1",
+        "45.8.2"
+      ],
+      "nomi": 5384,
+      "righe": 13318
+    },
+    {
+      "id": "tauri",
+      "titolo": "Tauri",
+      "area": "App desktop e interfacce",
+      "precedenti": 265,
+      "voci": 272,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 7,
+        "C": 202,
+        "S": 43,
+        "D": 20
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.13.0",
+        "2.13.1"
+      ],
+      "nomi": 2052,
+      "righe": 2066
+    },
+    {
+      "id": "qt",
+      "titolo": "Qt 6 in C++",
+      "area": "App desktop e interfacce",
+      "precedenti": 134,
+      "voci": 187,
+      "introduttivo": false,
+      "argomenti": 22,
+      "esiti": {
+        "E": 121,
+        "C": 54,
+        "S": 6,
+        "D": 6
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "6.12.0"
+      ],
+      "nomi": 21805,
+      "righe": 26531
+    },
+    {
+      "id": "pyside",
+      "titolo": "PySide6",
+      "area": "App desktop e interfacce",
+      "precedenti": 120,
+      "voci": 179,
+      "introduttivo": false,
+      "argomenti": 22,
+      "esiti": {
+        "E": 159,
+        "C": 15,
+        "S": 0,
+        "D": 5
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "6.12.1",
+        "6.12.0",
+        "6.8.1"
+      ],
+      "nomi": 54027,
+      "righe": 111233
+    },
+    {
+      "id": "tkinter",
+      "titolo": "Tkinter",
+      "area": "App desktop e interfacce",
+      "precedenti": 102,
+      "voci": 149,
+      "introduttivo": false,
+      "argomenti": 19,
+      "esiti": {
+        "E": 149,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.13.17"
+      ],
+      "nomi": 8809,
+      "righe": 8809
+    },
+    {
+      "id": "slint",
+      "titolo": "Slint",
+      "area": "App desktop e interfacce",
+      "precedenti": 77,
+      "voci": 104,
+      "introduttivo": false,
+      "argomenti": 13,
+      "esiti": {
+        "E": 19,
+        "C": 77,
+        "S": 2,
+        "D": 6
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.19.1"
+      ],
+      "nomi": 586,
+      "righe": 595
+    },
+    {
+      "id": "ftxui",
+      "titolo": "FTXUI",
+      "area": "App desktop e interfacce",
+      "precedenti": 62,
+      "voci": 62,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 52,
+        "C": 7,
+        "S": 0,
+        "D": 3
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "qml",
+      "titolo": "QML e Qt Quick",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 59,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 47,
+        "C": 12,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "6.12.1",
+        "6.12.0"
+      ],
+      "nomi": 12073,
+      "righe": 13599
+    },
+    {
+      "id": "wpf",
+      "titolo": "WPF",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 50,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 47,
+        "C": 3,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "8.0.34",
+        "10.0.16",
+        "11.0.1"
+      ],
+      "nomi": 21090,
+      "righe": 67073
+    },
+    {
+      "id": "avalonia",
+      "titolo": "Avalonia",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 50,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 47,
+        "C": 3,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "12.2.2"
+      ],
+      "nomi": 11583,
+      "righe": 12180
+    },
+    {
+      "id": "maui",
+      "titolo": ".NET MAUI",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 50,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 47,
+        "C": 3,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "11.0.0"
+      ],
+      "nomi": 7833,
+      "righe": 8469
+    },
+    {
+      "id": "gpui",
+      "titolo": "GPUI",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 28,
+      "introduttivo": false,
+      "argomenti": 4,
+      "esiti": {
+        "E": 5,
+        "C": 22,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.3.0"
+      ],
+      "nomi": 8833,
+      "righe": 9282
+    },
+    {
+      "id": "pyqt",
+      "titolo": "PyQt6",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 53,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 40,
+        "C": 12,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "6.12.1",
+        "6.12"
+      ],
+      "nomi": 41576,
+      "righe": 76834
+    },
+    {
+      "id": "winui",
+      "titolo": "WinUI 3",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 8,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 7,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.7.2"
+      ],
+      "nomi": 10731,
+      "righe": 10803
+    },
+    {
+      "id": "flutter",
+      "titolo": "Flutter",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "compose",
+      "titolo": "Jetpack Compose",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "swiftui",
+      "titolo": "SwiftUI",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "egui",
+      "titolo": "egui",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 8,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 6,
+        "C": 1,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.38.1"
+      ],
+      "nomi": 4669,
+      "righe": 4680
+    },
+    {
+      "id": "iced",
+      "titolo": "Iced",
+      "area": "App desktop e interfacce",
+      "precedenti": 0,
+      "voci": 8,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 5,
+        "C": 2,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.14.0",
+        "0.14.2"
+      ],
+      "nomi": 3727,
+      "righe": 3816
+    },
+    {
+      "id": "node",
+      "titolo": "Node.js",
+      "area": "Server, servizi e IA",
+      "precedenti": 479,
+      "voci": 531,
+      "introduttivo": false,
+      "argomenti": 42,
+      "esiti": {
+        "E": 446,
+        "C": 14,
+        "S": 55,
+        "D": 16
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "26.6.11",
+        "24.19.5"
+      ],
+      "nomi": 11898,
+      "righe": 17170
+    },
+    {
+      "id": "tokio",
+      "titolo": "Tokio",
+      "area": "Server, servizi e IA",
+      "precedenti": 123,
+      "voci": 133,
+      "introduttivo": false,
+      "argomenti": 14,
+      "esiti": {
+        "E": 119,
+        "C": 11,
+        "S": 2,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.53.3",
+        "1.54.1",
+        "1.54.2"
+      ],
+      "nomi": 1843,
+      "righe": 4405
+    },
+    {
+      "id": "axum",
+      "titolo": "Axum",
+      "area": "Server, servizi e IA",
+      "precedenti": 120,
+      "voci": 152,
+      "introduttivo": false,
+      "argomenti": 17,
+      "esiti": {
+        "E": 111,
+        "C": 39,
+        "S": 1,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.8.9"
+      ],
+      "nomi": 647,
+      "righe": 690
+    },
+    {
+      "id": "http",
+      "titolo": "HTTP e REST",
+      "area": "Server, servizi e IA",
+      "precedenti": 109,
+      "voci": 120,
+      "introduttivo": false,
+      "argomenti": 12,
+      "esiti": {
+        "E": 11,
+        "C": 0,
+        "S": 3,
+        "D": 106
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "aspnet",
+      "titolo": "ASP.NET Core",
+      "area": "Server, servizi e IA",
+      "precedenti": 138,
+      "voci": 172,
+      "introduttivo": false,
+      "argomenti": 19,
+      "esiti": {
+        "E": 135,
+        "C": 21,
+        "S": 2,
+        "D": 14
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "8.0.34",
+        "10.0.16",
+        "11.0.1"
+      ],
+      "nomi": 16895,
+      "righe": 52201
+    },
+    {
+      "id": "supabase",
+      "titolo": "Supabase",
+      "area": "Server, servizi e IA",
+      "precedenti": 86,
+      "voci": 110,
+      "introduttivo": false,
+      "argomenti": 14,
+      "esiti": {
+        "E": 24,
+        "C": 61,
+        "S": 0,
+        "D": 25
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.120.0",
+        "2.121.0"
+      ],
+      "nomi": 1728,
+      "righe": 1846
+    },
+    {
+      "id": "stripe",
+      "titolo": "Stripe",
+      "area": "Server, servizi e IA",
+      "precedenti": 76,
+      "voci": 76,
+      "introduttivo": false,
+      "argomenti": 9,
+      "esiti": {
+        "E": 10,
+        "C": 58,
+        "S": 1,
+        "D": 7
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "23.2.0"
+      ],
+      "nomi": 50406,
+      "righe": 50567
+    },
+    {
+      "id": "resend",
+      "titolo": "Resend",
+      "area": "Server, servizi e IA",
+      "precedenti": 44,
+      "voci": 44,
+      "introduttivo": false,
+      "argomenti": 6,
+      "esiti": {
+        "E": 2,
+        "C": 34,
+        "S": 2,
+        "D": 6
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "6.42.0"
+      ],
+      "nomi": 1845,
+      "righe": 1846
+    },
+    {
+      "id": "claude",
+      "titolo": "API di Claude",
+      "area": "Server, servizi e IA",
+      "precedenti": 85,
+      "voci": 85,
+      "introduttivo": false,
+      "argomenti": 12,
+      "esiti": {
+        "E": 4,
+        "C": 73,
+        "S": 5,
+        "D": 3
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.17.0",
+        "2.17.0"
+      ],
+      "nomi": 13403,
+      "righe": 13667
+    },
+    {
+      "id": "razor",
+      "titolo": "Razor Pages",
+      "area": "Server, servizi e IA",
+      "precedenti": 0,
+      "voci": 15,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 10,
+        "C": 5,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "8.0.34",
+        "10.0.16",
+        "11.0.1"
+      ],
+      "nomi": 1045,
+      "righe": 3658
+    },
+    {
+      "id": "django",
+      "titolo": "Django",
+      "area": "Server, servizi e IA",
+      "precedenti": 0,
+      "voci": 11,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 10,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "6.1",
+        "5.2"
+      ],
+      "nomi": 3171,
+      "righe": 6176
+    },
+    {
+      "id": "flask",
+      "titolo": "Flask",
+      "area": "Server, servizi e IA",
+      "precedenti": 0,
+      "voci": 11,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 10,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.1.3"
+      ],
+      "nomi": 287,
+      "righe": 298
+    },
+    {
+      "id": "fastapi",
+      "titolo": "FastAPI",
+      "area": "Server, servizi e IA",
+      "precedenti": 0,
+      "voci": 52,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 36,
+        "C": 16,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.168.4"
+      ],
+      "nomi": 408,
+      "righe": 408
+    },
+    {
+      "id": "spring",
+      "titolo": "Spring Boot",
+      "area": "Server, servizi e IA",
+      "precedenti": 0,
+      "voci": 18,
+      "introduttivo": false,
+      "argomenti": 3,
+      "esiti": {
+        "E": 17,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "4.2.1"
+      ],
+      "nomi": 21991,
+      "righe": 25312
+    },
+    {
+      "id": "laravel",
+      "titolo": "Laravel",
+      "area": "Server, servizi e IA",
+      "precedenti": 0,
+      "voci": 16,
+      "introduttivo": false,
+      "argomenti": 3,
+      "esiti": {
+        "E": 15,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "13.49.0"
+      ],
+      "nomi": 12236,
+      "righe": 12236
+    },
+    {
+      "id": "c",
+      "titolo": "C",
+      "area": "Linguaggi",
+      "precedenti": 314,
+      "voci": 314,
+      "introduttivo": false,
+      "argomenti": 25,
+      "esiti": {
+        "E": 289,
+        "C": 2,
+        "S": 4,
+        "D": 19
+      },
+      "sottogruppi": 3,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "cpp",
+      "titolo": "C++",
+      "area": "Linguaggi",
+      "precedenti": 439,
+      "voci": 479,
+      "introduttivo": false,
+      "argomenti": 31,
+      "esiti": {
+        "E": 456,
+        "C": 2,
+        "S": 2,
+        "D": 19
+      },
+      "sottogruppi": 7,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "cs",
+      "titolo": "C#",
+      "area": "Linguaggi",
+      "precedenti": 439,
+      "voci": 491,
+      "introduttivo": false,
+      "argomenti": 32,
+      "esiti": {
+        "E": 455,
+        "C": 22,
+        "S": 6,
+        "D": 8
+      },
+      "sottogruppi": 6,
+      "versioni": [
+        "8.0.34",
+        "10.0.16",
+        "11.0.1"
+      ],
+      "nomi": 43055,
+      "righe": 173512
+    },
+    {
+      "id": "java",
+      "titolo": "Java",
+      "area": "Linguaggi",
+      "precedenti": 452,
+      "voci": 452,
+      "introduttivo": false,
+      "argomenti": 25,
+      "esiti": {
+        "E": 411,
+        "C": 11,
+        "S": 0,
+        "D": 30
+      },
+      "sottogruppi": 6,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "rust",
+      "titolo": "Rust",
+      "area": "Linguaggi",
+      "precedenti": 486,
+      "voci": 530,
+      "introduttivo": false,
+      "argomenti": 32,
+      "esiti": {
+        "E": 479,
+        "C": 5,
+        "S": 4,
+        "D": 42
+      },
+      "sottogruppi": 6,
+      "versioni": [
+        "1.100.1"
+      ],
+      "nomi": 35396,
+      "righe": 35396
+    },
+    {
+      "id": "py",
+      "titolo": "Python",
+      "area": "Linguaggi",
+      "precedenti": 754,
+      "voci": 804,
+      "introduttivo": false,
+      "argomenti": 41,
+      "esiti": {
+        "E": 771,
+        "C": 0,
+        "S": 7,
+        "D": 26
+      },
+      "sottogruppi": 5,
+      "versioni": [
+        "3.13.17",
+        "3.15"
+      ],
+      "nomi": 11592,
+      "righe": 11827
+    },
+    {
+      "id": "go",
+      "titolo": "Go",
+      "area": "Linguaggi",
+      "precedenti": 211,
+      "voci": 211,
+      "introduttivo": false,
+      "argomenti": 22,
+      "esiti": {
+        "E": 192,
+        "C": 8,
+        "S": 0,
+        "D": 11
+      },
+      "sottogruppi": 3,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "kotlin",
+      "titolo": "Kotlin",
+      "area": "Linguaggi",
+      "precedenti": 49,
+      "voci": 49,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 49
+      },
+      "sottogruppi": 3,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "swift",
+      "titolo": "Swift",
+      "area": "Linguaggi",
+      "precedenti": 50,
+      "voci": 50,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 50
+      },
+      "sottogruppi": 4,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "php",
+      "titolo": "PHP",
+      "area": "Linguaggi",
+      "precedenti": 50,
+      "voci": 50,
+      "introduttivo": false,
+      "argomenti": 11,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 50
+      },
+      "sottogruppi": 3,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "dart",
+      "titolo": "Dart",
+      "area": "Linguaggi",
+      "precedenti": 50,
+      "voci": 50,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 50
+      },
+      "sottogruppi": 3,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "sql",
+      "titolo": "SQL",
+      "area": "Database",
+      "precedenti": 259,
+      "voci": 259,
+      "introduttivo": false,
+      "argomenti": 20,
+      "esiti": {
+        "E": 259,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "sqlite",
+      "titolo": "SQLite",
+      "area": "Database",
+      "precedenti": 129,
+      "voci": 179,
+      "introduttivo": false,
+      "argomenti": 18,
+      "esiti": {
+        "E": 155,
+        "C": 0,
+        "S": 10,
+        "D": 14
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.13.17",
+        "10.0.16"
+      ],
+      "nomi": 374,
+      "righe": 467
+    },
+    {
+      "id": "mysql",
+      "titolo": "MySQL e MariaDB",
+      "area": "Database",
+      "precedenti": 120,
+      "voci": 152,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 135,
+        "C": 0,
+        "S": 0,
+        "D": 17
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.2.4",
+        "3.0.0"
+      ],
+      "nomi": 1579,
+      "righe": 1611
+    },
+    {
+      "id": "pg",
+      "titolo": "PostgreSQL",
+      "area": "Database",
+      "precedenti": 201,
+      "voci": 230,
+      "introduttivo": false,
+      "argomenti": 22,
+      "esiti": {
+        "E": 207,
+        "C": 0,
+        "S": 0,
+        "D": 23
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.3.9",
+        "10.0.4"
+      ],
+      "nomi": 2559,
+      "righe": 2701
+    },
+    {
+      "id": "redis",
+      "titolo": "Redis",
+      "area": "Database",
+      "precedenti": 126,
+      "voci": 140,
+      "introduttivo": false,
+      "argomenti": 17,
+      "esiti": {
+        "E": 14,
+        "C": 7,
+        "S": 0,
+        "D": 119
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "8.2.0",
+        "3.6.0"
+      ],
+      "nomi": 6819,
+      "righe": 7290
+    },
+    {
+      "id": "mongo",
+      "titolo": "MongoDB",
+      "area": "Database",
+      "precedenti": 172,
+      "voci": 187,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 15,
+        "C": 12,
+        "S": 156,
+        "D": 4
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "4.20.2",
+        "3.14.2",
+        "8.0.0"
+      ],
+      "nomi": 7392,
+      "righe": 8685
+    },
+    {
+      "id": "nosql",
+      "titolo": "Altri NoSQL",
+      "area": "Database",
+      "precedenti": 98,
+      "voci": 98,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 4,
+        "C": 0,
+        "S": 13,
+        "D": 81
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "dbcodice",
+      "titolo": "Database dal codice",
+      "area": "Database",
+      "precedenti": 506,
+      "voci": 622,
+      "introduttivo": false,
+      "argomenti": 47,
+      "esiti": {
+        "E": 575,
+        "C": 42,
+        "S": 0,
+        "D": 5
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.9.1"
+      ],
+      "nomi": 1422,
+      "righe": 1441
+    },
+    {
+      "id": "prisma",
+      "titolo": "Prisma",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 6,
+      "introduttivo": false,
+      "argomenti": 1,
+      "esiti": {
+        "E": 6,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "7.10.1"
+      ],
+      "nomi": 36,
+      "righe": 36
+    },
+    {
+      "id": "drizzle",
+      "titolo": "Drizzle",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 6,
+      "introduttivo": false,
+      "argomenti": 1,
+      "esiti": {
+        "E": 6,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.45.4"
+      ],
+      "nomi": 303,
+      "righe": 324
+    },
+    {
+      "id": "sqlx",
+      "titolo": "SQLx",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 6,
+      "introduttivo": false,
+      "argomenti": 1,
+      "esiti": {
+        "E": 6,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "0.9.1"
+      ],
+      "nomi": 3510,
+      "righe": 3556
+    },
+    {
+      "id": "diesel",
+      "titolo": "Diesel",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 6,
+      "introduttivo": false,
+      "argomenti": 1,
+      "esiti": {
+        "E": 6,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.4.1"
+      ],
+      "nomi": 1920,
+      "righe": 2101
+    },
+    {
+      "id": "sqlserver",
+      "titolo": "SQL Server",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 40,
+      "introduttivo": false,
+      "argomenti": 5,
+      "esiti": {
+        "E": 40,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "8.0.0",
+        "6.3.1"
+      ],
+      "nomi": 3857,
+      "righe": 4034
+    },
+    {
+      "id": "efcore",
+      "titolo": "Entity Framework Core",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 27,
+      "introduttivo": false,
+      "argomenti": 4,
+      "esiti": {
+        "E": 6,
+        "C": 18,
+        "S": 2,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "10.0.0",
+        "8.0.34",
+        "10.0.16",
+        "11.0.1"
+      ],
+      "nomi": 19240,
+      "righe": 73758
+    },
+    {
+      "id": "sqlalchemy",
+      "titolo": "SQLAlchemy",
+      "area": "Database",
+      "precedenti": 0,
+      "voci": 7,
+      "introduttivo": false,
+      "argomenti": 2,
+      "esiti": {
+        "E": 7,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.0",
+        "2.1.10"
+      ],
+      "nomi": 10359,
+      "righe": 11224
+    },
+    {
+      "id": "bash",
+      "titolo": "Bash",
+      "area": "Terminale",
+      "precedenti": 218,
+      "voci": 218,
+      "introduttivo": false,
+      "argomenti": 18,
+      "esiti": {
+        "E": 192,
+        "C": 0,
+        "S": 12,
+        "D": 14
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "ps",
+      "titolo": "PowerShell",
+      "area": "Terminale",
+      "precedenti": 225,
+      "voci": 225,
+      "introduttivo": false,
+      "argomenti": 21,
+      "esiti": {
+        "E": 207,
+        "C": 0,
+        "S": 1,
+        "D": 17
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "cmd",
+      "titolo": "Prompt dei comandi",
+      "area": "Terminale",
+      "precedenti": 72,
+      "voci": 72,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 61,
+        "C": 0,
+        "S": 0,
+        "D": 11
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "git",
+      "titolo": "Git",
+      "area": "Terminale",
+      "precedenti": 173,
+      "voci": 173,
+      "introduttivo": false,
+      "argomenti": 17,
+      "esiti": {
+        "E": 158,
+        "C": 0,
+        "S": 0,
+        "D": 15
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "cmake",
+      "titolo": "CMake",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 133,
+      "voci": 139,
+      "introduttivo": false,
+      "argomenti": 13,
+      "esiti": {
+        "E": 105,
+        "C": 6,
+        "S": 19,
+        "D": 9
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "make",
+      "titolo": "Make e Ninja",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 40,
+      "voci": 40,
+      "introduttivo": false,
+      "argomenti": 6,
+      "esiti": {
+        "E": 1,
+        "C": 0,
+        "S": 0,
+        "D": 39
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "compilatori",
+      "titolo": "Compilatori",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 69,
+      "voci": 69,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 41,
+        "C": 0,
+        "S": 2,
+        "D": 26
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "npm",
+      "titolo": "npm e Vite",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 95,
+      "voci": 95,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 0,
+        "C": 8,
+        "S": 73,
+        "D": 14
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "cargo",
+      "titolo": "Cargo",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 73,
+      "voci": 73,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 4,
+        "C": 0,
+        "S": 55,
+        "D": 14
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "dotnet",
+      "titolo": "dotnet",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 68,
+      "voci": 68,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 3,
+        "C": 0,
+        "S": 62,
+        "D": 3
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "maven",
+      "titolo": "Maven e Gradle",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 68,
+      "voci": 68,
+      "introduttivo": false,
+      "argomenti": 6,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 18,
+        "D": 50
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "json",
+      "titolo": "JSON",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 85,
+      "voci": 85,
+      "introduttivo": false,
+      "argomenti": 8,
+      "esiti": {
+        "E": 46,
+        "C": 0,
+        "S": 21,
+        "D": 18
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "formati",
+      "titolo": "YAML, TOML, XML e INI",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 62,
+      "voci": 62,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 15,
+        "C": 0,
+        "S": 38,
+        "D": 9
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "regex",
+      "titolo": "Espressioni regolari",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 94,
+      "voci": 94,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 94,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "docker",
+      "titolo": "Docker",
+      "area": "Build, pacchetti e formati",
+      "precedenti": 51,
+      "voci": 51,
+      "introduttivo": false,
+      "argomenti": 6,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 3,
+        "D": 48
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "strutture",
+      "titolo": "Strutture dati",
+      "area": "Algoritmi e ricette",
+      "precedenti": 129,
+      "voci": 129,
+      "introduttivo": false,
+      "argomenti": 13,
+      "esiti": {
+        "E": 122,
+        "C": 0,
+        "S": 0,
+        "D": 7
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "algoritmi",
+      "titolo": "Algoritmi",
+      "area": "Algoritmi e ricette",
+      "precedenti": 150,
+      "voci": 150,
+      "introduttivo": false,
+      "argomenti": 13,
+      "esiti": {
+        "E": 150,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "ricette",
+      "titolo": "Ricette pratiche",
+      "area": "Algoritmi e ricette",
+      "precedenti": 120,
+      "voci": 120,
+      "introduttivo": false,
+      "argomenti": 11,
+      "esiti": {
+        "E": 111,
+        "C": 8,
+        "S": 1,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "pdf",
+      "titolo": "PDF",
+      "area": "File e documenti",
+      "precedenti": 177,
+      "voci": 177,
+      "introduttivo": false,
+      "argomenti": 10,
+      "esiti": {
+        "E": 164,
+        "C": 1,
+        "S": 0,
+        "D": 12
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "7.2.0"
+      ],
+      "nomi": 952,
+      "righe": 952
+    },
+    {
+      "id": "excel",
+      "titolo": "Excel, CSV e fogli di calcolo",
+      "area": "File e documenti",
+      "precedenti": 220,
+      "voci": 220,
+      "introduttivo": false,
+      "argomenti": 18,
+      "esiti": {
+        "E": 219,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.1.5"
+      ],
+      "nomi": 702,
+      "righe": 702
+    },
+    {
+      "id": "office",
+      "titolo": "Word e PowerPoint",
+      "area": "File e documenti",
+      "precedenti": 141,
+      "voci": 141,
+      "introduttivo": false,
+      "argomenti": 12,
+      "esiti": {
+        "E": 138,
+        "C": 1,
+        "S": 0,
+        "D": 2
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "xml",
+      "titolo": "XML dal codice",
+      "area": "File e documenti",
+      "precedenti": 163,
+      "voci": 163,
+      "introduttivo": false,
+      "argomenti": 11,
+      "esiti": {
+        "E": 163,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "immagini",
+      "titolo": "Immagini",
+      "area": "File e documenti",
+      "precedenti": 114,
+      "voci": 114,
+      "introduttivo": false,
+      "argomenti": 7,
+      "esiti": {
+        "E": 114,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "13.0.0"
+      ],
+      "nomi": 378,
+      "righe": 378
+    },
+    {
+      "id": "archivi",
+      "titolo": "Archivi e compressione",
+      "area": "File e documenti",
+      "precedenti": 93,
+      "voci": 93,
+      "introduttivo": false,
+      "argomenti": 9,
+      "esiti": {
+        "E": 93,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "md",
+      "titolo": "Markdown, HTML e altri formati",
+      "area": "File e documenti",
+      "precedenti": 128,
+      "voci": 128,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 128,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "numpy",
+      "titolo": "NumPy",
+      "area": "Dati e IA",
+      "precedenti": 176,
+      "voci": 176,
+      "introduttivo": false,
+      "argomenti": 15,
+      "esiti": {
+        "E": 176,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.5.5"
+      ],
+      "nomi": 4895,
+      "righe": 4895
+    },
+    {
+      "id": "pandas",
+      "titolo": "pandas",
+      "area": "Dati e IA",
+      "precedenti": 213,
+      "voci": 213,
+      "introduttivo": false,
+      "argomenti": 16,
+      "esiti": {
+        "E": 212,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.1.2",
+        "3.1"
+      ],
+      "nomi": 2820,
+      "righe": 3735
+    },
+    {
+      "id": "pytorch",
+      "titolo": "PyTorch",
+      "area": "Dati e IA",
+      "precedenti": 290,
+      "voci": 290,
+      "introduttivo": false,
+      "argomenti": 24,
+      "esiti": {
+        "E": 286,
+        "C": 0,
+        "S": 0,
+        "D": 4
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "2.15.0"
+      ],
+      "nomi": 19738,
+      "righe": 19738
+    },
+    {
+      "id": "sklearn",
+      "titolo": "scikit-learn",
+      "area": "Dati e IA",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.10"
+      ],
+      "nomi": 3237,
+      "righe": 3237
+    },
+    {
+      "id": "tensorflow",
+      "titolo": "TensorFlow",
+      "area": "Dati e IA",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "keras",
+      "titolo": "Keras",
+      "area": "Dati e IA",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "godot",
+      "titolo": "Godot",
+      "area": "Videogiochi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "unity",
+      "titolo": "Unity",
+      "area": "Videogiochi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "unreal",
+      "titolo": "Unreal Engine",
+      "area": "Videogiochi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "pygame",
+      "titolo": "Pygame",
+      "area": "Videogiochi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "phaser",
+      "titolo": "Phaser",
+      "area": "Videogiochi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "svg",
+      "titolo": "SVG",
+      "area": "Grafica 2D e 3D",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "webgl",
+      "titolo": "WebGL",
+      "area": "Grafica 2D e 3D",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "blender",
+      "titolo": "Blender Python API",
+      "area": "Grafica 2D e 3D",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "webaudio",
+      "titolo": "Web Audio",
+      "area": "Audio e video",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "ffmpeg",
+      "titolo": "FFmpeg",
+      "area": "Audio e video",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "opencv",
+      "titolo": "OpenCV",
+      "area": "Audio e video",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "playwright",
+      "titolo": "Playwright",
+      "area": "Automazione",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.61.1"
+      ],
+      "nomi": 841,
+      "righe": 1205
+    },
+    {
+      "id": "selenium",
+      "titolo": "Selenium",
+      "area": "Automazione",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "4.55"
+      ],
+      "nomi": 2832,
+      "righe": 2832
+    },
+    {
+      "id": "socket",
+      "titolo": "Socket TCP e UDP",
+      "area": "Reti e messaggi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 1,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "3.13.17"
+      ],
+      "nomi": 217,
+      "righe": 217
+    },
+    {
+      "id": "grpc",
+      "titolo": "gRPC",
+      "area": "Reti e messaggi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.86.0"
+      ],
+      "nomi": 411,
+      "righe": 411
+    },
+    {
+      "id": "mqtt",
+      "titolo": "MQTT con Paho",
+      "area": "Reti e messaggi",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "aws",
+      "titolo": "AWS S3",
+      "area": "Cloud",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 1,
+        "C": 0,
+        "S": 0,
+        "D": 0
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "1.45.8"
+      ],
+      "nomi": 639,
+      "righe": 639
+    },
+    {
+      "id": "azure",
+      "titolo": "Azure Blob Storage",
+      "area": "Cloud",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "gcloud",
+      "titolo": "Google Cloud Storage",
+      "area": "Cloud",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "composefile",
+      "titolo": "Docker Compose",
+      "area": "DevOps",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "actions",
+      "titolo": "GitHub Actions",
+      "area": "DevOps",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "kubernetes",
+      "titolo": "Kubernetes",
+      "area": "DevOps",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "terraform",
+      "titolo": "Terraform",
+      "area": "DevOps",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "arduino",
+      "titolo": "Arduino",
+      "area": "Sistemi embedded",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "esp32",
+      "titolo": "ESP32 con ESP-IDF",
+      "area": "Sistemi embedded",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [
+        "v6.1.1"
+      ],
+      "nomi": 22029,
+      "righe": 22032
+    },
+    {
+      "id": "micropython",
+      "titolo": "MicroPython",
+      "area": "Sistemi embedded",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    },
+    {
+      "id": "freertos",
+      "titolo": "FreeRTOS",
+      "area": "Sistemi embedded",
+      "precedenti": 0,
+      "voci": 1,
+      "introduttivo": true,
+      "argomenti": 1,
+      "esiti": {
+        "E": 0,
+        "C": 0,
+        "S": 0,
+        "D": 1
+      },
+      "sottogruppi": 0,
+      "versioni": [],
+      "nomi": 0,
+      "righe": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "atlante-magazzino-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "build": "node prepara.mjs",
+    "start": "node server/avvio.mjs",
+    "test": "node --test prove/*.test.mjs",
+    "tipi": "tsc --noEmit",
+    "sito": "next build --webpack",
+    "next": "next start -H 127.0.0.1 -p 5191",
+    "desktop": "electron desktop",
+    "pacchetto": "node impacchetta.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "@types/node": "24",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.8.2",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}

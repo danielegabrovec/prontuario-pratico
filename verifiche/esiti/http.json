@@ -19,5 +19,82 @@
     "strumento": "JSON.parse (Node 24.22.3)",
     "adattatore": "dati/1",
     "quando": "2026-12-05"
+  },
+  "http.servizi-file": {
+    "impronta": "0197452f7f34255bf5b501bba1c76aaa44bab8ed0621ee717a8e287dadf99b75",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-condizione": {
+    "impronta": "7cfc8a2ee191e64f9cbe63b49b2345d5fb76d13eae8a0f921825851227df0610",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-payload": {
+    "impronta": "1763788348f88f11f7095774e1d8b969465891fbc6227dd531068587c725a41a",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-parametri": {
+    "impronta": "9e72ace04a87c50a2b76b7f80c14ad668df4b34565bb69fb51a4e145f3f73e7e",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-metodo": {
+    "impronta": "42ca74320c571f4b680fc4086cc046b7cba33ebbe0ebf3f1ccb935504e4dac15",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-contratto": {
+    "impronta": "1b8d0620d050a3d34593d3a4727afbe3cba5ae2cac030c972452b4d886b7c9a7",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-rifiuto": {
+    "impronta": "849e02dacac0d1521197f9a791679e2f370d31f6cd5ffcfd54f1ea3fcbf4fd67",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-chiave": {
+    "impronta": "777ee662236b4f3ae1fe70fde85e19694912814547dc099c8ded232246d66a82",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-desktop": {
+    "impronta": "470f2c6aea7d088aef2a6d80614b0f307ff73fb5cc2232eeba2d27874f580307",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-conflitto": {
+    "impronta": "39e0e009c3faff83aa81235a335f6377d8fedf98e12b2f4bf1550f15dc2c7278",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "http.servizi-chiusura": {
+    "impronta": "c027e7f399dddbb7d5987a17d97a2f24ccb92155fdeb2342529a755639d404aa",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
   }
 }

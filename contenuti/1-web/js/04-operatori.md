@@ -216,7 +216,7 @@ console.log(null ?? 'riserva', undefined ?? 'riserva')
 riserva riserva
 ```
 
-## Leggere una proprietà che può mancare con ?. {#accesso-sicuro}
+## Optional chaining · accesso sicuro con ?. {#accesso-sicuro}
 sintassi: oggetto?.proprietà · oggetto?.[chiave] · funzione?.()
 cosa: Se la parte a sinistra è `null` o `undefined` si ferma e restituisce `undefined`, invece di lanciare un errore.
 cerca: optional chaining opzionale proprietà annidata null undefined punto interrogativo sicuro

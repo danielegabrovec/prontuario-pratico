@@ -34,3 +34,6 @@ strumenti/prova-ambiente/nuget-precarica/obj/
 strumenti/prova-ambiente/go-cache/
 strumenti/prova-ambiente/mongo-bin/
 strumenti/prova-ambiente/.tipi/
+# Le anteprime storiche restano sul PC. Lo ZIP pubblico viene allegato alla release.
+Distribuzione/*.zip
+tmp-*.json

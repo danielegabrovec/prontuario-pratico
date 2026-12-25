@@ -3361,5 +3361,325 @@
     "strumento": "GCC 16.2.0",
     "adattatore": "cpp/1",
     "quando": "2026-12-05"
+  },
+  "cpp.banco-copia": {
+    "impronta": "887754146a538272f305c99b741045a61052a16e3d2fdcbf260f7565647ae3ba",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-alias": {
+    "impronta": "7cdb58bfd3a68d6a52eba267fbd717f74a0261e829f16c435d693bcf312b7900",
+    "stato": "eseguito",
+    "uscita": "9,90",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-costante": {
+    "impronta": "871646c1a4c6500abdbfb70b3d0093c6e2505577cacfaf91ffbea913f612e887",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-puntatore": {
+    "impronta": "f4edfbdb42c9b532b337a660bb228a1a6f0803238d3c1bee54da3f14afdcf125",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-vista": {
+    "impronta": "7b7b041089ad2fda9cabeb4fb3f35e80dc1d634c7a9eab54648cfbdcd6104cff",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-esclusivo": {
+    "impronta": "334c70d60dd94a6dc8f352b6b6ce347a3fc2b12fbac72c953312b9abd4d0d990",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-condiviso": {
+    "impronta": "623eab79900780d6ae54b9e832ec4f82bf46ebec75cc915f333675fed6435d2c",
+    "stato": "eseguito",
+    "uscita": "10,00",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-debole": {
+    "impronta": "8289f637a6a32ac004dc29c0ce0a391518d9a3f66ca4828666e3ca71f8009979",
+    "stato": "eseguito",
+    "uscita": "scaduta",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-vettore": {
+    "impronta": "84eb6d94f41849f2dfaa66700c2f684d494970440aa99e599485cdd7f64e5ec4",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-array": {
+    "impronta": "7a2da7cc7a09c7abd51a8925ab99143662ad10dc9414efd3fd0fee46fd7939bb",
+    "stato": "eseguito",
+    "uscita": "30",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-mappa": {
+    "impronta": "2df08f41cb06533933e6c520bd2b9c1c571ed92c5be4b1303c64827353e340a2",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-hash": {
+    "impronta": "ac69ee3435e118dcf346af5c6617745cc29182f6f1bc8cca9a18bbdaf1aff294",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-insieme": {
+    "impronta": "931c4369097bcc84a5a4c5e92b92f1faff0929a7dd70075c6f9cbd3db9c84ac5",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-coda": {
+    "impronta": "02ce8beb3d9f99a1e6243c6d246dcf0ff7b350544e9764c8497ec59b3d5ab91d",
+    "stato": "eseguito",
+    "uscita": "B",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-pila": {
+    "impronta": "aae419df275f7e576d94e13635921c2ecdf4196a91e49e38cef7bc14c0fadb8a",
+    "stato": "eseguito",
+    "uscita": "12,40",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-deque": {
+    "impronta": "72c86b32e301a60ff4ea4b38d6f22e84ed407b173c8a50dca703d96d4719943e",
+    "stato": "eseguito",
+    "uscita": "urgente",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-ordina": {
+    "impronta": "d3c9f0257a04b83b5869f5e9cd257c5a3277adc073100c74a9d24ae59f91367d",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-trova": {
+    "impronta": "358e0100f6aa3bfb14e91932837540e0158d6f9ca5797f4eb264dcf27c200d77",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-conta": {
+    "impronta": "01108e99cb30f4378c47cfe6a59cb8a14f01cabfa8614dcdd7f7cb6da52c0cc0",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-filtra": {
+    "impronta": "d512217a12253e61498535acc0f68da8111f008635e97c80560113482204cd17",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-trasforma": {
+    "impronta": "a9e8686b3fbcae6e32bbfa8e70179b25836ed6a0e59b6ab5ba9833290b373485",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-rimuovi": {
+    "impronta": "6872916cff2f26c4c460894d4c001d08f15c5ebe979c275e92e24c365bb60648",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-somma": {
+    "impronta": "14ca82d76a41cd79c71070ebb52c7445d0bde396bf07522a24fc04396a68ac25",
+    "stato": "eseguito",
+    "uscita": "12,40",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-massimo": {
+    "impronta": "29add2ed878b58522359f245270ee03c6053d69e87a1303b3c1e6db628c09f7e",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-classe": {
+    "impronta": "87cd486dd4c1af5164de450a76120a0113575777684526a4a29fbf2d0c4f6261",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-costruttore": {
+    "impronta": "1c3a46ef431700df783093ed7187450a40d61e880b253ff8404ffd22fb26f88a",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-raii": {
+    "impronta": "0f268282e53a0dbb68640e702705f0ce55878ff505b707e4afa7722e9d670704",
+    "stato": "eseguito",
+    "uscita": "libero",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-virtuale": {
+    "impronta": "2f0550334805c02bb524b6c0e7f81bc6b7f013eb31b14009765886b50576d3cf",
+    "stato": "eseguito",
+    "uscita": "0,90",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-generica": {
+    "impronta": "52ed6ed42489b47ee8b77f17181f8b49a347802197e092807137f26d38e424c5",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-opzione": {
+    "impronta": "0fc3d11c30362d183f395a1bea4c47ede74a169d2fde54c9e310e6e875727379",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-variante": {
+    "impronta": "a520b062a1b38e04e254a3724bc31ab0a15589ea9e8984ce7d64fe442a6e46b2",
+    "stato": "eseguito",
+    "uscita": "P02",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-scomponi": {
+    "impronta": "91012b026c0e9d5286617e71dd933bc9f525b70a8f9a7b9eddef605faed8d88b",
+    "stato": "eseguito",
+    "uscita": "2 Penna",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-thread": {
+    "impronta": "52a01ea91615a71720acdf1cddc1ae75ff1bb876e0914538c4dde4c3699c96e0",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-mutex": {
+    "impronta": "6d7c4ec378b7b1d6d86e83474f103bec7d31bc807b34c3060a7242070261db31",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-atomico": {
+    "impronta": "48e1aafa18736b556b29e309d39312c6419e65fdd4007a147da399b39609c38c",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-futuro": {
+    "impronta": "e5e70179643e4cc85276092213aaaeb9f731763320f8adab4f351884a5e9a962",
+    "stato": "eseguito",
+    "uscita": "12,40",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-promessa": {
+    "impronta": "a297f7905fe02aa2b0130f963dab71cffe6efc93a5ad807a3d4e28c108963be8",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-arresto": {
+    "impronta": "3032851e236f4042a5e810b21d402edaa7c112a7baa600c79ea70ffbd0bd8d0c",
+    "stato": "eseguito",
+    "uscita": "ferma",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-singola": {
+    "impronta": "c52c5f1f3b4a2245f584395974dec93028490e5141c5c1c3b42262d4a6d42e26",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cpp.banco-attesa": {
+    "impronta": "36bab97a8babe725f2d860c6560e60a2a12fd4a316de3aa59b8235cdd8e0d092",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
   }
 }

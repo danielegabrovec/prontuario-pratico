@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="VistaAvalonia.Finestra"
+        Title="Magazzino · Avalonia" Width="560" Height="520" MinWidth="380" MinHeight="410">
+    <ScrollViewer>
+        <StackPanel Margin="24">
+            <TextBlock Text="Magazzino" FontWeight="Bold" FontSize="26" />
+            <TextBlock Text="Nome prodotto" Margin="0,18,0,4" />
+            <TextBox x:Name="Nome" AutomationProperties.Name="Nome prodotto"
+                     Text="{Binding Filtro, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            <CheckBox Content="Solo disponibili" IsChecked="{Binding Disponibili, Mode=TwoWay}" Margin="0,10" />
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Aggiorna" Command="{Binding Aggiorna}" Padding="12,6" />
+                <Button Content="Azzera" Command="{Binding Azzera}" Padding="12,6" Margin="10,0" />
+            </StackPanel>
+            <TextBlock Text="{Binding Stato}" Margin="0,12" TextWrapping="Wrap" />
+            <TextBlock Text="{Binding Totale}" FontSize="20" FontWeight="Bold" />
+            <TextBlock Text="{Binding Righe}" FontSize="17" Margin="0,15" TextWrapping="Wrap" />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

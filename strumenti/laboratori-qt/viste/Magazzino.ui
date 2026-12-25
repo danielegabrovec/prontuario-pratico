@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Magazzino</class>
+ <widget class="QWidget" name="Magazzino">
+  <property name="windowTitle"><string>Atlante · Magazzino</string></property>
+  <property name="styleSheet"><string>
+QWidget { background: #f0f5fa; color: #172f49; font-size: 15px; }
+QLineEdit, QListWidget { background: white; border: 1px solid #97aabd; border-radius: 5px; padding: 8px; }
+QListWidget::item { padding: 7px; }
+QPushButton { background: #214663; color: white; border: 2px solid transparent; border-radius: 6px; padding: 8px; }
+QPushButton#aggiungi { background: #006755; }
+QPushButton#elimina { background: #963045; }
+QPushButton:focus, QLineEdit:focus { border: 2px solid #e29b19; }
+QPushButton:hover { background: #28618c; }
+QLabel#totale { font-size: 22px; font-weight: bold; padding: 8px; }
+QLabel#esito { color: #124e48; padding: 6px; }
+  </string></property>
+  <layout class="QGridLayout" name="griglia">
+   <item row="0" column="0" colspan="5"><widget class="QLabel" name="totale"/></item>
+   <item row="1" column="0" colspan="5"><widget class="QLineEdit" name="ricerca">
+    <property name="placeholderText"><string>Cerca per nome e usa Apri su un solo risultato</string></property>
+    <property name="accessibleName"><string>Cerca per nome e usa Apri su un solo risultato</string></property>
+   </widget></item>
+   <item row="2" column="0"><widget class="QPushButton" name="cerca">
+    <property name="text"><string>Cerca</string></property>
+   </widget></item>
+   <item row="2" column="1"><widget class="QPushButton" name="apri">
+    <property name="text"><string>Apri</string></property>
+   </widget></item>
+   <item row="2" column="2"><widget class="QPushButton" name="esauriti">
+    <property name="text"><string>Esauriti</string></property>
+   </widget></item>
+   <item row="2" column="3"><widget class="QPushButton" name="ordina">
+    <property name="text"><string>Ordina</string></property>
+   </widget></item>
+   <item row="2" column="4"><widget class="QPushButton" name="tutti">
+    <property name="text"><string>Tutti</string></property>
+   </widget></item>
+   <item row="3" column="0" colspan="5"><widget class="QListWidget" name="elenco">
+    <property name="selectionMode"><enum>QAbstractItemView::NoSelection</enum></property>
+   </widget></item>
+   <item row="4" column="0" colspan="5"><widget class="QLabel" name="guida">
+    <property name="text"><string>Prodotto   /   Nome, pezzi e prezzo unitario</string></property>
+   </widget></item>
+   <item row="5" column="0" colspan="5"><widget class="QLineEdit" name="nome">
+    <property name="placeholderText"><string>Nome del prodotto</string></property>
+    <property name="accessibleName"><string>Nome del prodotto</string></property>
+   </widget></item>
+   <item row="6" column="0" colspan="5"><widget class="QLineEdit" name="pezzi">
+    <property name="placeholderText"><string>Pezzi</string></property>
+    <property name="accessibleName"><string>Pezzi</string></property>
+   </widget></item>
+   <item row="7" column="0" colspan="5"><widget class="QLineEdit" name="prezzo">
+    <property name="placeholderText"><string>Prezzo unitario in euro, es. 2,50</string></property>
+    <property name="accessibleName"><string>Prezzo unitario in euro, es. 2,50</string></property>
+   </widget></item>
+   <item row="8" column="0"><widget class="QPushButton" name="aggiungi">
+    <property name="text"><string>Aggiungi</string></property>
+   </widget></item>
+   <item row="8" column="1"><widget class="QPushButton" name="modifica">
+    <property name="text"><string>Modifica</string></property>
+   </widget></item>
+   <item row="8" column="2"><widget class="QPushButton" name="preleva">
+    <property name="text"><string>Preleva</string></property>
+   </widget></item>
+   <item row="8" column="3"><widget class="QPushButton" name="elimina">
+    <property name="text"><string>Elimina</string></property>
+   </widget></item>
+   <item row="8" column="4"><widget class="QPushButton" name="annulla">
+    <property name="text"><string>Annulla</string></property>
+   </widget></item>
+   <item row="9" column="0" colspan="5"><widget class="QLabel" name="esito"/></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

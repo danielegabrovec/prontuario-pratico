@@ -1,0 +1,107 @@
+{
+  "laravel.servizi-connessione": {
+    "impronta": "e39031202a473e3c5eb4a67561a3eb40eca768b5ec575e10e6d96301f46d8721",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-modello": {
+    "impronta": "be75f6087482da4464c4d70a6880166db32d0a17a63100b10ba2a38e8e991392",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-rotte": {
+    "impronta": "647089a0e91a4cae146c62fd8d67264e4bebca9f8b2ee4fa4a4298fbfdd1f457",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-accesso": {
+    "impronta": "6c6d6a49ab3b07a1c0221076371e5ee941b961bdd06503fe6cf0b93425c41c46",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-filtro": {
+    "impronta": "d9fcb56738aa089f4226a6dd1114ca8a74f30b54db27b2a0e4973d0e38c25ac4",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-lettura": {
+    "impronta": "c2862c3541bbbcbbde0e0339a840fe83284878da7c048664f1ab9c192fe0d4f2",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-creazione": {
+    "impronta": "820e75d4fbeb7bb24d4cf85e3660db6ad1e553900fdc54fd9335c9959427531f",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-modifica": {
+    "impronta": "bec5f48d91ba0d1345487504472146fb16fca02861fd39cb58cc169d077babd5",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-elimina": {
+    "impronta": "a1c28dd3778ca329f831de8d6cba2d416a43b3794c0df870c5a43f5d6d66a0da",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-risposta": {
+    "impronta": "78251ae681b127ab224b068457113b7ac8281568db11597f69a251d8ed1e4ebd",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-valida-php": {
+    "impronta": "1a39ae09f250a91746e1ec4aaebdd7fe56b44ffb634357b5a89076679ab741bb",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-token-php": {
+    "impronta": "406288a46c80eb8fe4add8f79f3c45dcc93af23fffe1968f8396a548d413201b",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-query-php": {
+    "impronta": "2ddaa9bc64dde3f362b2239785c04a7daa278e2c4417b319b1ce56dc14fdc07a",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-normalizza-php": {
+    "impronta": "c682a3576a4dac6e90ebd25f799bca0eb2c80bc1c99064869cd6136f3659974f",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "laravel.servizi-distanza-php": {
+    "impronta": "694a2386d1c7908e049cef9d62cb272a626ae6b97c0b0c95e7dcce41a06466d1",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  }
+}

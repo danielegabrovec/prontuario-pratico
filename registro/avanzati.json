@@ -1,0 +1,1331 @@
+{
+  "fastapi.crud-autorizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "autorizza",
+    "file": "python/api.py",
+    "da": 13,
+    "a": 23
+  },
+  "fastapi.crud-valida": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "valida",
+    "file": "python/api.py",
+    "da": 27,
+    "a": 40
+  },
+  "fastapi.crud-crea": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "crea",
+    "file": "python/api.py",
+    "da": 84,
+    "a": 89
+  },
+  "fastapi.crud-leggi": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "leggi",
+    "file": "python/api.py",
+    "da": 76,
+    "a": 81
+  },
+  "fastapi.crud-etag": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "etag",
+    "file": "python/api.py",
+    "da": 62,
+    "a": 63
+  },
+  "fastapi.crud-condizione": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "condizione",
+    "file": "python/api.py",
+    "da": 53,
+    "a": 59
+  },
+  "fastapi.crud-modifica": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "modifica",
+    "file": "python/api.py",
+    "da": 92,
+    "a": 99
+  },
+  "fastapi.crud-elimina": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "elimina",
+    "file": "python/api.py",
+    "da": 102,
+    "a": 106
+  },
+  "fastapi.crud-filtri": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "filtri",
+    "file": "python/api.py",
+    "da": 66,
+    "a": 73
+  },
+  "fastapi.crud-normalizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "normalizza",
+    "file": "python/ricerche.py",
+    "da": 6,
+    "a": 8
+  },
+  "fastapi.crud-distanza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "distanza",
+    "file": "python/ricerche.py",
+    "da": 11,
+    "a": 18
+  },
+  "fastapi.crud-cerca": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "cerca",
+    "file": "python/ricerche.py",
+    "da": 24,
+    "a": 38
+  },
+  "fastapi.crud-sql": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "sql",
+    "file": "python/deposito.py",
+    "da": 22,
+    "a": 32
+  },
+  "fastapi.crud-mongo": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "mongo",
+    "file": "python/deposito.py",
+    "da": 44,
+    "a": 57
+  },
+  "fastapi.crud-redis": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "redis",
+    "file": "python/deposito.py",
+    "da": 60,
+    "a": 72
+  },
+  "fastapi.crud-supabase": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "supabase",
+    "file": "python/deposito.py",
+    "da": 75,
+    "a": 87
+  },
+  "node.crud-autorizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "autorizza",
+    "file": "node/api.ts",
+    "da": 35,
+    "a": 44
+  },
+  "node.crud-valida": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "valida",
+    "file": "node/api.ts",
+    "da": 17,
+    "a": 26
+  },
+  "node.crud-crea": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "crea",
+    "file": "node/api.ts",
+    "da": 55,
+    "a": 58
+  },
+  "node.crud-leggi": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "leggi",
+    "file": "node/api.ts",
+    "da": 49,
+    "a": 54
+  },
+  "node.crud-etag": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "etag",
+    "file": "node/api.ts",
+    "da": 38,
+    "a": 41
+  },
+  "node.crud-condizione": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "condizione",
+    "file": "node/api.ts",
+    "da": 28,
+    "a": 33
+  },
+  "node.crud-modifica": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "modifica",
+    "file": "node/api.ts",
+    "da": 59,
+    "a": 63
+  },
+  "node.crud-elimina": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "elimina",
+    "file": "node/api.ts",
+    "da": 64,
+    "a": 67
+  },
+  "node.crud-filtri": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "filtri",
+    "file": "node/ricerca.ts",
+    "da": 22,
+    "a": 32
+  },
+  "node.crud-normalizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "normalizza",
+    "file": "node/ricerca.ts",
+    "da": 7,
+    "a": 9
+  },
+  "node.crud-distanza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "distanza",
+    "file": "node/ricerca.ts",
+    "da": 11,
+    "a": 20
+  },
+  "node.crud-cerca": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "cerca",
+    "file": "node/ricerca.ts",
+    "da": 33,
+    "a": 41
+  },
+  "node.crud-sql": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "sql",
+    "file": "node/deposito.js",
+    "da": 14,
+    "a": 24
+  },
+  "node.crud-mongo": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "mongo",
+    "file": "node/deposito.js",
+    "da": 61,
+    "a": 71
+  },
+  "node.crud-redis": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "redis",
+    "file": "node/deposito.js",
+    "da": 75,
+    "a": 88
+  },
+  "node.crud-supabase": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "supabase",
+    "file": "node/deposito.js",
+    "da": 93,
+    "a": 107
+  },
+  "aspnet.crud-autorizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "autorizza",
+    "file": "csharp/Program.cs",
+    "da": 18,
+    "a": 25
+  },
+  "aspnet.crud-valida": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "valida",
+    "file": "csharp/Program.cs",
+    "da": 64,
+    "a": 78
+  },
+  "aspnet.crud-crea": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "crea",
+    "file": "csharp/Program.cs",
+    "da": 42,
+    "a": 46
+  },
+  "aspnet.crud-leggi": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "leggi",
+    "file": "csharp/Program.cs",
+    "da": 39,
+    "a": 40
+  },
+  "aspnet.crud-etag": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "etag",
+    "file": "csharp/Program.cs",
+    "da": 27,
+    "a": 32
+  },
+  "aspnet.crud-condizione": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "condizione",
+    "file": "csharp/Program.cs",
+    "da": 48,
+    "a": 52
+  },
+  "aspnet.crud-modifica": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "modifica",
+    "file": "csharp/Program.cs",
+    "da": 55,
+    "a": 59
+  },
+  "aspnet.crud-elimina": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "elimina",
+    "file": "csharp/Program.cs",
+    "da": 48,
+    "a": 54
+  },
+  "aspnet.crud-filtri": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "filtri",
+    "file": "csharp/Ricerca.cs",
+    "da": 6,
+    "a": 15
+  },
+  "aspnet.crud-normalizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "normalizza",
+    "file": "csharp/Ricerca.cs",
+    "da": 17,
+    "a": 18
+  },
+  "aspnet.crud-distanza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "distanza",
+    "file": "csharp/Ricerca.cs",
+    "da": 20,
+    "a": 34
+  },
+  "aspnet.crud-cerca": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "cerca",
+    "file": "csharp/Ricerca.cs",
+    "da": 36,
+    "a": 45
+  },
+  "aspnet.crud-sql": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "sql",
+    "file": "csharp/Deposito.cs",
+    "da": 64,
+    "a": 75
+  },
+  "aspnet.crud-mongo": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "mongo",
+    "file": "csharp/Deposito.cs",
+    "da": 106,
+    "a": 118
+  },
+  "aspnet.crud-redis": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "redis",
+    "file": "csharp/Deposito.cs",
+    "da": 125,
+    "a": 137
+  },
+  "aspnet.crud-supabase": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "supabase",
+    "file": "csharp/Deposito.cs",
+    "da": 148,
+    "a": 160
+  },
+  "axum.crud-autorizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "autorizza",
+    "file": "rust/src/main.rs",
+    "da": 98,
+    "a": 105
+  },
+  "axum.crud-valida": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "valida",
+    "file": "rust/src/main.rs",
+    "da": 16,
+    "a": 30
+  },
+  "axum.crud-crea": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "crea",
+    "file": "rust/src/main.rs",
+    "da": 77,
+    "a": 82
+  },
+  "axum.crud-leggi": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "leggi",
+    "file": "rust/src/main.rs",
+    "da": 71,
+    "a": 75
+  },
+  "axum.crud-etag": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "etag",
+    "file": "rust/src/main.rs",
+    "da": 60,
+    "a": 62
+  },
+  "axum.crud-condizione": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "condizione",
+    "file": "rust/src/main.rs",
+    "da": 52,
+    "a": 58
+  },
+  "axum.crud-modifica": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "modifica",
+    "file": "rust/src/main.rs",
+    "da": 84,
+    "a": 90
+  },
+  "axum.crud-elimina": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "elimina",
+    "file": "rust/src/main.rs",
+    "da": 92,
+    "a": 96
+  },
+  "axum.crud-filtri": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "filtri",
+    "file": "rust/src/ricerca.rs",
+    "da": 28,
+    "a": 35
+  },
+  "axum.crud-normalizza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "normalizza",
+    "file": "rust/src/ricerca.rs",
+    "da": 11,
+    "a": 13
+  },
+  "axum.crud-distanza": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "distanza",
+    "file": "rust/src/ricerca.rs",
+    "da": 15,
+    "a": 26
+  },
+  "axum.crud-cerca": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "cerca",
+    "file": "rust/src/ricerca.rs",
+    "da": 36,
+    "a": 49
+  },
+  "axum.crud-sql": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "sql",
+    "file": "rust/src/sql.rs",
+    "da": 35,
+    "a": 49
+  },
+  "axum.crud-mongo": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "mongo",
+    "file": "rust/src/altri.rs",
+    "da": 23,
+    "a": 35
+  },
+  "axum.crud-redis": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "redis",
+    "file": "rust/src/altri.rs",
+    "da": 51,
+    "a": 63
+  },
+  "axum.crud-supabase": {
+    "via": "api",
+    "db": "dbcodice",
+    "k": "supabase",
+    "file": "rust/src/altri.rs",
+    "da": 71,
+    "a": 83
+  },
+  "sqlalchemy.crud-apri": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "orm/sqlalchemy_demo.py",
+    "da": 33,
+    "a": 37,
+    "api": "sqlalchemy.create_engine"
+  },
+  "sqlalchemy.crud-crea": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "orm/sqlalchemy_demo.py",
+    "da": 39,
+    "a": 40,
+    "api": "sqlalchemy.orm.Session.add"
+  },
+  "sqlalchemy.crud-leggi": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "leggi",
+    "file": "orm/sqlalchemy_demo.py",
+    "da": 41,
+    "a": 44,
+    "api": "sqlalchemy.orm.Session.scalars"
+  },
+  "sqlalchemy.crud-modifica": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "modifica",
+    "file": "orm/sqlalchemy_demo.py",
+    "da": 45,
+    "a": 47,
+    "api": "sqlalchemy.orm.Session.execute"
+  },
+  "sqlalchemy.crud-annulla": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "annulla",
+    "file": "orm/sqlalchemy_demo.py",
+    "da": 48,
+    "a": 53,
+    "api": "sqlalchemy.orm.Session.begin_nested"
+  },
+  "sqlalchemy.crud-elimina": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "elimina",
+    "file": "orm/sqlalchemy_demo.py",
+    "da": 54,
+    "a": 60,
+    "api": "sqlalchemy.orm.Session.get"
+  },
+  "efcore.crud-apri": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "csharp/ProvaEf.cs",
+    "da": 6,
+    "a": 14
+  },
+  "efcore.crud-crea": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "csharp/ProvaEf.cs",
+    "da": 30,
+    "a": 34,
+    "api": "Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync"
+  },
+  "efcore.crud-leggi": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "leggi",
+    "file": "csharp/ProvaEf.cs",
+    "da": 35,
+    "a": 36,
+    "api": "Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.SingleAsync``1"
+  },
+  "efcore.crud-modifica": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "modifica",
+    "file": "csharp/ProvaEf.cs",
+    "da": 37,
+    "a": 41,
+    "api": "Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException"
+  },
+  "efcore.crud-annulla": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "annulla",
+    "file": "csharp/ProvaEf.cs",
+    "da": 42,
+    "a": 48,
+    "api": "Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade.BeginTransactionAsync"
+  },
+  "efcore.crud-elimina": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "elimina",
+    "file": "csharp/ProvaEf.cs",
+    "da": 49,
+    "a": 52,
+    "api": "Microsoft.EntityFrameworkCore.DbContext.Remove"
+  },
+  "prisma.crud-apri": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "orm/prisma.ts",
+    "da": 1,
+    "a": 8
+  },
+  "prisma.crud-crea": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "orm/prisma.ts",
+    "da": 10,
+    "a": 10,
+    "api": "Articolo.create"
+  },
+  "prisma.crud-leggi": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "leggi",
+    "file": "orm/prisma.ts",
+    "da": 11,
+    "a": 12,
+    "api": "Articolo.findUniqueOrThrow"
+  },
+  "prisma.crud-modifica": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "modifica",
+    "file": "orm/prisma.ts",
+    "da": 13,
+    "a": 17,
+    "api": "Articolo.updateMany"
+  },
+  "prisma.crud-annulla": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "annulla",
+    "file": "orm/prisma.ts",
+    "da": 18,
+    "a": 22,
+    "api": "Articolo.findUniqueOrThrow"
+  },
+  "prisma.crud-elimina": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "elimina",
+    "file": "orm/prisma.ts",
+    "da": 23,
+    "a": 26,
+    "api": "Articolo.deleteMany"
+  },
+  "drizzle.crud-apri": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "orm/drizzle.ts",
+    "da": 8,
+    "a": 16
+  },
+  "drizzle.crud-crea": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "orm/drizzle.ts",
+    "da": 18,
+    "a": 20,
+    "api": "BaseSQLiteDatabase.insert"
+  },
+  "drizzle.crud-leggi": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "leggi",
+    "file": "orm/drizzle.ts",
+    "da": 21,
+    "a": 22,
+    "api": "BaseSQLiteDatabase.select"
+  },
+  "drizzle.crud-modifica": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "modifica",
+    "file": "orm/drizzle.ts",
+    "da": 23,
+    "a": 26,
+    "api": "BaseSQLiteDatabase.update"
+  },
+  "drizzle.crud-annulla": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "annulla",
+    "file": "orm/drizzle.ts",
+    "da": 27,
+    "a": 31,
+    "api": "BaseSQLiteDatabase.transaction"
+  },
+  "drizzle.crud-elimina": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "elimina",
+    "file": "orm/drizzle.ts",
+    "da": 32,
+    "a": 36,
+    "api": "BaseSQLiteDatabase.delete"
+  },
+  "diesel.crud-apri": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "orm/diesel/src/main.rs",
+    "da": 16,
+    "a": 21
+  },
+  "diesel.crud-crea": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "orm/diesel/src/main.rs",
+    "da": 22,
+    "a": 24,
+    "api": "diesel::insert_into"
+  },
+  "diesel.crud-leggi": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "leggi",
+    "file": "orm/diesel/src/main.rs",
+    "da": 25,
+    "a": 26,
+    "api": "diesel::prelude::RunQueryDsl::first"
+  },
+  "diesel.crud-modifica": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "modifica",
+    "file": "orm/diesel/src/main.rs",
+    "da": 27,
+    "a": 30,
+    "api": "diesel::update"
+  },
+  "diesel.crud-annulla": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "annulla",
+    "file": "orm/diesel/src/main.rs",
+    "da": 32,
+    "a": 37,
+    "api": "diesel::connection::Connection::transaction"
+  },
+  "diesel.crud-elimina": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "elimina",
+    "file": "orm/diesel/src/main.rs",
+    "da": 38,
+    "a": 41,
+    "api": "diesel::delete"
+  },
+  "sqlx.crud-apri": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "rust/src/sql.rs",
+    "da": 4,
+    "a": 18,
+    "api": "sqlx::Connection::connect"
+  },
+  "sqlx.crud-crea": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "rust/src/sql.rs",
+    "da": 35,
+    "a": 39,
+    "api": "sqlx::query::Query::bind"
+  },
+  "sqlx.crud-leggi": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "leggi",
+    "file": "rust/src/sql.rs",
+    "da": 21,
+    "a": 29,
+    "api": "sqlx::query_as"
+  },
+  "sqlx.crud-modifica": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "modifica",
+    "file": "rust/src/esercizio.rs",
+    "da": 10,
+    "a": 13,
+    "api": "sqlx::query"
+  },
+  "sqlx.crud-annulla": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "annulla",
+    "file": "rust/src/esercizio.rs",
+    "da": 15,
+    "a": 21,
+    "api": "sqlx::Transaction::rollback"
+  },
+  "sqlx.crud-elimina": {
+    "via": "orm",
+    "db": "sqlite",
+    "k": "elimina",
+    "file": "rust/src/esercizio.rs",
+    "da": 22,
+    "a": 24,
+    "api": "sqlx::query"
+  },
+  "sqlite.crud-reparto": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "reparto",
+    "file": "schema/01-base.sql",
+    "da": 2,
+    "a": 7
+  },
+  "sqlite.crud-relazione": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "relazione",
+    "file": "schema/01-base.sql",
+    "da": 8,
+    "a": 14
+  },
+  "sqlite.crud-campione": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "campione",
+    "file": "schema/01-base.sql",
+    "da": 15,
+    "a": 18
+  },
+  "sqlite.crud-migrazione": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "migrazione",
+    "file": "schema/02-versioni.sql",
+    "da": 2,
+    "a": 5
+  },
+  "sqlite.crud-movimenti": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "movimenti",
+    "file": "schema/02-versioni.sql",
+    "da": 6,
+    "a": 12
+  },
+  "sqlite.crud-apri": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "apri",
+    "file": "python/manutenzione.py",
+    "da": 11,
+    "a": 15
+  },
+  "sqlite.crud-ordine": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "ordine",
+    "file": "python/manutenzione.py",
+    "da": 18,
+    "a": 28
+  },
+  "sqlite.crud-crea": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "python/manutenzione.py",
+    "da": 31,
+    "a": 37
+  },
+  "sqlite.crud-scarico": {
+    "via": "schema",
+    "db": "sqlite",
+    "k": "scarico",
+    "file": "python/manutenzione.py",
+    "da": 67,
+    "a": 76
+  },
+  "sqlite.crud-fts": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "fts",
+    "file": "schema/02-versioni.sql",
+    "da": 13,
+    "a": 15
+  },
+  "sqlite.crud-sincronizza": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "sincronizza",
+    "file": "schema/02-versioni.sql",
+    "da": 17,
+    "a": 22
+  },
+  "sqlite.crud-rinomina": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "rinomina",
+    "file": "schema/02-versioni.sql",
+    "da": 23,
+    "a": 28
+  },
+  "sqlite.crud-bm25": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "bm25",
+    "file": "python/ricerche.py",
+    "da": 41,
+    "a": 51
+  },
+  "sqlite.crud-dinamica": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "dinamica",
+    "file": "python/ricerche.py",
+    "da": 54,
+    "a": 66
+  },
+  "sqlite.crud-campioni": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "campioni",
+    "file": "prove/misura.py",
+    "da": 14,
+    "a": 24
+  },
+  "sqlite.crud-confronto": {
+    "via": "ricerca",
+    "db": "sqlite",
+    "k": "confronto",
+    "file": "prove/misura.py",
+    "da": 32,
+    "a": 43
+  },
+  "sqlite.crud-verifica": {
+    "via": "backup",
+    "db": "sqlite",
+    "k": "verifica",
+    "file": "python/manutenzione.py",
+    "da": 40,
+    "a": 48
+  },
+  "sqlite.crud-copia": {
+    "via": "backup",
+    "db": "sqlite",
+    "k": "copia",
+    "file": "python/manutenzione.py",
+    "da": 55,
+    "a": 64,
+    "api": "sqlite3.Connection.backup"
+  },
+  "sqlite.crud-ripristina": {
+    "via": "backup",
+    "db": "sqlite",
+    "k": "ripristina",
+    "file": "python/manutenzione.py",
+    "da": 79,
+    "a": 93
+  },
+  "sqlite.crud-esporta": {
+    "via": "backup",
+    "db": "dbcodice",
+    "k": "esporta",
+    "file": "python/portabile.py",
+    "da": 14,
+    "a": 21
+  },
+  "sqlite.crud-convalida": {
+    "via": "backup",
+    "db": "dbcodice",
+    "k": "convalida",
+    "file": "python/portabile.py",
+    "da": 24,
+    "a": 38
+  },
+  "sqlite.crud-formato": {
+    "via": "backup",
+    "db": "dbcodice",
+    "k": "formato",
+    "file": "python/portabile.py",
+    "da": 41,
+    "a": 48
+  },
+  "sqlite.crud-importa": {
+    "via": "backup",
+    "db": "dbcodice",
+    "k": "importa",
+    "file": "python/portabile.py",
+    "da": 49,
+    "a": 59
+  },
+  "sqlite.crud-atteso": {
+    "via": "backup",
+    "db": "dbcodice",
+    "k": "atteso",
+    "file": "python/portabile.py",
+    "da": 63,
+    "a": 71
+  },
+  "pg.crud-dump": {
+    "via": "backup",
+    "db": "pg",
+    "k": "dump",
+    "file": "python/copie_server.py",
+    "da": 23,
+    "a": 30
+  },
+  "pg.crud-processo": {
+    "via": "backup",
+    "db": "pg",
+    "k": "processo",
+    "file": "python/copie_server.py",
+    "da": 16,
+    "a": 20
+  },
+  "pg.crud-verifica": {
+    "via": "backup",
+    "db": "pg",
+    "k": "verifica",
+    "file": "python/copie_server.py",
+    "da": 73,
+    "a": 83
+  },
+  "mysql.crud-accesso": {
+    "via": "backup",
+    "db": "mysql",
+    "k": "accesso",
+    "file": "python/copie_server.py",
+    "da": 33,
+    "a": 44
+  },
+  "mysql.crud-dump": {
+    "via": "backup",
+    "db": "mysql",
+    "k": "dump",
+    "file": "python/copie_server.py",
+    "da": 45,
+    "a": 50
+  },
+  "mysql.crud-destinazione": {
+    "via": "backup",
+    "db": "mysql",
+    "k": "destinazione",
+    "file": "python/copie_server.py",
+    "da": 64,
+    "a": 72
+  },
+  "supabase.crud-ruoli": {
+    "via": "schema",
+    "db": "supabase",
+    "k": "ruoli",
+    "file": "schema/postgrest.sql",
+    "da": 2,
+    "a": 7
+  },
+  "supabase.crud-proprietario": {
+    "via": "schema",
+    "db": "supabase",
+    "k": "proprietario",
+    "file": "schema/postgrest.sql",
+    "da": 9,
+    "a": 17
+  },
+  "supabase.crud-policy": {
+    "via": "schema",
+    "db": "supabase",
+    "k": "policy",
+    "file": "schema/postgrest.sql",
+    "da": 19,
+    "a": 25
+  },
+  "dbcodice.crud-jscrea": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "jscrea",
+    "file": "orm/javascript.mjs",
+    "da": 5,
+    "a": 13
+  },
+  "dbcodice.crud-jscambia": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "jscambia",
+    "file": "orm/javascript.mjs",
+    "da": 14,
+    "a": 16
+  },
+  "dbcodice.crud-jsannulla": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "jsannulla",
+    "file": "orm/javascript.mjs",
+    "da": 18,
+    "a": 28
+  },
+  "dbcodice.crud-jselimina": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "jselimina",
+    "file": "orm/javascript.mjs",
+    "da": 29,
+    "a": 33
+  },
+  "dbcodice.crud-tsleggi": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "tsleggi",
+    "file": "node/crud.ts",
+    "da": 6,
+    "a": 14
+  },
+  "dbcodice.crud-tsscrivi": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "tsscrivi",
+    "file": "node/crud.ts",
+    "da": 15,
+    "a": 20
+  },
+  "dbcodice.crud-qtparametri": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "qtparametri",
+    "file": "cpp/archivio.cpp",
+    "da": 9,
+    "a": 15
+  },
+  "dbcodice.crud-qtcrea": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "qtcrea",
+    "file": "cpp/archivio.cpp",
+    "da": 25,
+    "a": 34
+  },
+  "dbcodice.crud-qtrollback": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "qtrollback",
+    "file": "cpp/archivio.cpp",
+    "da": 36,
+    "a": 47
+  },
+  "dbcodice.crud-qtclient": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "qtclient",
+    "file": "cpp/http.cpp",
+    "da": 10,
+    "a": 24
+  },
+  "dbcodice.crud-qthttp": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "qthttp",
+    "file": "cpp/http.cpp",
+    "da": 67,
+    "a": 79
+  },
+  "dbcodice.crud-qtsupa": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "qtsupa",
+    "file": "cpp/http.cpp",
+    "da": 52,
+    "a": 65
+  },
+  "dbcodice.crud-cppredis": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "cppredis",
+    "file": "cpp/documenti.cpp",
+    "da": 33,
+    "a": 47
+  },
+  "dbcodice.crud-cppmongo": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "cppmongo",
+    "file": "cpp/documenti.cpp",
+    "da": 72,
+    "a": 84
+  },
+  "dbcodice.crud-cppmongocambia": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "cppmongocambia",
+    "file": "cpp/documenti.cpp",
+    "da": 85,
+    "a": 98
+  },
+  "dbcodice.crud-client": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "client",
+    "file": "prove/contratto.mjs",
+    "da": 3,
+    "a": 15
+  },
+  "dbcodice.crud-dati": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "dati",
+    "file": "prove/contratto.mjs",
+    "da": 37,
+    "a": 46
+  },
+  "dbcodice.crud-ricerca": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "ricerca",
+    "file": "prove/contratto.mjs",
+    "da": 47,
+    "a": 56
+  },
+  "dbcodice.crud-gara": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "gara",
+    "file": "prove/contratto.mjs",
+    "da": 57,
+    "a": 64
+  },
+  "dbcodice.crud-riuso": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "riuso",
+    "file": "prove/contratto.mjs",
+    "da": 65,
+    "a": 71
+  },
+  "dbcodice.crud-interoperabile": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "interoperabile",
+    "file": "prove/avvio.mjs",
+    "da": 49,
+    "a": 59
+  },
+  "dbcodice.crud-percorso": {
+    "via": "contratto",
+    "db": "dbcodice",
+    "k": "percorso",
+    "file": "prove/percorso.mjs",
+    "da": 24,
+    "a": 37
+  },
+  "dbcodice.crud-pg": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "pg",
+    "file": "node/deposito.js",
+    "da": 35,
+    "a": 43
+  },
+  "dbcodice.crud-mysql": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "mysql",
+    "file": "node/deposito.js",
+    "da": 44,
+    "a": 50
+  },
+  "dbcodice.crud-sqlserver": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "sqlserver",
+    "file": "node/deposito.js",
+    "da": 51,
+    "a": 59
+  },
+  "dbcodice.crud-rustriga": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "rustriga",
+    "file": "rust/src/odbc.rs",
+    "da": 16,
+    "a": 28
+  },
+  "dbcodice.crud-rustcomando": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "rustcomando",
+    "file": "rust/src/odbc.rs",
+    "da": 33,
+    "a": 47
+  },
+  "dbcodice.crud-csparametri": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "csparametri",
+    "file": "csharp/Deposito.cs",
+    "da": 76,
+    "a": 90
+  },
+  "dbcodice.crud-cschiusura": {
+    "via": "client",
+    "db": "dbcodice",
+    "k": "cschiusura",
+    "file": "csharp/Deposito.cs",
+    "da": 187,
+    "a": 192
+  }
+}

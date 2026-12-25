@@ -5884,5 +5884,249 @@
     "strumento": "Node 24.22.3",
     "adattatore": "js/1",
     "quando": "2026-12-05"
+  },
+  "js.scorta-nome": {
+    "impronta": "a8df887fd32957ed03e189f5ab910cd19b7776bad923e77eabb762f34b34a6a8",
+    "stato": "eseguito",
+    "uscita": "Quaderno, Penna, Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-filtra": {
+    "impronta": "87448f35897a84b11741ee44c6c46840d931480976db1e8bbf27945cd375595c",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-cerca": {
+    "impronta": "0cf7d8cf39d3d023c466290c1e18dfe27d236a8cd94731b606d6f39392cc82a3",
+    "stato": "eseguito",
+    "uscita": "assente",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-somma": {
+    "impronta": "541cfd31e80deba889fd3d06ecadd3e3325d1e238d5b5a421fab465a3735b036",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-quale": {
+    "impronta": "e1cb9b781db93dbad508dc45e5b70a9165e0d0553829cfa3000cda7446e5f49d",
+    "stato": "eseguito",
+    "uscita": "riordina",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-tutti": {
+    "impronta": "5f93480cc62a429fe191a5530e276bf7b372d221d153fa0b4a7a51110316f412",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-ordina": {
+    "impronta": "399cc667fc0cbd2348b8e475d9091e794eacec261596479c2cbf21a27bb957d6",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-indice": {
+    "impronta": "71a09a7ad71b9db06b609caea0ff987d4f315723bb82e8a69b6d8610359058d7",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-insieme": {
+    "impronta": "bdd7a264b6a3162856e92946f57b51677404bab310ccf57e51727c312250e281",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-copia": {
+    "impronta": "6ee5da9a03be1c9ef2ef5fdc2bdcde52fe6bb130b41b2b3f07615f2d180bf2af",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-gruppi": {
+    "impronta": "d86086951a37334656f2d7acb2879ee66cb71e1793f04a13743f6d250012b44f",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-massimo": {
+    "impronta": "90304af76186bb2083713fb84642eec6c0a2dc6c734470d1e5c67338c4e7620b",
+    "stato": "eseguito",
+    "uscita": "250",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-ultimo": {
+    "impronta": "8e5a2987f34b7951c9cef0abba3e6bbaa6a5b2e5d0805540f8a7df0c2498e90c",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-pagina": {
+    "impronta": "cefd0be65e1e9acdf5cd74cd35775058af997a1bfc106c8c00c74e2eac96c13c",
+    "stato": "eseguito",
+    "uscita": "Penna, Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-tabella": {
+    "impronta": "208c46616769e486bb36f27f74be5e678822a15d328b4a7db8d7985b8f8fc944",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-unisci": {
+    "impronta": "eac5f77417e73572f7e6d7e96d2a8232609fd1e004bd2ef2a734a454f75359dd",
+    "stato": "eseguito",
+    "uscita": "Quaderno / Penna / Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-promesse": {
+    "impronta": "889713d2c1f46bf9dc25be734a6b7efd05af0b05b8e1ac62f82d1b0208b0c1ce",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-esiti": {
+    "impronta": "1ef5e712e439d223d0c2760f40335e3406756f3622f8e6d46d2a6bdefc2c9e08",
+    "stato": "eseguito",
+    "uscita": "Quaderno, errore",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-parametri": {
+    "impronta": "52b7e57a454fe5f438b363dc48b770ad87100a0e8a7500f14e9ef2cf5d71d21a",
+    "stato": "eseguito",
+    "uscita": "q=penna+blu&minimo=2",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.scorta-centesimi": {
+    "impronta": "2ddb5a3230e1449d46ee395bf3ed63846001dd45db80e7c4acd6c7c735f93176",
+    "stato": "eseguito",
+    "uscita": "1240",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-fetch": {
+    "impronta": "cef9ec5eb41611935d8f2fd8b29cdc9304f568b6c366be13e9ae6c121689c17d",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-attesa": {
+    "impronta": "62ed8f3956bc6fc60abb4ba253e3fac987c372ce257e305968b8d4244712a02d",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-bozza": {
+    "impronta": "c7546b2a20e7d395a24e4b5e564b6abee5692f146a74dbe3c724a8453d0bfff8",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-conferma": {
+    "impronta": "a3ab7b3d23e51c3c7da55ad241f3efd1f89b1797fa625b84a812669d93cb8a73",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-tabella": {
+    "impronta": "c03ff345e862e6377ff4617b329a5bf3e5a617849051d4d3d9fd8c95d9f15618",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-dettaglio": {
+    "impronta": "7c336e84a91644190aab0f5316453382487f5acbb90f622883708e0022bc356d",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-cursore": {
+    "impronta": "fc812bcb495ffa315154d30489ec50664d8f2e4f51671354eac018cce7bf9e1a",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-centesimi": {
+    "impronta": "f7510c631a9177f6045d885556d96268266a7e4f9bc37743559e927634826322",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-aggiorna": {
+    "impronta": "eb94e47fce6424b81a5bd7c0e352fb39377391f44bff07be13950973a1fd7552",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-salva": {
+    "impronta": "d15cdca68c57015dfcdd6725d1bb2ea08d63426f288f44b8266ec1bed6e9104f",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-elimina": {
+    "impronta": "5d50cf602f7ff61599a713e347729cf05c28e311485bf75eb3764d8dfd0c6f68",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "js.servizi-filtri": {
+    "impronta": "27737956f02a06fea1de12507e8677f47f0a870fc4fd7b586a4a5681be5ec637",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
   }
 }

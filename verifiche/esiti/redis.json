@@ -47,5 +47,103 @@
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
+  },
+  "redis.arch-crea": {
+    "impronta": "617a2e1e0eb85e66b4a384feecc44eb401370029c9044d6df360ab4f389c69d7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-inserisci": {
+    "impronta": "e48ad97abba46b450959bd3fe4884392ef1e6297d67a2689a032477c33c041fe",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-cerca": {
+    "impronta": "0b63649a0fe066c07b3aa20d07ceefa2ba1957453ef0a48f4d92431aae5e5f0c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-prefisso": {
+    "impronta": "6da43033bbd2a9abaa97d05567f8dc28b676456263b321ca8e95274c14e57a7d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-pagina": {
+    "impronta": "592e86ea011ed459c8d587d599315f6b83f2a15b82fe87695a5806e47b617e80",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-intervallo": {
+    "impronta": "0988ea245672f347ed096d4d59c6b0e0afd4797bb595ea0a84aa5c1e54ef8b92",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-testo": {
+    "impronta": "e44c227b636a363fa8a9c2a9e59fcd30a66732c2ee0f27af2d1e782b1a5420e6",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-gruppo": {
+    "impronta": "be0e5a0c5deda249df1313244da2e1b8f887c97b07a435435f19b9289ab0670e",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-totale": {
+    "impronta": "b6b90aa9b5709f5daebf0a331d066e73a763beadce22aab834845c7c5f7b3ec3",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-preleva": {
+    "impronta": "e001b1c273d5f3afa4e22a19316b55e9338795643a74cd6db0ef618ed5db7f8a",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-memoria": {
+    "impronta": "fe00bf9948b81441a42cd947d6af41d4b4c6114f2a708d3caa550c713adb824e",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-messaggio": {
+    "impronta": "17bf3edd8de6e662d92ab29bf0394ae46e4117f4cb310a95565179ecc53fe909",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-esauriti": {
+    "impronta": "e6a7ee43c44d05c8af4d1afa432b653233b5279b746a4919f3b1e805ad5e1983",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "redis.arch-inventario": {
+    "impronta": "3ca85d4c09ec13d002986594646b65fbb4bf42d8cfe629180738d9a091bd6beb",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
   }
 }

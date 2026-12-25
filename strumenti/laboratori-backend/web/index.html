@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventario · Prontuario Pratico</title>
+  <link rel="stylesheet" href="/stile.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<main>
+  <header><div><small>PRONTUARIO PRATICO / API</small><h1>Inventario</h1></div><b id="server">__SERVIZIO__</b></header>
+  <fieldset id="comandi" disabled>
+    <legend>Archivio di esercizio · SQLite</legend>
+    <form id="filtri">
+      <label>Nome prodotto<input name="q" type="search" maxlength="80" placeholder="Prova PEN"></label>
+      <label>Ricerca<select name="modo">
+        <option value="prefisso">Inizia con</option><option value="contiene">Contiene</option>
+        <option value="parole">Tutte le parole</option><option value="simile">Simile</option>
+      </select></label>
+      <label>Pezzi da<input name="minimo" type="number" min="0" max="1000000" value="0" required></label>
+      <label>Fino a<input name="massimo" type="number" min="0" max="1000000" value="1000000" required></label>
+      <button>Cerca</button>
+    </form>
+    <div class="pannelli">
+      <section>
+        <div class="riga"><h2>Prodotti</h2><button id="nuovo">Nuovo</button></div>
+        <table>
+          <thead><tr><th>Nome</th><th>Pezzi</th><th>Prezzo</th></tr></thead>
+          <tbody id="elenco"></tbody>
+        </table>
+        <div class="riga"><button id="prima">Prima pagina</button><button id="avanti">Successiva</button></div>
+      </section>
+      <form id="editor">
+        <h2 id="titolo">Modifica</h2>
+        <label>Codice<input id="id" type="number" min="1" max="2147483647" required></label>
+        <label>Nome<input id="nome" maxlength="80" required></label>
+        <label>Pezzi<input id="pezzi" type="number" min="0" max="1000000" required></label>
+        <label>Euro<input id="euro" inputmode="decimal" required></label>
+        <div class="riga"><button id="salva">Salva</button><button type="button" id="rileggi">Rileggi</button>
+          <button type="button" id="elimina">Elimina</button></div>
+      </form>
+    </div>
+  </fieldset>
+  <p role="status" id="stato">Caricamento…</p>
+  <details><summary>Scambio HTTP</summary><pre id="log"></pre></details>
+</main>
+</body></html>

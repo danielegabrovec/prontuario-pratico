@@ -1,0 +1,119 @@
+{
+  "firma": "920d39b6c5448e578e1487d43f292e266aea4ec8b127feb0f5345129569c8646",
+  "rapporto": {
+    "sqlite": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true
+    },
+    "pg": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true,
+      "dump": true
+    },
+    "mysql": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true,
+      "dump": true
+    },
+    "sqlserver": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true
+    },
+    "mongo": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true
+    },
+    "redis": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true
+    },
+    "supabase": {
+      "py": 30,
+      "node": 30,
+      "cs": 30,
+      "rust": 30,
+      "incrocate": 6,
+      "qtHttp": 6,
+      "ripristino": true,
+      "qtDiretto": true,
+      "typescript": true,
+      "isolamento": true
+    }
+  },
+  "orm": [
+    "SQLAlchemy OK",
+    "JavaScript OK",
+    "TypeScript OK",
+    "Drizzle OK",
+    "Prisma OK",
+    "EF Core OK",
+    "SQLx OK",
+    "Diesel OK",
+    "C++ OK"
+  ],
+  "manutenzione": "Migrazione, FTS5, filtri, backup e ripristino OK",
+  "misure": {
+    "righe": 20000,
+    "scansione": {
+      "mediana": 0.4843,
+      "p95": 0.5687
+    },
+    "indice": {
+      "mediana": 0.0072,
+      "p95": 0.0074
+    },
+    "fts": {
+      "mediana": 0.0342,
+      "p95": 0.0349
+    }
+  },
+  "esempio": [
+    "Creato Penna blu · 4 pezzi",
+    "Modificato 3 pezzi",
+    "Versione precedente rifiutata 412",
+    "Ricerca simile Penna",
+    "Cancellazione verificata"
+  ]
+}

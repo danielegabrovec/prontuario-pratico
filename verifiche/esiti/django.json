@@ -1,0 +1,72 @@
+{
+  "django.servizi-connessione": {
+    "impronta": "a8f47d0274fb0a445d31f4e11a028c5f7cce2b9b8b0c5dfb38530ff608941861",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-modello": {
+    "impronta": "6ad955866086b6ddd5c32c2d3a46d710daefdb3733f930aca39c48d7757e67b3",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-rotte": {
+    "impronta": "338849e936863a90c5ae762a80141bbffeb7aa1cd3a558556b4eeb25d2f3cc2b",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-accesso": {
+    "impronta": "3e2161412aa2bd2eaf8804a13edfb8c784f5bf1ec92abed89ed0690545ba128c",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-filtro": {
+    "impronta": "f052e0361ab530a02fd5dafcdaf4a115892f22f7f5803d1094607c68ffc864ed",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-lettura": {
+    "impronta": "cbfda2ec8e3be940718db0c198268fa9a973b9dd7a7109c24b977f95a1568766",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-creazione": {
+    "impronta": "2bf3a7168374c8a40ff8172a719497ce9ae32aa3e9346128dbbf8678fa09f3de",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-modifica": {
+    "impronta": "1728eb828835696419ea4a47c6f871a927ef9813f86f4e0a406c9d8e02bc5e0c",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-elimina": {
+    "impronta": "deaec8f277c5483acb67ef8a8c4e92819fdf8366c0209ca46ed9a6da595f7018",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "django.servizi-risposta": {
+    "impronta": "ca3b275520dc23e32ab92076027a7ae62ba17dca985d99c8f51a019ef1c6fa03",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  }
+}

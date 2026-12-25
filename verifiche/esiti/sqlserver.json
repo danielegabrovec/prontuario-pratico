@@ -1,0 +1,296 @@
+{
+  "sqlserver.prime": {
+    "impronta": "f910fa90efd5a03955c478e9e6323623a39cbfc84aaa47a13364c9797e5e624d",
+    "stato": "eseguito",
+    "uscita": "Eva|9\nLeo|9",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.pagina": {
+    "impronta": "dcf83916aa57908ef314df362de70934f39df1d2ed985a08c5c7a19090fcb363",
+    "stato": "eseguito",
+    "uscita": "3\n4",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.converti": {
+    "impronta": "32a0dd003f77b5d0ad8d5972da895dae9b96489d4e143c1e192d073cd58cfb7f",
+    "stato": "eseguito",
+    "uscita": "0042|42\nabc|NULL",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.null": {
+    "impronta": "3fef851d02b34cbdb2cd76571efde55c955e61d7309f29d8a54bb9c62cf90696",
+    "stato": "eseguito",
+    "uscita": "Senza nome",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.date": {
+    "impronta": "d6e0f3add7262cdf3933f95c0ab749669f900fe03d7211fba151c3d5855c2a35",
+    "stato": "eseguito",
+    "uscita": "2024-02-29",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.testo": {
+    "impronta": "1407d71a2092bd0b2594ea3284ad6e5b5ac392b19e3eef4d2a2e73e9e4258a0d",
+    "stato": "eseguito",
+    "uscita": "Ada, Eva, Leo",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.json": {
+    "impronta": "5d79e69bbc0c3415ecd55bde76ae95a292aad4e869486f3349727e0fe14d5e74",
+    "stato": "eseguito",
+    "uscita": "Ada|7",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.join": {
+    "impronta": "40c4cf287b0b2fbcddd037c971589d53d6aa1cd6c009bf065f7ff4c4a26c4e12",
+    "stato": "eseguito",
+    "uscita": "Ada|2\nLeo|0",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.progressivo": {
+    "impronta": "92d64527fd720e58e04a590094120afe47451332cfdf8ef1f4b9b78a42440e8f",
+    "stato": "eseguito",
+    "uscita": "1|10\n2|7\n3|12",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.ultimo": {
+    "impronta": "e1a3d0188161e06dfc7590418f54128bc7e17937cd6a64dd2f704aa7cb48f87d",
+    "stato": "eseguito",
+    "uscita": "A|3\nB|2",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.inserisci": {
+    "impronta": "8247b2cd28d1397ab86bcfc87f9b252f1095e9be55378de14ca07039f8e68c59",
+    "stato": "eseguito",
+    "uscita": "1|Ada",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.aggiorna": {
+    "impronta": "eb49cfa0625478465c6d4ae617f9372ac02dbe66be60d5e5d4002f13f5ffa9e8",
+    "stato": "eseguito",
+    "uscita": "8|6",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.parametro": {
+    "impronta": "079928b545af6b6743ec1e940d51c9b1228bf44a38f11135f95933ee6ad7f1d8",
+    "stato": "eseguito",
+    "uscita": "2\n3",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.precedente": {
+    "impronta": "b7655525f61cf83fe6814b15d33c5093a0c07845a6d64db52e9513d1004be220",
+    "stato": "eseguito",
+    "uscita": "1|NULL\n2|5\n3|-3",
+    "strumento": "SQL Server 2025 LocalDB · T-SQL",
+    "adattatore": "localdb/2",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-crea": {
+    "impronta": "5dc91d352c5d8e13a14a409d2370916487819d78a7dca33e4317b98e4d88b0e0",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-carica": {
+    "impronta": "71c6518f800171c05689d02eae353a524ea467878cb281a823a961ff23ddd0f8",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-indice": {
+    "impronta": "be3c965862b0dd5520ab79a98f99e1082bc120a66d8c8bf716c5ef659057e971",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-cerca": {
+    "impronta": "930027d4509a6798119c1299b685cda2fa2711f4f5dfa8746770a3ebd4d74cda",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-prefisso": {
+    "impronta": "0f3d2f951017052964e5498908324e847c5678732516c73ef82cd6f6e21cb566",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-intervallo": {
+    "impronta": "f1f39bdf34546dbb23fad6e61d74c20b64131a11e718f004c0d7305860797a47",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-esauriti": {
+    "impronta": "42ce8b61db91187c4791a1489b4800f008db534a840aca3e2a4738826d31018d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-pagina": {
+    "impronta": "c9ee657024c51639981919d7ad4723203ac5575214dde47c25a1407c76e60b99",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-totale": {
+    "impronta": "250ffa2e339b9816463fe61ed9f5f7938211bcc625851c353025a69764a73449",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-gruppi": {
+    "impronta": "31234f160e84ebfed6233c1ff8b73b2eefdf2d44898ac797b9b2d95037b27d1c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-json": {
+    "impronta": "0a5633688fe8f8a6e3b06ee63479d464331927f97693930f7cff2d04731bc672",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-classifica": {
+    "impronta": "7f0655382d9b453027fe08eace46e8af5d661b98406f457da580a14154d87503",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-vista": {
+    "impronta": "56df1d67bdb3ea245bb6f8364b3e24fc6d1f99f8e431bf93e032e3d008dacdda",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-preleva": {
+    "impronta": "c783235662ca682a6ca6d9f92bb6082cdd71c47224a7b6998871bab08fd1f51c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-ripristina": {
+    "impronta": "1f2271c0f42f2e7d79e54a9d17febe556e7b9ece48eca051713cc4acdf53e5d7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-movimenti": {
+    "impronta": "3f72c9a474266144dbea791993ce50e17d59fa913e6e8c984b4c2f0e108307d6",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-registra": {
+    "impronta": "61d29fe90bb2133cbfa8b14363cb2b442d5b4836763843e33d12677cb24ad21c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-join": {
+    "impronta": "83caac486f9d8c59d476e8c98648f51311cb11e33a594bed7008016acc74ae1d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-mancanti": {
+    "impronta": "ab95774efd4d557a32070e9076dbd50073f45430013a511edda4e0a7759ca51a",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-progressivo": {
+    "impronta": "879ad25cc85a9f334d0c0ee1104ef11508cf6183d79fc2ff5d5ff32048407ad9",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-filtrato": {
+    "impronta": "0425fa07f407b505aeafbe7bc684032394311fee00260e2cf3adf2c605c8ddcd",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-testo": {
+    "impronta": "16cb538d4e9f859bd878279c322adc61676087d441b4723a7a2e6413fb3c0d55",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-procedura": {
+    "impronta": "d43db0eb4db8ed9803430686d257e00e2831b135a797009935034bc37c0ed804",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-richiama": {
+    "impronta": "f7565469a7d8932d7fefc3b8e3ea0e77eb5de409932a381534a87c281810a973",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-output": {
+    "impronta": "067b45f93c33db52f8d656a1d536125f87cb33e8942ce3f782746eebdfa2ade7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "sqlserver.arch-paginaoffset": {
+    "impronta": "63bf1ba39581a7f70a1d30ad1ded19750f85e59d3c86a7efcd81b9466d8dde03",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  }
+}

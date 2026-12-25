@@ -15,7 +15,7 @@ descrizione: Toolkit per interfacce grafiche native con un linguaggio dichiarati
 | Avvio | `cargo run` |
 | Stili dei controlli | `fluent`, `material`, `cupertino`, `cosmic`, `qt`, `native` (si sceglie con `SLINT_STYLE` o nel `build.rs`) |
 | Versione collaudata | 1.19 (nella macro serve `#[edition = "1.19"]`) |
-| Esempi del libro | Programmi Rust con l’interfaccia nella macro `slint!`; i pezzi di sola interfaccia sono marcati `rust` come il resto |
+| Esempi del libro | Il laboratorio Magazzino usa un file .slint separato e callback Rust. Gli esempi iniziali usano anche la macro `slint!`. |
 
 ## Fonti
 

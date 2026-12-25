@@ -1,0 +1,202 @@
+[
+  {
+    "indice": "py",
+    "versione": "3.15",
+    "fonte": "https://docs.python.org/3/objects.inv",
+    "righe": 20536,
+    "simboli": 11570,
+    "esclusioni": {
+      "c:macro": 524,
+      "c:enumerator": 7,
+      "c:function": 1381,
+      "c:functionParam": 2372,
+      "c:member": 520,
+      "c:type": 141,
+      "c:struct": 7,
+      "std:pdbcommand": 39,
+      "std:cmdoption": 458,
+      "std:term": 181,
+      "std:label": 2283,
+      "std:envvar": 96,
+      "std:opcode": 127,
+      "std:doc": 553,
+      "std:token": 248
+    }
+  },
+  {
+    "indice": "pyside",
+    "versione": "6.12.0",
+    "fonte": "https://doc.qt.io/qtforpython-6/objects.inv",
+    "righe": 40251,
+    "simboli": 32915,
+    "esclusioni": {
+      "std:label": 4701,
+      "std:doc": 2635
+    }
+  },
+  {
+    "indice": "pyside-68",
+    "versione": "6.8.1",
+    "fonte": "https://doc.qt.io/qtforpython-6.8/objects.inv",
+    "righe": 37188,
+    "simboli": 30863,
+    "esclusioni": {
+      "std:doc": 2427,
+      "std:label": 3898
+    }
+  },
+  {
+    "indice": "pyside-65",
+    "escluso": "Versione ambigua o non corrispondente",
+    "risposta": "6.12.0"
+  },
+  {
+    "indice": "pyqt",
+    "versione": "6.12",
+    "fonte": "https://www.riverbankcomputing.com/static/Docs/PyQt6/objects.inv",
+    "righe": 43854,
+    "simboli": 41473,
+    "esclusioni": {
+      "cpp:function": 13,
+      "cpp:functionParam": 26,
+      "py:function": 23,
+      "py:data": 4,
+      "py:class": 5,
+      "py:method": 20,
+      "std:cmdoption": 33,
+      "std:doc": 1622,
+      "std:label": 635
+    }
+  },
+  {
+    "indice": "pandas",
+    "versione": "3.1",
+    "fonte": "https://pandas.pydata.org/docs/objects.inv",
+    "righe": 13544,
+    "simboli": 1795,
+    "esclusioni": {
+      "std:label": 9870,
+      "std:doc": 1879
+    }
+  },
+  {
+    "indice": "django",
+    "versione": "6.1",
+    "fonte": "https://docs.djangoproject.com/en/stable/objects.inv",
+    "righe": 8295,
+    "simboli": 3164,
+    "esclusioni": {
+      "std:cmdoption": 193,
+      "std:label": 3753,
+      "std:setting": 216,
+      "std:envvar": 7,
+      "std:term": 24,
+      "std:templatefilter": 72,
+      "std:fieldlookup": 104,
+      "std:templatetag": 47,
+      "std:doc": 680
+    }
+  },
+  {
+    "indice": "django-52",
+    "versione": "5.2",
+    "fonte": "https://docs.djangoproject.com/en/5.2/objects.inv",
+    "righe": 7850,
+    "simboli": 3012,
+    "esclusioni": {
+      "std:cmdoption": 192,
+      "std:label": 3502,
+      "std:setting": 206,
+      "std:envvar": 7,
+      "std:term": 24,
+      "std:templatefilter": 72,
+      "std:fieldlookup": 102,
+      "std:templatetag": 44,
+      "std:doc": 654
+    }
+  },
+  {
+    "indice": "sqlalchemy",
+    "versione": "2.0",
+    "fonte": "https://docs.sqlalchemy.org/en/20/objects.inv",
+    "righe": 7999,
+    "simboli": 4353,
+    "esclusioni": {
+      "py:parameter": 2213,
+      "std:label": 1117,
+      "std:term": 136,
+      "std:doc": 180
+    }
+  },
+  {
+    "indice": "sklearn",
+    "versione": "1.10",
+    "fonte": "https://scikit-learn.org/stable/objects.inv",
+    "righe": 6215,
+    "simboli": 3237,
+    "esclusioni": {
+      "std:term": 206,
+      "std:label": 1697,
+      "std:doc": 1075
+    }
+  },
+  {
+    "indice": "mqtt",
+    "escluso": "Versione ambigua o non corrispondente",
+    "risposta": ""
+  },
+  {
+    "indice": "selenium",
+    "versione": "4.55",
+    "fonte": "https://www.selenium.dev/selenium/docs/api/py/objects.inv",
+    "righe": 2934,
+    "simboli": 2832,
+    "esclusioni": {
+      "std:doc": 98,
+      "std:label": 4
+    }
+  },
+  {
+    "indice": "grpc",
+    "versione": "1.86.0",
+    "fonte": "https://grpc.github.io/grpc/python/objects.inv",
+    "righe": 433,
+    "simboli": 411,
+    "esclusioni": {
+      "std:term": 6,
+      "std:label": 4,
+      "std:doc": 12
+    }
+  },
+  {
+    "indice": "aws",
+    "versione": "1.45.8",
+    "fonte": "https://boto3.amazonaws.com/v1/documentation/api/latest/objects.inv",
+    "righe": 62796,
+    "simboli": 639,
+    "esclusioni": {
+      "altri servizi": 32848,
+      "std:label": 84,
+      "std:doc": 29225
+    }
+  },
+  {
+    "indice": "micropython",
+    "escluso": "Versione ambigua o non corrispondente",
+    "risposta": "latest"
+  },
+  {
+    "indice": "esp32",
+    "versione": "v6.1.1",
+    "fonte": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/objects.inv",
+    "righe": 50200,
+    "simboli": 22032,
+    "esclusioni": {
+      "cpp:functionParam": 4539,
+      "cpp:union": 113,
+      "cpp:templateParam": 2,
+      "std:label": 23146,
+      "std:doc": 365
+    }
+  }
+]

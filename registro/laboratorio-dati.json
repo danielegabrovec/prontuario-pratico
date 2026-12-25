@@ -1,0 +1,2315 @@
+{
+  "sqlite.arch-crea": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "crea",
+    "file": "algoritmi/sqlite.sql",
+    "da": 2,
+    "a": 9,
+    "atteso": "Tabella atlante_prodotti creata",
+    "api": "Microsoft.Data.Sqlite.SqliteConnection"
+  },
+  "sqlite.arch-carica": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "carica",
+    "file": "algoritmi/sqlite.sql",
+    "da": 12,
+    "a": 15,
+    "atteso": "3 prodotti · 6 pezzi · 12,40 EUR"
+  },
+  "sqlite.arch-indice": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "indice",
+    "file": "algoritmi/sqlite.sql",
+    "da": 18,
+    "a": 18,
+    "atteso": "Indice ix_atlante_scorte"
+  },
+  "sqlite.arch-cerca": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "cerca",
+    "file": "algoritmi/sqlite.sql",
+    "da": 21,
+    "a": 21,
+    "atteso": "2 · Penna · 2 pezzi · 120 centesimi"
+  },
+  "sqlite.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "prefisso",
+    "file": "algoritmi/sqlite.sql",
+    "da": 24,
+    "a": 26,
+    "atteso": "2 · Penna"
+  },
+  "sqlite.arch-intervallo": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "intervallo",
+    "file": "algoritmi/sqlite.sql",
+    "da": 29,
+    "a": 31,
+    "atteso": "2 · Penna"
+  },
+  "sqlite.arch-esauriti": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "esauriti",
+    "file": "algoritmi/sqlite.sql",
+    "da": 34,
+    "a": 34,
+    "atteso": "3 · Gomma"
+  },
+  "sqlite.arch-pagina": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "pagina",
+    "file": "algoritmi/sqlite.sql",
+    "da": 37,
+    "a": 38,
+    "atteso": "2 · Penna, 3 · Gomma"
+  },
+  "sqlite.arch-totale": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "totale",
+    "file": "algoritmi/sqlite.sql",
+    "da": 41,
+    "a": 43,
+    "atteso": "3 articoli · 6 pezzi · 1240 centesimi"
+  },
+  "sqlite.arch-gruppi": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "gruppi",
+    "file": "algoritmi/sqlite.sql",
+    "da": 46,
+    "a": 47,
+    "atteso": "Carta · 4 pezzi, Scrittura · 2 pezzi"
+  },
+  "sqlite.arch-json": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "json",
+    "file": "algoritmi/sqlite.sql",
+    "da": 50,
+    "a": 52,
+    "atteso": "1 · Quaderno, 2 · Penna"
+  },
+  "sqlite.arch-classifica": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "classifica",
+    "file": "algoritmi/sqlite.sql",
+    "da": 55,
+    "a": 57,
+    "atteso": "Quaderno 1 · Penna 1 · Gomma 2"
+  },
+  "sqlite.arch-vista": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "vista",
+    "file": "algoritmi/sqlite.sql",
+    "da": 60,
+    "a": 61,
+    "atteso": "SELECT id FROM scorte_disponibili ORDER BY id restituisce 1 e 2"
+  },
+  "sqlite.arch-preleva": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "preleva",
+    "file": "algoritmi/sqlite.sql",
+    "da": 64,
+    "a": 65,
+    "atteso": "Un successo · un rifiuto · totale 4,90 EUR"
+  },
+  "sqlite.arch-ripristina": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "ripristina",
+    "file": "algoritmi/sqlite.sql",
+    "da": 68,
+    "a": 68,
+    "atteso": "4 quaderni · totale 12,40 EUR"
+  },
+  "sqlite.arch-movimenti": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "movimenti",
+    "file": "algoritmi/sqlite.sql",
+    "da": 71,
+    "a": 75,
+    "atteso": "Tabella movimenti_atlante"
+  },
+  "sqlite.arch-registra": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "registra",
+    "file": "algoritmi/sqlite.sql",
+    "da": 78,
+    "a": 79,
+    "atteso": "3 movimenti"
+  },
+  "sqlite.arch-join": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "join",
+    "file": "algoritmi/sqlite.sql",
+    "da": 82,
+    "a": 85,
+    "atteso": "Quaderno 4 · Penna 2 · Gomma 0"
+  },
+  "sqlite.arch-mancanti": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "mancanti",
+    "file": "algoritmi/sqlite.sql",
+    "da": 88,
+    "a": 91,
+    "atteso": "3 · Gomma"
+  },
+  "sqlite.arch-progressivo": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "progressivo",
+    "file": "algoritmi/sqlite.sql",
+    "da": 94,
+    "a": 97,
+    "atteso": "Quaderno 5 → 4 · Penna 2"
+  },
+  "sqlite.arch-wal": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "wal",
+    "file": "algoritmi/sqlite.sql",
+    "da": 100,
+    "a": 100,
+    "atteso": "wal"
+  },
+  "sqlite.arch-chiavi": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "chiavi",
+    "file": "algoritmi/sqlite.sql",
+    "da": 103,
+    "a": 103,
+    "atteso": "Vincoli attivi sulla connessione"
+  },
+  "sqlite.arch-fts": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "fts",
+    "file": "algoritmi/sqlite.sql",
+    "da": 106,
+    "a": 106,
+    "atteso": "Tabella ricerca_atlante"
+  },
+  "sqlite.arch-popola": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "popola",
+    "file": "algoritmi/sqlite.sql",
+    "da": 109,
+    "a": 109,
+    "atteso": "3 nomi indicizzati"
+  },
+  "sqlite.arch-testo": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "testo",
+    "file": "algoritmi/sqlite.sql",
+    "da": 112,
+    "a": 112,
+    "atteso": "2 · Penna"
+  },
+  "sqlite.arch-piano": {
+    "via": "algoritmi",
+    "db": "sqlite",
+    "k": "piano",
+    "file": "algoritmi/sqlite.sql",
+    "da": 115,
+    "a": 115,
+    "atteso": "Piano dipendente da dati, statistiche e versione"
+  },
+  "pg.arch-crea": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "crea",
+    "file": "algoritmi/pg.sql",
+    "da": 2,
+    "a": 9,
+    "atteso": "Tabella atlante_prodotti creata",
+    "api": "Npgsql.NpgsqlConnection"
+  },
+  "pg.arch-carica": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "carica",
+    "file": "algoritmi/pg.sql",
+    "da": 12,
+    "a": 15,
+    "atteso": "3 prodotti · 6 pezzi · 12,40 EUR"
+  },
+  "pg.arch-indice": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "indice",
+    "file": "algoritmi/pg.sql",
+    "da": 18,
+    "a": 18,
+    "atteso": "Indice ix_atlante_scorte"
+  },
+  "pg.arch-cerca": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "cerca",
+    "file": "algoritmi/pg.sql",
+    "da": 21,
+    "a": 21,
+    "atteso": "2 · Penna · 2 pezzi · 120 centesimi"
+  },
+  "pg.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "prefisso",
+    "file": "algoritmi/pg.sql",
+    "da": 24,
+    "a": 26,
+    "atteso": "2 · Penna"
+  },
+  "pg.arch-intervallo": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "intervallo",
+    "file": "algoritmi/pg.sql",
+    "da": 29,
+    "a": 31,
+    "atteso": "2 · Penna"
+  },
+  "pg.arch-esauriti": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "esauriti",
+    "file": "algoritmi/pg.sql",
+    "da": 34,
+    "a": 34,
+    "atteso": "3 · Gomma"
+  },
+  "pg.arch-pagina": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "pagina",
+    "file": "algoritmi/pg.sql",
+    "da": 37,
+    "a": 38,
+    "atteso": "2 · Penna, 3 · Gomma"
+  },
+  "pg.arch-totale": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "totale",
+    "file": "algoritmi/pg.sql",
+    "da": 41,
+    "a": 43,
+    "atteso": "3 articoli · 6 pezzi · 1240 centesimi"
+  },
+  "pg.arch-gruppi": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "gruppi",
+    "file": "algoritmi/pg.sql",
+    "da": 46,
+    "a": 47,
+    "atteso": "Carta · 4 pezzi, Scrittura · 2 pezzi"
+  },
+  "pg.arch-json": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "json",
+    "file": "algoritmi/pg.sql",
+    "da": 50,
+    "a": 52,
+    "atteso": "1 · Quaderno, 2 · Penna"
+  },
+  "pg.arch-classifica": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "classifica",
+    "file": "algoritmi/pg.sql",
+    "da": 55,
+    "a": 57,
+    "atteso": "Quaderno 1 · Penna 1 · Gomma 2"
+  },
+  "pg.arch-vista": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "vista",
+    "file": "algoritmi/pg.sql",
+    "da": 60,
+    "a": 61,
+    "atteso": "SELECT id FROM scorte_disponibili ORDER BY id restituisce 1 e 2"
+  },
+  "pg.arch-preleva": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "preleva",
+    "file": "algoritmi/pg.sql",
+    "da": 64,
+    "a": 65,
+    "atteso": "Un successo · un rifiuto · totale 4,90 EUR"
+  },
+  "pg.arch-ripristina": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "ripristina",
+    "file": "algoritmi/pg.sql",
+    "da": 68,
+    "a": 68,
+    "atteso": "4 quaderni · totale 12,40 EUR"
+  },
+  "pg.arch-movimenti": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "movimenti",
+    "file": "algoritmi/pg.sql",
+    "da": 71,
+    "a": 75,
+    "atteso": "Tabella movimenti_atlante"
+  },
+  "pg.arch-registra": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "registra",
+    "file": "algoritmi/pg.sql",
+    "da": 78,
+    "a": 79,
+    "atteso": "3 movimenti"
+  },
+  "pg.arch-join": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "join",
+    "file": "algoritmi/pg.sql",
+    "da": 82,
+    "a": 85,
+    "atteso": "Quaderno 4 · Penna 2 · Gomma 0"
+  },
+  "pg.arch-mancanti": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "mancanti",
+    "file": "algoritmi/pg.sql",
+    "da": 88,
+    "a": 91,
+    "atteso": "3 · Gomma"
+  },
+  "pg.arch-progressivo": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "progressivo",
+    "file": "algoritmi/pg.sql",
+    "da": 94,
+    "a": 97,
+    "atteso": "Quaderno 5 → 4 · Penna 2"
+  },
+  "pg.arch-gin": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "gin",
+    "file": "algoritmi/pg.sql",
+    "da": 100,
+    "a": 100,
+    "atteso": "Indice ix_atlante_extra"
+  },
+  "pg.arch-contiene": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "contiene",
+    "file": "algoritmi/pg.sql",
+    "da": 103,
+    "a": 104,
+    "atteso": "Quaderno e Penna"
+  },
+  "pg.arch-testo": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "testo",
+    "file": "algoritmi/pg.sql",
+    "da": 107,
+    "a": 109,
+    "atteso": "2 · Penna"
+  },
+  "pg.arch-funzione": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "funzione",
+    "file": "algoritmi/pg.sql",
+    "da": 112,
+    "a": 116,
+    "atteso": "Funzione scorte_minime"
+  },
+  "pg.arch-richiama": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "richiama",
+    "file": "algoritmi/pg.sql",
+    "da": 119,
+    "a": 119,
+    "atteso": "3 · Gomma"
+  },
+  "pg.arch-piano": {
+    "via": "algoritmi",
+    "db": "pg",
+    "k": "piano",
+    "file": "algoritmi/pg.sql",
+    "da": 122,
+    "a": 123,
+    "atteso": "Piano dipendente da dati, statistiche e versione"
+  },
+  "mysql.arch-crea": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "crea",
+    "file": "algoritmi/mysql.sql",
+    "da": 2,
+    "a": 9,
+    "atteso": "Tabella atlante_prodotti creata",
+    "api": "MySqlConnector.MySqlConnection"
+  },
+  "mysql.arch-carica": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "carica",
+    "file": "algoritmi/mysql.sql",
+    "da": 12,
+    "a": 15,
+    "atteso": "3 prodotti · 6 pezzi · 12,40 EUR"
+  },
+  "mysql.arch-indice": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "indice",
+    "file": "algoritmi/mysql.sql",
+    "da": 18,
+    "a": 18,
+    "atteso": "Indice ix_atlante_scorte"
+  },
+  "mysql.arch-cerca": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "cerca",
+    "file": "algoritmi/mysql.sql",
+    "da": 21,
+    "a": 21,
+    "atteso": "2 · Penna · 2 pezzi · 120 centesimi"
+  },
+  "mysql.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "prefisso",
+    "file": "algoritmi/mysql.sql",
+    "da": 24,
+    "a": 26,
+    "atteso": "2 · Penna"
+  },
+  "mysql.arch-intervallo": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "intervallo",
+    "file": "algoritmi/mysql.sql",
+    "da": 29,
+    "a": 31,
+    "atteso": "2 · Penna"
+  },
+  "mysql.arch-esauriti": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "esauriti",
+    "file": "algoritmi/mysql.sql",
+    "da": 34,
+    "a": 34,
+    "atteso": "3 · Gomma"
+  },
+  "mysql.arch-pagina": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "pagina",
+    "file": "algoritmi/mysql.sql",
+    "da": 37,
+    "a": 38,
+    "atteso": "2 · Penna, 3 · Gomma"
+  },
+  "mysql.arch-totale": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "totale",
+    "file": "algoritmi/mysql.sql",
+    "da": 41,
+    "a": 43,
+    "atteso": "3 articoli · 6 pezzi · 1240 centesimi"
+  },
+  "mysql.arch-gruppi": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "gruppi",
+    "file": "algoritmi/mysql.sql",
+    "da": 46,
+    "a": 47,
+    "atteso": "Carta · 4 pezzi, Scrittura · 2 pezzi"
+  },
+  "mysql.arch-json": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "json",
+    "file": "algoritmi/mysql.sql",
+    "da": 50,
+    "a": 52,
+    "atteso": "1 · Quaderno, 2 · Penna"
+  },
+  "mysql.arch-classifica": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "classifica",
+    "file": "algoritmi/mysql.sql",
+    "da": 55,
+    "a": 57,
+    "atteso": "Quaderno 1 · Penna 1 · Gomma 2"
+  },
+  "mysql.arch-vista": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "vista",
+    "file": "algoritmi/mysql.sql",
+    "da": 60,
+    "a": 61,
+    "atteso": "SELECT id FROM scorte_disponibili ORDER BY id restituisce 1 e 2"
+  },
+  "mysql.arch-preleva": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "preleva",
+    "file": "algoritmi/mysql.sql",
+    "da": 64,
+    "a": 65,
+    "atteso": "Un successo · un rifiuto · totale 4,90 EUR"
+  },
+  "mysql.arch-ripristina": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "ripristina",
+    "file": "algoritmi/mysql.sql",
+    "da": 68,
+    "a": 68,
+    "atteso": "4 quaderni · totale 12,40 EUR"
+  },
+  "mysql.arch-movimenti": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "movimenti",
+    "file": "algoritmi/mysql.sql",
+    "da": 71,
+    "a": 75,
+    "atteso": "Tabella movimenti_atlante"
+  },
+  "mysql.arch-registra": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "registra",
+    "file": "algoritmi/mysql.sql",
+    "da": 78,
+    "a": 79,
+    "atteso": "3 movimenti"
+  },
+  "mysql.arch-join": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "join",
+    "file": "algoritmi/mysql.sql",
+    "da": 82,
+    "a": 85,
+    "atteso": "Quaderno 4 · Penna 2 · Gomma 0"
+  },
+  "mysql.arch-mancanti": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "mancanti",
+    "file": "algoritmi/mysql.sql",
+    "da": 88,
+    "a": 91,
+    "atteso": "3 · Gomma"
+  },
+  "mysql.arch-progressivo": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "progressivo",
+    "file": "algoritmi/mysql.sql",
+    "da": 94,
+    "a": 97,
+    "atteso": "Quaderno 5 → 4 · Penna 2"
+  },
+  "mysql.arch-fulltext": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "fulltext",
+    "file": "algoritmi/mysql.sql",
+    "da": 100,
+    "a": 100,
+    "atteso": "Indice ft_atlante"
+  },
+  "mysql.arch-testo": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "testo",
+    "file": "algoritmi/mysql.sql",
+    "da": 103,
+    "a": 104,
+    "atteso": "2 · Penna"
+  },
+  "mysql.arch-procedura": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "procedura",
+    "file": "algoritmi/mysql.sql",
+    "da": 107,
+    "a": 109,
+    "atteso": "Procedura scorte_minime"
+  },
+  "mysql.arch-richiama": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "richiama",
+    "file": "algoritmi/mysql.sql",
+    "da": 112,
+    "a": 112,
+    "atteso": "3 · Gomma"
+  },
+  "mysql.arch-piano": {
+    "via": "algoritmi",
+    "db": "mysql",
+    "k": "piano",
+    "file": "algoritmi/mysql.sql",
+    "da": 115,
+    "a": 115,
+    "atteso": "Piano dipendente da dati, statistiche e versione"
+  },
+  "sqlserver.arch-crea": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "crea",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 2,
+    "a": 9,
+    "atteso": "Tabella atlante_prodotti creata",
+    "api": "Microsoft.Data.SqlClient.SqlConnection"
+  },
+  "sqlserver.arch-carica": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "carica",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 12,
+    "a": 15,
+    "atteso": "3 prodotti · 6 pezzi · 12,40 EUR"
+  },
+  "sqlserver.arch-indice": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "indice",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 18,
+    "a": 18,
+    "atteso": "Indice ix_atlante_scorte"
+  },
+  "sqlserver.arch-cerca": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "cerca",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 21,
+    "a": 21,
+    "atteso": "2 · Penna · 2 pezzi · 120 centesimi"
+  },
+  "sqlserver.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "prefisso",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 24,
+    "a": 26,
+    "atteso": "2 · Penna"
+  },
+  "sqlserver.arch-intervallo": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "intervallo",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 29,
+    "a": 31,
+    "atteso": "2 · Penna"
+  },
+  "sqlserver.arch-esauriti": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "esauriti",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 34,
+    "a": 34,
+    "atteso": "3 · Gomma"
+  },
+  "sqlserver.arch-pagina": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "pagina",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 37,
+    "a": 38,
+    "atteso": "2 · Penna, 3 · Gomma"
+  },
+  "sqlserver.arch-totale": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "totale",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 41,
+    "a": 43,
+    "atteso": "3 articoli · 6 pezzi · 1240 centesimi"
+  },
+  "sqlserver.arch-gruppi": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "gruppi",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 46,
+    "a": 47,
+    "atteso": "Carta · 4 pezzi, Scrittura · 2 pezzi"
+  },
+  "sqlserver.arch-json": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "json",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 50,
+    "a": 52,
+    "atteso": "1 · Quaderno, 2 · Penna"
+  },
+  "sqlserver.arch-classifica": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "classifica",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 55,
+    "a": 57,
+    "atteso": "Quaderno 1 · Penna 1 · Gomma 2"
+  },
+  "sqlserver.arch-vista": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "vista",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 60,
+    "a": 61,
+    "atteso": "SELECT id FROM scorte_disponibili ORDER BY id restituisce 1 e 2"
+  },
+  "sqlserver.arch-preleva": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "preleva",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 64,
+    "a": 65,
+    "atteso": "Un successo · un rifiuto · totale 4,90 EUR"
+  },
+  "sqlserver.arch-ripristina": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "ripristina",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 68,
+    "a": 68,
+    "atteso": "4 quaderni · totale 12,40 EUR"
+  },
+  "sqlserver.arch-movimenti": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "movimenti",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 71,
+    "a": 75,
+    "atteso": "Tabella movimenti_atlante"
+  },
+  "sqlserver.arch-registra": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "registra",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 78,
+    "a": 79,
+    "atteso": "3 movimenti"
+  },
+  "sqlserver.arch-join": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "join",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 82,
+    "a": 85,
+    "atteso": "Quaderno 4 · Penna 2 · Gomma 0"
+  },
+  "sqlserver.arch-mancanti": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "mancanti",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 88,
+    "a": 91,
+    "atteso": "3 · Gomma"
+  },
+  "sqlserver.arch-progressivo": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "progressivo",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 94,
+    "a": 97,
+    "atteso": "Quaderno 5 → 4 · Penna 2"
+  },
+  "sqlserver.arch-filtrato": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "filtrato",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 100,
+    "a": 100,
+    "atteso": "Indice ix_atlante_esauriti"
+  },
+  "sqlserver.arch-testo": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "testo",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 103,
+    "a": 103,
+    "atteso": "2 · Penna"
+  },
+  "sqlserver.arch-procedura": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "procedura",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 106,
+    "a": 110,
+    "atteso": "Procedura scorte_minime"
+  },
+  "sqlserver.arch-richiama": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "richiama",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 113,
+    "a": 113,
+    "atteso": "3 · Gomma"
+  },
+  "sqlserver.arch-output": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "output",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 116,
+    "a": 117,
+    "atteso": "0 → 1 · poi rollback"
+  },
+  "sqlserver.arch-paginaoffset": {
+    "via": "algoritmi",
+    "db": "sqlserver",
+    "k": "paginaoffset",
+    "file": "algoritmi/sqlserver.sql",
+    "da": 120,
+    "a": 121,
+    "atteso": "Penna e Quaderno"
+  },
+  "mongo.arch-crea": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "crea",
+    "file": "algoritmi/mongo.py",
+    "da": 6,
+    "a": 16,
+    "atteso": "Raccolta prodotti con validatore"
+  },
+  "mongo.arch-indicizza": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "indicizza",
+    "file": "algoritmi/mongo.py",
+    "da": 19,
+    "a": 23,
+    "atteso": "Quattro indici applicativi",
+    "api": "pymongo.collection.Collection.create_index"
+  },
+  "mongo.arch-inserisci": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "inserisci",
+    "file": "algoritmi/mongo.py",
+    "da": 26,
+    "a": 29,
+    "atteso": "Tre prodotti dopo il caricamento",
+    "api": "pymongo.collection.Collection.insert_one"
+  },
+  "mongo.arch-cerca": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "cerca",
+    "file": "algoritmi/mongo.py",
+    "da": 32,
+    "a": 33,
+    "atteso": "Penna · 2 pezzi",
+    "api": "pymongo.collection.Collection.find_one"
+  },
+  "mongo.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "prefisso",
+    "file": "algoritmi/mongo.py",
+    "da": 36,
+    "a": 38,
+    "atteso": "PEN trova Penna, .* non trova righe",
+    "api": "pymongo.collection.Collection.find"
+  },
+  "mongo.arch-intervallo": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "intervallo",
+    "file": "algoritmi/mongo.py",
+    "da": 41,
+    "a": 43,
+    "atteso": "Penna",
+    "api": "pymongo.collection.Collection.find"
+  },
+  "mongo.arch-pagina": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "pagina",
+    "file": "algoritmi/mongo.py",
+    "da": 46,
+    "a": 47,
+    "atteso": "Penna e Gomma",
+    "api": "pymongo.collection.Collection.find"
+  },
+  "mongo.arch-testo": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "testo",
+    "file": "algoritmi/mongo.py",
+    "da": 50,
+    "a": 53,
+    "atteso": "Penna",
+    "api": "pymongo.collection.Collection.find"
+  },
+  "mongo.arch-json": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "json",
+    "file": "algoritmi/mongo.py",
+    "da": 56,
+    "a": 57,
+    "atteso": "Quaderno e Penna",
+    "api": "pymongo.collection.Collection.find"
+  },
+  "mongo.arch-totale": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "totale",
+    "file": "algoritmi/mongo.py",
+    "da": 60,
+    "a": 65,
+    "atteso": "1240 centesimi",
+    "api": "pymongo.collection.Collection.aggregate"
+  },
+  "mongo.arch-gruppi": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "gruppi",
+    "file": "algoritmi/mongo.py",
+    "da": 68,
+    "a": 72,
+    "atteso": "Carta 4 · Scrittura 2",
+    "api": "pymongo.collection.Collection.aggregate"
+  },
+  "mongo.arch-preleva": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "preleva",
+    "file": "algoritmi/mongo.py",
+    "da": 75,
+    "a": 80,
+    "atteso": "Un solo prelievo su due · saldo 4,90 EUR",
+    "api": "pymongo.collection.Collection.find_one_and_update"
+  },
+  "mongo.arch-piano": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "piano",
+    "file": "algoritmi/mongo.py",
+    "da": 83,
+    "a": 84,
+    "atteso": "Un documento restituito"
+  },
+  "mongo.arch-esauriti": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "esauriti",
+    "file": "algoritmi/mongo.py",
+    "da": 87,
+    "a": 88,
+    "atteso": "Gomma",
+    "api": "pymongo.collection.Collection.find"
+  },
+  "mongo.arch-classifica": {
+    "via": "algoritmi",
+    "db": "mongo",
+    "k": "classifica",
+    "file": "algoritmi/mongo.py",
+    "da": 91,
+    "a": 98,
+    "atteso": "Quaderno 1 · Penna 1 · Gomma 2",
+    "api": "pymongo.collection.Collection.aggregate"
+  },
+  "redis.arch-crea": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "crea",
+    "file": "algoritmi/cache.py",
+    "da": 5,
+    "a": 8,
+    "atteso": "Indice ix_atlante",
+    "api": "redis.Redis.execute_command"
+  },
+  "redis.arch-inserisci": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "inserisci",
+    "file": "algoritmi/cache.py",
+    "da": 11,
+    "a": 20,
+    "atteso": "Un hash, due indici e un insieme per reparto",
+    "api": "redis.Redis.pipeline"
+  },
+  "redis.arch-cerca": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "cerca",
+    "file": "algoritmi/cache.py",
+    "da": 23,
+    "a": 24,
+    "atteso": "Penna · 2 pezzi · 120 centesimi",
+    "api": "redis.Redis.hmget"
+  },
+  "redis.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "prefisso",
+    "file": "algoritmi/cache.py",
+    "da": 27,
+    "a": 31,
+    "atteso": "PEN restituisce il codice 2",
+    "api": "redis.Redis.zrangebylex"
+  },
+  "redis.arch-pagina": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "pagina",
+    "file": "algoritmi/cache.py",
+    "da": 34,
+    "a": 35,
+    "atteso": "Codici 2 e 3",
+    "api": "redis.Redis.zrangebyscore"
+  },
+  "redis.arch-intervallo": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "intervallo",
+    "file": "algoritmi/cache.py",
+    "da": 38,
+    "a": 40,
+    "atteso": "atlante:2",
+    "api": "redis.Redis.execute_command"
+  },
+  "redis.arch-testo": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "testo",
+    "file": "algoritmi/cache.py",
+    "da": 43,
+    "a": 45,
+    "atteso": "atlante:2",
+    "api": "redis.Redis.execute_command"
+  },
+  "redis.arch-gruppo": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "gruppo",
+    "file": "algoritmi/cache.py",
+    "da": 48,
+    "a": 49,
+    "atteso": "Scrittura · 2 e 3",
+    "api": "redis.Redis.smembers"
+  },
+  "redis.arch-totale": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "totale",
+    "file": "algoritmi/cache.py",
+    "da": 52,
+    "a": 57,
+    "atteso": "1240 centesimi",
+    "api": "redis.Redis.pipeline"
+  },
+  "redis.arch-preleva": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "preleva",
+    "file": "algoritmi/cache.py",
+    "da": 60,
+    "a": 69,
+    "atteso": "Un successo, un rifiuto e 1 quaderno rimasto",
+    "api": "redis.Redis.eval"
+  },
+  "redis.arch-memoria": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "memoria",
+    "file": "algoritmi/cache.py",
+    "da": 72,
+    "a": 75,
+    "atteso": "TTL iniziale di circa 60 secondi",
+    "api": "redis.Redis.ttl"
+  },
+  "redis.arch-messaggio": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "messaggio",
+    "file": "algoritmi/cache.py",
+    "da": 78,
+    "a": 80,
+    "atteso": "Evento di lettura del prodotto 2",
+    "api": "redis.Redis.xadd"
+  },
+  "redis.arch-esauriti": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "esauriti",
+    "file": "algoritmi/cache.py",
+    "da": 83,
+    "a": 85,
+    "atteso": "atlante:3",
+    "api": "redis.Redis.execute_command"
+  },
+  "redis.arch-inventario": {
+    "via": "algoritmi",
+    "db": "redis",
+    "k": "inventario",
+    "file": "algoritmi/cache.py",
+    "da": 88,
+    "a": 89,
+    "atteso": "3 chiavi",
+    "api": "redis.Redis.scan_iter"
+  },
+  "supabase.arch-crea": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "crea",
+    "file": "cloud/crea.sql",
+    "da": 3,
+    "a": 11,
+    "atteso": "Tabella scorte_atlante"
+  },
+  "supabase.arch-grant": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "grant",
+    "file": "cloud/crea.sql",
+    "da": 13,
+    "a": 15,
+    "atteso": "Utente anonimo rifiutato"
+  },
+  "supabase.arch-rls": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "rls",
+    "file": "cloud/crea.sql",
+    "da": 17,
+    "a": 20,
+    "atteso": "Cambio proprietario rifiutato"
+  },
+  "supabase.arch-indice": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "indice",
+    "file": "cloud/crea.sql",
+    "da": 22,
+    "a": 23,
+    "atteso": "Indice per proprietario e nome"
+  },
+  "supabase.arch-preleva": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "preleva",
+    "file": "cloud/crea.sql",
+    "da": 25,
+    "a": 33,
+    "atteso": "Un solo prelievo da tre"
+  },
+  "supabase.arch-totale": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "totale",
+    "file": "cloud/crea.sql",
+    "da": 35,
+    "a": 41,
+    "atteso": "490 centesimi dopo il prelievo"
+  },
+  "supabase.arch-permessi": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "permessi",
+    "file": "cloud/crea.sql",
+    "da": 43,
+    "a": 46,
+    "atteso": "Due funzioni riservate agli utenti autenticati"
+  },
+  "supabase.arch-prefisso": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "prefisso",
+    "file": "cloud/prefisso.sql",
+    "da": 1,
+    "a": 8,
+    "atteso": "La percentuale è un carattere letterale"
+  },
+  "supabase.arch-bucket": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "bucket",
+    "file": "cloud/crea.sql",
+    "da": 49,
+    "a": 50,
+    "atteso": "Bucket inventario-atlante privato"
+  },
+  "supabase.arch-cartelle": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "cartelle",
+    "file": "cloud/crea.sql",
+    "da": 52,
+    "a": 57,
+    "atteso": "Il secondo utente non legge il file"
+  },
+  "supabase.arch-client": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "client",
+    "file": "cloud/prova.mjs",
+    "da": 6,
+    "a": 11,
+    "atteso": "Client senza sessioni persistenti",
+    "api": "SupabaseClient"
+  },
+  "supabase.arch-sessione": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "sessione",
+    "file": "cloud/prova.mjs",
+    "da": 17,
+    "a": 27,
+    "atteso": "Identità verificata dopo il nuovo accesso",
+    "api": "GoTrueClient.signInWithPassword"
+  },
+  "supabase.arch-cerca": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "cerca",
+    "file": "cloud/prova.mjs",
+    "da": 35,
+    "a": 40,
+    "atteso": "Penna · 2 pezzi",
+    "api": "PostgrestFilterBuilder.ilike"
+  },
+  "supabase.arch-isolamento": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "isolamento",
+    "file": "cloud/prova.mjs",
+    "da": 41,
+    "a": 45,
+    "atteso": "Nessun trasferimento consentito"
+  },
+  "supabase.arch-realtime": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "realtime",
+    "file": "cloud/prova.mjs",
+    "da": 49,
+    "a": 59,
+    "atteso": "Canale attivo sul progetto locale",
+    "api": "SupabaseClient.channel"
+  },
+  "supabase.arch-eventi": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "eventi",
+    "file": "cloud/prova.mjs",
+    "da": 60,
+    "a": 71,
+    "atteso": "Un evento al titolare, zero osservati dal secondo account",
+    "api": "SupabaseClient.rpc"
+  },
+  "supabase.arch-storage": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "storage",
+    "file": "cloud/prova.mjs",
+    "da": 74,
+    "a": 79,
+    "atteso": "Quaderno",
+    "api": "StorageFileApi.upload"
+  },
+  "supabase.arch-funzione": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "funzione",
+    "file": "supabase/functions/riepilogo/index.ts",
+    "da": 2,
+    "a": 12,
+    "atteso": "Accesso anonimo rifiutato"
+  },
+  "supabase.arch-rpc": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "rpc",
+    "file": "supabase/functions/riepilogo/index.ts",
+    "da": 13,
+    "a": 20,
+    "atteso": "Riepilogo del proprietario"
+  },
+  "supabase.arch-invoca": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "invoca",
+    "file": "cloud/prova.mjs",
+    "da": 82,
+    "a": 85,
+    "atteso": "3 prodotti · 3 pezzi · 490 centesimi",
+    "api": "FunctionsClient.invoke"
+  },
+  "supabase.arch-chiudi": {
+    "via": "algoritmi",
+    "db": "supabase",
+    "k": "chiudi",
+    "file": "cloud/prova.mjs",
+    "da": 89,
+    "a": 92,
+    "atteso": "Canali rimossi e sessione chiusa",
+    "api": "SupabaseClient.removeAllChannels"
+  },
+  "dbcodice.arch-py-sqlite": {
+    "via": "connessioni",
+    "db": "sqlite",
+    "k": "py-sqlite",
+    "file": "python/connessioni.py",
+    "da": 17,
+    "a": 20,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        82,
+        83
+      ],
+      [
+        97,
+        103
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-sqlite": {
+    "via": "connessioni",
+    "db": "sqlite",
+    "k": "js-sqlite",
+    "file": "client/leggi.js",
+    "da": 16,
+    "a": 22,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-sqlite": {
+    "via": "connessioni",
+    "db": "sqlite",
+    "k": "ts-sqlite",
+    "file": "client/leggi.ts",
+    "da": 18,
+    "a": 24,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-sqlite": {
+    "via": "connessioni",
+    "db": "sqlite",
+    "k": "cs-sqlite",
+    "file": "csharp/Program.cs",
+    "da": 15,
+    "a": 19,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": [
+      [
+        41,
+        53
+      ]
+    ]
+  },
+  "dbcodice.arch-rust-sqlite": {
+    "via": "connessioni",
+    "db": "sqlite",
+    "k": "rust-sqlite",
+    "file": "rust/src/main.rs",
+    "da": 14,
+    "a": 21,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-sqlite": {
+    "via": "connessioni",
+    "db": "sqlite",
+    "k": "cpp-sqlite",
+    "file": "cpp/sql.cpp",
+    "da": 20,
+    "a": 22,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": [
+      [
+        39,
+        46
+      ],
+      [
+        71,
+        85
+      ]
+    ]
+  },
+  "dbcodice.arch-py-pg": {
+    "via": "connessioni",
+    "db": "pg",
+    "k": "py-pg",
+    "file": "python/connessioni.py",
+    "da": 23,
+    "a": 26,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        82,
+        83
+      ],
+      [
+        97,
+        103
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-pg": {
+    "via": "connessioni",
+    "db": "pg",
+    "k": "js-pg",
+    "file": "client/leggi.js",
+    "da": 24,
+    "a": 31,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-pg": {
+    "via": "connessioni",
+    "db": "pg",
+    "k": "ts-pg",
+    "file": "client/leggi.ts",
+    "da": 26,
+    "a": 33,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-pg": {
+    "via": "connessioni",
+    "db": "pg",
+    "k": "cs-pg",
+    "file": "csharp/Program.cs",
+    "da": 21,
+    "a": 26,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": [
+      [
+        41,
+        53
+      ]
+    ]
+  },
+  "dbcodice.arch-rust-pg": {
+    "via": "connessioni",
+    "db": "pg",
+    "k": "rust-pg",
+    "file": "rust/src/main.rs",
+    "da": 23,
+    "a": 32,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-pg": {
+    "via": "connessioni",
+    "db": "pg",
+    "k": "cpp-pg",
+    "file": "cpp/sql.cpp",
+    "da": 30,
+    "a": 34,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": [
+      [
+        39,
+        46
+      ],
+      [
+        71,
+        85
+      ]
+    ]
+  },
+  "dbcodice.arch-py-mysql": {
+    "via": "connessioni",
+    "db": "mysql",
+    "k": "py-mysql",
+    "file": "python/connessioni.py",
+    "da": 29,
+    "a": 33,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        82,
+        83
+      ],
+      [
+        97,
+        103
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-mysql": {
+    "via": "connessioni",
+    "db": "mysql",
+    "k": "js-mysql",
+    "file": "client/leggi.js",
+    "da": 33,
+    "a": 39,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-mysql": {
+    "via": "connessioni",
+    "db": "mysql",
+    "k": "ts-mysql",
+    "file": "client/leggi.ts",
+    "da": 35,
+    "a": 41,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-mysql": {
+    "via": "connessioni",
+    "db": "mysql",
+    "k": "cs-mysql",
+    "file": "csharp/Program.cs",
+    "da": 28,
+    "a": 33,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": [
+      [
+        41,
+        53
+      ]
+    ]
+  },
+  "dbcodice.arch-rust-mysql": {
+    "via": "connessioni",
+    "db": "mysql",
+    "k": "rust-mysql",
+    "file": "rust/src/main.rs",
+    "da": 34,
+    "a": 42,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-mysql": {
+    "via": "connessioni",
+    "db": "mysql",
+    "k": "cpp-mysql",
+    "file": "cpp/sql.cpp",
+    "da": 30,
+    "a": 34,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": [
+      [
+        39,
+        46
+      ],
+      [
+        71,
+        85
+      ]
+    ]
+  },
+  "dbcodice.arch-py-sqlserver": {
+    "via": "connessioni",
+    "db": "sqlserver",
+    "k": "py-sqlserver",
+    "file": "python/connessioni.py",
+    "da": 36,
+    "a": 42,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        82,
+        83
+      ],
+      [
+        97,
+        103
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-sqlserver": {
+    "via": "connessioni",
+    "db": "sqlserver",
+    "k": "js-sqlserver",
+    "file": "client/leggi.js",
+    "da": 41,
+    "a": 50,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-sqlserver": {
+    "via": "connessioni",
+    "db": "sqlserver",
+    "k": "ts-sqlserver",
+    "file": "client/leggi.ts",
+    "da": 43,
+    "a": 52,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-sqlserver": {
+    "via": "connessioni",
+    "db": "sqlserver",
+    "k": "cs-sqlserver",
+    "file": "csharp/Program.cs",
+    "da": 35,
+    "a": 39,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": [
+      [
+        41,
+        53
+      ]
+    ]
+  },
+  "dbcodice.arch-rust-sqlserver": {
+    "via": "connessioni",
+    "db": "sqlserver",
+    "k": "rust-sqlserver",
+    "file": "rust/src/main.rs",
+    "da": 44,
+    "a": 56,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-sqlserver": {
+    "via": "connessioni",
+    "db": "sqlserver",
+    "k": "cpp-sqlserver",
+    "file": "cpp/sql.cpp",
+    "da": 24,
+    "a": 28,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": [
+      [
+        39,
+        46
+      ],
+      [
+        71,
+        85
+      ]
+    ]
+  },
+  "dbcodice.arch-py-mongo": {
+    "via": "connessioni",
+    "db": "mongo",
+    "k": "py-mongo",
+    "file": "python/connessioni.py",
+    "da": 45,
+    "a": 47,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        87,
+        89
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-mongo": {
+    "via": "connessioni",
+    "db": "mongo",
+    "k": "js-mongo",
+    "file": "client/leggi.js",
+    "da": 52,
+    "a": 60,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-mongo": {
+    "via": "connessioni",
+    "db": "mongo",
+    "k": "ts-mongo",
+    "file": "client/leggi.ts",
+    "da": 54,
+    "a": 62,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-mongo": {
+    "via": "connessioni",
+    "db": "mongo",
+    "k": "cs-mongo",
+    "file": "csharp/Program.cs",
+    "da": 55,
+    "a": 66,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": []
+  },
+  "dbcodice.arch-rust-mongo": {
+    "via": "connessioni",
+    "db": "mongo",
+    "k": "rust-mongo",
+    "file": "rust/src/main.rs",
+    "da": 58,
+    "a": 67,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-mongo": {
+    "via": "connessioni",
+    "db": "mongo",
+    "k": "cpp-mongo",
+    "file": "cpp/nosql.cpp",
+    "da": 32,
+    "a": 45,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": [
+      [
+        46,
+        56
+      ]
+    ]
+  },
+  "dbcodice.arch-py-redis": {
+    "via": "connessioni",
+    "db": "redis",
+    "k": "py-redis",
+    "file": "python/connessioni.py",
+    "da": 50,
+    "a": 52,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        90,
+        91
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-redis": {
+    "via": "connessioni",
+    "db": "redis",
+    "k": "js-redis",
+    "file": "client/leggi.js",
+    "da": 62,
+    "a": 69,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-redis": {
+    "via": "connessioni",
+    "db": "redis",
+    "k": "ts-redis",
+    "file": "client/leggi.ts",
+    "da": 64,
+    "a": 71,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-redis": {
+    "via": "connessioni",
+    "db": "redis",
+    "k": "cs-redis",
+    "file": "csharp/Program.cs",
+    "da": 68,
+    "a": 75,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": []
+  },
+  "dbcodice.arch-rust-redis": {
+    "via": "connessioni",
+    "db": "redis",
+    "k": "rust-redis",
+    "file": "rust/src/main.rs",
+    "da": 69,
+    "a": 74,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-redis": {
+    "via": "connessioni",
+    "db": "redis",
+    "k": "cpp-redis",
+    "file": "cpp/nosql.cpp",
+    "da": 15,
+    "a": 25,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": []
+  },
+  "dbcodice.arch-py-supabase": {
+    "via": "connessioni",
+    "db": "supabase",
+    "k": "py-supabase",
+    "file": "python/connessioni.py",
+    "da": 55,
+    "a": 58,
+    "atteso": "Penna",
+    "client": "py",
+    "extra": [
+      [
+        92,
+        96
+      ],
+      [
+        67,
+        79
+      ]
+    ]
+  },
+  "dbcodice.arch-js-supabase": {
+    "via": "connessioni",
+    "db": "supabase",
+    "k": "js-supabase",
+    "file": "client/leggi.js",
+    "da": 71,
+    "a": 80,
+    "atteso": "Penna",
+    "client": "js",
+    "extra": [
+      [
+        9,
+        14
+      ]
+    ]
+  },
+  "dbcodice.arch-ts-supabase": {
+    "via": "connessioni",
+    "db": "supabase",
+    "k": "ts-supabase",
+    "file": "client/leggi.ts",
+    "da": 73,
+    "a": 82,
+    "atteso": "Penna",
+    "client": "ts",
+    "extra": [
+      [
+        9,
+        16
+      ]
+    ]
+  },
+  "dbcodice.arch-cs-supabase": {
+    "via": "connessioni",
+    "db": "supabase",
+    "k": "cs-supabase",
+    "file": "csharp/Program.cs",
+    "da": 77,
+    "a": 86,
+    "atteso": "Penna",
+    "client": "cs",
+    "extra": []
+  },
+  "dbcodice.arch-rust-supabase": {
+    "via": "connessioni",
+    "db": "supabase",
+    "k": "rust-supabase",
+    "file": "rust/src/main.rs",
+    "da": 76,
+    "a": 84,
+    "atteso": "Penna",
+    "client": "rust",
+    "extra": []
+  },
+  "dbcodice.arch-cpp-supabase": {
+    "via": "connessioni",
+    "db": "supabase",
+    "k": "cpp-supabase",
+    "file": "cpp/sql.cpp",
+    "da": 48,
+    "a": 55,
+    "atteso": "Penna",
+    "client": "cpp",
+    "extra": [
+      [
+        56,
+        69
+      ]
+    ]
+  },
+  "dbcodice.arch-contesto": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "contesto",
+    "file": "python/connessioni.py",
+    "da": 67,
+    "a": 79
+  },
+  "dbcodice.arch-parametri": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "parametri",
+    "file": "python/connessioni.py",
+    "da": 86,
+    "a": 96
+  },
+  "dbcodice.arch-sql": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "sql",
+    "file": "python/connessioni.py",
+    "da": 97,
+    "a": 103
+  },
+  "dbcodice.arch-chiave": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "chiave",
+    "file": "python/server.py",
+    "da": 13,
+    "a": 24
+  },
+  "dbcodice.arch-modello": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "modello",
+    "file": "python/server.py",
+    "da": 27,
+    "a": 40
+  },
+  "dbcodice.arch-middleware": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "middleware",
+    "file": "python/server.py",
+    "da": 43,
+    "a": 50
+  },
+  "dbcodice.arch-lettura": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "lettura",
+    "file": "python/server.py",
+    "da": 53,
+    "a": 59
+  },
+  "dbcodice.arch-prefisso": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "prefisso",
+    "file": "python/server.py",
+    "da": 62,
+    "a": 67
+  },
+  "dbcodice.arch-crea": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "crea",
+    "file": "python/server.py",
+    "da": 70,
+    "a": 77
+  },
+  "dbcodice.arch-scrivi": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "scrivi",
+    "file": "python/scrittura.py",
+    "da": 18,
+    "a": 24
+  },
+  "dbcodice.arch-duplicato": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "duplicato",
+    "file": "python/scrittura.py",
+    "da": 25,
+    "a": 34
+  },
+  "dbcodice.arch-salvaredis": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "salvaredis",
+    "file": "python/scrittura.py",
+    "da": 37,
+    "a": 50
+  },
+  "dbcodice.arch-salvamongo": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "salvamongo",
+    "file": "python/scrittura.py",
+    "da": 58,
+    "a": 65
+  },
+  "dbcodice.arch-salvasupa": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "salvasupa",
+    "file": "python/scrittura.py",
+    "da": 66,
+    "a": 70
+  },
+  "dbcodice.arch-escape": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "escape",
+    "file": "python/scrittura.py",
+    "da": 75,
+    "a": 89
+  },
+  "dbcodice.arch-altri": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "altri",
+    "file": "python/scrittura.py",
+    "da": 95,
+    "a": 107
+  },
+  "dbcodice.arch-node": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "node",
+    "file": "client/server.ts",
+    "da": 5,
+    "a": 19
+  },
+  "dbcodice.arch-aspnet": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "aspnet",
+    "file": "csharp/Program.cs",
+    "da": 106,
+    "a": 120
+  },
+  "dbcodice.arch-axum": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "axum",
+    "file": "rust/src/main.rs",
+    "da": 100,
+    "a": 108
+  },
+  "dbcodice.arch-risposta": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "risposta",
+    "file": "rust/src/main.rs",
+    "da": 110,
+    "a": 118
+  },
+  "dbcodice.arch-verifica": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "verifica",
+    "file": "prove/http.mjs",
+    "da": 17,
+    "a": 31
+  },
+  "dbcodice.arch-gara": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "gara",
+    "file": "prove/sql.py",
+    "da": 98,
+    "a": 109
+  },
+  "dbcodice.arch-rollback": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "rollback",
+    "file": "prove/sql.py",
+    "da": 79,
+    "a": 90
+  },
+  "dbcodice.arch-pyside": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "pyside",
+    "file": "python/finestra.py",
+    "da": 11,
+    "a": 16,
+    "atteso": "PEN → Penna"
+  },
+  "dbcodice.arch-richiesta": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "richiesta",
+    "file": "python/finestra.py",
+    "da": 23,
+    "a": 34,
+    "atteso": "PEN → Penna"
+  },
+  "dbcodice.arch-mostra": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "mostra",
+    "file": "python/finestra.py",
+    "da": 38,
+    "a": 52,
+    "atteso": "PEN → Penna"
+  },
+  "dbcodice.arch-invio": {
+    "via": "backend",
+    "db": "dbcodice",
+    "k": "invio",
+    "file": "python/finestra.py",
+    "da": 58,
+    "a": 67,
+    "atteso": "PEN → Penna"
+  }
+}

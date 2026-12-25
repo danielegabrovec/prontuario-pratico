@@ -1,0 +1,12 @@
+target/
+build/
+bin/
+obj/
+node_modules/
+.vite/
+__pycache__/
+gen/
+*.sqlite*
+*.log
+*.user
+.env*

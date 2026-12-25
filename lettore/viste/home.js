@@ -1,4 +1,14 @@
+import { titoloBackend } from '../atlante/backend.js'
+import { titoloGui } from '../atlante/scorte.js'
 // Home (#/): ricerca grande, le aree con i cataloghi, «Riprendi», recenti e preferiti.
+import { titoloAvanzato } from '../atlante/avanzati.js'
+import { titoloDati } from '../atlante/laboratorio-dati.js'
+import { titoloWeb } from '../atlante/laboratorio-web.js'
+import { titoloNet } from '../atlante/laboratorio-net.js'
+import { titoloBanco } from '../atlante/banco-qt.js'
+import { titoloMagazzino } from '../atlante/magazzino.js'
+import { accessiPrincipali } from '../atlante/priorita.js'
+import { selettoreHome } from '../atlante/esplora.js'
 import { ctx, cat, arg, tintaArea } from '../contesto.js'
 import { e, icona, numero } from '../util.js'
 import { leggiRotta } from '../stato.js'
@@ -17,7 +27,15 @@ export function titoloRotta(r) {
     case 'argomento': { const a = arg(r.id); return a ? `${cat(a.cat)?.titolo} › ${a.titolo}` : 'Argomento' }
     case 'voce': { const v = D.perId.get(r.id); return v ? `${cat(v.cat)?.titolo} › ${v.t}` : 'Voce' }
     case 'cerca': return r.testo ? `Ricerca «${r.testo}»` : 'Ricerca'
-    case 'confronta': return r.chiave ? `Confronta: ${D.concetti[r.chiave]?.t ?? D.domini[r.chiave] ?? r.chiave}` : 'Confronta i linguaggi'
+    case 'confronta': if(titoloBackend(r.chiave))return titoloBackend(r.chiave)
+      if(titoloGui(r.chiave))return titoloGui(r.chiave)
+      if(titoloAvanzato(r.chiave))return titoloAvanzato(r.chiave)
+      if(titoloDati(r.chiave))return titoloDati(r.chiave)
+      if(titoloWeb(r.chiave))return titoloWeb(r.chiave)
+      if(titoloNet(r.chiave))return titoloNet(r.chiave)
+      if(titoloBanco(r.chiave))return titoloBanco(r.chiave)
+      if(titoloMagazzino(r.chiave))return titoloMagazzino(r.chiave)
+      return r.chiave?.startsWith('python.') ? 'Interfacce Python · '+(D.perId.get('tkinter.lab-'+r.chiave.slice(7))?.t||'Confronto') : r.chiave?.startsWith('interfacce.') ? 'MAUI e Blazor · '+(D.perId.get('maui.'+r.chiave.slice(11))?.t||'Confronto') : r.chiave?.startsWith('desktop.') ? 'WPF e Avalonia · '+(D.perId.get('wpf.'+r.chiave.slice(8))?.t||'Confronto') : r.chiave ? `Confronta: ${D.concetti[r.chiave]?.t ?? D.domini[r.chiave] ?? r.chiave}` : 'Confronta i linguaggi'
     case 'raccolte': return 'Raccolte'
     case 'raccolta': return trova(ctx.raccolte, r.id)?.nome ?? 'Raccolta'
     case 'recenti': return 'Cronologia'
@@ -48,10 +66,13 @@ export function home() {
 <section class="eroe">
   <div class="eroe-testa"><img class="eroe-icona" src="${e(ctx.icona)}" alt="" width="76" height="76"><div><h1>${e(D.titolo)}</h1><p class="sotto">${numero(k.voci)} voci schematiche in ${numero(k.cataloghi)} cataloghi. Cerca un compito, confronta i linguaggi, salva quello che usi.</p></div></div>
   <form class="cerca-grande" role="search" data-fa="cerca-grande"><label class="vh" for="q-grande">Cerca nel prontuario</label>${icona('cerca')}<input id="q-grande" name="q" type="search" placeholder="Che cosa vuoi fare? Per esempio: leggere un file riga per riga" autocomplete="off" spellcheck="false" enterkeyhint="search"><kbd title="Premi / per cercare da qualsiasi pagina">/</kbd></form>
+  <nav class="modi" aria-label="Accessi rapidi"><a href="#confronta/server.modifica.django.flask">Laboratorio backend</a><a href="#confronta/gui.elenco.tkinter.pyside">Scorte desktop</a><a href="#confronta/av.api.modifica.fastapi.aspnet">Dati avanzati</a><a href="#confronta/dati.connessioni.sqlite.py">Atlante dati</a><a href="#confronta/webreact.react.scorta-stato">Magazzino web</a><a href="#confronta/netapi.lista">Tre API a confronto</a><a href="#confronta/banco.avvio">Magazzino Qt</a><a href="#confronta/rust.scarico">Magazzino Rust</a><a href="#confronta/python.saluto">Interfacce Python</a><a href="#a/py.collezioni">Collezioni Python</a><a href="#cerca/?modo=api">Riferimento API</a><a href="#confronta">Confronta</a><a href="#confronta/desktop.saluto">WPF e Avalonia</a><a href="#confronta/interfacce.saluto">MAUI e Blazor</a><button data-lavoro="apri">Il mio spazio</button></nav>
   <p class="esempi"><span>Prova con</span>${ESEMPI.map((x) => `<a href="#cerca/${encodeURIComponent(x)}">${e(x)}</a>`).join('')}</p>
   ${riprendi}
 </section>
-<section class="aree" aria-labelledby="t-aree"><h2 id="t-aree" class="sezione">Le nove aree</h2><div class="griglia-aree">${D.aree.map(areaCarta).join('')}</div></section>
+${accessiPrincipali()}
+${selettoreHome()}
+<section class="aree" aria-labelledby="t-aree"><h2 id="t-aree" class="sezione">Esplora le ${D.aree.length} aree</h2><div class="griglia-aree">${D.aree.map(areaCarta).join('')}</div></section>
 <section class="colonne">
   <div class="colonna"><h2 class="sezione">${icona('recenti')}Aperte di recente</h2>${recenti.length ? elencoBreve(recenti) + '<a class="altro" href="#recenti">Tutta la cronologia</a>' : vuoto('recenti', 'Ancora niente', 'Le voci che apri compaiono qui.')}</div>
   <div class="colonna"><h2 class="sezione">${icona('stella')}Preferiti</h2>${preferiti.length ? elencoBreve(preferiti.slice(0, 6)) + `<a class="altro" href="#raccolta/${PREFERITI}">Tutti i preferiti (${numero(preferiti.length)})</a>` : vuoto('stella', 'Nessun preferito', 'Premi la stella accanto a una voce, o il tasto <kbd>s</kbd> con la voce aperta.')}</div>

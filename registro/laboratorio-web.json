@@ -1,0 +1,928 @@
+{
+  "js.scorta-nome": {
+    "file": "esercizi/casi.js",
+    "da": 2,
+    "a": 5,
+    "via": "webcoppie",
+    "caso": "nome",
+    "api": "Array.map"
+  },
+  "js.scorta-filtra": {
+    "file": "esercizi/casi.js",
+    "da": 8,
+    "a": 11,
+    "via": "webcoppie",
+    "caso": "filtra",
+    "api": "Array.filter"
+  },
+  "js.scorta-cerca": {
+    "file": "esercizi/casi.js",
+    "da": 14,
+    "a": 17,
+    "via": "webcoppie",
+    "caso": "cerca",
+    "api": "Array.find"
+  },
+  "js.scorta-somma": {
+    "file": "esercizi/casi.js",
+    "da": 20,
+    "a": 23,
+    "via": "webcoppie",
+    "caso": "somma",
+    "api": "Array.reduce"
+  },
+  "js.scorta-quale": {
+    "file": "esercizi/casi.js",
+    "da": 26,
+    "a": 29,
+    "via": "webcoppie",
+    "caso": "quale",
+    "api": "Array.some"
+  },
+  "js.scorta-tutti": {
+    "file": "esercizi/casi.js",
+    "da": 32,
+    "a": 35,
+    "via": "webcoppie",
+    "caso": "tutti",
+    "api": "Array.every"
+  },
+  "js.scorta-ordina": {
+    "file": "esercizi/casi.js",
+    "da": 38,
+    "a": 41,
+    "via": "webcoppie",
+    "caso": "ordina",
+    "api": "Array.toSorted"
+  },
+  "js.scorta-indice": {
+    "file": "esercizi/casi.js",
+    "da": 44,
+    "a": 47,
+    "via": "webcoppie",
+    "caso": "indice",
+    "api": "Map.get"
+  },
+  "js.scorta-insieme": {
+    "file": "esercizi/casi.js",
+    "da": 50,
+    "a": 54,
+    "via": "webcoppie",
+    "caso": "insieme",
+    "api": "Set.add"
+  },
+  "js.scorta-copia": {
+    "file": "esercizi/casi.js",
+    "da": 57,
+    "a": 61,
+    "via": "webcoppie",
+    "caso": "copia"
+  },
+  "js.scorta-gruppi": {
+    "file": "esercizi/casi.js",
+    "da": 64,
+    "a": 67,
+    "via": "webcoppie",
+    "caso": "gruppi",
+    "api": "Object.groupBy"
+  },
+  "js.scorta-massimo": {
+    "file": "esercizi/casi.js",
+    "da": 70,
+    "a": 73,
+    "via": "webcoppie",
+    "caso": "massimo",
+    "api": "Math.max"
+  },
+  "js.scorta-ultimo": {
+    "file": "esercizi/casi.js",
+    "da": 76,
+    "a": 79,
+    "via": "webcoppie",
+    "caso": "ultimo",
+    "api": "Array.at"
+  },
+  "js.scorta-pagina": {
+    "file": "esercizi/casi.js",
+    "da": 82,
+    "a": 85,
+    "via": "webcoppie",
+    "caso": "pagina",
+    "api": "Array.slice"
+  },
+  "js.scorta-tabella": {
+    "file": "esercizi/casi.js",
+    "da": 88,
+    "a": 91,
+    "via": "webcoppie",
+    "caso": "tabella",
+    "api": "Object.fromEntries"
+  },
+  "js.scorta-unisci": {
+    "file": "esercizi/casi.js",
+    "da": 94,
+    "a": 97,
+    "via": "webcoppie",
+    "caso": "unisci",
+    "api": "Array.flatMap"
+  },
+  "js.scorta-promesse": {
+    "file": "esercizi/casi.js",
+    "da": 100,
+    "a": 104,
+    "via": "webcoppie",
+    "caso": "promesse",
+    "api": "Promise.all"
+  },
+  "js.scorta-esiti": {
+    "file": "esercizi/casi.js",
+    "da": 107,
+    "a": 111,
+    "via": "webcoppie",
+    "caso": "esiti",
+    "api": "Promise.allSettled"
+  },
+  "js.scorta-parametri": {
+    "file": "esercizi/casi.js",
+    "da": 114,
+    "a": 117,
+    "via": "webcoppie",
+    "caso": "parametri"
+  },
+  "js.scorta-centesimi": {
+    "file": "esercizi/casi.js",
+    "da": 120,
+    "a": 123,
+    "via": "webcoppie",
+    "caso": "centesimi"
+  },
+  "ts.scorta-nome": {
+    "file": "esercizi/casi.ts",
+    "da": 4,
+    "a": 7,
+    "via": "webcoppie",
+    "caso": "nome",
+    "api": "Readonly"
+  },
+  "ts.scorta-filtra": {
+    "file": "esercizi/casi.ts",
+    "da": 10,
+    "a": 13,
+    "via": "webcoppie",
+    "caso": "filtra"
+  },
+  "ts.scorta-cerca": {
+    "file": "esercizi/casi.ts",
+    "da": 16,
+    "a": 19,
+    "via": "webcoppie",
+    "caso": "cerca"
+  },
+  "ts.scorta-somma": {
+    "file": "esercizi/casi.ts",
+    "da": 22,
+    "a": 25,
+    "via": "webcoppie",
+    "caso": "somma"
+  },
+  "ts.scorta-quale": {
+    "file": "esercizi/casi.ts",
+    "da": 28,
+    "a": 31,
+    "via": "webcoppie",
+    "caso": "quale"
+  },
+  "ts.scorta-tutti": {
+    "file": "esercizi/casi.ts",
+    "da": 34,
+    "a": 37,
+    "via": "webcoppie",
+    "caso": "tutti",
+    "api": "Pick"
+  },
+  "ts.scorta-ordina": {
+    "file": "esercizi/casi.ts",
+    "da": 40,
+    "a": 43,
+    "via": "webcoppie",
+    "caso": "ordina"
+  },
+  "ts.scorta-indice": {
+    "file": "esercizi/casi.ts",
+    "da": 46,
+    "a": 49,
+    "via": "webcoppie",
+    "caso": "indice"
+  },
+  "ts.scorta-insieme": {
+    "file": "esercizi/casi.ts",
+    "da": 52,
+    "a": 56,
+    "via": "webcoppie",
+    "caso": "insieme"
+  },
+  "ts.scorta-copia": {
+    "file": "esercizi/casi.ts",
+    "da": 59,
+    "a": 63,
+    "via": "webcoppie",
+    "caso": "copia",
+    "api": "Partial"
+  },
+  "ts.scorta-gruppi": {
+    "file": "esercizi/casi.ts",
+    "da": 66,
+    "a": 70,
+    "via": "webcoppie",
+    "caso": "gruppi"
+  },
+  "ts.scorta-massimo": {
+    "file": "esercizi/casi.ts",
+    "da": 73,
+    "a": 76,
+    "via": "webcoppie",
+    "caso": "massimo"
+  },
+  "ts.scorta-ultimo": {
+    "file": "esercizi/casi.ts",
+    "da": 79,
+    "a": 84,
+    "via": "webcoppie",
+    "caso": "ultimo"
+  },
+  "ts.scorta-pagina": {
+    "file": "esercizi/casi.ts",
+    "da": 87,
+    "a": 90,
+    "via": "webcoppie",
+    "caso": "pagina"
+  },
+  "ts.scorta-tabella": {
+    "file": "esercizi/casi.ts",
+    "da": 93,
+    "a": 96,
+    "via": "webcoppie",
+    "caso": "tabella",
+    "api": "Record"
+  },
+  "ts.scorta-unisci": {
+    "file": "esercizi/casi.ts",
+    "da": 99,
+    "a": 102,
+    "via": "webcoppie",
+    "caso": "unisci"
+  },
+  "ts.scorta-promesse": {
+    "file": "esercizi/casi.ts",
+    "da": 105,
+    "a": 110,
+    "via": "webcoppie",
+    "caso": "promesse",
+    "api": "Awaited"
+  },
+  "ts.scorta-esiti": {
+    "file": "esercizi/casi.ts",
+    "da": 113,
+    "a": 117,
+    "via": "webcoppie",
+    "caso": "esiti"
+  },
+  "ts.scorta-parametri": {
+    "file": "esercizi/casi.ts",
+    "da": 120,
+    "a": 123,
+    "via": "webcoppie",
+    "caso": "parametri",
+    "api": "Record"
+  },
+  "ts.scorta-centesimi": {
+    "file": "esercizi/casi.ts",
+    "da": 126,
+    "a": 129,
+    "via": "webcoppie",
+    "caso": "centesimi"
+  },
+  "html.scorta-pagina": {
+    "file": "viste/index.html",
+    "da": 1,
+    "a": 10,
+    "via": "weblayout",
+    "api": "html"
+  },
+  "html.scorta-script": {
+    "file": "viste/index.html",
+    "da": 7,
+    "a": 10,
+    "via": "weblayout",
+    "api": "script"
+  },
+  "html.scorta-stato": {
+    "file": "viste/index.html",
+    "da": 13,
+    "a": 17,
+    "via": "weblayout",
+    "api": "header"
+  },
+  "html.scorta-totali": {
+    "file": "viste/index.html",
+    "da": 18,
+    "a": 22,
+    "via": "weblayout",
+    "api": "section"
+  },
+  "html.scorta-ricerca": {
+    "file": "viste/index.html",
+    "da": 23,
+    "a": 26,
+    "via": "weblayout",
+    "api": "input"
+  },
+  "html.scorta-disponibili": {
+    "file": "viste/index.html",
+    "da": 27,
+    "a": 33,
+    "via": "weblayout",
+    "api": "select"
+  },
+  "html.scorta-ordine": {
+    "file": "viste/index.html",
+    "da": 34,
+    "a": 42,
+    "via": "weblayout",
+    "api": "button"
+  },
+  "html.scorta-vuoto": {
+    "file": "viste/index.html",
+    "da": 43,
+    "a": 48,
+    "via": "weblayout",
+    "api": "ul"
+  },
+  "html.scorta-dettaglio": {
+    "file": "viste/index.html",
+    "da": 49,
+    "a": 60,
+    "via": "weblayout",
+    "api": "aside"
+  },
+  "html.scorta-riga": {
+    "file": "viste/index.html",
+    "da": 63,
+    "a": 67,
+    "via": "weblayout",
+    "api": "template"
+  },
+  "css.scorta-sistema": {
+    "file": "viste/stile.css",
+    "da": 1,
+    "a": 4,
+    "via": "weblayout",
+    "api": "box-sizing"
+  },
+  "css.scorta-flex": {
+    "file": "viste/stile.css",
+    "da": 5,
+    "a": 7,
+    "via": "weblayout",
+    "api": "flex-wrap"
+  },
+  "css.scorta-numeri": {
+    "file": "viste/stile.css",
+    "da": 11,
+    "a": 15,
+    "via": "weblayout",
+    "api": "grid-template-columns"
+  },
+  "css.scorta-campi": {
+    "file": "viste/stile.css",
+    "da": 16,
+    "a": 20,
+    "via": "weblayout",
+    "api": "align-items"
+  },
+  "css.scorta-focus": {
+    "file": "viste/stile.css",
+    "da": 21,
+    "a": 25,
+    "via": "weblayout",
+    "api": "outline-offset"
+  },
+  "css.scorta-pannelli": {
+    "file": "viste/stile.css",
+    "da": 26,
+    "a": 28,
+    "via": "weblayout",
+    "api": "grid-template-columns"
+  },
+  "css.scorta-riga": {
+    "file": "viste/stile.css",
+    "da": 31,
+    "a": 37,
+    "via": "weblayout",
+    "api": "overflow-wrap"
+  },
+  "css.scorta-valori": {
+    "file": "viste/stile.css",
+    "da": 38,
+    "a": 40,
+    "via": "weblayout",
+    "api": "text-align"
+  },
+  "css.scorta-tablet": {
+    "file": "viste/stile.css",
+    "da": 42,
+    "a": 45,
+    "via": "weblayout",
+    "api": "@media"
+  },
+  "css.scorta-telefono": {
+    "file": "viste/stile.css",
+    "da": 46,
+    "a": 54,
+    "via": "weblayout",
+    "api": "grid-column"
+  },
+  "css.scorta-stampa": {
+    "file": "viste/stile.css",
+    "da": 55,
+    "a": 60,
+    "via": "weblayout",
+    "api": "break-inside"
+  },
+  "dom.scorta-testo": {
+    "file": "viste/vista.js",
+    "da": 10,
+    "a": 12,
+    "via": "webdom",
+    "api": "Node.textContent"
+  },
+  "dom.scorta-riga": {
+    "file": "viste/vista.js",
+    "da": 14,
+    "a": 25,
+    "via": "webdom",
+    "api": "Node.cloneNode"
+  },
+  "dom.scorta-aggiorna": {
+    "file": "viste/vista.js",
+    "da": 27,
+    "a": 36,
+    "via": "webdom",
+    "api": "ParentNode.replaceChildren"
+  },
+  "dom.scorta-dettaglio": {
+    "file": "viste/vista.js",
+    "da": 37,
+    "a": 42,
+    "via": "webdom",
+    "api": "Node.textContent"
+  },
+  "dom.scorta-delega": {
+    "file": "viste/vista.js",
+    "da": 45,
+    "a": 51,
+    "via": "webdom",
+    "api": "Element.closest"
+  },
+  "dom.scorta-scarica": {
+    "file": "viste/vista.js",
+    "da": 53,
+    "a": 64,
+    "via": "webdom",
+    "api": "AbortSignal.timeout"
+  },
+  "dom.scorta-ritardo": {
+    "file": "viste/vista.js",
+    "da": 65,
+    "a": 74,
+    "via": "webdom",
+    "api": "Response.ok"
+  },
+  "dom.scorta-filtra": {
+    "file": "viste/vista.js",
+    "da": 76,
+    "a": 81,
+    "via": "webdom",
+    "api": "HTMLInputElement.value"
+  },
+  "dom.scorta-azzera": {
+    "file": "viste/vista.js",
+    "da": 83,
+    "a": 91,
+    "via": "webdom",
+    "api": "Event.preventDefault"
+  },
+  "dom.scorta-avvio": {
+    "file": "viste/vista.js",
+    "da": 93,
+    "a": 102,
+    "via": "webdom"
+  },
+  "react.scorta-radice": {
+    "file": "viste/react.tsx",
+    "da": 13,
+    "a": 16,
+    "via": "webreact"
+  },
+  "react.scorta-scarica": {
+    "file": "viste/react.tsx",
+    "da": 5,
+    "a": 11,
+    "via": "webreact"
+  },
+  "react.scorta-tipi": {
+    "file": "viste/Inventario.tsx",
+    "da": 6,
+    "a": 14,
+    "via": "webreact"
+  },
+  "react.scorta-totale": {
+    "file": "viste/Inventario.tsx",
+    "da": 16,
+    "a": 23,
+    "via": "webreact"
+  },
+  "react.scorta-dettaglio": {
+    "file": "viste/Inventario.tsx",
+    "da": 25,
+    "a": 38,
+    "via": "webreact"
+  },
+  "react.scorta-stato": {
+    "file": "viste/Inventario.tsx",
+    "da": 42,
+    "a": 48,
+    "via": "webreact",
+    "api": "React.useState"
+  },
+  "react.scorta-memo": {
+    "file": "viste/Inventario.tsx",
+    "da": 49,
+    "a": 54,
+    "via": "webreact",
+    "api": "React.useMemo"
+  },
+  "react.scorta-azzera": {
+    "file": "viste/Inventario.tsx",
+    "da": 57,
+    "a": 61,
+    "via": "webreact",
+    "api": "React.useRef"
+  },
+  "react.scorta-aggiorna": {
+    "file": "viste/Inventario.tsx",
+    "da": 63,
+    "a": 76,
+    "via": "webreact",
+    "api": "React.useState"
+  },
+  "react.scorta-campo": {
+    "file": "viste/Inventario.tsx",
+    "da": 85,
+    "a": 90,
+    "via": "webreact",
+    "api": "React.ChangeEvent"
+  },
+  "react.scorta-seleziona": {
+    "file": "viste/Inventario.tsx",
+    "da": 91,
+    "a": 98,
+    "via": "webreact",
+    "api": "React.useState"
+  },
+  "react.scorta-chiavi": {
+    "file": "viste/Inventario.tsx",
+    "da": 109,
+    "a": 122,
+    "via": "webreact",
+    "api": "React.Key"
+  },
+  "next.scorta-layout": {
+    "file": "app/layout.tsx",
+    "da": 1,
+    "a": 8,
+    "via": "webnext"
+  },
+  "next.scorta-pagina": {
+    "file": "app/page.tsx",
+    "da": 1,
+    "a": 9,
+    "via": "webnext"
+  },
+  "next.scorta-azione": {
+    "file": "app/azioni.ts",
+    "da": 1,
+    "a": 13,
+    "via": "webnext"
+  },
+  "next.scorta-client": {
+    "file": "viste/Inventario.tsx",
+    "da": 1,
+    "a": 14,
+    "via": "webnext"
+  },
+  "next.scorta-porta": {
+    "file": "server/esterno.mjs",
+    "da": 4,
+    "a": 10,
+    "via": "webnext"
+  },
+  "next.scorta-limite": {
+    "file": "server/esterno.mjs",
+    "da": 11,
+    "a": 19,
+    "via": "webnext"
+  },
+  "next.scorta-parametri": {
+    "file": "app/articoli/[id]/page.tsx",
+    "da": 6,
+    "a": 10,
+    "via": "webnext",
+    "api": "next/navigation.notFound"
+  },
+  "next.scorta-assente": {
+    "file": "app/articoli/[id]/page.tsx",
+    "da": 11,
+    "a": 14,
+    "via": "webnext",
+    "api": "next/navigation.notFound"
+  },
+  "next.scorta-scheda": {
+    "file": "app/articoli/[id]/page.tsx",
+    "da": 15,
+    "a": 22,
+    "via": "webnext",
+    "api": "next/link.Link"
+  },
+  "next.scorta-ritorno": {
+    "file": "app/not-found.tsx",
+    "da": 1,
+    "a": 4,
+    "via": "webnext",
+    "api": "next/link.Link"
+  },
+  "node.scorta-avvio": {
+    "file": "server/avvio.mjs",
+    "da": 53,
+    "a": 60,
+    "via": "webnode",
+    "api": "net.Server.listen"
+  },
+  "node.scorta-intestazioni": {
+    "file": "server/avvio.mjs",
+    "da": 16,
+    "a": 22,
+    "via": "webnode",
+    "api": "http.createServer"
+  },
+  "node.scorta-risorse": {
+    "file": "server/avvio.mjs",
+    "da": 8,
+    "a": 14,
+    "via": "webnode"
+  },
+  "node.scorta-lettura": {
+    "file": "server/avvio.mjs",
+    "da": 24,
+    "a": 33,
+    "via": "webnode",
+    "api": "fs/promises.readFile"
+  },
+  "node.scorta-origine": {
+    "file": "server/avvio.mjs",
+    "da": 34,
+    "a": 37,
+    "via": "webnode"
+  },
+  "node.scorta-errore": {
+    "file": "server/avvio.mjs",
+    "da": 38,
+    "a": 47,
+    "via": "webnode",
+    "api": "http.ServerResponse.statusCode"
+  },
+  "node.scorta-permessi": {
+    "file": "server/rotte.mjs",
+    "da": 5,
+    "a": 15,
+    "via": "webnode",
+    "api": "crypto.timingSafeEqual"
+  },
+  "node.scorta-corpo": {
+    "file": "server/rotte.mjs",
+    "da": 17,
+    "a": 29,
+    "via": "webnode",
+    "api": "buffer.global.BufferConstructor.concat"
+  },
+  "node.scorta-valida": {
+    "file": "dominio/inventario.mjs",
+    "da": 14,
+    "a": 25,
+    "via": "webnode"
+  },
+  "node.scorta-chiusura": {
+    "file": "server/avvio.mjs",
+    "da": 49,
+    "a": 51,
+    "via": "webnode",
+    "api": "node:sqlite.DatabaseSync.close"
+  },
+  "node.scorta-connessione": {
+    "file": "server/archivio.mjs",
+    "da": 11,
+    "a": 14,
+    "via": "webnode",
+    "api": "node:sqlite.DatabaseSync"
+  },
+  "node.scorta-transazione": {
+    "file": "server/archivio.mjs",
+    "da": 15,
+    "a": 25,
+    "via": "webnode",
+    "api": "node:sqlite.DatabaseSync.exec"
+  },
+  "node.scorta-schema": {
+    "file": "server/archivio.mjs",
+    "da": 32,
+    "a": 37,
+    "via": "webnode",
+    "api": "node:sqlite.DatabaseSync.exec"
+  },
+  "node.scorta-inserisci": {
+    "file": "server/archivio.mjs",
+    "da": 27,
+    "a": 30,
+    "via": "webnode",
+    "api": "node:sqlite.StatementSync.run"
+  },
+  "node.scorta-trova": {
+    "file": "server/archivio.mjs",
+    "da": 39,
+    "a": 43,
+    "via": "webnode",
+    "api": "node:sqlite.StatementSync.get"
+  },
+  "node.scorta-saldo": {
+    "file": "server/archivio.mjs",
+    "da": 45,
+    "a": 53,
+    "via": "webnode",
+    "api": "node:sqlite.DatabaseSync.prepare"
+  },
+  "node.scorta-soglia": {
+    "file": "server/archivio.mjs",
+    "da": 55,
+    "a": 57,
+    "via": "webnode",
+    "api": "node:sqlite.StatementSync.all"
+  },
+  "node.scorta-aggiorna": {
+    "file": "server/archivio.mjs",
+    "da": 59,
+    "a": 63,
+    "via": "webnode",
+    "api": "node:sqlite.StatementSync.run"
+  },
+  "node.scorta-cancella": {
+    "file": "server/archivio.mjs",
+    "da": 65,
+    "a": 68,
+    "via": "webnode",
+    "api": "node:sqlite.StatementSync.run"
+  },
+  "node.scorta-lista": {
+    "file": "server/rotte.mjs",
+    "da": 46,
+    "a": 51,
+    "via": "webrest"
+  },
+  "node.scorta-cerca": {
+    "file": "server/rotte.mjs",
+    "da": 36,
+    "a": 45,
+    "via": "webrest"
+  },
+  "node.scorta-crea": {
+    "file": "server/rotte.mjs",
+    "da": 59,
+    "a": 63,
+    "via": "webrest"
+  },
+  "node.scorta-modifica": {
+    "file": "server/rotte.mjs",
+    "da": 64,
+    "a": 69,
+    "via": "webrest"
+  },
+  "node.scorta-elimina": {
+    "file": "server/rotte.mjs",
+    "da": 54,
+    "a": 58,
+    "via": "webrest"
+  },
+  "node.scorta-prelievo": {
+    "file": "server/rotte.mjs",
+    "da": 70,
+    "a": 75,
+    "via": "webrest"
+  },
+  "node.scorta-lotto": {
+    "file": "server/rotte.mjs",
+    "da": 76,
+    "a": 82,
+    "via": "webrest"
+  },
+  "node.scorta-riepilogo": {
+    "file": "dominio/inventario.mjs",
+    "da": 52,
+    "a": 57,
+    "via": "webrest"
+  },
+  "node.scorta-middleware": {
+    "file": "server/avvio.mjs",
+    "da": 18,
+    "a": 21,
+    "via": "webrest",
+    "api": "http.OutgoingMessage.setHeader"
+  },
+  "node.scorta-conflitto": {
+    "file": "server/avvio.mjs",
+    "da": 41,
+    "a": 46,
+    "via": "webrest"
+  },
+  "electron.scorta-avvio": {
+    "file": "desktop/principale.cjs",
+    "da": 59,
+    "a": 64,
+    "via": "webelectron",
+    "api": "Electron.App.whenReady"
+  },
+  "electron.scorta-finestra": {
+    "file": "desktop/principale.cjs",
+    "da": 42,
+    "a": 50,
+    "via": "webelectron",
+    "api": "Electron.BrowserWindow"
+  },
+  "electron.scorta-navigazione": {
+    "file": "desktop/principale.cjs",
+    "da": 51,
+    "a": 57,
+    "via": "webelectron",
+    "api": "Electron.WebContents.setWindowOpenHandler"
+  },
+  "electron.scorta-ponte": {
+    "file": "desktop/ponte.cjs",
+    "da": 1,
+    "a": 8,
+    "via": "webelectron",
+    "api": "Electron.ContextBridge.exposeInMainWorld"
+  },
+  "electron.scorta-mittente": {
+    "file": "desktop/principale.cjs",
+    "da": 13,
+    "a": 21,
+    "via": "webelectron",
+    "api": "Electron.IpcMain.handle"
+  },
+  "electron.scorta-lettura": {
+    "file": "desktop/principale.cjs",
+    "da": 23,
+    "a": 30,
+    "via": "webelectron",
+    "api": "Electron.App.getPath"
+  },
+  "electron.scorta-scrittura": {
+    "file": "desktop/principale.cjs",
+    "da": 31,
+    "a": 39,
+    "via": "webelectron"
+  },
+  "electron.scorta-filtri": {
+    "file": "dominio/inventario.mjs",
+    "da": 36,
+    "a": 42,
+    "via": "webelectron"
+  },
+  "electron.scorta-ripristino": {
+    "file": "viste/vista.js",
+    "da": 93,
+    "a": 102,
+    "via": "webelectron",
+    "api": "Electron.IpcRenderer.invoke"
+  },
+  "electron.scorta-prepara": {
+    "file": "prepara.mjs",
+    "da": 12,
+    "a": 15,
+    "via": "webelectron"
+  },
+  "electron.scorta-pacchetto": {
+    "file": "impacchetta.mjs",
+    "da": 5,
+    "a": 12,
+    "via": "webelectron"
+  }
+}

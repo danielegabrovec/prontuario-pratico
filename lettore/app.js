@@ -1,4 +1,7 @@
-// Prontuario Pratico — il lettore. Un solo file HTML, offline, routing con l’hash.
+// Prontuario Pratico — avvio offline e navigazione.
+import './atlante/atlante.css'
+import { preparaPannelli, aDestra, liberaPannello } from './atlante/pannelli.js'
+import { preparaSpazio, barraSpazio } from './atlante/spazio.js'
 // Avvio: apre il blob dei dati, disegna la vista corrente, poi prepara l’indice di
 // ricerca nei momenti liberi. Gli eventi sono delegati: ogni pulsante ha un data-fa.
 import { $, $$, avviso, copia, e, icona, quandoLibero, rimanda, scarica } from './util.js'
@@ -18,6 +21,14 @@ import { raccolta, raccolte, recenti } from './viste/raccolte.js'
 import { albero } from './viste/albero.js'
 import { dettaglio, rigaVoce, tabellaVoci, testoStella, vuoto } from './viste/comuni.js'
 import { creaTavolozza } from './tavolozza.js'
+import { collegaProveAvanzate } from './atlante/prove-avanzate.js'
+import { collegaAnteprimaWeb } from './atlante/anteprima-web.js'
+import { collegaMagazzino } from './atlante/magazzino.js'
+import { collegaPython } from './atlante/python.js'
+import { collegaPriorita } from './atlante/priorita.js'
+import { collegaHome, aggiornaHome } from './atlante/esplora.js'
+import { classifica } from './atlante/percorsi.js'
+import { avviaApi, mostraApi } from './atlante/api.js'
 import { preparaStampa } from './stampa.js'
 
 const tempi = {}
@@ -125,7 +136,9 @@ const vediEroe = 'IntersectionObserver' in window
 function disegna({ daRicerca = false } = {}) {
   const rotta = leggiRotta(location.hash)
   const stessaVista = rotta.vista === ctx.rotta.vista
+  liberaPannello()
   ctx.rotta = rotta
+  barraSpazio()
   ctx.ultimaAperta = rotta.vista === 'voce' ? rotta.id : null
   hashDisegnato = location.hash
   radice.dataset.vista = rotta.vista
@@ -139,6 +152,8 @@ function disegna({ daRicerca = false } = {}) {
   if (rotta.vista === 'cerca' && ctx.risultati) evidenzia(principale, ctx.risultati.analisi.termini)
   if (rotta.vista === 'voce' && $('.vista-voce')) { colora($('.vista-voce .sintassi code') ?? document.createElement('code')); segnaRecente(rotta.id) }
   indiceEl.innerHTML = albero(rotta)
+  if (rotta.vista==='cerca') mostraApi(rotta)
+  if (rotta.vista==='home') aggiornaHome()
   $('.albero [aria-current]', indiceEl)?.scrollIntoView({ block: 'nearest' })
   if (!daRicerca) q.value = rotta.vista === 'cerca' ? rotta.testo : ''
   for (const a of $$('#barra .azioni a')) a.toggleAttribute('aria-current', a.dataset.vista === rotta.vista || (a.dataset.vista === 'raccolte' && rotta.vista === 'raccolta'))
@@ -166,9 +181,14 @@ function apriRiga(riga, apri, { silenziosa = false } = {}) {
     det.dataset.pronto = ''
     osservaCodice(det)
   }
+  if(!silenziosa && aDestra(riga,apri)){
+    if(riga.classList.contains('aperta')){ctx.ultimaAperta=riga.dataset.id;segnaRecente(riga.dataset.id)}
+    return
+  }
   det.hidden = !ora
   riga.classList.toggle('aperta', ora)
   riga.querySelector('.apri')?.setAttribute('aria-expanded', String(ora))
+  if(!ora && ctx.ultimaAperta===riga.dataset.id)ctx.ultimaAperta=null
   if (ora && !silenziosa) {
     ctx.ultimaAperta = riga.dataset.id
     segnaRecente(riga.dataset.id)
@@ -227,6 +247,7 @@ async function prova(fig) {
 
 // ---------- filtri locali (argomento e catalogo) ----------
 function filtraTabella() {
+  liberaPannello()
   const vista = $('.vista-argomento')
   if (!vista) return
   const testo = $('[data-fa="filtra-tabella"]', vista).value
@@ -388,6 +409,7 @@ const AZIONI = {
     ctx.memoria.scrivi('variante', b.dataset.l)
   },
   'apri-tutte': (b) => {
+    liberaPannello()
     const apri = b.getAttribute('aria-pressed') !== 'true'
     for (const r of $$('#principale tr.riga:not([hidden])')) apriRiga(r, apri, { silenziosa: true })
     b.setAttribute('aria-pressed', String(apri))
@@ -473,7 +495,22 @@ document.addEventListener('click', (ev) => {
 
 document.addEventListener('change', (ev) => {
   const t = ev.target
-  if (t.dataset.fa === 'in-raccolta') {
+  if(t.matches('select[data-dati-vai]')&&/^#confronta\/(dati|av|gui|server)\./.test(t.value)){
+    const tipo=t.dataset.datiVai
+    location.hash=t.value
+    requestAnimationFrame(()=>document.querySelector('.lab-dati select[data-dati-vai="'+CSS.escape(tipo)+'"]')?.focus({preventScroll:true}))
+    return
+  }
+  if(t.id==='caso-desktop'){
+    location.hash='#confronta/'+t.dataset.viaLab+'.'+encodeURIComponent(t.value)
+    return
+  }
+  if (t.id==='percorso') {
+    ctx.memoria.scrivi('percorso', Number(t.value))
+    aggiornaHome()
+    indiceEl.innerHTML = albero(ctx.rotta)
+    $('#percorso').focus()
+  } else if (t.dataset.fa === 'in-raccolta') {
     const { stato, presente } = R.alterna(ctx.raccolte, t.dataset.racc, t.dataset.id, t.checked)
     ctx.raccolte = stato
     ctx.salvaRaccolte()
@@ -482,6 +519,11 @@ document.addEventListener('change', (ev) => {
     avviso(`${presente ? 'Aggiunta a' : 'Tolta da'} «${R.trova(ctx.raccolte, t.dataset.racc).nome}»`)
   } else if (t.dataset.fa === 'filtro') {
     const f = { ...ctx.rotta.filtri, [t.dataset.chiave]: t.value || undefined }
+    if(t.dataset.chiave==='gruppo'){
+      for(const k of ['area','cat','arg','versione','lingua','ambito'])delete f[k]
+    }
+    if (['area','cat'].includes(t.dataset.chiave)) { delete f.arg; delete f.versione }
+    if (['membro','versione'].includes(t.dataset.chiave) && t.value && f.modo==='esempi') f.modo='api'
     if (t.dataset.chiave === 'area' && f.cat && cat(f.cat)?.area !== f.area) delete f.cat
     location.hash = hashDi({ vista: 'cerca', testo: ctx.rotta.testo, filtri: f })
   } else if (t.dataset.fa === 'importa') {
@@ -594,13 +636,55 @@ async function avvia() {
   }
   tempi.dati = performance.now()
   ctx.D = preparaDati(dati)
+  classifica(ctx.D)
   ctx.indice = creaIndice(ctx.D)
+  avviaApi()
+  collegaHome()
+  collegaPriorita()
+  collegaPython(disegna)
+  collegaMagazzino()
+  collegaAnteprimaWeb()
+  collegaProveAvanzate()
+  preparaPannelli(apriRiga)
+  const ripristina = sessione => {
+    if(!sessione)return
+    if(location.hash!==sessione.hash)history.replaceState(null,'',sessione.hash)
+    disegna()
+    if(sessione.id){
+      const tr=principale.querySelector('tr.riga[data-id="'+CSS.escape(sessione.id)+'"]')
+      if(tr){
+        apriRiga(tr,true)
+        tr.querySelector('.apri')?.focus({preventScroll:true})
+      }
+    }
+    scrollTo(0,sessione.y||0)
+  }
+  const sessione=preparaSpazio(ripristina,()=>{
+    const id=ctx.ultimaAperta
+    contaPreferiti()
+    disegna({daRicerca:true})
+    if(id){
+      const tr=principale.querySelector('tr.riga[data-id="'+CSS.escape(id)+'"]')
+      if(tr)apriRiga(tr,true)
+    }
+  })
   contaPreferiti()
-  disegna()
+  if(sessione&&(!location.hash||location.hash===sessione.hash))ripristina(sessione)
+  else disegna()
   tempi.primoDisegno = performance.now()
   requestAnimationFrame(() => setTimeout(() => { tempi.dipinto = performance.now() }, 0))
   addEventListener('hashchange', () => { if (location.hash !== hashDisegnato) disegna() })
-  addEventListener('popstate', () => { if (location.hash !== hashDisegnato) disegna() })
+  // La cronologia conserva l'approfondimento da cui si è aperta una scheda.
+  document.addEventListener('click',ev=>{
+    const a=ev.target.closest('a[href^="#"]')
+    if(!a||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||!location.hash)return
+    history.replaceState({ritorno:{hash:location.hash,y:scrollY,id:ctx.ultimaAperta}},'',location.href)
+  },true)
+  addEventListener('popstate', ev=>{
+    if(location.hash===hashDisegnato)return
+    if(ev.state?.ritorno?.hash===location.hash)ripristina(ev.state.ritorno)
+    else disegna()
+  })
   preparaStampa({ apriRiga, coloraTutto })
   // L’indice di ricerca si costruisce a pezzi, quando il browser non ha altro da fare.
   quandoLibero(function passo(scadenza) {

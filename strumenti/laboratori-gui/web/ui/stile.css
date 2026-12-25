@@ -1,0 +1,43 @@
+* { box-sizing:border-box }
+body { margin:0; color:#152f4a; background:#f1f5fa; font:16px/1.5 system-ui,sans-serif }
+main { max-width:1100px; padding:clamp(16px,4vw,36px); margin:auto }
+header,.azioni,#ricerca { display:flex; flex-wrap:wrap; gap:10px; align-items:end }
+header { justify-content:space-between; margin-bottom:18px }
+h1,h2 { margin:0; letter-spacing:-.03em }
+h1 { font-size:36px }
+h2 { font-size:20px; margin-bottom:14px }
+small { color:#006655; font-weight:650 }
+strong { font-size:1.2rem; background:#153755; color:white; padding:12px 20px; border-radius:12px }
+fieldset { padding:0; margin:0; border:0; min-width:0 }
+legend { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+#ricerca label { flex:1; min-width:160px }
+input,button { font:inherit; border:1px solid #72899f; border-radius:7px; padding:9px 13px;
+  min-height:42px; max-width:100%; min-width:0; color:inherit; background:white }
+input { display:block; margin-top:4px; width:100% }
+button { cursor:pointer; font-weight:600 }
+button:hover { background:#e2eef9 }
+button[type=submit] { background:#006655; color:white; border-color:#006655 }
+button[type=submit]:hover { background:#084940 }
+:focus-visible { outline:3px solid #be5000; outline-offset:3px }
+.pannelli { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:18px; margin:18px 0 }
+section,#editor { padding:20px; background:white; border-radius:14px; border:1px solid #c9d6e2; min-width:0 }
+#editor { border-top:4px solid #006655 }
+#editor label { display:block; margin:9px 0 }
+[aria-invalid=true] { border-color:#972538; background:#ffeff1 }
+.azioni { margin:18px 0 10px }
+.azioni button { flex:1 }
+[data-op=rileggi] { display:block; width:100%; color:#912d34; border:0 }
+table { width:100%; border-collapse:collapse; text-align:left; font-variant-numeric:tabular-nums }
+td,th { padding:8px; border-bottom:1px solid #cddbe7; overflow-wrap:anywhere }
+td:not(:first-child),th:not(:first-child) { text-align:right }
+tr:has([aria-pressed=true]) { background:#d7f0e9 }
+td button { padding:3px; border:0; color:#145481; background:none; text-align:left; overflow-wrap:anywhere }
+#messaggio { border-left:4px solid #006655; padding:12px; background:white }
+body[data-esito=conflitto] #messaggio,body[data-esito=invalido] #messaggio { border-color:#972538;color:#881b30 }
+@media (max-width:780px) {
+  .pannelli { grid-template-columns:1fr }
+  #ricerca label { flex-basis:100% }
+  td,th { padding:5px }
+  section,#editor { padding:14px }
+  button { padding-inline:9px }
+}

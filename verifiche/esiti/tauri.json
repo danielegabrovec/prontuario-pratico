@@ -1821,5 +1821,54 @@
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
+  },
+  "tauri.scorte-avvio": {
+    "impronta": "e429cc43ffc3ee69eb0bd38dc14ade0636d43da5346520d75dc6ebbfae25d2d3",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tauri.scorte-cerca": {
+    "impronta": "e99fd9b58e782b67816ff95d4605c2aa62d0312dea53bc34dfef8a2f374786be",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tauri.scorte-elenco": {
+    "impronta": "07e56edf9da1cc2339154afad3adc6f4992ff7a23b2eaeb051b9699fd5d1e51c",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tauri.scorte-editor": {
+    "impronta": "f91a83bd45d3edc3c2bf74ea4f2765ac55f8779fd36f541a6b3d38d6a80de27b",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tauri.scorte-azioni": {
+    "impronta": "db528908e827422d7d661f3f08696a4d4360e5523942419ebce5443007d11dac",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tauri.scorte-attesa": {
+    "impronta": "69a1f31c7d1d7eaf3c427844e9dfb7ac264ae22d890372fb516f0f66dba58d68",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "tauri.scorte-test": {
+    "impronta": "bbac28a68c6f091b9af9649979851ee244362f9e46efee54344f95712e272b6f",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

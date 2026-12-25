@@ -1,0 +1,29 @@
+* { box-sizing:border-box }
+body { margin:0; color:#142f49; background:#f2f6fb; font:16px/1.5 system-ui,sans-serif }
+main { max-width:860px; padding:24px clamp(14px,4vw,36px); margin:auto }
+nav,form,.dati { display:flex; flex-wrap:wrap; gap:16px; align-items:center }
+nav { border-bottom:1px solid #b2c5d6 }
+nav a { padding:10px 0; border-bottom:3px solid transparent; text-decoration:none }
+[aria-current] { border-color:#007463; font-weight:bold }
+.sopra { margin:30px 0 0; color:#006557; font-weight:650; letter-spacing:.04em }
+h1 { margin:0 0 20px; font-size:clamp(30px,5vw,46px) }
+form { align-items:end }
+label { min-width:0 }
+label:has([type=checkbox]) { padding:.65em 0 }
+input,button { accent-color:#007466; font:inherit }
+input:not([type=checkbox]) { display:block; width:100%; margin-top:5px; background:white; padding:10px; border:1px solid #698098; border-radius:6px }
+button { padding:11px 22px; background:#16436c; border:0; border-radius:6px; color:white; cursor:pointer }
+button:disabled { opacity:.65 }
+a,.link { color:#164e80; text-decoration:underline }
+form a,.link { background:none; padding:11px 0 }
+:focus-visible { outline:3px solid #b04200; outline-offset:3px }
+.dati { margin:28px 0 16px; padding:20px; border-radius:12px; background:#14395b; color:#d5e9ff }
+.dati p { flex:1; margin:0; min-width:70px }
+strong { display:block; color:white; font-size:1.4rem; overflow-wrap:anywhere }
+table { width:100%; border-collapse:collapse; background:white; text-align:left }
+caption { text-align:left; font-weight:bold; padding-block:12px }
+tr { border-bottom:1px solid #dce5ed }
+th,td { padding:clamp(6px,2vw,14px); font-variant-numeric:tabular-nums }
+th:first-child { overflow-wrap:anywhere; max-width:32vw }
+thead { background:#e3edf6 }
+td,th:not(:first-child) { text-align:right }

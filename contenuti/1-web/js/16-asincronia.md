@@ -293,9 +293,9 @@ dentro 1
 dentro 2
 ```
 
-## Eseguire più operazioni in parallelo {#promise-all}
+## Attendere più Promise insieme {#promise-all}
 sintassi: await Promise.all([promessa1, promessa2, …])
-cosa: Avvia tutto insieme e aspetta che tutte finiscano: restituisce i risultati nell’ordine dato. Se una sola fallisce, `Promise.all` si rifiuta subito.
+cosa: Attende le promesse ricevute e restituisce i risultati nell’ordine di ingresso. Al primo rifiuto propaga il motivo senza annullare le altre operazioni.
 cerca: Promise.all promise promesse parallelo insieme contemporanea aspettare tutte attendere risultati
 concetto: asincrono.attendi-tutte
 livello: base

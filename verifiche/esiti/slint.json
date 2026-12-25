@@ -508,5 +508,194 @@
     "strumento": "Rust 1.100.0 + Slint 1.19.1 (cargo)",
     "adattatore": "slint/1",
     "quando": "2026-12-05"
+  },
+  "slint.mag-avvio": {
+    "impronta": "9686887a6626f7a652c78dbb3141b19ee34c1ea37044d2149934244c2d480a17",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-dimensioni": {
+    "impronta": "cc1e99aff24caaa187a33ba994c4594608f8fe7c84647128cb90409b424e5b6c",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-stato": {
+    "impronta": "f5d8ee71b38b46d19ce01ae165619448d79c2ab78ba0f7bab16e989cb1cd1494",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-modello": {
+    "impronta": "7a0bd6fc95628e873e45aa79dda424fa75f43dd80898c32e49e53c7facd18d01",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-colonna": {
+    "impronta": "d9df54057d8392653be32150fb8d5cebefe01f2981238d33745ac1e737c761d4",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-testata": {
+    "impronta": "ff42ed78ce4b45fbbddd5dd5d5941450e8fcfb2b15189299f5e6f9d999f4dd14",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-tipografia": {
+    "impronta": "75c9cc75834fd7ff97fa14bedf9210af603c53e842df30b918e951af24218345",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-righe": {
+    "impronta": "7e2e62040cdc3fc02938678e7e217c5860bd2e8570446ca4f11b1761b581c41b",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-esito": {
+    "impronta": "97e05eda29c711b07fde6c494aab6d210ea6f127747601345fe2c722da4c4d35",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-riga": {
+    "impronta": "dea41b5cc3001c7a59e7426c8f8ade7701a2705f0ba526e54c9d688eb8d3a8e1",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-pulsante": {
+    "impronta": "fd37707075db4edcd6562f229aa6a7a970e718ca1bdab6b9b08bf60a438a12a5",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-eventi": {
+    "impronta": "aa1d3899145177bd6e8ea0c8aa278ce4fc7b67accb73516ea1d049ae9c80ece2",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-aggiorna": {
+    "impronta": "f8bb5fde7f2b9d0e597e77df4d91754bce9f595d7efd9b9048a470ea6a91a7de",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-dati": {
+    "impronta": "fd827c5d313ffd01cf679f4651fbc709bf329a4a5652bdb865d8a38d5543de60",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-chiusura": {
+    "impronta": "5d71fd4d83270b2f919bae7c546902cea4174ec14f553ab053f3f50eb00c248d",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-scorri": {
+    "impronta": "15cacf229fcff3623a002863976071474b389a2e53094264fadd066e942d9184",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-ambiente": {
+    "impronta": "5475908b88555e713867294045bf3ac57dfcc6db63d833f444df1e3a258791be",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-clic": {
+    "impronta": "7733e0a4818eb4bdda59e0853c0ba5eebb71ac45b44d16fa8f39a5423f414936",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-verifica": {
+    "impronta": "1c322d5e3ec863821ad9bae27cab82f88936005043a65d9a9c12271beddeab66",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.mag-ritorno": {
+    "impronta": "5fa536ae83d2dce08ebd5558bbc172907bccb310e78c3315fb00230f92fb08b6",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-avvio": {
+    "impronta": "7660d91e5dc9b3adcff22b91dda97fcaa7654e75212eea6774f57b4c43376ea5",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-cerca": {
+    "impronta": "9614e2d7230387ed25e0cd96aa288cc46ee13e4aaba4162e907f4ea778089942",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-elenco": {
+    "impronta": "9f8bdf66282d5714aa9274eee2978e1ecd33a4f0015b7a2bf624e4a44f3d0710",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-editor": {
+    "impronta": "822474bb3f27fa2a172f68952a0602fc79f99643b455884b9a9411ef93454e0f",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-azioni": {
+    "impronta": "900e5307158bd0acf00fa84ab9b4093ed1dbc91c728576a2775bb62372778b5e",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-attesa": {
+    "impronta": "fc88ab1689b97a4c28169acdefd02e2a0a6c6b54c1d570c7cd85ee4a82097e76",
+    "stato": "compilato",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "slint.scorte-test": {
+    "impronta": "f66cbcc77333033666253be85065eb628ce9f789f47da6371e8f30ad5cd89efb",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

@@ -1,0 +1,73 @@
+{
+  "firma": "400ca5310481f942e16f646cfff23618bed6c26b51dde12cabba8f4aa55053df",
+  "esiti": {
+    "modello": {
+      "esito": "Riapertura e limiti OK",
+      "ms": 359
+    },
+    "tkinter": {
+      "esito": "24 gesti OK",
+      "ms": 1495
+    },
+    "pyside": {
+      "esito": "24 gesti OK",
+      "ms": 1802
+    },
+    "qml": {
+      "esito": "24 gesti OK",
+      "ms": 2257
+    },
+    "qt": {
+      "esito": "24 gesti OK",
+      "ms": 6144
+    },
+    "quick": {
+      "esito": "24 gesti OK",
+      "ms": 4399
+    },
+    "wpf": {
+      "esito": "24 gesti OK",
+      "ms": 4165
+    },
+    "avalonia": {
+      "esito": "24 gesti OK",
+      "ms": 3504
+    },
+    "winui": {
+      "esito": "24 gesti OK",
+      "ms": 5280
+    },
+    "maui": {
+      "esito": "24 gesti OK",
+      "ms": 4602
+    },
+    "egui": {
+      "esito": "1 passed",
+      "ms": 6514
+    },
+    "iced": {
+      "esito": "1 passed",
+      "ms": 4159
+    },
+    "gpui": {
+      "esito": "1 passed",
+      "ms": 4610
+    },
+    "slint": {
+      "esito": "1 passed",
+      "ms": 4363
+    },
+    "tauri": {
+      "esito": "24 gesti OK",
+      "ms": 4614
+    },
+    "backend": {
+      "esito": "Axum OK",
+      "ms": 19086
+    },
+    "electron": {
+      "esito": "Tastiera, conflitto e riapertura OK",
+      "ms": 85861
+    }
+  }
+}

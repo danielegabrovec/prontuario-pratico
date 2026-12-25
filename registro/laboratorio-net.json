@@ -1,0 +1,883 @@
+{
+  "cs.net-record": {
+    "file": "Esercizi/tipi.cs",
+    "da": 11,
+    "a": 15,
+    "via": "csharp",
+    "caso": "record"
+  },
+  "cs.net-destruttura": {
+    "file": "Esercizi/tipi.cs",
+    "da": 18,
+    "a": 22,
+    "via": "csharp",
+    "caso": "destruttura"
+  },
+  "cs.net-tupla": {
+    "file": "Esercizi/tipi.cs",
+    "da": 25,
+    "a": 29,
+    "via": "csharp",
+    "caso": "tupla"
+  },
+  "cs.net-pattern": {
+    "file": "Esercizi/tipi.cs",
+    "da": 32,
+    "a": 40,
+    "via": "csharp",
+    "caso": "pattern"
+  },
+  "cs.net-opzione": {
+    "file": "Esercizi/tipi.cs",
+    "da": 43,
+    "a": 47,
+    "via": "csharp",
+    "caso": "opzione",
+    "api": "System.Linq.Enumerable.FirstOrDefault``1"
+  },
+  "cs.net-lista": {
+    "file": "Esercizi/tipi.cs",
+    "da": 50,
+    "a": 54,
+    "via": "csharp",
+    "caso": "lista",
+    "api": "System.Collections.Generic.List`1"
+  },
+  "cs.net-dizionario": {
+    "file": "Esercizi/tipi.cs",
+    "da": 57,
+    "a": 61,
+    "via": "csharp",
+    "caso": "dizionario",
+    "api": "System.Linq.Enumerable.ToDictionary``2"
+  },
+  "cs.net-insieme": {
+    "file": "Esercizi/tipi.cs",
+    "da": 64,
+    "a": 69,
+    "via": "csharp",
+    "caso": "insieme",
+    "api": "System.Collections.Generic.HashSet`1.Add"
+  },
+  "cs.net-where": {
+    "file": "Esercizi/linq.cs",
+    "da": 11,
+    "a": 15,
+    "via": "csharp",
+    "caso": "where",
+    "api": "System.Linq.Enumerable.Where``1"
+  },
+  "cs.net-select": {
+    "file": "Esercizi/linq.cs",
+    "da": 18,
+    "a": 22,
+    "via": "csharp",
+    "caso": "select",
+    "api": "System.Linq.Enumerable.Select``2"
+  },
+  "cs.net-gruppi": {
+    "file": "Esercizi/linq.cs",
+    "da": 25,
+    "a": 29,
+    "via": "csharp",
+    "caso": "gruppi",
+    "api": "System.Linq.Enumerable.GroupBy``2"
+  },
+  "cs.net-join": {
+    "file": "Esercizi/linq.cs",
+    "da": 32,
+    "a": 38,
+    "via": "csharp",
+    "caso": "join",
+    "api": "System.Linq.Enumerable.Join``4"
+  },
+  "cs.net-ordina": {
+    "file": "Esercizi/linq.cs",
+    "da": 41,
+    "a": 45,
+    "via": "csharp",
+    "caso": "ordina",
+    "api": "System.Linq.Enumerable.OrderByDescending``2"
+  },
+  "cs.net-aggregato": {
+    "file": "Esercizi/linq.cs",
+    "da": 48,
+    "a": 52,
+    "via": "csharp",
+    "caso": "aggregato",
+    "api": "System.Linq.Enumerable.Aggregate``2"
+  },
+  "cs.net-pagina": {
+    "file": "Esercizi/linq.cs",
+    "da": 55,
+    "a": 59,
+    "via": "csharp",
+    "caso": "pagina",
+    "api": "System.Linq.Enumerable.Skip``1"
+  },
+  "cs.net-ritardo": {
+    "file": "Esercizi/linq.cs",
+    "da": 62,
+    "a": 69,
+    "via": "csharp",
+    "caso": "ritardo",
+    "api": "System.Linq.Enumerable.ToArray``1"
+  },
+  "cs.net-generica": {
+    "file": "Esercizi/eventi.cs",
+    "da": 11,
+    "a": 15,
+    "via": "csharp",
+    "caso": "generica"
+  },
+  "cs.net-vincolo": {
+    "file": "Esercizi/eventi.cs",
+    "da": 18,
+    "a": 23,
+    "via": "csharp",
+    "caso": "vincolo"
+  },
+  "cs.net-funzione": {
+    "file": "Esercizi/eventi.cs",
+    "da": 26,
+    "a": 30,
+    "via": "csharp",
+    "caso": "funzione"
+  },
+  "cs.net-azione": {
+    "file": "Esercizi/eventi.cs",
+    "da": 33,
+    "a": 40,
+    "via": "csharp",
+    "caso": "azione",
+    "api": "System.Windows.Input.ICommand"
+  },
+  "cs.net-predicato": {
+    "file": "Esercizi/eventi.cs",
+    "da": 43,
+    "a": 47,
+    "via": "csharp",
+    "caso": "predicato"
+  },
+  "cs.net-evento": {
+    "file": "Esercizi/eventi.cs",
+    "da": 50,
+    "a": 57,
+    "via": "csharp",
+    "caso": "evento",
+    "api": "System.ComponentModel.INotifyPropertyChanged.PropertyChanged"
+  },
+  "cs.net-rimuovi": {
+    "file": "Esercizi/eventi.cs",
+    "da": 60,
+    "a": 69,
+    "via": "csharp",
+    "caso": "rimuovi"
+  },
+  "cs.net-comando": {
+    "file": "Esercizi/eventi.cs",
+    "da": 72,
+    "a": 77,
+    "via": "csharp",
+    "caso": "comando",
+    "api": "System.Windows.Input.ICommand.Execute"
+  },
+  "cs.net-attendi": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 11,
+    "a": 15,
+    "via": "csharp",
+    "caso": "attendi"
+  },
+  "cs.net-tutti": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 18,
+    "a": 23,
+    "via": "csharp",
+    "caso": "tutti",
+    "api": "System.Threading.Tasks.Task.WhenAll"
+  },
+  "cs.net-cancella": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 26,
+    "a": 33,
+    "via": "csharp",
+    "caso": "cancella",
+    "api": "System.Threading.CancellationTokenSource.Cancel"
+  },
+  "cs.net-semaforo": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 36,
+    "a": 42,
+    "via": "csharp",
+    "caso": "semaforo",
+    "api": "System.Threading.SemaphoreSlim.WaitAsync"
+  },
+  "cs.net-atomico": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 45,
+    "a": 50,
+    "via": "csharp",
+    "caso": "atomico",
+    "api": "System.Threading.Interlocked.Add"
+  },
+  "cs.net-flusso": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 53,
+    "a": 62,
+    "via": "csharp",
+    "caso": "flusso",
+    "api": "System.Collections.Generic.IAsyncEnumerable`1"
+  },
+  "cs.net-errore": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 65,
+    "a": 70,
+    "via": "csharp",
+    "caso": "errore"
+  },
+  "cs.net-canale": {
+    "file": "Esercizi/asincrono.cs",
+    "da": 73,
+    "a": 79,
+    "via": "csharp",
+    "caso": "canale",
+    "api": "System.Threading.Channels.Channel"
+  },
+  "cs.net-normalizza": {
+    "file": "Esercizi/dati.cs",
+    "da": 11,
+    "a": 15,
+    "via": "csharp",
+    "caso": "normalizza",
+    "api": "System.String.Trim"
+  },
+  "cs.net-valida": {
+    "file": "Esercizi/dati.cs",
+    "da": 18,
+    "a": 22,
+    "via": "csharp",
+    "caso": "valida",
+    "api": "System.ArgumentException"
+  },
+  "cs.net-totale": {
+    "file": "Esercizi/dati.cs",
+    "da": 25,
+    "a": 28,
+    "via": "csharp",
+    "caso": "totale"
+  },
+  "cs.net-json": {
+    "file": "Esercizi/dati.cs",
+    "da": 31,
+    "a": 35,
+    "via": "csharp",
+    "caso": "json",
+    "api": "System.Text.Json.JsonSerializer.Serialize"
+  },
+  "cs.net-deserializza": {
+    "file": "Esercizi/dati.cs",
+    "da": 38,
+    "a": 43,
+    "via": "csharp",
+    "caso": "deserializza",
+    "api": "System.Text.Json.JsonSerializer.Deserialize"
+  },
+  "cs.net-memoria": {
+    "file": "Esercizi/dati.cs",
+    "da": 46,
+    "a": 53,
+    "via": "csharp",
+    "caso": "memoria",
+    "api": "System.IO.MemoryStream"
+  },
+  "cs.net-limite": {
+    "file": "Esercizi/dati.cs",
+    "da": 56,
+    "a": 60,
+    "via": "csharp",
+    "caso": "limite"
+  },
+  "cs.net-vuoto": {
+    "file": "Esercizi/dati.cs",
+    "da": 63,
+    "a": 66,
+    "via": "csharp",
+    "caso": "vuoto"
+  },
+  "aspnet.net-lista": {
+    "file": "Servizio/Rotte.cs",
+    "da": 14,
+    "a": 15,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapGet",
+    "rich": "GET /prodotti?q=PEN&minimo=2",
+    "esito": "200 · Penna, 2 pezzi"
+  },
+  "aspnet.net-cerca": {
+    "file": "Servizio/Rotte.cs",
+    "da": 16,
+    "a": 17,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapGet",
+    "rich": "GET /prodotti/2",
+    "esito": "200 · Penna, 120 centesimi"
+  },
+  "aspnet.net-crea": {
+    "file": "Servizio/Rotte.cs",
+    "da": 19,
+    "a": 25,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapPost",
+    "rich": "POST /prodotti",
+    "esito": "201 · restituisce il nuovo prodotto"
+  },
+  "aspnet.net-modifica": {
+    "file": "Servizio/Rotte.cs",
+    "da": 26,
+    "a": 31,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapPut",
+    "rich": "PUT /prodotti/4",
+    "esito": "200 · quantità aggiornata"
+  },
+  "aspnet.net-elimina": {
+    "file": "Servizio/Rotte.cs",
+    "da": 32,
+    "a": 36,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapDelete",
+    "rich": "DELETE /prodotti/4",
+    "esito": "204 · corpo vuoto"
+  },
+  "aspnet.net-prelievo": {
+    "file": "Servizio/Rotte.cs",
+    "da": 37,
+    "a": 38,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapPost",
+    "rich": "POST /prodotti/1/prelievo",
+    "esito": "200 e 409 · resta un quaderno"
+  },
+  "aspnet.net-lotto": {
+    "file": "Servizio/Rotte.cs",
+    "da": 39,
+    "a": 45,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Builder.EndpointRouteBuilderExtensions.MapPost",
+    "rich": "POST /importa",
+    "esito": "201 · due righe inserite oppure 409 e rollback"
+  },
+  "aspnet.net-riepilogo": {
+    "file": "Servizio/Rotte.cs",
+    "da": 49,
+    "a": 56,
+    "via": "netapi",
+    "api": "Microsoft.AspNetCore.Mvc.ControllerBase",
+    "rich": "GET /riepilogo",
+    "esito": "200 · tre articoli, sei pezzi e 12,40 EUR"
+  },
+  "aspnet.net-middleware": {
+    "file": "Servizio/Program.cs",
+    "da": 38,
+    "a": 50,
+    "via": "netapi",
+    "rich": "Cache-Control",
+    "esito": "no-store · le risposte non vanno memorizzate"
+  },
+  "aspnet.net-conflitto": {
+    "file": "Servizio/Archivio.cs",
+    "da": 39,
+    "a": 46,
+    "via": "netapi",
+    "rich": "POST /prodotti",
+    "esito": "409 · codice o nome già presente"
+  },
+  "fastapi.net-lista": {
+    "file": "Python/server.py",
+    "da": 103,
+    "a": 107,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.get",
+    "rich": "GET /prodotti?q=PEN&minimo=2",
+    "esito": "200 · Penna, 2 pezzi"
+  },
+  "fastapi.net-cerca": {
+    "file": "Python/server.py",
+    "da": 110,
+    "a": 113,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.get",
+    "rich": "GET /prodotti/2",
+    "esito": "200 · Penna, 120 centesimi"
+  },
+  "fastapi.net-crea": {
+    "file": "Python/server.py",
+    "da": 116,
+    "a": 120,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.post",
+    "rich": "POST /prodotti",
+    "esito": "201 · restituisce il nuovo prodotto"
+  },
+  "fastapi.net-modifica": {
+    "file": "Python/server.py",
+    "da": 123,
+    "a": 131,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.put",
+    "rich": "PUT /prodotti/4",
+    "esito": "200 · quantità aggiornata"
+  },
+  "fastapi.net-elimina": {
+    "file": "Python/server.py",
+    "da": 134,
+    "a": 139,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.delete",
+    "rich": "DELETE /prodotti/4",
+    "esito": "204 · corpo vuoto"
+  },
+  "fastapi.net-prelievo": {
+    "file": "Python/server.py",
+    "da": 142,
+    "a": 150,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.post",
+    "rich": "POST /prodotti/1/prelievo",
+    "esito": "200 e 409 · resta un quaderno"
+  },
+  "fastapi.net-lotto": {
+    "file": "Python/server.py",
+    "da": 153,
+    "a": 160,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.post",
+    "rich": "POST /importa",
+    "esito": "201 · due righe inserite oppure 409 e rollback"
+  },
+  "fastapi.net-riepilogo": {
+    "file": "Python/server.py",
+    "da": 163,
+    "a": 168,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.get",
+    "rich": "GET /riepilogo",
+    "esito": "200 · tre articoli, sei pezzi e 12,40 EUR"
+  },
+  "fastapi.net-middleware": {
+    "file": "Python/server.py",
+    "da": 53,
+    "a": 57,
+    "via": "netapi",
+    "api": "fastapi.FastAPI.middleware",
+    "rich": "Cache-Control",
+    "esito": "no-store · le risposte non vanno memorizzate"
+  },
+  "fastapi.net-conflitto": {
+    "file": "Python/server.py",
+    "da": 65,
+    "a": 75,
+    "via": "netapi",
+    "rich": "POST /prodotti",
+    "esito": "409 · codice o nome già presente"
+  },
+  "aspnet.net-kestrel": {
+    "file": "Servizio/Program.cs",
+    "da": 8,
+    "a": 15,
+    "via": "netserver"
+  },
+  "aspnet.net-json": {
+    "file": "Servizio/Program.cs",
+    "da": 17,
+    "a": 22,
+    "via": "netserver"
+  },
+  "aspnet.net-schema": {
+    "file": "Servizio/Program.cs",
+    "da": 23,
+    "a": 26,
+    "via": "netserver"
+  },
+  "aspnet.net-identita": {
+    "file": "Servizio/Accesso.cs",
+    "da": 15,
+    "a": 24,
+    "via": "netserver",
+    "api": "Microsoft.AspNetCore.Authentication.AuthenticationHandler`1"
+  },
+  "aspnet.net-ruolo": {
+    "file": "Servizio/Accesso.cs",
+    "da": 25,
+    "a": 30,
+    "via": "netserver",
+    "api": "Microsoft.AspNetCore.Authentication.AuthenticationTicket"
+  },
+  "aspnet.net-permessi": {
+    "file": "Prove/contratto.mjs",
+    "da": 31,
+    "a": 36,
+    "via": "netserver"
+  },
+  "aspnet.net-pipeline": {
+    "file": "Servizio/Program.cs",
+    "da": 51,
+    "a": 59,
+    "via": "netserver",
+    "api": "Microsoft.AspNetCore.Builder.AuthorizationAppBuilderExtensions.UseAuthorization"
+  },
+  "aspnet.net-vincoli": {
+    "file": "Modello/Prodotto.cs",
+    "da": 11,
+    "a": 20,
+    "via": "netserver"
+  },
+  "efcore.net-modello": {
+    "file": "Servizio/Archivio.cs",
+    "da": 9,
+    "a": 11,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.DbContext"
+  },
+  "efcore.net-chiave": {
+    "file": "Servizio/Archivio.cs",
+    "da": 13,
+    "a": 21,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder.HasIndex"
+  },
+  "efcore.net-config": {
+    "file": "Servizio/Archivio.cs",
+    "da": 23,
+    "a": 28,
+    "via": "netef"
+  },
+  "efcore.net-sqlite": {
+    "file": "Servizio/Archivio.cs",
+    "da": 29,
+    "a": 36,
+    "via": "netef"
+  },
+  "efcore.net-postgres": {
+    "file": "Servizio/Archivio.cs",
+    "da": 31,
+    "a": 35,
+    "via": "netef"
+  },
+  "efcore.net-mysql": {
+    "file": "Servizio/Archivio.cs",
+    "da": 31,
+    "a": 35,
+    "via": "netef"
+  },
+  "efcore.net-sqlserver": {
+    "file": "Servizio/Archivio.cs",
+    "da": 31,
+    "a": 35,
+    "via": "netef"
+  },
+  "efcore.net-factory": {
+    "file": "Servizio/Program.cs",
+    "da": 16,
+    "a": 16,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.IDbContextFactory`1.CreateDbContextAsync"
+  },
+  "efcore.net-scope": {
+    "file": "Servizio/Program.cs",
+    "da": 32,
+    "a": 37,
+    "via": "netef"
+  },
+  "efcore.net-crea": {
+    "file": "Servizio/Archivio.cs",
+    "da": 48,
+    "a": 56,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade.EnsureCreatedAsync"
+  },
+  "efcore.net-lettura": {
+    "file": "Servizio/Archivio.cs",
+    "da": 58,
+    "a": 65,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AsNoTracking``1"
+  },
+  "efcore.net-salva": {
+    "file": "Servizio/Archivio.cs",
+    "da": 67,
+    "a": 71,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync"
+  },
+  "efcore.net-lotto": {
+    "file": "Servizio/Archivio.cs",
+    "da": 73,
+    "a": 82,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade.BeginTransactionAsync"
+  },
+  "efcore.net-stacca": {
+    "file": "Servizio/Archivio.cs",
+    "da": 76,
+    "a": 80,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.EntityState.Detached"
+  },
+  "efcore.net-modifica": {
+    "file": "Servizio/Archivio.cs",
+    "da": 84,
+    "a": 91,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyValues.SetValues"
+  },
+  "efcore.net-cancella": {
+    "file": "Servizio/Rotte.cs",
+    "da": 32,
+    "a": 36,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteDeleteAsync``1"
+  },
+  "efcore.net-preleva": {
+    "file": "Servizio/Archivio.cs",
+    "da": 93,
+    "a": 104,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteUpdateAsync``1"
+  },
+  "efcore.net-conflitto": {
+    "file": "Servizio/Archivio.cs",
+    "da": 99,
+    "a": 103,
+    "via": "netef",
+    "api": "Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.SingleOrDefaultAsync``1"
+  },
+  "efcore.net-annulla": {
+    "file": "Prove/contratto.mjs",
+    "da": 50,
+    "a": 55,
+    "via": "netef"
+  },
+  "efcore.net-concorrenza": {
+    "file": "Prove/contratto.mjs",
+    "da": 58,
+    "a": 63,
+    "via": "netef"
+  },
+  "fastapi.net-modello": {
+    "file": "Python/server.py",
+    "da": 19,
+    "a": 24,
+    "via": "netserver"
+  },
+  "fastapi.net-valida": {
+    "file": "Python/server.py",
+    "da": 26,
+    "a": 32,
+    "via": "netserver"
+  },
+  "fastapi.net-accesso": {
+    "file": "Python/server.py",
+    "da": 40,
+    "a": 50,
+    "via": "netserver",
+    "api": "fastapi.Depends"
+  },
+  "fastapi.net-sqlite": {
+    "file": "Python/server.py",
+    "da": 82,
+    "a": 88,
+    "via": "netserver"
+  },
+  "fastapi.net-parametri": {
+    "file": "Python/server.py",
+    "da": 78,
+    "a": 79,
+    "via": "netserver"
+  },
+  "fastapi.net-avvio": {
+    "file": "Python/server.py",
+    "da": 171,
+    "a": 173,
+    "via": "netserver"
+  },
+  "razor.net-pagina": {
+    "file": "Servizio/Pages/Indice.cshtml",
+    "da": 1,
+    "a": 10,
+    "via": "netweb",
+    "api": "Microsoft.AspNetCore.Mvc.RazorPages.PageModel"
+  },
+  "razor.net-filtro": {
+    "file": "Servizio/Pages/Indice.cshtml",
+    "da": 17,
+    "a": 22,
+    "via": "netweb"
+  },
+  "razor.net-parametri": {
+    "file": "Servizio/Pages/Indice.cshtml.cs",
+    "da": 6,
+    "a": 12,
+    "via": "netweb"
+  },
+  "razor.net-lettura": {
+    "file": "Servizio/Pages/Indice.cshtml.cs",
+    "da": 14,
+    "a": 17,
+    "via": "netweb",
+    "api": "Microsoft.AspNetCore.Mvc.RazorPages.PageModel"
+  },
+  "razor.net-componente": {
+    "file": "Servizio/Pages/Indice.cshtml",
+    "da": 23,
+    "a": 23,
+    "via": "netweb"
+  },
+  "blazor.net-pagina": {
+    "file": "Servizio/Pannello.razor",
+    "da": 11,
+    "a": 19,
+    "via": "netweb",
+    "api": "Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer"
+  },
+  "blazor.net-filtro": {
+    "file": "Servizio/Ricerca.razor",
+    "da": 1,
+    "a": 7,
+    "via": "netweb"
+  },
+  "blazor.net-stato": {
+    "file": "Servizio/Ricerca.razor.cs",
+    "da": 14,
+    "a": 18,
+    "via": "netweb",
+    "api": "Microsoft.AspNetCore.Components.ComponentBase.OnAfterRender"
+  },
+  "blazor.net-lettura": {
+    "file": "Servizio/Ricerca.razor.cs",
+    "da": 20,
+    "a": 33,
+    "via": "netweb",
+    "api": "Microsoft.AspNetCore.Components.InjectAttribute"
+  },
+  "blazor.net-annulla": {
+    "file": "Servizio/Ricerca.razor.cs",
+    "da": 42,
+    "a": 46,
+    "via": "netweb"
+  },
+  "blazor.net-tabella": {
+    "file": "Servizio/Tabella.razor",
+    "da": 17,
+    "a": 30,
+    "via": "netweb"
+  },
+  "blazor.net-totale": {
+    "file": "Servizio/Tabella.razor",
+    "da": 2,
+    "a": 14,
+    "via": "netweb"
+  },
+  "cs.net-http": {
+    "file": "Modello/Catalogo.cs",
+    "da": 12,
+    "a": 16,
+    "via": "netclient",
+    "api": "System.Net.Http.HttpClient"
+  },
+  "cs.net-notifica": {
+    "file": "Modello/Catalogo.cs",
+    "da": 22,
+    "a": 26,
+    "via": "netclient"
+  },
+  "cs.net-filtra": {
+    "file": "Modello/Catalogo.cs",
+    "da": 49,
+    "a": 58,
+    "via": "netclient"
+  },
+  "cs.net-scarica": {
+    "file": "Modello/Catalogo.cs",
+    "da": 67,
+    "a": 76,
+    "via": "netclient",
+    "api": "System.Net.Http.HttpClient.GetAsync"
+  },
+  "cs.net-errore-client": {
+    "file": "Modello/Catalogo.cs",
+    "da": 78,
+    "a": 83,
+    "via": "netclient"
+  },
+  "cs.net-azione-client": {
+    "file": "Modello/Catalogo.cs",
+    "da": 40,
+    "a": 47,
+    "via": "netclient"
+  },
+  "wpf.net-campo": {
+    "file": "Wpf/Finestra.xaml",
+    "da": 6,
+    "a": 10,
+    "via": "netviste",
+    "api": "System.Windows.Controls.TextBox"
+  },
+  "wpf.net-comandi": {
+    "file": "Wpf/Finestra.xaml",
+    "da": 11,
+    "a": 14,
+    "via": "netviste",
+    "api": "System.Windows.Controls.Button"
+  },
+  "wpf.net-lettura": {
+    "file": "Wpf/Finestra.xaml",
+    "da": 15,
+    "a": 17,
+    "via": "netviste",
+    "api": "System.Windows.Controls.TextBlock"
+  },
+  "avalonia.net-campo": {
+    "file": "Avalonia/Finestra.axaml",
+    "da": 6,
+    "a": 10,
+    "via": "netviste",
+    "api": "Avalonia.Controls.TextBox"
+  },
+  "avalonia.net-comandi": {
+    "file": "Avalonia/Finestra.axaml",
+    "da": 11,
+    "a": 14,
+    "via": "netviste",
+    "api": "Avalonia.Controls.Button"
+  },
+  "avalonia.net-lettura": {
+    "file": "Avalonia/Finestra.axaml",
+    "da": 15,
+    "a": 17,
+    "via": "netviste",
+    "api": "Avalonia.Controls.TextBlock"
+  },
+  "maui.net-campo": {
+    "file": "Maui/Inventario.xaml",
+    "da": 5,
+    "a": 12,
+    "via": "netviste",
+    "api": "Microsoft.Maui.Controls.Entry"
+  },
+  "maui.net-comandi": {
+    "file": "Maui/Inventario.xaml",
+    "da": 13,
+    "a": 14,
+    "via": "netviste",
+    "api": "Microsoft.Maui.Controls.Button"
+  },
+  "maui.net-lettura": {
+    "file": "Maui/Inventario.xaml",
+    "da": 15,
+    "a": 17,
+    "via": "netviste",
+    "api": "Microsoft.Maui.Controls.Label"
+  }
+}

@@ -1,0 +1,13 @@
+[package]
+name = "nucleo"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+reqwest = { version = "=0.13.5", default-features = false, features = ["blocking","json"], optional = true }
+
+[features]
+client = ["dep:reqwest"]

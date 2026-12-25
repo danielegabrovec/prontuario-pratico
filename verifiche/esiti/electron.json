@@ -1797,5 +1797,131 @@
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
+  },
+  "electron.scorta-avvio": {
+    "impronta": "a3871ca67599653e39be8bddbd6aaffec604450bd10e855c6c11f680caa5c62c",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-finestra": {
+    "impronta": "55d5cca1d1461e8b7e8bbb443e92e4f4b36200c666bc6c2b2b19b5cd1f6266ec",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-navigazione": {
+    "impronta": "11bd2afb2f0976311882b4e3c72b730ef74882bfacd77b44fe93193aac87328f",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-ponte": {
+    "impronta": "5d36e6774b3f1754536928da4e53864b6b620913556b6938125e5bd81b2b8e8f",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-mittente": {
+    "impronta": "2085356e27ea939856d7ab53b070f57dc19da0fd0994509ea87f6afeb6f551d2",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-lettura": {
+    "impronta": "4d7d3bfb1436eb250b947b0f4865d24e3b92575c8783bf71916dfb49172d30b3",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-scrittura": {
+    "impronta": "496e9149a8dcddf35a52dfb7e65e946ce4596e93152f011f1a712491cef8c505",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-filtri": {
+    "impronta": "4964a8e1e2a98af4e5dc1922cfecf6cde2aee525fc71aabffcfdae9c27f2cf1e",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-ripristino": {
+    "impronta": "5c04e17774858fe2586c8aef8a4549f7b005e7f8c8e1cae44ca4e6b27646138a",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-prepara": {
+    "impronta": "930c63f2fced5f5834a0b4ad9e3f5503d2b515ce46133e0f300fc29e59afcb40",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorta-pacchetto": {
+    "impronta": "ff520f4c0943e94a1ad41443d56389b6cef442d664154c490e246f9dff3bc64c",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-avvio": {
+    "impronta": "1b128c070fdb120d06f4c924c9a439b7cdab931c5fb5a73e7d3254e1fb2eb056",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-cerca": {
+    "impronta": "1dcfee7deb924042abf782ae8662a79c5a3ad0c04eed56f30aa083ecaa17bb6f",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-elenco": {
+    "impronta": "50f3c682f018514200bcb0697edd05df7911e4a2028aea61801d5f81855b2d05",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-editor": {
+    "impronta": "e7cfd8848f8502ff67f0b0e0b6e29580eefd61b62dfc5401e017c6dc6c8c3c68",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-azioni": {
+    "impronta": "f1769b971e848af371843b02228ef038f5bd65c9a484aaa04f5ba37a5af67539",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-attesa": {
+    "impronta": "9a23f26747d32294b6edc051bdb257018b8c3ad6acbe4d936c2fe9375ce29683",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "electron.scorte-test": {
+    "impronta": "cd5dbfab75cf9980c6664c90dd8918faebef1b66ed5192bd989f7d97937509cd",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

@@ -26,9 +26,16 @@
     <button type="button" id="b-tema" class="icona-sola" data-fa="tema" title="Tema chiaro o scuro"></button>
   </nav>
 </header>
+<div id="banco"><button id="alterna-indice" class="pillola">Indice</button><button id="posizione" class="pillola" title="Sposta l’approfondimento">Dettaglio sotto</button><nav id="schede" aria-label="Spazio di lavoro"></nav></div>
+<div id="limite" role="alert" hidden></div>
+<dialog id="spazio" aria-label="Spazio di lavoro"></dialog>
 <div id="corpo">
   <nav id="indice" aria-label="Indice dei cataloghi"></nav>
   <main id="principale" tabindex="-1"><div class="carica" role="status"><span class="ruota" aria-hidden="true"></span>Apro il prontuario…</div></main>
+  <aside id="laterale" aria-label="Approfondimento" hidden>
+    <div class="testa-spazio"><label>Larghezza <input type="range" min="28" max="52" id="larghezza"></label><output id="quanto" for="larghezza"></output><button id="chiudi-lettura" class="pillola">Chiudi</button></div>
+    <h2 id="nome-voce"></h2><p id="descrizione-voce"></p><div id="lettura"></div>
+  </aside>
 </div>
 <div id="velo" data-fa="chiudi-indice" hidden></div>
 <dialog id="tavolozza" aria-label="Tavolozza dei comandi">

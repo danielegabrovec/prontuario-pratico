@@ -1,3 +1,5 @@
+import { deiBackend,dettaglioBackend } from '../atlante/backend.js'
+import { diScorte,dettaglioGui } from '../atlante/scorte.js'
 // Pezzi di interfaccia usati da più viste: righe delle tabelle, dettaglio di una voce,
 // blocchi di codice, briciole di pane. Restituiscono HTML; gli eventi li gestisce app.js.
 import { ctx, cat, arg, tinta } from '../contesto.js'
@@ -80,7 +82,7 @@ export function rigaVoce(v, { dove = '', togli = '' } = {}) {
     : dove === 'arg' ? `<span class="dove"><span>${e(a?.titolo ?? '')}</span></span>` : ''
   const sint = v.s ? `<code>${e(v.s)}</code>` : v.tp === 'a' ? `<span class="costi"><span class="costo">${e(v.tm ?? '')}</span><span class="costo">${e(v.sp ?? '')}</span></span>` : ''
   const via = togli ? `<button type="button" class="togli" data-fa="togli" data-racc="${e(togli)}" data-id="${e(v.id)}" title="Togli dalla raccolta">${icona('chiudi')}<span class="vh">Togli dalla raccolta</span></button>` : ''
-  return `<tr class="riga" data-id="${e(v.id)}" style="--tinta:${tinta(v.cat)}"><th scope="row" class="c-voce"><button type="button" class="apri" data-fa="apri" aria-expanded="false">${icona('destra', 'freccia')}<span class="t">${e(v.t)}</span></button>${tipoVoce(v)}${luogo}</th><td class="c-sint">${sint}</td><td class="c-cosa">${v.c ?? ''}</td><td class="c-es">${es ? codiceBreve(es.t, es.l) : ''}</td><td class="c-stato"><div class="stato">${livello(v.lv)}${badge(v.st)}${stella(v.id)}${via}</div></td></tr><tr class="dettaglio" hidden><td colspan="5"></td></tr>`
+  return `<tr class="riga" data-id="${e(v.id)}" style="--tinta:${tinta(v.cat)}"><th scope="row" class="c-voce"><button type="button" class="apri" data-fa="apri" aria-expanded="false">${icona('destra', 'freccia')}<span class="t">${e(v.t)}</span></button>${tipoVoce(v)}${luogo}</th><td class="c-sint">${sint}</td><td class="c-cosa">${v.c ?? ''}</td><td class="c-es">${es ? codiceBreve(es.t, es.l) : ''}${v.u!=null&&v.u.length<70?`<small class="esito-breve">→ ${e(v.u)}</small>`:''}</td><td class="c-stato"><div class="stato">${livello(v.lv)}${badge(v.st)}${stella(v.id)}${via}</div></td></tr><tr class="dettaglio" hidden><td colspan="5"></td></tr>`
 }
 
 export function tabellaVoci(voci, opz = {}) {
@@ -135,11 +137,31 @@ function confrontaBreve(v) {
   return `<section class="mini-confronto"><h3>Confronta negli altri linguaggi <a class="tutti" href="#confronta/${e(v.co)}">${e(nome)}: tutti affiancati ${icona('destra')}</a></h3><ul class="chips">${altri.map((x) => `<li><a href="#v/${e(x.id)}" title="${e(cat(x.cat)?.titolo)}: ${e(x.t)}">${sigla(cat(x.cat))}${x.s ? `<code>${e(x.s)}</code>` : `<span>${e(x.t)}</span>`}</a></li>`).join('')}</ul></section>`
 }
 
+import { avanzata,dettaglioAvanzato } from '../atlante/avanzati.js'
+import { deiDati,dettaglioDati } from '../atlante/laboratorio-dati.js'
+import { delWeb,dettaglioWeb } from '../atlante/laboratorio-web.js'
+import { delNet,dettaglioNet } from '../atlante/laboratorio-net.js'
+import { delBanco,dettaglioBanco } from '../atlante/banco-qt.js'
+import { dettaglioMagazzino, delMagazzino } from '../atlante/magazzino.js'
+import { laboratorioPython, laboratorioServizi, dettaglioPython, dettaglioServizi } from '../atlante/python.js'
+import { esempioDesktop } from '../atlante/desktop.js'
+import { linkApi } from '../atlante/legami.js'
 export function dettaglio(v, { pagina = false } = {}) {
-  const parti = [azioni(v, pagina)]
+  const parti = [azioni(v, pagina), `<div class="modi"><button data-lavoro="scheda" data-id="${e(v.id)}">＋ Scheda</button><button data-lavoro="nota" data-id="${e(v.id)}">Note e codice</button>${linkApi(v)}</div>`]
   if (v.n) parti.push(`<div class="nota">${v.n}</div>`)
   if (v.tp === 'r') parti.push(ricetta(v))
   else if (v.tp === 'a') parti.push(algoritmo(v))
+  else if (deiBackend(v)) parti.push(dettaglioBackend(v,figura))
+  else if (diScorte(v)) parti.push(dettaglioGui(v,figura))
+  else if (avanzata(v)) parti.push(dettaglioAvanzato(v,figura))
+  else if (deiDati(v)) parti.push(dettaglioDati(v,figura))
+  else if (delWeb(v)) parti.push(dettaglioWeb(v,figura))
+  else if (delNet(v)) parti.push(dettaglioNet(v,figura))
+  else if (delBanco(v)) parti.push(dettaglioBanco(v,figura))
+  else if (delMagazzino(v)) parti.push(dettaglioMagazzino(v,figura))
+  else if (laboratorioPython(v)) parti.push(dettaglioPython(v,figura))
+  else if (laboratorioServizi(v)) parti.push(dettaglioServizi(v,figura))
+  else if (['wpf','avalonia','maui','blazor'].includes(v.cat) && v.k) parti.push(esempioDesktop(v,figura))
   else if (v.k) parti.push(prepara(v.p), figura(v.k.t, v.k.l, { uscita: v.u, prova: !v.p?.length && puoProvare(v, v.k.l, v.k.t) }))
   if (v.v?.length) parti.push(vedi(v.v))
   if (v.co && !pagina) parti.push(confrontaBreve(v))

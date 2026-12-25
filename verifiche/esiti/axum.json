@@ -934,5 +934,229 @@
     "strumento": "Rust 1.100.0 (cargo)",
     "adattatore": "rust/3",
     "quando": "2026-12-05"
+  },
+  "axum.mag-rotte": {
+    "impronta": "2ad6853bfa288a1131ae18d1f8ad927cd777bfdae6524254ede6fe71c2ef78c5",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-query": {
+    "impronta": "b14d2c614df9af73e249a244bd72665ca5b34e917ad27b84c5dc59d770606613",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-lista": {
+    "impronta": "8d66d5d9aa858b1157acdd75ab2c5711ee5d1c99c696f068e428e6c1fbdf4188",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-cerca": {
+    "impronta": "243fd29c1ed777eea8389fff5ffada2e24debe0000a64b8a65744763c803c0a4",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-crea": {
+    "impronta": "f25d2a0eff6c24e1a6dd2a1f705d95a2a4d2dfbb127079f021fe635edd778e68",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-modifica": {
+    "impronta": "83d31e3e776b353ca8ed738f3e9cc3636033d9c183bf5fc4d8841ad1e17293df",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-elimina": {
+    "impronta": "3c8a9d46ca79a787a8e3cae9f8e4a67da69d1c89b8adba516e1200519facf6f6",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-lotto": {
+    "impronta": "d4227e208a103555fd763ad11033ba1405bbe5c0ab040368d91b09369a8876d6",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-riepilogo": {
+    "impronta": "5be23b08285e2419b79a96c7b5f3f4589de6750d0f3810185e0c1723ed2e0931",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-conflitto": {
+    "impronta": "b630c11b137866087dd42a0f82f9868e421971e594a60037fd92e91da4faa009",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-middleware": {
+    "impronta": "6dbbc50d613b3a38674d23d74847313a50155fe374ab9a08ba694d38b4e415fd",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-test": {
+    "impronta": "ec895c21fd14af6ff7f7f67416ac08dc47f7b3ccfa2c68655eb86fe438c0c353",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-client": {
+    "impronta": "38ef5f31ec3e322c95596c19b4340fa87e1ad44879345ce618c1365817e43486",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-prelievo": {
+    "impronta": "e91f520070e5fa60266ce5b42ca8132ce3f0ff7ac4acf5b29963c16f454cbd40",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-rifiuto": {
+    "impronta": "56f5bb78c73ef3ff3195168d4f1d55fafbcb573760f94ff740c6bcb9b7c7084e",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.mag-prova-lotto": {
+    "impronta": "b712202581a59ef4e484e5fd055e692332001ab38a87fdc0769b2266966ad2fa",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-autorizza": {
+    "impronta": "bf6d377ff3814d4c9996787f57321ef517a02d76995fb22a79a6d541ce07c2ba",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-valida": {
+    "impronta": "a3a75e4423d6fc6af01022c7bbe8d458829cd918b1bd4a2f4ecc733d7ca16dc6",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-crea": {
+    "impronta": "04a95472b83c0da04b79beaf0bb231606fed3a1202c1fe70526c0cd95e0729b2",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-leggi": {
+    "impronta": "b93a1b670179a72b5f48fcc980a308e6d674c01e4c09e891bfba705b828ccdeb",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-etag": {
+    "impronta": "5ee89a992a6bc816ad2ef8d38f7a0852ef0d8d502b34d27c79b1145853b00063",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-condizione": {
+    "impronta": "26f2f9fc852ae94f63942dc5669854ae66167fe5c62272818bccafa91e829fbe",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-modifica": {
+    "impronta": "5b5b44ef22c255fe39a5a3c5b2a4cdb5c85f618585dead47f5ef0fc4b2839fee",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-elimina": {
+    "impronta": "00f1d0533249a64f3dbe427b005ebf0f0773c617ca1af0d886ddbec1923c64f7",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-filtri": {
+    "impronta": "fb0ec4d1464ae6e98fd5ee40c65aded23789e4da241302cfbf6358cd4645877b",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-normalizza": {
+    "impronta": "9ea1e23065770d5b34053a5a982b041436f6927829c3a65f9bd9169cdd224458",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-distanza": {
+    "impronta": "cdcb6874d63308fa62891ce104e3d09315b78b805957486e1271de749f5040e1",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-cerca": {
+    "impronta": "d748fb57632bd036dae36e5822bc2df203ebefc757c057dbe1c5149772f83392",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-sql": {
+    "impronta": "3ae5731a4c9621f8496aa5a7954b48749c98b7ccdf8e53d14554bfe192385edd",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-mongo": {
+    "impronta": "6a80bf7f4886c1f4cbfee24a7cfb301f0640686703de568086dc619635279e04",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-redis": {
+    "impronta": "43faacb175c574b06a36095abd91e97802d57fedf9b6dee76c88c93cdf55c2c4",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "axum.crud-supabase": {
+    "impronta": "4ae45db1ac61c343c8a56f7bad9cef65f3f57df1a0e526e9a92ea80c7b6c9c39",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
   }
 }

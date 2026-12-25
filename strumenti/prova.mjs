@@ -26,7 +26,7 @@ const MASSIMO_SALVATO = 4000 // caratteri di uscita salvati per esempio
 
 export async function prova({
   cataloghi = [], tutti = false, forza = false, solo = null, lingua = null, paralleli = PARALLELI,
-  verboso = false, tieni = false, radice, esiti: cartellaEsiti = join(libro, 'verifiche', 'esiti'), scrivi = console.log,
+  seleziona = null, verboso = false, tieni = false, radice, esiti: cartellaEsiti = join(libro, 'verifiche', 'esiti'), scrivi = console.log,
 } = {}) {
   const inizio = performance.now()
   // 1. contenuti
@@ -40,10 +40,11 @@ export async function prova({
   if (errori.length) scrivi(`Attenzione: ${errori.length} errori di struttura nei contenuti (node strumenti/controlla.mjs per i dettagli).`)
 
   // 2. elementi da provare
-  const filtrato = Boolean(solo || lingua)
+  const filtrato = Boolean(solo || lingua || seleziona)
   const elementi = []
   const senza = [] // lingue senza adattatore: trattate come «doc»
   for (const voce of voci) {
+    if (seleziona && !seleziona(voce.id)) continue
     if (solo && voce.id !== solo && !solo.startsWith(`${voce.id}@`)) continue
     for (const el of daProvare(voce)) {
       if (solo && solo.includes('@') && el.chiave !== solo) continue

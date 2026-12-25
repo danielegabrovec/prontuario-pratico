@@ -914,5 +914,458 @@
     "strumento": "Python 3.13.17 + PySide6 6.12.1",
     "adattatore": "python/3",
     "quando": "2026-12-05"
+  },
+  "pyside.lab-saluto": {
+    "impronta": "edc07ccacf2b41a7f1e73dd5af334f62fd76d1b4c5bc9c1c9392c04c4b17b960",
+    "stato": "eseguito",
+    "uscita": "Ciao Ada Rossi\nCompleta i campi",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-testo": {
+    "impronta": "e75e663df8a8034fa0e0651654b8a4a076280e7ee4029487180d3a16207f712d",
+    "stato": "eseguito",
+    "uscita": "Ada Maria",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-lunghezza": {
+    "impronta": "28a98bf4b89b4e9d43d0fdc37879947a6ada2c3de5844fe80f004e52ce956859",
+    "stato": "eseguito",
+    "uscita": "3\n0",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-multiriga": {
+    "impronta": "8c36755d2fd4baa1359efbd6e5bd980b408f5e77a09dd5d63d5c4e31b4a63d38",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-svuota": {
+    "impronta": "eaa34ff1000e2fa6084addbd88fd001bcfa465ef27425822f72c2c9f807e0426",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-spunta": {
+    "impronta": "1cda56faf93e212fc88ad411903265a0bcba8abd06bab6e6bf43b2a1abb697d5",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nConfermato",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-menu": {
+    "impronta": "246b2d9a31cf4d6ee4e0375f65b55aba849a140340cd1cae54548a7f7925c7db",
+    "stato": "eseguito",
+    "uscita": "Formato: PDF\nFormato: CSV",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-scala": {
+    "impronta": "f44e3b892810eb2bb458180d576541af4388e66cb246d41c1981605c719b4be3",
+    "stato": "eseguito",
+    "uscita": "25%\n100%",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-intero": {
+    "impronta": "7dba53667461a838a1858fad7a2d6096f5d2b41e2b18f31493ce150f320eec73",
+    "stato": "eseguito",
+    "uscita": "12\nNon positiva\nNon numerica",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-decimale": {
+    "impronta": "5e9a262b5040f72606ed5f6103463ca181983978dab9adc4626de54f5d930b41",
+    "stato": "eseguito",
+    "uscita": "12,50\nFormato errato\n7,00",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-data": {
+    "impronta": "a5f627ee237ab58a2e019b8ef881fd529bc746958d2dad03b6660716d0faff03",
+    "stato": "eseguito",
+    "uscita": "2024-02-29\nData non valida",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-ora": {
+    "impronta": "94d3e42e1c089b0de26d6c76b01711055065648b73e6bf5a76ac3b811c05d73f",
+    "stato": "eseguito",
+    "uscita": "570\nOra non valida",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-codice": {
+    "impronta": "74718c18948c36d4513c52877dd8a22f1d1a4599cdbe407ab25109af798517ec",
+    "stato": "eseguito",
+    "uscita": "0042\nServono quattro cifre\nServono quattro cifre",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-intervallo": {
+    "impronta": "a6ad33098416696b72a42a9f4a9ae0482661e693b778441fbd7a72a90aee55f4",
+    "stato": "eseguito",
+    "uscita": "1\n4\n10",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-obbligatori": {
+    "impronta": "f1ce482aeab810b8adb134d007a0fe34c7bd854711e2c157c2756f2e28753feb",
+    "stato": "eseguito",
+    "uscita": "nome, città\ncittà\nCompleto",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-soglia": {
+    "impronta": "9a4311632b989c4fb3d18f181b782b4222de8aa113fceb1b09f00bd8b90d19ad",
+    "stato": "eseguito",
+    "uscita": "Mancano: 1\nValido\nMancano: 3",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-filtro": {
+    "impronta": "bf95cc7f3c213e01b3ccd27b8e3e538edeb98ed1d18b734e8b97bee917c326b0",
+    "stato": "eseguito",
+    "uscita": "2\n0\n3",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-aggiungi": {
+    "impronta": "01bebfba332caf2b90b083fbbcc3c177004c7d01654ab2c422377440a852add8",
+    "stato": "eseguito",
+    "uscita": "Ada\nAda\nAda, Leo",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-rimuovi": {
+    "impronta": "4f25363ef46052ae07388f6ba88b03a9ca934a2586bdca015a88f6c744a004df",
+    "stato": "eseguito",
+    "uscita": "1\n0\n0",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-ordina": {
+    "impronta": "b909dcbc8d028e77690fb1a089fa2127ee8922d3479d39f0c427052a48ece05e",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo, Ugo\nUgo, Leo, Ada",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-pagine": {
+    "impronta": "22cccb3bb272d76ef003570aac1855edc5b1fd62540a6fda6aca9be51a0f4d16",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo\nNora\nAda, Leo",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-unici": {
+    "impronta": "b021696d2c2336be25d8a3db727217ec3f3fd9c51d83492b7ed734a59ca19219",
+    "stato": "eseguito",
+    "uscita": "A, B, C\nB, D",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-cerca-id": {
+    "impronta": "304d4613d970e6fe69a0fc586c77e759020bed224f431b1e41dd990cbce6560a",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-raggruppa": {
+    "impronta": "4719795056dcad6273f0c561b52e4d06ae2d7bf6d52b0b3e9504eca7f23b1197",
+    "stato": "eseguito",
+    "uscita": "A: 2, B: 1\nB: 3",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-contatore": {
+    "impronta": "e70a951b8436b2aa51a389a0861a966be69f87237ad3dd6194d7242660ed188c",
+    "stato": "eseguito",
+    "uscita": "Totale: 1\nTotale: 2",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-alterna": {
+    "impronta": "c9899c6a23880b9d36e3a66e96f9b0b3a3a2e0862bdabdecdceaba36acb8af12",
+    "stato": "eseguito",
+    "uscita": "Attivo\nIn pausa",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-annulla": {
+    "impronta": "72919ba9cae7094c522d8143958da8f892e4d2dec363d9c8fac0e07bb01becaa",
+    "stato": "eseguito",
+    "uscita": "Nessun valore\nAda\nNora",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-riepilogo": {
+    "impronta": "57549496e96abd88611e79ab2cbc79e9436f0c7bb7123602076b7f4c74f9267b",
+    "stato": "eseguito",
+    "uscita": "Anna · PDF · senza titolo\nAnna · CSV · con titolo",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-ripeti": {
+    "impronta": "b981c9720004c2a542d5bb78bcee7378a3a4d3f340ab935b837431cc6ac13401",
+    "stato": "eseguito",
+    "uscita": "Ciao · Ciao\nCiao · Ciao · Ciao",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-percentuale": {
+    "impronta": "ea319f005770c7c9cf379f35eee2cf243957a63d32801ed69a32eb3d6fca6583",
+    "stato": "eseguito",
+    "uscita": "60,00\n40,00",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-parole": {
+    "impronta": "054bbb657e6499332c302bb78cfa02d8be3f57b4d6fa6c79844a4a723c6fc9ae",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-identita": {
+    "impronta": "39b2cd0bf75005ac269100700ce6a58fd2f3c14cd3b9edbe87626daefa4d11d6",
+    "stato": "eseguito",
+    "uscita": "Ciao, Ada!\nHello, Ada!",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-inserisci": {
+    "impronta": "816f41b8c2d32b799e3a4c354931afe8696c2d8b2a1abfd7db39d6e2ed011710",
+    "stato": "eseguito",
+    "uscita": "ID: 1\nNome già presente\nID: 2",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-leggi": {
+    "impronta": "65415a41a8faea2c7c5cb3d2b6215d504b9bfba923c21ede8fc50932067dbc68",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-modifica": {
+    "impronta": "503ead7db7aff0086496b35f7338ebf7551ec11f893a1bc81f5e48edf480838f",
+    "stato": "eseguito",
+    "uscita": "Righe aggiornate: 1\nRighe aggiornate: 0\nNome già presente",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-elimina": {
+    "impronta": "28d15ae3cb49f31255d783c73de38e92e6d56db9a52f830092dcf3fa1c4131e0",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nEliminate: 1\nEliminate: 0",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-elenco": {
+    "impronta": "a1b5857f52088c3ffef5756fa2c9dd9739fb642e9f5d7737b2f8e9bd6e737d98",
+    "stato": "eseguito",
+    "uscita": "Leo, Ada",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-ricerca": {
+    "impronta": "6ff7ab93fc6e464f81c4370825abeba7e67ed12601b552853f194d8fabe76112",
+    "stato": "eseguito",
+    "uscita": "1\n0\n2",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-rollback": {
+    "impronta": "22816bb01e26dac732014f3b717307d0a2b9a646b67e15d77d9104b2dd76635e",
+    "stato": "eseguito",
+    "uscita": "Contatti: 2\nContatti: 4",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.lab-sql-riapri": {
+    "impronta": "7534fbc4ad36fcc377d91636d1c4d2ff2cac68a9d3f0de266e037a2d6d6321fb",
+    "stato": "eseguito",
+    "uscita": "Prima nota\nSeconda nota",
+    "strumento": "Python · pyside · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-avvio": {
+    "impronta": "731d89e19c8c70fe1633b7318d85ea0c3fea9234ecf0ce6d32f51dd8fab3c5d2",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-filtro": {
+    "impronta": "e1921ff75f806835e7b02896d9d6040bc071b4a91e1aba41b2770a33e5ab0e3d",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-apertura": {
+    "impronta": "6664461e5e730cb5ba0b63296958d361417a93144b5d94d33ecff314ab7b9cdb",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-esauriti": {
+    "impronta": "6dd2f181a59fc1f1dfc6cff1258b505201937591d347977b6cb105d1aae944fa",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-ordine": {
+    "impronta": "dba5bf3fdd29eb6bf2e936067e3b7950878735d8966e9744cff741737bb35e4a",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-nuovo": {
+    "impronta": "196fd4d1b215d0929ba8f8b632825d876684e87d7c5c456b576306bae3bafbab",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-modifica": {
+    "impronta": "22776016623a621b65bda23f9aa3e334b4ac72a994dfcf4940d68c98e4fb72f0",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-preleva": {
+    "impronta": "8cc32edb0dd8e5c96179839b9c3bf6aecd19178cbb3144685c3e1573d60ca5e8",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-elimina": {
+    "impronta": "774cc5c73a541df450de17e549ecce7251c3923c0d10e64d346ee586101e8ca6",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-ripristina": {
+    "impronta": "c716e47031e944057a56fdfed44ece9ae6ea3812dd08a7011c32ee130f805ece",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-tutti": {
+    "impronta": "d5c3c7c1b4bb3dc370aa5d51d050ffe1aed35735ac8bce7febf31c56767d9cc6",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.banco-vuoto": {
+    "impronta": "c4a14f1a2688fe7f94dc05fce0a47915ce107eb39e9a1c94ce169988ac2dcbe1",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-avvio": {
+    "impronta": "cf54406458786afa5cd9bfa14dd87ab5129306cf1012b96cee40661bca10a516",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-cerca": {
+    "impronta": "e51ebcf8dcfda57303e27c83ae1a05e7909ba00bc9d06e4daabaa113087d97ff",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-elenco": {
+    "impronta": "6cbfc1a3909bca2d8353b7ac1a5036baf77d72d0537be6d31b0dd907c07dc152",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-editor": {
+    "impronta": "20751ba1fc2fc957ad34437ad4b8744e6960396c9ea1ef83893932cfd28c8a19",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-azioni": {
+    "impronta": "b2b22001a74167a51da3ee6e004677bceb24ad8ab728363c3b6f149b3bdbd869",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-attesa": {
+    "impronta": "2b02909aba00f439afd6cf5682a28839c39127c60785e5584e766447651aec35",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "pyside.scorte-test": {
+    "impronta": "9809b23d92742eb92fa34fbcacd2d7000bf251c24d2f4adb4d98c3848586fd5c",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

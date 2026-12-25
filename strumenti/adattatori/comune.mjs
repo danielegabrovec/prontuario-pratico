@@ -42,7 +42,9 @@ export const MASSIMO_USCITA = 2_000_000 // byte: oltre, il processo viene fermat
 export function ambienteFigli(extra = {}) {
   const env = {}
   for (const [k, v] of Object.entries(process.env)) {
-    if (/^(CLAUDE|ANTHROPIC_)/i.test(k)) continue
+    // Gli esempi ereditano solo le variabili necessarie agli strumenti locali.
+    // Le connessioni di collaudo si passano esplicitamente in extra.
+    if (!/^(PATH|PATHEXT|SYSTEMROOT|WINDIR|COMSPEC|SYSTEMDRIVE|TEMP|TMP|TMPDIR|HOME|USERPROFILE|APPDATA|LOCALAPPDATA|PROGRAMFILES(?:\(x86\))?|PROGRAMDATA|COMMONPROGRAMFILES(?:\(x86\))?|PROCESSOR_ARCHITECTURE|NUMBER_OF_PROCESSORS|OS|LANG|LC_ALL|TZ|JAVA_HOME|DOTNET_ROOT|GOROOT|GOPATH|CARGO_HOME|RUSTUP_HOME|VIRTUAL_ENV|PLAYWRIGHT_BROWSERS_PATH)$/i.test(k)) continue
     env[k] = v
   }
   env.PYTHONUTF8 = '1'

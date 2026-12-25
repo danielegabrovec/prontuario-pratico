@@ -1,0 +1,406 @@
+{
+  "pyqt.lab-saluto": {
+    "impronta": "2a4c758df0f7bb6cd599f7d0de6cbc5e9a5a321fff8b122bd15f0376ce142e94",
+    "stato": "eseguito",
+    "uscita": "Ciao Ada Rossi\nCompleta i campi",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-testo": {
+    "impronta": "e43a55f33b7762b61037116d841130f692a9d5d6817d8c995fb7ef6fe6088782",
+    "stato": "eseguito",
+    "uscita": "Ada Maria",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-lunghezza": {
+    "impronta": "f3faa11cc642a78c483b34fa4273db48e191c520d38bf26bd9f350de26a53d3a",
+    "stato": "eseguito",
+    "uscita": "3\n0",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-multiriga": {
+    "impronta": "d1eea11ea9bdb33af0c6b16689be43fd16e826373af21a9cb3a8f2deceac052c",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-svuota": {
+    "impronta": "99da08cbcd6baf2ab17628f5d19a324fe2477ab74fb7cf3f633011975f43dd27",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-spunta": {
+    "impronta": "9287bc5fda008af64f0cd2f40638b087e9b540fef6e051c586db1ddeb1f0a6bb",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nConfermato",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-menu": {
+    "impronta": "41a2f7b2c0961068b665a95112ba04535c2fcc38bf76bfec662e4be237edfcbc",
+    "stato": "eseguito",
+    "uscita": "Formato: PDF\nFormato: CSV",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-scala": {
+    "impronta": "0a6c1d9d436f6f41a51aa9f37c3be70760933218bc2fdc31dafb474c85e61cf5",
+    "stato": "eseguito",
+    "uscita": "25%\n100%",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-intero": {
+    "impronta": "80db222328b163b4808e002099a24a45ff8a5224cee453b92fd8adf809dbc209",
+    "stato": "eseguito",
+    "uscita": "12\nNon positiva\nNon numerica",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-decimale": {
+    "impronta": "d4de9c87751101f98b119dc6e55cd31cc7659ea66512f6537747d849b86fd697",
+    "stato": "eseguito",
+    "uscita": "12,50\nFormato errato\n7,00",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-data": {
+    "impronta": "b7cde34b29701a687accc82a141d842bea20617ef3d81b8511daf76ed8a0e9bd",
+    "stato": "eseguito",
+    "uscita": "2024-02-29\nData non valida",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-ora": {
+    "impronta": "c75b92f31e8e0e5f7e50349d31da5a399e1f29e12913c0bfc4da26feed8aba14",
+    "stato": "eseguito",
+    "uscita": "570\nOra non valida",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-codice": {
+    "impronta": "3722e7a64f5971dd8a22a9f190a418c7f2e863d2805ec1a6f596ea0f92c54b53",
+    "stato": "eseguito",
+    "uscita": "0042\nServono quattro cifre\nServono quattro cifre",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-intervallo": {
+    "impronta": "009d02b4f3e5500e606c1f2b9ba269a28c4d092a1171a18f5e7bc9406f1f90e0",
+    "stato": "eseguito",
+    "uscita": "1\n4\n10",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-obbligatori": {
+    "impronta": "c827867adbe95a4c27370f33ae5695e8b8a106f25364b999badd366806b909b6",
+    "stato": "eseguito",
+    "uscita": "nome, città\ncittà\nCompleto",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-soglia": {
+    "impronta": "4f9aa939e0ac8029ba6092df360b2534f0970b0106a3adb60004ea91319ae0c8",
+    "stato": "eseguito",
+    "uscita": "Mancano: 1\nValido\nMancano: 3",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-filtro": {
+    "impronta": "25c4c565fc3384047bb3cd900b16a89c928e38bfc3532bf281731c455c7cbbdd",
+    "stato": "eseguito",
+    "uscita": "2\n0\n3",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-aggiungi": {
+    "impronta": "0112a590dcba6a462af8327d8c239b57886584ef321316caebbd2cf9397f999e",
+    "stato": "eseguito",
+    "uscita": "Ada\nAda\nAda, Leo",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-rimuovi": {
+    "impronta": "b01cc22734fb524c91c92460b7817c828e5315a31645f6244defe4fd476aa021",
+    "stato": "eseguito",
+    "uscita": "1\n0\n0",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-ordina": {
+    "impronta": "93d8f42f5600a68ef554bcdfb575f63ed025edfc761f131bc7382555b79fbf96",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo, Ugo\nUgo, Leo, Ada",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-pagine": {
+    "impronta": "c7b3aaababf59096f16fa018e57b16fea1c84ef3a178941c92f1b34dcbb39fe8",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo\nNora\nAda, Leo",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-unici": {
+    "impronta": "e3462e31521f9f40180bb05a7e8c10cc7e4c5126797e628badcfa811cb4f544e",
+    "stato": "eseguito",
+    "uscita": "A, B, C\nB, D",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-cerca-id": {
+    "impronta": "9adf3a8c98b392078221e290a5cfaba7cbfd5548fc21cb14e876d0f28f93bcf7",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-raggruppa": {
+    "impronta": "f89cfe2041fc2e84ffa65cae809c504885a36cfe516af76d052d1cf79073f52e",
+    "stato": "eseguito",
+    "uscita": "A: 2, B: 1\nB: 3",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-contatore": {
+    "impronta": "767dc567936736e0ebe68a3be12ced416b7d56f69d326d16bb8775fa99777ade",
+    "stato": "eseguito",
+    "uscita": "Totale: 1\nTotale: 2",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-alterna": {
+    "impronta": "ac95284ea225acce86db00891b672820a7f264a30549790005eba3746dce7822",
+    "stato": "eseguito",
+    "uscita": "Attivo\nIn pausa",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-annulla": {
+    "impronta": "f07e7491e1b3ff51545a40a7e1dff77194385230f45f3a295a1462c1c9a64297",
+    "stato": "eseguito",
+    "uscita": "Nessun valore\nAda\nNora",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-riepilogo": {
+    "impronta": "ea7005cea8be5d4a3ed7716b541cb5d5e00d6b402018ccb4e51b5574c8b53a4f",
+    "stato": "eseguito",
+    "uscita": "Anna · PDF · senza titolo\nAnna · CSV · con titolo",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-ripeti": {
+    "impronta": "e047b00ae6b6d49be52b5bf38b4c4dcd7cbace3dcd7cf750cd7c31c6b147ce61",
+    "stato": "eseguito",
+    "uscita": "Ciao · Ciao\nCiao · Ciao · Ciao",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-percentuale": {
+    "impronta": "1864df82755b6b6da6e7f7f4848f7ce9ad023249f6d94e4d4be537166c7d32b9",
+    "stato": "eseguito",
+    "uscita": "60,00\n40,00",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-parole": {
+    "impronta": "7033c6531bd7b4de3928438b7823f297e246e4767a050594e8e3298f46f1b3ff",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-identita": {
+    "impronta": "13272d13d6ac20d2ace68cf5ddd07d66aa5e99972667e87fb0748032f53839b1",
+    "stato": "eseguito",
+    "uscita": "Ciao, Ada!\nHello, Ada!",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-inserisci": {
+    "impronta": "230527494b510f33806e42db6b6aea119e0e4e506785f3d61116a88b75c894d8",
+    "stato": "eseguito",
+    "uscita": "ID: 1\nNome già presente\nID: 2",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-leggi": {
+    "impronta": "dd0be913519ef363795a761b0514189879f0206ab1df2cae4cf6490070d7086d",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-modifica": {
+    "impronta": "ea77e7dd52c3aa1f54e69148f5097fdaaa508d58f39ccf2f9dfda30b17a1e299",
+    "stato": "eseguito",
+    "uscita": "Righe aggiornate: 1\nRighe aggiornate: 0\nNome già presente",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-elimina": {
+    "impronta": "354381f47d30367dd45423dc5f4bb3ab52142acb0e658589742f51ccbc016354",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nEliminate: 1\nEliminate: 0",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-elenco": {
+    "impronta": "dd87a21f193bb23f8d9a4697f12c1eab0a74e836d127c3719ccadc5979336a91",
+    "stato": "eseguito",
+    "uscita": "Leo, Ada",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-ricerca": {
+    "impronta": "5ffe0fec6d97d3382026d90a66717a361ad76ca10c0f3703610607dae7c2ff1e",
+    "stato": "eseguito",
+    "uscita": "1\n0\n2",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-rollback": {
+    "impronta": "9de846b27f89e6298a192ac1ab98f1fd4007c9296e4a8bc8ba5f0657b4290c30",
+    "stato": "eseguito",
+    "uscita": "Contatti: 2\nContatti: 4",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.lab-sql-riapri": {
+    "impronta": "c3b7bd4ab0f18d96e33a3c62d0e9cd59918231db692cb3001be47f541050e4da",
+    "stato": "eseguito",
+    "uscita": "Prima nota\nSeconda nota",
+    "strumento": "Python · pyqt · controlli reali",
+    "adattatore": "python-gui/b52c592940c0",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-avvio": {
+    "impronta": "bd8609d30716f782c24a8468666d12488f0f7cce08d487e95656fbee16dff103",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-filtro": {
+    "impronta": "e1921ff75f806835e7b02896d9d6040bc071b4a91e1aba41b2770a33e5ab0e3d",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-apertura": {
+    "impronta": "6664461e5e730cb5ba0b63296958d361417a93144b5d94d33ecff314ab7b9cdb",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-esauriti": {
+    "impronta": "6dd2f181a59fc1f1dfc6cff1258b505201937591d347977b6cb105d1aae944fa",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-ordine": {
+    "impronta": "dba5bf3fdd29eb6bf2e936067e3b7950878735d8966e9744cff741737bb35e4a",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-nuovo": {
+    "impronta": "196fd4d1b215d0929ba8f8b632825d876684e87d7c5c456b576306bae3bafbab",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-modifica": {
+    "impronta": "22776016623a621b65bda23f9aa3e334b4ac72a994dfcf4940d68c98e4fb72f0",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-preleva": {
+    "impronta": "8cc32edb0dd8e5c96179839b9c3bf6aecd19178cbb3144685c3e1573d60ca5e8",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-elimina": {
+    "impronta": "774cc5c73a541df450de17e549ecce7251c3923c0d10e64d346ee586101e8ca6",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-ripristina": {
+    "impronta": "c716e47031e944057a56fdfed44ece9ae6ea3812dd08a7011c32ee130f805ece",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-tutti": {
+    "impronta": "d5c3c7c1b4bb3dc370aa5d51d050ffe1aed35735ac8bce7febf31c56767d9cc6",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "pyqt.banco-vuoto": {
+    "impronta": "c4a14f1a2688fe7f94dc05fce0a47915ce107eb39e9a1c94ce169988ac2dcbe1",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  }
+}

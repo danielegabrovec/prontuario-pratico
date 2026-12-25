@@ -1,0 +1,36 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+  xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+  xmlns:m="clr-namespace:Scorte;assembly=Comune"
+  x:Class="VistaMaui.Inventario" x:DataType="m:Modello">
+  <ScrollView>
+    <VerticalStackLayout Padding="20" Spacing="8" IsEnabled="{Binding Pronto}">
+      <Label Text="{Binding Totale}" FontSize="26" FontAttributes="Bold" />
+      <Entry Text="{Binding Filtro,Mode=TwoWay}" Placeholder="Cerca un prodotto" />
+      <HorizontalStackLayout Spacing="10">
+        <Button Text="Cerca" Command="{Binding Comando}" CommandParameter="cerca" />
+        <Button Text="Tutti" Command="{Binding Comando}" CommandParameter="tutti" />
+      </HorizontalStackLayout>
+      <VerticalStackLayout BindableLayout.ItemsSource="{Binding Righe}" Spacing="4">
+        <BindableLayout.ItemTemplate>
+          <DataTemplate x:DataType="m:Riga">
+            <Button Text="{Binding Testo}" Command="{Binding Apri}" BackgroundColor="#164564" />
+          </DataTemplate>
+        </BindableLayout.ItemTemplate>
+      </VerticalStackLayout>
+      <HorizontalStackLayout Spacing="10">
+        <Button Text="Precedente" Command="{Binding Comando}" CommandParameter="precedente" />
+        <Button Text="Successivo" Command="{Binding Comando}" CommandParameter="successivo" />
+      </HorizontalStackLayout>
+      <Label Text="Nome" />
+      <Entry Text="{Binding Nome,Mode=TwoWay}" x:Name="Nome" />
+      <Label Text="Pezzi" />
+      <Entry Text="{Binding Pezzi,Mode=TwoWay}" Keyboard="Numeric" />
+      <Label Text="Prezzo in euro" />
+      <Entry Text="{Binding Prezzo,Mode=TwoWay}" Keyboard="Numeric" />
+      <Button Text="Salva" Command="{Binding Comando}" CommandParameter="salva" BackgroundColor="#006655" />
+      <Button Text="Annulla" Command="{Binding Comando}" CommandParameter="annulla" />
+      <Button Text="Rileggi" Command="{Binding Comando}" CommandParameter="rileggi" />
+      <Label Text="{Binding Messaggio}" />
+    </VerticalStackLayout>
+  </ScrollView>
+</ContentPage>

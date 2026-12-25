@@ -1006,5 +1006,376 @@
     "strumento": "CMake 4.4.4 + Ninja 1.13.2",
     "adattatore": "cmake/1",
     "quando": "2026-12-05"
+  },
+  "qt.banco-avvio": {
+    "impronta": "e5d2fb909bd27077acedaf646d7194643ad60c74d042c84663e7fa03bbecf481",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-filtro": {
+    "impronta": "ea0e31c69f77e1df1d8c195858597251ec784310ad8c49bfe79142a1fdacc73b",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-apertura": {
+    "impronta": "d3c2464710bb4deb87e54f64cd9ec0358695263a60981020c5c03619cb9a6a69",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-esauriti": {
+    "impronta": "1f938b3eba4ad301ecda0995cf6fa92c509e78ef7bfd9d51662e211350f90a5d",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-ordine": {
+    "impronta": "29eb28d1a39056c2f776e232b170dcaa8fb3068e28c80d41c4bce3559867fcd5",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-nuovo": {
+    "impronta": "1bd9f675954e94d0bd241d1ddaf337600ec31d1374d1f2772499b81c4785306b",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-modifica": {
+    "impronta": "599cb09b708feb92de6b71026da36e9ea15b90691993fb733677ae55f2a2e0d4",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-preleva": {
+    "impronta": "75b84f15621167f7f073ccfafcfed3df39f3b2a7d87547b683b00b04f8035a7b",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-elimina": {
+    "impronta": "e61e4db882ac0ad60bd560ea1f62d0f7ac6aa97a100ff71a84fa4b7b1d3171e3",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-ripristina": {
+    "impronta": "67a9b69460261309a23c4a72f271bafc4074f27907f123528bd3701717af6f76",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-tutti": {
+    "impronta": "e4102815545c76da07fd0e90ed1d81be8cb97a98034f9f671fc7ee547d60fca4",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-vuoto": {
+    "impronta": "0770391c9b554e05ce46f49b1056258f5b1eee3361c93cec46c40304dde43957",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-griglia": {
+    "impronta": "66562ec92d9809ce39bfca9d7af3552a102d0a203bfb63927178875c2c05df8d",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-stile": {
+    "impronta": "6718dcbab57695424dba699214cbe242f0926c2b57ed36768307885760c492ed",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-oggetto": {
+    "impronta": "38db1b1b0473d528d1ae7c5cd33a5d4bd31182d081e21865ca45e871e56b53cb",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-slot": {
+    "impronta": "94c9d024611c03cba2330279892d5452d7195d91797b7bb12830ca84aed8bfe3",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-immagine": {
+    "impronta": "a34c2ab2b2109a0041295d2fb90cbcd55fe5a899d3a02e40ac137c45abae5645",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-assert": {
+    "impronta": "1eb517c43384ae883906bca17a50605f2f49e68fa0b0ee7a5904910618a36356",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-driver": {
+    "impronta": "1bff1a8cdfaed309d8f95552cf81c55db9e309bad23a13bf04e53d26bd76cb2d",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-connessione": {
+    "impronta": "6b2a4a1881913af4c538fb6cd7dfe60ba8f8a182ed7e4763f89494e45cab2ef1",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-chiudi": {
+    "impronta": "7bd7eadd71f68f64115886379ee4d8fa37d81def75794802481abebf497cb1ca",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-sqlite": {
+    "impronta": "cb9e9dcd7cd12560b19d7468104a126132c8d67fc62e294d00ebf24d348ca4ed",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-sqlserver": {
+    "impronta": "83655288d392a43903829e9abbab2b5a0aac689f359996b38c3ce818e569d806",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-postgres": {
+    "impronta": "6e83018684bcf76da7e01919ae1ca5dc9efe202c96ed1884c26b815be9843557",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-schema": {
+    "impronta": "ec1e7f8659d101d7e7a5454f0c032ac0a30c9baa8fc2d80153580d6270afdb98",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-parametri": {
+    "impronta": "ee7719c9c9e82a71ff0d24d6f2791fc657e1b34e3e6c0921712f907377c67c4d",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-insert": {
+    "impronta": "46e18bfeabfe2258bc86b5a457872d46a39c2bb0a37d698e38294f6e125b8ad5",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-update": {
+    "impronta": "3330b905375c9b5ef46d516a7cf390ec1dd97b26f5666ae6ea593eaad7c4a838",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-delete": {
+    "impronta": "007e959f7535f8ffa890a7c80cbaed050b60eeb26a46114e33332dd95f704ed9",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-select": {
+    "impronta": "80f92659117cb9c6cb2a253676f729769eab68ba0c3f13928240461dd69616d4",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-rollback": {
+    "impronta": "5b1bc8f9a0a4ab26d3a6e35e805775f731c245dcbce78ac360b42ed605ffeeac",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-atomico": {
+    "impronta": "bc2af91ad11b8d0c7186c409800f6937bd20aa3c472d3e264b95bfe00ad76a99",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-riapri": {
+    "impronta": "314a2fe23e967eda99574e1a5e9a4f7b3c9ef47dcc20e7ff7fc2ea9e3632f8cd",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-get": {
+    "impronta": "650aeacb981d8a6b1dfcd816218fc50c4458e27f3e8ff9ca1deea2caad4a0b08",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-limite": {
+    "impronta": "2129818d640ae54975cfb65c56c213a1ca920ba8e5a5f390101dd9dc5b5441bf",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-stato": {
+    "impronta": "503998ebf350e9c43b9e3c381c4977c9f89f0f07d6fada25897dcb90eca86f26",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-json": {
+    "impronta": "9933de990ebe3842dcdbf287e95d5e010fb6a63f6ac752d252966d90cd695365",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-valida": {
+    "impronta": "420a4994ee2785e65a9e518aee184dceb012ea6d099263ba4fdfbce73ee8d5cd",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.banco-client": {
+    "impronta": "3c85ab0dafe83ba791213398166c342115ffb502543535d1e3d50ae324d2a7eb",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-avvio": {
+    "impronta": "f405fdabdc813d73fd40ea6f3a6e1e6376180dc00df0688ac0695ccb981ab29d",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-cerca": {
+    "impronta": "d9b09fe5b51b13ad5606a3ccd8fc1b4461022b6f086970acff9846be8f310d00",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-elenco": {
+    "impronta": "ec349ad22b3cbf8dea4f5bfe2c710ac1612013acd8984a92f18785b46098c95b",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-editor": {
+    "impronta": "b3a8a504fc4ce2dc126c7c9d86c43e68ab7f938476abf996f171d177d68afc88",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-azioni": {
+    "impronta": "bffc79373b62bb19952a52243d0765aa2f59a279454ab8055225af01d757d1d4",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-attesa": {
+    "impronta": "bd3de21dec4cd585c19f935448df4f977699cade5912f9b3404451c4b28541df",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-test": {
+    "impronta": "6c3a737d1753aae38d04e2956e1474561741d2799c9bad45eb6ceb69aa226199",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-avvio": {
+    "impronta": "6a9d7817689049afec085a8c96bedea18904a846f80fa1dc42b7f50ce6737cb2",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-cerca": {
+    "impronta": "2a1d9bacacac62988b41556d899731dc1afd0546429e80cd93e4481f59f44b66",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-elenco": {
+    "impronta": "1750f00995078ffa8f426d242b30f327f42f16ca58aa69e1653f128c1843c5d8",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-editor": {
+    "impronta": "db4753daf52a97bfdeeee10ad3b8dfdb1a135924ced861801dc97ab55df63dfb",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-azioni": {
+    "impronta": "6973246e6dfbb0ecc0e9a57db76a4d59e73397826c071e95cf37c9445006398c",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-attesa": {
+    "impronta": "ad05c7c0f3c97cb227d72480ce0af9c9c490764cad471e7055e9cf3cf244b866",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "qt.scorte-quick-test": {
+    "impronta": "fd085cf897282813f690c33441dfd82903adbf1458b0a967e722729082350bae",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

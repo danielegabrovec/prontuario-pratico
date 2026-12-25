@@ -23,8 +23,11 @@
 // Si costruisce a pezzi (avanza) nei momenti liberi; finché non è pronto la ricerca
 // prepara le voci al volo, con lo stesso risultato.
 
-export const normale = (s) =>
-  String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’‘]/g, "'")
+export const normale = (s) => {
+  const testo=String(s ?? '')
+  if(!/[^\x00-\x7f]/.test(testo))return testo.toLowerCase()
+  return testo.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’‘]/g, "'")
+}
 
 const LETTERA = /[\p{L}\p{N}_]/u
 const diParola = (c) => c !== undefined && LETTERA.test(c)
@@ -73,7 +76,11 @@ export const SIMILI = [
 
 // Accorcia l’HTML già pronto a testo semplice (per cercare in «cosa» e nella nota).
 const ENTITA = { lt: '<', gt: '>', amp: '&', quot: '"', apos: "'", '#39': "'", nbsp: ' ' }
-export const testoDaHtml = (h) => String(h ?? '').replace(/<[^>]*>/g, '').replace(/&(lt|gt|amp|quot|apos|#39|nbsp);/g, (_, x) => ENTITA[x])
+export const testoDaHtml = (h) => {
+  let s = String(h ?? '')
+  if (s.includes('<')) s = s.replace(/<[^>]*>/g, '')
+  return s.includes('&') ? s.replace(/&(lt|gt|amp|quot|apos|#39|nbsp);/g, (_, x) => ENTITA[x]) : s
+}
 
 // ---------- sinonimi ----------
 export function creaSinonimi(...elenchi) {
@@ -95,7 +102,7 @@ const SOLO_PAROLA = /^[\p{L}\p{N}_'-]+$/u
 const PREFISSO = /^\s*([\p{L}\p{N}#+.]+)\s*:(?!:)\s*/u
 
 // Nomi di due parole: «react native» è un linguaggio solo, non React più «native».
-const BIGRAMMI = { 'entity framework': 'entityframework', 'react native': 'rn', 'next js': 'next', 'node js': 'node', 'three js': 'threejs', 'asp net': 'aspnet' }
+const BIGRAMMI = { 'sql server':'sqlserver', 'qt quick':'qml', 'razor pages':'razor', 'fast api':'fastapi', 'entity framework': 'entityframework', 'react native': 'rn', 'next js': 'next', 'node js': 'node', 'three js': 'threejs', 'asp net': 'aspnet' }
 
 // Restituisce { cat, gruppi: [{ tipo, orig, alt: [{ v, peso, coda }], lingua? }], frase, termini }.
 // `lingua`: il gruppo è il nome di un linguaggio o di uno strumento (vedi creaLingue).
@@ -213,7 +220,10 @@ function puntiGruppo(prep, g) {
 }
 
 // ---------- indice ----------
+import { estensioni } from '../registro/estensioni.mjs'
 const NOMI_LINGUE = {
+  ...Object.fromEntries(estensioni.map(x=>[x.id,x.id+' '+x.titolo.toLowerCase().replaceAll(' ','')])),
+  sqlserver:'sqlserver mssql tsql', qml:'qml qtquick', razor:'razor razorpages cshtml',
   py: 'python', js: 'javascript', ts: 'typescript', cs: 'c# csharp', cpp: 'c++ cpp', c: 'c', rust: 'rust', go: 'go golang',
   java: 'java', kotlin: 'kotlin', swift: 'swift', php: 'php', dart: 'dart', sql: 'sql', pg: 'postgresql postgres',
   sqlite: 'sqlite', mysql: 'mysql mariadb', mongo: 'mongodb mongo', redis: 'redis', bash: 'bash shell sh terminale',
@@ -234,7 +244,7 @@ const NOMI_SOLO_DOMANDA = { tkinter: 'tk' }
 // così per le domande generiche («spazio tra elementi flex») vincono i cataloghi di base
 // (CSS, JS, Python…). Se il framework è nominato, la spinta del nome lo porta avanti.
 export const FRAMEWORK = new Set(['tailwind', 'htmx', 'threejs', 'qt', 'pyside', 'tkinter', 'slint', 'ftxui', 'aspnet', 'supabase', 'stripe',
-  'resend', 'claude', 'rn'])
+  'resend', 'claude', 'rn',...estensioni.map(c=>c.id)])
 const PENALITA_FRAMEWORK = 120
 // Cataloghi «per tema»: formati di file (PDF, Excel, Word, XML, immagini, archivi, Markdown e simili),
 // librerie di dati (NumPy, pandas, PyTorch) e database dal codice. Hanno voci in tanti linguaggi
@@ -259,7 +269,7 @@ const FORMATI = {
   numpy: 'numpy np ndarray',
   pandas: 'pandas pd dataframe dataframes',
   pytorch: 'pytorch torch tensore tensori tensor tensors autograd dataloader',
-  dbcodice: 'orm',
+  dbcodice: 'orm connessione connessioni connettere collegamento backend',
 }
 // Strumenti e librerie dei cataloghi per tema: valgono come il nome di un linguaggio (la voce
 // «parla» di quello strumento se il suo argomento o il suo id lo nominano, e la parola non ha
@@ -281,7 +291,7 @@ for (const [cat, nomi] of Object.entries(STRUMENTI)) {
 const RADICE_FORMATO = new Map()
 for (const [cat, nomi] of Object.entries(FORMATI)) for (const n of nomi.split(' ')) RADICE_FORMATO.set(radice(n), cat)
 // Database e linguaggi di programmazione: «sqlite python» chiede il catalogo «Database dal codice».
-const CAT_DATABASE = new Set(['sql', 'sqlite', 'mysql', 'pg', 'mongo', 'redis', 'nosql'])
+const CAT_DATABASE = new Set(['sql', 'sqlite', 'mysql', 'pg', 'mongo', 'redis', 'nosql', 'sqlserver', 'supabase'])
 const CAT_PROGRAMMAZIONE = new Set(['py', 'js', 'ts', 'cs', 'cpp', 'c', 'rust', 'go', 'java', 'kotlin', 'swift', 'php', 'dart', 'ps', 'node'])
 // Parole di NOMI_LINGUE troppo generiche per valere come nome di un linguaggio.
 const GENERICHE = new Set(['terminale', 'shell', 'prompt', 'browser', 'rest', 'native', 'formati'])
@@ -293,6 +303,7 @@ const CODICE_LINGUA = { python: 'py', js: 'js', ts: 'ts', jsx: 'jsx', tsx: 'tsx'
 export function creaLingue(cataloghi) {
   const lingue = new Map()
   const metti = (k, id) => { const n = normale(k).trim(); if (n && !/\s/.test(n) && !GENERICHE.has(n) && !lingue.has(n)) lingue.set(n, id) }
+  // Prima gli alias storici dei linguaggi.
   const conNome = cataloghi.filter((c) => NOMI_LINGUE[c.id])
   for (const c of conNome) metti(c.id, c.id)
   for (const c of conNome) for (const n of NOMI_LINGUE[c.id].split(' ')) metti(n, c.id)
@@ -324,7 +335,10 @@ export function creaAlias(cataloghi) {
 
 // Codice dell’esempio, della ricetta, delle varianti e anche il «prepara» (l’HTML di un esempio CSS:
 // «centrare un div» trova la voce che centra un <div>).
-const codiceDi = (v) => [v.k?.t, v.cm?.t, ...(v.ps ?? []).map((p) => p.k?.t), ...(v.va ?? []).map((x) => x.t), ...(v.p ?? []).map((x) => x?.t)].filter(Boolean).join('\n').slice(0, 4000)
+// La maggioranza delle voci contiene un solo blocco. Evita le liste temporanee in quel caso.
+const codiceDi = (v) => !v.cm && !v.ps?.length && !v.va?.length && !v.p?.length
+  ? (v.k?.t || '').slice(0, 4000)
+  : [v.k?.t, v.cm?.t, ...(v.ps ?? []).map((p) => p.k?.t), ...(v.va ?? []).map((x) => x.t), ...(v.p ?? []).map((x) => x?.t)].filter(Boolean).join('\n').slice(0, 4000)
 const paroleDi = (v) => (Array.isArray(v) ? v.join(' ') : v ?? '')
 const SEP = String.fromCharCode(1)
 const NOMI = /[\p{L}\p{N}_#+]+/gu
@@ -353,14 +367,18 @@ export function creaIndice(dati, { sinonimi } = {}) {
     return contesti.get(chiave)
   }
   // Di quali linguaggi parla la voce: il catalogo, l’argomento, le parole dell’id, il codice.
-  const lingueDi = (v, ctx, slug) => {
+  const lingueDi = (v, ctx, parole) => {
     const s = new Set([v.cat, ...ctx.lingue])
-    for (const w of slug.split(' ')) if (lingue.has(w)) s.add(lingue.get(w))
-    for (const l of [v.k?.l, v.cm?.l, ...(v.va ?? []).map((x) => x.l)]) if (CODICE_LINGUA[l]) s.add(CODICE_LINGUA[l])
+    for (const w of parole) if (lingue.has(w)) s.add(lingue.get(w))
+    if (CODICE_LINGUA[v.k?.l]) s.add(CODICE_LINGUA[v.k.l])
+    if (CODICE_LINGUA[v.cm?.l]) s.add(CODICE_LINGUA[v.cm.l])
+    if (v.va) for (const x of v.va) if (CODICE_LINGUA[x.l]) s.add(CODICE_LINGUA[x.l])
     return s
   }
   const prep = new Array(voci.length)
-  const vocabolario = new Map()
+  // Le frequenze precompilate sono già riferite a questo stesso insieme di voci.
+  const precompilato = Array.isArray(dati.frequenze)
+  const vocabolario = new Map(dati.frequenze ?? [])
   let fatti = 0
   const prepara = (i) => {
     if (prep[i]) return prep[i]
@@ -368,18 +386,22 @@ export function creaIndice(dati, { sinonimi } = {}) {
     const tipo = v.tp === 'r' ? ' ricetta' : v.tp === 'a' ? ' algoritmo' : ''
     const ctx = contesto(v)
     const slug = normale(String(v.id ?? '').slice(String(v.id ?? '').indexOf('.') + 1)).replace(/[-_.]+/g, ' ').trim()
+    const parole = slug.split(' ')
+    const nota = v.ps?.length || v.pa?.length
+      ? [v.n, ...(v.ps ?? []).map((s) => `${s.t} ${s.c}`), ...(v.pa ?? [])].filter(Boolean).join(' ')
+      : v.n
     const p = {
       t: normale(v.t), s: normale(v.s), i: slug, q: normale(paroleDi(v.q)), c: normale(testoDaHtml(v.c)),
       x: ctx.x + tipo + (v.co && concetti[v.co] ? ` ${normale(concetti[v.co].t)}` : ''),
-      n: normale(testoDaHtml([v.n, ...(v.ps ?? []).map((s) => `${s.t} ${s.c}`), ...(v.pa ?? [])].filter(Boolean).join(' '))),
+      n: normale(testoDaHtml(nota)),
       k: normale(codiceDi(v)),
-      lingue: lingueDi(v, ctx, slug),
+      lingue: lingueDi(v, ctx, parole),
     }
     // Il linguaggio principale: quello nominato dall’id («py-docx-crea», «node-sqlite-apri») o, se manca, quello del primo blocco di codice.
-    p.lp = slug.split(' ').slice(0, 2).map((w) => lingue.get(w)).find(Boolean) ?? CODICE_LINGUA[v.k?.l]
+    p.lp = (lingue.get(parole[0]) || lingue.get(parole[1])) ?? CODICE_LINGUA[v.k?.l]
     p.pt = paroleTitolo(p.t)
     // Nell’id anche le parole brevi contano: «form-non-controllato» non è «form controllato».
-    p.pi = slug.split(' ').filter(Boolean)
+    p.pi = slug ? parole : []
     p.pa = ctx.pa
     p.posto = posti.get(v.id) ?? 9
     p.tutto = [p.t, p.s, p.i, p.q, p.c, p.x, p.n, p.k].join(SEP)
@@ -404,6 +426,7 @@ export function creaIndice(dati, { sinonimi } = {}) {
       const fine = Math.min(voci.length, fatti + quante)
       for (; fatti < fine; fatti++) {
         const p = prepara(fatti)
+        if (precompilato) continue
         for (const w of new Set(`${p.t} ${p.s} ${p.q} ${p.c} ${p.n}`.match(/[\p{L}\p{N}_]{3,}/gu) ?? [])) vocabolario.set(w, (vocabolario.get(w) ?? 0) + 1)
       }
       return fatti >= voci.length
@@ -481,8 +504,7 @@ function bonus(prep, analisi, v, lingue) {
     // La frase intera fra le parole chiave scelte dall’autore («optional chaining»).
     if (prep.q.includes(f)) b += 30
   }
-  // Un titolo identico alla domanda viene per primo («Ricerca binaria»).
-  if (analisi.esatta && pulita(prep.t) === analisi.esatta) b += 100
+  // Il confronto esatto viene applicato separatamente prima del limite dei risultati.
   const primo = analisi.gruppi[0]?.alt[0]?.v
   if (primo && prep.t.startsWith(primo)) b += 8
   if ((v.lv ?? 1) === 1) b += 1
@@ -556,6 +578,13 @@ function cataloghiNominati(analisi, nominati) {
     else if (g.tipo === 'parola') { const c = RADICE_FORMATO.get(g.alt[0].v); if (c) { out.add(c); g.tema = c } }
   }
   const lista = [...nominati]
+  // "Creare un database" può riguardare anche una ricetta locale, senza alcun backend.
+  if (lista.some(c=>['aspnet','fastapi','axum'].includes(c)) || /\bbackend\b/.test(analisi.frase)) {
+    for(const g of analisi.gruppi)if(g.tipo==='parola'&&g.alt[0].v===radice('database')){
+      g.tema='dbcodice'
+      out.add('dbcodice')
+    }
+  }
   if (lista.some((c) => CAT_DATABASE.has(c)) && lista.some((c) => CAT_PROGRAMMAZIONE.has(c))) out.add('dbcodice')
   return out
 }
@@ -594,7 +623,7 @@ export function cerca(indice, testo, filtri = {}, { quante = 400 } = {}) {
   const tematici = cataloghiNominati(analisi, nominati)
   // «dom», «pdf», «numpy»: la domanda è solo il nome di un catalogo, si mostrano prima le sue voci.
   const soloNome = analisi.gruppi.length === 1 && !analisi.cat ? [...nominati, ...[...tematici].filter((c) => nomeDelCatalogo(indice, c, analisi.gruppi[0].orig))].find((c) => indice.catalogo.has(c)) : null
-  const trovati = []
+  const trovati = [], esatti = []
   // Si controllano prima i linguaggi nominati (quasi gratis), poi le parole più lunghe (più rare), per scartare in fretta.
   const ordine = [...analisi.gruppi].sort((a, b) => !!b.lingua - !!a.lingua || !!a.facoltativo - !!b.facoltativo || b.orig.length - a.orig.length)
   for (const i of scelti) {
@@ -608,11 +637,15 @@ export function cerca(indice, testo, filtri = {}, { quante = 400 } = {}) {
       tot += s
     }
     if (tot > 0) {
-      trovati.push({ v, punti: tot + bonus(p, analisi, v, indice.lingue) + aggiusta(p, v, analisi, nominati, tematici, soloNome) })
+      // Un titolo intero ha precedenza su una semplice affinità con il catalogo.
+      const gruppo = analisi.esatta && pulita(p.t) === analisi.esatta ? esatti : trovati
+      gruppo.push({ v, punti: tot + bonus(p, analisi, v, indice.lingue) + aggiusta(p, v, analisi, nominati, tematici, soloNome) })
     }
   }
-  if (trovati.length) {
-    trovati.sort((a, b) => b.punti - a.punti)
+  if (trovati.length || esatti.length) {
+    const perPunti = (a,b) => b.punti - a.punti
+    trovati.sort(perPunti)
+    if (esatti.length) trovati.unshift(...esatti.sort(perPunti))
     risultato.totale = trovati.length
     risultato.voci = trovati.slice(0, quante)
     if (corretti.length) {

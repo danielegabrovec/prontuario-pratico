@@ -1,0 +1,110 @@
+{
+  "dbcodice.arch-py-sqlite": [
+    "def segno(motore):\n    return \"%s\" if motore in (\"pg\", \"mysql\") else \"?\"",
+    "cursore = db.cursor()\ntry:\n    cursore.execute(\"SELECT nome FROM atlante_prodotti WHERE id = \" + segno(motore), (codice,))\n    riga = cursore.fetchone()\n    return riga[0] if riga else None\nfinally:\n    cursore.close()",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-sqlite": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-sqlite": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-cs-sqlite": [
+    "static async Task<string?> CercaSql(DbConnection connessione, int id)\n{\n    await using var db = connessione;\n    await db.OpenAsync();\n    await using var query = db.CreateCommand();\n    query.CommandText = \"SELECT nome FROM atlante_prodotti WHERE id=@codice\";\n    query.CommandTimeout = 5;\n    var codice = query.CreateParameter();\n    codice.ParameterName = \"@codice\";\n    codice.Value = id;\n    query.Parameters.Add(codice);\n    return await query.ExecuteScalarAsync() as string;\n}"
+  ],
+  "dbcodice.arch-cpp-sqlite": [
+    "QString cerca(QSqlDatabase& db, int id) {\n    QSqlQuery q(db);\n    if (!q.prepare(\"SELECT nome FROM atlante_prodotti WHERE id=?\"))\n        throw std::runtime_error(\"Preparazione non riuscita\");\n    q.addBindValue(id);\n    if (!q.exec()) throw std::runtime_error(\"Query non riuscita\");\n    return q.next() ? q.value(0).toString() : \"assente\";\n}",
+    "int main(int argc, char** argv) {\n    QCoreApplication app(argc,argv);\n    const auto motore = env(\"ATLANTE_MOTORE\");\n    if (motore == \"supabase\") return supabase(app,2);\n    const QMap<QString,QString> driver{{\"pg\",\"QPSQL\"},{\"mysql\",\"QMYSQL\"},\n        {\"sqlite\",\"QSQLITE\"},{\"sqlserver\",\"QODBC\"}};\n    if (!driver.contains(motore)) return 2;\n    int risultato = 0;\n    try {\n        auto db = QSqlDatabase::addDatabase(driver.value(motore),\"prova\");\n        configura(db,motore);\n        std::cout << cerca(db,2).toStdString() << '\\n';\n        db.close();\n    } catch (const std::exception& e) {std::cerr << e.what(); risultato = 1;}\n    QSqlDatabase::removeDatabase(\"prova\");"
+  ],
+  "dbcodice.arch-py-pg": [
+    "def segno(motore):\n    return \"%s\" if motore in (\"pg\", \"mysql\") else \"?\"",
+    "cursore = db.cursor()\ntry:\n    cursore.execute(\"SELECT nome FROM atlante_prodotti WHERE id = \" + segno(motore), (codice,))\n    riga = cursore.fetchone()\n    return riga[0] if riga else None\nfinally:\n    cursore.close()",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-pg": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-pg": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-cs-pg": [
+    "static async Task<string?> CercaSql(DbConnection connessione, int id)\n{\n    await using var db = connessione;\n    await db.OpenAsync();\n    await using var query = db.CreateCommand();\n    query.CommandText = \"SELECT nome FROM atlante_prodotti WHERE id=@codice\";\n    query.CommandTimeout = 5;\n    var codice = query.CreateParameter();\n    codice.ParameterName = \"@codice\";\n    codice.Value = id;\n    query.Parameters.Add(codice);\n    return await query.ExecuteScalarAsync() as string;\n}"
+  ],
+  "dbcodice.arch-cpp-pg": [
+    "QString cerca(QSqlDatabase& db, int id) {\n    QSqlQuery q(db);\n    if (!q.prepare(\"SELECT nome FROM atlante_prodotti WHERE id=?\"))\n        throw std::runtime_error(\"Preparazione non riuscita\");\n    q.addBindValue(id);\n    if (!q.exec()) throw std::runtime_error(\"Query non riuscita\");\n    return q.next() ? q.value(0).toString() : \"assente\";\n}",
+    "int main(int argc, char** argv) {\n    QCoreApplication app(argc,argv);\n    const auto motore = env(\"ATLANTE_MOTORE\");\n    if (motore == \"supabase\") return supabase(app,2);\n    const QMap<QString,QString> driver{{\"pg\",\"QPSQL\"},{\"mysql\",\"QMYSQL\"},\n        {\"sqlite\",\"QSQLITE\"},{\"sqlserver\",\"QODBC\"}};\n    if (!driver.contains(motore)) return 2;\n    int risultato = 0;\n    try {\n        auto db = QSqlDatabase::addDatabase(driver.value(motore),\"prova\");\n        configura(db,motore);\n        std::cout << cerca(db,2).toStdString() << '\\n';\n        db.close();\n    } catch (const std::exception& e) {std::cerr << e.what(); risultato = 1;}\n    QSqlDatabase::removeDatabase(\"prova\");"
+  ],
+  "dbcodice.arch-py-mysql": [
+    "def segno(motore):\n    return \"%s\" if motore in (\"pg\", \"mysql\") else \"?\"",
+    "cursore = db.cursor()\ntry:\n    cursore.execute(\"SELECT nome FROM atlante_prodotti WHERE id = \" + segno(motore), (codice,))\n    riga = cursore.fetchone()\n    return riga[0] if riga else None\nfinally:\n    cursore.close()",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-mysql": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-mysql": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-cs-mysql": [
+    "static async Task<string?> CercaSql(DbConnection connessione, int id)\n{\n    await using var db = connessione;\n    await db.OpenAsync();\n    await using var query = db.CreateCommand();\n    query.CommandText = \"SELECT nome FROM atlante_prodotti WHERE id=@codice\";\n    query.CommandTimeout = 5;\n    var codice = query.CreateParameter();\n    codice.ParameterName = \"@codice\";\n    codice.Value = id;\n    query.Parameters.Add(codice);\n    return await query.ExecuteScalarAsync() as string;\n}"
+  ],
+  "dbcodice.arch-cpp-mysql": [
+    "QString cerca(QSqlDatabase& db, int id) {\n    QSqlQuery q(db);\n    if (!q.prepare(\"SELECT nome FROM atlante_prodotti WHERE id=?\"))\n        throw std::runtime_error(\"Preparazione non riuscita\");\n    q.addBindValue(id);\n    if (!q.exec()) throw std::runtime_error(\"Query non riuscita\");\n    return q.next() ? q.value(0).toString() : \"assente\";\n}",
+    "int main(int argc, char** argv) {\n    QCoreApplication app(argc,argv);\n    const auto motore = env(\"ATLANTE_MOTORE\");\n    if (motore == \"supabase\") return supabase(app,2);\n    const QMap<QString,QString> driver{{\"pg\",\"QPSQL\"},{\"mysql\",\"QMYSQL\"},\n        {\"sqlite\",\"QSQLITE\"},{\"sqlserver\",\"QODBC\"}};\n    if (!driver.contains(motore)) return 2;\n    int risultato = 0;\n    try {\n        auto db = QSqlDatabase::addDatabase(driver.value(motore),\"prova\");\n        configura(db,motore);\n        std::cout << cerca(db,2).toStdString() << '\\n';\n        db.close();\n    } catch (const std::exception& e) {std::cerr << e.what(); risultato = 1;}\n    QSqlDatabase::removeDatabase(\"prova\");"
+  ],
+  "dbcodice.arch-py-sqlserver": [
+    "def segno(motore):\n    return \"%s\" if motore in (\"pg\", \"mysql\") else \"?\"",
+    "cursore = db.cursor()\ntry:\n    cursore.execute(\"SELECT nome FROM atlante_prodotti WHERE id = \" + segno(motore), (codice,))\n    riga = cursore.fetchone()\n    return riga[0] if riga else None\nfinally:\n    cursore.close()",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-sqlserver": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-sqlserver": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-cs-sqlserver": [
+    "static async Task<string?> CercaSql(DbConnection connessione, int id)\n{\n    await using var db = connessione;\n    await db.OpenAsync();\n    await using var query = db.CreateCommand();\n    query.CommandText = \"SELECT nome FROM atlante_prodotti WHERE id=@codice\";\n    query.CommandTimeout = 5;\n    var codice = query.CreateParameter();\n    codice.ParameterName = \"@codice\";\n    codice.Value = id;\n    query.Parameters.Add(codice);\n    return await query.ExecuteScalarAsync() as string;\n}"
+  ],
+  "dbcodice.arch-cpp-sqlserver": [
+    "QString cerca(QSqlDatabase& db, int id) {\n    QSqlQuery q(db);\n    if (!q.prepare(\"SELECT nome FROM atlante_prodotti WHERE id=?\"))\n        throw std::runtime_error(\"Preparazione non riuscita\");\n    q.addBindValue(id);\n    if (!q.exec()) throw std::runtime_error(\"Query non riuscita\");\n    return q.next() ? q.value(0).toString() : \"assente\";\n}",
+    "int main(int argc, char** argv) {\n    QCoreApplication app(argc,argv);\n    const auto motore = env(\"ATLANTE_MOTORE\");\n    if (motore == \"supabase\") return supabase(app,2);\n    const QMap<QString,QString> driver{{\"pg\",\"QPSQL\"},{\"mysql\",\"QMYSQL\"},\n        {\"sqlite\",\"QSQLITE\"},{\"sqlserver\",\"QODBC\"}};\n    if (!driver.contains(motore)) return 2;\n    int risultato = 0;\n    try {\n        auto db = QSqlDatabase::addDatabase(driver.value(motore),\"prova\");\n        configura(db,motore);\n        std::cout << cerca(db,2).toStdString() << '\\n';\n        db.close();\n    } catch (const std::exception& e) {std::cerr << e.what(); risultato = 1;}\n    QSqlDatabase::removeDatabase(\"prova\");"
+  ],
+  "dbcodice.arch-py-mongo": [
+    "if motore == \"mongo\":\n    p = db[env[\"ATLANTE_DB\"]].prodotti.find_one({\"_id\": codice}, {\"nome\": 1})\n    return p[\"nome\"] if p else None",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-mongo": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-mongo": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-cpp-mongo": [
+    "    const bson_t* doc = nullptr;\n    if (!mongoc_cursor_next(cursore.get(),&doc)) {\n        bson_error_t err;\n        if (mongoc_cursor_error(cursore.get(),&err)) throw std::runtime_error(\"Ricerca fallita\");\n        return \"assente\";\n    }\n    bson_iter_t it;\n    if (!bson_iter_init_find(&it,doc,\"nome\") || !BSON_ITER_HOLDS_UTF8(&it))\n        throw std::runtime_error(\"Campo non valido\");\n    return bson_iter_utf8(&it,nullptr);\n}"
+  ],
+  "dbcodice.arch-py-redis": [
+    "if motore == \"redis\":\n    return db.hget(f\"atlante:{codice}\", \"nome\")",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-redis": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-redis": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-py-supabase": [
+    "if motore == \"supabase\":\n    r = db.get(\"scorte_atlante\", params={\"select\": \"nome\", \"id\": f\"eq.{codice}\"})\n    r.raise_for_status()\n    righe = r.json()\n    return righe[0][\"nome\"] if righe else None",
+    "@contextmanager\ndef connessione(motore):\n    db = driver[motore]()\n    try:\n        yield db\n        if motore in sql:\n            db.commit()\n    except Exception:\n        if motore in sql:\n            db.rollback()\n        raise\n    finally:\n        db.close()"
+  ],
+  "dbcodice.arch-js-supabase": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD"
+  ],
+  "dbcodice.arch-ts-supabase": [
+    "const env = process.env\nconst host = '127.0.0.1'\nconst port = Number(env.ATLANTE_PORTA)\nconst database = env.ATLANTE_DB\nconst user = env.ATLANTE_UTENTE\nconst password = env.ATLANTE_PASSWORD\ntype Riga = {nome:string}\ntype Lettura = (id:number) => Promise<string|undefined>"
+  ],
+  "dbcodice.arch-cpp-supabase": [
+    "    QObject::connect(reply,&QNetworkReply::finished,&app,[&]{\n        reply->deleteLater();\n        if (reply->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt()!=200) {\n            app.exit(1);\n            return;\n        }\n        const auto doc = QJsonDocument::fromJson(reply->readAll());\n        if (!doc.isArray()) { app.exit(2); return; }\n        const auto righe = doc.array();\n        std::cout << (righe.isEmpty() ? \"assente\" : righe.first().toObject()[\"nome\"].toString().toStdString()) << '\\n';\n        app.quit();\n    });\n    return app.exec();\n}"
+  ]
+}

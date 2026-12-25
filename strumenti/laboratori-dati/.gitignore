@@ -1,0 +1,15 @@
+node_modules/
+.cache/
+.venv/
+dati-locali/
+*.sqlite*
+*.db
+.env*
+*.log
+__pycache__/
+bin/
+obj/
+target/
+build/
+supabase/.temp/
+supabase/.branches/

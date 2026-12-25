@@ -1,0 +1,39 @@
+{
+  "name": "atlante-dati-avanzati",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24.16"
+  },
+  "scripts": {
+    "tipi": "tsc --noEmit",
+    "test": "node prove/esegui.mjs",
+    "genera": "prisma generate --schema orm/prisma/schema.prisma"
+  },
+  "dependencies": {
+    "pg": "8.23.1",
+    "mysql2": "3.27.0",
+    "msnodesqlv8": "6.3.1",
+    "mongodb": "8.0.0",
+    "redis": "6.4.0",
+    "drizzle-orm": "0.45.4",
+    "@prisma/client": "7.10.1",
+    "@prisma/adapter-better-sqlite3": "7.10.1",
+    "better-sqlite3": "12.9.0",
+    "jose": "6.2.3"
+  },
+  "devDependencies": {
+    "@types/pg": "8.23.1",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2",
+    "@types/better-sqlite3": "7.6.13",
+    "prisma": "7.10.1",
+    "tsx": "4.23.16"
+  },
+  "overrides": {
+    "effect": "3.22.6",
+    "mysql2": "$mysql2",
+    "esbuild": "0.28.2"
+  }
+}

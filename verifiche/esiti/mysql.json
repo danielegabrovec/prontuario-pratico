@@ -822,5 +822,233 @@
     "strumento": "MariaDB 12.3.3",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
+  },
+  "mysql.join": {
+    "impronta": "0c6929a0041e7b789106bf7474df2c3d96f0aa61ef699e162cf1067663daa1d7",
+    "stato": "eseguito",
+    "uscita": "nome | id\nAda  | 10\nAda  | 11",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-25"
+  },
+  "mysql.left-join": {
+    "impronta": "0a37f1b2ef5156dfe8f87222a8973fd7acd32e3d9806b821abcce9db965c76ad",
+    "stato": "eseguito",
+    "uscita": "nome | totale\nAda  | 2\nLeo  | 0",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-25"
+  },
+  "mysql.senza-ordini": {
+    "impronta": "63a635a2e2bce4515a4c650f991dd10f4dbeff970e61c21f3252c2efc4014b92",
+    "stato": "eseguito",
+    "uscita": "nome\nLeo",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-25"
+  },
+  "mysql.esiste": {
+    "impronta": "f031bc4b3e705de00a1812b1330d66962229e0ddcefc1bb3bf693c8d01cec5bf",
+    "stato": "eseguito",
+    "uscita": "nome\nAda",
+    "strumento": "MariaDB 12.3.3",
+    "adattatore": "sql/1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-crea": {
+    "impronta": "82e4c2a80c9af9bc1355589a2892097a313acf25a7771f266091fe04e4b1d3e0",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-carica": {
+    "impronta": "71c6518f800171c05689d02eae353a524ea467878cb281a823a961ff23ddd0f8",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-indice": {
+    "impronta": "be3c965862b0dd5520ab79a98f99e1082bc120a66d8c8bf716c5ef659057e971",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-cerca": {
+    "impronta": "930027d4509a6798119c1299b685cda2fa2711f4f5dfa8746770a3ebd4d74cda",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-prefisso": {
+    "impronta": "0f3d2f951017052964e5498908324e847c5678732516c73ef82cd6f6e21cb566",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-intervallo": {
+    "impronta": "f1f39bdf34546dbb23fad6e61d74c20b64131a11e718f004c0d7305860797a47",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-esauriti": {
+    "impronta": "42ce8b61db91187c4791a1489b4800f008db534a840aca3e2a4738826d31018d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-pagina": {
+    "impronta": "b58af0b580289af50f9982e1e5e632590cb761d188e2b5ec51019136ecea1107",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-totale": {
+    "impronta": "7e00ff0e3e4f0996783b5ec6c9cbe12b84d81f3fdf02756a022593fa0b961b23",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-gruppi": {
+    "impronta": "31234f160e84ebfed6233c1ff8b73b2eefdf2d44898ac797b9b2d95037b27d1c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-json": {
+    "impronta": "521c03739a018da33f7434411d9085e8398973bc9bbb31135b54d692b03e375f",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-classifica": {
+    "impronta": "7f0655382d9b453027fe08eace46e8af5d661b98406f457da580a14154d87503",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-vista": {
+    "impronta": "56df1d67bdb3ea245bb6f8364b3e24fc6d1f99f8e431bf93e032e3d008dacdda",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-preleva": {
+    "impronta": "c783235662ca682a6ca6d9f92bb6082cdd71c47224a7b6998871bab08fd1f51c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-ripristina": {
+    "impronta": "1f2271c0f42f2e7d79e54a9d17febe556e7b9ece48eca051713cc4acdf53e5d7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-movimenti": {
+    "impronta": "3f72c9a474266144dbea791993ce50e17d59fa913e6e8c984b4c2f0e108307d6",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-registra": {
+    "impronta": "61d29fe90bb2133cbfa8b14363cb2b442d5b4836763843e33d12677cb24ad21c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-join": {
+    "impronta": "83caac486f9d8c59d476e8c98648f51311cb11e33a594bed7008016acc74ae1d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-mancanti": {
+    "impronta": "ab95774efd4d557a32070e9076dbd50073f45430013a511edda4e0a7759ca51a",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-progressivo": {
+    "impronta": "879ad25cc85a9f334d0c0ee1104ef11508cf6183d79fc2ff5d5ff32048407ad9",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-fulltext": {
+    "impronta": "aa0db44ba875d667e31804ceb72cea5ac9d0d6ae62e5f4683b3d1280a57a9831",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-testo": {
+    "impronta": "e47c43091547fc49dc61ef303d6b835a2296853a9323088172d0e6b39cde0864",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-procedura": {
+    "impronta": "61485d51d52291dd1e6b7b8c72128f4790ae7059f0027fddc041beb9cc718821",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-richiama": {
+    "impronta": "74e3baf1ce0a8e614adb7be2b5d2f521b889ac45421f6be47942bc68d5f40e47",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.arch-piano": {
+    "impronta": "68c63212be11fa2d957268e8c45374badaac51c83bd1b1e04fdbe3a3d144540a",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mysql.crud-accesso": {
+    "impronta": "89e882269125fc0bf14924b64b8f46d7887f4ce93897070438798fe94a5c0301",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "mysql.crud-dump": {
+    "impronta": "753627ac89134db0a5030bdfdbe442368451e1745033aaf03c7f3c3afaf8de7b",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "mysql.crud-destinazione": {
+    "impronta": "b8aa086c9049198c48275028768e2194b94d73dd413dcbce1405f518fc967c87",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
   }
 }

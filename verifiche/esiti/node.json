@@ -3667,5 +3667,369 @@
     "strumento": "Node 24.22.3",
     "adattatore": "js/1",
     "quando": "2026-12-05"
+  },
+  "node.scorta-avvio": {
+    "impronta": "9d13a78f3d12f4979f5407db8743852c28a868755109117a40bf7607cf1db540",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-intestazioni": {
+    "impronta": "201dd773660cda58d0474f64455eb99784b237df80489f78e93b93d174b9be0b",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-risorse": {
+    "impronta": "f12a770c9c84a4f4d84b7d083a4f1ea72aec579a11925dbf891d53d7685ecdf7",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-lettura": {
+    "impronta": "e0427f06c9e215c2373260276574c362ca0789e0244ecb7b3f2aaf69b33f0b53",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-origine": {
+    "impronta": "92e50be4d718e5b8fcdaa2d6c24ac3561a5138506561ed49cf862b98abac2b1c",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-errore": {
+    "impronta": "2c6d8e456d3ba7b583c735cf790e71eca848b0680f5cefaabc9665b341705784",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-permessi": {
+    "impronta": "cd70eb6dcf5edc5bbdb82611491d8e6cab04f2bc3f266a0c6d34a2114d7d4739",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-corpo": {
+    "impronta": "449cab0d425ee3358152055cef8b6f1db153d7a8af8dcd19f933fd9b01721380",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-valida": {
+    "impronta": "b12912adaa58c0833f9526c6363632d137deb069b5cc09757becfa0f8bcfb00f",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-chiusura": {
+    "impronta": "0dcd9a64982b3cfee18b622f96a5416a4a8f6aed38fec2d52d879f51db76e66c",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-connessione": {
+    "impronta": "d768f77b44db2f0579e9b20fb42f2e8a0ecccd627b6062b3b2581899f50d8e54",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-transazione": {
+    "impronta": "22d637d45f6da2d1a9284fc6d3a5de3422d99c540b9f9bbdf9f486149972e51e",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-schema": {
+    "impronta": "5d731774f8d39e1d16d834dab3b691c1a1262ae78884f7c8d7781e810a212447",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-inserisci": {
+    "impronta": "98568ab94f683911e96f4ad8027d11065515a6ca848a927f4e3e8ccc508ee79c",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-trova": {
+    "impronta": "944aed9af833d7c4faaed4d084b15cd34a7bdfe4ed3c1f65572d38aa66834576",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-saldo": {
+    "impronta": "688c7ae1e7696237651f6de0e52d8ad3ba8be444579d2270b0212efb0974ebc1",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-soglia": {
+    "impronta": "c13eace6d815f844161725ad1888a7e04df21472eef64d0525c62aed4eee5b9f",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-aggiorna": {
+    "impronta": "8c6f5399b29d61532c19b94fc86922e4d6a42580bbda9995f4e8aaebe89866e2",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-cancella": {
+    "impronta": "b4225c047b6408b74b97393c89516e4bc669872e6c11669d92caf8a372cb9df2",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-lista": {
+    "impronta": "fb285a5ee216245abf3596964d34e3525e1cad2787ca0fe6b29777382de4e06c",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-cerca": {
+    "impronta": "f2ced754fb107ee463df620bbee6ff1ae516bbc6597803ebe1956686d68b5206",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-crea": {
+    "impronta": "52046f904e753181bf1cf2babdc071f7f78abfcc1d4148ad63797c621ef7f554",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-modifica": {
+    "impronta": "54e8eea89a2c4fa1afeeb888d99fb17cb1365484509d3fd5ee67f54bd711d914",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-elimina": {
+    "impronta": "23ae08fa0e08aba6aeae26647bd7438f6820f044c07edab06c8d320665162493",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-prelievo": {
+    "impronta": "d5111a3a8157b263ebfe6da3c62bf31867e58945c6b0358f86cff997d340632a",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-lotto": {
+    "impronta": "f676658daad60c47380e92e4a733f291177605d74b256eada55a462c28ccf868",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-riepilogo": {
+    "impronta": "3b06e4ce400d13b57bfc71fc63fe021d40c7ada9690476aaf746000cd0288dd2",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-middleware": {
+    "impronta": "19f79e7cd56e63381d5dc928c84b04bbc2f07388f3e22b3bee7f0dfa37549285",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.scorta-conflitto": {
+    "impronta": "eba3b29f9ce19f9dafeaec39ec653eda282a8e52706be5c3e5754cf52e83e252",
+    "stato": "sintassi",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "node.crud-autorizza": {
+    "impronta": "5934f58176caa67a83ab6266791c2a71624657136aa58aae2b07837e8fb0d039",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-valida": {
+    "impronta": "5c8a61fc866d5385ba6f2065f808d7fd36868cd6bc732b5d8b08a6680da0337a",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-crea": {
+    "impronta": "1e179bc156ba37036719798d3cec7008969da96ae21c8b8b5b7199fd515e1bd6",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-leggi": {
+    "impronta": "992c39a18ac6a5265268896aa8df42494c6716befdfbe654c406711ad4d6f202",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-etag": {
+    "impronta": "046eee43d5cad7655935040a536a5b593404f38703bbd778135fd55c98343295",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-condizione": {
+    "impronta": "20229151841bd72d4983d28ae34f963978e29b623034ddf99b46082d27bed017",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-modifica": {
+    "impronta": "acddde8b5513476900c935be0775d75df64d4cef2f06f39350694dc8ee449244",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-elimina": {
+    "impronta": "66ff57528c3c97363d108153ed494ff6a5db408f8aa53e99607ba3cc70d195b3",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-filtri": {
+    "impronta": "7964ab78a3fb23beef6cec7b71bada915d489c8a947a2ac67f7233cedcb4fde8",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-normalizza": {
+    "impronta": "11194aa7713f392ac85743ec6f0b2180bdca7ff846d535ef0e16e07e0a4cc7e2",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-distanza": {
+    "impronta": "36a830aa0c032448c08ffe1e8c2ca20cb6cd5c615103fcff6f5bc3c529103691",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-cerca": {
+    "impronta": "62a212a97817434377ed4a09cdb603e1a186b8fd899efc41febab9372af2be9c",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-sql": {
+    "impronta": "fa6c577c87ef77eda5859c595adb3a7890daa267c8be58b36be190027994a5e0",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-mongo": {
+    "impronta": "c70f8fb14a8e02ebe338d854ddddd8508e93ab5ab7385b8c29605fa2b6e89252",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-redis": {
+    "impronta": "6d4a73e6f9ce895a4ad0a80e8d2e3053d36aae86045089fc1bb6e0b2d8296e76",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.crud-supabase": {
+    "impronta": "a7c58a89f19364c17c4e72bdc91c343d2cf67eb3e1398accbcd136c6ff493fc4",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-archivio": {
+    "impronta": "eb34716cc83f1a3ec9739dd25392959a835c2de7fd2090af3806e32f56ec04c1",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-ambiente": {
+    "impronta": "0fc2735f269f22f6a4bd0819fe78750824351a04c797d5d76fd7687c34cd1c7b",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-processo": {
+    "impronta": "436ad4e6cb29c9632e5765a40192c0a3cd6b95a616d1b4d0f8bf6265a38aff8f",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-pronto": {
+    "impronta": "5e32cc53060e98cba5108bf69b6c75fbc0950361466ebd3b5b286e1133335b27",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-origine": {
+    "impronta": "c3e0c84904b67c9dce5d83161e9e50954a4ff07c7f054168bd5a6c0b72e5796a",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-dimensione": {
+    "impronta": "948e4f320b502cfa69c8ab84d00aac40b2896f7d95887a408e16d478b24cadfb",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
+  },
+  "node.servizi-inoltro": {
+    "impronta": "cf9f6ad21791973a0e15dc7a6617f6daac105182fe2155e8101f85513e09234f",
+    "stato": "eseguito",
+    "strumento": "Backend · contratto, client e prove di concorrenza",
+    "adattatore": "backendLab/1-79eaf7c5088b413e0ffa",
+    "quando": "2026-12-25"
   }
 }

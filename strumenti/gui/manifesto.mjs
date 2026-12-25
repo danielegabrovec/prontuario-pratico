@@ -1,0 +1,92 @@
+import {join} from 'node:path'
+import {createHash} from 'node:crypto'
+import {readFileSync} from 'node:fs'
+import {libro} from '../schede.mjs'
+
+export const base=join(libro,'strumenti','laboratori-gui')
+const inclusi=[
+  ".gitignore",
+  "avvia.py",
+  "cpp/CMakeLists.txt",
+  "cpp/finestra.cpp",
+  "cpp/finestra.hpp",
+  "cpp/main.cpp",
+  "cpp/sessione.cpp",
+  "dotnet/Avalonia/Avalonia.csproj",
+  "dotnet/Avalonia/Finestra.axaml",
+  "dotnet/Avalonia/Program.cs",
+  "dotnet/Avalonia/packages.lock.json",
+  "dotnet/Comune/Comune.csproj",
+  "dotnet/Comune/Modello.cs",
+  "dotnet/Comune/packages.lock.json",
+  "dotnet/Directory.Build.props",
+  "dotnet/Maui/Inventario.xaml",
+  "dotnet/Maui/Inventario.xaml.cs",
+  "dotnet/Maui/Maui.csproj",
+  "dotnet/Maui/Platforms/Windows/App.xaml",
+  "dotnet/Maui/Platforms/Windows/App.xaml.cs",
+  "dotnet/Maui/packages.lock.json",
+  "dotnet/MauiProva/MauiProva.csproj",
+  "dotnet/MauiProva/Program.cs",
+  "dotnet/MauiProva/packages.lock.json",
+  "dotnet/WinUI/App.xaml",
+  "dotnet/WinUI/App.xaml.cs",
+  "dotnet/WinUI/Finestra.xaml",
+  "dotnet/WinUI/Finestra.xaml.cs",
+  "dotnet/WinUI/ScorteWinUI.csproj",
+  "dotnet/WinUI/packages.lock.json",
+  "dotnet/Wpf/Finestra.xaml",
+  "dotnet/Wpf/Program.cs",
+  "dotnet/Wpf/Wpf.csproj",
+  "dotnet/Wpf/packages.lock.json",
+  "motore/archivio.py",
+  "motore/dominio.py",
+  "motore/sessione.py",
+  "prove/backend.py",
+  "prove/casi.json",
+  "prove/modello.py",
+  "python/ponte.py",
+  "python/qt.py",
+  "python/tk.py",
+  "rust/Cargo.lock",
+  "rust/Cargo.toml",
+  "rust/egui/Cargo.toml",
+  "rust/egui/src/main.rs",
+  "rust/gpui/Cargo.lock",
+  "rust/gpui/Cargo.toml",
+  "rust/gpui/src/main.rs",
+  "rust/iced/Cargo.toml",
+  "rust/iced/src/main.rs",
+  "rust/modello/Cargo.toml",
+  "rust/modello/src/lib.rs",
+  "rust/slint/Cargo.toml",
+  "rust/slint/build.rs",
+  "rust/slint/scorte.slint",
+  "rust/slint/src/main.rs",
+  "rust/tauri/Cargo.toml",
+  "rust/tauri/build.rs",
+  "rust/tauri/icona.ico",
+  "rust/tauri/src/main.rs",
+  "rust/tauri/tauri.conf.json",
+  "viste/Scorte.qml",
+  "viste/Scorte.ui",
+  "web/app.ts",
+  "web/package-lock.json",
+  "web/package.json",
+  "web/ponte.cjs",
+  "web/principale.cjs",
+  "web/tsconfig.json",
+  "web/ui/app.js",
+  "web/ui/index.html",
+  "web/ui/stile.css",
+  "AVVIO.md",
+  "LEGGIMI.md"
+]
+export function sorgenti(dir=base){
+  return new Map(inclusi.map(n=>[n,n.endsWith(".ico")?readFileSync(join(dir,n)):readFileSync(join(dir,n),'utf8').replaceAll('\r\n','\n')]))
+}
+export function firma(dir=base){
+  const hash=createHash('sha256')
+  for(const [nome,testo] of sorgenti(dir))if(!nome.endsWith('.md'))hash.update(nome).update(testo)
+  return hash.digest('hex')
+}

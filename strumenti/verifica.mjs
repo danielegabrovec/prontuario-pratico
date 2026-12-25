@@ -120,7 +120,7 @@ const CAT_ESEMPIO = perId.get(VOCE_ESEMPIO)?.cat ?? blob.cataloghi[0].id
 const CAMPIONE = [...pesca(blob.voci.filter((v) => !v.tp), 24), ...pesca(ricette, 3), ...pesca(algoritmi, 3)]
 
 // ─────────────────────────────── browser ───────────────────────────────
-const browser = await chromium.launch()
+const browser = await chromium.launch(process.env.PP_BROWSER ? {channel:process.env.PP_BROWSER} : {})
 async function nuovoContesto(opzioni = {}, permessi = []) {
   const c = await browser.newContext({ viewport: { width: 1440, height: 900 }, acceptDownloads: true, colorScheme: 'light', reducedMotion: 'reduce', ...opzioni })
   await c.route(/^(https?|wss?):/, (route) => (permessi.includes(route.request().url()) ? route.continue() : route.abort()))
@@ -324,30 +324,36 @@ await blocco('voci', `${CAMPIONE.length} voci a caso (seme ${seme})`, async () =
   let conCodiceProvate = 0
   for (const v of CAMPIONE) {
     await vai(P, `#v/${v.id}`, '.vista-voce')
-    const r = await P.evaluate(() => {
+    // Una scheda può contenere vista, comandi di avvio e logica. Colore e copia
+    // vanno verificati sullo stesso blocco visibile, usando il testo del sorgente.
+    const testiBlob = [v.k?.t, v.cm?.t, ...(v.va ?? []).map((x) => x.t)].filter(Boolean)
+    const r = await P.evaluate(testi => {
       const art = document.querySelector('.vista-voce')
-      const fig = [...art.querySelectorAll('figure.codice')].find((f) => !f.closest('details.prepara') && !f.closest('.variante[hidden]'))
-      fig?.scrollIntoView({ block: 'center' })
+      const fig = [...art.querySelectorAll('figure.codice')].find(f =>
+        f.getClientRects().length && testi.includes(f.querySelector('pre code')?.textContent))
+      if (fig) {
+        fig.dataset.verificaCopia = ''
+        fig.scrollIntoView({ block: 'center' })
+      }
       return { id: art.dataset.id, h1: art.querySelector('h1')?.textContent ?? '', fig: !!fig }
-    })
+    },testiBlob)
     if (r.id !== v.id || r.h1 !== v.t) { sbagli.apre.push(`${v.id}: «${r.h1}»`); continue }
     if (!r.fig) { if (v.k || v.cm || v.va?.length) sbagli.apre.push(`${v.id}: manca il codice`); continue }
     conCodiceProvate++
     await P.waitForFunction(() => {
-      const f = [...document.querySelectorAll('.vista-voce figure.codice')].find((x) => !x.closest('details.prepara') && !x.closest('.variante[hidden]'))
+      const f = document.querySelector('.vista-voce figure[data-verifica-copia]')
       return f?.querySelector('pre code')?.dataset.colorato != null
     }, null, { timeout: 3000 }).catch(() => {})
     const c = await P.evaluate(() => {
-      const f = [...document.querySelectorAll('.vista-voce figure.codice')].find((x) => !x.closest('details.prepara') && !x.closest('.variante[hidden]'))
+      const f = document.querySelector('.vista-voce figure[data-verifica-copia]')
       const code = f.querySelector('pre code')
       return { colorato: code.dataset.colorato != null, span: code.querySelectorAll('span[class^="k-"]').length, testo: code.textContent, l: code.dataset.l }
     })
     const attesi = (coloraHtml(c.testo, c.l).match(/<span class="k-/g) ?? []).length
     if (!c.colorato || c.span !== attesi) sbagli.colore.push(`${v.id} (${c.l}): ${c.span}/${attesi} parti colorate`)
-    const testiBlob = [v.k?.t, v.cm?.t, ...(v.va ?? []).map((x) => x.t)].filter(Boolean)
     if (!testiBlob.includes(c.testo)) sbagli.copia.push(`${v.id}: il codice mostrato non è quello del blob`)
     await P.evaluate(() => navigator.clipboard.writeText('—'))
-    await P.locator('.vista-voce figure.codice [data-fa="copia"]:visible').first().click()
+    await P.locator('.vista-voce figure[data-verifica-copia] [data-fa="copia"]:visible').click()
     await P.waitForFunction(() => document.querySelector('#avviso')?.textContent.includes('copiato'), null, { timeout: 2000 }).catch(() => {})
     const appunti = await P.evaluate(() => navigator.clipboard.readText())
     if (appunti !== c.testo) sbagli.copia.push(`${v.id}: negli appunti ${appunti.length} caratteri invece di ${c.testo.length}`)

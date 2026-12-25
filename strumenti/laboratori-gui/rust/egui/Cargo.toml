@@ -1,0 +1,9 @@
+[package]
+name="scorte-egui"
+version.workspace=true
+edition.workspace=true
+publish.workspace=true
+
+[dependencies]
+ponte.workspace=true
+eframe={version="=0.38.1",default-features=false,features=["glow","default_fonts","x11"]}

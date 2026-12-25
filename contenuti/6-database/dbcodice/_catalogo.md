@@ -1,15 +1,15 @@
 ---
 catalogo: dbcodice
 titolo: Database dal codice
-descrizione: Le stesse operazioni sul database della rubrica (connettersi, inserire, leggere, aggiornare, eliminare, transazione, errori) in Node, Python, C#, Java, Go, Rust e C, con driver e ORM.
+descrizione: Connessioni, ricerche, scritture e transazioni. L’Atlante dati affianca sei linguaggi, sette motori e quattro backend sullo stesso inventario.
 ---
 
 ## Scheda
 
 | Voce | Valore |
 |---|---|
-| Scopo | affiancare, linguaggio per linguaggio, le stesse operazioni su SQLite, PostgreSQL, MariaDB, MongoDB e Redis |
-| Server di prova | tabelle `gruppi`, `contatti`, `chiamate` della rubrica; SQLite in memoria o file, PostgreSQL 18, MariaDB 12, MongoDB 8 (database vuoto, nome ricavato dall’URI); Redis solo compilato |
+| Atlante dati | Dalla sezione Connessioni scegli motore e linguaggio. Il laboratorio usa file o server locali isolati e utenti Supabase sintetici. |
+| Server della rubrica | tabelle `gruppi`, `contatti`, `chiamate` della rubrica; SQLite in memoria o file, PostgreSQL 18, MariaDB 12, MongoDB 8 (database vuoto, nome ricavato dall’URI); Redis solo compilato |
 | Librerie consigliate: JavaScript e Python | Node: `node:sqlite`, `pg`, `mysql2`, Drizzle (ORM), `mongodb`, `redis`; Python: `sqlite3`, psycopg 3, SQLAlchemy 2 (Core e ORM), PyMongo, redis-py |
 | Librerie consigliate: C# e Java | C#: Microsoft.Data.Sqlite, Npgsql, Dapper, EF Core, MongoDB.Driver, StackExchange.Redis; Java: JDBC con il driver del database, HikariCP, Hibernate/JPA, driver MongoDB, Jedis |
 | Librerie consigliate: Go, Rust e C | Go: `database/sql`, pgx, GORM, driver MongoDB v2, go-redis; Rust: rusqlite, sqlx, Diesel, crate `mongodb`; C e C++: API C di SQLite |

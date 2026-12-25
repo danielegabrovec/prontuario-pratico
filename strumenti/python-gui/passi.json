@@ -1,0 +1,276 @@
+{
+  "saluto": [
+    {},
+    {
+      "cognome": ""
+    }
+  ],
+  "testo": [
+    {}
+  ],
+  "lunghezza": [
+    {
+      "campo": "Ada",
+      "clic": false
+    },
+    {
+      "campo": "",
+      "clic": false
+    }
+  ],
+  "multiriga": [
+    {},
+    {
+      "note": "   "
+    }
+  ],
+  "svuota": [
+    {}
+  ],
+  "spunta": [
+    {},
+    {
+      "spunta": true
+    }
+  ],
+  "menu": [
+    {},
+    {
+      "scelta": 1
+    }
+  ],
+  "scala": [
+    {
+      "scala": 25
+    },
+    {
+      "scala": 100
+    }
+  ],
+  "intero": [
+    {},
+    {
+      "campo": "0"
+    },
+    {
+      "campo": "xyz"
+    }
+  ],
+  "decimale": [
+    {},
+    {
+      "campo": "12.50"
+    },
+    {
+      "campo": "7"
+    }
+  ],
+  "data": [
+    {},
+    {
+      "campo": "29/02/2025"
+    }
+  ],
+  "ora": [
+    {},
+    {
+      "campo": "24:00"
+    }
+  ],
+  "codice": [
+    {},
+    {
+      "campo": "42"
+    },
+    {
+      "campo": "00A2"
+    }
+  ],
+  "intervallo": [
+    {},
+    {
+      "campo": "4"
+    },
+    {
+      "campo": "15"
+    }
+  ],
+  "obbligatori": [
+    {},
+    {
+      "nome": "Leo"
+    },
+    {
+      "citta": "Pisa"
+    }
+  ],
+  "soglia": [
+    {},
+    {
+      "campo": "Ada"
+    },
+    {
+      "campo": ""
+    }
+  ],
+  "filtro": [
+    {
+      "campo": "AN",
+      "clic": false
+    },
+    {
+      "campo": "zz",
+      "clic": false
+    },
+    {
+      "campo": "",
+      "clic": false
+    }
+  ],
+  "aggiungi": [
+    {},
+    {
+      "campo": "ADA"
+    },
+    {
+      "campo": "Leo"
+    }
+  ],
+  "rimuovi": [
+    {},
+    {},
+    {}
+  ],
+  "ordina": [
+    {},
+    {}
+  ],
+  "pagine": [
+    {},
+    {},
+    {}
+  ],
+  "unici": [
+    {},
+    {
+      "campo": "B, , B, D"
+    }
+  ],
+  "cerca-id": [
+    {},
+    {
+      "campo": "7"
+    }
+  ],
+  "raggruppa": [
+    {},
+    {
+      "campo": "B B B"
+    }
+  ],
+  "contatore": [
+    {},
+    {}
+  ],
+  "alterna": [
+    {},
+    {}
+  ],
+  "annulla": [
+    {},
+    {
+      "campo": "Nora"
+    },
+    {
+      "campo": "Ugo"
+    }
+  ],
+  "riepilogo": [
+    {},
+    {
+      "scelta": 1,
+      "spunta": true
+    }
+  ],
+  "ripeti": [
+    {
+      "scelta": 1
+    },
+    {
+      "scelta": 2
+    }
+  ],
+  "percentuale": [
+    {
+      "scala": 25
+    },
+    {
+      "scala": 50
+    }
+  ],
+  "parole": [
+    {
+      "campo": "Una   prova",
+      "clic": false
+    },
+    {
+      "campo": "",
+      "clic": false
+    }
+  ],
+  "identita": [
+    {},
+    {
+      "scelta": 1
+    }
+  ],
+  "sql-inserisci": [
+    {},
+    {},
+    {
+      "nome": "Leo"
+    }
+  ],
+  "sql-leggi": [
+    {},
+    {
+      "campo": "99"
+    }
+  ],
+  "sql-modifica": [
+    {},
+    {"codice":"9"},
+    {"codice":"2","nome":"Ada"}
+  ],
+  "sql-elimina": [
+    {},
+    {
+      "spunta": true
+    },
+    {}
+  ],
+  "sql-elenco": [
+    {}
+  ],
+  "sql-ricerca": [
+    {},
+    {
+      "campo": "%"
+    },
+    {
+      "campo": ""
+    }
+  ],
+  "sql-rollback": [
+    {},
+    {
+      "nome": "Ivo"
+    }
+  ],
+  "sql-riapri": [
+    {},
+    {
+      "campo": "Seconda nota"
+    }
+  ]
+}

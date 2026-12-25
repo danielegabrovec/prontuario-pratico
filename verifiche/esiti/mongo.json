@@ -1174,5 +1174,110 @@
     "strumento": "esbuild 0.28.2 (sintassi JavaScript di mongosh)",
     "adattatore": "mongo/1",
     "quando": "2026-12-05"
+  },
+  "mongo.arch-crea": {
+    "impronta": "ba84b1b072c188ade28cf47ee4a12369ac793f623da51f68f859826f1d7a123e",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-indicizza": {
+    "impronta": "d688cf198461ef8f8aca1479cc486d62ebde109d6e2300e9be9851b478e7e370",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-inserisci": {
+    "impronta": "a4a20acd653ceedf8e567485ae96c455aca9ae229f6e26032273c03b319ea296",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-cerca": {
+    "impronta": "4af1dc1bda664c87634963d0f392df53cf25f755734f20a82a8254c5135cd391",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-prefisso": {
+    "impronta": "54ff81dfc9d604bc7a4521f26ed7df82f135e0d0d0429e84dbec8b5d7f0571c0",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-intervallo": {
+    "impronta": "3c952dc2b59393627273a85ef51cc21f5c0b3ef6af9bfd90a87349cc8e68b7bd",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-pagina": {
+    "impronta": "2a4704fa4646479fe2eab343b3821e1a063f3809e3bd0cb501b934af10bdb618",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-testo": {
+    "impronta": "9ea9d06c035a39e3b3ce810cd4ab353e065b702ed4599c1af3249e273eb426dd",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-json": {
+    "impronta": "a67ff9f80468d34a6ebbecec99be82f77dcebfc6d4f4fe017f25c5472feb22a8",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-totale": {
+    "impronta": "b50a6288b80c79204b2f3e2c1ffe988d5a269932329dfda30004f4a8fe577be7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-gruppi": {
+    "impronta": "9f9549e2db267cbf0819651e1126670354bee581709e2ce3cea933e4088c0674",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-preleva": {
+    "impronta": "f5b0e17b74f04ac4130bd3c05b5927cb363005609146ea82f99e91b90d6673db",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-piano": {
+    "impronta": "f65864543ee7ae1f4908b60ba4194d15cc05677e146a5623fe3cd3198f41adce",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-esauriti": {
+    "impronta": "26179948841615933881d8b1f929635c1d4bd1e2ae7ab41eacaec44e299fe201",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "mongo.arch-classifica": {
+    "impronta": "af378456235da9cdfe223ec31dda804952ae3025b3c89c39bc85342fcfd0aed0",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
   }
 }

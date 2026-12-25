@@ -1,0 +1,11 @@
+[package]
+name = "atlante-diesel"
+version = "1.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+diesel = {version = "2.3",features=["sqlite"]}
+libsqlite3-sys = {version = "0.37", features=["bundled"]}
+[profile.dev]
+debug=0

@@ -963,5 +963,83 @@
     "strumento": "Rust 1.100.0 (cargo)",
     "adattatore": "rust/3",
     "quando": "2026-12-05"
+  },
+  "tokio.mag-porta": {
+    "impronta": "0851c36c68908dcf100aba7f67957a72e46da2e96c5acaf1c50da96b836e1153",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-prelievi": {
+    "impronta": "16ed2cc8591b005b8a94d15579cf3d51f5d5ee37ea18a0e675334c0214a1dc63",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-sposta": {
+    "impronta": "f1ff10071fe6d2c1f634200d09a67071d625f35080f9e9b4dbed520f30e1a347",
+    "stato": "eseguito",
+    "uscita": "sposta=6",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-coda": {
+    "impronta": "b3c8f678391f9186db84b25b9eb6f78d5e3c7079870805ea0d490f19c3d6f750",
+    "stato": "eseguito",
+    "uscita": "coda=[4, 2, 0]",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-risposta": {
+    "impronta": "672f8b27586d36d75f62db15e839507e5a971ab17a728397fb859bac705f580c",
+    "stato": "eseguito",
+    "uscita": "risposta=3",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-ultimo": {
+    "impronta": "d01f1437d0ced357a00d06cc86b03867953851880004b3e05ff72878430192f8",
+    "stato": "eseguito",
+    "uscita": "ultimo=2",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-scadenza": {
+    "impronta": "ef966e015e535ce074ce0a5bebb4a524618de9420a0846d7fa0b7dc785a48380",
+    "stato": "eseguito",
+    "uscita": "scadenza=true",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-paralleli": {
+    "impronta": "0896c4cc67339841dffce05d58c7d645916f29cd07d95d93b9c72b2ef16c1144",
+    "stato": "eseguito",
+    "uscita": "paralleli=1240",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-condiviso": {
+    "impronta": "e6a2111b28236612c00303608d476e77987b68ed42bbbb00ab9f7bde6016876e",
+    "stato": "eseguito",
+    "uscita": "condiviso=2",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "tokio.mag-annulla": {
+    "impronta": "72f3c7299828c753428f69fd1d90963a3a5c2160ba0fb52d49a7bdbcd43a71f8",
+    "stato": "eseguito",
+    "uscita": "annulla=true",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
   }
 }

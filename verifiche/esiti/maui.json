@@ -1,0 +1,392 @@
+{
+  "maui.esempio": {
+    "impronta": "b2bff961be8ffff815c9cade6d746919f05a9411045938fcf943d8efcd2af0b9",
+    "stato": "eseguito",
+    "uscita": "Inviato",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.saluto": {
+    "impronta": "fd74223542032948f72796671b7ebb878e7f35bc07b548a559f0f2009195f0dd",
+    "stato": "eseguito",
+    "uscita": "Ciao Ada Rossi\nCompleta i campi",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.testo": {
+    "impronta": "e93f8fa064bb24526f74214d590aedc2938418e695d912bd1525a01fe265e293",
+    "stato": "eseguito",
+    "uscita": "[Ada Maria]",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.lunghezza": {
+    "impronta": "fec3fe86adefc73ab4294a0d19639462a4cdd627d7d9bb960cc98a6387ee709f",
+    "stato": "eseguito",
+    "uscita": "3\n0",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.multiriga": {
+    "impronta": "0024ca326809f0f73ad893e37f8966bb99672abd37040d97075282a65abdc628",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.limite": {
+    "impronta": "6b57aef650d629da49c0943f8a38d8455501e936bc78eb1f54fbacf4c4d0a33a",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.spunta": {
+    "impronta": "77ac7ba24c31319a34aaaceed0b261fb8c877952a8a97c45a517d8900d80cdb0",
+    "stato": "eseguito",
+    "uscita": "Inattivo\nAttivo",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.interruttore": {
+    "impronta": "de38637a773c60d68c716f12db9708440500c19475afbb4dbc20e4bea0908788",
+    "stato": "eseguito",
+    "uscita": "Notifiche sì\nNotifiche no",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.menu": {
+    "impronta": "755aecf0fa986b3eb01b827fae6dc06c1960e01c10c24f0976226fd23fb3f483",
+    "stato": "eseguito",
+    "uscita": "Scegli un formato\nCSV",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.cursore": {
+    "impronta": "a7cc2b4b6d553c2fdc29a099234f56ecdde4f3f6b75699c2531c87b8e290634e",
+    "stato": "eseguito",
+    "uscita": "75%\n25%",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.intero": {
+    "impronta": "537057a0e30949e246eafc8965966534d7bfddb3a16de5e608b8b4986d7c0230",
+    "stato": "eseguito",
+    "uscita": "Quantità: 12\nNon valida\nNon valida",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.decimale": {
+    "impronta": "0081e9ea28813839243ee9db66011703b5d9f90fdc270e5e1e21473bc9944fba",
+    "stato": "eseguito",
+    "uscita": "12,50\nUsa la virgola",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.data": {
+    "impronta": "588d6afe4d108d6455eb56c906b5db1ff57a5ac1ab8bfbf648467f1e6541fb7c",
+    "stato": "eseguito",
+    "uscita": "2024-02-29\nData non valida",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.ora": {
+    "impronta": "7adc699f06def32451e7939efb53562338df7a4c32cd27920593a236f9fbc35d",
+    "stato": "eseguito",
+    "uscita": "570\nOra non valida",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.codice": {
+    "impronta": "1b31639a18e06210baddef93f83c41ba4a96a211a950edd079992e21e6a901bd",
+    "stato": "eseguito",
+    "uscita": "0042\nServono quattro cifre\nServono quattro cifre",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.normalizza": {
+    "impronta": "6a013a1c987ed0166a6c641793786c4ca95da8d887113561cf0f9c92a69ddcea",
+    "stato": "eseguito",
+    "uscita": "Ada Maria\nNome mancante",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.intervallo": {
+    "impronta": "c3322f3c66d8606a91aceec63fe32dbda6e4ff6fb176414d1ca966935b40d1fe",
+    "stato": "eseguito",
+    "uscita": "1\n5\n10",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.minimo": {
+    "impronta": "7b05f782428a5ef087f63daf77f9bfa03188c3831eba25a64b9dbdf5c2062f2f",
+    "stato": "eseguito",
+    "uscita": "Mancanti: 1\nValido\nMancanti: 3",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.lista-numeri": {
+    "impronta": "36a14eed7b6576b8a22bb29f6d8181407a3b43aa93fc77842e6ceffadcd0b2ca",
+    "stato": "eseguito",
+    "uscita": "10\nErrore: x",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.duplicati": {
+    "impronta": "35ed2aba1959feaf266852a1d648122cdde1373a9c47825799a65bcb7fdc3ab6",
+    "stato": "eseguito",
+    "uscita": "Già presente\nDisponibile",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.filtro-live": {
+    "impronta": "c194b54a33d51a0ecf4f6da5717cfee225a6584c57736d21f32725cfae427ed8",
+    "stato": "eseguito",
+    "uscita": "2\n0\n3",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.aggiungi": {
+    "impronta": "ee1cc6860f6be30dffd5c317e768fc3877d0313d7737c2a7225f9e24a900647d",
+    "stato": "eseguito",
+    "uscita": "1\n2",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.elimina": {
+    "impronta": "df4b2d75f2e3f2158add0796c44dba199f81aa67b507619c8c83990bd9a955e4",
+    "stato": "eseguito",
+    "uscita": "Rimasti: 1\nRimasti: 0\nGià vuota",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.dipendenti": {
+    "impronta": "8902afbc14d210ee0d27bbc39c1895e9561231579f3600def70a8460d1c825bf",
+    "stato": "eseguito",
+    "uscita": "Mela\nCarota",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.ordina": {
+    "impronta": "f45f7588a4b7fe9c36ea73c3ccf713846ae2579c7887fb2b65055076b8b402cf",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo, Ugo\nUgo, Leo, Ada",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.pagine": {
+    "impronta": "638ccf41f2fa8395e0eb778bba6ab844fba10fb7c16eecdd1672615a782471f4",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo\nUgo\nAda, Leo",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.unici": {
+    "impronta": "c54fdec39f6781edb3799bd86143d1b35fdb4095a9de96e533e71a34b4d884be",
+    "stato": "eseguito",
+    "uscita": "Nomi distinti: 2",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.gruppi": {
+    "impronta": "426e560fda21428cdde55ff625d1230662b7df8e9963cfed6b57776a31bb437d",
+    "stato": "eseguito",
+    "uscita": "A: 2, B: 1",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.totale": {
+    "impronta": "e54cfdb56e9d1e5e7e69081391be531a161035190ea4c705e8938e8e88829f52",
+    "stato": "eseguito",
+    "uscita": "9,25",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.cerca-id": {
+    "impronta": "d13d3fcf009c5482019aaaa45a5905f4fb8c1e30cc1d67083756db178c3d421e",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.contatore": {
+    "impronta": "7ff25b1090adff7f8fe68da07598e42f094f9df5b1502703a1898e5d05dac2c4",
+    "stato": "eseguito",
+    "uscita": "Totale: 1\nTotale: 2",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.blocca": {
+    "impronta": "d750be8d0e6e186986503ee77e870f9040b272c9c3a5749d24508e596833f71a",
+    "stato": "eseguito",
+    "uscita": "Registrato",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.visibilita": {
+    "impronta": "d5179229aca534a1537bafd0a38d46e0bce89ddc68e3b983c9b39668e234bb17",
+    "stato": "eseguito",
+    "uscita": "Aperto\nChiuso",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.avanzamento": {
+    "impronta": "7d10a5d83e846b04e79743b042c778cbe472a7e1a24c8a77dceb572c977b7615",
+    "stato": "eseguito",
+    "uscita": "25%\n50%\n75%\n100%\n100%",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.svuota": {
+    "impronta": "0a3e2796a3981dd77930043bcafc1dea4b7083b2961311a50ac5285ec4cab093",
+    "stato": "eseguito",
+    "uscita": "0 False",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.griglia": {
+    "impronta": "6145299ee0ab8529455568ad283b0be1bbf2b6ca045e117b433dcd5195aae5dd",
+    "stato": "eseguito",
+    "uscita": "A-12",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.riga": {
+    "impronta": "cbc7f4bc375494bc4b82fe0a5388a3cd2520b49e451839a24e85ff9a24ae64f3",
+    "stato": "eseguito",
+    "uscita": "1\n0\n0",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.sola-lettura": {
+    "impronta": "953d52b11ac5b3c17e891f5b92a12d9b3d1f38139e541c02c02cd0ce1b6d6c69",
+    "stato": "eseguito",
+    "uscita": "X2",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.accessibile": {
+    "impronta": "3f8e61893357e3df1571cf973cc9063543c4db555cd5002e1167b9cab11b5979",
+    "stato": "eseguito",
+    "uscita": "Aggiungi contatto",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.conferma": {
+    "impronta": "64e3738e39764e12fe68d3decdbdf1c1be3f0ab208d892c7513fdad54bd35c04",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nConfermato",
+    "strumento": "MAUI 11 · app Windows compilata · controlli in memoria",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "maui.net-campo": {
+    "impronta": "3d60ff7079951cfcb5dcac0af7b099e596f729371202a00293b7537ff5cd4dcb",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "maui.net-comandi": {
+    "impronta": "a31c93f2ab13bd2716d26b1c0c762109a7f1d21155cc7aa2fa0e0980d9284ab7",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "maui.net-lettura": {
+    "impronta": "9183cbf5b6c5596d1fd10c71e88d9f5e7e1b53be9d3f2c606ac1265c9ce30048",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-avvio": {
+    "impronta": "13a2c39debf20e181cc3b356f6eea1779e7ead1e679235c2b7849454a0565321",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-cerca": {
+    "impronta": "a4266eee17738e9aa3c84e645d174f04967a0969ec87547f2624e537fc3c4df2",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-elenco": {
+    "impronta": "06332a112dc4258d671bc8227cd8c07e8b5942b1c622d15e7bfbc6d9ae7ff6fb",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-editor": {
+    "impronta": "6f6874004d4e2a6b3f7b0ecbed986dc730ee490758fcc3bbd31bdf89a8ccdc6d",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-azioni": {
+    "impronta": "0f1915057e10cb74996197e30aff2e2a06f1d74d2e58e78f4f666d16022a1a48",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-attesa": {
+    "impronta": "6c378493c4528e8e567b47516ab5bdde13d72d1d32d35f1f37ed688f9062599d",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "maui.scorte-test": {
+    "impronta": "d8888b57b0e97d6d7388f6140fbe0d661f7d123e045ea0ee91f20740d068551b",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  }
+}

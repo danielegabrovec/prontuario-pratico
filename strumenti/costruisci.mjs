@@ -12,6 +12,19 @@
 // lettore (IIFE) → caratteri incorporati + stile → riempie lettore/modello.html.
 // Esce con 1 se ci sono errori.
 
+import { pacchettoBackend } from './backend/progetto.mjs'
+import { pacchettoGui } from './gui/progetto.mjs'
+import { pacchettoAvanzato } from './avanzati/progetto.mjs'
+import { pacchettoDati } from './laboratorio-dati.mjs'
+import { pacchettoWeb } from './laboratorio-web.mjs'
+import { pacchettoNet } from './laboratorio-net.mjs'
+import { pacchettoQt } from './banco-qt.mjs'
+import { pacchettoRust } from './magazzino/progetto.mjs'
+import { pacchettoPython } from './python-gui/progetti.mjs'
+import { pacchettoServizi } from './python-gui/servizi.mjs'
+import { interfacce } from './interfacce/laboratori.mjs'
+import { laboratori } from './desktop/laboratori.mjs'
+import { creaIndice } from '../lettore/ricerca.js'
 import { build } from 'esbuild'
 import { Marked } from 'marked'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -212,6 +225,8 @@ export async function costruisci({
 
   // Dati.
   const blob = creaBlob(dati, perVoce)
+  // Sposta il conteggio delle parole uniche dalla CPU del lettore alla build.
+  blob.frequenze = [...creaIndice(blob).tutto().vocabolario]
   const json = JSON.stringify(blob)
   const compresso = gzipSync(Buffer.from(json, 'utf8'), { level: 9 })
   const base64 = compresso.toString('base64')
@@ -261,6 +276,20 @@ export async function costruisci({
   esito.licenze = testoLicenze
   if (scrivi) {
     mkdirSync(dirname(uscita), { recursive: true })
+    if (!contenuti && !registro && !bozza && resolve(uscita)===join(libro,'manuale.html')) {
+      await laboratori(dati)
+      await interfacce(dati)
+      await pacchettoPython(dati)
+      await pacchettoServizi(dati)
+      await pacchettoRust(dati)
+      await pacchettoQt(dati)
+      await pacchettoNet(dati)
+      await pacchettoWeb(dati)
+      await pacchettoDati(dati)
+      await pacchettoAvanzato(dati)
+      await pacchettoGui(dati)
+      await pacchettoBackend(dati)
+    }
     writeFileSync(uscita, r.html)
     writeFileSync(fileLicenze, testoLicenze)
   }

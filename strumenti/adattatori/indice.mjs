@@ -41,7 +41,21 @@
 //     `css prepara`, oppure che usa document, window, localStorage, sessionStorage,
 //     indexedDB, customElements, HTMLElement, requestAnimationFrame o alert (commenti esclusi).
 
+import backendLab from '../../registro/backend.json' with {type:'json'}
+import scorte from '../../registro/scorte.json' with {type:'json'}
+import avanzati from '../../registro/avanzati.json' with {type:'json'}
 const MODULI = {
+  backendLab:'./backend.mjs',
+  scorte:'./scorte.mjs',
+  avanzati:'./avanzati.mjs',
+  laboratorioDati:'./laboratorio-dati.mjs',
+  laboratorioWeb:'./laboratorio-web.mjs',
+  laboratorioNet:'./laboratorio-net.mjs',
+  bancoQt:'./banco-qt.mjs',
+  magazzino:'./magazzino.mjs',
+  razor:'./razor.mjs', localdb:'./localdb.mjs', fastapi:'./fastapi.mjs',
+  laboratoriPython:'./python-gui.mjs',
+  desktop: './desktop.mjs', interfacce:'./interfacce.mjs',
   python: './python.mjs', js: './js.mjs', tipi: './ts.mjs', browser: './browser.mjs',
   c: './c.mjs', cpp: './cpp.mjs', csharp: './csharp.mjs', java: './java.mjs', go: './go.mjs',
   rust: './rust.mjs', sql: './sql.mjs', bash: './bash.mjs', git: './git.mjs',
@@ -59,6 +73,19 @@ export function vaNelBrowser(el) {
 }
 
 export function scegli(el) {
+  if(Object.hasOwn(backendLab,el.id))return 'backendLab'
+  if(Object.hasOwn(scorte,el.id))return 'scorte'
+  if(Object.hasOwn(avanzati,el.id))return 'avanzati'
+  if(el.id?.startsWith(el.catalogo+'.arch-')&&['dbcodice','pg','mysql','sqlite','sqlserver','mongo','redis','supabase'].includes(el.catalogo))return 'laboratorioDati'
+  if(el.id?.startsWith(el.catalogo+'.scorta-'))return 'laboratorioWeb'
+  if(el.id?.startsWith(el.catalogo+'.net-')&&['cs','aspnet','efcore','fastapi','razor','blazor','wpf','avalonia','maui'].includes(el.catalogo))return 'laboratorioNet'
+  if(el.id?.startsWith(el.catalogo+'.banco-'))return 'bancoQt'
+  if(el.id?.startsWith(el.catalogo+'.mag-')&&['gpui','slint','rust','tokio','axum','dbcodice'].includes(el.catalogo))return 'magazzino'
+  if(el.catalogo==='razor'&&el.lingua==='html')return 'razor'
+  if(el.catalogo==='sqlserver'&&el.lingua==='sql')return 'localdb'
+  if(el.catalogo==='fastapi'&&el.prova==='esegui'&&el.lingua==='python')return 'fastapi'
+  if(['tkinter','pyqt','pyside','qml'].includes(el.catalogo)&&el.id?.includes('.lab-'))return 'laboratoriPython'
+  if(['maui','blazor'].includes(el.catalogo)&&el.prova==='esegui'&&el.lingua==='csharp')return 'interfacce'
   switch (el.lingua) {
     case 'python': return 'python'
     case 'js':
@@ -70,7 +97,7 @@ export function scegli(el) {
     case 'html': case 'css': return PAGINE[el.catalogo] ?? 'browser'
     case 'c': return 'c'
     case 'cpp': return el.catalogo === 'qt' ? 'qt' : el.catalogo === 'ftxui' ? 'ftxui' : 'cpp'
-    case 'csharp': return 'csharp'
+    case 'csharp': return ['wpf','avalonia'].includes(el.catalogo) && el.prova==='esegui' ? 'desktop' : 'csharp'
     case 'java': return 'java'
     case 'go': return 'go'
     case 'rust': return el.catalogo === 'slint' ? 'slint' : 'rust'

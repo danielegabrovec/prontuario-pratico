@@ -10,6 +10,7 @@
 //   collegati → cataloghi i cui argomenti compaiono anche nella pagina di questo catalogo
 //               (es. il DOM e Node.js nella pagina di JavaScript)
 
+import { estensioni } from './estensioni.mjs'
 export const aree = [
   {
     id: 'web', n: 1, titolo: 'Web', colore: 1,
@@ -38,12 +39,12 @@ export const aree = [
   },
   {
     id: 'desktop', n: 3, titolo: 'App desktop e interfacce', colore: 3,
-    descrizione: 'Applicazioni con finestre: Electron e Tauri con il web, Qt, PySide6, Tkinter, Slint e le interfacce da terminale con FTXUI.',
+    descrizione: 'Interfacce con Tkinter, QML, PySide6, PyQt6, Qt 6, GPUI, Slint, Avalonia, MAUI, WPF, Electron e altri strumenti.',
     cataloghi: [
       { id: 'electron', titolo: 'Electron', sigla: 'El', lingua: 'js', obiettivo: 260, prova: 'compila' },
       { id: 'tauri', titolo: 'Tauri', sigla: 'Ta', lingua: 'rust', obiettivo: 260, prova: 'compila' },
-      { id: 'qt', titolo: 'Qt 6 in C++', sigla: 'Qt', lingua: 'cpp', obiettivo: 120, prova: 'esegui' },
-      { id: 'pyside', titolo: 'PySide6', sigla: 'PyS', lingua: 'python', obiettivo: 110, prova: 'esegui' },
+      { id: 'qt', collegati: ['qml'], titolo: 'Qt 6 in C++', sigla: 'Qt', lingua: 'cpp', obiettivo: 120, prova: 'esegui' },
+      { id: 'pyside', collegati: ['qml'], titolo: 'PySide6', sigla: 'PyS', lingua: 'python', obiettivo: 110, prova: 'esegui' },
       { id: 'tkinter', titolo: 'Tkinter', sigla: 'Tki', lingua: 'python', obiettivo: 100, prova: 'esegui' },
       { id: 'slint', titolo: 'Slint', sigla: 'Sl', lingua: 'rust', obiettivo: 70, prova: 'compila' },
       { id: 'ftxui', titolo: 'FTXUI', sigla: 'FTX', lingua: 'cpp', obiettivo: 60, prova: 'esegui' },
@@ -51,13 +52,13 @@ export const aree = [
   },
   {
     id: 'server', n: 4, titolo: 'Server, servizi e IA', colore: 4,
-    descrizione: 'Node.js, Tokio, Axum, ASP.NET Core, HTTP e REST, i servizi Supabase, Stripe e Resend, l’API di Claude.',
+    descrizione: 'API con FastAPI, Axum, Node.js e ASP.NET Core, pagine Razor e servizi tra cui Supabase.',
     cataloghi: [
       { id: 'node', titolo: 'Node.js', sigla: 'No', lingua: 'js', obiettivo: 480, prova: 'esegui', collegati: ['js'] },
       { id: 'tokio', titolo: 'Tokio', sigla: 'Tk', lingua: 'rust', obiettivo: 110, prova: 'compila' },
       { id: 'axum', titolo: 'Axum', sigla: 'Ax', lingua: 'rust', obiettivo: 110, prova: 'compila' },
       { id: 'http', titolo: 'HTTP e REST', sigla: 'HTTP', lingua: 'http', obiettivo: 80, prova: 'doc' },
-      { id: 'aspnet', titolo: 'ASP.NET Core', sigla: 'ASP', lingua: 'csharp', obiettivo: 130, prova: 'esegui', avvolgi: 'nessuno' },
+      { id: 'aspnet', collegati: ['razor','blazor'], titolo: 'ASP.NET Core', sigla: 'ASP', lingua: 'csharp', obiettivo: 130, prova: 'esegui', avvolgi: 'nessuno' },
       { id: 'supabase', titolo: 'Supabase', sigla: 'Sb', lingua: 'ts', obiettivo: 80, prova: 'compila' },
       { id: 'stripe', titolo: 'Stripe', sigla: 'St', lingua: 'ts', obiettivo: 70, prova: 'compila' },
       { id: 'resend', titolo: 'Resend', sigla: 'Rsn', lingua: 'ts', obiettivo: 40, prova: 'compila' },
@@ -69,11 +70,11 @@ export const aree = [
     descrizione: 'C, C++, C#, Java, Rust, Python, Go e altri linguaggi.',
     cataloghi: [
       { id: 'c', titolo: 'C', sigla: 'C', lingua: 'c', obiettivo: 230, prova: 'esegui', avvolgi: 'main' },
-      { id: 'cpp', titolo: 'C++', sigla: 'C++', lingua: 'cpp', obiettivo: 320, prova: 'esegui', avvolgi: 'main' },
-      { id: 'cs', titolo: 'C#', sigla: 'C#', lingua: 'csharp', obiettivo: 280, prova: 'esegui', avvolgi: 'nessuno' },
+      { id: 'cpp', collegati: ['qt','qml','cmake'], titolo: 'C++', sigla: 'C++', lingua: 'cpp', obiettivo: 320, prova: 'esegui', avvolgi: 'main' },
+      { id: 'cs', collegati: ['aspnet','avalonia','maui','blazor','razor','wpf','efcore','winui'], titolo: 'C#', sigla: 'C#', lingua: 'csharp', obiettivo: 280, prova: 'esegui', avvolgi: 'nessuno' },
       { id: 'java', titolo: 'Java', sigla: 'Jv', lingua: 'java', obiettivo: 280, prova: 'esegui', avvolgi: 'main' },
-      { id: 'rust', titolo: 'Rust', sigla: 'Rs', lingua: 'rust', obiettivo: 330, prova: 'esegui', avvolgi: 'main' },
-      { id: 'py', titolo: 'Python', sigla: 'Py', lingua: 'python', obiettivo: 750, prova: 'esegui', collegati: ['numpy', 'pandas'] },
+      { id: 'rust', collegati: ['axum','tokio','gpui','slint','egui','iced'], titolo: 'Rust', sigla: 'Rs', lingua: 'rust', obiettivo: 330, prova: 'esegui', avvolgi: 'main' },
+      { id: 'py', titolo: 'Python', sigla: 'Py', lingua: 'python', obiettivo: 750, prova: 'esegui', collegati: ['numpy', 'pandas', 'tkinter', 'pyside','pyqt','qml','fastapi','sqlite','django','flask'] },
       { id: 'go', titolo: 'Go', sigla: 'Go', lingua: 'go', obiettivo: 150, prova: 'esegui', avvolgi: 'main' },
       { id: 'kotlin', titolo: 'Kotlin', sigla: 'Kt', lingua: 'kotlin', obiettivo: 45, prova: 'doc' },
       { id: 'swift', titolo: 'Swift', sigla: 'Sw', lingua: 'swift', obiettivo: 45, prova: 'doc' },
@@ -83,7 +84,7 @@ export const aree = [
   },
   {
     id: 'database', n: 6, titolo: 'Database', colore: 6,
-    descrizione: 'SQL, SQLite, MySQL, PostgreSQL, Redis, MongoDB, altri NoSQL e database dal codice.',
+    descrizione: 'SQL, SQLite, MySQL, PostgreSQL, SQL Server, Redis, MongoDB, altri NoSQL e database dal codice.',
     cataloghi: [
       { id: 'sql', titolo: 'SQL', sigla: 'SQL', lingua: 'sql', obiettivo: 260, prova: 'esegui' },
       { id: 'sqlite', titolo: 'SQLite', sigla: 'SL', lingua: 'sql', obiettivo: 120, prova: 'esegui' },
@@ -153,7 +154,17 @@ export const aree = [
       { id: 'pytorch', titolo: 'PyTorch', sigla: 'PT', lingua: 'python', obiettivo: 260, prova: 'esegui', collegati: ['numpy'] },
     ],
   },
+  {"id":"giochi","titolo":"Videogiochi","n":12,"colore":1,"descrizione":"Scene, animazioni, collisioni e interazione nei motori di gioco.","cataloghi":[]},
+  {"id":"grafica","titolo":"Grafica 2D e 3D","n":13,"colore":2,"descrizione":"Forme vettoriali, canvas e geometria nelle scene 3D.","cataloghi":[]},
+  {"id":"media","titolo":"Audio e video","n":14,"colore":3,"descrizione":"Campioni, durate, formati e conversione dei colori.","cataloghi":[]},
+  {"id":"automazione","titolo":"Automazione","n":15,"colore":4,"descrizione":"Prove su pagine e controlli del browser.","cataloghi":[]},
+  {"id":"reti","titolo":"Reti e messaggi","n":16,"colore":5,"descrizione":"Connessioni locali, chiamate tra processi e argomenti MQTT.","cataloghi":[]},
+  {"id":"cloud","titolo":"Cloud","n":17,"colore":6,"descrizione":"Archiviazione di oggetti e gestione delle risposte dei servizi.","cataloghi":[]},
+  {"id":"devops","titolo":"DevOps","n":18,"colore":7,"descrizione":"Configurazione, controlli locali e distribuzione dei servizi.","cataloghi":[]},
+  {"id":"embedded","titolo":"Sistemi embedded","n":19,"colore":8,"descrizione":"Ingressi, uscite e temporizzazione sulle schede.","cataloghi":[]},
 ]
+
+for (const {area, ...catalogo} of estensioni) aree.find(a=>a.id===area).cataloghi.push(catalogo)
 
 // Cartella di un catalogo dentro contenuti/: `5-linguaggi/py`.
 export const cartella = (area, cat) => `${area.n}-${area.id}/${cat.id}`

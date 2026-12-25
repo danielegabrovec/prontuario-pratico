@@ -1,0 +1,386 @@
+{
+  "fastapi.esempio": {
+    "impronta": "b3d30283d150e5763f3dddb75b75f26bcde875e398c2ce50970b5d8bceb67b43",
+    "stato": "eseguito",
+    "uscita": "7\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.stato": {
+    "impronta": "7819355cf6a4620ca8d9582a3f6d4162920c46a9c412bc2ab41a39c17221f6ba",
+    "stato": "eseguito",
+    "uscita": "200 True",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.filtro": {
+    "impronta": "49c7998a34a0724af1a879783951e37df4aeffec2a6d794d0724a4453365702d",
+    "stato": "eseguito",
+    "uscita": "3\n['Anna', 'Gianni']",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.limite": {
+    "impronta": "398f297035e578aab1c76b6d4a07b1375db0dcbf47a85f5cd59124fdb45f3797",
+    "stato": "eseguito",
+    "uscita": "10\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.percorso": {
+    "impronta": "33a23cdac769479e16141a325cdecd7bf84b6fae51bcbba610c17e3988ea7dbb",
+    "stato": "eseguito",
+    "uscita": "200\n422\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.alias": {
+    "impronta": "753dda25972b49e3e57d42a0bd2690744a9e74561b0fc7e670a4dd2a1d0327a7",
+    "stato": "eseguito",
+    "uscita": "0042",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.header": {
+    "impronta": "ef6747109ef181bdf9d9c00ed7c6691509c402fda78b83e58b658a18a55d403b",
+    "stato": "eseguito",
+    "uscita": "it\nen",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.router": {
+    "impronta": "b63aec9bc4e20a917a5f14d701db79f959062cbbc2035e2c605a169b04ee2b1c",
+    "stato": "eseguito",
+    "uscita": "200\n404",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crea": {
+    "impronta": "6ceae78490ba23e642077634ba086ed8287894f6709dbae10f5024d9edf1fd9d",
+    "stato": "eseguito",
+    "uscita": "201 Ada",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.vincolo": {
+    "impronta": "ad5f6a9c1f6395fa0ad3dd36c6ecf48d784357dc3f358276d0740296601e95d7",
+    "stato": "eseguito",
+    "uscita": "200\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.output": {
+    "impronta": "25a5c32606e23fce43b419c821fed9f68b32e5e181c12392b800d0da645b36f0",
+    "stato": "eseguito",
+    "uscita": "['nome']",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.errore": {
+    "impronta": "cb86069a32652b5e889325eada1259e50cb0d881c31116c1072214aec8643f20",
+    "stato": "eseguito",
+    "uscita": "404 Nome assente\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.dipendenza": {
+    "impronta": "e82a5a8beb121f964b91575511b9db2fc7450e9d755d2ef77af08891f3888c0a",
+    "stato": "eseguito",
+    "uscita": "anna",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.aggiorna": {
+    "impronta": "728004a7238dd3ded01cf4624e72232919a85405d940af5049dbb39e717b7b3b",
+    "stato": "eseguito",
+    "uscita": "Ada Pisa",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.sqlite": {
+    "impronta": "84890eecb682199cf0b1ffa7dcb5d6a8452b12f69f8e81edd88bc82ec9bb936d",
+    "stato": "eseguito",
+    "uscita": "Ada\n404",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.schema": {
+    "impronta": "b84737fda2603d17c85b5665b9d9c46fb869fb38956569e0483300f4055d0aee",
+    "stato": "eseguito",
+    "uscita": "True",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.sostituisci": {
+    "impronta": "71054c77f58a9ee086bd1ae07add3c68967a40d758bdb7cac6001d4a707f44c2",
+    "stato": "eseguito",
+    "uscita": "Pisa\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.elimina": {
+    "impronta": "f83f35ee1854f5c2832ca1ff32c93e8178ad35afbed0d4f612297ae187491cb6",
+    "stato": "eseguito",
+    "uscita": "204 0\n404",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.conflitto": {
+    "impronta": "6e585d13033f7462038b2cf570fa1ff274b374a92b06d43a5c2e39ac8b16e809",
+    "stato": "eseguito",
+    "uscita": "201\n409",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.pagine": {
+    "impronta": "c61bcd369f3266d2bb78270677b879a16bd3ef92eecd086b996537dd1ed85fa8",
+    "stato": "eseguito",
+    "uscita": "['Mia', 'Eva']\n[]\n422",
+    "strumento": "FastAPI 0.168.4 · HTTPX ASGI",
+    "adattatore": "fastapi/1",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-lista": {
+    "impronta": "4758e88fe13b9ff0ec9fc0cbfb4ffe015cf5310af6806f05ab87cb90a03ea819",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-cerca": {
+    "impronta": "bfef4d4166a2cb18a3679e74c6c1bd1fc4c63d697e46eb87e72fd9dec477ec7d",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-crea": {
+    "impronta": "ae499b3d859ed124b702c5ddaa1fdea70c6946d8421c7d5cf6bd1feb33e98ea0",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-modifica": {
+    "impronta": "7e4255b784f0e4467f8b316b15333a322415ad9c370a9d527dd4ca6137e2588d",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-elimina": {
+    "impronta": "c05721dd9626860efd4d6ad467066fcf905c920e37c0cc9a0258f79860f53a6b",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-prelievo": {
+    "impronta": "aab95f575bd4678b993668db95cc0b44b28d63e0f02616cf64e017d3c70dbac5",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-lotto": {
+    "impronta": "c6e8913da22ceb98c5080f8afb9726bd1d5090de68043c381f39013acf857738",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-riepilogo": {
+    "impronta": "c1b72334ecb8168c603d04df012bb56ad36fd9b37f477d8cb60da4a6a98312c7",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-middleware": {
+    "impronta": "e55d7666e4db973444e11e2626e2b016ee594de98920f727f3bdd2584e805064",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-conflitto": {
+    "impronta": "771dec535953383857586411777ca9ad417738f47f589093f90b491e4222c5de",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-modello": {
+    "impronta": "ad0d181c65649345609656b47af35bb6dee9f082b210880b0a8b922c442506aa",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-valida": {
+    "impronta": "8f340e4dddaefcc94d308a2b867437ed0ffc859e9df575898f1ce275f48bd75c",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-accesso": {
+    "impronta": "c5bdecc8082388495d446e70944e11a6cff4090b4af4bfed4a7731f675054f23",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-sqlite": {
+    "impronta": "bae95e8c1dba1d95dcb12bcbccb3aec241fe67506fc43e18109781c9503464a1",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-parametri": {
+    "impronta": "6ccd4b22075e77de9bb21072ab10f8a863b261fa64a515b871ba3ac61acfe882",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.net-avvio": {
+    "impronta": "be68412cc287db03bfe759b2b163eb1e37efe323a1c5773bfff0788fd28b343e",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-autorizza": {
+    "impronta": "df7bdfae6f0ea3174e91d9a82f59b7a73f9c1c7aa856eb645797571005427301",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-valida": {
+    "impronta": "087bae0d80839a813e0487e604244da83fb89478ed8335825f85ba3f0700556e",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-crea": {
+    "impronta": "37b25b4e49ddb22b50706c20b859f25c56009ce0416f50e8242d77773bf4315c",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-leggi": {
+    "impronta": "badb0cd277790f7c6db8c4314c874074ba2cd1b5962d840c6b4ddc89ff11f185",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-etag": {
+    "impronta": "f4f605e7d0cd5910894df9a627c28ff8bb244b2d61bab1f471d827f15d611af4",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-condizione": {
+    "impronta": "2c2fa86f42731210c59c799379fd40eccfd3d6e44dac5747baccda57c0ffc35f",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-modifica": {
+    "impronta": "b382e60e0be37a01208ad5ec9b7d8f25e075fe8fb2fa31a001a1a72670a73325",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-elimina": {
+    "impronta": "b43fb91f9659ee4a0afb32838fb215b5389b24017f956822aa7750d7eee4df75",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-filtri": {
+    "impronta": "0a6014b4171cc8780ae3ce62553103f981834a884da6d539dbfe3848ed8dbfcd",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-normalizza": {
+    "impronta": "4e7402c3685941a792bad07ca53f5f9d10436a79ebeb9309285a8aa63c56bdae",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-distanza": {
+    "impronta": "9f6a6c5cdf01e78aedef0bb7d440b3f8f18496cf4b064e4dc2c3ad51f2d1f290",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-cerca": {
+    "impronta": "ea14f8ce31b178fdca3389014a3ba2ed3ce2af2e861279138c1103218cadd8a1",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-sql": {
+    "impronta": "5dd2c318c172c41c976303fa1b727fa7b8e355ed0066b109b2511a6d6c9039b1",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-mongo": {
+    "impronta": "1cf584d584d39c39857679f3e868bc5483495c31a8d601ad0b0cae28817afd6d",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-redis": {
+    "impronta": "c5531625edd21954a64f1ace1e275bcb914da43878332e052bac1f22e9c7da4b",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "fastapi.crud-supabase": {
+    "impronta": "6d1f433c3a135c9ab364d59da2f0fe0f4e0aaa886746f9f06c3787e7571bd1d2",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  }
+}

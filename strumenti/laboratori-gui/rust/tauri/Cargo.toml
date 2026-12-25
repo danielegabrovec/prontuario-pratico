@@ -1,0 +1,12 @@
+[package]
+name="scorte-tauri"
+version.workspace=true
+edition.workspace=true
+publish.workspace=true
+
+[dependencies]
+ponte.workspace=true
+tauri={version="=2.13.1",features=["test"]}
+serde_json.workspace=true
+[build-dependencies]
+tauri-build="=2.8.1"

@@ -1,0 +1,1143 @@
+{
+  "tkinter.scorte-avvio": {
+    "via": "avvio",
+    "db": "tkinter",
+    "k": "avvio",
+    "file": "python/tk.py",
+    "da": 24,
+    "a": 28
+  },
+  "tkinter.scorte-cerca": {
+    "via": "cerca",
+    "db": "tkinter",
+    "k": "cerca",
+    "file": "python/tk.py",
+    "da": 49,
+    "a": 56,
+    "api": "tkinter.StringVar"
+  },
+  "tkinter.scorte-elenco": {
+    "via": "elenco",
+    "db": "tkinter",
+    "k": "elenco",
+    "file": "python/tk.py",
+    "da": 81,
+    "a": 92,
+    "api": "tkinter.ttk.Treeview.selection_set"
+  },
+  "tkinter.scorte-editor": {
+    "via": "editor",
+    "db": "tkinter",
+    "k": "editor",
+    "file": "python/tk.py",
+    "da": 75,
+    "a": 79,
+    "api": "tkinter.StringVar.get"
+  },
+  "tkinter.scorte-azioni": {
+    "via": "azioni",
+    "db": "tkinter",
+    "k": "azioni",
+    "file": "python/tk.py",
+    "da": 61,
+    "a": 73,
+    "api": "tkinter.Misc.bind"
+  },
+  "tkinter.scorte-attesa": {
+    "via": "attesa",
+    "db": "tkinter",
+    "k": "attesa",
+    "file": "python/tk.py",
+    "da": 94,
+    "a": 98,
+    "api": "tkinter.ttk.Widget.state"
+  },
+  "tkinter.scorte-test": {
+    "via": "test",
+    "db": "tkinter",
+    "k": "test",
+    "file": "python/tk.py",
+    "da": 100,
+    "a": 106,
+    "api": "tkinter.ttk.Button.invoke"
+  },
+  "pyside.scorte-avvio": {
+    "via": "avvio",
+    "db": "pyside",
+    "k": "avvio",
+    "file": "python/qt.py",
+    "da": 24,
+    "a": 28,
+    "api": "QtUiTools.QUiLoader.load"
+  },
+  "pyside.scorte-cerca": {
+    "via": "cerca",
+    "db": "pyside",
+    "k": "cerca",
+    "file": "python/qt.py",
+    "da": 34,
+    "a": 40,
+    "api": "QtWidgets.QLineEdit.returnPressed"
+  },
+  "pyside.scorte-elenco": {
+    "via": "elenco",
+    "db": "pyside",
+    "k": "elenco",
+    "file": "python/qt.py",
+    "da": 63,
+    "a": 70,
+    "api": "QtWidgets.QTableWidget.setItem"
+  },
+  "pyside.scorte-editor": {
+    "via": "editor",
+    "db": "pyside",
+    "k": "editor",
+    "file": "python/qt.py",
+    "da": 46,
+    "a": 53,
+    "api": "QtCore.QObject.property"
+  },
+  "pyside.scorte-azioni": {
+    "via": "azioni",
+    "db": "pyside",
+    "k": "azioni",
+    "file": "python/qt.py",
+    "da": 30,
+    "a": 37,
+    "api": "QtWidgets.QAbstractButton.clicked"
+  },
+  "pyside.scorte-attesa": {
+    "via": "attesa",
+    "db": "pyside",
+    "k": "attesa",
+    "file": "python/qt.py",
+    "da": 75,
+    "a": 81,
+    "api": "QtWidgets.QWidget.setEnabled"
+  },
+  "pyside.scorte-test": {
+    "via": "test",
+    "db": "pyside",
+    "k": "test",
+    "file": "python/qt.py",
+    "da": 83,
+    "a": 91,
+    "api": "QtWidgets.QTableWidget.cellClicked"
+  },
+  "qml.scorte-avvio": {
+    "via": "avvio",
+    "db": "qml",
+    "k": "avvio",
+    "file": "python/qt.py",
+    "da": 17,
+    "a": 22
+  },
+  "qml.scorte-cerca": {
+    "via": "cerca",
+    "db": "qml",
+    "k": "cerca",
+    "file": "viste/Scorte.qml",
+    "da": 26,
+    "a": 31,
+    "api": "QtQuick.Controls.TextField"
+  },
+  "qml.scorte-elenco": {
+    "via": "elenco",
+    "db": "qml",
+    "k": "elenco",
+    "file": "viste/Scorte.qml",
+    "da": 44,
+    "a": 55,
+    "api": "QtQuick.ListView"
+  },
+  "qml.scorte-editor": {
+    "via": "editor",
+    "db": "qml",
+    "k": "editor",
+    "file": "viste/Scorte.qml",
+    "da": 78,
+    "a": 89,
+    "api": "QtQuick.Controls.TextField"
+  },
+  "qml.scorte-azioni": {
+    "via": "azioni",
+    "db": "qml",
+    "k": "azioni",
+    "file": "viste/Scorte.qml",
+    "da": 11,
+    "a": 15,
+    "api": "QtQuick.Shortcut"
+  },
+  "qml.scorte-attesa": {
+    "via": "attesa",
+    "db": "qml",
+    "k": "attesa",
+    "file": "viste/Scorte.qml",
+    "da": 17,
+    "a": 23,
+    "api": "QtQuick.Layouts.ColumnLayout"
+  },
+  "qml.scorte-test": {
+    "via": "test",
+    "db": "qml",
+    "k": "test",
+    "file": "python/qt.py",
+    "da": 55,
+    "a": 61
+  },
+  "qt.scorte-avvio": {
+    "via": "avvio",
+    "db": "qt",
+    "k": "avvio",
+    "file": "cpp/finestra.cpp",
+    "da": 12,
+    "a": 16
+  },
+  "qt.scorte-cerca": {
+    "via": "cerca",
+    "db": "qt",
+    "k": "cerca",
+    "file": "cpp/finestra.cpp",
+    "da": 17,
+    "a": 20,
+    "api": "QLineEdit.returnPressed"
+  },
+  "qt.scorte-elenco": {
+    "via": "elenco",
+    "db": "qt",
+    "k": "elenco",
+    "file": "cpp/finestra.cpp",
+    "da": 21,
+    "a": 25,
+    "api": "QTableWidget.cellActivated"
+  },
+  "qt.scorte-editor": {
+    "via": "editor",
+    "db": "qt",
+    "k": "editor",
+    "file": "cpp/finestra.cpp",
+    "da": 65,
+    "a": 74,
+    "api": "QTableWidget.setItem"
+  },
+  "qt.scorte-azioni": {
+    "via": "azioni",
+    "db": "qt",
+    "k": "azioni",
+    "file": "cpp/sessione.cpp",
+    "da": 20,
+    "a": 31
+  },
+  "qt.scorte-attesa": {
+    "via": "attesa",
+    "db": "qt",
+    "k": "attesa",
+    "file": "cpp/finestra.cpp",
+    "da": 36,
+    "a": 43,
+    "api": "QProcess.finished"
+  },
+  "qt.scorte-test": {
+    "via": "test",
+    "db": "qt",
+    "k": "test",
+    "file": "cpp/sessione.cpp",
+    "da": 34,
+    "a": 43
+  },
+  "qt.scorte-quick-avvio": {
+    "via": "avvio",
+    "db": "quick",
+    "k": "avvio",
+    "file": "cpp/main.cpp",
+    "da": 15,
+    "a": 22,
+    "api": "QQmlApplicationEngine.load"
+  },
+  "qt.scorte-quick-cerca": {
+    "via": "cerca",
+    "db": "quick",
+    "k": "cerca",
+    "file": "viste/Scorte.qml",
+    "da": 32,
+    "a": 41
+  },
+  "qt.scorte-quick-elenco": {
+    "via": "elenco",
+    "db": "quick",
+    "k": "elenco",
+    "file": "cpp/finestra.cpp",
+    "da": 56,
+    "a": 63,
+    "api": "QObject.setProperty"
+  },
+  "qt.scorte-quick-editor": {
+    "via": "editor",
+    "db": "quick",
+    "k": "editor",
+    "file": "cpp/finestra.cpp",
+    "da": 47,
+    "a": 54
+  },
+  "qt.scorte-quick-azioni": {
+    "via": "azioni",
+    "db": "quick",
+    "k": "azioni",
+    "file": "viste/Scorte.qml",
+    "da": 93,
+    "a": 107
+  },
+  "qt.scorte-quick-attesa": {
+    "via": "attesa",
+    "db": "quick",
+    "k": "attesa",
+    "file": "cpp/sessione.cpp",
+    "da": 8,
+    "a": 18,
+    "api": "QObject.setProperty"
+  },
+  "qt.scorte-quick-test": {
+    "via": "test",
+    "db": "quick",
+    "k": "test",
+    "file": "cpp/sessione.cpp",
+    "da": 48,
+    "a": 61
+  },
+  "egui.scorte-avvio": {
+    "via": "avvio",
+    "db": "egui",
+    "k": "avvio",
+    "file": "rust/egui/src/main.rs",
+    "da": 81,
+    "a": 87,
+    "api": "eframe::run_native",
+    "compila": true
+  },
+  "egui.scorte-cerca": {
+    "via": "cerca",
+    "db": "egui",
+    "k": "cerca",
+    "file": "rust/egui/src/main.rs",
+    "da": 36,
+    "a": 43,
+    "api": "egui::Ui::text_edit_singleline"
+  },
+  "egui.scorte-elenco": {
+    "via": "elenco",
+    "db": "egui",
+    "k": "elenco",
+    "file": "rust/egui/src/main.rs",
+    "da": 45,
+    "a": 51,
+    "api": "egui::Ui::selectable_label"
+  },
+  "egui.scorte-editor": {
+    "via": "editor",
+    "db": "egui",
+    "k": "editor",
+    "file": "rust/egui/src/main.rs",
+    "da": 57,
+    "a": 63,
+    "api": "egui::Grid"
+  },
+  "egui.scorte-azioni": {
+    "via": "azioni",
+    "db": "egui",
+    "k": "azioni",
+    "file": "rust/egui/src/main.rs",
+    "da": 64,
+    "a": 71
+  },
+  "egui.scorte-attesa": {
+    "via": "attesa",
+    "db": "egui",
+    "k": "attesa",
+    "file": "rust/egui/src/main.rs",
+    "da": 21,
+    "a": 30,
+    "api": "egui::Context::request_repaint_after"
+  },
+  "egui.scorte-test": {
+    "via": "test",
+    "db": "egui",
+    "k": "test",
+    "file": "rust/egui/src/main.rs",
+    "da": 93,
+    "a": 105,
+    "api": "egui::Context::run_ui"
+  },
+  "iced.scorte-avvio": {
+    "via": "avvio",
+    "db": "iced",
+    "k": "avvio",
+    "file": "rust/iced/src/main.rs",
+    "da": 15,
+    "a": 19,
+    "api": "iced::Task",
+    "compila": true
+  },
+  "iced.scorte-cerca": {
+    "via": "cerca",
+    "db": "iced",
+    "k": "cerca",
+    "file": "rust/iced/src/main.rs",
+    "da": 49,
+    "a": 54
+  },
+  "iced.scorte-elenco": {
+    "via": "elenco",
+    "db": "iced",
+    "k": "elenco",
+    "file": "rust/iced/src/main.rs",
+    "da": 45,
+    "a": 48,
+    "api": "iced::widget::button::Button::on_press_maybe"
+  },
+  "iced.scorte-editor": {
+    "via": "editor",
+    "db": "iced",
+    "k": "editor",
+    "file": "rust/iced/src/main.rs",
+    "da": 41,
+    "a": 44,
+    "api": "iced::widget::text_input::TextInput::on_input"
+  },
+  "iced.scorte-azioni": {
+    "via": "azioni",
+    "db": "iced",
+    "k": "azioni",
+    "file": "rust/iced/src/main.rs",
+    "da": 55,
+    "a": 61
+  },
+  "iced.scorte-attesa": {
+    "via": "attesa",
+    "db": "iced",
+    "k": "attesa",
+    "file": "rust/iced/src/main.rs",
+    "da": 25,
+    "a": 31,
+    "api": "iced::Task::perform",
+    "compila": true
+  },
+  "iced.scorte-test": {
+    "via": "test",
+    "db": "iced",
+    "k": "test",
+    "file": "rust/iced/src/main.rs",
+    "da": 73,
+    "a": 82
+  },
+  "gpui.scorte-avvio": {
+    "via": "avvio",
+    "db": "gpui",
+    "k": "avvio",
+    "file": "rust/gpui/src/main.rs",
+    "da": 111,
+    "a": 124,
+    "api": "gpui::App::open_window",
+    "compila": true
+  },
+  "gpui.scorte-cerca": {
+    "via": "cerca",
+    "db": "gpui",
+    "k": "cerca",
+    "file": "rust/gpui/src/main.rs",
+    "da": 37,
+    "a": 45,
+    "api": "gpui::KeyDownEvent",
+    "compila": true
+  },
+  "gpui.scorte-elenco": {
+    "via": "elenco",
+    "db": "gpui",
+    "k": "elenco",
+    "file": "rust/gpui/src/main.rs",
+    "da": 87,
+    "a": 93
+  },
+  "gpui.scorte-editor": {
+    "via": "editor",
+    "db": "gpui",
+    "k": "editor",
+    "file": "rust/gpui/src/main.rs",
+    "da": 70,
+    "a": 80,
+    "api": "gpui::FocusHandle"
+  },
+  "gpui.scorte-azioni": {
+    "via": "azioni",
+    "db": "gpui",
+    "k": "azioni",
+    "file": "rust/gpui/src/main.rs",
+    "da": 63,
+    "a": 68,
+    "api": "gpui::Context::listener"
+  },
+  "gpui.scorte-attesa": {
+    "via": "attesa",
+    "db": "gpui",
+    "k": "attesa",
+    "file": "rust/gpui/src/main.rs",
+    "da": 20,
+    "a": 34,
+    "api": "gpui::Context::notify"
+  },
+  "gpui.scorte-test": {
+    "via": "test",
+    "db": "gpui",
+    "k": "test",
+    "file": "rust/gpui/src/main.rs",
+    "da": 141,
+    "a": 150
+  },
+  "slint.scorte-avvio": {
+    "via": "avvio",
+    "db": "slint",
+    "k": "avvio",
+    "file": "rust/slint/scorte.slint",
+    "da": 9,
+    "a": 17
+  },
+  "slint.scorte-cerca": {
+    "via": "cerca",
+    "db": "slint",
+    "k": "cerca",
+    "file": "rust/slint/scorte.slint",
+    "da": 23,
+    "a": 29
+  },
+  "slint.scorte-elenco": {
+    "via": "elenco",
+    "db": "slint",
+    "k": "elenco",
+    "file": "rust/slint/scorte.slint",
+    "da": 43,
+    "a": 53
+  },
+  "slint.scorte-editor": {
+    "via": "editor",
+    "db": "slint",
+    "k": "editor",
+    "file": "rust/slint/scorte.slint",
+    "da": 79,
+    "a": 92
+  },
+  "slint.scorte-azioni": {
+    "via": "azioni",
+    "db": "slint",
+    "k": "azioni",
+    "file": "rust/slint/src/main.rs",
+    "da": 18,
+    "a": 29,
+    "api": "slint::ComponentHandle::as_weak"
+  },
+  "slint.scorte-attesa": {
+    "via": "attesa",
+    "db": "slint",
+    "k": "attesa",
+    "file": "rust/slint/src/main.rs",
+    "da": 32,
+    "a": 39,
+    "api": "slint::Weak::upgrade_in_event_loop",
+    "compila": true
+  },
+  "slint.scorte-test": {
+    "via": "test",
+    "db": "slint",
+    "k": "test",
+    "file": "rust/slint/src/main.rs",
+    "da": 72,
+    "a": 81
+  },
+  "electron.scorte-avvio": {
+    "via": "avvio",
+    "db": "electron",
+    "k": "avvio",
+    "file": "web/principale.cjs",
+    "da": 32,
+    "a": 40,
+    "api": "Electron.BrowserWindow"
+  },
+  "electron.scorte-cerca": {
+    "via": "cerca",
+    "db": "electron",
+    "k": "cerca",
+    "file": "web/ui/index.html",
+    "da": 18,
+    "a": 22
+  },
+  "electron.scorte-elenco": {
+    "via": "elenco",
+    "db": "electron",
+    "k": "elenco",
+    "file": "web/app.ts",
+    "da": 31,
+    "a": 43
+  },
+  "electron.scorte-editor": {
+    "via": "editor",
+    "db": "electron",
+    "k": "editor",
+    "file": "web/ui/index.html",
+    "da": 35,
+    "a": 45
+  },
+  "electron.scorte-azioni": {
+    "via": "azioni",
+    "db": "electron",
+    "k": "azioni",
+    "file": "web/principale.cjs",
+    "da": 22,
+    "a": 30,
+    "api": "Electron.IpcMain.handle"
+  },
+  "electron.scorte-attesa": {
+    "via": "attesa",
+    "db": "electron",
+    "k": "attesa",
+    "file": "web/principale.cjs",
+    "da": 9,
+    "a": 20
+  },
+  "electron.scorte-test": {
+    "via": "test",
+    "db": "electron",
+    "k": "test",
+    "file": "web/app.ts",
+    "da": 59,
+    "a": 64
+  },
+  "tauri.scorte-avvio": {
+    "via": "avvio",
+    "db": "tauri",
+    "k": "avvio",
+    "file": "rust/tauri/src/main.rs",
+    "da": 21,
+    "a": 32,
+    "api": "tauri::webview::WebviewWindowBuilder"
+  },
+  "tauri.scorte-cerca": {
+    "via": "cerca",
+    "db": "tauri",
+    "k": "cerca",
+    "file": "web/app.ts",
+    "da": 67,
+    "a": 69
+  },
+  "tauri.scorte-elenco": {
+    "via": "elenco",
+    "db": "tauri",
+    "k": "elenco",
+    "file": "web/app.ts",
+    "da": 70,
+    "a": 75
+  },
+  "tauri.scorte-editor": {
+    "via": "editor",
+    "db": "tauri",
+    "k": "editor",
+    "file": "web/app.ts",
+    "da": 23,
+    "a": 30
+  },
+  "tauri.scorte-azioni": {
+    "via": "azioni",
+    "db": "tauri",
+    "k": "azioni",
+    "file": "web/app.ts",
+    "da": 18,
+    "a": 21
+  },
+  "tauri.scorte-attesa": {
+    "via": "attesa",
+    "db": "tauri",
+    "k": "attesa",
+    "file": "rust/tauri/src/main.rs",
+    "da": 7,
+    "a": 11,
+    "api": "tauri::async_runtime::spawn_blocking"
+  },
+  "tauri.scorte-test": {
+    "via": "test",
+    "db": "tauri",
+    "k": "test",
+    "file": "web/app.ts",
+    "da": 86,
+    "a": 97
+  },
+  "wpf.scorte-avvio": {
+    "via": "avvio",
+    "db": "wpf",
+    "k": "avvio",
+    "file": "dotnet/Wpf/Program.cs",
+    "da": 10,
+    "a": 15,
+    "api": "System.Windows.FrameworkElement.DataContext"
+  },
+  "wpf.scorte-cerca": {
+    "via": "cerca",
+    "db": "wpf",
+    "k": "cerca",
+    "file": "dotnet/Wpf/Finestra.xaml",
+    "da": 7,
+    "a": 13,
+    "api": "System.Windows.Controls.TextBox"
+  },
+  "wpf.scorte-elenco": {
+    "via": "elenco",
+    "db": "wpf",
+    "k": "elenco",
+    "file": "dotnet/Wpf/Finestra.xaml",
+    "da": 14,
+    "a": 21,
+    "api": "System.Windows.Controls.ItemsControl"
+  },
+  "wpf.scorte-editor": {
+    "via": "editor",
+    "db": "wpf",
+    "k": "editor",
+    "file": "dotnet/Wpf/Finestra.xaml",
+    "da": 26,
+    "a": 34,
+    "api": "System.Windows.Controls.TextBox.Text"
+  },
+  "wpf.scorte-azioni": {
+    "via": "azioni",
+    "db": "wpf",
+    "k": "azioni",
+    "file": "dotnet/Wpf/Finestra.xaml",
+    "da": 35,
+    "a": 40,
+    "api": "System.Windows.Controls.Primitives.ButtonBase.Command"
+  },
+  "wpf.scorte-attesa": {
+    "via": "attesa",
+    "db": "wpf",
+    "k": "attesa",
+    "file": "dotnet/Wpf/Finestra.xaml",
+    "da": 4,
+    "a": 6,
+    "api": "System.Windows.UIElement.IsEnabled"
+  },
+  "wpf.scorte-test": {
+    "via": "test",
+    "db": "wpf",
+    "k": "test",
+    "file": "dotnet/Wpf/Program.cs",
+    "da": 16,
+    "a": 23,
+    "api": "System.Windows.FrameworkElement.FindName"
+  },
+  "avalonia.scorte-avvio": {
+    "via": "avvio",
+    "db": "avalonia",
+    "k": "avvio",
+    "file": "dotnet/Avalonia/Program.cs",
+    "da": 12,
+    "a": 17,
+    "api": "Avalonia.StyledElement.DataContext"
+  },
+  "avalonia.scorte-cerca": {
+    "via": "cerca",
+    "db": "avalonia",
+    "k": "cerca",
+    "file": "dotnet/Avalonia/Finestra.axaml",
+    "da": 7,
+    "a": 13,
+    "api": "Avalonia.Controls.TextBox"
+  },
+  "avalonia.scorte-elenco": {
+    "via": "elenco",
+    "db": "avalonia",
+    "k": "elenco",
+    "file": "dotnet/Avalonia/Finestra.axaml",
+    "da": 14,
+    "a": 21,
+    "api": "Avalonia.Controls.ItemsControl"
+  },
+  "avalonia.scorte-editor": {
+    "via": "editor",
+    "db": "avalonia",
+    "k": "editor",
+    "file": "dotnet/Avalonia/Finestra.axaml",
+    "da": 26,
+    "a": 34,
+    "api": "Avalonia.Controls.TextBox.Text"
+  },
+  "avalonia.scorte-azioni": {
+    "via": "azioni",
+    "db": "avalonia",
+    "k": "azioni",
+    "file": "dotnet/Avalonia/Finestra.axaml",
+    "da": 35,
+    "a": 40,
+    "api": "Avalonia.Controls.Button.Command"
+  },
+  "avalonia.scorte-attesa": {
+    "via": "attesa",
+    "db": "avalonia",
+    "k": "attesa",
+    "file": "dotnet/Avalonia/Finestra.axaml",
+    "da": 4,
+    "a": 6,
+    "api": "Avalonia.Input.InputElement.IsEnabled"
+  },
+  "avalonia.scorte-test": {
+    "via": "test",
+    "db": "avalonia",
+    "k": "test",
+    "file": "dotnet/Avalonia/Program.cs",
+    "da": 47,
+    "a": 58
+  },
+  "winui.scorte-avvio": {
+    "via": "avvio",
+    "db": "winui",
+    "k": "avvio",
+    "file": "dotnet/WinUI/Finestra.xaml.cs",
+    "da": 7,
+    "a": 13,
+    "api": "Microsoft.UI.Xaml.FrameworkElement.DataContext"
+  },
+  "winui.scorte-cerca": {
+    "via": "cerca",
+    "db": "winui",
+    "k": "cerca",
+    "file": "dotnet/WinUI/Finestra.xaml",
+    "da": 7,
+    "a": 13,
+    "api": "Microsoft.UI.Xaml.Controls.TextBox"
+  },
+  "winui.scorte-elenco": {
+    "via": "elenco",
+    "db": "winui",
+    "k": "elenco",
+    "file": "dotnet/WinUI/Finestra.xaml",
+    "da": 14,
+    "a": 21,
+    "api": "Microsoft.UI.Xaml.Controls.ItemsControl"
+  },
+  "winui.scorte-editor": {
+    "via": "editor",
+    "db": "winui",
+    "k": "editor",
+    "file": "dotnet/WinUI/Finestra.xaml",
+    "da": 26,
+    "a": 34,
+    "api": "Microsoft.UI.Xaml.Controls.TextBox.Text"
+  },
+  "winui.scorte-azioni": {
+    "via": "azioni",
+    "db": "winui",
+    "k": "azioni",
+    "file": "dotnet/WinUI/Finestra.xaml",
+    "da": 35,
+    "a": 40,
+    "api": "Microsoft.UI.Xaml.Controls.Primitives.ButtonBase.Command"
+  },
+  "winui.scorte-attesa": {
+    "via": "attesa",
+    "db": "winui",
+    "k": "attesa",
+    "file": "dotnet/WinUI/Finestra.xaml",
+    "da": 4,
+    "a": 6,
+    "api": "Microsoft.UI.Xaml.Controls.Control.IsEnabled"
+  },
+  "winui.scorte-test": {
+    "via": "test",
+    "db": "winui",
+    "k": "test",
+    "file": "dotnet/WinUI/Finestra.xaml.cs",
+    "da": 14,
+    "a": 17
+  },
+  "maui.scorte-avvio": {
+    "via": "avvio",
+    "db": "maui",
+    "k": "avvio",
+    "file": "dotnet/Maui/Inventario.xaml.cs",
+    "da": 8,
+    "a": 13,
+    "api": "Microsoft.Maui.Controls.BindableObject.BindingContext"
+  },
+  "maui.scorte-cerca": {
+    "via": "cerca",
+    "db": "maui",
+    "k": "cerca",
+    "file": "dotnet/Maui/Inventario.xaml",
+    "da": 8,
+    "a": 12,
+    "api": "Microsoft.Maui.Controls.Entry"
+  },
+  "maui.scorte-elenco": {
+    "via": "elenco",
+    "db": "maui",
+    "k": "elenco",
+    "file": "dotnet/Maui/Inventario.xaml",
+    "da": 13,
+    "a": 19,
+    "api": "Microsoft.Maui.Controls.BindableLayout"
+  },
+  "maui.scorte-editor": {
+    "via": "editor",
+    "db": "maui",
+    "k": "editor",
+    "file": "dotnet/Maui/Inventario.xaml",
+    "da": 24,
+    "a": 29,
+    "api": "Microsoft.Maui.Controls.Entry"
+  },
+  "maui.scorte-azioni": {
+    "via": "azioni",
+    "db": "maui",
+    "k": "azioni",
+    "file": "dotnet/Maui/Inventario.xaml",
+    "da": 30,
+    "a": 33,
+    "api": "Microsoft.Maui.Controls.Button.Command"
+  },
+  "maui.scorte-attesa": {
+    "via": "attesa",
+    "db": "maui",
+    "k": "attesa",
+    "file": "dotnet/Maui/Inventario.xaml",
+    "da": 4,
+    "a": 7,
+    "api": "Microsoft.Maui.Controls.VisualElement.IsEnabled"
+  },
+  "maui.scorte-test": {
+    "via": "test",
+    "db": "maui",
+    "k": "test",
+    "file": "dotnet/MauiProva/Program.cs",
+    "da": 19,
+    "a": 25
+  },
+  "dbcodice.scorte-origine": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "origine",
+    "file": "motore/archivio.py",
+    "da": 16,
+    "a": 27
+  },
+  "dbcodice.scorte-lettura": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "lettura",
+    "file": "motore/archivio.py",
+    "da": 29,
+    "a": 36
+  },
+  "dbcodice.scorte-versione": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "versione",
+    "file": "motore/archivio.py",
+    "da": 38,
+    "a": 46
+  },
+  "dbcodice.scorte-configura": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "configura",
+    "file": "motore/archivio.py",
+    "da": 49,
+    "a": 54
+  },
+  "dbcodice.scorte-invia": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "invia",
+    "file": "motore/archivio.py",
+    "da": 56,
+    "a": 66
+  },
+  "dbcodice.scorte-pagine": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "pagine",
+    "file": "motore/archivio.py",
+    "da": 76,
+    "a": 89
+  },
+  "dbcodice.scorte-provider": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "provider",
+    "file": "motore/archivio.py",
+    "da": 91,
+    "a": 99
+  },
+  "dbcodice.scorte-conflitto": {
+    "via": "motore",
+    "db": "dbcodice",
+    "k": "conflitto",
+    "file": "prove/modello.py",
+    "da": 23,
+    "a": 33
+  },
+  "py.scorte-accenti": {
+    "via": "motore",
+    "db": "py",
+    "k": "accenti",
+    "file": "motore/dominio.py",
+    "da": 11,
+    "a": 13
+  },
+  "py.scorte-valida": {
+    "via": "motore",
+    "db": "py",
+    "k": "valida",
+    "file": "motore/dominio.py",
+    "da": 22,
+    "a": 28
+  },
+  "py.scorte-prezzo": {
+    "via": "motore",
+    "db": "py",
+    "k": "prezzo",
+    "file": "motore/dominio.py",
+    "da": 29,
+    "a": 35
+  },
+  "py.scorte-totale": {
+    "via": "motore",
+    "db": "py",
+    "k": "totale",
+    "file": "motore/dominio.py",
+    "da": 44,
+    "a": 51
+  },
+  "py.scorte-ciclo": {
+    "via": "motore",
+    "db": "py",
+    "k": "ciclo",
+    "file": "motore/dominio.py",
+    "da": 62,
+    "a": 72
+  },
+  "py.scorte-bozza": {
+    "via": "motore",
+    "db": "py",
+    "k": "bozza",
+    "file": "motore/sessione.py",
+    "da": 6,
+    "a": 17
+  },
+  "py.scorte-salva": {
+    "via": "motore",
+    "db": "py",
+    "k": "salva",
+    "file": "motore/sessione.py",
+    "da": 19,
+    "a": 33
+  },
+  "py.scorte-rifiuto": {
+    "via": "motore",
+    "db": "py",
+    "k": "rifiuto",
+    "file": "motore/sessione.py",
+    "da": 43,
+    "a": 47
+  },
+  "py.scorte-lavoro": {
+    "via": "motore",
+    "db": "py",
+    "k": "lavoro",
+    "file": "python/ponte.py",
+    "da": 31,
+    "a": 39
+  },
+  "py.scorte-risposta": {
+    "via": "motore",
+    "db": "py",
+    "k": "risposta",
+    "file": "python/ponte.py",
+    "da": 41,
+    "a": 54
+  },
+  "cs.scorte-comando": {
+    "via": "motore",
+    "db": "cs",
+    "k": "comando",
+    "file": "dotnet/Comune/Modello.cs",
+    "da": 11,
+    "a": 18
+  },
+  "cs.scorte-notifica": {
+    "via": "motore",
+    "db": "cs",
+    "k": "notifica",
+    "file": "dotnet/Comune/Modello.cs",
+    "da": 22,
+    "a": 34
+  },
+  "cs.scorte-processo": {
+    "via": "motore",
+    "db": "cs",
+    "k": "processo",
+    "file": "dotnet/Comune/Modello.cs",
+    "da": 50,
+    "a": 59
+  },
+  "cs.scorte-timeout": {
+    "via": "motore",
+    "db": "cs",
+    "k": "timeout",
+    "file": "dotnet/Comune/Modello.cs",
+    "da": 62,
+    "a": 69
+  },
+  "cs.scorte-invia": {
+    "via": "motore",
+    "db": "cs",
+    "k": "invia",
+    "file": "dotnet/Comune/Modello.cs",
+    "da": 80,
+    "a": 92
+  },
+  "cs.scorte-righe": {
+    "via": "motore",
+    "db": "cs",
+    "k": "righe",
+    "file": "dotnet/Comune/Modello.cs",
+    "da": 104,
+    "a": 110
+  },
+  "rust.scorte-riga": {
+    "via": "motore",
+    "db": "rust",
+    "k": "riga",
+    "file": "rust/modello/src/lib.rs",
+    "da": 8,
+    "a": 20
+  },
+  "rust.scorte-campo": {
+    "via": "motore",
+    "db": "rust",
+    "k": "campo",
+    "file": "rust/modello/src/lib.rs",
+    "da": 41,
+    "a": 50
+  },
+  "rust.scorte-comando": {
+    "via": "motore",
+    "db": "rust",
+    "k": "comando",
+    "file": "rust/modello/src/lib.rs",
+    "da": 59,
+    "a": 62
+  },
+  "rust.scorte-json": {
+    "via": "motore",
+    "db": "rust",
+    "k": "json",
+    "file": "rust/modello/src/lib.rs",
+    "da": 64,
+    "a": 76
+  }
+}

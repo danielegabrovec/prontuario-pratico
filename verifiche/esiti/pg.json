@@ -1422,5 +1422,208 @@
     "strumento": "PostgreSQL 18.6",
     "adattatore": "sql/1",
     "quando": "2026-12-05"
+  },
+  "pg.arch-crea": {
+    "impronta": "8f87f80f6c684ccc80e2a4707633ee480ba63d75ecf4fd71b56cf633fac7a1e3",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-carica": {
+    "impronta": "71c6518f800171c05689d02eae353a524ea467878cb281a823a961ff23ddd0f8",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-indice": {
+    "impronta": "be3c965862b0dd5520ab79a98f99e1082bc120a66d8c8bf716c5ef659057e971",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-cerca": {
+    "impronta": "930027d4509a6798119c1299b685cda2fa2711f4f5dfa8746770a3ebd4d74cda",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-prefisso": {
+    "impronta": "0f3d2f951017052964e5498908324e847c5678732516c73ef82cd6f6e21cb566",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-intervallo": {
+    "impronta": "f1f39bdf34546dbb23fad6e61d74c20b64131a11e718f004c0d7305860797a47",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-esauriti": {
+    "impronta": "42ce8b61db91187c4791a1489b4800f008db534a840aca3e2a4738826d31018d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-pagina": {
+    "impronta": "b58af0b580289af50f9982e1e5e632590cb761d188e2b5ec51019136ecea1107",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-totale": {
+    "impronta": "250ffa2e339b9816463fe61ed9f5f7938211bcc625851c353025a69764a73449",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-gruppi": {
+    "impronta": "31234f160e84ebfed6233c1ff8b73b2eefdf2d44898ac797b9b2d95037b27d1c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-json": {
+    "impronta": "5ca127ed8ea0be1c6463ede759a62897ecb02c917710e9271173cc6ce1927c1e",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-classifica": {
+    "impronta": "7f0655382d9b453027fe08eace46e8af5d661b98406f457da580a14154d87503",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-vista": {
+    "impronta": "56df1d67bdb3ea245bb6f8364b3e24fc6d1f99f8e431bf93e032e3d008dacdda",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-preleva": {
+    "impronta": "c783235662ca682a6ca6d9f92bb6082cdd71c47224a7b6998871bab08fd1f51c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-ripristina": {
+    "impronta": "1f2271c0f42f2e7d79e54a9d17febe556e7b9ece48eca051713cc4acdf53e5d7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-movimenti": {
+    "impronta": "3f72c9a474266144dbea791993ce50e17d59fa913e6e8c984b4c2f0e108307d6",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-registra": {
+    "impronta": "61d29fe90bb2133cbfa8b14363cb2b442d5b4836763843e33d12677cb24ad21c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-join": {
+    "impronta": "83caac486f9d8c59d476e8c98648f51311cb11e33a594bed7008016acc74ae1d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-mancanti": {
+    "impronta": "ab95774efd4d557a32070e9076dbd50073f45430013a511edda4e0a7759ca51a",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-progressivo": {
+    "impronta": "879ad25cc85a9f334d0c0ee1104ef11508cf6183d79fc2ff5d5ff32048407ad9",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-gin": {
+    "impronta": "3ccb09ea0bd5700cccf641c35347073db02ab56bd68527a30a9702bd042374de",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-contiene": {
+    "impronta": "18219f0bf5b67a22bed118f38238db5787ba904640426f3c4b06b1645c988345",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-testo": {
+    "impronta": "c4c981db750aeacabe20eeb0b1b8cec6c7881c3808231cd67e43cd46afbce47b",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-funzione": {
+    "impronta": "0763f2d7ecf467b0a128b884b28383b1ace91cef021c952d9aba78ff66d8dcc7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-richiama": {
+    "impronta": "8696f75db83dee563a7741926b6414e5e90dac7d0cadd23da983747ef6879b46",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.arch-piano": {
+    "impronta": "e987cea7b44f0d177865956fb3bf61e426ab721cc8b4ef8226a008f675d08f19",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "pg.crud-dump": {
+    "impronta": "ca201b7c45e442c6c7c83ff7c99ba0b25500cbbc2c510c5bb5c4d2541b01239a",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "pg.crud-processo": {
+    "impronta": "baa13b9ec9d8efa7d4508567fd895cdea399d7cc83521267b126f5694d9d1aaa",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "pg.crud-verifica": {
+    "impronta": "e0e0746326cf8661fcfb379927a98dc5a784045b948e76a25ee74e505c807ecc",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
   }
 }

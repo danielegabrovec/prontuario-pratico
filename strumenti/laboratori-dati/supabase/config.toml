@@ -1,0 +1,42 @@
+# Progetto di prova isolato per il manuale. Non collegarlo a un progetto remoto.
+project_id = "atlante-prontuario-25d"
+
+[api]
+enabled = true
+port = 58421
+schemas = ["public"]
+extra_search_path = ["public","extensions"]
+max_rows = 1000
+
+[db]
+port = 58422
+shadow_port = 58420
+major_version = 17
+
+[db.seed]
+enabled = false
+[studio]
+enabled = false
+[inbucket]
+enabled = false
+[analytics]
+enabled = false
+[storage]
+enabled = true
+file_size_limit = "1MiB"
+[realtime]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:58421"
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[edge_runtime]
+enabled = true
+policy = "per_worker"
+inspector_port = 58425
+[functions.riepilogo]
+verify_jwt = true

@@ -1,0 +1,11 @@
+__pycache__/
+.venv*/
+vendor/
+target/
+*.sqlite*
+*.log
+.env*
+*.tmp
+.phpunit*
+laravel/bootstrap/cache/
+storage/

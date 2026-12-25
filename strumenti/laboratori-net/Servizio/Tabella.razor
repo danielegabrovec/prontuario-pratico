@@ -1,0 +1,35 @@
+@using Microsoft.AspNetCore.Components
+@{
+    var t = Riepilogo.Calcola(Righe);
+}
+<section aria-live="polite">
+    <div class="dati">
+        <p>Articoli <strong>@t.Articoli</strong></p>
+        <p>Pezzi <strong>@t.Pezzi</strong></p>
+        <p>Valore <strong>@t.Valore</strong></p>
+    </div>
+    @if (Righe.Count == 0)
+    {
+        <p>Nessun prodotto trovato.</p>
+    }
+    else
+    {
+        <table>
+            <caption>Prodotti selezionati</caption>
+            <thead><tr><th>Nome</th><th>Pezzi</th><th>Prezzo</th></tr></thead>
+            <tbody>
+            @foreach (var p in Righe)
+            {
+                <tr @key="p.Id">
+                    <th scope="row">@p.Nome</th>
+                    <td>@p.Pezzi</td>
+                    <td>@((p.Centesimi / 100m).ToString("F2", System.Globalization.CultureInfo.GetCultureInfo("it-IT"))) €</td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    }
+</section>
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<Prodotto> Righe { get; set; } = [];
+}

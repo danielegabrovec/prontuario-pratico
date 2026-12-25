@@ -128,7 +128,7 @@ export default function Dettagli() {
 }
 ```
 
-## Mostrare un blocco solo se vero {#cond-and}
+## Rendering condizionale con && {#cond-and}
 sintassi: {condizione && <Elemento />}
 cosa: Se la condizione è vera React disegna l’elemento, altrimenti niente.
 cerca: condizionale && corto circuito mostrare nascondere if render
@@ -166,7 +166,7 @@ export default function Conteggio({ n = 0 }) {
 }
 ```
 
-## Scegliere tra due blocchi {#cond-ternario}
+## Rendering condizionale con il ternario {#cond-ternario}
 sintassi: {condizione ? <A /> : <B />}
 cosa: L’operatore ternario sceglie fra due alternative dentro il JSX.
 cerca: ternario if else alternativa scelta condizione operatore ?

@@ -40,7 +40,7 @@ const qui = dirname(fileURLToPath(import.meta.url))
 export const libro = join(qui, '..')
 
 // Lingue ammesse nei blocchi di codice (CONTRATTO §3.4).
-export const LINGUE = ['js', 'ts', 'jsx', 'tsx', 'html', 'css', 'python', 'c', 'cpp', 'csharp', 'java', 'go', 'rust',
+export const LINGUE = ['js', 'ts', 'jsx', 'tsx', 'html', 'css', 'python', 'qml', 'slint', 'c', 'cpp', 'csharp', 'java', 'go', 'rust',
   'kotlin', 'swift', 'php', 'dart', 'sql', 'bash', 'powershell', 'cmd', 'json', 'yaml', 'toml', 'xml', 'ini', 'cmake',
   'make', 'dockerfile', 'http', 'redis', 'mongo', 'cypher', 'text']
 export const CHIAVI_VOCE = ['cosa', 'cerca', 'sintassi', 'concetto', 'livello', 'vedi', 'da', 'prova', 'uscita', 'atteso', 'tipo', 'ex', 'tempo', 'spazio']

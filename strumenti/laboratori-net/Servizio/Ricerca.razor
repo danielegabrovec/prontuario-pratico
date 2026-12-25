@@ -1,0 +1,15 @@
+@using Microsoft.AspNetCore.Components.Web
+<form @onsubmit="Cerca" @onsubmit:preventDefault>
+    <label>Nome prodotto<input @bind="filtro" @bind:event="oninput" placeholder="Es. Penna" /></label>
+    <label><input type="checkbox" @bind="disponibili" /> Solo disponibili</label>
+    <button type="submit" disabled="@(!pronto || attesa)">Cerca</button>
+    <button class="link" type="button" disabled="@(!pronto || attesa)" @onclick="Azzera">Azzera</button>
+</form>
+@if (errore)
+{
+    <p role="alert">Lettura non riuscita. Riprova.</p>
+}
+else
+{
+    <Tabella Righe="righe" />
+}

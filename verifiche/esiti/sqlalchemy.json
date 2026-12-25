@@ -1,0 +1,52 @@
+{
+  "sqlalchemy.esempio": {
+    "impronta": "d54c64bdac82e4e5a504e67cd563a5332906de7617ad2799b0114507760eecb2",
+    "stato": "eseguito",
+    "uscita": "42",
+    "strumento": "Python 3.13.17 + sqlalchemy 2.1.10",
+    "adattatore": "python/3",
+    "quando": "2026-12-25"
+  },
+  "sqlalchemy.crud-apri": {
+    "impronta": "544bd9550bb1cbef2c22f184100e77884877d0d9cfc31f62c34005fb66c192ba",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "sqlalchemy.crud-crea": {
+    "impronta": "b25a9e9666ff4c798d4027d007ccb482df664a1554d5444ffa823bc206ad777d",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "sqlalchemy.crud-leggi": {
+    "impronta": "ca0fc337b4332bb4de6ee70138af4892ff355902be898affa8eb7a5f27313a94",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "sqlalchemy.crud-modifica": {
+    "impronta": "679ab13bf9aa5251f51ea2f5eb3ad651fa0c195d0bba8d996f92fe4717453fd8",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "sqlalchemy.crud-annulla": {
+    "impronta": "e475da9964f2ae9a276417dc8dab637b5c2c4e167826d2f82cfc81ff008203bd",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "sqlalchemy.crud-elimina": {
+    "impronta": "93276634366f22d50fc22bfad33634d535ee0433c160e2f96967a9b7f227f04e",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  }
+}

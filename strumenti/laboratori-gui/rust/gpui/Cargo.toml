@@ -1,0 +1,16 @@
+[package]
+name="scorte-gpui"
+version="1.0.0"
+edition="2024"
+publish=false
+
+[dependencies]
+ponte={path="../modello"}
+gpui="=0.3.0"
+gpui_platform="=0.3.0"
+[dev-dependencies]
+gpui={version="=0.3.0",features=["test-support"]}
+
+[profile.dev]
+debug=0
+incremental=false

@@ -1,8 +1,91 @@
 <p align="center"><img src="assets/icona.png" alt="" width="120"></p>
 <h1 align="center">Prontuario Pratico</h1>
-<p align="center">La programmazione in tabelle: 15.207 voci da cercare, confrontare e copiare.<br><strong>Un libro di Daniele Gabrovec</strong></p>
+<p align="center"><strong>Un libro di Daniele Gabrovec</strong></p>
 
-![La pagina iniziale: la ricerca, alcune domande di esempio e le undici aree con i loro cataloghi](verifiche/schermate/01-home.png)
+## Anteprima pubblica 2.0 · ciclo 12
+
+**[Apri online](https://prontuario-pratico.vercel.app/)** · **[Scarica lo ZIP offline](https://github.com/danielegabrovec/prontuario-pratico/releases/download/v2.0.0-preview.12/Prontuario-Pratico.zip)** · [Note di rilascio](verifiche/RILASCIO-12.md)
+
+Il lettore online e lo ZIP condividono 114 moduli API e 12 archivi di progetti. Per provare un servizio o un’interfaccia nativa, estrai il laboratorio e segui le sue istruzioni. Il sito è statico.
+
+Apri [manuale.html](manuale.html) con la cartella `moduli` accanto. Per trasferirlo, usa lo ZIP completo ed estrailo prima di aprirlo. Leggi la [guida offline](LEGGIMI-OFFLINE.md) per salvare lo spazio di lavoro.
+
+Il lettore contiene 16.752 voci in 135 cataloghi e 19 aree. Restano 36 cataloghi introduttivi. Gli indici API sono parziali. Il [rapporto di copertura](verifiche/copertura.html) consente di filtrare i cataloghi per stato, versione e disponibilità del riferimento. Le fonti degli indici sono elencate in [registro/api.json](registro/api.json).
+
+### Laboratorio backend
+
+[Registro e verifiche](verifiche/BACKEND.md) · [Indice delle schede](strumenti/laboratori-backend/INDICE.html) · [Progetto ZIP](moduli/laboratori-backend.zip)
+
+Confronta Django, Flask, Spring Boot e Laravel sullo stesso schema SQLite e segui la richiesta dal modulo web fino alla transazione. Una variante separata prova anche Django LTS. Nel percorso **Test di integrazione** trovi validazione, conflitti, chiavi errate e scritture concorrenti. Il progetto include il client web e si collega anche a Scorte desktop.
+
+### Scorte desktop
+
+[Laboratorio e prove](verifiche/INTERFACCE-DESKTOP.md) · [Indice dei sorgenti](strumenti/laboratori-gui/INDICE.html) · [Progetto ZIP](moduli/laboratori-gui.zip)
+
+Confronta 15 interfacce che modificano lo stesso inventario. Segui una bozza fino al salvataggio, ripercorri 24 operazioni registrate su SQLite e verifica come il modello gestisce un conflitto fra due finestre. Per eseguire le applicazioni serve Python anche nelle varianti C++, C#, Rust e TypeScript. La consultazione è offline.
+
+### Dati avanzati
+
+Apri [Dati avanzati](manuale.html#confronta/av.api.modifica.fastapi.aspnet). Puoi confrontare quattro servizi, sei strumenti di accesso, provare la [ricerca](manuale.html#confronta/av.ricerca.bm25) e [simulare un conflitto](manuale.html#confronta/av.contratto.gara). Il [repository](moduli/dati-avanzati.zip) include i client, i backend, lo schema, le prove di ripristino e l’[indice offline](strumenti/dati-avanzati/INDICE.html). Leggi il [primo avvio](strumenti/dati-avanzati/LEGGIMI.md), le [configurazioni](strumenti/dati-avanzati/AVVIO.md) e il [registro](verifiche/DATI-AVANZATI.md).
+
+### Atlante dati
+
+Scegli una delle [42 connessioni](manuale.html#confronta/dati.connessioni.sqlite.py) o affianca gli [algoritmi](manuale.html#confronta/dati.algoritmi.sqlite.prefisso.pg). Il [repository offline](strumenti/laboratori-dati/INDICE.html) include anche una ricerca nel codice, la [guida ai driver](strumenti/laboratori-dati/CONNESSIONI.md) e l’[elenco degli algoritmi](strumenti/laboratori-dati/ALGORITMI.md). I [sorgenti](moduli/laboratori-dati.zip) comprendono quattro backend, una vista PySide6 e gli script di creazione, ricerca e prova per sette motori. Vedi la [guida operativa](strumenti/laboratori-dati/LEGGIMI.md) e il [registro dei collaudi](verifiche/LABORATORI-DATI.md).
+
+### Magazzino web ed Electron
+
+Apri **Magazzino web** per provare filtri e ordinamento senza rete, confrontare i venti esercizi JavaScript e TypeScript e passare dal codice Node ai corrispondenti servizi ASP.NET Core, FastAPI e Axum. I [sorgenti web](moduli/laboratori-web.zip) includono le viste JavaScript, React e Next.js e il progetto Electron per Windows. Leggi la [guida operativa](strumenti/laboratori-web/LEGGIMI.md) e il [registro di collaudo](verifiche/LABORATORI-WEB.md).
+
+### Magazzino .NET
+
+Apri **Tre API a confronto** per seguire le stesse richieste in ASP.NET Core, FastAPI e Axum. Nel [progetto .NET e Python](moduli/laboratori-net.zip) trovi anche gli esercizi C#, i quattro provider EF Core, Razor Pages, Blazor e i client WPF, Avalonia e MAUI Windows. Vedi la [guida operativa](strumenti/laboratori-net/LEGGIMI.md) e il [registro di collaudo](verifiche/LABORATORI-NET.md).
+
+### Magazzino Qt
+
+Apri **Magazzino Qt** dalla home. Puoi confrontare 12 operazioni in quattro interfacce, ripetere 40 scenari, studiare 40 esercizi C++20 e seguire i passaggi per Qt Designer, SQL, REST e CMake. Il [progetto Qt](moduli/laboratori-qt.zip) include i sorgenti e la [guida](strumenti/laboratori-qt/LEGGIMI.md). Il [registro Qt](verifiche/LABORATORI-QT.md) riporta i limiti e i collaudi.
+
+### Magazzino Rust
+
+Apri **Magazzino Rust** dalla pagina iniziale. Il laboratorio comprende 40 esercizi sul modello, 20 confronti affiancati tra GPUI e Slint e 36 schede su Axum, Tokio e SQLx. Le sequenze di risultati del lettore sono state registrate con il programma Rust. Le applicazioni native lavorano su una copia dei prodotti di esempio o di quelli letti all’avvio dall’API.
+
+Scarica il [workspace Cargo](moduli/laboratori-rust.zip), estrailo e segui la [guida del laboratorio](strumenti/laboratori-rust/LEGGIMI.md). Il [registro delle verifiche](verifiche/LABORATORI-RUST.md) distingue risultati di esecuzione, compilazione, test grafici senza schermo e prove HTTP sui due database.
+
+![Due pressioni del comando di prelievo con dati sintetici](verifiche/schermate/atlante-rust.png)
+
+### Interfacce Python e tecnologie principali
+
+Dalla home apri **Interfacce Python**. Le 40 operazioni sono disponibili in Tkinter, PySide6 Widgets, PyQt6 e QML con PySide6. Puoi mostrare solo le colonne che ti interessano. Il [pacchetto Python](moduli/laboratori-python.zip) include 160 realizzazioni, dal saluto alla gestione dei dati con SQLite. Leggi la [guida ai laboratori](strumenti/python-gui/LEGGIMI.md).
+
+![Confronto tra tre interfacce Python](verifiche/schermate/atlante-python-lab.png)
+
+**Cerca nel gruppo** limita i risultati alla famiglia scelta. La home ricorda l’ultimo gruppo selezionato. Il resto del catalogo rimane disponibile. Il [pacchetto per i servizi](moduli/laboratori-servizi.zip) contiene esempi FastAPI, Razor Pages e SQL Server. Sono disponibili una [guida](strumenti/python-gui/SERVIZI.md) e il [registro del ciclo Python](verifiche/LABORATORI-PYTHON.md).
+
+### .NET MAUI e Blazor a confronto
+
+Dalla home apri **MAUI e Blazor**. Seleziona un’operazione per vedere XAML e Razor, il codice C# separato e le uscite. Puoi provare lo stesso saluto, filtro di ricerca o controllo dei dati nelle due applicazioni. Scarica i [laboratori .NET 11](moduli/laboratori-maui-blazor.zip) e consulta la [guida ai progetti](strumenti/interfacce/LEGGIMI.md). Il [registro delle verifiche](verifiche/LABORATORI-MAUI-BLAZOR.md) distingue compilazione nativa e prove interattive.
+
+![Confronto fra il saluto in MAUI e Blazor](verifiche/schermate/atlante-maui-blazor.png)
+
+### WPF e Avalonia a confronto
+
+Dalla home apri **WPF e Avalonia**. Il menu Operazione porta allo stesso caso nei due progetti, con la vista, il codice C# e l’uscita ottenuta. I [laboratori .NET](moduli/laboratori-desktop.zip) sono inclusi anche nel pacchetto del lettore. Per il primo avvio consulta la [guida ai laboratori](strumenti/desktop/LEGGIMI.md).
+
+![Selezione del testo nei due progetti](verifiche/schermate/atlante-wpf-avalonia.png)
+
+### Collezioni Python
+
+![Atlante con indice, tabella e approfondimento di tuple.count](verifiche/schermate/atlante-tuple.png)
+
+Per ricostruire e collaudare la copia locale segui il [registro della sessione](verifiche/SESSIONE-2.0.md). L’[ordine degli interventi](ROADMAP.md) comprende la verifica delle versioni stabili e LTS prima del rilascio.
+
+---
+
+## Archivio della versione 1.1
+
+<details>
+<summary>Guida storica della 1.1 e conteggi della versione precedente</summary>
+
+Per la versione corrente usa le istruzioni della 2.0 all’inizio di questa pagina.
 
 ## Che cos'è
 
@@ -16,7 +99,7 @@ Ogni voce è una riga di tabella: il nome, la sintassi, che cosa fa e un esempio
 
 **Sul tuo computer**:
 
-1. Scarica **[manuale.html](https://github.com/danielegabrovec/prontuario-pratico/releases/latest/download/manuale.html)**.
+1. Scarica **[manuale.html](https://github.com/danielegabrovec/prontuario-pratico/releases/download/v1.1/manuale.html)**.
 2. Aprilo con un doppio clic.
 
 È un file solo. Funziona senza internet e senza installare niente, anche sul telefono. I preferiti, le raccolte e la cronologia restano nel browser che usi: quelli della versione online e quelli del file scaricato sono separati, e con **Esporta** e **Importa** li porti dall'una all'altro.
@@ -127,11 +210,14 @@ Il pulsante con la luna cambia il tema. Dalla finestra dei comandi scegli anche 
 | `↑` `↓` | passa da una riga all'altra della tabella |
 | `Esc` | chiude la riga, il menu o l'indice |
 
+</details>
+
 ## Che cosa c'è nelle cartelle
 
 | Cartella o file | Contenuto |
 |---|---|
-| `manuale.html` | il prontuario |
+| `manuale.html` | il lettore e le schede pratiche |
+| `moduli` | indici API locali e sorgenti dei laboratori |
 | `contenuti` | le voci in Markdown: una cartella per area e catalogo, un file per argomento |
 | `registro` | aree e cataloghi, concetti da confrontare, sinonimi per la ricerca, la rubrica usata negli esempi |
 | `lettore` | l'aspetto e il funzionamento di `manuale.html` |

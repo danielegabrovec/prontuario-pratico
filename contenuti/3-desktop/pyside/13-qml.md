@@ -1,7 +1,7 @@
 ---
 argomento: qml
-titolo: QML (cenni)
-intro: Come caricare un’interfaccia QML da Python e farla parlare con il codice Python. Solo i gesti di base: QML ha un suo catalogo di linguaggio.
+titolo: QML con PySide6
+intro: Come caricare un’interfaccia QML da Python e farla parlare con il codice Python. Nel catalogo QML e Qt Quick trovi i 40 laboratori eseguibili.
 ---
 
 ## Caricare un file QML da Python {#qml-avvio}

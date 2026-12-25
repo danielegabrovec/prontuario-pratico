@@ -1,0 +1,155 @@
+{
+  "firma": "e049210122492c4580a1b6a141968a0321205fb4719fe7ae0bc7404b373c58e2",
+  "letture": {
+    "dbcodice.arch-py-sqlite": "Penna",
+    "dbcodice.arch-js-sqlite": "Penna",
+    "dbcodice.arch-ts-sqlite": "Penna",
+    "dbcodice.arch-cs-sqlite": "Penna",
+    "dbcodice.arch-rust-sqlite": "Penna",
+    "dbcodice.arch-cpp-sqlite": "Penna",
+    "dbcodice.arch-py-pg": "Penna",
+    "dbcodice.arch-js-pg": "Penna",
+    "dbcodice.arch-ts-pg": "Penna",
+    "dbcodice.arch-cs-pg": "Penna",
+    "dbcodice.arch-rust-pg": "Penna",
+    "dbcodice.arch-cpp-pg": "Penna",
+    "dbcodice.arch-py-mysql": "Penna",
+    "dbcodice.arch-js-mysql": "Penna",
+    "dbcodice.arch-ts-mysql": "Penna",
+    "dbcodice.arch-cs-mysql": "Penna",
+    "dbcodice.arch-rust-mysql": "Penna",
+    "dbcodice.arch-cpp-mysql": "Penna",
+    "dbcodice.arch-py-sqlserver": "Penna",
+    "dbcodice.arch-js-sqlserver": "Penna",
+    "dbcodice.arch-ts-sqlserver": "Penna",
+    "dbcodice.arch-cs-sqlserver": "Penna",
+    "dbcodice.arch-rust-sqlserver": "Penna",
+    "dbcodice.arch-cpp-sqlserver": "Penna",
+    "dbcodice.arch-py-mongo": "Penna",
+    "dbcodice.arch-js-mongo": "Penna",
+    "dbcodice.arch-ts-mongo": "Penna",
+    "dbcodice.arch-cs-mongo": "Penna",
+    "dbcodice.arch-rust-mongo": "Penna",
+    "dbcodice.arch-cpp-mongo": "Penna",
+    "dbcodice.arch-py-redis": "Penna",
+    "dbcodice.arch-js-redis": "Penna",
+    "dbcodice.arch-ts-redis": "Penna",
+    "dbcodice.arch-cs-redis": "Penna",
+    "dbcodice.arch-rust-redis": "Penna",
+    "dbcodice.arch-cpp-redis": "Penna",
+    "dbcodice.arch-py-supabase": "Penna",
+    "dbcodice.arch-js-supabase": "Penna",
+    "dbcodice.arch-ts-supabase": "Penna",
+    "dbcodice.arch-cs-supabase": "Penna",
+    "dbcodice.arch-rust-supabase": "Penna",
+    "dbcodice.arch-cpp-supabase": "Penna"
+  },
+  "http": {
+    "sqlite": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    },
+    "pg": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    },
+    "mysql": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    },
+    "sqlserver": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    },
+    "mongo": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    },
+    "redis": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    },
+    "supabase": {
+      "py": 11,
+      "pyside": true,
+      "ts": 3,
+      "cs": 3,
+      "rust": 3
+    }
+  },
+  "misure": [
+    {
+      "motore": "sqlite",
+      "righe": 20000,
+      "prima": {
+        "mediana": 0.4198,
+        "p95": 0.7247
+      },
+      "dopo": {
+        "mediana": 0.0044,
+        "p95": 0.0046
+      }
+    },
+    {
+      "motore": "pg",
+      "righe": 20000,
+      "prima": {
+        "mediana": 1.4977,
+        "p95": 1.8015
+      },
+      "dopo": {
+        "mediana": 0.0432,
+        "p95": 0.0459
+      }
+    },
+    {
+      "motore": "mysql",
+      "righe": 20000,
+      "prima": {
+        "mediana": 3.4752,
+        "p95": 4.2447
+      },
+      "dopo": {
+        "mediana": 0.2036,
+        "p95": 0.3009
+      }
+    },
+    {
+      "motore": "sqlserver",
+      "righe": 20000,
+      "prima": {
+        "mediana": 1.0232,
+        "p95": 1.4453
+      },
+      "dopo": {
+        "mediana": 0.1079,
+        "p95": 0.1165
+      }
+    }
+  ],
+  "cloud": true,
+  "estrattoPrecedente": {
+    "firma": "704a04ece5b1b04df86e373e8ddf3f868c273ff89756a56e3c42fe5bd6f5712e",
+    "id": "dbcodice.arch-mostra",
+    "da": 37,
+    "a": 52
+  }
+}

@@ -1,0 +1,26 @@
+@page "/"
+@model Magazzino.Pages.Indice
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magazzino · Razor Pages</title>
+  <link rel="stylesheet" href="/stile.css">
+</head>
+<body>
+<main>
+  <nav aria-label="Tecnologia"><a aria-current="page" href="/">Razor Pages</a><a href="/blazor">Blazor</a></nav>
+  <p class="sopra">Inventario · Razor Pages</p>
+  <h1>Magazzino</h1>
+  <form method="get">
+    <label>Nome prodotto<input asp-for="Cerca" placeholder="Es. Penna"></label>
+    <label><input asp-for="Disponibili"> Solo disponibili</label>
+    <button type="submit">Cerca</button>
+    <a href="/">Azzera</a>
+  </form>
+  <component type="typeof(Magazzino.Tabella)" render-mode="Static" param-Righe="Model.Righe" />
+</main>
+</body>
+</html>

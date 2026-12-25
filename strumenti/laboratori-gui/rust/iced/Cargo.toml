@@ -1,0 +1,10 @@
+[package]
+name="scorte-iced"
+version.workspace=true
+edition.workspace=true
+publish.workspace=true
+
+[dependencies]
+ponte.workspace=true
+tokio={version="1",features=["rt"]}
+iced={version="=0.14.0",default-features=false,features=["tiny-skia","tokio","fira-sans","x11"]}

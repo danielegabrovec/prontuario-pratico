@@ -175,8 +175,8 @@ describe('costruzione end-to-end', () => {
 
   it('si apre da file:// in Chromium e mostra il numero giusto di voci', async (t) => {
     const { chromium } = await import('playwright')
-    if (!existsSync(chromium.executablePath())) return t.skip('Chromium di Playwright non installato')
-    const browser = await chromium.launch()
+    if (!process.env.PP_BROWSER && !existsSync(chromium.executablePath())) return t.skip('Chromium di Playwright non installato')
+    const browser = await chromium.launch(process.env.PP_BROWSER ? {channel:process.env.PP_BROWSER} : {})
     try {
       const pagina = await browser.newPage()
       const errori = []

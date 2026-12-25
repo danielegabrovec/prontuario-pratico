@@ -1,0 +1,191 @@
+{
+  "lingue": {
+    "py": {
+      "titolo": "Python",
+      "requisiti": "Python 3.13, ambiente virtuale e pacchetti del file requirements.txt. Il programma importa tutti i driver del laboratorio.",
+      "installa": "python -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install -r python/requirements.txt",
+      "esegui": ".\\.venv\\Scripts\\python.exe python/connessioni.py",
+      "nota": "Il context manager esegue commit o rollback per i motori SQL e chiude sempre la risorsa. Con FastAPI la funzione sincrona viene eseguita nel pool di thread."
+    },
+    "js": {
+      "titolo": "JavaScript",
+      "requisiti": "Node 24.22 x64 e npm. Il file è un modulo ES eseguito sul server. Tieni le credenziali fuori dal browser.",
+      "installa": "npm ci --ignore-scripts",
+      "esegui": "node client/leggi.js",
+      "nota": "Attendi la risposta prima di chiudere. In un processo che serve molte richieste crea un pool all’avvio, prendi in prestito una connessione e restituiscila in finally."
+    },
+    "ts": {
+      "titolo": "TypeScript",
+      "requisiti": "Node 24.22 x64 e TypeScript 7.1.2 dal lockfile. Il server importa la stessa funzione leggi usata da terminale.",
+      "installa": "npm ci --ignore-scripts\nnpm run tipi",
+      "esegui": "node client/leggi.ts",
+      "nota": "Il controllo statico non verifica il formato effettivo del JSON. Controlla la risposta anche a runtime. Rilascia connessioni e cursori nel blocco finally."
+    },
+    "cs": {
+      "titolo": "C#",
+      "requisiti": "SDK e runtime ASP.NET Core 10. Il progetto include i provider e packages.lock.json. I comandi sono relativi alla radice estratta.",
+      "installa": "dotnet restore csharp --locked-mode\ndotnet build csharp -c Release --no-restore",
+      "esegui": "dotnet csharp/bin/Release/net10.0/Inventario.dll",
+      "nota": "Per SQL il blocco await using rilascia il comando e la connessione. Qui il pool è disabilitato per provare le riaperture. In un server condividi client Mongo, multiplexer Redis e HttpClient, abilita il pooling SQL e limita i tempi."
+    },
+    "rust": {
+      "titolo": "Rust",
+      "requisiti": "Toolchain Rust 1.100, Cargo e strumenti di compilazione Windows con SDK e ODBC. La prima build completa dei driver può richiedere diversi minuti.",
+      "installa": "cargo build --manifest-path rust/Cargo.toml --locked",
+      "esegui": ".\\rust\\target\\debug\\atlante-dati.exe",
+      "nota": "SQLx restituisce Option quando manca la riga. I driver sincroni Redis e ODBC sono isolati con spawn_blocking. In un servizio ad alto traffico inizializza un pool all’avvio e limita i task bloccanti."
+    },
+    "cpp": {
+      "titolo": "C++",
+      "requisiti": "C++20 con Qt 6.12, moduli Sql e Network, MinGW x64, CMake e Ninja. Per Redis e MongoDB aggiungi hiredis 1.5 e mongo-c-driver 2.5 con libbson 2. Usa la stessa architettura per tutte le librerie.",
+      "installa": "$qt='C:\\Qt\\6.12.0\\mingw_64'\n$env:Path=\"$qt\\bin;C:\\Qt\\Tools\\mingw1310_64\\bin;C:\\Qt\\Tools\\Ninja;$env:Path\"\ncmake -S cpp -B build -G Ninja \"-DCMAKE_PREFIX_PATH=$qt\" -DCMAKE_BUILD_TYPE=Release\ncmake --build build",
+      "esegui": ".\\build\\leggi.exe",
+      "nota": "Ogni connessione Qt SQL resta nel proprio thread. Distruggi i cursori prima di removeDatabase. I puntatori ai driver nativi sono gestiti con unique_ptr e un distruttore specifico.",
+      "nosql": "$base = 'C:\\msys64\\ucrt64'\n$env:Path=\"$base\\bin;$env:Path\"\ncmake -S cpp -B build -G Ninja \"-DCMAKE_PREFIX_PATH=$qt;$base\" -DCON_NOSQL=ON -DCMAKE_BUILD_TYPE=Release\ncmake --build build --target documenti"
+    }
+  },
+  "motori": {
+    "sqlite": {
+      "titolo": "SQLite",
+      "prerequisiti": "File locale, nessun servizio. Il primo avvio crea un database nuovo se il file non esiste.",
+      "variabili": "$env:ATLANTE_FILE = Join-Path $PWD 'dati-locali.sqlite'",
+      "errore": "Se compare database is locked termina la transazione che blocca la scrittura. Controlla anche i permessi sulla cartella che contiene i file WAL e SHM.",
+      "nota": "Il nome del file è il database. Le chiavi esterne vanno attivate su ogni connessione. Il laboratorio usa WAL e un indice FTS5 indipendente.",
+      "prepara": "Lancia il client. Se il file non esiste il programma crea le tabelle e ripete le verifiche di concorrenza. Riusa la stessa variabile per ritrovare gli articoli."
+    },
+    "pg": {
+      "titolo": "PostgreSQL",
+      "prerequisiti": "PostgreSQL 18 locale. Crea un database vuoto e un ruolo dedicato proprietario dello schema di prova. Il client psql deve essere nel PATH.",
+      "variabili": "$env:ATLANTE_PORTA='5432'\n$env:ATLANTE_DB='lab_inventario'\n$env:ATLANTE_UTENTE='lab_app'\n$env:ATLANTE_PASSWORD=[Net.NetworkCredential]::new('',(Read-Host 'Password del ruolo di prova' -AsSecureString)).Password",
+      "errore": "Se appare 28P01 verifica ruolo e password. Con 42501 controlla i privilegi sul database e sullo schema. Non assegnare privilegi di amministratore all’applicazione.",
+      "nota": "Le query usano placeholder nativi. Per un server remoto imposta TLS con verifica del certificato. Il campione SQL crea gli oggetti nello schema public vuoto.",
+      "prepara": "In psql come amministratore del solo laboratorio crea il ruolo con CREATE ROLE lab_app LOGIN, imposta la password con \\password lab_app e crea il database con CREATE DATABASE lab_inventario OWNER lab_app. È sufficiente un database nuovo per il campione."
+    },
+    "mysql": {
+      "titolo": "MySQL",
+      "prerequisiti": "MySQL 8.0 con InnoDB e utf8mb4, database lab_inventario e utente lab_app autorizzato soltanto su questo database.",
+      "variabili": "$env:ATLANTE_PORTA='3306'\n$env:ATLANTE_DB='lab_inventario'\n$env:ATLANTE_UTENTE='lab_app'\n$env:ATLANTE_PASSWORD=[Net.NetworkCredential]::new('',(Read-Host 'Password MySQL di prova' -AsSecureString)).Password",
+      "errore": "L’errore 1045 richiede di verificare anche la parte host dell’account. Per QMYSQL controlla plugin sqldrivers e libmysql.dll. Il codice 1062 segnala un duplicato.",
+      "nota": "Il campione usa InnoDB. Alcune istruzioni DDL producono un commit implicito. Esegui lo schema fuori dal lotto di dati e leggi rowcount prima di nextset.",
+      "prepara": "Nella console MySQL prepara un database lab_inventario con utf8mb4 e un utente locale lab_app. Concedi i soli privilegi per tabelle, indici, viste, routine e dati del campione. Vedi gli esempi nel LEGGIMI."
+    },
+    "sqlserver": {
+      "titolo": "SQL Server",
+      "prerequisiti": "Windows, SQL Server 2025 LocalDB 17 e ODBC Driver 17 x64. Crea una nuova istanza esclusiva per il laboratorio. Il campione usa tempdb.",
+      "variabili": "$env:ATLANTE_ISTANZA='lab_inventario'\nsqllocaldb create lab_inventario 17.0\nsqllocaldb start lab_inventario",
+      "errore": "Se la connessione non parte esegui sqllocaldb info lab_inventario. Verifica utente Windows e driver. I codici 2601 e 2627 segnalano duplicati.",
+      "nota": "Le tabelle di tempdb scompaiono al riavvio del motore. Mantieni l’istanza attiva durante le prove. TrustServerCertificate è limitato a questo esempio LocalDB.",
+      "prepara": "Usa una nuova istanza, una volta sola. Per le letture successive conserva ATLANTE_ISTANZA senza ripetere create e start. Se riavvii il motore rigenera tempdb."
+    },
+    "mongo": {
+      "titolo": "MongoDB",
+      "prerequisiti": "Server MongoDB 8 locale di prova, con database nuovo. Il collaudo usa un processo mongod isolato. Se usi Docker puoi avviare il campione seguente.",
+      "variabili": "docker run --rm -d --name lab-inventario-mongo -p 127.0.0.1:58427:27017 mongo:8.0\n$env:ATLANTE_PORTA='58427'\n$env:ATLANTE_DB='lab_inventario'",
+      "errore": "Con ServerSelectionTimeout controlla la porta e l’avvio di mongod. Una chiave numerica e la corrispondente stringa non sono intercambiabili. Il duplicato ha codice 11000.",
+      "nota": "Il documento usa _id numerico. La chiave normalizzata va aggiornata insieme al nome. L’operazione condizionata modifica un singolo documento e non richiede un replica set.",
+      "prepara": "Attendi che il server risponda a docker exec lab-inventario-mongo mongosh --quiet --eval 'db.runCommand({ping:1})'. Lo script crea la raccolta con validatore e indici."
+    },
+    "redis": {
+      "titolo": "Redis",
+      "prerequisiti": "Redis 8 con Search, in una istanza locale nuova senza dati, dedicata al laboratorio. Non riutilizzare cache o server condivisi.",
+      "variabili": "docker run --rm -d --name lab-inventario-redis -p 127.0.0.1:58428:6379 redis:8.4-alpine\n$env:ATLANTE_PORTA='58428'",
+      "errore": "Se FT.CREATE non è riconosciuto controlla i moduli della distribuzione Redis. Se HGET restituisce nil verifica database, prefisso e campione.",
+      "nota": "Il laboratorio usa hash, sorted set, indici Search e stream. Le operazioni multiple vanno mantenute coerenti. MULTI non esegue il rollback degli errori di esecuzione.",
+      "prepara": "Attendi che il container risponda con PONG a docker exec lab-inventario-redis redis-cli ping. Lo script crea gli hash, le chiavi ausiliarie e l’indice con prefisso atlante."
+    },
+    "supabase": {
+      "titolo": "Supabase",
+      "prerequisiti": "Solo stack locale isolato con API 58421, Auth, Storage, Realtime e funzioni. Leggi la sezione Supabase prima di eseguire il comando. Il progetto di prova usa utenti sintetici.",
+      "variabili": "$stato=supabase status -o json 2>$null | ConvertFrom-Json\nif ($stato.API_URL -ne 'http://127.0.0.1:58421') {throw 'Progetto inatteso'}\n$env:ATLANTE_PUBBLICA=$stato.PUBLISHABLE_KEY\nRemove-Variable stato",
+      "errore": "Con 401 verifica la sessione. Con 403 controlla grant e policy. Una lista vuota può indicare che RLS non rende visibile la riga. Non aggirare il problema passando al ruolo di servizio.",
+      "nota": "Il lanciatore ottiene un token per un nuovo utente sintetico. Le richieste REST usano la chiave pubblicabile e il token utente. Non inviare chiavi segrete o di servizio al browser.",
+      "prepara": "Servono un ambiente di prova già isolato, lo schema cloud/crea.sql, la funzione di prefisso e la funzione Edge. Leggi la guida prima di avviare lo stack. Il lanciatore crea una nuova sessione a ogni avvio."
+    }
+  },
+  "driver": {
+    "py": [
+      "sqlite3",
+      "psycopg",
+      "mysql.connector",
+      "pyodbc",
+      "pymongo",
+      "redis",
+      "httpx"
+    ],
+    "js": [
+      "node:sqlite",
+      "pg",
+      "mysql2/promise",
+      "msnodesqlv8",
+      "mongodb",
+      "redis",
+      "fetch"
+    ],
+    "ts": [
+      "node:sqlite",
+      "pg",
+      "mysql2/promise",
+      "msnodesqlv8",
+      "mongodb",
+      "redis",
+      "fetch"
+    ],
+    "cs": [
+      "Microsoft.Data.Sqlite",
+      "Npgsql",
+      "MySqlConnector",
+      "Microsoft.Data.SqlClient",
+      "MongoDB.Driver",
+      "StackExchange.Redis",
+      "HttpClient"
+    ],
+    "rust": [
+      "SQLx SQLite",
+      "SQLx Postgres",
+      "SQLx MySQL",
+      "odbc-api",
+      "mongodb",
+      "redis",
+      "reqwest"
+    ],
+    "cpp": [
+      "Qt SQL QSQLITE",
+      "Qt SQL QPSQL",
+      "Qt SQL QMYSQL",
+      "Qt SQL QODBC",
+      "libmongoc",
+      "hiredis",
+      "Qt Network"
+    ]
+  },
+  "backend": {
+    "fastapi": {
+      "titolo": "FastAPI",
+      "lingua": "py",
+      "porta": 58530,
+      "comando": ".\\.venv\\Scripts\\python.exe python/server.py",
+      "nota": "Consente lettura, inserimento e ricerca per prefisso. Tutte le operazioni richiedono X-Laboratorio. La sessione Supabase del processo rappresenta un solo utente di prova."
+    },
+    "node": {
+      "titolo": "Node + TypeScript",
+      "lingua": "ts",
+      "porta": 58531,
+      "comando": "node client/server.ts",
+      "nota": "Il client TypeScript esporta la funzione leggi senza eseguirla all’importazione. Il server accetta una GET per codice senza credenziali su loopback."
+    },
+    "aspnet": {
+      "titolo": "ASP.NET Core",
+      "lingua": "cs",
+      "porta": 58532,
+      "comando": "dotnet csharp/bin/Release/net10.0/Inventario.dll --api",
+      "nota": "La Minimal API verifica il codice nel percorso e restituisce 404 per una chiave assente. Solo lettura locale, senza autenticazione."
+    },
+    "axum": {
+      "titolo": "Axum",
+      "lingua": "rust",
+      "porta": 58533,
+      "comando": ".\\rust\\target\\debug\\atlante-dati.exe --api",
+      "nota": "Il router riceve un i32 ed esegue la stessa funzione del programma da terminale. Le rotte di questo esempio sono di sola lettura su loopback."
+    }
+  }
+}

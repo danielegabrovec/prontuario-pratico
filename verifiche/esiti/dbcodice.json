@@ -3976,5 +3976,859 @@
     "strumento": "Go 1.27.4",
     "adattatore": "go/2",
     "quando": "2026-12-05"
+  },
+  "dbcodice.mag-connessione": {
+    "impronta": "203a46c6d33f2b641b6406b45f0dca011f36e23f39f6dd8713d909ecfd36c966",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-tabella": {
+    "impronta": "1f2df95695b18c12aef44cea5cb4a86df268c34a76d15028406719762ee63812",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-riga": {
+    "impronta": "c6d6952bb3296f26deb7767af0c179cd8953d145804370d51e6c2b2fe4a9293f",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-lettura": {
+    "impronta": "2d98f647b4fe241d717aa8c99dea8847d726569bb2d3f6653eee73625667d673",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-facoltativo": {
+    "impronta": "238ade82661206fd855cf20056dcde8b0dd2a1d463418ec761989f27724e0eeb",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-inserisci": {
+    "impronta": "77e96641646728963d4c4ce71a44182ea8eced5cf109acc058f116fba1c60e9d",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-modifica": {
+    "impronta": "b1f29dc840737597b7622462ebcf979b691fd7352b1b10197ecbbcf6ada368ff",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-elimina": {
+    "impronta": "4772f1a00883a9992f7ef8c6dbddd09677e7b5e71d3041cca7ed765f0d26ae66",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-scorta": {
+    "impronta": "62dcca24f6452cda501aabac16caf837d30b4add0dfbfc856095708877514d18",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.mag-transazione": {
+    "impronta": "5f16dc9f036911995871d668c2d32fb2e6a1d7682d356ff563938617f4357ba2",
+    "stato": "compilato",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-sqlite": {
+    "impronta": "7d1617649c93f3adb3844946a99c7a00656293ba3f56fb7c9aad6f5cb1e1e127",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-sqlite": {
+    "impronta": "7a45f432b46a428679b0e53e583ed5232cf9a84694abf287c4aefe59bbe719cd",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-sqlite": {
+    "impronta": "0f71a25407986c862384f3ff89e96f24d39e0f45cf74e6e24028f44f5b744a21",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-sqlite": {
+    "impronta": "62f7edfb5e226f9b6c0264ccc2d53fc7849e38b6812e2326d2a1379aee0edf79",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-sqlite": {
+    "impronta": "b478da8c316d8f5d73a70b3b290c6bb6fd3b7151407bf8a462f6535f2d6b64de",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-sqlite": {
+    "impronta": "009e659d4f27fe9fd80d674c66412224327f1e7e09589f15b21dbfe9ae24ebb9",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-pg": {
+    "impronta": "565dfd4c7c0cceae4d66f37d1a159e3cef3d58c74f9f8fb210c16a2d22c4f1e4",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-pg": {
+    "impronta": "c1da998c14e900c2b3682462077a4275e337512c96656c3bca241cb5650be9d8",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-pg": {
+    "impronta": "760f468f3e5fdcf830e6bdaa69fcd840e6c955513218a48bfc2d7365f81b0c9c",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-pg": {
+    "impronta": "3d39294a4bac4b216ed85986b8756d7e10197f2a7d81efa8344ee3279034c891",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-pg": {
+    "impronta": "1d0edab6f3a7d5f0f8f3939e156db997501382a8b7fef323076d225728783b2e",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-pg": {
+    "impronta": "0493ae60a15065963a0c89097a8d6e57007d5467bd3449b03272bb3aadc7c2f2",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-mysql": {
+    "impronta": "79417ab972d87d0d01b7f5f4fddb933c7b27e69ee74ab4a57e98740b27d845e2",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-mysql": {
+    "impronta": "f0fd4c42872b898d0aeed374f718f316faf0f59e086f84990fad10b3c6871135",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-mysql": {
+    "impronta": "d86cbd7d2c7266b2410f5f5b5cf71da830aafd9b405d02f1474837681b39d6c9",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-mysql": {
+    "impronta": "b7eed6720a409e63292abf69bf64b8b8d358568da3c1021720c41324c66b746d",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-mysql": {
+    "impronta": "2b7be6138fc364344b277b5424304dc17d754dd756ce3fd684a4296ae49165e6",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-mysql": {
+    "impronta": "0493ae60a15065963a0c89097a8d6e57007d5467bd3449b03272bb3aadc7c2f2",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-sqlserver": {
+    "impronta": "969f27008039dc14e2a88ce8c8dc60d1f448bb1677f6e56317c67fd9efcb6d18",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-sqlserver": {
+    "impronta": "7b4c4e6d977eb8515e7a8dbaa8d069ce316082dcc8c853ce0ea13901b99e8da9",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-sqlserver": {
+    "impronta": "5c1c5024f37e45d66769df2c758756104e23fa8ba037570a732685e1a73394c4",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-sqlserver": {
+    "impronta": "d633e45f83cb1804c98af7ad1b4d7a26e7a4fa8ca00bc99e35575894815f564e",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-sqlserver": {
+    "impronta": "9200fc7f8ed3d63793d818d9ea7a560dceda1245098e786e86af2649e8777fc1",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-sqlserver": {
+    "impronta": "8e9d2b7df295fe59bcce7b5c1dd87e7fc0759261c64ca56cfcc54cbd7c4bda9e",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-mongo": {
+    "impronta": "303553e7808c2927be87cc1bf0405554c6effc4cd5abff08ac7ea1520828578e",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-mongo": {
+    "impronta": "b2f559a53a437a4b538bd2d4d652ae1316b66a8e9a8681badf24a39f8396e50d",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-mongo": {
+    "impronta": "e6680895f60605c6091e5da005c4e24a2ee413b2c58b662129a823dbf51869cc",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-mongo": {
+    "impronta": "f71c2e792634536754c78301716b453e4d459e936b847de66fcf88900b18ca1a",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-mongo": {
+    "impronta": "54903aa474661894d5cb14cc907491cd3c20ec06e9f2611895e475eb11aae813",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-mongo": {
+    "impronta": "a4025f74903cba3b2e24fcc69065eb46306c6bca2cfb81208de7ee4a9560feed",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-redis": {
+    "impronta": "43b18d555836a402e267a0e37805ad2039659bfecabb973cbd3b30aa18fbca42",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-redis": {
+    "impronta": "ebeb9b9cce2312e3c16c99970ec5c9c1593a113c732f09523d2b95e74e26135f",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-redis": {
+    "impronta": "f6e2bc8d58f27b8ace1fc8a357b514f63caf3caf87288ee273229c8b20120870",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-redis": {
+    "impronta": "2807ec87782ff51bfac8730f8e90926262750e1e60cec9aa26536751e88d6f11",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-redis": {
+    "impronta": "d6498c79e5d6022d187646e4be5af15a2c4145bbebdbe011d9f44f26a9eca2e4",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-redis": {
+    "impronta": "578da9d1311907c948e48c798ed847384edd2052e478d65db19cfa4ae82b5162",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-py-supabase": {
+    "impronta": "5179eb8771c7440b0d0599c6e1230d478a2f906f8967475e5c3812089922d841",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-js-supabase": {
+    "impronta": "c0deda05c2d18a1df94533e1e71fbcf4172ac842eb636e07162b3189e0a581ad",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-ts-supabase": {
+    "impronta": "b79ee9f469b183721f7132bcd1029779b993f341b62d0b50c1075b18ae99e36f",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cs-supabase": {
+    "impronta": "7a96b556275c1d40fb20f40f681af5d673268465139f60eaad4b879e68ef54d7",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rust-supabase": {
+    "impronta": "7b6a32c6a5e6bb4cb18a9dbc64781ab09d38acde41375e6c83775679efed8ffa",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-cpp-supabase": {
+    "impronta": "70151972cd9ad0b22f15ea463d3826d4ed3801305d5b2eb4245b1dd79a29bd8b",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-contesto": {
+    "impronta": "314be6129344f0909f1881c2c2b45d8e9823e7b1d5554e305ad2ddb602dbb655",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-parametri": {
+    "impronta": "5a7aaa264dd3ea0c93edc35c4cb3dcaaa9aacd45bf89d18b9f2b13be22cf85c4",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-sql": {
+    "impronta": "6f7ff349718874b9456f8536ecc88768644b3bf2a132e4e33d156d2659d48a94",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-chiave": {
+    "impronta": "9f13ef2e3c4c2f77ce9b6c3f4ea03742f73f74ada3e85204afd543dc81856f9d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-modello": {
+    "impronta": "c97b5273f40da2d36cc40af050df0fbbc5fd17f311889b968b8433246b2148f4",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-middleware": {
+    "impronta": "b475de52da166788e0aa5d5811cd42591ec6373622b5783ded93411783906070",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-lettura": {
+    "impronta": "6ba2924b9483a7e00e723e7ac4673cb27f59a939e85bf1df51b11978db8e9cde",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-prefisso": {
+    "impronta": "84c7acc94b5c6b7eb9201688f051ac05c11aa6d77519792361a4abf2c59e29ca",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-crea": {
+    "impronta": "104e5bdc328df8ac4687494c20767175bcea628bb23ed406daee09c03936dd24",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-scrivi": {
+    "impronta": "e74b3bc600aa95e8c0161d466799fb27b8448beb45a7193f88fe62a64f7cadca",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-duplicato": {
+    "impronta": "793677e900b2a83b49f79ede765708caa5baa0295101f3a4401c981e60bac06c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-salvaredis": {
+    "impronta": "624d4e52c1de2692848575a82ee6eb99f3dd15a7e6866eef7366a68b37db3d53",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-salvamongo": {
+    "impronta": "dd428917e9aee1c934d69b65937b3a971fa761000f539cf6bae2c0451177a12d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-salvasupa": {
+    "impronta": "75a98fca717af881ca9ead28a7c992006cb483a3d58a1a0d9d2851f09a8c68e1",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-escape": {
+    "impronta": "7cde6284e173395b1c3df812073622a7e860a33b0c5651ab012919b80fec5793",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-altri": {
+    "impronta": "04c2f381a0dd684c202454e122d7d66f9782258ea68fe6249ba6fcd1359594ee",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-node": {
+    "impronta": "ae751254051563effdb87b10059014d83047f933d75a9cb27a1ef89a604e7c2b",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-aspnet": {
+    "impronta": "c4e3d23728853930ecdc69ce8db821e0b9acf3e2be81ead3634f941819b5e9db",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-axum": {
+    "impronta": "d38f56fb34833889140dcb720c7bfe0174d5b7277a83e5021d4276dc633268b4",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-risposta": {
+    "impronta": "cf9f068de1586fe2582ef36dd3bb4f2f74fd72c1a90fedc106a0ce9c6ec08aa9",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-verifica": {
+    "impronta": "bc80bf2d2932f506b03a0f312d140f653bd4ccd0ff13799badd07bfcec807340",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-gara": {
+    "impronta": "f9bdd1e2bd0eb7b601ccac817286583aac602db98829848f4a5987c353d7fc7d",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-rollback": {
+    "impronta": "08797afcb15fbf3cb185af4e08bbe8fe22ebeb2c278ac3757b7556cf8a678985",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-pyside": {
+    "impronta": "30137447eb8116e830fb5b0f55597b409b1f8f1716615a847a5e6f5ea35c1434",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-richiesta": {
+    "impronta": "a62f22aeecb2c41c436679b46ea52fdeda971c7f0e71ff8f4a697309a504caed",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-mostra": {
+    "impronta": "55683a21a8f8bc7cbccd3a369c22cea140294e6ad3ca20e093042cfdfb20d055",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.arch-invio": {
+    "impronta": "df97b0419e0452197a4f424c730af0e69e941eb417de42b9ee48cb06cae6d105",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-jscrea": {
+    "impronta": "3dba3e0128f46d2d97ca84a8b656a85cabba389854bf2317df28c90015330cd6",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-jscambia": {
+    "impronta": "fb46426123995a4636bbf53adf965462136f6caf9145c4eed91718dad7f6803f",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-jsannulla": {
+    "impronta": "a98b04ef2a467a4eff00a3c1100f109f4b612a1073d39b2c10c8846e31c683fb",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-jselimina": {
+    "impronta": "83dadea1ce247f320d0f752399ca5051ecaba9921ba372fbb029206a016f5c45",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-tsleggi": {
+    "impronta": "cc140fa397ed08ea50633fff55c7e586f4e1fb08ad1752259773b312821ba656",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-tsscrivi": {
+    "impronta": "863bb41deb6c34fde725e07d09a4da1cfe81887c0c14c10620ffc90edee4b4b7",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-qtparametri": {
+    "impronta": "2f3822d6751f882ef463cd312ad9aa3a8ae56a6d7b6fa44dd426bb5b83e8f75c",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-qtcrea": {
+    "impronta": "283158cce9dc5afd2e98ab19ca4bac3fcf98486217b31cdc6a9e86b90023de32",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-qtrollback": {
+    "impronta": "4a08337a2c9ae5bae3c0cd7e0122b9ad1f07a58da2f3e9efbeb227866e9a7686",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-qtclient": {
+    "impronta": "2e7c2538126cf9d43f9b92736d00857fa0231c3280fc859225b6e5a21b3e0638",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-qthttp": {
+    "impronta": "fd4ebff7b76db37c1c996ca1cc0cda50b5fd86b27d48a82d81511c8db03e2f50",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-qtsupa": {
+    "impronta": "09850efa45b9becae38e6f29a913229b4143bee28417952f2cda3c83ae3be39e",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-cppredis": {
+    "impronta": "f8738137f096a0b97704a977841e24d5eeea22e6742b060acd60889162e79279",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-cppmongo": {
+    "impronta": "33c80840d8526dda03ef68383a40c16ebff8c413ba8e7900cb292f055d6e693a",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-cppmongocambia": {
+    "impronta": "783477a087623cdc4e648accc75319b2db3fe1ada0814a1677a148c8a03507bb",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-client": {
+    "impronta": "4c226e9a7a921a79a858629c93fc87b0be6197e7435e595d401e00a4161cb6e8",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-dati": {
+    "impronta": "f9ad3f238977aa8d6c290c8c0eb31b74ce4b7d389f0a72ef9871adb3f28c026c",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-ricerca": {
+    "impronta": "df340573148305a9b73ecf137ba35f8b69d91cc96d337661ec122973d6ef5271",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-gara": {
+    "impronta": "00e704944e321cef28ffecf613ed82c8acaba0360b6989e08217fc9070be0b97",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-riuso": {
+    "impronta": "02b24f7009a5bafb5ec0e88166068214322f3fb4e06edbfbbf206ef926bd91e4",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-interoperabile": {
+    "impronta": "22bf38e5d6e410741a6cc62c78b5991b6178a2a95e41902a4dd1d18931c35433",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-percorso": {
+    "impronta": "761ab54dccfa6cc7e7523a9672e0f8545f8c3489baf6be3bd3b2adba68ff4827",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-pg": {
+    "impronta": "91e331d96e9474b14291e21231bfddd2e2e0656b076996f3ca3e550b6166fce1",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-mysql": {
+    "impronta": "d27694f2d108bcccca82482a87e9055b2797e2c081584b5903201ae74ff0d64f",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-sqlserver": {
+    "impronta": "2eb81840926f1c7c9dcd1ba58d2e1fd0da46734f183742b89c2937dd2070b4a1",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-rustriga": {
+    "impronta": "09b8f8be2318afa13c2f2009a29625d49c6c6c5817a7112a95c9b7950c69b543",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-rustcomando": {
+    "impronta": "7f2aaad43ce61fdfe56c772ccdf30008a97cece52d738e0141b76edc87de4f1e",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-csparametri": {
+    "impronta": "f12ce41499a7259a5880e95df49ed5b347a5f0180e367de6c6c2a37fcb5604a0",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.crud-cschiusura": {
+    "impronta": "5fe95685edad3cfdcf261b329e1044d7b06d09de73edf7eeeb0c99e852d64f0b",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-origine": {
+    "impronta": "a2b3ea93af6cb1349b94065006512d1689bc3d6202459dd1b521efb06616ba69",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-lettura": {
+    "impronta": "825e8a1f83b0bca22433ed2dbbd5b0eec13d3f94b215cbcffeea9a87d5f485d3",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-versione": {
+    "impronta": "6263c3e63f929836adbdd14d3c8226dab18e5c88fdeeb21aa8d59bf4bf8c4ffa",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-configura": {
+    "impronta": "1efd1c0c5302db8956eab704a2458bfaeb6ce9e82bada86808d9c3fbea05e6c7",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-invia": {
+    "impronta": "d237622abda9b5a9ae353115f72a39e324ce496bdaf5ff959cdf42f549500876",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-pagine": {
+    "impronta": "82b7d7d6db6de4f958840e38240bd57c6f8ab0bb3d4f72bc56a45f549433f37d",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-provider": {
+    "impronta": "a68b9ee800bdd500db11e3ede8555476a0534107c4fe711dcd4fb9c2be1c0807",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "dbcodice.scorte-conflitto": {
+    "impronta": "74581fcb6dd7c232f89ae3c840004cd4165f75c3d4ec10e746c25989f1594979",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

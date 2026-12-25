@@ -425,5 +425,173 @@
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
+  },
+  "supabase.arch-crea": {
+    "impronta": "51a9757c4353f93ae351ce222e684be0839eb410a423f54e91ab675ff01db9c9",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-grant": {
+    "impronta": "c26c13c8e89b623e59ca854fec293ab57f8341a348d2af9716217c9cb608cce3",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-rls": {
+    "impronta": "284351f5b04c7aaeb4d27f1639e9d45c6be164c93ed1ba0e171ffa917636237c",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-indice": {
+    "impronta": "cdc9c381cf360d2fe3a8686f9a337623e6fc4e04f91cdf5bd873781f55d60cb0",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-preleva": {
+    "impronta": "407f6453c2a4c4c4d2274bc9015494551c15138361e1e66277d3b4365aedf9f8",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-totale": {
+    "impronta": "eba7cd689eb8255092d07aa2295b6d6d6cf7909b7fe5d37c6ad8836bb51a2081",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-permessi": {
+    "impronta": "2b46a0c93d704685b941310219336bb9f474e94ff59b11a4cbd9675ee3287500",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-prefisso": {
+    "impronta": "c85e45e680557237d3e8aef5a3b004f474ce43833ad2bdcf706018d0b4261c54",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-bucket": {
+    "impronta": "6f0e666079dfc7cb1ef42dfb9931057fb0cd8653c22265f46ce0af084de151b7",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-cartelle": {
+    "impronta": "91b60ec4a713466c0a81f53ea0225cd33ab168708e0eaeac19c9d306a9413db2",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-client": {
+    "impronta": "eaae56dfb218eb52b9f9872f9bfcb8f751cb46de85bc60f583cd729f668a4729",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-sessione": {
+    "impronta": "56c16b077e002d22bb7fa22e3a82e2cb319007a220b6d7c0097ec1f4386ee701",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-cerca": {
+    "impronta": "0886eff9bc38c5e4a67e5a97bd8a672ff47dee21005a9578ae7410b0e2c2ce29",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-isolamento": {
+    "impronta": "5ec40da55d4953f4648dfbe44a0ccef150acb7ea07b1caf858bbaa6469e96d4f",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-realtime": {
+    "impronta": "bc84baa4520d4e30fca81d23baed56c8bf5adcaa834aae1ae1ddff4e4ffed8ce",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-eventi": {
+    "impronta": "6ea87f5fb3241e3f05a5d1d08f0b0d0be48082b548fdfded8ed4973c90d99633",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-storage": {
+    "impronta": "603ce5e0167ef109e05bcfa0c1a49db103099dd44fe6a09ba1ca8fa3028047f9",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-funzione": {
+    "impronta": "660eb5b5e5eb30eac0a8a81f176b0ea31d84b22cbee07184b188f5e88c205802",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-rpc": {
+    "impronta": "c593bd5697007a82fd153c2225a5f8a6e09cf9e28d06dec1d34dc88151c85e71",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-invoca": {
+    "impronta": "e4654cc43981a09025a54f96f94aa64cf503ebbed03649bd191c858637773267",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.arch-chiudi": {
+    "impronta": "415c3fbe01d55fd59e3a67f6005322d131717ec6b42c476fee6ec72094371aa3",
+    "stato": "eseguito",
+    "strumento": "Atlante dati · motori e backend locali",
+    "adattatore": "laboratorioDati/1-e049210122492c4580a1",
+    "quando": "2026-12-25"
+  },
+  "supabase.crud-ruoli": {
+    "impronta": "5f8a4e5dae1d26602da3dae25f940c3462a897f9fc010607d418d5d6b2f46139",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "supabase.crud-proprietario": {
+    "impronta": "c0ac6d2bca92e03e91f814f11b665ac7f31a46ea96f4cedb182a58801a6c39d3",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
+  },
+  "supabase.crud-policy": {
+    "impronta": "603fa3e191801e7928fe37ea80d8999139761ed28093c424d48a4b66afdd5357",
+    "stato": "eseguito",
+    "strumento": "CRUD · prova integrata su motori temporanei e sorgenti verificati",
+    "adattatore": "avanzati/1-920d39b6c5448e578e14",
+    "quando": "2026-12-25"
   }
 }

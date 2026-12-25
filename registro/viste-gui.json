@@ -1,0 +1,34 @@
+{
+  "nomi": {
+    "tkinter": "Tkinter",
+    "pyside": "PySide6 Widgets",
+    "qml": "PySide6 QML",
+    "qt": "C++ Qt Widgets",
+    "quick": "C++ Qt Quick",
+    "gpui": "GPUI",
+    "slint": "Slint",
+    "egui": "egui",
+    "iced": "iced",
+    "wpf": "WPF",
+    "avalonia": "Avalonia",
+    "winui": "WinUI 3",
+    "maui": ".NET MAUI",
+    "electron": "Electron",
+    "tauri": "Tauri"
+  },
+  "passi": {
+    "avvio": "Aprire la finestra",
+    "cerca": "Cercare un prodotto",
+    "elenco": "Selezionare una riga",
+    "editor": "Modificare i campi",
+    "azioni": "Salvare o annullare",
+    "attesa": "Gestire l’attesa",
+    "test": "Verificare il risultato"
+  },
+  "comuni": {
+    "dbcodice": "SQLite e backend HTTP",
+    "py": "Regole e sessione",
+    "cs": "Modello condiviso .NET",
+    "rust": "Ponte fra Rust e Python"
+  }
+}

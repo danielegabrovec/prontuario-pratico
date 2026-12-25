@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Ricerca</class>
+ <widget class="QWidget" name="Ricerca">
+  <property name="windowTitle"><string>Atlante dati · Ricerca</string></property>
+  <layout class="QVBoxLayout" name="layout">
+   <item><widget class="QLabel" name="titolo">
+    <property name="text"><string>Magazzino · Cerca per nome</string></property>
+   </widget></item>
+   <item><widget class="QLineEdit" name="testo">
+    <property name="accessibleName"><string>Prefisso del prodotto</string></property>
+    <property name="placeholderText"><string>Scrivi PEN e premi Invio</string></property>
+    <property name="maxLength"><number>80</number></property>
+   </widget></item>
+   <item><widget class="QPushButton" name="cerca">
+    <property name="text"><string>Cerca</string></property>
+   </widget></item>
+   <item><widget class="QListWidget" name="elenco">
+    <property name="accessibleName"><string>Risultati</string></property>
+   </widget></item>
+   <item><widget class="QLabel" name="esito">
+    <property name="text"><string>Pronto</string></property>
+   </widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -10,7 +10,7 @@ export const NOMI = {
   csharp: 'C#', java: 'Java', go: 'Go', rust: 'Rust', kotlin: 'Kotlin', swift: 'Swift', php: 'PHP', dart: 'Dart', sql: 'SQL',
   bash: 'Bash', powershell: 'PowerShell', cmd: 'Prompt dei comandi', json: 'JSON', yaml: 'YAML', toml: 'TOML', xml: 'XML',
   ini: 'INI', cmake: 'CMake', make: 'Make', dockerfile: 'Dockerfile', http: 'HTTP', redis: 'Redis', mongo: 'MongoDB',
-  cypher: 'Cypher', cuda: 'CUDA', markdown: 'Markdown', text: 'Testo',
+  slint:'Slint', qml: 'QML', cypher: 'Cypher', cuda: 'CUDA', markdown: 'Markdown', text: 'Testo',
 }
 const ALIAS = {
   py: 'python', mjs: 'js', cjs: 'js', node: 'js', javascript: 'js', typescript: 'ts', 'c++': 'cpp', cs: 'csharp', 'c#': 'csharp',
@@ -320,6 +320,18 @@ const LINGUE = {
   html: {
     regole: [['com', /<!--[\s\S]*?(?:-->|$)/y], ['key', /<!doctype[^>]*>/iy], ['tag', /<\/?[\w:-]+|\/?>/y], ['att', /[\w:@.-]+(?==)/y], ['str', /"[^"]*"?|'[^']*'?/y]],
     id: /[^<>"'=\s]+/y,
+  },
+  slint: {
+    regole: [['com', C_RIGA], ['com', C_BLOCCO], ['str', /"(?:[^"\\\n]|\\.)*"?/y],
+      ['num', /#[0-9a-fA-F]{3,8}\b/y], ['num', NUMERO], ['att', /[a-z][\w-]*(?=\s*:)/y], ['tag', /[A-Z]\w*/y]],
+    key: insieme('import export component inherits from in out in-out property callback function public private for if changed animate'),
+    val: insieme('true false self root parent'),
+  },
+  qml: {
+    regole: [['com', C_RIGA], ['com', C_BLOCCO], ['str', /"(?:[^"\\\n]|\\.)*"?|'(?:[^'\\\n]|\\.)*'?/y],
+      ['num', NUMERO], ['att', /[a-z][\w.]*\s*(?=:)/y], ['tag', /[A-Z]\w*/y]],
+    key: insieme('import property signal function required readonly component id as alias var string int real bool'),
+    val: insieme('true false null undefined parent'),
   },
   xml: {
     regole: [['key', /<\?[\s\S]*?(?:\?>|$)/y], ['com', /<!--[\s\S]*?(?:-->|$)/y], ['str', /<!\[CDATA\[[\s\S]*?(?:\]\]>|$)/y], ['key', /<!\w+[^>]*>/y],

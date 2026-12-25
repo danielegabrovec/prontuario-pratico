@@ -7,7 +7,7 @@ intro: Solo il necessario per riconoscere il percorso alternativo ai widget: mot
 ## Avviare un’app QML da C++ {#qml-motore}
 sintassi: QQmlApplicationEngine engine; engine.loadFromModule(uri, tipo)
 cosa: Con QML la finestra è descritta in un file `.qml`. In C++ restano `QGuiApplication` (non `QApplication`) e un `QQmlApplicationEngine` che carica il tipo principale del modulo.
-cerca: QQmlApplicationEngine loadFromModule QGuiApplication Qt Quick QML avvio main interfaccia dichiarativa
+cerca: C++ Qt6 QQmlApplicationEngine loadFromModule QGuiApplication Qt Quick QML avvio main interfaccia dichiarativa
 livello: medio
 prova: fermo
 vedi: qt.qml-modulo-cmake

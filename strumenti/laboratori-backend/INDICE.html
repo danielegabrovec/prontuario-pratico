@@ -1,0 +1,1165 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Laboratorio Backend · Repository</title>
+  <style>
+  *{box-sizing:border-box}body{margin:0;color:#163552;background:#f2f6fa;font:16px/1.5 system-ui,sans-serif}
+  main,header>div{max-width:1080px;margin:auto;padding:22px clamp(14px,4vw,36px)}
+  header{color:white;background:#14395b;border-bottom:5px solid #148477}header p{margin:0;color:#cae7ff}
+  h1{margin:4px 0;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em}
+  nav,.fonte{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  nav a{color:white}a{color:#14509a;overflow-wrap:anywhere}
+  form{display:grid;grid-template-columns:2fr repeat(3,1fr) auto;align-items:end;gap:10px}
+  label{display:grid;gap:5px;min-width:0;font-weight:600;font-size:.92rem}
+  input,select,button{color:inherit;background:white;border:1px solid #7990a3;border-radius:7px;padding:9px;min-height:42px;width:100%;min-width:0;font:inherit}
+  button{cursor:pointer;background:#006456;color:white;border:0;width:auto;padding-inline:16px}
+  :focus-visible{outline:3px solid #cd6500;outline-offset:3px}
+  details{background:white;border:1px solid #cad7e4;border-radius:10px;margin-bottom:8px;overflow-wrap:anywhere}
+  summary{cursor:pointer;padding:14px}summary span{display:inline-block;width:245px;max-width:92%;color:#006456;font-size:.9rem}
+  details[open]{border-color:#087a70}details[open] summary{border-bottom:1px solid #cad7e4}
+  section{padding:0 20px 20px}pre{padding:16px;border-radius:8px;background:#102e48;color:#f5fbff;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+  .fonte{justify-content:space-between}.esito{background:#e5f6ef;color:#075044;border-left:4px solid #006456;padding:12px}
+  @media(max-width:840px){form{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}summary span{display:block;width:auto}}
+  @media(max-width:420px){form{grid-template-columns:1fr}}
+  </style></head>
+  <body><header><div><p>Prontuario Pratico · Daniele Gabrovec</p>
+  <h1>Laboratorio Backend</h1><nav><a href="LEGGIMI.md">Primo avvio</a><a href="AVVIO.md">Configurazioni</a>
+  <a href="ALGORITMI.md">Indice dei file</a></nav></div></header>
+  <main><form role="search">
+  <label>Cerca nel codice<input id="testo" type="search" placeholder="ETag, cursor, QuerySet…"></label>
+  <label>Sezione<select id="gruppo"><option value="">Tutte</option><option value="confronto">Confronto fra servizi</option><option value="regole">Regole e filtri</option><option value="browser">Client web</option><option value="ponte">Dal browser al servizio</option><option value="prove">Test di integrazione</option></select></label>
+  <label>Servizio o client<select id="db"><option value="">Tutti</option><option value="django">Django</option><option value="flask">Flask</option><option value="spring">Spring Boot</option><option value="laravel">Laravel</option><option value="js">JavaScript</option><option value="node">Node.js</option><option value="http">HTTP</option></select></label>
+  <label>Linguaggio<select id="lingua"><option value="">Tutti</option><option value="Python">Python</option><option value="Java">Java</option><option value="PHP">PHP</option><option value="JavaScript">JavaScript</option></select></label>
+  <button type="reset">Azzera</button></form>
+  <p id="numero" role="status"></p><p>Apri una scheda e copia il frammento. Per eseguirlo usa il file completo su un archivio di prova. I comandi di avvio sono nelle configurazioni.</p>
+  <details id="django.servizi-connessione" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Collegare Django a SQLite</b></summary>
+    <section><p>Specifica il file già creato e un tempo massimo per il blocco.</p><p>IMMEDIATE acquisisce il diritto di scrittura all’apertura della transazione atomica e riduce i conflitti durante il passaggio da lettura a scrittura.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 8–15</a><button type="button">Copia</button></div>
+      <pre><code>settings.configure(
+    DEBUG=False, SECRET_KEY=token_hex(32), ROOT_URLCONF=__name__,
+    ALLOWED_HOSTS=[&quot;127.0.0.1&quot;], INSTALLED_APPS=[], MIDDLEWARE=[],
+    DATABASES={&quot;default&quot;:{&quot;ENGINE&quot;:&quot;django.db.backends.sqlite3&quot;,
+                           &quot;NAME&quot;:archivio(),&quot;OPTIONS&quot;:{&quot;timeout&quot;:5,&quot;transaction_mode&quot;:&quot;IMMEDIATE&quot;}}},
+    DATA_UPLOAD_MAX_MEMORY_SIZE=16384
+)
+django.setup()</code></pre>
+    <a href="#django.servizi-connessione">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-modello" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Mappare una tabella con Django ORM</b></summary>
+    <section><p>Associa il modello alla tabella articoli con la sua chiave primaria.</p><p>managed=False lascia la creazione dello schema al laboratorio e permette le normali operazioni sui record.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 22–32</a><button type="button">Copia</button></div>
+      <pre><code>class Articolo(models.Model):
+    id = models.IntegerField(primary_key=True)
+    nome = models.CharField(max_length=80)
+    pezzi = models.IntegerField()
+    centesimi = models.IntegerField()
+    versione = models.CharField(max_length=32)
+
+    class Meta:
+        app_label = &quot;scorte&quot;
+        db_table = &quot;articoli&quot;
+        managed = False</code></pre>
+    <a href="#django.servizi-modello">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-rotte" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Registrare rotte e applicazione WSGI</b></summary>
+    <section><p>Usa due percorsi, uno per la raccolta e uno per il singolo articolo.</p><p>Il convertitore int passa il codice come intero alla vista.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 83–84</a><button type="button">Copia</button></div>
+      <pre><code>urlpatterns = [path(&quot;articoli&quot;,vista),path(&quot;articoli/&lt;int:codice&gt;&quot;,vista)]
+app = get_wsgi_application()</code></pre>
+    <a href="#django.servizi-rotte">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-accesso" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Controllare X-Laboratorio nella vista Django</b></summary>
+    <section><p>Confronta l’intestazione con la chiave temporanea del processo.</p><p>La stessa funzione viene usata da Flask e rifiuta con 401 sia la chiave assente sia quella errata.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 28–31</a><button type="button">Copia</button></div>
+      <pre><code>def autorizza(headers):
+    chiave = os.environ[&quot;ATLANTE_API_KEY&quot;].encode()
+    if not compare_digest(headers.get(&quot;X-Laboratorio&quot;, &quot;&quot;).encode(), chiave):
+        raise Rifiuto(401)</code></pre>
+    <a href="#django.servizi-accesso">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-filtro" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Filtrare e ordinare con QuerySet</b></summary>
+    <section><p>Restringi le righe per quantità e codice prima di applicare il criterio testuale.</p><p>L’ordine crescente rende il cursore ripetibile a dati invariati.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 35–36</a><button type="button">Copia</button></div>
+      <pre><code>def elenco(minimo,massimo,dopo):
+    return Articolo.objects.filter(id__gt=dopo,pezzi__range=(minimo,massimo)).order_by(&quot;id&quot;).values()</code></pre>
+    <a href="#django.servizi-filtro">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-lettura" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Leggere un articolo per chiave primaria</b></summary>
+    <section><p>Restituisci un dizionario pronto per JSON oppure None.</p><p>Il codice applicativo trasforma l’assenza in 404 senza intercettare errori di connessione.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 39–40</a><button type="button">Copia</button></div>
+      <pre><code>def leggi(codice):
+    return Articolo.objects.filter(pk=codice).values().first()</code></pre>
+    <a href="#django.servizi-lettura">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-creazione" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Inserire e riconoscere una chiave duplicata</b></summary>
+    <section><p>Esegui create nella transazione e intercetta IntegrityError fuori dal blocco.</p><p>Dopo il rollback verifica se il codice esiste prima di rispondere 409.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 43–50</a><button type="button">Copia</button></div>
+      <pre><code>def crea(p):
+    try:
+        with transaction.atomic():
+            Articolo.objects.create(**p)
+    except IntegrityError:
+        if Articolo.objects.filter(pk=p[&quot;id&quot;]).exists():
+            raise Rifiuto(409)
+        raise</code></pre>
+    <a href="#django.servizi-creazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-modifica" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Aggiornare con Django ORM e If-Match</b></summary>
+    <section><p>Usa codice e versione nello stesso filtro SQL.</p><p>Se il conteggio è zero la bozza non è più attuale e il servizio restituisce 412.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 53–57</a><button type="button">Copia</button></div>
+      <pre><code>@transaction.atomic
+def modifica(p,attesa):
+    riga = Articolo.objects.filter(pk=p[&quot;id&quot;],versione=attesa)
+    if riga.update(nome=p[&quot;nome&quot;],pezzi=p[&quot;pezzi&quot;],centesimi=p[&quot;centesimi&quot;],versione=p[&quot;versione&quot;])!=1:
+        raise Rifiuto(412)</code></pre>
+    <a href="#django.servizi-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-elimina" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Cancellare solo la versione letta in Django</b></summary>
+    <section><p>Filtra prima di cancellare e controlla il contatore restituito da delete.</p><p>Il campione non include cancellazioni a cascata che aumenterebbero il totale.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 60–64</a><button type="button">Copia</button></div>
+      <pre><code>@transaction.atomic
+def elimina(codice,attesa):
+    numero,_ = Articolo.objects.filter(pk=codice,versione=attesa).delete()
+    if numero!=1:
+        raise Rifiuto(412)</code></pre>
+    <a href="#django.servizi-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="django.servizi-risposta" data-gruppo="confronto" data-db="django" data-lingua="Python">
+    <summary><span>Django · Python</span><b>Restituire JsonResponse con ETag</b></summary>
+    <section><p>Le liste richiedono safe=False e il singolo prodotto espone una versione fra virgolette.</p><p>Dopo DELETE invia 204 senza corpo e impedisci la memorizzazione della risposta.</p><div class="fonte"><a href="python/servizio_django.py">python/servizio_django.py · 67–80</a><button type="button">Copia</button></div>
+      <pre><code>def vista(request,codice=None):
+    try:
+        request.get_host()
+        stato,dati = operazione(sys.modules[__name__],request.method,codice,request.headers,
+                                request.GET,lambda:request.body)
+        r = HttpResponse(status=204) if dati is None else JsonResponse(dati,safe=isinstance(dati,dict),status=stato)
+        if isinstance(dati,dict):
+            r[&quot;ETag&quot;] = '&quot;'+dati[&quot;versione&quot;]+'&quot;'
+    except Rifiuto as e:
+        r = JsonResponse({&quot;errore&quot;:e.stato},status=e.stato)
+    except Exception:
+        r = JsonResponse({&quot;errore&quot;:503},status=503)
+    r[&quot;Cache-Control&quot;] = &quot;no-store&quot;
+    return r</code></pre>
+    <a href="#django.servizi-risposta">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-connessione" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Configurare Flask, SQLite e SQLAlchemy</b></summary>
+    <section><p>Crea un motore per il processo e registra l’attivazione dei vincoli per ogni nuova connessione.</p><p>URL.create accetta il percorso del file separatamente dalla sintassi dell’URL.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 9–16</a><button type="button">Copia</button></div>
+      <pre><code>app = Flask(__name__,static_folder=None)
+app.config.update(MAX_CONTENT_LENGTH=16384,TRUSTED_HOSTS=[&quot;127.0.0.1&quot;])
+motore = create_engine(URL.create(&quot;sqlite&quot;,database=str(archivio())),connect_args={&quot;timeout&quot;:5})
+
+
+@event.listens_for(motore,&quot;connect&quot;)
+def vincoli(connessione,_):
+    connessione.execute(&quot;PRAGMA foreign_keys=ON&quot;)</code></pre>
+    <a href="#flask.servizi-connessione">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-modello" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Descrivere la tabella con Mapped</b></summary>
+    <section><p>Indica i tipi dei campi e la chiave primaria nel modello.</p><p>Esporta esplicitamente le cinque proprietà pubbliche invece di serializzare lo stato interno della sessione.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 23–32</a><button type="button">Copia</button></div>
+      <pre><code>class Articolo(Base):
+    __tablename__ = &quot;articoli&quot;
+    id: Mapped[int] = mapped_column(primary_key=True)
+    nome: Mapped[str]
+    pezzi: Mapped[int]
+    centesimi: Mapped[int]
+    versione: Mapped[str]
+
+    def dati(self):
+        return {k:getattr(self,k) for k in (&quot;id&quot;,&quot;nome&quot;,&quot;pezzi&quot;,&quot;centesimi&quot;,&quot;versione&quot;)}</code></pre>
+    <a href="#flask.servizi-modello">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-rotte" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Associare metodi e URL in Flask</b></summary>
+    <section><p>La raccolta riceve GET e POST, la risorsa riceve GET, PUT e DELETE.</p><p>Consegna al dominio il metodo, i parametri e una funzione che legge il corpo solo se richiesto.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 77–82</a><button type="button">Copia</button></div>
+      <pre><code>@app.route(&quot;/articoli&quot;,methods=[&quot;GET&quot;,&quot;POST&quot;])
+@app.route(&quot;/articoli/&lt;int:codice&gt;&quot;,methods=[&quot;GET&quot;,&quot;PUT&quot;,&quot;DELETE&quot;])
+def vista(codice=None):
+    try:
+        stato,dati = operazione(sys.modules[__name__],request.method,codice,request.headers,
+                                request.args,request.get_data)</code></pre>
+    <a href="#flask.servizi-rotte">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-accesso" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Autorizzare prima della lettura in Flask</b></summary>
+    <section><p>Controlla la chiave all’ingresso della funzione comune.</p><p>Anche una richiesta di sola lettura deve superare il controllo prima di interrogare il database.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 74–84</a><button type="button">Copia</button></div>
+      <pre><code>def operazione(db,metodo,codice,headers,parametri,leggi):
+    autorizza(headers)
+    if codice is not None and not 1 &lt;= codice &lt;= 2147483647:
+        raise Rifiuto(422)
+    if metodo==&quot;GET&quot;:
+        if codice is None:
+            return 200,ricerca(parametri,db.elenco)
+        p = db.leggi(codice)
+        if p is None:
+            raise Rifiuto(404)
+        return 200,p</code></pre>
+    <a href="#flask.servizi-accesso">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-filtro" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Comporre select e filtri SQLAlchemy</b></summary>
+    <section><p>Applica la soglia dell’ID e l’intervallo di quantità nella query.</p><p>Trasforma ogni entità in dati indipendenti mentre la sessione è ancora aperta.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 35–38</a><button type="button">Copia</button></div>
+      <pre><code>def elenco(minimo,massimo,dopo):
+    q = select(Articolo).where(Articolo.id&gt;dopo,Articolo.pezzi.between(minimo,massimo)).order_by(Articolo.id)
+    with Session(motore) as sessione:
+        return [r.dati() for r in sessione.scalars(q)]</code></pre>
+    <a href="#flask.servizi-filtro">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-lettura" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Recuperare un record con Session.get</b></summary>
+    <section><p>Passa il tipo mappato e la chiave alla sessione.</p><p>Estrai i valori prima della chiusura per non dover riaprire la connessione durante la risposta.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 41–44</a><button type="button">Copia</button></div>
+      <pre><code>def leggi(codice):
+    with Session(motore) as sessione:
+        p = sessione.get(Articolo,codice)
+        return p.dati() if p else None</code></pre>
+    <a href="#flask.servizi-lettura">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-creazione" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Salvare con commit e rollback automatici</b></summary>
+    <section><p>Alla fine del blocco SQLAlchemy tenta il commit.</p><p>Se la chiave esiste già, verifica il conflitto dopo l’uscita dalla transazione fallita.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 47–54</a><button type="button">Copia</button></div>
+      <pre><code>def crea(p):
+    try:
+        with Session(motore) as sessione, sessione.begin():
+            sessione.add(Articolo(**p))
+    except IntegrityError:
+        if leggi(p[&quot;id&quot;]):
+            raise Rifiuto(409)
+        raise</code></pre>
+    <a href="#flask.servizi-creazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-modifica" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Scrivere una bozza con SQLAlchemy</b></summary>
+    <section><p>Costruisci un UPDATE con la versione letta e non modificare l’ID.</p><p>Il conteggio delle righe distingue un aggiornamento valido da una bozza superata.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 57–61</a><button type="button">Copia</button></div>
+      <pre><code>def modifica(p,attesa):
+    q = update(Articolo).where(Articolo.id==p[&quot;id&quot;],Articolo.versione==attesa)
+    with Session(motore) as sessione, sessione.begin():
+        if sessione.execute(q.values(**{k:v for k,v in p.items() if k!=&quot;id&quot;})).rowcount!=1:
+            raise Rifiuto(412)</code></pre>
+    <a href="#flask.servizi-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-elimina" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Eliminare con una condizione sulla versione</b></summary>
+    <section><p>Esegui DELETE dentro una transazione breve.</p><p>Se un altro client ha già aggiornato il prodotto il filtro non trova righe e la richiesta è rifiutata.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 64–68</a><button type="button">Copia</button></div>
+      <pre><code>def elimina(codice,attesa):
+    q = delete(Articolo).where(Articolo.id==codice,Articolo.versione==attesa)
+    with Session(motore) as sessione, sessione.begin():
+        if sessione.execute(q).rowcount!=1:
+            raise Rifiuto(412)</code></pre>
+    <a href="#flask.servizi-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="flask.servizi-risposta" data-gruppo="confronto" data-db="flask" data-lingua="Python">
+    <summary><span>Flask · Python</span><b>Impostare ETag nel JSON di Flask</b></summary>
+    <section><p>Passa il token senza virgolette a set_etag, che prepara l’intestazione.</p><p>Quando l’operazione è una cancellazione riuscita restituisci un corpo vuoto.</p><div class="fonte"><a href="python/servizio_flask.py">python/servizio_flask.py · 83–90</a><button type="button">Copia</button></div>
+      <pre><code>    if dati is None:
+        return &quot;&quot;,204
+    r = jsonify(dati)
+    if isinstance(dati,dict):
+        r.set_etag(dati[&quot;versione&quot;])
+    return r,stato
+except Rifiuto as e:
+    return jsonify(errore=e.stato),e.stato</code></pre>
+    <a href="#flask.servizi-risposta">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-connessione" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Collegare Spring Boot a SQLite con JDBC</b></summary>
+    <section><p>Apri in lettura e scrittura un file esistente e abilita le chiavi esterne.</p><p>Il pool limita le connessioni, ma SQLite ammette comunque un solo scrittore alla volta.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Inventario.java">spring/src/main/java/it/prontuario/Inventario.java · 12–24</a><button type="button">Copia</button></div>
+      <pre><code>var file = Path.of(System.getenv(&quot;ATLANTE_FILE&quot;)).toAbsolutePath();
+if (!Files.isRegularFile(file) || System.getenv(&quot;ATLANTE_API_KEY&quot;).length() &lt; 32)
+    throw new IllegalStateException(&quot;Prepara archivio e chiave&quot;);
+var app = new SpringApplication(Inventario.class);
+app.setDefaultProperties(Map.of(
+    &quot;server.address&quot;, &quot;127.0.0.1&quot;,
+    &quot;server.port&quot;, System.getenv(&quot;ATLANTE_HTTP&quot;),
+    &quot;spring.datasource.url&quot;, &quot;jdbc:sqlite:&quot; + file.toUri().toASCIIString()
+        + &quot;?mode=rw&amp;busy_timeout=5000&amp;foreign_keys=on&amp;transaction_mode=IMMEDIATE&quot;,
+    &quot;spring.datasource.hikari.maximum-pool-size&quot;, &quot;4&quot;,
+    &quot;spring.sql.init.mode&quot;, &quot;never&quot;,
+    &quot;spring.main.banner-mode&quot;, &quot;off&quot;));
+app.run(args);</code></pre>
+    <a href="#spring.servizi-connessione">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-modello" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Mappare una riga SQL su un record Java</b></summary>
+    <section><p>Centralizza la proiezione delle cinque colonne e leggi i valori per nome.</p><p>La stessa funzione costruisce gli oggetti per la lista e per il dettaglio.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Deposito.java">spring/src/main/java/it/prontuario/Deposito.java · 9–17</a><button type="button">Copia</button></div>
+      <pre><code>@Repository
+class Deposito {
+    private final JdbcTemplate db;
+    private static final String SELECT = &quot;SELECT id,nome,pezzi,centesimi,versione FROM articoli &quot;;
+    private static final RowMapper&lt;Articolo&gt; RIGA = (r,n) -&gt; new Articolo(
+        r.getInt(&quot;id&quot;), r.getString(&quot;nome&quot;), r.getInt(&quot;pezzi&quot;),
+        r.getInt(&quot;centesimi&quot;), r.getString(&quot;versione&quot;));
+
+    Deposito(JdbcTemplate db) { this.db = db; }</code></pre>
+    <a href="#spring.servizi-modello">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-rotte" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Associare il controller alla risorsa REST</b></summary>
+    <section><p>Assegna il percorso comune alla classe e inietta il deposito nel costruttore.</p><p>I metodi aggiungono soltanto la parte specifica della rotta.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Risorsa.java">spring/src/main/java/it/prontuario/Risorsa.java · 8–12</a><button type="button">Copia</button></div>
+      <pre><code>@RestController
+@RequestMapping(&quot;/articoli&quot;)
+class Risorsa {
+    private final Deposito db;
+    Risorsa(Deposito db) { this.db=db; }</code></pre>
+    <a href="#spring.servizi-rotte">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-accesso" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Filtrare le richieste prima del controller</b></summary>
+    <section><p>Imposta no-store e confronta i byte della chiave temporanea.</p><p>In assenza di credenziali interrompi la catena prima che venga aperta una transazione.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Accesso.java">spring/src/main/java/it/prontuario/Accesso.java · 17–27</a><button type="button">Copia</button></div>
+      <pre><code>@Override
+protected void doFilterInternal(HttpServletRequest richiesta, HttpServletResponse risposta,
+                                FilterChain catena) throws ServletException, IOException {
+    risposta.setHeader(&quot;Cache-Control&quot;, &quot;no-store&quot;);
+    var valore = richiesta.getHeader(&quot;X-Laboratorio&quot;);
+    if (valore == null || !MessageDigest.isEqual(chiave, valore.getBytes(StandardCharsets.UTF_8))) {
+        risposta.setStatus(401);
+        return;
+    }
+    catena.doFilter(richiesta, risposta);
+}</code></pre>
+    <a href="#spring.servizi-accesso">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-filtro" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Scorrere una ricerca con JdbcTemplate</b></summary>
+    <section><p>Lega cursore e soglie con parametri separati.</p><p>Applica la corrispondenza testuale prima del limite e chiudi lo stream anche quando hai già abbastanza risultati.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Deposito.java">spring/src/main/java/it/prontuario/Deposito.java · 19–24</a><button type="button">Copia</button></div>
+      <pre><code>List&lt;Articolo&gt; elenco(Filtro f) {
+    var sql = SELECT+&quot;WHERE id&gt;? AND pezzi BETWEEN ? AND ? ORDER BY id&quot;;
+    try (var righe = db.queryForStream(sql, RIGA, f.dopo(), f.minimo(), f.massimo())) {
+        return righe.filter(f::accetta).limit(f.limite()).toList();
+    }
+}</code></pre>
+    <a href="#spring.servizi-filtro">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-lettura" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Recuperare una riga con JdbcTemplate</b></summary>
+    <section><p>La chiave primaria seleziona al massimo una riga.</p><p>Se lo stream è vuoto solleva un rifiuto 404 invece di restituire un oggetto con campi fittizi.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Deposito.java">spring/src/main/java/it/prontuario/Deposito.java · 26–29</a><button type="button">Copia</button></div>
+      <pre><code>Articolo leggi(int id) {
+    return db.query(SELECT+&quot;WHERE id=?&quot;,RIGA,id).stream().findFirst()
+        .orElseThrow(() -&gt; new Rifiuto(404));
+}</code></pre>
+    <a href="#spring.servizi-lettura">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-creazione" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Inserire senza sostituire una riga esistente</b></summary>
+    <section><p>Ignora esclusivamente il conflitto sulla chiave primaria.</p><p>Il metodo distingue il nuovo inserimento dal duplicato attraverso il numero di righe scritte.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Deposito.java">spring/src/main/java/it/prontuario/Deposito.java · 31–37</a><button type="button">Copia</button></div>
+      <pre><code>@Transactional
+public void crea(Articolo p) {
+    int n = db.update(&quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) &quot;+
+        &quot;VALUES (?,?,?,?,?) ON CONFLICT(id) DO NOTHING&quot;,
+        p.id(),p.nome(),p.pezzi(),p.centesimi(),p.versione());
+    if (n!=1) throw new Rifiuto(409);
+}</code></pre>
+    <a href="#spring.servizi-creazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-modifica" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Aggiornare con una transazione Spring</b></summary>
+    <section><p>Usa la vecchia versione nella clausola WHERE e la nuova nel SET.</p><p>L’eccezione applicativa è unchecked e interrompe la transazione se il conteggio non è uno.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Deposito.java">spring/src/main/java/it/prontuario/Deposito.java · 39–45</a><button type="button">Copia</button></div>
+      <pre><code>@Transactional
+public void modifica(Articolo p, String attesa) {
+    int n = db.update(&quot;UPDATE articoli SET nome=?,pezzi=?,centesimi=?,versione=? &quot;+
+            &quot;WHERE id=? AND versione=?&quot;,
+            p.nome(),p.pezzi(),p.centesimi(),p.versione(),p.id(),attesa);
+    if (n!=1) throw new Rifiuto(412);
+}</code></pre>
+    <a href="#spring.servizi-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-elimina" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Proteggere DELETE con JDBC</b></summary>
+    <section><p>Associa due parametri alla cancellazione e conta le righe.</p><p>Dopo la ricreazione dello stesso ID il token della vecchia riga non è più valido.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Deposito.java">spring/src/main/java/it/prontuario/Deposito.java · 47–51</a><button type="button">Copia</button></div>
+      <pre><code>@Transactional
+public void elimina(int id, String attesa) {
+    int n = db.update(&quot;DELETE FROM articoli WHERE id=? AND versione=?&quot;,id,attesa);
+    if (n!=1) throw new Rifiuto(412);
+}</code></pre>
+    <a href="#spring.servizi-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-risposta" data-gruppo="confronto" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Inviare una risposta HTTP con ETag in Java</b></summary>
+    <section><p>Costruisci la risposta a partire dal record scritto o letto.</p><p>Il costruttore HTTP prepara il validatore di versione e il convertitore JSON serializza il corpo.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Risorsa.java">spring/src/main/java/it/prontuario/Risorsa.java · 14–16</a><button type="button">Copia</button></div>
+      <pre><code>private ResponseEntity&lt;Articolo&gt; risposta(int stato,Articolo p) {
+    return ResponseEntity.status(stato).eTag(p.versione()).body(p);
+}</code></pre>
+    <a href="#spring.servizi-risposta">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-connessione" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Aprire SQLite nella configurazione Laravel</b></summary>
+    <section><p>Usa un percorso fornito dal processo e abilita i vincoli.</p><p>busy_timeout è espresso in millisecondi, quindi 5000 corrisponde a cinque secondi.</p><div class="fonte"><a href="laravel/config/database.php">laravel/config/database.php · 2–13</a><button type="button">Copia</button></div>
+      <pre><code>return [
+    'default' =&gt; 'sqlite',
+    'connections' =&gt; [
+        'sqlite' =&gt; [
+            'driver' =&gt; 'sqlite',
+            'database' =&gt; getenv('ATLANTE_FILE'),
+            'foreign_key_constraints' =&gt; true,
+            'busy_timeout' =&gt; 5000,
+            'transaction_mode' =&gt; 'IMMEDIATE',
+        ],
+    ],
+];</code></pre>
+    <a href="#laravel.servizi-connessione">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-modello" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Mappare gli articoli con Eloquent</b></summary>
+    <section><p>La tabella non usa i timestamp automatici e l’ID è assegnato dal chiamante.</p><p>Limita sia i campi assegnabili sia quelli restituiti e conserva i numeri come interi.</p><div class="fonte"><a href="laravel/app/Articolo.php">laravel/app/Articolo.php · 6–18</a><button type="button">Copia</button></div>
+      <pre><code>final class Articolo extends Model
+{
+    protected $table = 'articoli';
+    public $timestamps = false;
+    public $incrementing = false;
+    protected $fillable = ['id','nome','pezzi','centesimi','versione'];
+    protected $visible = ['id','nome','pezzi','centesimi','versione'];
+
+    protected function casts(): array
+    {
+        return ['id'=&gt;'integer','pezzi'=&gt;'integer','centesimi'=&gt;'integer'];
+    }
+}</code></pre>
+    <a href="#laravel.servizi-modello">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-rotte" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Definire le rotte API in Laravel</b></summary>
+    <section><p>Registra le cinque operazioni con verbi distinti.</p><p>whereNumber restringe il segmento del codice e il middleware è comune a tutte le richieste.</p><div class="fonte"><a href="laravel/public/index.php">laravel/public/index.php · 16–28</a><button type="button">Copia</button></div>
+      <pre><code>$app = Application::configure(basePath: $base)
+    -&gt;withRouting(using: static function () {
+        Route::get('/articoli',[Risorsa::class,'elenco']);
+        Route::post('/articoli',[Risorsa::class,'crea']);
+        Route::get('/articoli/{id}',[Risorsa::class,'leggi'])-&gt;whereNumber('id');
+        Route::put('/articoli/{id}',[Risorsa::class,'modifica'])-&gt;whereNumber('id');
+        Route::delete('/articoli/{id}',[Risorsa::class,'elimina'])-&gt;whereNumber('id');
+    })
+    -&gt;withMiddleware(static function (Middleware $m) {
+        $m-&gt;use([\App\Accesso::class]);
+    })
+    -&gt;withExceptions()
+    -&gt;create();</code></pre>
+    <a href="#laravel.servizi-rotte">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-accesso" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Proteggere le rotte con un middleware Laravel</b></summary>
+    <section><p>Ferma la richiesta quando la chiave manca o è errata.</p><p>Il laboratorio usa una credenziale di servizio locale e non gestisce identità personali.</p><div class="fonte"><a href="laravel/app/Accesso.php">laravel/app/Accesso.php · 9–16</a><button type="button">Copia</button></div>
+      <pre><code>public function handle(Request $r, Closure $prossimo)
+{
+    $chiave = (string) getenv('ATLANTE_API_KEY');
+    if (strlen($chiave)&lt;32 || !hash_equals($chiave,(string)$r-&gt;header('X-Laboratorio'))) {
+        return response()-&gt;json(['errore'=&gt;401],401);
+    }
+    return $prossimo($r);
+}</code></pre>
+    <a href="#laravel.servizi-accesso">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-filtro" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Scorrere i risultati Eloquent per cursore</b></summary>
+    <section><p>Restringi prima l’intervallo di quantità e ordina per ID.</p><p>Applica il limite alle corrispondenze e reindicizza l’elenco per produrre un array JSON.</p><div class="fonte"><a href="laravel/app/Risorsa.php">laravel/app/Risorsa.php · 15–23</a><button type="button">Copia</button></div>
+      <pre><code>public function elenco(Request $r)
+{
+    $f = Regole::filtri($r);
+    $righe = Articolo::query()-&gt;where('id','&gt;',$f['dopo'])
+        -&gt;whereBetween('pezzi',[$f['minimo'],$f['massimo']])
+        -&gt;orderBy('id')-&gt;cursor();
+    return response()-&gt;json($righe-&gt;filter(fn($p)=&gt;Regole::accetta($p-&gt;nome,$f))
+        -&gt;take($f['limite'])-&gt;values()-&gt;all());
+}</code></pre>
+    <a href="#laravel.servizi-filtro">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-lettura" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Trovare per ID o rispondere 404</b></summary>
+    <section><p>Rifiuta un ID fuori intervallo prima della query.</p><p>Se il codice è valido e non esiste, Laravel trasforma l’eccezione del modello nella risposta di risorsa assente.</p><div class="fonte"><a href="laravel/app/Risorsa.php">laravel/app/Risorsa.php · 25–29</a><button type="button">Copia</button></div>
+      <pre><code>public function leggi(int $id)
+{
+    abort_unless($id&gt;0 &amp;&amp; $id&lt;=2147483647,422);
+    return $this-&gt;risposta(Articolo::findOrFail($id));
+}</code></pre>
+    <a href="#laravel.servizi-lettura">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-creazione" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Creare un modello dentro una transazione</b></summary>
+    <section><p>Dopo la validazione usa create nella transazione e intercetta il conflitto univoco.</p><p>La risposta di creazione include il prodotto e la sua prima versione.</p><div class="fonte"><a href="laravel/app/Risorsa.php">laravel/app/Risorsa.php · 31–40</a><button type="button">Copia</button></div>
+      <pre><code>public function crea(Request $r)
+{
+    $dati = Regole::dati($r);
+    try {
+        $p = DB::transaction(fn()=&gt;Articolo::create($dati));
+    } catch (UniqueConstraintViolationException) {
+        abort(409);
+    }
+    return $this-&gt;risposta($p,201);
+}</code></pre>
+    <a href="#laravel.servizi-creazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-modifica" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Aggiornare con Eloquent e If-Match</b></summary>
+    <section><p>Confronta prima ID del corpo e percorso.</p><p>Vincola poi il comando al token atteso e restituisci la versione nuova soltanto dopo il commit.</p><div class="fonte"><a href="laravel/app/Risorsa.php">laravel/app/Risorsa.php · 42–52</a><button type="button">Copia</button></div>
+      <pre><code>public function modifica(Request $r,int $id)
+{
+    $dati = Regole::dati($r);
+    abort_if($id!==$dati['id'],400);
+    $attesa = Regole::attesa($r);
+    DB::transaction(function () use ($id,$attesa,$dati) {
+        $n = Articolo::whereKey($id)-&gt;where('versione',$attesa)-&gt;update($dati);
+        abort_unless($n===1,412);
+    });
+    return $this-&gt;risposta(new Articolo($dati));
+}</code></pre>
+    <a href="#laravel.servizi-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-elimina" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Cancellare una riga Eloquent in sicurezza</b></summary>
+    <section><p>La condizione SQL contiene anche la versione.</p><p>Un conteggio diverso da uno interrompe la transazione e impedisce di confermare una cancellazione mai avvenuta.</p><div class="fonte"><a href="laravel/app/Risorsa.php">laravel/app/Risorsa.php · 54–63</a><button type="button">Copia</button></div>
+      <pre><code>public function elimina(Request $r,int $id)
+{
+    abort_unless($id&gt;0 &amp;&amp; $id&lt;=2147483647,422);
+    $attesa = Regole::attesa($r);
+    DB::transaction(function () use ($id,$attesa) {
+        $n = Articolo::whereKey($id)-&gt;where('versione',$attesa)-&gt;delete();
+        abort_unless($n===1,412);
+    });
+    return response()-&gt;noContent();
+}</code></pre>
+    <a href="#laravel.servizi-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-risposta" data-gruppo="confronto" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Restituire il modello Laravel con ETag</b></summary>
+    <section><p>Serializza solo le proprietà visibili e usa come ETag la versione dell’articolo.</p><p>Dopo il salvataggio il client sostituisce la copia precedente del token.</p><div class="fonte"><a href="laravel/app/Risorsa.php">laravel/app/Risorsa.php · 10–13</a><button type="button">Copia</button></div>
+      <pre><code>private function risposta(Articolo $articolo,int $stato=200)
+{
+    return response()-&gt;json($articolo,$stato)-&gt;setEtag($articolo-&gt;versione);
+}</code></pre>
+    <a href="#laravel.servizi-risposta">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-file" data-gruppo="regole" data-db="http" data-lingua="Python">
+    <summary><span>HTTP · Python</span><b>Controllare il file prima di aprire il database</b></summary>
+    <section><p>Parti da un file già creato con le tabelle del laboratorio.</p><p>Una directory errata deve interrompere l’avvio invece di creare un archivio vuoto per errore.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 21–25</a><button type="button">Copia</button></div>
+      <pre><code>def archivio():
+    file = Path(os.environ[&quot;ATLANTE_FILE&quot;]).resolve(strict=True)
+    if not file.is_file() or len(os.environ.get(&quot;ATLANTE_API_KEY&quot;,&quot;&quot;)) &lt; 32:
+        raise RuntimeError(&quot;Prepara archivio e chiave di laboratorio&quot;)
+    return file</code></pre>
+    <a href="#http.servizi-file">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-condizione" data-gruppo="regole" data-db="http" data-lingua="Python">
+    <summary><span>HTTP · Python</span><b>Distinguere If-Match assente e malformato</b></summary>
+    <section><p>In questo contratto l’assenza del token produce 428 e il formato sbagliato 400.</p><p>La verifica della versione sul database avviene solo dopo questi controlli.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 34–40</a><button type="button">Copia</button></div>
+      <pre><code>def versione(headers):
+    valore = headers.get(&quot;If-Match&quot;)
+    if valore is None:
+        raise Rifiuto(428)
+    if not re.fullmatch('&quot;[a-f0-9]{32}&quot;', valore):
+        raise Rifiuto(400)
+    return valore[1:-1]</code></pre>
+    <a href="#http.servizi-condizione">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-payload" data-gruppo="regole" data-db="http" data-lingua="Python">
+    <summary><span>HTTP · Python</span><b>Validare un articolo JSON in Python</b></summary>
+    <section><p>Rifiuta campi inattesi, valori booleani scambiati per interi e prezzi fuori intervallo.</p><p>La chiave di versione viene generata sul server e non è accettata nel corpo.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 43–56</a><button type="button">Copia</button></div>
+      <pre><code>def articolo(raw):
+    try:
+        p = json.loads(raw.decode(&quot;utf8&quot;))
+    except (ValueError,RecursionError):
+        raise Rifiuto(422)
+    if type(p) is not dict or set(p) != {&quot;id&quot;,&quot;nome&quot;,&quot;pezzi&quot;,&quot;centesimi&quot;}:
+        raise Rifiuto(422)
+    for k, minimo, massimo in [(&quot;id&quot;,1,2147483647),(&quot;pezzi&quot;,0,1000000),(&quot;centesimi&quot;,0,100000000)]:
+        if type(p[k]) is not int or not minimo &lt;= p[k] &lt;= massimo:
+            raise Rifiuto(422)
+    nome = p[&quot;nome&quot;]
+    if not isinstance(nome,str) or not 1 &lt;= len(nome.strip()) &lt;= 80 or not nome.strip().isprintable():
+        raise Rifiuto(422)
+    return {**p,&quot;nome&quot;:nome.strip(),&quot;versione&quot;:uuid4().hex}</code></pre>
+    <a href="#http.servizi-payload">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-parametri" data-gruppo="regole" data-db="http" data-lingua="Python">
+    <summary><span>HTTP · Python</span><b>Verificare soglie e cursore prima della query</b></summary>
+    <section><p>Tratta separatamente filtro di testo e numeri.</p><p>Il limite accettato è da 1 a 100 e il cursore indica l’ultimo ID già mostrato.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 59–71</a><button type="button">Copia</button></div>
+      <pre><code>def ricerca(parametri, carica):
+    def numero(k, predefinito, massimo=1000000):
+        s = parametri.get(k,str(predefinito))
+        if not re.fullmatch(&quot;[0-9]{1,10}&quot;,s) or int(s)&gt;massimo:
+            raise Rifiuto(422)
+        return int(s)
+    minimo, massimo = numero(&quot;minimo&quot;,0), numero(&quot;massimo&quot;,1000000)
+    dopo, limite = numero(&quot;dopo&quot;,0,2147483647), numero(&quot;limite&quot;,20,100)
+    modo, q = parametri.get(&quot;modo&quot;,&quot;prefisso&quot;), parametri.get(&quot;q&quot;,&quot;&quot;)
+    if minimo&gt;massimo or not limite or len(q)&gt;80 or modo not in (&quot;prefisso&quot;,&quot;contiene&quot;,&quot;simile&quot;,&quot;parole&quot;):
+        raise Rifiuto(422)
+    righe = carica(minimo,massimo,dopo)
+    return filtra(righe, q, modo, minimo, massimo, dopo, limite)</code></pre>
+    <a href="#http.servizi-parametri">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-metodo" data-gruppo="regole" data-db="http" data-lingua="Python">
+    <summary><span>HTTP · Python</span><b>Associare il metodo alla modifica richiesta</b></summary>
+    <section><p>Separa DELETE dai comandi con corpo JSON.</p><p>Per una PUT confronta l’ID con il percorso e invia la versione attesa al deposito.</p><div class="fonte"><a href="python/regole.py">python/regole.py · 85–99</a><button type="button">Copia</button></div>
+      <pre><code>if metodo==&quot;DELETE&quot; and codice is not None:
+    db.elimina(codice,versione(headers))
+    return 204,None
+if (metodo,codice is None) not in [(&quot;POST&quot;,True),(&quot;PUT&quot;,False)]:
+    raise Rifiuto(405)
+if headers.get(&quot;Content-Type&quot;,&quot;&quot;).split(&quot;;&quot;)[0].strip().lower()!=&quot;application/json&quot;:
+    raise Rifiuto(415)
+p = articolo(leggi())
+if metodo==&quot;POST&quot;:
+    db.crea(p)
+    return 201,p
+if codice!=p[&quot;id&quot;]:
+    raise Rifiuto(400)
+db.modifica(p,versione(headers))
+return 200,p</code></pre>
+    <a href="#http.servizi-metodo">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-filtri-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Controllare i parametri HTTP in Java</b></summary>
+    <section><p>Accetta solo i quattro modi documentati.</p><p>Limita la dimensione della pagina e rifiuta il minimo maggiore del massimo prima di aprire lo stream.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Filtro.java">spring/src/main/java/it/prontuario/Filtro.java · 16–24</a><button type="button">Copia</button></div>
+      <pre><code>static Filtro da(Map&lt;String,String&gt; p) {
+    int min = numero(p,&quot;minimo&quot;,0,1000000), max = numero(p,&quot;massimo&quot;,1000000,1000000);
+    int limite = numero(p,&quot;limite&quot;,20,100);
+    var modo = p.getOrDefault(&quot;modo&quot;,&quot;prefisso&quot;);
+    var q = p.getOrDefault(&quot;q&quot;,&quot;&quot;);
+    if (min &gt; max || limite == 0 || q.codePointCount(0,q.length()) &gt; 80 ||
+        !Set.of(&quot;prefisso&quot;,&quot;contiene&quot;,&quot;parole&quot;,&quot;simile&quot;).contains(modo)) throw new Rifiuto(422);
+    return new Filtro(chiave(q.strip()),modo,min,max,numero(p,&quot;dopo&quot;,0,Integer.MAX_VALUE),limite);
+}</code></pre>
+    <a href="#spring.servizi-filtri-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-chiave-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Cercare per prefisso, testo o parole in Java</b></summary>
+    <section><p>Scomponi i caratteri accentati prima di confrontare le stringhe.</p><p>Con il criterio contiene i simboli % e _ restano letterali.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Filtro.java">spring/src/main/java/it/prontuario/Filtro.java · 26–38</a><button type="button">Copia</button></div>
+      <pre><code>private static String chiave(String s) {
+    return Normalizer.normalize(s.toLowerCase(Locale.ROOT),Normalizer.Form.NFD).replaceAll(&quot;\\p{M}&quot;,&quot;&quot;);
+}
+
+boolean accetta(Articolo p) {
+    var nome = chiave(p.nome());
+    return switch (modo) {
+        case &quot;contiene&quot; -&gt; nome.contains(q);
+        case &quot;simile&quot; -&gt; distanza(nome,q) &lt;= 1;
+        case &quot;parole&quot; -&gt; q.isEmpty() || Arrays.asList(nome.split(&quot;\\s+&quot;)).containsAll(Arrays.asList(q.split(&quot;\\s+&quot;)));
+        default -&gt; nome.startsWith(q);
+    };
+}</code></pre>
+    <a href="#spring.servizi-chiave-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-distanza-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Calcolare la distanza di Levenshtein in Java</b></summary>
+    <section><p>Calcola le distanze con due righe di memoria e confronta punti di codice.</p><p>Il laboratorio accetta al massimo una modifica per la ricerca simile.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Filtro.java">spring/src/main/java/it/prontuario/Filtro.java · 40–52</a><button type="button">Copia</button></div>
+      <pre><code>static int distanza(String a,String b) {
+    int[] x = a.codePoints().toArray(), y = b.codePoints().toArray();
+    int[] prima = new int[y.length+1];
+    Arrays.setAll(prima,i -&gt; i);
+    for (int i=0; i&lt;x.length; i++) {
+        int[] riga = new int[y.length+1];
+        riga[0] = i+1;
+        for (int j=0; j&lt;y.length; j++)
+            riga[j+1] = Math.min(Math.min(riga[j],prima[j+1])+1,prima[j]+(x[i]==y[j]?0:1));
+        prima = riga;
+    }
+    return prima[y.length];
+}</code></pre>
+    <a href="#spring.servizi-distanza-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-dati-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Validare una richiesta JSON con un record</b></summary>
+    <section><p>Accetta le quattro chiavi previste e controlla i limiti prima di creare il record.</p><p>La versione viene generata a ogni creazione e modifica.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Articolo.java">spring/src/main/java/it/prontuario/Articolo.java · 13–23</a><button type="button">Copia</button></div>
+      <pre><code>static Articolo da(Map&lt;String, Object&gt; input) {
+    if (!input.keySet().equals(Set.of(&quot;id&quot;,&quot;nome&quot;,&quot;pezzi&quot;,&quot;centesimi&quot;)))
+        throw new Rifiuto(422);
+    if (!(input.get(&quot;nome&quot;) instanceof String testo)) throw new Rifiuto(422);
+    var nome = testo.strip();
+    if (nome.isEmpty() || nome.codePointCount(0, nome.length()) &gt; 80 ||
+            nome.codePoints().anyMatch(Character::isISOControl)) throw new Rifiuto(422);
+    return new Articolo(intero(input.get(&quot;id&quot;),1,Integer.MAX_VALUE), nome,
+        intero(input.get(&quot;pezzi&quot;),0,1000000), intero(input.get(&quot;centesimi&quot;),0,100000000),
+        UUID.randomUUID().toString().replace(&quot;-&quot;,&quot;&quot;));
+}</code></pre>
+    <a href="#spring.servizi-dati-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-versione-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Verificare il formato dell’ETag in Java</b></summary>
+    <section><p>Il laboratorio accetta un solo token forte di 32 cifre esadecimali.</p><p>Mantieni le virgolette durante il trasporto ed eliminale solo dopo la verifica.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Articolo.java">spring/src/main/java/it/prontuario/Articolo.java · 25–29</a><button type="button">Copia</button></div>
+      <pre><code>static String attesa(String valore) {
+    if (valore == null) throw new Rifiuto(428);
+    if (!valore.matches(&quot;\&quot;[a-f0-9]{32}\&quot;&quot;)) throw new Rifiuto(400);
+    return valore.substring(1,33);
+}</code></pre>
+    <a href="#spring.servizi-versione-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-put-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Collegare richiesta PUT e transazione Spring</b></summary>
+    <section><p>Il controller legge corpo, ID e If-Match da tre origini distinte.</p><p>Solo il deposito esegue la scrittura e soltanto dopo viene costruita la risposta.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Risorsa.java">spring/src/main/java/it/prontuario/Risorsa.java · 36–43</a><button type="button">Copia</button></div>
+      <pre><code>@PutMapping(&quot;/{id}&quot;)
+ResponseEntity&lt;Articolo&gt; modifica(@PathVariable int id,@RequestBody Map&lt;String,Object&gt; input,
+        @RequestHeader(value=&quot;If-Match&quot;,required=false) String versione) {
+    var p=Articolo.da(input);
+    if (p.id()!=id) throw new Rifiuto(400);
+    db.modifica(p,Articolo.attesa(versione));
+    return risposta(200,p);
+}</code></pre>
+    <a href="#spring.servizi-put-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="spring.servizi-errore-java" data-gruppo="regole" data-db="spring" data-lingua="Java">
+    <summary><span>Spring Boot · Java</span><b>Tradurre un rifiuto in risposta HTTP Spring</b></summary>
+    <section><p>Mappa l’eccezione applicativa sullo stato previsto dal contratto.</p><p>Il client può distinguere un conflitto da un errore di validazione.</p><div class="fonte"><a href="spring/src/main/java/it/prontuario/Risorsa.java">spring/src/main/java/it/prontuario/Risorsa.java · 53–56</a><button type="button">Copia</button></div>
+      <pre><code>@ExceptionHandler
+ResponseEntity&lt;?&gt; rifiuto(Rifiuto errore) {
+    return ResponseEntity.status(errore.stato).body(Map.of(&quot;errore&quot;,errore.stato));
+}</code></pre>
+    <a href="#spring.servizi-errore-java">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-valida-php" data-gruppo="regole" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Validare le proprietà prima di usare Eloquent</b></summary>
+    <section><p>Accetta soltanto un codice, un nome, la quantità e il prezzo in centesimi.</p><p>Rifiuta una quantità numerica inviata come stringa per evitare conversioni implicite.</p><div class="fonte"><a href="laravel/app/Regole.php">laravel/app/Regole.php · 9–21</a><button type="button">Copia</button></div>
+      <pre><code>public static function dati(Request $r): array
+{
+    abort_unless($r-&gt;isJson(),415);
+    $p = $r-&gt;json()-&gt;all();
+    abort_unless(count($p)===4 &amp;&amp; is_string($p['nome']??null),422);
+    foreach (['id'=&gt;2147483647,'pezzi'=&gt;1000000,'centesimi'=&gt;100000000] as $k=&gt;$massimo) {
+        abort_unless(is_int($p[$k]??null) &amp;&amp; $p[$k]&gt;=($k==='id'?1:0) &amp;&amp; $p[$k]&lt;=$massimo,422);
+    }
+    $p['nome'] = preg_replace('/^\s+|\s+$/u','',$p['nome']);
+    abort_if($p['nome']==='' || mb_strlen($p['nome'])&gt;80 || preg_match('/\p{C}/u',$p['nome']),422);
+    $p['versione'] = bin2hex(random_bytes(16));
+    return $p;
+}</code></pre>
+    <a href="#laravel.servizi-valida-php">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-token-php" data-gruppo="regole" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Estrarre If-Match in PHP</b></summary>
+    <section><p>Controlla il formato dell’intera intestazione prima di rimuovere le virgolette.</p><p>Il valore viene passato come parametro al filtro Eloquent.</p><div class="fonte"><a href="laravel/app/Regole.php">laravel/app/Regole.php · 23–29</a><button type="button">Copia</button></div>
+      <pre><code>public static function attesa(Request $r): string
+{
+    $v = $r-&gt;header('If-Match');
+    abort_if($v===null,428);
+    abort_unless(preg_match('/\A&quot;[a-f0-9]{32}&quot;\z/',$v),400);
+    return substr($v,1,32);
+}</code></pre>
+    <a href="#laravel.servizi-token-php">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-query-php" data-gruppo="regole" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Validare filtri e paginazione in Laravel</b></summary>
+    <section><p>Confronta le quantità dopo la conversione in interi.</p><p>Mantieni separati il limite di pagina e il massimo numero di pezzi consentito.</p><div class="fonte"><a href="laravel/app/Regole.php">laravel/app/Regole.php · 31–45</a><button type="button">Copia</button></div>
+      <pre><code>public static function filtri(Request $r): array
+{
+    $f = [];
+    foreach (['limite'=&gt;[20,100],'dopo'=&gt;[0,2147483647],'minimo'=&gt;[0,1000000],'massimo'=&gt;[1000000,1000000]] as $k=&gt;[$inizio,$fine]) {
+        $s = $r-&gt;query($k,(string)$inizio);
+        abort_unless(is_string($s) &amp;&amp; preg_match('/\A[0-9]{1,10}\z/',$s) &amp;&amp; (int)$s&lt;=$fine,422);
+        $f[$k] = (int)$s;
+    }
+    $f['modo'] = $r-&gt;query('modo','prefisso');
+    abort_unless(in_array($f['modo'],['prefisso','contiene','simile','parole'],true),422);
+    abort_if(!$f['limite'] || $f['minimo']&gt;$f['massimo'],422);
+    $q = $r-&gt;query('q','');
+    abort_unless(is_string($q) &amp;&amp; mb_strlen($q)&lt;=80,422);
+    $f['q'] = self::chiave(preg_replace('/^\s+|\s+$/u','',$q));
+    return $f;</code></pre>
+    <a href="#laravel.servizi-query-php">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-normalizza-php" data-gruppo="regole" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Cercare parole e lettere accentate in PHP</b></summary>
+    <section><p>Usa intl per scomporre il testo e mbstring per la conversione in minuscolo.</p><p>Il nome scritto nel database non viene alterato dalla ricerca.</p><div class="fonte"><a href="laravel/app/Regole.php">laravel/app/Regole.php · 54–64</a><button type="button">Copia</button></div>
+      <pre><code>public static function accetta(string $testo,array $f): bool
+{
+    $nome = self::chiave($testo);
+    $q = $f['q'];
+    return match ($f['modo']) {
+        'contiene' =&gt; str_contains($nome,$q),
+        'parole' =&gt; $q==='' || !array_diff(preg_split('/\s+/u',$q),preg_split('/\s+/u',$nome)),
+        'simile' =&gt; self::distanza($nome,$q)&lt;=1,
+        default =&gt; str_starts_with($nome,$q)
+    };
+}</code></pre>
+    <a href="#laravel.servizi-normalizza-php">Collegamento alla scheda</a></section>
+  </details>
+<details id="laravel.servizi-distanza-php" data-gruppo="regole" data-db="laravel" data-lingua="PHP">
+    <summary><span>Laravel · PHP</span><b>Misurare la distanza fra parole in PHP</b></summary>
+    <section><p>Confronta caratteri multibyte con due righe di distanze.</p><p>Prova pena per trovare Penna con una sola inserzione.</p><div class="fonte"><a href="laravel/app/Regole.php">laravel/app/Regole.php · 66–79</a><button type="button">Copia</button></div>
+      <pre><code>private static function distanza(string $a,string $b): int
+{
+    $x = mb_str_split($a);
+    $y = mb_str_split($b);
+    $prima = range(0,count($y));
+    foreach ($x as $i=&gt;$c) {
+        $riga = [$i+1];
+        foreach ($y as $j=&gt;$d) {
+            $riga[] = min($riga[$j]+1,$prima[$j+1]+1,$prima[$j]+($c===$d?0:1));
+        }
+        $prima = $riga;
+    }
+    return $prima[count($y)];
+}</code></pre>
+    <a href="#laravel.servizi-distanza-php">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-fetch" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Chiamare una API con fetch ed ETag</b></summary>
+    <section><p>Invia If-Match soltanto quando possiedi una versione.</p><p>Gestisci esplicitamente la risposta 204, che non contiene JSON da decodificare.</p><div class="fonte"><a href="web/app.js">web/app.js · 9–18</a><button type="button">Copia</button></div>
+      <pre><code>async function richiesta(metodo,percorso,dati,versione){
+  const headers={'X-Vista':'scorte','Content-Type':'application/json'}
+  if(versione)headers['If-Match']=versione
+  const r=await fetch(percorso,{method:metodo,headers,body:JSON.stringify(dati),redirect:'error'})
+  const linea=metodo+' '+percorso+' → '+r.status
+  el('log').textContent=(linea+'\n'+el('log').textContent).split('\n').slice(0,10).join('\n')
+  if(!r.ok)throw Error(problemi[r.status]||'Richiesta non confermata. Rileggi i dati.')
+  if(r.status===204)return null
+  return {dati:await r.json(),versione:r.headers.get('etag')}
+}</code></pre>
+    <a href="#js.servizi-fetch">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-attesa" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Evitare il doppio invio di un modulo</b></summary>
+    <section><p>Blocca i controlli durante la richiesta e ripristinali nel blocco finally.</p><p>Se la riga attiva è stata rimossa sposta il focus sul campo del nome.</p><div class="fonte"><a href="web/app.js">web/app.js · 24–36</a><button type="button">Copia</button></div>
+      <pre><code>async function esegui(azione){
+  if(el('comandi').disabled)return
+  el('comandi').disabled=true
+  avviso('Operazione in corso…')
+  const attivo=document.activeElement
+  try{await azione()}
+  catch(e){avviso(e.message,true)}
+  finally{
+    el('comandi').disabled=false
+    if(attivo?.isConnected &amp;&amp; !attivo.disabled)attivo.focus({preventScroll:true})
+    else el('nome').focus({preventScroll:true})
+  }
+}</code></pre>
+    <a href="#js.servizi-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-bozza" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Riempire il modulo e conservare la versione</b></summary>
+    <section><p>Memorizza il token insieme al prodotto, separatamente dai campi editabili.</p><p>Un articolo esistente conserva lo stesso ID durante la modifica.</p><div class="fonte"><a href="web/app.js">web/app.js · 38–49</a><button type="button">Copia</button></div>
+      <pre><code>function copia(r){
+  corrente=r?.dati??null
+  etag=r?.versione??null
+  el('titolo').textContent=corrente?'Modifica articolo':'Nuovo articolo'
+  el('id').readOnly=!!corrente
+  el('id').value=corrente?.id??''
+  el('nome').value=corrente?.nome??''
+  el('pezzi').value=corrente?.pezzi??0
+  el('euro').value=euro(corrente?.centesimi??0)
+  el('elimina').disabled=!corrente
+  disegna()
+}</code></pre>
+    <a href="#js.servizi-bozza">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-conferma" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Avvertire prima di perdere una bozza</b></summary>
+    <section><p>Confronta il testo visualizzato con la copia originale prima di cambiare riga.</p><p>Annullando la conferma la bozza rimane nel modulo.</p><div class="fonte"><a href="web/app.js">web/app.js · 51–55</a><button type="button">Copia</button></div>
+      <pre><code>function lascia(){
+  const originale=[corrente?.id??'',corrente?.nome??'',corrente?.pezzi??0,euro(corrente?.centesimi??0)]
+  const sporco=['id','nome','pezzi','euro'].some((k,i)=&gt;el(k).value!==String(originale[i]))
+  return !sporco||confirm('Scartare le modifiche non salvate?')
+}</code></pre>
+    <a href="#js.servizi-conferma">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-tabella" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Rendere una tabella con dati JSON</b></summary>
+    <section><p>Inserisci il nome come testo e assegna a ogni pulsante il codice del prodotto.</p><p>L’attributo aria-pressed identifica l’articolo selezionato.</p><div class="fonte"><a href="web/app.js">web/app.js · 57–69</a><button type="button">Copia</button></div>
+      <pre><code>function disegna(){
+  const corpo=el('elenco')
+  corpo.replaceChildren()
+  for(const p of righe.slice(0,dimensione)){
+    const r=corpo.insertRow()
+    const b=document.createElement('button')
+    b.textContent=p.nome
+    b.setAttribute('aria-pressed',String(corrente?.id===p.id))
+    b.onclick=()=&gt;{if(lascia())esegui(()=&gt;apri(p.id))}
+    r.insertCell().append(b)
+    r.insertCell().textContent=p.pezzi
+    r.insertCell().textContent=euro(p.centesimi)+' €'
+  }</code></pre>
+    <a href="#js.servizi-tabella">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-dettaglio" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Caricare la versione quando si sceglie la riga</b></summary>
+    <section><p>Richiedi la singola risorsa quando l’utente seleziona il prodotto.</p><p>La risposta contiene l’ETag che servirà a modificare o cancellare.</p><div class="fonte"><a href="web/app.js">web/app.js · 75–79</a><button type="button">Copia</button></div>
+      <pre><code>async function apri(id){
+  const r=await richiesta('GET','/articoli/'+id)
+  copia(r)
+  avviso('Articolo '+id+' caricato.')
+}</code></pre>
+    <a href="#js.servizi-dettaglio">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-cursore" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Verificare se esiste una pagina successiva</b></summary>
+    <section><p>Chiedi sei righe per mostrarne cinque.</p><p>La sesta segnala che si può continuare e il nuovo cursore è l’ID della quinta, non quello della sesta.</p><div class="fonte"><a href="web/app.js">web/app.js · 80–87</a><button type="button">Copia</button></div>
+      <pre><code>async function pagina(cursore,filtri=parametri){
+  const path='/articoli?'+filtri+'&amp;limite='+(dimensione+1)+'&amp;dopo='+cursore
+  const {dati}=await richiesta('GET',path)
+  righe=dati
+  parametri=filtri
+  dopo=cursore
+  disegna()
+}</code></pre>
+    <a href="#js.servizi-cursore">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-centesimi" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Convertire il prezzo del form in centesimi</b></summary>
+    <section><p>Separa parte intera e decimale e completa con uno zero la cifra singola.</p><p>Sia 1.9 sia 1,90 diventano 190 e tre decimali bloccano l’invio.</p><div class="fonte"><a href="web/app.js">web/app.js · 94–99</a><button type="button">Copia</button></div>
+      <pre><code>function dati(){
+  const parti=/^([0-9]{1,7})(?:[,.]([0-9]{1,2}))?$/.exec(el('euro').value.trim())
+  if(!parti)throw Error('Indica un prezzo con al massimo due decimali.')
+  const centesimi=Number(parti[1])*100+Number((parti[2]||'').padEnd(2,'0'))
+  return {id:Number(el('id').value),nome:el('nome').value,pezzi:Number(el('pezzi').value),centesimi}
+}</code></pre>
+    <a href="#js.servizi-centesimi">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-aggiorna" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Aggiornare l’elenco dopo il salvataggio</b></summary>
+    <section><p>Azzera i filtri dopo una scrittura.</p><p>Se il caricamento fallisce segnala che la riga è già stata salvata e che va aggiornata solo la lista.</p><div class="fonte"><a href="web/app.js">web/app.js · 101–107</a><button type="button">Copia</button></div>
+      <pre><code>async function aggiorna(messaggio){
+  try{
+    el('filtri').reset()
+    await pagina(0,new URLSearchParams(new FormData(el('filtri'))).toString())
+    avviso(messaggio)
+  }catch{avviso(messaggio+' Elenco da aggiornare.',true)}
+}</code></pre>
+    <a href="#js.servizi-aggiorna">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-salva" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Scegliere POST o PUT dal modulo</b></summary>
+    <section><p>Con una riga attiva invia la bozza come PUT e allega la versione.</p><p>Per un codice nuovo invia POST e conserva la risorsa ricevuta.</p><div class="fonte"><a href="web/app.js">web/app.js · 108–116</a><button type="button">Copia</button></div>
+      <pre><code>el('editor').onsubmit=e=&gt;{
+  e.preventDefault()
+  esegui(async()=&gt;{
+    const p=dati()
+    const r=await richiesta(corrente?'PUT':'POST',corrente?'/articoli/'+p.id:'/articoli',p,etag)
+    copia(r)
+    await aggiorna('Articolo '+p.id+' salvato.')
+  })
+}</code></pre>
+    <a href="#js.servizi-salva">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-elimina" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Confermare la cancellazione dal browser</b></summary>
+    <section><p>Mostra il nome dell’articolo prima della richiesta.</p><p>Cancella la selezione solo dopo una risposta positiva del server.</p><div class="fonte"><a href="web/app.js">web/app.js · 117–124</a><button type="button">Copia</button></div>
+      <pre><code>el('elimina').onclick=()=&gt;{
+  if(!corrente||!confirm('Eliminare '+corrente.nome+' e la sua bozza?'))return
+  esegui(async()=&gt;{
+    await richiesta('DELETE','/articoli/'+corrente.id,undefined,etag)
+    copia(null)
+    await aggiorna('Articolo eliminato.')
+  })
+}</code></pre>
+    <a href="#js.servizi-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="js.servizi-filtri" data-gruppo="browser" data-db="js" data-lingua="JavaScript">
+    <summary><span>JavaScript · JavaScript</span><b>Codificare i filtri e avanzare con il cursore</b></summary>
+    <section><p>Costruisci la query dai campi e riavvia dalla prima pagina quando cambiano i filtri.</p><p>Usa il codice dell’ultima riga visibile per avanzare.</p><div class="fonte"><a href="web/app.js">web/app.js · 125–132</a><button type="button">Copia</button></div>
+      <pre><code>el('filtri').onsubmit=e=&gt;{
+  e.preventDefault()
+  const filtri=new URLSearchParams(new FormData(e.target)).toString()
+  if(lascia())esegui(()=&gt;seleziona(0,filtri))
+}
+el('nuovo').onclick=()=&gt;{if(lascia()){copia(null);el('id').focus();avviso('Scegli un codice libero.')}}
+el('prima').onclick=()=&gt;{if(lascia())esegui(()=&gt;seleziona(0))}
+el('avanti').onclick=()=&gt;{if(lascia())esegui(()=&gt;seleziona(righe[dimensione-1].id))}</code></pre>
+    <a href="#js.servizi-filtri">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-archivio" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Creare un nuovo archivio di esercizio</b></summary>
+    <section><p>Richiama lo script di manutenzione con il percorso come argomento distinto.</p><p>Il comando crea interrompe l’esecuzione se il file esiste già.</p><div class="fonte"><a href="strumenti.mjs">strumenti.mjs · 15–17</a><button type="button">Copia</button></div>
+      <pre><code>export function crea(file){
+  execFileSync(python,['-B',join(comune,'python/manutenzione.py'),'crea',file],{cwd:base,windowsHide:true})
+}</code></pre>
+    <a href="#node.servizi-archivio">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-ambiente" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Configurare il processo del backend</b></summary>
+    <section><p>Passa al servizio soltanto le variabili necessarie.</p><p>Il percorso assoluto identifica lo stesso file anche quando il figlio lavora da un’altra directory.</p><div class="fonte"><a href="strumenti.mjs">strumenti.mjs · 28–35</a><button type="button">Copia</button></div>
+      <pre><code>export async function avvia(nome,file,chiave){
+  if(!varianti.includes(nome)||chiave.length&lt;32||!existsSync(file))throw Error('Verifica variante, file e chiave')
+  const porta=await portaLibera()
+  const url='http://127.0.0.1:'+porta
+  const ambiente=Object.fromEntries(Object.entries(process.env).filter(([k])=&gt;
+    /^(Path|SystemRoot|WINDIR|TEMP|TMP|HOME|USERPROFILE|APPDATA|LOCALAPPDATA|JAVA_HOME|LANG|TZ|COMSPEC|PATHEXT)$/i.test(k)))
+  const env={...ambiente,ATLANTE_FILE:resolve(file),ATLANTE_HTTP:String(porta),
+    ATLANTE_API_KEY:chiave,PYTHONUTF8:'1',APP_ENV:'local',APP_DEBUG:'false'}</code></pre>
+    <a href="#node.servizi-ambiente">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-processo" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Avviare il server selezionato da Node</b></summary>
+    <section><p>Scegli fra cinque configurazioni note e passa gli argomenti senza una shell.</p><p>La variante lts cambia l’interprete, mantenendo lo stesso servizio Django.</p><div class="fonte"><a href="strumenti.mjs">strumenti.mjs · 36–44</a><button type="button">Copia</button></div>
+      <pre><code>const programmi={
+  django:[py('stabile'),'-B','python/avvia.py','django'],
+  lts:[py('lts'),'-B','python/avvia.py','django'],
+  flask:[py('stabile'),'-B','python/avvia.py','flask'],
+  spring:['java','-jar','spring/target/inventario-1.0.0.jar'],
+  laravel:[process.env.SCORTE_PHP||'php','-S','127.0.0.1:'+porta,'-t','laravel/public','laravel/public/index.php']
+}
+const [cmd,...args]=programmi[nome]
+const p=spawn(cmd,args,{cwd:base,env,windowsHide:true,stdio:['ignore','pipe','pipe']})</code></pre>
+    <a href="#node.servizi-processo">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-pronto" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Aspettare che il backend richieda la chiave</b></summary>
+    <section><p>Invia una richiesta senza credenziale e attendi 401.</p><p>Solo dopo questo riscontro il programma considera il servizio pronto per la prova autenticata.</p><div class="fonte"><a href="strumenti.mjs">strumenti.mjs · 55–63</a><button type="button">Copia</button></div>
+      <pre><code>for(let i=0;i&lt;180&amp;&amp;p.pid&amp;&amp;p.exitCode===null;i++){
+  try{
+    const r=await fetch(url+'/articoli',{redirect:'error',signal:AbortSignal.timeout(1600)})
+    await r.arrayBuffer()
+    if(r.status===401)return {url,porta,chiudi}
+    if(r.status&gt;=400)break
+  }catch{}
+  await pausa(120)
+}</code></pre>
+    <a href="#node.servizi-pronto">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-origine" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Tenere la chiave di servizio fuori dal browser</b></summary>
+    <section><p>Limita i percorsi e verifica host e origine prima dell’inoltro.</p><p>Il ponte aggiunge la chiave sul server e usa X-Vista come vincolo del client locale.</p><div class="fonte"><a href="web/ponte.mjs">web/ponte.mjs · 15–24</a><button type="button">Copia</button></div>
+      <pre><code>if(req.headers.host!==host || req.headers.origin &amp;&amp; req.headers.origin!==url)return rifiuta(403)
+if(req.method==='GET' &amp;&amp; file.has(req.url)){
+  const [percorso,tipo]=file.get(req.url)
+  res.setHeader('Content-Type',tipo+'; charset=utf-8')
+  return res.end(readFileSync(new URL(percorso,import.meta.url),'utf8').replace('__SERVIZIO__',nome))
+}
+if(req.headers['x-vista']!=='scorte'||!/^\/articoli(?:\/\d+)?(?:\?[^#]*)?$/.test(req.url))return rifiuta(403)
+if(!['GET','POST','PUT','DELETE'].includes(req.method))return rifiuta(405)
+const headers={'X-Laboratorio':chiave,'Content-Type':'application/json'}
+if(req.headers['if-match'])headers['If-Match']=req.headers['if-match']</code></pre>
+    <a href="#node.servizi-origine">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-dimensione" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Limitare il corpo di una richiesta HTTP</b></summary>
+    <section><p>Conta i byte mentre leggi i blocchi della richiesta.</p><p>Oltre 16 KiB il ponte risponde 413 prima di inoltrare il dato.</p><div class="fonte"><a href="web/ponte.mjs">web/ponte.mjs · 25–31</a><button type="button">Copia</button></div>
+      <pre><code>const parti=[]
+let n=0
+for await(const pezzo of req){
+  n+=pezzo.length
+  if(n&gt;16384)return rifiuta(413)
+  parti.push(pezzo)
+}</code></pre>
+    <a href="#node.servizi-dimensione">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.servizi-inoltro" data-gruppo="ponte" data-db="node" data-lingua="JavaScript">
+    <summary><span>Node.js · JavaScript</span><b>Trasmettere ETag senza inoltrare gli errori</b></summary>
+    <section><p>Copia dal servizio l’intestazione di versione e conserva il codice HTTP.</p><p>I dettagli interni degli errori del framework restano fuori dalla pagina.</p><div class="fonte"><a href="web/ponte.mjs">web/ponte.mjs · 32–39</a><button type="button">Copia</button></div>
+      <pre><code>  const r=await fetch(servizio.url+req.url,{method:req.method,headers,redirect:'error',
+    body:n?Buffer.concat(parti):undefined,signal:AbortSignal.timeout(8000)})
+  if(r.headers.has('etag'))res.setHeader('ETag',r.headers.get('etag'))
+  res.setHeader('Content-Type','application/json; charset=utf-8')
+  const dati=r.ok?await r.text():JSON.stringify({errore:r.status})
+  res.writeHead(r.status)
+  res.end(dati)
+}catch{rifiuta(502)}</code></pre>
+    <a href="#node.servizi-inoltro">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-contratto" data-gruppo="prove" data-db="http" data-lingua="JavaScript">
+    <summary><span>HTTP · JavaScript</span><b>Applicare lo stesso contratto a cinque servizi</b></summary>
+    <section><p>Crea lo schema una volta e avvia i servizi sullo stesso file temporaneo.</p><p>Ogni variante deve superare la sequenza di trenta richieste di base.</p><div class="fonte"><a href="prove.mjs">prove.mjs · 17–26</a><button type="button">Copia</button></div>
+      <pre><code>const file=join(dir,'inventario.sqlite')
+crea(file)
+for(const nome of scelte.length?scelte:varianti){
+  const servizio=await avvia(nome,file,chiave)
+  server.push(servizio)
+  const riscontri=[]
+  const api=client(servizio.url,chiave,riscontri)
+  servizio.api=api
+  await verifica(api)
+  assert.equal(riscontri.length,30)</code></pre>
+    <a href="#http.servizi-contratto">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-rifiuto" data-gruppo="prove" data-db="http" data-lingua="JavaScript">
+    <summary><span>HTTP · JavaScript</span><b>Verificare il rifiuto di dati non validi</b></summary>
+    <section><p>Prova campi di tipo errato, codice fuori intervallo e prezzo frazionario in centesimi.</p><p>Controlla che la lettura dopo i rifiuti restituisca il record iniziale.</p><div class="fonte"><a href="prove.mjs">prove.mjs · 27–36</a><button type="button">Copia</button></div>
+      <pre><code>const costanti={id:7,nome:'Quaderno',pezzi:4,centesimi:250}
+for(const dati of [{pezzi:true},{pezzi:'5'},{centesimi:1.9},{nome:'   '},{nome:'a'.repeat(81)},{id:0}]){
+  await api('POST','/articoli',422,{...costanti,...dati})
+}
+const r=await api('GET','/articoli/1',200)
+await api('PUT','/articoli/1',400,costanti,r.etag)
+await api('DELETE','/articoli/1',428)
+await api('GET','/articoli?limite=0',422)
+const lettura=await api('GET','/articoli/1',200)
+assert.deepEqual(lettura.p,r.p)</code></pre>
+    <a href="#http.servizi-rifiuto">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-chiave" data-gruppo="prove" data-db="http" data-lingua="JavaScript">
+    <summary><span>HTTP · JavaScript</span><b>Verificare una cancellazione con chiave errata</b></summary>
+    <section><p>Invia la versione corretta ma una chiave diversa.</p><p>Il servizio deve rispondere 401 e l’articolo deve essere ancora leggibile.</p><div class="fonte"><a href="prove.mjs">prove.mjs · 37–40</a><button type="button">Copia</button></div>
+      <pre><code>// Una credenziale presente ma sbagliata non deve mutare lo stato.
+const negata=client(servizio.url,randomBytes(32).toString('hex'),riscontri)
+await negata('DELETE','/articoli/1',401,undefined,r.etag)
+await api('GET','/articoli/1',200)</code></pre>
+    <a href="#http.servizi-chiave">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-desktop" data-gruppo="prove" data-db="http" data-lingua="JavaScript">
+    <summary><span>HTTP · JavaScript</span><b>Collegare PySide6 ai backend di prova</b></summary>
+    <section><p>Trasferisci porta e chiave al client di laboratorio.</p><p>Esegui le stesse operazioni con il modello e con la vista Qt in modalità fuori schermo.</p><div class="fonte"><a href="prove.mjs">prove.mjs · 42–48</a><button type="button">Copia</button></div>
+      <pre><code>if(process.argv.includes('--gui')){
+  const env={...process.env,ATLANTE_API_KEY:chiave,ATLANTE_HTTP:String(servizio.porta),SCORTE_PROVA:'1',
+             QT_QPA_PLATFORM:'offscreen',QT_QUICK_BACKEND:'software',QT_QUICK_CONTROLS_STYLE:'Basic'}
+  for(const args of [['prove/modello.py','--api-di-prova'],['python/qt.py','--prova']]){
+    const testo=execFileSync(python,['-B',...args],{cwd:gui,env,windowsHide:true,timeout:60000,encoding:'utf8'})
+    assert.match(testo,/24 gesti OK/)
+  }</code></pre>
+    <a href="#http.servizi-desktop">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-conflitto" data-gruppo="prove" data-db="http" data-lingua="JavaScript">
+    <summary><span>HTTP · JavaScript</span><b>Provare cinque scritture simultanee</b></summary>
+    <section><p>Ogni processo tenta di modificare lo stesso articolo con la medesima versione.</p><p>Una sola scrittura è ammessa e tutte le letture successive devono concordare.</p><div class="fonte"><a href="prove.mjs">prove.mjs · 53–63</a><button type="button">Copia</button></div>
+      <pre><code>if(server.length&gt;=2){
+  const p={id:9,nome:'Agenda',pezzi:4,centesimi:200}
+  const {etag}=await server[0].api('POST','/articoli',201,p)
+  const tentativi=await Promise.all(server.map((s,i)=&gt;s.api('PUT','/articoli/9',0,{...p,pezzi:8+i},etag)))
+  const vincente=tentativi.find(x=&gt;x.stato===200)
+  assert.equal(tentativi.filter(x=&gt;x.stato===412).length,server.length-1)
+  assert.ok(vincente)
+  for(const s of server)assert.deepEqual((await s.api('GET','/articoli/9',200)).p,vincente.p)
+  await server.at(-1).api('DELETE','/articoli/9',204,undefined,vincente.etag)
+  esiti.concorrenza=tentativi.map(x=&gt;x.stato).sort()
+}</code></pre>
+    <a href="#http.servizi-conflitto">Collegamento alla scheda</a></section>
+  </details>
+<details id="http.servizi-chiusura" data-gruppo="prove" data-db="http" data-lingua="JavaScript">
+    <summary><span>HTTP · JavaScript</span><b>Verificare e chiudere l’archivio temporaneo</b></summary>
+    <section><p>Controlla l’integrità dello schema e dell’indice di ricerca.</p><p>Chiudi i processi creati per la prova prima di rimuovere la cartella temporanea.</p><div class="fonte"><a href="prove.mjs">prove.mjs · 64–69</a><button type="button">Copia</button></div>
+      <pre><code>  execFileSync(python,['-B',join(comune,'python/manutenzione.py'),'verifica',file],{windowsHide:true})
+  console.log(JSON.stringify(esiti))
+}finally{
+  await Promise.all(server.map(s=&gt;s.chiudi()))
+  rmSync(dir,{recursive:true,force:true,maxRetries:5})
+}</code></pre>
+    <a href="#http.servizi-chiusura">Collegamento alla scheda</a></section>
+  </details></main><script>(function avvia(){
+  const campo=id=>document.getElementById(id)
+  const normalizza=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+  const el=[...document.querySelectorAll('details')].map(d=>({d,testo:normalizza(d.textContent+' '+d.id)}))
+  const form=document.querySelector('form')
+  function cerca(){
+    const termini=normalizza(campo('testo').value).split(/\s+/).filter(Boolean)
+    const richiesti=['gruppo','db','lingua'].map(k=>[k,campo(k).value])
+    let n=0
+    for(const {d,testo} of el){
+      d.hidden=!richiesti.every(([k,v])=>!v||d.dataset[k]===v)||!termini.every(k=>testo.includes(k))
+      if(!d.hidden)n++
+    }
+    campo('numero').textContent=n?n+(n===1?' scheda su ':' schede su ')+el.length:'Nessuna scheda. Prova a rimuovere un filtro.'
+  }
+  form.addEventListener('input',cerca)
+  form.addEventListener('submit',e=>e.preventDefault())
+  form.addEventListener('reset',()=>{setTimeout(cerca);campo('testo').focus()})
+  document.addEventListener('click',async e=>{
+    const b=e.target.closest('.fonte button')
+    if(!b)return
+    const pre=b.parentNode.nextElementSibling
+    try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copiato'}
+    catch{
+      const r=document.createRange()
+      r.selectNodeContents(pre)
+      const s=getSelection()
+      s.removeAllRanges()
+      s.addRange(r)
+      b.textContent='Premi Ctrl+C'
+    }
+    setTimeout(()=>b.textContent='Copia',1800)
+  })
+  function apri(){
+    const d=campo(location.hash.slice(1))
+    if(d?.tagName!=='DETAILS')return
+    if(d.hidden){form.reset();cerca()}
+    d.open=true
+    d.scrollIntoView()
+  }
+  window.addEventListener('hashchange',apri)
+  cerca()
+  apri()
+})()</script></body></html>

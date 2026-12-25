@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>Magazzino · Atlante</title>
+  <link rel="stylesheet" href="stile.css">
+  <script defer src="vista.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="sopra" id="tecnologia">Atlante / JavaScript</p><h1>Magazzino</h1></div>
+    <button id="aggiorna" type="button">Aggiorna</button>
+  </header>
+  <p role="status" id="messaggio">Caricamento…</p>
+  <section class="numeri" aria-label="Riepilogo" aria-live="polite">
+    <div>Articoli <strong id="articoli">–</strong></div>
+    <div>Pezzi <strong id="pezzi">–</strong></div>
+    <div>Valore <strong id="valore">–</strong></div>
+  </section>
+  <form role="search" aria-label="Filtri inventario">
+    <label>Nome prodotto
+      <input id="testo" type="search" maxlength="80" placeholder="Cerca per nome" autocomplete="off">
+    </label>
+    <label>Disponibilità
+      <select id="stato">
+        <option value="tutti">Tutti</option>
+        <option value="presenti">In magazzino</option>
+        <option value="esauriti">Esauriti</option>
+      </select>
+    </label>
+    <label>Ordina per
+      <select id="ordine">
+        <option value="id">Codice</option>
+        <option value="nome">Nome A–Z</option>
+        <option value="valore">Valore decrescente</option>
+      </select>
+    </label>
+    <button type="reset" class="secondario">Azzera</button>
+  </form>
+  <section class="pannelli" aria-label="Risultati e dettaglio">
+    <div class="lista">
+      <h2>Prodotti</h2>
+      <p id="vuoto" hidden>Nessun prodotto trovato.</p>
+      <ul id="elenco"></ul>
+    </div>
+    <aside aria-labelledby="titolo" aria-live="polite">
+      <h2 id="titolo">Dettaglio</h2>
+      <p id="invito">Scegli un prodotto.</p>
+      <div id="dettaglio" hidden>
+        <h3 id="nome"></h3>
+        <dl>
+          <dt>Pezzi</dt><dd id="quantita"></dd>
+          <dt>Prezzo unitario</dt><dd id="prezzo"></dd>
+          <dt>Valore</dt><dd id="subtotale"></dd>
+        </dl>
+      </div>
+    </aside>
+  </section>
+</main>
+<template id="riga">
+  <li><button type="button" class="prodotto">
+    <span class="nome"></span><span class="scorta"></span><span class="importo"></span>
+  </button></li>
+</template>
+</body>
+</html>

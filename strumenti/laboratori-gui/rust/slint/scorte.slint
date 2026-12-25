@@ -1,0 +1,117 @@
+import { Button, LineEdit, ScrollView } from "std-widgets.slint";
+
+export struct RigaVista { id: int, testo: string }
+export component Scorte inherits Window {
+    title: "Scorte · Slint";
+    preferred-width: 780px; preferred-height: 580px;
+    min-width: 580px; min-height: 460px;
+    background: #f1f5fa;
+    in property <bool> attesa;
+    in property <string> messaggio;
+    in property <string> totale;
+    in property <[RigaVista]> righe;
+    in-out property <string> filtro;
+    in-out property <string> nome;
+    in-out property <string> pezzi;
+    in-out property <string> prezzo;
+    callback comando(string,int);
+    VerticalLayout {
+        padding: 18px; spacing: 12px;
+        Text { text: "Scorte  /  "+root.totale; color: #152f4a; font-size: 24px; }
+        HorizontalLayout {
+            spacing: 8px;
+            LineEdit {
+                text <=> root.filtro;
+                placeholder-text: "Cerca un prodotto";
+                accessible-label: "Cerca un prodotto";
+                enabled: !root.attesa;
+                accepted => { root.comando("cerca",0); }
+            }
+            Button {
+                text: "Cerca";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("cerca",0); }
+            }
+            Button {
+                text: "Tutti";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("tutti",0); }
+            }
+        }
+        ScrollView {
+            VerticalLayout {
+                spacing: 5px;
+                for r in root.righe: Button {
+                    text: r.testo;
+                    enabled: !root.attesa;
+                    clicked => { root.comando("seleziona",r.id); }
+                }
+                Rectangle { vertical-stretch: 1; }
+            }
+        }
+        HorizontalLayout {
+            spacing: 8px;
+            Button {
+                text: "Precedente";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("precedente",0); }
+            }
+            Button {
+                text: "Successivo";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("successivo",0); }
+            }
+        }
+        Text { text: "Nome, pezzi e prezzo unitario"; color: #152f4a; }
+        HorizontalLayout {
+            spacing: 8px;
+            LineEdit {
+                text <=> root.nome;
+                placeholder-text: "Nome";
+                accessible-label: "Nome";
+                enabled: !root.attesa;
+                accepted => { root.comando("salva",0); }
+            }
+            LineEdit {
+                text <=> root.pezzi;
+                placeholder-text: "Pezzi";
+                accessible-label: "Pezzi";
+                enabled: !root.attesa;
+                accepted => { root.comando("salva",0); }
+            }
+            LineEdit {
+                text <=> root.prezzo;
+                placeholder-text: "Prezzo in euro";
+                accessible-label: "Prezzo in euro";
+                enabled: !root.attesa;
+                accepted => { root.comando("salva",0); }
+            }
+        }
+        HorizontalLayout {
+            spacing: 8px;
+            Button {
+                text: "Annulla";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("annulla",0); }
+            }
+            Button {
+                text: "Rileggi";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("rileggi",0); }
+            }
+            Button {
+                text: "Salva";
+                accessible-label: self.text;
+                enabled: !root.attesa;
+                clicked => { root.comando("salva",0); }
+            }
+        }
+        Text { text: root.attesa ? "Operazione in corso…" : root.messaggio; color: #075345; wrap: word-wrap; }
+    }
+}

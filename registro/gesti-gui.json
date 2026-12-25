@@ -1,0 +1,740 @@
+[
+  {
+    "id": 1,
+    "nome": "Quaderno",
+    "pezzi": "4",
+    "prezzo": "2,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "avvio",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "1 articolo · 2,40 EUR",
+    "righe": [
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      }
+    ],
+    "applicato": "PEN",
+    "azione": "cerca",
+    "campi": {
+      "filtro": "PEN"
+    }
+  },
+  {
+    "id": 0,
+    "nome": "",
+    "pezzi": "",
+    "prezzo": "",
+    "esito": "vuoto",
+    "messaggio": "Nessun risultato. Usa Tutti.",
+    "totale": "0 articoli · 0,00 EUR",
+    "righe": [],
+    "applicato": "inesistente",
+    "azione": "cerca",
+    "campi": {
+      "filtro": "inesistente"
+    }
+  },
+  {
+    "id": 1,
+    "nome": "Quaderno",
+    "pezzi": "4",
+    "prezzo": "2,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "tutti",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "successivo",
+    "campi": {}
+  },
+  {
+    "id": 1,
+    "nome": "Quaderno",
+    "pezzi": "4",
+    "prezzo": "2,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "precedente",
+    "campi": {}
+  },
+  {
+    "id": 3,
+    "nome": "Gomma",
+    "pezzi": "0",
+    "prezzo": "0,80",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "precedente",
+    "campi": {}
+  },
+  {
+    "id": 1,
+    "nome": "Quaderno",
+    "pezzi": "4",
+    "prezzo": "2,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "successivo",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "seleziona",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "-3",
+    "prezzo": "1,20",
+    "esito": "invalido",
+    "messaggio": "Inserisci una quantità intera tra 0 e 1.000.000.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "salva",
+    "campi": {
+      "pezzi": "-3"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "-3",
+    "prezzo": "1,20",
+    "esito": "bozza",
+    "messaggio": "Prima salva o annulla le modifiche.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "successivo",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "annullato",
+    "messaggio": "Bozza annullata.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "annulla",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "   ",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "invalido",
+    "messaggio": "Indica un nome da 1 a 80 caratteri.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "salva",
+    "campi": {
+      "nome": "   "
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "annullato",
+    "messaggio": "Bozza annullata.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "annulla",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,001",
+    "esito": "invalido",
+    "messaggio": "Prezzo non valido. Usa ad esempio 2,50.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "salva",
+    "campi": {
+      "prezzo": "1,001"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "annullato",
+    "messaggio": "Bozza annullata.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "annulla",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "3",
+    "prezzo": "1,50",
+    "esito": "salvato",
+    "messaggio": "Modifiche salvate.",
+    "totale": "3 articoli · 14,50 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "3",
+        "prezzo": "1,50"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "salva",
+    "campi": {
+      "pezzi": "3",
+      "prezzo": "1.50"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "3",
+    "prezzo": "1,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 14,50 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "3",
+        "prezzo": "1,50"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "rileggi",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "3",
+    "prezzo": "1,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "1 articolo · 4,50 EUR",
+    "righe": [
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "3",
+        "prezzo": "1,50"
+      }
+    ],
+    "applicato": "pen",
+    "azione": "cerca",
+    "campi": {
+      "filtro": "pen"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Caffè d'orzo",
+    "pezzi": "3",
+    "prezzo": "1,50",
+    "esito": "salvato",
+    "messaggio": "Modifiche salvate.",
+    "totale": "3 articoli · 14,50 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Caffè d'orzo",
+        "pezzi": "3",
+        "prezzo": "1,50"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "salva",
+    "campi": {
+      "nome": "Caffè d'orzo"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Caffè d'orzo",
+    "pezzi": "3",
+    "prezzo": "1,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "1 articolo · 4,50 EUR",
+    "righe": [
+      {
+        "id": 2,
+        "nome": "Caffè d'orzo",
+        "pezzi": "3",
+        "prezzo": "1,50"
+      }
+    ],
+    "applicato": "caffe",
+    "azione": "cerca",
+    "campi": {
+      "filtro": "caffe"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Caffè d'orzo",
+    "pezzi": "3",
+    "prezzo": "1,50",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 14,50 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Caffè d'orzo",
+        "pezzi": "3",
+        "prezzo": "1,50"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "tutti",
+    "campi": {}
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "salvato",
+    "messaggio": "Modifiche salvate.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "salva",
+    "campi": {
+      "nome": "Penna",
+      "pezzi": "2",
+      "prezzo": "1,20"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Penna",
+    "pezzi": "2",
+    "prezzo": "1,20",
+    "esito": "ok",
+    "messaggio": "Seleziona un articolo o modifica i campi.",
+    "totale": "3 articoli · 12,40 EUR",
+    "righe": [
+      {
+        "id": 1,
+        "nome": "Quaderno",
+        "pezzi": "4",
+        "prezzo": "2,50"
+      },
+      {
+        "id": 2,
+        "nome": "Penna",
+        "pezzi": "2",
+        "prezzo": "1,20"
+      },
+      {
+        "id": 3,
+        "nome": "Gomma",
+        "pezzi": "0",
+        "prezzo": "0,80"
+      }
+    ],
+    "applicato": "",
+    "azione": "rileggi",
+    "campi": {
+      "pezzi": "99"
+    }
+  }
+]

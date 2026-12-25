@@ -25,12 +25,16 @@ export function leggiFiltri(qs) {
   if (cat && /^[\w-]{1,40}$/.test(cat)) filtri.cat = cat
   if (racc && /^[\w-]{1,60}$/.test(racc)) filtri.racc = racc
   if (lv) { const l = [...new Set(lv.replace(/[^123]/g, ''))].sort().join(''); if (l && l !== '123') filtri.lv = l }
+  for (const k of ['modo','lingua','arg','ambito','versione','membro','gruppo']) {
+    const v = p.get(k)
+    if (v && /^[\p{L}\d_.#+-]{1,80}$/u.test(v)) filtri[k] = v
+  }
   return filtri
 }
 
 export function scriviFiltri(filtri = {}) {
   const p = new URLSearchParams()
-  for (const k of ['area', 'cat', 'lv', 'racc']) if (filtri[k]) p.set(k, filtri[k])
+  for (const k of ['area', 'cat', 'lv', 'racc','modo','lingua','arg','ambito','versione','membro','gruppo']) if (filtri[k]) p.set(k, filtri[k])
   const s = p.toString()
   return s ? `?${s}` : ''
 }
@@ -74,7 +78,10 @@ export function hashDi(r) {
 export function creaMemoria(archivio, prefisso = PREFISSO) {
   const scorta = new Map()
   return {
+    temporanea: () => !archivio || scorta.size > 0,
     leggi(k, altrimenti) {
+      // Una scrittura rifiutata prevale sulla copia persistente obsoleta.
+      if (scorta.has(k)) return scorta.get(k) === null ? altrimenti : JSON.parse(scorta.get(k))
       try {
         const grezzo = archivio ? archivio.getItem(prefisso + k) : scorta.get(k)
         if (grezzo == null) return altrimenti
@@ -84,9 +91,13 @@ export function creaMemoria(archivio, prefisso = PREFISSO) {
     },
     scrivi(k, v) {
       const testo = JSON.stringify(v)
-      try { if (archivio) archivio.setItem(prefisso + k, testo); else scorta.set(k, testo) } catch { scorta.set(k, testo) }
+      try {
+        if (archivio) { archivio.setItem(prefisso + k, testo); scorta.delete(k); return true }
+      } catch { /* conserva la modifica nella finestra corrente */ }
+      scorta.set(k, testo)
+      return false
     },
-    togli(k) { try { archivio?.removeItem(prefisso + k) } catch { /* niente */ } scorta.delete(k) },
+    togli(k) { try { archivio?.removeItem(prefisso + k); scorta.delete(k) } catch { scorta.set(k, null) } },
   }
 }
 

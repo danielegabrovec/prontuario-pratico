@@ -1,0 +1,14 @@
+{
+  "name": "atlante-scorte",
+  "private": true,
+  "version": "1.0.0",
+  "main": "principale.cjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "typescript": "7.1.2"
+  }
+}

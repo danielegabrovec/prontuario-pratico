@@ -1,0 +1,1844 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Scorte desktop · Repository</title>
+  <style>
+  *{box-sizing:border-box}body{margin:0;color:#163552;background:#f2f6fa;font:16px/1.5 system-ui,sans-serif}
+  main,header>div{max-width:1080px;margin:auto;padding:22px clamp(14px,4vw,36px)}
+  header{color:white;background:#14395b;border-bottom:5px solid #148477}header p{margin:0;color:#cae7ff}
+  h1{margin:4px 0;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em}
+  nav,.fonte{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  nav a{color:white}a{color:#14509a;overflow-wrap:anywhere}
+  form{display:grid;grid-template-columns:2fr repeat(3,1fr) auto;align-items:end;gap:10px}
+  label{display:grid;gap:5px;min-width:0;font-weight:600;font-size:.92rem}
+  input,select,button{color:inherit;background:white;border:1px solid #7990a3;border-radius:7px;padding:9px;min-height:42px;width:100%;min-width:0;font:inherit}
+  button{cursor:pointer;background:#006456;color:white;border:0;width:auto;padding-inline:16px}
+  :focus-visible{outline:3px solid #cd6500;outline-offset:3px}
+  details{background:white;border:1px solid #cad7e4;border-radius:10px;margin-bottom:8px;overflow-wrap:anywhere}
+  summary{cursor:pointer;padding:14px}summary span{display:inline-block;width:245px;max-width:92%;color:#006456;font-size:.9rem}
+  details[open]{border-color:#087a70}details[open] summary{border-bottom:1px solid #cad7e4}
+  section{padding:0 20px 20px}pre{padding:16px;border-radius:8px;background:#102e48;color:#f5fbff;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+  .fonte{justify-content:space-between}.esito{background:#e5f6ef;color:#075044;border-left:4px solid #006456;padding:12px}
+  @media(max-width:840px){form{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}summary span{display:block;width:auto}}
+  @media(max-width:420px){form{grid-template-columns:1fr}}
+  </style></head>
+  <body><header><div><p>Prontuario Pratico · Daniele Gabrovec</p>
+  <h1>Scorte desktop</h1><nav><a href="LEGGIMI.md">Primo avvio</a><a href="AVVIO.md">Configurazioni</a>
+  <a href="ALGORITMI.md">Indice dei file</a></nav></div></header>
+  <main><form role="search">
+  <label>Cerca nel codice<input id="testo" type="search" placeholder="filtro, selezione, binding…"></label>
+  <label>Sezione<select id="gruppo"><option value="">Tutte</option><option value="avvio">Aprire la finestra</option><option value="cerca">Cercare un prodotto</option><option value="elenco">Selezionare una riga</option><option value="editor">Modificare i campi</option><option value="azioni">Salvare o annullare</option><option value="attesa">Gestire l’attesa</option><option value="test">Verificare il risultato</option><option value="motore">Modello e archivio</option></select></label>
+  <label>Vista o modulo<select id="db"><option value="">Tutti</option><option value="tkinter">Tkinter</option><option value="pyside">PySide6 Widgets</option><option value="qml">PySide6 QML</option><option value="qt">C++ Qt Widgets</option><option value="quick">C++ Qt Quick</option><option value="gpui">GPUI</option><option value="slint">Slint</option><option value="egui">egui</option><option value="iced">iced</option><option value="wpf">WPF</option><option value="avalonia">Avalonia</option><option value="winui">WinUI 3</option><option value="maui">.NET MAUI</option><option value="electron">Electron</option><option value="tauri">Tauri</option><option value="dbcodice">SQLite e backend HTTP</option><option value="py">Regole e sessione</option><option value="cs">Modello condiviso .NET</option><option value="rust">Ponte fra Rust e Python</option></select></label>
+  <label>Linguaggio<select id="lingua"><option value="">Tutti</option><option value="Python">Python</option><option value="QML">QML</option><option value="C++">C++</option><option value="Rust">Rust</option><option value="Slint">Slint</option><option value="JavaScript">JavaScript</option><option value="HTML">HTML</option><option value="TypeScript">TypeScript</option><option value="C#">C#</option><option value="XAML">XAML</option><option value="AXAML">AXAML</option></select></label>
+  <button type="reset">Azzera</button></form>
+  <p id="numero" role="status"></p><p>Apri una scheda e copia il frammento. Per eseguirlo usa il file completo su un archivio di prova. I comandi di avvio sono nelle configurazioni.</p>
+  <details id="tkinter.scorte-avvio" data-gruppo="avvio" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Caricare un layout XML in Tkinter</b></summary>
+    <section><p>Leggi lo schema di Qt Designer e traduci soltanto i controlli previsti.</p><p>Lo stesso file alimenta anche i due esempi Widgets.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 24–28</a><button type="button">Copia</button></div>
+      <pre><code>stile = ttk.Style(self.root)
+stile.configure(&quot;TButton&quot;, padding=8)
+stile.configure(&quot;Treeview&quot;, rowheight=32)
+schema = ET.parse(base/&quot;viste/Scorte.ui&quot;).getroot()
+self.layout(self.root, schema.find(&quot;widget/layout&quot;))</code></pre>
+    <a href="#tkinter.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="tkinter.scorte-cerca" data-gruppo="cerca" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Collegare la ricerca con StringVar</b></summary>
+    <section><p>Conserva una variabile per nome di campo.</p><p>Modificando filtro cambi il testo visibile senza avviare subito una query.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 49–56</a><button type="button">Copia</button></div>
+      <pre><code>else:
+    valore = self.valori[nome] = tk.StringVar(value=testo)
+    if tipo == &quot;QLineEdit&quot;:
+        ttk.Label(pannello, text=proprieta(definizione,&quot;accessibleName&quot;)).pack(side=&quot;left&quot;,padx=4)
+        w = ttk.Entry(pannello, textvariable=valore, width=12)
+    else:
+        w = ttk.Label(pannello, textvariable=valore, wraplength=585,
+                      font=(&quot;Segoe UI&quot;, 18 if nome==&quot;totale&quot; else 10))</code></pre>
+    <a href="#tkinter.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="tkinter.scorte-elenco" data-gruppo="elenco" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Selezionare per chiave in Treeview</b></summary>
+    <section><p>Usa il codice come iid e rendi visibile la riga attiva.</p><p>Cerca PEN e verifica che la prima riga conservi il codice 2.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 81–92</a><button type="button">Copia</button></div>
+      <pre><code>def mostra(self, stato):
+    for k in (*campi, &quot;totale&quot;, &quot;messaggio&quot;):
+        self.scrivi(k,stato[k])
+    elenco = self.controlli[&quot;elenco&quot;]
+    elenco.delete(*elenco.get_children())
+    for p in stato[&quot;righe&quot;]:
+        elenco.insert(&quot;&quot;, &quot;end&quot;, iid=str(p[&quot;id&quot;]), values=(p[&quot;nome&quot;],p[&quot;pezzi&quot;],p[&quot;prezzo&quot;]))
+    if stato[&quot;id&quot;]:
+        elenco.selection_set(str(stato[&quot;id&quot;]))
+        elenco.see(str(stato[&quot;id&quot;]))
+    if stato[&quot;campo&quot;]:
+        self.controlli[stato[&quot;campo&quot;]].focus_set()</code></pre>
+    <a href="#tkinter.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="tkinter.scorte-editor" data-gruppo="editor" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Leggere e riscrivere il testo di Entry</b></summary>
+    <section><p>Lascia il prezzo in forma testuale durante la modifica.</p><p>Il dominio distingue la virgola decimale da una bozza incompleta.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 75–79</a><button type="button">Copia</button></div>
+      <pre><code>def leggi(self, k):
+    return self.valori[k].get()
+
+def scrivi(self, k, v):
+    self.valori[k].set(v)</code></pre>
+    <a href="#tkinter.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="tkinter.scorte-azioni" data-gruppo="azioni" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Collegare pulsanti, Invio ed Esc</b></summary>
+    <section><p>Fissa il nome del pulsante quando crei la callback.</p><p>In questo modo ogni clic mantiene la propria azione anche dopo il ciclo.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 61–73</a><button type="button">Copia</button></div>
+      <pre><code>def collega(self, invia):
+    for k, w in self.controlli.items():
+        if isinstance(w, ttk.Button):
+            w.configure(command=lambda op=k: invia(op))
+    elenco = self.controlli[&quot;elenco&quot;]
+    def apri(_):
+        if elenco.selection():
+            invia(&quot;seleziona&quot;,int(elenco.selection()[0]))
+    elenco.bind(&quot;&lt;ButtonRelease-1&gt;&quot;, apri)
+    elenco.bind(&quot;&lt;Return&gt;&quot;, apri)
+    self.controlli[&quot;filtro&quot;].bind(&quot;&lt;Return&gt;&quot;, lambda _: invia(&quot;cerca&quot;))
+    self.root.bind(&quot;&lt;Control-s&gt;&quot;, lambda _: invia(&quot;salva&quot;))
+    self.root.bind(&quot;&lt;Escape&gt;&quot;, lambda _: invia(&quot;annulla&quot;))</code></pre>
+    <a href="#tkinter.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="tkinter.scorte-attesa" data-gruppo="attesa" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Sospendere i comandi durante la lettura</b></summary>
+    <section><p>Disabilita i controlli finché il lavoro è in corso.</p><p>Riabilitali anche in caso di errore per consentire la rilettura.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 94–98</a><button type="button">Copia</button></div>
+      <pre><code>def attendi(self, valore):
+    for w in self.controlli.values():
+        w.state([&quot;disabled&quot; if valore else &quot;!disabled&quot;])
+    if valore:
+        self.scrivi(&quot;messaggio&quot;,&quot;Operazione in corso…&quot;)</code></pre>
+    <a href="#tkinter.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="tkinter.scorte-test" data-gruppo="test" data-db="tkinter" data-lingua="Python">
+    <summary><span>Tkinter · Python</span><b>Provare i comandi senza usare il mouse</b></summary>
+    <section><p>Genera l’evento di selezione e invoca i pulsanti veri.</p><p>Il test esegue il codice collegato dalla vista.</p><div class="fonte"><a href="python/tk.py">python/tk.py · 100–106</a><button type="button">Copia</button></div>
+      <pre><code>def premi(self, op, id):
+    if op == &quot;seleziona&quot;:
+        elenco = self.controlli[&quot;elenco&quot;]
+        elenco.selection_set(str(id))
+        elenco.event_generate(&quot;&lt;ButtonRelease-1&gt;&quot;)
+    else:
+        self.controlli[op].invoke()</code></pre>
+    <a href="#tkinter.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-avvio" data-gruppo="avvio" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Aprire Scorte.ui con QUiLoader</b></summary>
+    <section><p>Carica il file dal percorso del progetto.</p><p>La finestra si adatta alla larghezza disponibile distribuendo lo spazio fra le colonne.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 24–28</a><button type="button">Copia</button></div>
+      <pre><code>self.root = QUiLoader().load(str(base/&quot;viste/Scorte.ui&quot;))
+self.root.resize(790,560)
+self.root.elenco.horizontalHeader().setSectionResizeMode(QHeaderView.Stretch)
+self.root.elenco.verticalHeader().hide()
+self.root.show()</code></pre>
+    <a href="#pyside.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-cerca" data-gruppo="cerca" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Filtrare con Invio o con il pulsante</b></summary>
+    <section><p>Collega il campo filtro e il pulsante Cerca allo stesso comando.</p><p>Prova anche un nome assente e poi premi Tutti.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 34–40</a><button type="button">Copia</button></div>
+      <pre><code>for tasto in self.root.findChildren(QPushButton):
+    nome = tasto.objectName()
+    if nome:
+        tasto.clicked.connect(lambda attivo=False, k=nome: invia(k))
+self.root.filtro.returnPressed.connect(self.root.cerca.click)
+self.root.elenco.cellClicked.connect(self.seleziona)
+self.root.elenco.cellActivated.connect(self.seleziona)</code></pre>
+    <a href="#pyside.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-elenco" data-gruppo="elenco" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Riempire e selezionare una QTableWidget</b></summary>
+    <section><p>Svuota la vecchia selezione prima di disegnare le righe.</p><p>Recupera la riga corrente confrontando gli ID.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 63–70</a><button type="button">Copia</button></div>
+      <pre><code>tabella = self.root.elenco
+tabella.setRowCount(len(self.righe))
+tabella.clearSelection()
+for i, p in enumerate(self.righe):
+    for j, k in enumerate((&quot;nome&quot;,&quot;pezzi&quot;,&quot;prezzo&quot;)):
+        tabella.setItem(i,j,QTableWidgetItem(p[k]))
+    if p[&quot;id&quot;] == stato[&quot;id&quot;]:
+        tabella.selectRow(i)</code></pre>
+    <a href="#pyside.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-editor" data-gruppo="editor" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Leggere i campi per objectName</b></summary>
+    <section><p>Mantieni stabili i nomi del file UI.</p><p>Il ponte legge il testo con la stessa interfaccia usata dalla vista QML.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 46–53</a><button type="button">Copia</button></div>
+      <pre><code>def controllo(self, k):
+    return self.root.findChild(QObject,k)
+
+def leggi(self, k):
+    return self.controllo(k).property(&quot;text&quot;)
+
+def scrivi(self, k, v):
+    self.controllo(k).setProperty(&quot;text&quot;,v)</code></pre>
+    <a href="#pyside.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-azioni" data-gruppo="azioni" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Instradare Salva e Annulla in PySide6</b></summary>
+    <section><p>Cattura il nome del pulsante nel parametro di default.</p><p>Il primo argomento del segnale può contenere lo stato di spunta.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 30–37</a><button type="button">Copia</button></div>
+      <pre><code>def collega(self, invia):
+    if self.qml:
+        self.root.comando.connect(invia)
+    else:
+        for tasto in self.root.findChildren(QPushButton):
+            nome = tasto.objectName()
+            if nome:
+                tasto.clicked.connect(lambda attivo=False, k=nome: invia(k))</code></pre>
+    <a href="#pyside.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-attesa" data-gruppo="attesa" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Bloccare la finestra durante un comando</b></summary>
+    <section><p>Disabilita la finestra Widgets mentre il ponte lavora.</p><p>Il messaggio esplicito spiega il motivo dell’attesa.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 75–81</a><button type="button">Copia</button></div>
+      <pre><code>def attendi(self, valore):
+    if self.qml:
+        self.root.setProperty(&quot;attesa&quot;,valore)
+    else:
+        self.root.setEnabled(not valore)
+    if valore:
+        self.scrivi(&quot;messaggio&quot;,&quot;Operazione in corso…&quot;)</code></pre>
+    <a href="#pyside.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="pyside.scorte-test" data-gruppo="test" data-db="pyside" data-lingua="Python">
+    <summary><span>PySide6 Widgets · Python</span><b>Provare una selezione dopo il filtro</b></summary>
+    <section><p>Risolvi il codice in un indice soltanto al momento del clic.</p><p>La posizione di Penna cambia dopo la ricerca.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 83–91</a><button type="button">Copia</button></div>
+      <pre><code>def premi(self, k, id):
+    if k == &quot;seleziona&quot;:
+        if self.qml:
+            self.root.comando.emit(k,id)
+        else:
+            riga = next(i for i,p in enumerate(self.righe) if p[&quot;id&quot;]==id)
+            self.root.elenco.cellClicked.emit(riga,0)
+    else:
+        self.controllo(k).click()</code></pre>
+    <a href="#pyside.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-avvio" data-gruppo="avvio" data-db="qml" data-lingua="Python">
+    <summary><span>PySide6 QML · Python</span><b>Caricare Qt Quick da Python</b></summary>
+    <section><p>Conserva il motore per tutta la vita della finestra.</p><p>Controlla il tipo della radice prima di collegare i segnali.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 17–22</a><button type="button">Copia</button></div>
+      <pre><code>if qml:
+    self.motore = QQmlApplicationEngine()
+    self.motore.load(QUrl.fromLocalFile(str(base/&quot;viste/Scorte.qml&quot;)))
+    self.root = self.motore.rootObjects()[0]
+    if not isinstance(self.root,QQuickWindow):
+        raise TypeError(&quot;Finestra QML assente&quot;)</code></pre>
+    <a href="#qml.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-cerca" data-gruppo="cerca" data-db="qml" data-lingua="QML">
+    <summary><span>PySide6 QML · QML</span><b>Cercare con il tasto Invio in QML</b></summary>
+    <section><p>Usa il testo del campo come bozza.</p><p>Solo il segnale di conferma invia il filtro alla sessione.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 26–31</a><button type="button">Copia</button></div>
+      <pre><code>TextField {
+    objectName: &quot;filtro&quot;; placeholderText: &quot;Cerca un prodotto&quot;
+    Accessible.name: placeholderText; Layout.fillWidth: true
+    maximumLength: 80
+    onAccepted: finestra.comando(&quot;cerca&quot;,0)
+}</code></pre>
+    <a href="#qml.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-elenco" data-gruppo="elenco" data-db="qml" data-lingua="QML">
+    <summary><span>PySide6 QML · QML</span><b>Selezionare un delegato di ListView</b></summary>
+    <section><p>Ogni delegato legge il prodotto dal modello.</p><p>Il segnale invia il suo ID anche se la ricerca sposta la riga.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 44–55</a><button type="button">Copia</button></div>
+      <pre><code>ListView {
+    objectName: &quot;elenco&quot;; clip: true
+    Layout.fillWidth: true; Layout.fillHeight: true
+    ScrollBar.vertical: ScrollBar {}
+    delegate: ItemDelegate {
+        required property var modelData
+        width: ListView.view.width
+        text: modelData.nome+&quot;    ·    &quot;+modelData.pezzi+&quot; pz    ·    &quot;+modelData.prezzo+&quot; €&quot;
+        background: Rectangle { color: modelData.id===finestra.attivo?&quot;#c5ece0&quot;:&quot;white&quot; }
+        onClicked: finestra.comando(&quot;seleziona&quot;,modelData.id)
+    }
+}</code></pre>
+    <a href="#qml.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-editor" data-gruppo="editor" data-db="qml" data-lingua="QML">
+    <summary><span>PySide6 QML · QML</span><b>Inserire pezzi e prezzo da tastiera</b></summary>
+    <section><p>Assegna nomi accessibili ai due valori numerici.</p><p>Scrivi 1,001 nel prezzo e verifica il ritorno del focus sul campo errato.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 78–89</a><button type="button">Copia</button></div>
+      <pre><code>TextField {
+    objectName: &quot;pezzi&quot;; placeholderText: &quot;Pezzi&quot;
+    Accessible.name: placeholderText; Layout.fillWidth: true
+    maximumLength: 15
+    onAccepted: finestra.comando(&quot;salva&quot;,0)
+}
+TextField {
+    objectName: &quot;prezzo&quot;; placeholderText: &quot;Prezzo in euro&quot;
+    Accessible.name: placeholderText; Layout.fillWidth: true
+    maximumLength: 15
+    onAccepted: finestra.comando(&quot;salva&quot;,0)
+}</code></pre>
+    <a href="#qml.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-azioni" data-gruppo="azioni" data-db="qml" data-lingua="QML">
+    <summary><span>PySide6 QML · QML</span><b>Salvare e annullare da tastiera in QML</b></summary>
+    <section><p>Usa le scorciatoie della finestra per inviare lo stesso segnale dei pulsanti.</p><p>La validazione rimane nel modello.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 11–15</a><button type="button">Copia</button></div>
+      <pre><code>signal comando(string azione, int codice)
+property bool attesa: true
+property int attivo: 0
+Shortcut { sequence: StandardKey.Save; enabled: !finestra.attesa; onActivated: finestra.comando(&quot;salva&quot;,0) }
+Shortcut { sequence: &quot;Escape&quot;; enabled: !finestra.attesa; onActivated: finestra.comando(&quot;annulla&quot;,0) }</code></pre>
+    <a href="#qml.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-attesa" data-gruppo="attesa" data-db="qml" data-lingua="QML">
+    <summary><span>PySide6 QML · QML</span><b>Disabilitare insieme i controlli QML</b></summary>
+    <section><p>Lega il layout alla proprietà attesa.</p><p>Quando arriva la risposta il ponte cambia un solo valore e riabilita i figli.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 17–23</a><button type="button">Copia</button></div>
+      <pre><code>ColumnLayout {
+    anchors.fill: parent; anchors.margins: 18; spacing: 10
+    enabled: !finestra.attesa
+    Label {
+        objectName: &quot;totale&quot;; font.bold: true; font.pixelSize: 24
+        color: &quot;#152f4a&quot;; text: &quot;Scorte&quot;
+    }</code></pre>
+    <a href="#qml.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="qml.scorte-test" data-gruppo="test" data-db="qml" data-lingua="Python">
+    <summary><span>PySide6 QML · Python</span><b>Verificare righe e selezione da Python</b></summary>
+    <section><p>Aggiorna ID e modello prima del controllo della bozza.</p><p>Dopo la ricerca di PEN, il codice scelto deve essere 2.</p><div class="fonte"><a href="python/qt.py">python/qt.py · 55–61</a><button type="button">Copia</button></div>
+      <pre><code>def mostra(self, stato):
+    for k in (*campi,&quot;totale&quot;,&quot;messaggio&quot;):
+        self.scrivi(k,stato[k])
+    self.righe = stato[&quot;righe&quot;]
+    if self.qml:
+        self.root.setProperty(&quot;attivo&quot;,stato[&quot;id&quot;])
+        self.controllo(&quot;elenco&quot;).setProperty(&quot;model&quot;,self.righe)</code></pre>
+    <a href="#qml.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-avvio" data-gruppo="avvio" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Creare i controlli con AUTOUIC</b></summary>
+    <section><p>La build genera ui_Scorte.h dal file Designer.</p><p>La classe di collegamento imposta le colonne dopo la creazione dei controlli.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 12–16</a><button type="button">Copia</button></div>
+      <pre><code>auto* widget=qobject_cast&lt;QWidget*&gt;(root);
+Ui::Scorte ui;
+ui.setupUi(widget);
+ui.elenco-&gt;horizontalHeader()-&gt;setSectionResizeMode(QHeaderView::Stretch);
+ui.elenco-&gt;verticalHeader()-&gt;hide();</code></pre>
+    <a href="#qt.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-cerca" data-gruppo="cerca" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Associare il filtro al pulsante Cerca</b></summary>
+    <section><p>Usa il clic del pulsante anche per Invio.</p><p>Il nome oggetto coincide con il comando che il modello comprende.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 17–20</a><button type="button">Copia</button></div>
+      <pre><code>for(auto* tasto:widget-&gt;findChildren&lt;QPushButton*&gt;()){
+    connect(tasto,&amp;QPushButton::clicked,this,[this,tasto]{invia(tasto-&gt;objectName());});
+}
+connect(ui.filtro,&amp;QLineEdit::returnPressed,ui.cerca,&amp;QPushButton::click);</code></pre>
+    <a href="#qt.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-elenco" data-gruppo="elenco" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Tradurre la cella in codice prodotto</b></summary>
+    <section><p>Risali alla riga del modello con l’indice visualizzato.</p><p>Invia la chiave al dominio sia dal mouse sia dalla tastiera.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 21–25</a><button type="button">Copia</button></div>
+      <pre><code>auto seleziona=[this](int i,int){
+    invia(&quot;seleziona&quot;,stato[&quot;righe&quot;].toArray().at(i).toObject()[&quot;id&quot;].toInt());
+};
+connect(ui.elenco,&amp;QTableWidget::cellClicked,this,seleziona);
+connect(ui.elenco,&amp;QTableWidget::cellActivated,this,seleziona);</code></pre>
+    <a href="#qt.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-editor" data-gruppo="editor" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Aggiornare i valori dopo una modifica</b></summary>
+    <section><p>Ricrea le celle con nome, pezzi e prezzo.</p><p>Il confronto con il codice permette di selezionare di nuovo il prodotto salvato.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 65–74</a><button type="button">Copia</button></div>
+      <pre><code>auto* tabella=qobject_cast&lt;QTableWidget*&gt;(campo(&quot;elenco&quot;));
+tabella-&gt;setRowCount(righe.size());
+tabella-&gt;clearSelection();
+for(int i=0;i&lt;righe.size();i++){
+    const auto r=righe[i].toObject();
+    int colonna=0;
+    for(const auto* k:{&quot;nome&quot;,&quot;pezzi&quot;,&quot;prezzo&quot;})
+        tabella-&gt;setItem(i,colonna++,new QTableWidgetItem(r[k].toString()));
+    if(r[&quot;id&quot;].toInt()==id)tabella-&gt;selectRow(i);
+}</code></pre>
+    <a href="#qt.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-azioni" data-gruppo="azioni" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Inviare la bozza a un processo Python</b></summary>
+    <section><p>Copia lo stato e sovrapponi i campi correnti prima di serializzare.</p><p>Chiudi il canale di scrittura affinché il processo riceva la fine del messaggio.</p><div class="fonte"><a href="cpp/sessione.cpp">cpp/sessione.cpp · 20–31</a><button type="button">Copia</button></div>
+      <pre><code>void Finestra::invia(QString azione,int codice){
+    if(inCorso)return;
+    auto dati=stato;
+    if(!dati.isEmpty())
+        for(const auto* k:{&quot;nome&quot;,&quot;pezzi&quot;,&quot;prezzo&quot;,&quot;filtro&quot;})
+            dati[k]=campo(k)-&gt;property(&quot;text&quot;).toString();
+    const QJsonObject richiesta{{&quot;azione&quot;,azione},{&quot;codice&quot;,codice},{&quot;stato&quot;,dati}};
+    occupata(true);
+    scrivi(&quot;messaggio&quot;,&quot;Operazione in corso…&quot;);
+    processo.start(qEnvironmentVariable(&quot;SCORTE_PYTHON&quot;,&quot;python&quot;),{&quot;-B&quot;,&quot;motore/sessione.py&quot;});
+    processo.write(QJsonDocument(richiesta).toJson(QJsonDocument::Compact));
+    processo.closeWriteChannel();</code></pre>
+    <a href="#qt.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-attesa" data-gruppo="attesa" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Leggere il risultato senza bloccare Qt</b></summary>
+    <section><p>Controlla uscita e tipo JSON prima di sostituire lo stato.</p><p>In caso di errore mostra un messaggio e sblocca i controlli.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 36–43</a><button type="button">Copia</button></div>
+      <pre><code>connect(&amp;processo,&amp;QProcess::errorOccurred,this,[this]{errore();});
+connect(&amp;processo,&amp;QProcess::finished,this,[this](int codice,QProcess::ExitStatus fine){
+    const auto dati=QJsonDocument::fromJson(processo.readAllStandardOutput());
+    if(codice||fine!=QProcess::NormalExit||!dati.isObject())return errore();
+    stato=dati.object();
+    occupata(false);
+    mostra();
+    if(!casi.isEmpty())QTimer::singleShot(10,this,&amp;Finestra::verifica);</code></pre>
+    <a href="#qt.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-test" data-gruppo="test" data-db="qt" data-lingua="C++">
+    <summary><span>C++ Qt Widgets · C++</span><b>Confrontare il risultato con il caso atteso</b></summary>
+    <section><p>Verifica gli esiti interni e il testo presente nei controlli.</p><p>Interrompi al primo scarto indicando quale campo è diverso.</p><div class="fonte"><a href="cpp/sessione.cpp">cpp/sessione.cpp · 34–43</a><button type="button">Copia</button></div>
+      <pre><code>void Finestra::verifica(){
+    const auto attesi=casi[indice].toObject()[&quot;atteso&quot;].toObject();
+    for(auto i=attesi.begin();i!=attesi.end();++i){
+        auto k=i.key();
+        const auto letto=(k==&quot;id&quot;||k==&quot;esito&quot;)?stato.value(k):QJsonValue(campo(k)-&gt;property(&quot;text&quot;).toString());
+        if(letto!=i.value()){
+            qCritical()&lt;&lt;indice&lt;&lt;k&lt;&lt;letto&lt;&lt;i.value();
+            return QCoreApplication::exit(1);
+        }
+    }</code></pre>
+    <a href="#qt.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-avvio" data-gruppo="avvio" data-db="quick" data-lingua="C++">
+    <summary><span>C++ Qt Quick · C++</span><b>Caricare il file QML da C++</b></summary>
+    <section><p>Seleziona lo stile prima del caricamento.</p><p>Controlla che il motore abbia creato almeno una radice.</p><div class="fonte"><a href="cpp/main.cpp">cpp/main.cpp · 15–22</a><button type="button">Copia</button></div>
+      <pre><code>bool qml=args.contains(&quot;--qml&quot;);
+QQmlApplicationEngine engine;
+QWidget finestra;
+if(qml){
+    qputenv(&quot;QT_QUICK_CONTROLS_STYLE&quot;,&quot;Basic&quot;);
+    engine.load(QUrl::fromLocalFile(QDir::current().filePath(&quot;viste/Scorte.qml&quot;)));
+    if(engine.rootObjects().isEmpty())return 2;
+}</code></pre>
+    <a href="#qt.scorte-quick-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-cerca" data-gruppo="cerca" data-db="quick" data-lingua="QML">
+    <summary><span>C++ Qt Quick · QML</span><b>Applicare e azzerare il filtro Qt Quick</b></summary>
+    <section><p>Cerca usa il testo corrente e Tutti ripristina la lista.</p><p>Sono due comandi distinti sullo stesso segnale QML.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 32–41</a><button type="button">Copia</button></div>
+      <pre><code>Azione {
+    objectName: &quot;cerca&quot;; text: &quot;Cerca&quot;
+    onClicked: finestra.comando(objectName,0)
+    Layout.fillWidth: true
+}
+Azione {
+    objectName: &quot;tutti&quot;; text: &quot;Tutti&quot;
+    onClicked: finestra.comando(objectName,0)
+    Layout.fillWidth: true
+}</code></pre>
+    <a href="#qt.scorte-quick-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-elenco" data-gruppo="elenco" data-db="quick" data-lingua="C++">
+    <summary><span>C++ Qt Quick · C++</span><b>Passare la lista da C++ a Qt Quick</b></summary>
+    <section><p>Aggiorna il modello del controllo elenco e il codice attivo.</p><p>Il delegato decide quale riga evidenziare.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 56–63</a><button type="button">Copia</button></div>
+      <pre><code>void Finestra::mostra(){
+    for(const auto* k:{&quot;nome&quot;,&quot;pezzi&quot;,&quot;prezzo&quot;,&quot;filtro&quot;,&quot;totale&quot;,&quot;messaggio&quot;})
+        scrivi(k,stato[k].toString());
+    const auto righe=stato[&quot;righe&quot;].toArray();
+    const int id=stato[&quot;id&quot;].toInt();
+    if(quick){
+        root-&gt;setProperty(&quot;attivo&quot;,id);
+        campo(&quot;elenco&quot;)-&gt;setProperty(&quot;model&quot;,righe.toVariantList());</code></pre>
+    <a href="#qt.scorte-quick-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-editor" data-gruppo="editor" data-db="quick" data-lingua="C++">
+    <summary><span>C++ Qt Quick · C++</span><b>Trovare e aggiornare un campo QML da C++</b></summary>
+    <section><p>Cerca il controllo per objectName.</p><p>Un nome errato nel file QML emerge subito quando viene aggiornato il campo.</p><div class="fonte"><a href="cpp/finestra.cpp">cpp/finestra.cpp · 47–54</a><button type="button">Copia</button></div>
+      <pre><code>QObject* Finestra::campo(const QString&amp; nome) const {
+    auto* c=root-&gt;findChild&lt;QObject*&gt;(nome);
+    if(!c)qFatal(&quot;Controllo assente&quot;);
+    return c;
+}
+void Finestra::scrivi(const QString&amp; nome,const QString&amp; valore){
+    campo(nome)-&gt;setProperty(&quot;text&quot;,valore);
+}</code></pre>
+    <a href="#qt.scorte-quick-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-azioni" data-gruppo="azioni" data-db="quick" data-lingua="QML">
+    <summary><span>C++ Qt Quick · QML</span><b>Distinguere Annulla, Rileggi e Salva</b></summary>
+    <section><p>Annulla recupera l’ultima copia conosciuta e Rileggi interroga l’archivio.</p><p>Dopo un conflitto scegli Rileggi per vedere la nuova versione.</p><div class="fonte"><a href="viste/Scorte.qml">viste/Scorte.qml · 93–107</a><button type="button">Copia</button></div>
+      <pre><code>Azione {
+    objectName: &quot;annulla&quot;; text: &quot;Annulla&quot;
+    onClicked: finestra.comando(objectName,0)
+    Layout.fillWidth: true
+}
+Azione {
+    objectName: &quot;rileggi&quot;; text: &quot;Rileggi&quot;
+    onClicked: finestra.comando(objectName,0)
+    Layout.fillWidth: true
+}
+Azione {
+    objectName: &quot;salva&quot;; text: &quot;Salva&quot;
+    onClicked: finestra.comando(objectName,0)
+    Layout.fillWidth: true
+}</code></pre>
+    <a href="#qt.scorte-quick-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-attesa" data-gruppo="attesa" data-db="quick" data-lingua="C++">
+    <summary><span>C++ Qt Quick · C++</span><b>Ripristinare la vista se il processo fallisce</b></summary>
+    <section><p>Aggiorna insieme il flag C++ e quello QML.</p><p>Un errore del processo deve lasciare una possibilità di riprovare.</p><div class="fonte"><a href="cpp/sessione.cpp">cpp/sessione.cpp · 8–18</a><button type="button">Copia</button></div>
+      <pre><code>void Finestra::occupata(bool attesa){
+    inCorso=attesa;
+    if(quick)root-&gt;setProperty(&quot;attesa&quot;,attesa);
+    else root-&gt;setProperty(&quot;enabled&quot;,!attesa);
+}
+
+void Finestra::errore(){
+    occupata(false);
+    scrivi(&quot;messaggio&quot;,&quot;Processo non disponibile. Controlla Python e la cartella di avvio.&quot;);
+    if(!casi.isEmpty())QCoreApplication::exit(1);
+}</code></pre>
+    <a href="#qt.scorte-quick-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="qt.scorte-quick-test" data-gruppo="test" data-db="quick" data-lingua="C++">
+    <summary><span>C++ Qt Quick · C++</span><b>Riprodurre le azioni del test da C++</b></summary>
+    <section><p>Invia il comando QML o emetti il segnale della tabella Widgets.</p><p>Usa lo stesso file di casi per fare emergere divergenze.</p><div class="fonte"><a href="cpp/sessione.cpp">cpp/sessione.cpp · 48–61</a><button type="button">Copia</button></div>
+      <pre><code>const auto passo=casi[indice].toObject();
+const auto campi=passo[&quot;campi&quot;].toObject();
+for(auto i=campi.begin();i!=campi.end();++i)scrivi(i.key(),i.value().toString());
+const auto azione=passo[&quot;azione&quot;].toString();
+if(azione==&quot;seleziona&quot;){
+    const int id=passo[&quot;codice&quot;].toInt();
+    if(quick)QMetaObject::invokeMethod(root,&quot;comando&quot;,Q_ARG(QString,azione),Q_ARG(int,id));
+    else{
+        const auto righe=stato[&quot;righe&quot;].toArray();
+        for(int i=0;i&lt;righe.size();i++)
+            if(righe[i].toObject()[&quot;id&quot;].toInt()==id)
+                emit qobject_cast&lt;QTableWidget*&gt;(campo(&quot;elenco&quot;))-&gt;cellClicked(i,0);
+    }
+}else if(!QMetaObject::invokeMethod(campo(azione),&quot;click&quot;))QCoreApplication::exit(2);</code></pre>
+    <a href="#qt.scorte-quick-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-avvio" data-gruppo="avvio" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Avviare una finestra con eframe</b></summary>
+    <section><p>Costruisci lo stato una volta e richiedi il caricamento iniziale.</p><p>Il disegno successivo riusa la stessa istanza.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 81–87</a><button type="button">Copia</button></div>
+      <pre><code>fn main()-&gt;eframe::Result{
+    eframe::run_native(&quot;Scorte · egui&quot;,Default::default(),Box::new(|_|{
+        let mut app=App::default();
+        app.invia(&quot;avvio&quot;,0);
+        Ok(Box::new(app))
+    }))
+}</code></pre>
+    <a href="#egui.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-cerca" data-gruppo="cerca" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Filtrare con un campo a riga singola</b></summary>
+    <section><p>Controlla nella stessa iterazione la risposta del campo e quella del pulsante.</p><p>Salva il comando per eseguirlo a fine disegno.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 36–43</a><button type="button">Copia</button></div>
+      <pre><code>ui.horizontal(|ui|{
+    ui.label(&quot;Cerca&quot;);
+    let ricerca=ui.text_edit_singleline(&amp;mut s.filtro);
+    if ui.button(&quot;Cerca&quot;).clicked() || (ricerca.lost_focus()&amp;&amp;ui.input(|i|i.key_pressed(egui::Key::Enter))){
+        evento=Some((&quot;cerca&quot;,0));
+    }
+    if ui.button(&quot;Tutti&quot;).clicked(){evento=Some((&quot;tutti&quot;,0));}
+});</code></pre>
+    <a href="#egui.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-elenco" data-gruppo="elenco" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Selezionare una riga in ScrollArea</b></summary>
+    <section><p>Disegna una riga per prodotto e confronta gli ID per evidenziare quella attiva.</p><p>Mantieni lo scorrimento separato dai campi di modifica.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 45–51</a><button type="button">Copia</button></div>
+      <pre><code>egui::ScrollArea::vertical().max_height(220.).show(ui,|ui|{
+    for p in &amp;s.righe{
+        if ui.selectable_label(p.id==s.id,p.titolo(s.id)).clicked(){
+            evento=Some((&quot;seleziona&quot;,p.id));
+        }
+    }
+});</code></pre>
+    <a href="#egui.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-editor" data-gruppo="editor" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Disporre un editor con Grid</b></summary>
+    <section><p>Abbina etichetta e campo nella stessa riga.</p><p>Passa una stringa mutabile distinta a ogni editor per conservare le modifiche fra fotogrammi.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 57–63</a><button type="button">Copia</button></div>
+      <pre><code>egui::Grid::new(&quot;editor&quot;).spacing([15.,12.]).show(ui,|ui|{
+    for (etichetta,k) in [(&quot;Nome&quot;,&quot;nome&quot;),(&quot;Pezzi&quot;,&quot;pezzi&quot;),(&quot;Prezzo in euro&quot;,&quot;prezzo&quot;)]{
+        ui.label(etichetta);
+        ui.text_edit_singleline(s.testo(k));
+        ui.end_row();
+    }
+});</code></pre>
+    <a href="#egui.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-azioni" data-gruppo="azioni" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Raccogliere un comando per fotogramma</b></summary>
+    <section><p>Memorizza l’azione mentre la vista usa i dati.</p><p>Invia il comando dopo la chiusura del gruppo per liberare il prestito della bozza.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 64–71</a><button type="button">Copia</button></div>
+      <pre><code>    ui.horizontal(|ui|{
+        if ui.button(&quot;Annulla&quot;).clicked(){evento=Some((&quot;annulla&quot;,0));}
+        if ui.button(&quot;Rileggi&quot;).clicked(){evento=Some((&quot;rileggi&quot;,0));}
+        if ui.button(&quot;Salva&quot;).clicked(){evento=Some((&quot;salva&quot;,0));}
+    });
+});
+if self.attesa.is_some(){ui.spinner();}else{ui.label(&amp;s.messaggio);}
+if let Some((azione,id))=evento{self.invia(azione,id);}</code></pre>
+    <a href="#egui.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-attesa" data-gruppo="attesa" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Aggiornare egui senza bloccare il disegno</b></summary>
+    <section><p>Interroga il canale senza attesa e pianifica un nuovo disegno se il lavoro continua.</p><p>Gestisci anche un mittente disconnesso.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 21–30</a><button type="button">Copia</button></div>
+      <pre><code>fn disegna(&amp;mut self,ui:&amp;mut egui::Ui){
+    if let Some(rx)=&amp;self.attesa{
+        match rx.try_recv(){
+            Ok(stato)=&gt;{self.stato=stato;self.attesa=None;}
+            Err(std::sync::mpsc::TryRecvError::Disconnected)=&gt;{
+                self.stato.messaggio=&quot;Operazione interrotta&quot;.into();self.attesa=None;
+            }
+            _=&gt;ui.ctx().request_repaint_after(Duration::from_millis(32))
+        }
+    }</code></pre>
+    <a href="#egui.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="egui.scorte-test" data-gruppo="test" data-db="egui" data-lingua="Rust">
+    <summary><span>egui · Rust</span><b>Provare il layout senza GPU</b></summary>
+    <section><p>Esegui il disegno dopo ogni comando fino alla risposta.</p><p>Il test copre stato e composizione della vista, senza simulare clic fisici.</p><div class="fonte"><a href="rust/egui/src/main.rs">rust/egui/src/main.rs · 93–105</a><button type="button">Copia</button></div>
+      <pre><code>for passo in ponte::casi(){
+    passo.imposta(&amp;mut app.stato);
+    app.invia(&amp;passo.azione,passo.codice);
+    for _ in 0..400{
+        let mut disegno=ctx.run_ui(Default::default(),|ctx|{
+            egui::CentralPanel::default().show(ctx,|ui|app.disegna(ui));
+        });
+        // Il test calcola il layout senza inviare texture alla GPU.
+        disegno.textures_delta.clear();
+        if app.attesa.is_none(){break;}
+        std::thread::sleep(Duration::from_millis(10));
+    }
+    passo.verifica(&amp;app.stato);</code></pre>
+    <a href="#egui.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-avvio" data-gruppo="avvio" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Caricare i dati con il primo Task</b></summary>
+    <section><p>Restituisci stato e operazione iniziale insieme.</p><p>Il runtime prende in carico la lettura dopo l’avvio.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 15–19</a><button type="button">Copia</button></div>
+      <pre><code>fn avvio()-&gt;(Self,Task&lt;Evento&gt;){
+    let mut app=Self::default();
+    let lettura=app.aggiorna(Evento::Azione(&quot;avvio&quot;,0));
+    (app,lettura)
+}</code></pre>
+    <a href="#iced.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-cerca" data-gruppo="cerca" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Comporre il filtro con row e column</b></summary>
+    <section><p>Metti il campo sulla stessa riga dei due comandi.</p><p>Separa la parte scorrevole così la navigazione rimane raggiungibile.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 49–54</a><button type="button">Copia</button></div>
+      <pre><code>let pannello=column![
+    text(format!(&quot;Scorte  /  {}&quot;,s.totale)).size(26),
+    row![editor(&quot;filtro&quot;,&quot;Nome prodotto&quot;,&amp;s.filtro).on_submit(Evento::Azione(&quot;cerca&quot;,0)),
+         tasto(&quot;Cerca&quot;,&quot;cerca&quot;),tasto(&quot;Tutti&quot;,&quot;tutti&quot;)].spacing(8),
+    scrollable(elenco).height(170),
+    row![tasto(&quot;Precedente&quot;,&quot;precedente&quot;),tasto(&quot;Successivo&quot;,&quot;successivo&quot;)].spacing(8),</code></pre>
+    <a href="#iced.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-elenco" data-gruppo="elenco" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Generare pulsanti da una lista in iced</b></summary>
+    <section><p>Conserva l’ID dentro il messaggio di ogni riga.</p><p>Se l’applicazione è occupata passa None per impedire un secondo comando.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 45–48</a><button type="button">Copia</button></div>
+      <pre><code>let elenco=column(s.righe.iter().map(|p|{
+    button(text(p.titolo(s.id))).width(Length::Fill).padding(9)
+        .on_press_maybe((!self.attesa).then_some(Evento::Azione(&quot;seleziona&quot;,p.id))).into()
+})).spacing(5);</code></pre>
+    <a href="#iced.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-editor" data-gruppo="editor" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Aggiornare una bozza con on_input</b></summary>
+    <section><p>Restituisci il campo privo di callback durante il lavoro.</p><p>Quando è attivo genera un messaggio con nome del campo e nuovo testo.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 41–44</a><button type="button">Copia</button></div>
+      <pre><code>let editor=|k,etichetta:&amp;'static str,valore:&amp;String|{
+    let campo=text_input(etichetta,valore).padding(10);
+    if self.attesa{campo}else{campo.on_input(move|v|Evento::Testo(k,v))}
+};</code></pre>
+    <a href="#iced.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-azioni" data-gruppo="azioni" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Visualizzare comandi ed esito del modulo</b></summary>
+    <section><p>Mantieni la bozza accanto al messaggio.</p><p>Con un prezzo errato il lettore vede sia il valore digitato sia la correzione richiesta.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 55–61</a><button type="button">Copia</button></div>
+      <pre><code>    text(&quot;Nome, pezzi e prezzo unitario&quot;),
+    row![editor(&quot;nome&quot;,&quot;Nome&quot;,&amp;s.nome),editor(&quot;pezzi&quot;,&quot;Pezzi&quot;,&amp;s.pezzi),
+         editor(&quot;prezzo&quot;,&quot;Euro&quot;,&amp;s.prezzo)].spacing(8),
+    row![tasto(&quot;Annulla&quot;,&quot;annulla&quot;),tasto(&quot;Rileggi&quot;,&quot;rileggi&quot;),tasto(&quot;Salva&quot;,&quot;salva&quot;)].spacing(8),
+    text(if self.attesa{&quot;Operazione in corso…&quot;}else{&amp;s.messaggio})
+].spacing(12);
+container(scrollable(pannello)).padding(18).into()</code></pre>
+    <a href="#iced.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-attesa" data-gruppo="attesa" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Eseguire un lavoro bloccante in iced</b></summary>
+    <section><p>Sposta il processo sul pool di lavoro di Tokio.</p><p>Il messaggio Ricevuto riporta il risultato nell’aggiornamento della vista.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 25–31</a><button type="button">Copia</button></div>
+      <pre><code>Evento::Azione(op,id) if !self.attesa=&gt;{
+    self.attesa=true;
+    let comando=Comando::nuovo(op,id,&amp;self.stato);
+    return Task::perform(async move {
+        tokio::task::spawn_blocking(move||comando.esegui()).await.expect(&quot;Lavoro interrotto&quot;)
+    },Evento::Ricevuto);
+}</code></pre>
+    <a href="#iced.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="iced.scorte-test" data-gruppo="test" data-db="iced" data-lingua="Rust">
+    <summary><span>iced · Rust</span><b>Provare i messaggi senza aprire una finestra</b></summary>
+    <section><p>Inserisci i valori con messaggi di testo e consegna al modello il risultato reale del comando.</p><p>La prova costruisce la vista senza avviare il runtime grafico.</p><div class="fonte"><a href="rust/iced/src/main.rs">rust/iced/src/main.rs · 73–82</a><button type="button">Copia</button></div>
+      <pre><code>for passo in ponte::casi(){
+    for(k,v) in &amp;passo.campi{
+        let campo=*ponte::CAMPI.iter().find(|x|**x==k).unwrap();
+        let _=app.aggiorna(Evento::Testo(campo,v.clone()));
+    }
+    let comando=Comando::nuovo(&amp;passo.azione,passo.codice,&amp;app.stato);
+    let _=app.aggiorna(Evento::Ricevuto(comando.esegui()));
+    let _=app.vista();
+    passo.verifica(&amp;app.stato);
+}</code></pre>
+    <a href="#iced.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-avvio" data-gruppo="avvio" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Aprire la finestra e impostare il focus</b></summary>
+    <section><p>Crea lo stato nel contesto della nuova finestra.</p><p>Associa il focus alla vista prima di richiedere i dati.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 111–124</a><button type="button">Copia</button></div>
+      <pre><code>fn main(){
+    gpui_platform::application().run(|cx:&amp;mut App|{
+        cx.on_window_closed(|cx,_|if cx.windows().is_empty(){cx.quit()}).detach();
+        let opzioni=WindowOptions{
+            window_bounds:Some(WindowBounds::Windowed(Bounds::centered(None,size(px(820.),px(600.)),cx))),
+            window_min_size:Some(size(px(680.),px(490.))),..Default::default()
+        };
+        cx.open_window(opzioni,|f,cx|cx.new(|cx|{
+            let mut vista=Scorte::nuova(cx);
+            f.focus(&amp;vista.focus,cx);
+            vista.invia(&quot;avvio&quot;,0,cx);
+            vista
+        })).detach_and_log_err(cx);
+        cx.activate(true);</code></pre>
+    <a href="#gpui.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-cerca" data-gruppo="cerca" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Usare Invio e Tab nel filtro di GPUI</b></summary>
+    <section><p>Nel filtro Invio cerca, negli altri campi salva.</p><p>Questo editor didattico gestisce la tastiera di base e non implementa IME o appunti.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 37–45</a><button type="button">Copia</button></div>
+      <pre><code>fn digita(&amp;mut self,evento:&amp;KeyDownEvent,_:&amp;mut Window,cx:&amp;mut Context&lt;Self&gt;){
+    if self.attesa{return;}
+    let t=&amp;evento.keystroke;
+    let nome=CAMPI[self.campo];
+    match t.key.as_str(){
+        &quot;tab&quot;=&gt;{self.campo=(self.campo+if t.modifiers.shift{3}else{1})%4;self.sostituisci=true;},
+        &quot;escape&quot;=&gt;self.invia(&quot;annulla&quot;,0,cx),
+        &quot;enter&quot;=&gt;self.invia(if self.campo==0{&quot;cerca&quot;}else{&quot;salva&quot;},0,cx),
+        &quot;s&quot; if t.modifiers.control=&gt;self.invia(&quot;salva&quot;,0,cx),</code></pre>
+    <a href="#gpui.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-elenco" data-gruppo="elenco" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Legare le righe a identificatori GPUI</b></summary>
+    <section><p>Usa un ID stabile per ogni elemento e conserva la chiave nel listener.</p><p>Lo stato attivo determina il colore della riga.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 87–93</a><button type="button">Copia</button></div>
+      <pre><code>let righe=d.righe.iter().map(|p|{
+    let id=p.id;
+    div().id((&quot;riga&quot;,id as usize)).debug_selector(move||format!(&quot;riga-{id}&quot;))
+        .bg(rgb(if d.id==id{0xccece5}else{0xffffff})).p_2().rounded_md()
+        .cursor_pointer().child(p.titolo(d.id))
+        .on_click(cx.listener(move|v,_,_,cx|v.invia(&quot;seleziona&quot;,id,cx)))
+}).collect::&lt;Vec&lt;_&gt;&gt;();</code></pre>
+    <a href="#gpui.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-editor" data-gruppo="editor" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Scegliere il campo da modificare in GPUI</b></summary>
+    <section><p>Il clic attiva un campo e prepara la sostituzione del testo.</p><p>La prima digitazione sostituisce il valore e le successive lo estendono.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 70–80</a><button type="button">Copia</button></div>
+      <pre><code>fn editor(&amp;self,i:usize,etichetta:&amp;str,valore:&amp;str,cx:&amp;mut Context&lt;Self&gt;)-&gt;impl IntoElement{
+    div().id(CAMPI[i]).cursor_pointer().flex_1().px_3().py_2().rounded_md()
+        .bg(rgb(if self.campo==i{0xccece5}else{0xffffff}))
+        .child(format!(&quot;{etichetta}  ·  {valore}&quot;))
+        .on_click(cx.listener(move|v,_,f,cx|{
+            f.focus(&amp;v.focus,cx);
+            v.campo=i;
+            v.sostituisci=true;
+            cx.notify();
+        }))
+}</code></pre>
+    <a href="#gpui.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-azioni" data-gruppo="azioni" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Collegare Salva a un listener di GPUI</b></summary>
+    <section><p>Il costruttore unico dei pulsanti usa l’ID per distinguere l’azione.</p><p>La conferma ha un colore diverso dalle altre operazioni.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 63–68</a><button type="button">Copia</button></div>
+      <pre><code>fn tasto(&amp;self,id:&amp;'static str,titolo:&amp;'static str,cx:&amp;mut Context&lt;Self&gt;)-&gt;impl IntoElement{
+    div().id(id).debug_selector(move||id.to_owned()).cursor_pointer()
+        .bg(rgb(if id==&quot;salva&quot;{0x006655}else{0x194561})).text_color(rgb(0xffffff))
+        .rounded_md().px_4().py_2().child(titolo)
+        .on_click(cx.listener(move|v,_,_,cx|v.invia(id,0,cx)))
+}</code></pre>
+    <a href="#gpui.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-attesa" data-gruppo="attesa" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Aggiornare la vista da un lavoro in background</b></summary>
+    <section><p>Passa al lavoro una copia dei dati.</p><p>Al termine aggiorna la vista se esiste ancora, rilascia il blocco e richiedi un nuovo disegno.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 20–34</a><button type="button">Copia</button></div>
+      <pre><code>if self.attesa{return;}
+self.attesa=true;
+cx.notify();
+let comando=Comando::nuovo(azione,id,&amp;self.dati);
+let lavoro=cx.background_executor().spawn(async move{comando.esegui()});
+cx.spawn(async move |vista,cx|{
+    let dati=lavoro.await;
+    let _=vista.update(cx,|v,cx|{
+        if let Some(i)=CAMPI.iter().position(|k|*k==dati.campo){v.campo=i;}
+        v.dati=dati;
+        v.sostituisci=true;
+        v.attesa=false;
+        cx.notify();
+    });
+}).detach();</code></pre>
+    <a href="#gpui.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="gpui.scorte-test" data-gruppo="test" data-db="gpui" data-lingua="Rust">
+    <summary><span>GPUI · Rust</span><b>Simulare il clic sul controllo renderizzato</b></summary>
+    <section><p>Trova il rettangolo tramite il selettore di debug.</p><p>Il test preme il centro e attende il lavoro prima di verificare lo stato.</p><div class="fonte"><a href="rust/gpui/src/main.rs">rust/gpui/src/main.rs · 141–150</a><button type="button">Copia</button></div>
+      <pre><code>if passo.azione!=&quot;avvio&quot;{
+    let selettore=if passo.azione==&quot;seleziona&quot;{&quot;riga-2&quot;}else{
+        [&quot;precedente&quot;,&quot;successivo&quot;,&quot;annulla&quot;,&quot;rileggi&quot;,&quot;cerca&quot;,&quot;tutti&quot;,&quot;salva&quot;]
+            .into_iter().find(|k|*k==passo.azione).unwrap()
+    };
+    let area=ui.debug_bounds(selettore).expect(&quot;Controllo assente&quot;);
+    ui.simulate_click(area.center(),Default::default());
+    ui.run_until_parked();
+}
+ui.update(|_,cx|passo.verifica(&amp;vista.read(cx).dati));</code></pre>
+    <a href="#gpui.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-avvio" data-gruppo="avvio" data-db="slint" data-lingua="Slint">
+    <summary><span>Slint · Slint</span><b>Dichiarare il contratto della vista Slint</b></summary>
+    <section><p>Esponi in entrambe le direzioni solo i valori modificabili.</p><p>La lista e il totale arrivano dal modello e il callback trasmette le intenzioni.</p><div class="fonte"><a href="rust/slint/scorte.slint">rust/slint/scorte.slint · 9–17</a><button type="button">Copia</button></div>
+      <pre><code>in property &lt;bool&gt; attesa;
+in property &lt;string&gt; messaggio;
+in property &lt;string&gt; totale;
+in property &lt;[RigaVista]&gt; righe;
+in-out property &lt;string&gt; filtro;
+in-out property &lt;string&gt; nome;
+in-out property &lt;string&gt; pezzi;
+in-out property &lt;string&gt; prezzo;
+callback comando(string,int);</code></pre>
+    <a href="#slint.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-cerca" data-gruppo="cerca" data-db="slint" data-lingua="Slint">
+    <summary><span>Slint · Slint</span><b>Filtrare alla conferma di LineEdit</b></summary>
+    <section><p>Collega filtro in entrambe le direzioni e usa Invio per cercare.</p><p>La proprietà attesa blocca la modifica durante la richiesta.</p><div class="fonte"><a href="rust/slint/scorte.slint">rust/slint/scorte.slint · 23–29</a><button type="button">Copia</button></div>
+      <pre><code>LineEdit {
+    text &lt;=&gt; root.filtro;
+    placeholder-text: &quot;Cerca un prodotto&quot;;
+    accessible-label: &quot;Cerca un prodotto&quot;;
+    enabled: !root.attesa;
+    accepted =&gt; { root.comando(&quot;cerca&quot;,0); }
+}</code></pre>
+    <a href="#slint.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-elenco" data-gruppo="elenco" data-db="slint" data-lingua="Slint">
+    <summary><span>Slint · Slint</span><b>Mostrare una riga per elemento in Slint</b></summary>
+    <section><p>Ripeti un pulsante nel contenitore scorrevole.</p><p>L’etichetta è leggibile e il comando trasporta il codice numerico.</p><div class="fonte"><a href="rust/slint/scorte.slint">rust/slint/scorte.slint · 43–53</a><button type="button">Copia</button></div>
+      <pre><code>ScrollView {
+    VerticalLayout {
+        spacing: 5px;
+        for r in root.righe: Button {
+            text: r.testo;
+            enabled: !root.attesa;
+            clicked =&gt; { root.comando(&quot;seleziona&quot;,r.id); }
+        }
+        Rectangle { vertical-stretch: 1; }
+    }
+}</code></pre>
+    <a href="#slint.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-editor" data-gruppo="editor" data-db="slint" data-lingua="Slint">
+    <summary><span>Slint · Slint</span><b>Collegare quantità e prezzo in Slint</b></summary>
+    <section><p>Usa un collegamento bidirezionale per ogni valore.</p><p>Il separatore decimale viene interpretato dal dominio solo al salvataggio.</p><div class="fonte"><a href="rust/slint/scorte.slint">rust/slint/scorte.slint · 79–92</a><button type="button">Copia</button></div>
+      <pre><code>LineEdit {
+    text &lt;=&gt; root.pezzi;
+    placeholder-text: &quot;Pezzi&quot;;
+    accessible-label: &quot;Pezzi&quot;;
+    enabled: !root.attesa;
+    accepted =&gt; { root.comando(&quot;salva&quot;,0); }
+}
+LineEdit {
+    text &lt;=&gt; root.prezzo;
+    placeholder-text: &quot;Prezzo in euro&quot;;
+    accessible-label: &quot;Prezzo in euro&quot;;
+    enabled: !root.attesa;
+    accepted =&gt; { root.comando(&quot;salva&quot;,0); }
+}</code></pre>
+    <a href="#slint.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-azioni" data-gruppo="azioni" data-db="slint" data-lingua="Rust">
+    <summary><span>Slint · Rust</span><b>Leggere la bozza nel callback Rust</b></summary>
+    <section><p>Recupera la finestra dal riferimento debole e copia i campi prima di avviare il lavoro.</p><p>Evita una seconda richiesta se il flag è attivo.</p><div class="fonte"><a href="rust/slint/src/main.rs">rust/slint/src/main.rs · 18–29</a><button type="button">Copia</button></div>
+      <pre><code>fn collega(ui:&amp;Scorte,stato:Rc&lt;RefCell&lt;Stato&gt;&gt;){
+    let debole=ui.as_weak();
+    ui.on_comando(move|azione,id|{
+        let Some(ui)=debole.upgrade() else{return};
+        if ui.get_attesa(){return;}
+        let mut s=stato.borrow().clone();
+        s.nome=ui.get_nome().to_string();
+        s.pezzi=ui.get_pezzi().to_string();
+        s.prezzo=ui.get_prezzo().to_string();
+        s.filtro=ui.get_filtro().to_string();
+        let comando=Comando::nuovo(azione.as_str(),id,&amp;s);
+        ui.set_attesa(true);</code></pre>
+    <a href="#slint.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-attesa" data-gruppo="attesa" data-db="slint" data-lingua="Rust">
+    <summary><span>Slint · Rust</span><b>Rientrare nel ciclo degli eventi Slint</b></summary>
+    <section><p>Esegui la richiesta su un thread di lavoro.</p><p>Riporta il risultato alla finestra tramite un riferimento debole, così la chiusura rimane possibile.</p><div class="fonte"><a href="rust/slint/src/main.rs">rust/slint/src/main.rs · 32–39</a><button type="button">Copia</button></div>
+      <pre><code>let ui=ui.as_weak();
+std::thread::spawn(move||{
+    let prossimo=comando.esegui();
+    let _=ui.upgrade_in_event_loop(move|ui|{
+        STATO.with(|b|*b.borrow_mut()=prossimo.clone());
+        mostra(&amp;ui,&amp;prossimo);
+    });
+});</code></pre>
+    <a href="#slint.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="slint.scorte-test" data-gruppo="test" data-db="slint" data-lingua="Rust">
+    <summary><span>Slint · Rust</span><b>Individuare un pulsante con la sua etichetta</b></summary>
+    <section><p>Usa una build di debug con informazioni sugli elementi.</p><p>La prova usa il backend di test e invoca direttamente avvio e selezione.</p><div class="fonte"><a href="rust/slint/src/main.rs">rust/slint/src/main.rs · 72–81</a><button type="button">Copia</button></div>
+      <pre><code>if [&quot;avvio&quot;,&quot;seleziona&quot;].contains(&amp;passo.azione.as_str()){
+    ui.invoke_comando(passo.azione.as_str().into(),passo.codice);
+}else{
+    let mut nome=passo.azione.clone();
+    nome[..1].make_ascii_uppercase();
+    let b=i_slint_backend_testing::ElementHandle::find_by_accessible_label(&amp;ui,&amp;nome).next().unwrap();
+    b.mock_single_click(slint::platform::PointerEventButton::Left);
+}
+passo.verifica(&amp;stato.borrow());
+assert_eq!(ui.get_pezzi().as_str(),stato.borrow().pezzi);</code></pre>
+    <a href="#slint.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-avvio" data-gruppo="avvio" data-db="electron" data-lingua="JavaScript">
+    <summary><span>Electron · JavaScript</span><b>Creare una BrowserWindow isolata</b></summary>
+    <section><p>Disabilita Node nella pagina e mantieni il preload in un contesto separato.</p><p>Blocca aperture e navigazioni esterne.</p><div class="fonte"><a href="web/principale.cjs">web/principale.cjs · 32–40</a><button type="button">Copia</button></div>
+      <pre><code>app.whenReady().then(()=&gt;{
+  session.defaultSession.setPermissionRequestHandler((_w,_p,rispondi)=&gt;rispondi(false))
+  finestra=new BrowserWindow({width:1060,height:800,minWidth:380,minHeight:510,
+    autoHideMenuBar:true,show:process.env.SCORTE_PROVA!=='1',
+    webPreferences:{preload:join(__dirname,'ponte.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false}})
+  finestra.webContents.setWindowOpenHandler(()=&gt;({action:'deny'}))
+  finestra.webContents.on('will-navigate',e=&gt;e.preventDefault())
+  finestra.loadFile(pagina)
+})</code></pre>
+    <a href="#electron.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-cerca" data-gruppo="cerca" data-db="electron" data-lingua="HTML">
+    <summary><span>Electron · HTML</span><b>Separare la ricerca dal modulo di modifica</b></summary>
+    <section><p>Invio dalla ricerca esegue il filtro.</p><p>Il pulsante Tutti ha tipo button per evitare un secondo invio.</p><div class="fonte"><a href="web/ui/index.html">web/ui/index.html · 18–22</a><button type="button">Copia</button></div>
+      <pre><code>&lt;form id=&quot;ricerca&quot; role=&quot;search&quot;&gt;
+  &lt;label&gt;Nome prodotto&lt;input id=&quot;filtro&quot; type=&quot;search&quot; maxlength=&quot;80&quot; placeholder=&quot;Cerca per nome&quot;&gt;&lt;/label&gt;
+  &lt;button type=&quot;submit&quot;&gt;Cerca&lt;/button&gt;
+  &lt;button type=&quot;button&quot; data-op=&quot;tutti&quot;&gt;Tutti&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    <a href="#electron.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-elenco" data-gruppo="elenco" data-db="electron" data-lingua="TypeScript">
+    <summary><span>Electron · TypeScript</span><b>Riempire la tabella senza inserire HTML</b></summary>
+    <section><p>Usa textContent anche per nomi provenienti dall’archivio.</p><p>Segnala al lettore di schermo quale pulsante è selezionato.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 31–43</a><button type="button">Copia</button></div>
+      <pre><code>const elenco=elemento('elenco')
+elenco.replaceChildren(...s.righe.map(p=&gt;{
+  const tr=document.createElement('tr')
+  const tasto=document.createElement('button')
+  tasto.type='button'
+  tasto.textContent=p.nome
+  tasto.setAttribute('aria-pressed',String(s.id===p.id))
+  tasto.dataset.id=String(p.id)
+  tr.insertCell().append(tasto)
+  tr.insertCell().textContent=p.pezzi
+  tr.insertCell().textContent=p.prezzo
+  return tr
+}))</code></pre>
+    <a href="#electron.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-editor" data-gruppo="editor" data-db="electron" data-lingua="HTML">
+    <summary><span>Electron · HTML</span><b>Impostare un editor di prezzi in Electron</b></summary>
+    <section><p>Indica la tastiera desiderata e mantieni il valore testuale.</p><p>Il controllo finale dei centesimi avviene nel processo applicativo.</p><div class="fonte"><a href="web/ui/index.html">web/ui/index.html · 35–45</a><button type="button">Copia</button></div>
+      <pre><code>&lt;form id=&quot;editor&quot;&gt;
+  &lt;h2&gt;Modifica articolo&lt;/h2&gt;
+  &lt;label&gt;Nome&lt;input id=&quot;nome&quot; maxlength=&quot;80&quot;&gt;&lt;/label&gt;
+  &lt;label&gt;Pezzi&lt;input id=&quot;pezzi&quot; inputmode=&quot;numeric&quot; maxlength=&quot;15&quot;&gt;&lt;/label&gt;
+  &lt;label&gt;Prezzo unitario in euro&lt;input id=&quot;prezzo&quot; inputmode=&quot;decimal&quot; maxlength=&quot;15&quot;&gt;&lt;/label&gt;
+  &lt;div class=&quot;azioni&quot;&gt;
+    &lt;button type=&quot;button&quot; data-op=&quot;annulla&quot;&gt;Annulla&lt;/button&gt;
+    &lt;button type=&quot;submit&quot;&gt;Salva&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;button type=&quot;button&quot; data-op=&quot;rileggi&quot;&gt;Rileggi e scarta la bozza&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    <a href="#electron.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-azioni" data-gruppo="azioni" data-db="electron" data-lingua="JavaScript">
+    <summary><span>Electron · JavaScript</span><b>Verificare il mittente di un comando IPC</b></summary>
+    <section><p>Controlla finestra, frame principale e URL prima di eseguire il comando.</p><p>Un secondo invio attende lo sblocco dei controlli.</p><div class="fonte"><a href="web/principale.cjs">web/principale.cjs · 22–30</a><button type="button">Copia</button></div>
+      <pre><code>ipcMain.handle('scorte:invia',async (evento,comando)=&gt;{
+  if(!finestra||finestra.isDestroyed()||evento.sender!==finestra.webContents||
+     evento.senderFrame!==evento.sender.mainFrame||evento.senderFrame.url!==pathToFileURL(pagina).href)
+    throw Error('Mittente non autorizzato')
+  if(attesa)throw Error('Operazione in corso')
+  attesa=true
+  try{return await richiesta(comando)}
+  finally{attesa=false}
+})</code></pre>
+    <a href="#electron.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-attesa" data-gruppo="attesa" data-db="electron" data-lingua="JavaScript">
+    <summary><span>Electron · JavaScript</span><b>Inviare JSON al processo senza una shell</b></summary>
+    <section><p>Usa argomenti distinti e passa i dati tramite lo standard input.</p><p>Limita tempo e dimensione della risposta e controlla il JSON.</p><div class="fonte"><a href="web/principale.cjs">web/principale.cjs · 9–20</a><button type="button">Copia</button></div>
+      <pre><code>function richiesta(comando){
+  return new Promise((ok,no)=&gt;{
+    const processo=execFile(process.env.SCORTE_PYTHON||'python',['-B','motore/sessione.py'],
+      {cwd:cartella,windowsHide:true,timeout:16000,maxBuffer:2_097_152,encoding:'utf8'},
+      (errore,testo)=&gt;{
+        if(errore)return no(Error('Processo non disponibile'))
+        try{ok(JSON.parse(testo))}catch{no(Error('Risposta non valida'))}
+      })
+    processo.stdin.on('error',()=&gt;no(Error('Canale chiuso')))
+    processo.stdin.end(JSON.stringify(comando),'utf8')
+  })
+}</code></pre>
+    <a href="#electron.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="electron.scorte-test" data-gruppo="test" data-db="electron" data-lingua="TypeScript">
+    <summary><span>Electron · TypeScript</span><b>Ripristinare il focus dopo una risposta</b></summary>
+    <section><p>Torna al campo da correggere o alla riga selezionata.</p><p>Dopo un prezzo con tre decimali controlla la posizione del cursore.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 59–64</a><button type="button">Copia</button></div>
+      <pre><code>}finally{
+  occupato=blocco.disabled=false
+  if(stato?.campo)campo(stato.campo).focus()
+  else if(azione==='seleziona')document.querySelector&lt;HTMLButtonElement&gt;('[aria-pressed=true]')?.focus()
+  else if(attivo instanceof HTMLElement)attivo.focus({preventScroll:true})
+}</code></pre>
+    <a href="#electron.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-avvio" data-gruppo="avvio" data-db="tauri" data-lingua="Rust">
+    <summary><span>Tauri · Rust</span><b>Creare la WebView del magazzino</b></summary>
+    <section><p>Registra i comandi e apri la vista locale.</p><p>Durante il test la finestra rimane nascosta e riceve i casi tramite uno script iniziale.</p><div class="fonte"><a href="rust/tauri/src/main.rs">rust/tauri/src/main.rs · 21–32</a><button type="button">Copia</button></div>
+      <pre><code>fn main(){
+    tauri::Builder::default()
+        .invoke_handler(tauri::generate_handler![esegui,fine])
+        .setup(|app|{
+            let prova=env::var(&quot;SCORTE_PROVA&quot;).as_deref()==Ok(&quot;1&quot;);
+            let mut vista=WebviewWindowBuilder::new(app,&quot;main&quot;,WebviewUrl::App(&quot;index.html&quot;.into()))
+                .title(&quot;Scorte · Tauri&quot;).inner_size(1060.,800.).min_inner_size(380.,510.).visible(!prova);
+            if prova {
+                let casi:serde_json::Value=serde_json::from_str(include_str!(&quot;../../../prove/casi.json&quot;))?;
+                vista=vista.initialization_script(format!(&quot;window.__SCORTE_PROVA__={};&quot;,casi));
+            }
+            vista.build()?;</code></pre>
+    <a href="#tauri.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-cerca" data-gruppo="cerca" data-db="tauri" data-lingua="TypeScript">
+    <summary><span>Tauri · TypeScript</span><b>Distinguere i due submit in Tauri</b></summary>
+    <section><p>Associa ricerca e modifica a comandi diversi.</p><p>Impedisci il caricamento di una nuova pagina quando premi Invio.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 67–69</a><button type="button">Copia</button></div>
+      <pre><code>for(const [id,op] of [['ricerca','cerca'],['editor','salva']]){
+  elemento(id).addEventListener('submit',e=&gt;{e.preventDefault();void invia(op)})
+}</code></pre>
+    <a href="#tauri.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-elenco" data-gruppo="elenco" data-db="tauri" data-lingua="TypeScript">
+    <summary><span>Tauri · TypeScript</span><b>Delegare i clic delle righe dinamiche</b></summary>
+    <section><p>Il gestore sul contenitore sopravvive alla sostituzione della tabella.</p><p>Leggi la chiave da data-id e inviala al ponte.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 70–75</a><button type="button">Copia</button></div>
+      <pre><code>blocco.addEventListener('click',e=&gt;{
+  if(!(e.target instanceof HTMLElement))return
+  const b=e.target.closest('button')
+  if(b?.dataset.op)void invia(b.dataset.op)
+  else if(b?.dataset.id)void invia('seleziona',Number(b.dataset.id))
+})</code></pre>
+    <a href="#tauri.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-editor" data-gruppo="editor" data-db="tauri" data-lingua="TypeScript">
+    <summary><span>Tauri · TypeScript</span><b>Mostrare un campo non valido nella WebView</b></summary>
+    <section><p>Sincronizza i valori e lo stato accessibile a ogni risposta.</p><p>Annullando la bozza scompare anche l’indicazione di errore.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 23–30</a><button type="button">Copia</button></div>
+      <pre><code>function mostra(s:Stato){
+  for(const k of campi){
+    campo(k).value=s[k]
+    campo(k).setAttribute('aria-invalid',String(s.campo===k))
+  }
+  elemento('totale').textContent=s.totale
+  elemento('messaggio').textContent=s.messaggio
+  document.body.dataset.esito=s.esito</code></pre>
+    <a href="#tauri.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-azioni" data-gruppo="azioni" data-db="tauri" data-lingua="TypeScript">
+    <summary><span>Tauri · TypeScript</span><b>Richiamare Rust dalla vista TypeScript</b></summary>
+    <section><p>Usa il comando esegui quando la vista gira dentro Tauri.</p><p>Lo stesso oggetto viaggia su IPC con Electron.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 18–21</a><button type="button">Copia</button></div>
+      <pre><code>function richiesta(comando:Comando){
+  if(window.scorte)return window.scorte.invia(comando)
+  return window.__TAURI__!.core.invoke&lt;Stato&gt;('esegui',{comando})
+}</code></pre>
+    <a href="#tauri.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-attesa" data-gruppo="attesa" data-db="tauri" data-lingua="Rust">
+    <summary><span>Tauri · Rust</span><b>Evitare di bloccare la WebView di Tauri</b></summary>
+    <section><p>Affida l’attesa del processo al runtime.</p><p>Se il lavoro viene interrotto restituisci un errore alla vista.</p><div class="fonte"><a href="rust/tauri/src/main.rs">rust/tauri/src/main.rs · 7–11</a><button type="button">Copia</button></div>
+      <pre><code>#[tauri::command]
+async fn esegui(comando:Comando)-&gt;Result&lt;Stato,String&gt;{
+    tauri::async_runtime::spawn_blocking(move||comando.richiesta()).await
+        .map_err(|_|&quot;Operazione interrotta&quot;.to_string())?
+}</code></pre>
+    <a href="#tauri.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="tauri.scorte-test" data-gruppo="test" data-db="tauri" data-lingua="TypeScript">
+    <summary><span>Tauri · TypeScript</span><b>Verificare la risposta dopo ogni clic DOM</b></summary>
+    <section><p>Cerca il pulsante relativo al caso e attendi la fine del comando.</p><p>Confronta codice, esito e campi con i valori previsti.</p><div class="fonte"><a href="web/app.ts">web/app.ts · 86–97</a><button type="button">Copia</button></div>
+      <pre><code>else{
+  const selector=p.azione==='seleziona'?'[data-id=&quot;'+p.codice+'&quot;]':
+    p.azione==='salva'?'#editor [type=submit]':p.azione==='cerca'?'#ricerca [type=submit]':
+    '[data-op=&quot;'+p.azione+'&quot;]'
+  document.querySelector&lt;HTMLButtonElement&gt;(selector)!.click()
+  while(occupato)await new Promise(r=&gt;setTimeout(r,12))
+}
+for(const [k,v] of Object.entries(p.atteso)){
+  const letto=k==='id'?stato?.id:k==='esito'?document.body.dataset.esito:
+    k==='totale'?elemento(k).textContent:campo(k).value
+  if(letto!==v)throw Error('Passaggio '+n+' · '+k)
+}</code></pre>
+    <a href="#tauri.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-avvio" data-gruppo="avvio" data-db="wpf" data-lingua="C#">
+    <summary><span>WPF · C#</span><b>Collegare la finestra WPF al modello</b></summary>
+    <section><p>Crea una sola istanza del modello e assegnala alla finestra dopo InitializeComponent.</p><p>I controlli figli ereditano il contesto.</p><div class="fonte"><a href="dotnet/Wpf/Program.cs">dotnet/Wpf/Program.cs · 10–15</a><button type="button">Copia</button></div>
+      <pre><code>public Modello VM {get;} = new();
+public Finestra()
+{
+    InitializeComponent();
+    DataContext=VM;
+}</code></pre>
+    <a href="#wpf.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-cerca" data-gruppo="cerca" data-db="wpf" data-lingua="XAML">
+    <summary><span>WPF · XAML</span><b>Cercare un prodotto con binding TwoWay</b></summary>
+    <section><p>Condividi il comando fra Cerca e Tutti e differenzia il parametro.</p><p>Il valore entra nella proprietà mentre digiti, prima che il campo perda il focus.</p><div class="fonte"><a href="dotnet/Wpf/Finestra.xaml">dotnet/Wpf/Finestra.xaml · 7–13</a><button type="button">Copia</button></div>
+      <pre><code>&lt;TextBlock Text=&quot;Cerca un prodotto&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Filtro&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Cerca un prodotto&quot;
+         Text=&quot;{Binding Filtro, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;StackPanel Orientation=&quot;Horizontal&quot;&gt;
+    &lt;Button Content=&quot;Cerca&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;cerca&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Tutti&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;tutti&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+&lt;/StackPanel&gt;</code></pre>
+    <a href="#wpf.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-elenco" data-gruppo="elenco" data-db="wpf" data-lingua="XAML">
+    <summary><span>WPF · XAML</span><b>Selezionare un prodotto con ItemsControl</b></summary>
+    <section><p>Nel template il contesto è la singola riga.</p><p>L’azione Apri conserva il codice anche quando due prodotti hanno lo stesso nome.</p><div class="fonte"><a href="dotnet/Wpf/Finestra.xaml">dotnet/Wpf/Finestra.xaml · 14–21</a><button type="button">Copia</button></div>
+      <pre><code>&lt;ItemsControl ItemsSource=&quot;{Binding Righe}&quot;&gt;
+    &lt;ItemsControl.ItemTemplate&gt;
+        &lt;DataTemplate&gt;
+            &lt;Button Content=&quot;{Binding Testo}&quot; Command=&quot;{Binding Apri}&quot; HorizontalAlignment=&quot;Stretch&quot;
+                    HorizontalContentAlignment=&quot;Left&quot; Padding=&quot;12,8&quot; Margin=&quot;4&quot; /&gt;
+        &lt;/DataTemplate&gt;
+    &lt;/ItemsControl.ItemTemplate&gt;
+&lt;/ItemsControl&gt;</code></pre>
+    <a href="#wpf.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-editor" data-gruppo="editor" data-db="wpf" data-lingua="XAML">
+    <summary><span>WPF · XAML</span><b>Collegare un editor XAML a tre proprietà</b></summary>
+    <section><p>Conserva i valori numerici come testo mentre l’utente digita.</p><p>Prova il prezzo 1,001 e verifica che la bozza rimanga disponibile.</p><div class="fonte"><a href="dotnet/Wpf/Finestra.xaml">dotnet/Wpf/Finestra.xaml · 26–34</a><button type="button">Copia</button></div>
+      <pre><code>&lt;TextBlock Text=&quot;Nome&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Nome&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Nome&quot;
+         Text=&quot;{Binding Nome, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;TextBlock Text=&quot;Pezzi&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Pezzi&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Pezzi&quot;
+         Text=&quot;{Binding Pezzi, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;TextBlock Text=&quot;Prezzo in euro&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Prezzo&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Prezzo in euro&quot;
+         Text=&quot;{Binding Prezzo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;</code></pre>
+    <a href="#wpf.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-azioni" data-gruppo="azioni" data-db="wpf" data-lingua="XAML">
+    <summary><span>WPF · XAML</span><b>Usare un comando per tre pulsanti XAML</b></summary>
+    <section><p>Passa l’operazione al comando del modello.</p><p>Dopo una modifica esterna Rileggi recupera la versione corrente e Annulla la copia locale.</p><div class="fonte"><a href="dotnet/Wpf/Finestra.xaml">dotnet/Wpf/Finestra.xaml · 35–40</a><button type="button">Copia</button></div>
+      <pre><code>&lt;StackPanel Orientation=&quot;Horizontal&quot;&gt;
+    &lt;Button Content=&quot;Annulla&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;annulla&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Rileggi&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;rileggi&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Salva&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;salva&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+&lt;/StackPanel&gt;
+&lt;TextBlock Text=&quot;{Binding Messaggio}&quot; TextWrapping=&quot;Wrap&quot; Margin=&quot;4,10&quot; /&gt;</code></pre>
+    <a href="#wpf.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-attesa" data-gruppo="attesa" data-db="wpf" data-lingua="XAML">
+    <summary><span>WPF · XAML</span><b>Bloccare il pannello durante la richiesta</b></summary>
+    <section><p>Collega l’abilitazione del contenitore a Pronto.</p><p>Il modello notifica il cambio prima della richiesta e nel blocco finally.</p><div class="fonte"><a href="dotnet/Wpf/Finestra.xaml">dotnet/Wpf/Finestra.xaml · 4–6</a><button type="button">Copia</button></div>
+      <pre><code>&lt;ScrollViewer x:Name=&quot;Radice&quot; VerticalScrollBarVisibility=&quot;Auto&quot; HorizontalScrollBarVisibility=&quot;Disabled&quot;&gt;
+    &lt;StackPanel Margin=&quot;22&quot; IsEnabled=&quot;{Binding Pronto}&quot;&gt;
+        &lt;TextBlock Text=&quot;{Binding Totale}&quot; FontSize=&quot;26&quot; FontWeight=&quot;Bold&quot; Margin=&quot;4&quot; /&gt;</code></pre>
+    <a href="#wpf.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="wpf.scorte-test" data-gruppo="test" data-db="wpf" data-lingua="C#">
+    <summary><span>WPF · C#</span><b>Verificare il binding a due vie in WPF</b></summary>
+    <section><p>Dopo i comandi leggi Penna dal campo della finestra.</p><p>Imposta Agenda nel TextBox e controlla che il modello cambi.</p><div class="fonte"><a href="dotnet/Wpf/Program.cs">dotnet/Wpf/Program.cs · 16–23</a><button type="button">Copia</button></div>
+      <pre><code>public async Task Verifica()
+{
+    var campo=(TextBox)FindName(&quot;Nome&quot;);
+    await VM.Verifica();
+    if(campo.Text!=&quot;Penna&quot;)throw new InvalidOperationException(&quot;Binding in lettura&quot;);
+    campo.Text=&quot;Agenda&quot;;
+    if(VM.Nome!=&quot;Agenda&quot;)throw new InvalidOperationException(&quot;Binding in scrittura&quot;);
+}</code></pre>
+    <a href="#wpf.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-avvio" data-gruppo="avvio" data-db="avalonia" data-lingua="C#">
+    <summary><span>Avalonia · C#</span><b>Collegare la vista AXAML al modello</b></summary>
+    <section><p>Assegna il modello solo dopo la creazione dei controlli.</p><p>Riusa la finestra anche nel test Avalonia Headless.</p><div class="fonte"><a href="dotnet/Avalonia/Program.cs">dotnet/Avalonia/Program.cs · 12–17</a><button type="button">Copia</button></div>
+      <pre><code>public Modello VM {get;} = new();
+public Finestra()
+{
+    InitializeComponent();
+    DataContext=VM;
+}</code></pre>
+    <a href="#avalonia.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-cerca" data-gruppo="cerca" data-db="avalonia" data-lingua="AXAML">
+    <summary><span>Avalonia · AXAML</span><b>Cercare un prodotto con binding TwoWay</b></summary>
+    <section><p>Condividi il comando fra Cerca e Tutti e differenzia il parametro.</p><p>Nel test usa la stessa finestra AXAML per controllare anche la scrittura verso il modello.</p><div class="fonte"><a href="dotnet/Avalonia/Finestra.axaml">dotnet/Avalonia/Finestra.axaml · 7–13</a><button type="button">Copia</button></div>
+      <pre><code>&lt;TextBlock Text=&quot;Cerca un prodotto&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Filtro&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Cerca un prodotto&quot;
+         Text=&quot;{Binding Filtro, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;StackPanel Orientation=&quot;Horizontal&quot;&gt;
+    &lt;Button Content=&quot;Cerca&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;cerca&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Tutti&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;tutti&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+&lt;/StackPanel&gt;</code></pre>
+    <a href="#avalonia.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-elenco" data-gruppo="elenco" data-db="avalonia" data-lingua="AXAML">
+    <summary><span>Avalonia · AXAML</span><b>Selezionare un prodotto con ItemsControl</b></summary>
+    <section><p>Nel template il contesto è la singola riga.</p><p>L’azione Apri conserva il codice anche quando due prodotti hanno lo stesso nome.</p><div class="fonte"><a href="dotnet/Avalonia/Finestra.axaml">dotnet/Avalonia/Finestra.axaml · 14–21</a><button type="button">Copia</button></div>
+      <pre><code>&lt;ItemsControl ItemsSource=&quot;{Binding Righe}&quot;&gt;
+    &lt;ItemsControl.ItemTemplate&gt;
+        &lt;DataTemplate&gt;
+            &lt;Button Content=&quot;{Binding Testo}&quot; Command=&quot;{Binding Apri}&quot; HorizontalAlignment=&quot;Stretch&quot;
+                    HorizontalContentAlignment=&quot;Left&quot; Padding=&quot;12,8&quot; Margin=&quot;4&quot; /&gt;
+        &lt;/DataTemplate&gt;
+    &lt;/ItemsControl.ItemTemplate&gt;
+&lt;/ItemsControl&gt;</code></pre>
+    <a href="#avalonia.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-editor" data-gruppo="editor" data-db="avalonia" data-lingua="AXAML">
+    <summary><span>Avalonia · AXAML</span><b>Collegare un editor XAML a tre proprietà</b></summary>
+    <section><p>Conserva i valori numerici come testo mentre l’utente digita.</p><p>Prova il prezzo 1,001 e verifica che la bozza rimanga disponibile.</p><div class="fonte"><a href="dotnet/Avalonia/Finestra.axaml">dotnet/Avalonia/Finestra.axaml · 26–34</a><button type="button">Copia</button></div>
+      <pre><code>&lt;TextBlock Text=&quot;Nome&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Nome&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Nome&quot;
+         Text=&quot;{Binding Nome, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;TextBlock Text=&quot;Pezzi&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Pezzi&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Pezzi&quot;
+         Text=&quot;{Binding Pezzi, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;TextBlock Text=&quot;Prezzo in euro&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Prezzo&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Prezzo in euro&quot;
+         Text=&quot;{Binding Prezzo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;</code></pre>
+    <a href="#avalonia.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-azioni" data-gruppo="azioni" data-db="avalonia" data-lingua="AXAML">
+    <summary><span>Avalonia · AXAML</span><b>Usare un comando per tre pulsanti XAML</b></summary>
+    <section><p>Passa l’operazione al comando del modello.</p><p>Dopo una modifica esterna Rileggi recupera la versione corrente e Annulla la copia locale.</p><div class="fonte"><a href="dotnet/Avalonia/Finestra.axaml">dotnet/Avalonia/Finestra.axaml · 35–40</a><button type="button">Copia</button></div>
+      <pre><code>&lt;StackPanel Orientation=&quot;Horizontal&quot;&gt;
+    &lt;Button Content=&quot;Annulla&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;annulla&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Rileggi&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;rileggi&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Salva&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;salva&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+&lt;/StackPanel&gt;
+&lt;TextBlock Text=&quot;{Binding Messaggio}&quot; TextWrapping=&quot;Wrap&quot; Margin=&quot;4,10&quot; /&gt;</code></pre>
+    <a href="#avalonia.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-attesa" data-gruppo="attesa" data-db="avalonia" data-lingua="AXAML">
+    <summary><span>Avalonia · AXAML</span><b>Bloccare il pannello durante la richiesta</b></summary>
+    <section><p>Collega l’abilitazione del contenitore a Pronto.</p><p>Il modello notifica il cambio prima della richiesta e nel blocco finally.</p><div class="fonte"><a href="dotnet/Avalonia/Finestra.axaml">dotnet/Avalonia/Finestra.axaml · 4–6</a><button type="button">Copia</button></div>
+      <pre><code>&lt;ScrollViewer x:Name=&quot;Radice&quot; VerticalScrollBarVisibility=&quot;Auto&quot; HorizontalScrollBarVisibility=&quot;Disabled&quot;&gt;
+    &lt;StackPanel Margin=&quot;22&quot; IsEnabled=&quot;{Binding Pronto}&quot;&gt;
+        &lt;TextBlock Text=&quot;{Binding Totale}&quot; FontSize=&quot;26&quot; FontWeight=&quot;Bold&quot; Margin=&quot;4&quot; /&gt;</code></pre>
+    <a href="#avalonia.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="avalonia.scorte-test" data-gruppo="test" data-db="avalonia" data-lingua="C#">
+    <summary><span>Avalonia · C#</span><b>Provare Avalonia senza display</b></summary>
+    <section><p>Avvia il dispatcher di test su una finestra in memoria.</p><p>Il limite di tempo rende visibile una risposta che non arriva.</p><div class="fonte"><a href="dotnet/Avalonia/Program.cs">dotnet/Avalonia/Program.cs · 47–58</a><button type="button">Copia</button></div>
+      <pre><code>var builder=AppBuilder.Configure&lt;App&gt;();
+if(!args.Contains(&quot;--prova&quot;))return builder.UsePlatformDetect().StartWithClassicDesktopLifetime(args);
+builder.UseHeadless(new AvaloniaHeadlessPlatformOptions()).SetupWithoutStarting();
+using var stop=new CancellationTokenSource(45000);
+int codice=2;
+Dispatcher.UIThread.Post(async ()=&gt;{
+    try {await new Finestra().Verifica();codice=0;}
+    catch(Exception e){Console.Error.WriteLine(e.Message);codice=1;}
+    finally {stop.Cancel();}
+});
+Dispatcher.UIThread.MainLoop(stop.Token);
+return codice;</code></pre>
+    <a href="#avalonia.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-avvio" data-gruppo="avvio" data-db="winui" data-lingua="C#">
+    <summary><span>WinUI 3 · C#</span><b>Impostare il DataContext in WinUI 3</b></summary>
+    <section><p>Usa il contenitore radice della finestra come origine dei binding.</p><p>I controlli interni ereditano lo stesso modello.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml.cs">dotnet/WinUI/Finestra.xaml.cs · 7–13</a><button type="button">Copia</button></div>
+      <pre><code>public Modello VM {get;} = new();
+public Finestra()
+{
+    InitializeComponent();
+    Radice.DataContext=VM;
+    Title=&quot;Scorte · WinUI&quot;;
+}</code></pre>
+    <a href="#winui.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-cerca" data-gruppo="cerca" data-db="winui" data-lingua="XAML">
+    <summary><span>WinUI 3 · XAML</span><b>Cercare un prodotto con binding TwoWay</b></summary>
+    <section><p>Condividi il comando fra Cerca e Tutti e differenzia il parametro.</p><p>Mantieni il nome accessibile anche quando l’utente sostituisce il contenuto.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml">dotnet/WinUI/Finestra.xaml · 7–13</a><button type="button">Copia</button></div>
+      <pre><code>&lt;TextBlock Text=&quot;Cerca un prodotto&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Filtro&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Cerca un prodotto&quot;
+         Text=&quot;{Binding Filtro, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;StackPanel Orientation=&quot;Horizontal&quot;&gt;
+    &lt;Button Content=&quot;Cerca&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;cerca&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Tutti&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;tutti&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+&lt;/StackPanel&gt;</code></pre>
+    <a href="#winui.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-elenco" data-gruppo="elenco" data-db="winui" data-lingua="XAML">
+    <summary><span>WinUI 3 · XAML</span><b>Selezionare un prodotto con ItemsControl</b></summary>
+    <section><p>Nel template il contesto è la singola riga.</p><p>L’azione Apri conserva il codice anche quando due prodotti hanno lo stesso nome.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml">dotnet/WinUI/Finestra.xaml · 14–21</a><button type="button">Copia</button></div>
+      <pre><code>&lt;ItemsControl ItemsSource=&quot;{Binding Righe}&quot;&gt;
+    &lt;ItemsControl.ItemTemplate&gt;
+        &lt;DataTemplate&gt;
+            &lt;Button Content=&quot;{Binding Testo}&quot; Command=&quot;{Binding Apri}&quot; HorizontalAlignment=&quot;Stretch&quot;
+                    HorizontalContentAlignment=&quot;Left&quot; Padding=&quot;12,8&quot; Margin=&quot;4&quot; /&gt;
+        &lt;/DataTemplate&gt;
+    &lt;/ItemsControl.ItemTemplate&gt;
+&lt;/ItemsControl&gt;</code></pre>
+    <a href="#winui.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-editor" data-gruppo="editor" data-db="winui" data-lingua="XAML">
+    <summary><span>WinUI 3 · XAML</span><b>Collegare un editor XAML a tre proprietà</b></summary>
+    <section><p>Conserva i valori numerici come testo mentre l’utente digita.</p><p>Prova il prezzo 1,001 e verifica che la bozza rimanga disponibile.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml">dotnet/WinUI/Finestra.xaml · 26–34</a><button type="button">Copia</button></div>
+      <pre><code>&lt;TextBlock Text=&quot;Nome&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Nome&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Nome&quot;
+         Text=&quot;{Binding Nome, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;TextBlock Text=&quot;Pezzi&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Pezzi&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Pezzi&quot;
+         Text=&quot;{Binding Pezzi, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;
+&lt;TextBlock Text=&quot;Prezzo in euro&quot; Margin=&quot;4,6,0,2&quot; /&gt;
+&lt;TextBox x:Name=&quot;Prezzo&quot; Margin=&quot;4&quot; AutomationProperties.Name=&quot;Prezzo in euro&quot;
+         Text=&quot;{Binding Prezzo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}&quot; /&gt;</code></pre>
+    <a href="#winui.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-azioni" data-gruppo="azioni" data-db="winui" data-lingua="XAML">
+    <summary><span>WinUI 3 · XAML</span><b>Usare un comando per tre pulsanti XAML</b></summary>
+    <section><p>Passa l’operazione al comando del modello.</p><p>Dopo una modifica esterna Rileggi recupera la versione corrente e Annulla la copia locale.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml">dotnet/WinUI/Finestra.xaml · 35–40</a><button type="button">Copia</button></div>
+      <pre><code>&lt;StackPanel Orientation=&quot;Horizontal&quot;&gt;
+    &lt;Button Content=&quot;Annulla&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;annulla&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Rileggi&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;rileggi&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+    &lt;Button Content=&quot;Salva&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;salva&quot; Padding=&quot;12,7&quot; Margin=&quot;4&quot; /&gt;
+&lt;/StackPanel&gt;
+&lt;TextBlock Text=&quot;{Binding Messaggio}&quot; TextWrapping=&quot;Wrap&quot; Margin=&quot;4,10&quot; /&gt;</code></pre>
+    <a href="#winui.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-attesa" data-gruppo="attesa" data-db="winui" data-lingua="XAML">
+    <summary><span>WinUI 3 · XAML</span><b>Bloccare il pannello durante la richiesta</b></summary>
+    <section><p>Collega l’abilitazione del contenitore a Pronto.</p><p>Il modello notifica il cambio prima della richiesta e nel blocco finally.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml">dotnet/WinUI/Finestra.xaml · 4–6</a><button type="button">Copia</button></div>
+      <pre><code>&lt;ScrollViewer x:Name=&quot;Radice&quot; IsEnabled=&quot;{Binding Pronto}&quot; VerticalScrollBarVisibility=&quot;Auto&quot; &gt;
+    &lt;StackPanel Margin=&quot;22&quot;&gt;
+        &lt;TextBlock Text=&quot;{Binding Totale}&quot; FontSize=&quot;26&quot; FontWeight=&quot;Bold&quot; Margin=&quot;4&quot; /&gt;</code></pre>
+    <a href="#winui.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="winui.scorte-test" data-gruppo="test" data-db="winui" data-lingua="C#">
+    <summary><span>WinUI 3 · C#</span><b>Verificare la lettura del campo in WinUI</b></summary>
+    <section><p>Dopo i 24 gesti confronta il controllo Nome e il modello.</p><p>Il programma segnala il superamento anche senza console.</p><div class="fonte"><a href="dotnet/WinUI/Finestra.xaml.cs">dotnet/WinUI/Finestra.xaml.cs · 14–17</a><button type="button">Copia</button></div>
+      <pre><code>public void VerificaCampo()
+{
+    if(Nome.Text!=VM.Nome || VM.Nome!=&quot;Penna&quot;)throw new InvalidOperationException(&quot;Binding WinUI&quot;);
+}</code></pre>
+    <a href="#winui.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-avvio" data-gruppo="avvio" data-db="maui" data-lingua="C#">
+    <summary><span>.NET MAUI · C#</span><b>Impostare il BindingContext in MAUI</b></summary>
+    <section><p>Conserva una sola istanza di Modello per pagina.</p><p>Il contesto viene assegnato dopo la costruzione dei controlli.</p><div class="fonte"><a href="dotnet/Maui/Inventario.xaml.cs">dotnet/Maui/Inventario.xaml.cs · 8–13</a><button type="button">Copia</button></div>
+      <pre><code>public Modello VM {get;} = new();
+public Inventario()
+{
+    InitializeComponent();
+    BindingContext=VM;
+}</code></pre>
+    <a href="#maui.scorte-avvio">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-cerca" data-gruppo="cerca" data-db="maui" data-lingua="XAML">
+    <summary><span>.NET MAUI · XAML</span><b>Filtrare con Entry e due comandi</b></summary>
+    <section><p>Collega il testo del filtro in entrambe le direzioni.</p><p>Premi Cerca per applicarlo e Tutti per azzerarlo.</p><div class="fonte"><a href="dotnet/Maui/Inventario.xaml">dotnet/Maui/Inventario.xaml · 8–12</a><button type="button">Copia</button></div>
+      <pre><code>&lt;Entry Text=&quot;{Binding Filtro,Mode=TwoWay}&quot; Placeholder=&quot;Cerca un prodotto&quot; /&gt;
+&lt;HorizontalStackLayout Spacing=&quot;10&quot;&gt;
+  &lt;Button Text=&quot;Cerca&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;cerca&quot; /&gt;
+  &lt;Button Text=&quot;Tutti&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;tutti&quot; /&gt;
+&lt;/HorizontalStackLayout&gt;</code></pre>
+    <a href="#maui.scorte-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-elenco" data-gruppo="elenco" data-db="maui" data-lingua="XAML">
+    <summary><span>.NET MAUI · XAML</span><b>Ripetere le righe con BindableLayout</b></summary>
+    <section><p>Dichiara il tipo della riga nel template.</p><p>Questa soluzione crea tutti i pulsanti ed è adatta al piccolo elenco del laboratorio.</p><div class="fonte"><a href="dotnet/Maui/Inventario.xaml">dotnet/Maui/Inventario.xaml · 13–19</a><button type="button">Copia</button></div>
+      <pre><code>&lt;VerticalStackLayout BindableLayout.ItemsSource=&quot;{Binding Righe}&quot; Spacing=&quot;4&quot;&gt;
+  &lt;BindableLayout.ItemTemplate&gt;
+    &lt;DataTemplate x:DataType=&quot;m:Riga&quot;&gt;
+      &lt;Button Text=&quot;{Binding Testo}&quot; Command=&quot;{Binding Apri}&quot; BackgroundColor=&quot;#164564&quot; /&gt;
+    &lt;/DataTemplate&gt;
+  &lt;/BindableLayout.ItemTemplate&gt;
+&lt;/VerticalStackLayout&gt;</code></pre>
+    <a href="#maui.scorte-elenco">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-editor" data-gruppo="editor" data-db="maui" data-lingua="XAML">
+    <summary><span>.NET MAUI · XAML</span><b>Inserire un prezzo in MAUI</b></summary>
+    <section><p>Il tipo di tastiera aiuta l’inserimento.</p><p>Mantieni i controlli sul prezzo anche per testo incollato o digitato da tastiera fisica.</p><div class="fonte"><a href="dotnet/Maui/Inventario.xaml">dotnet/Maui/Inventario.xaml · 24–29</a><button type="button">Copia</button></div>
+      <pre><code>&lt;Label Text=&quot;Nome&quot; /&gt;
+&lt;Entry Text=&quot;{Binding Nome,Mode=TwoWay}&quot; x:Name=&quot;Nome&quot; /&gt;
+&lt;Label Text=&quot;Pezzi&quot; /&gt;
+&lt;Entry Text=&quot;{Binding Pezzi,Mode=TwoWay}&quot; Keyboard=&quot;Numeric&quot; /&gt;
+&lt;Label Text=&quot;Prezzo in euro&quot; /&gt;
+&lt;Entry Text=&quot;{Binding Prezzo,Mode=TwoWay}&quot; Keyboard=&quot;Numeric&quot; /&gt;</code></pre>
+    <a href="#maui.scorte-editor">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-azioni" data-gruppo="azioni" data-db="maui" data-lingua="XAML">
+    <summary><span>.NET MAUI · XAML</span><b>Salvare la bozza con un comando MAUI</b></summary>
+    <section><p>Distingui i tre pulsanti con parametri testuali.</p><p>Leggi il messaggio collegato al modello per capire se la scrittura è riuscita.</p><div class="fonte"><a href="dotnet/Maui/Inventario.xaml">dotnet/Maui/Inventario.xaml · 30–33</a><button type="button">Copia</button></div>
+      <pre><code>&lt;Button Text=&quot;Salva&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;salva&quot; BackgroundColor=&quot;#006655&quot; /&gt;
+&lt;Button Text=&quot;Annulla&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;annulla&quot; /&gt;
+&lt;Button Text=&quot;Rileggi&quot; Command=&quot;{Binding Comando}&quot; CommandParameter=&quot;rileggi&quot; /&gt;
+&lt;Label Text=&quot;{Binding Messaggio}&quot; /&gt;</code></pre>
+    <a href="#maui.scorte-azioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-attesa" data-gruppo="attesa" data-db="maui" data-lingua="XAML">
+    <summary><span>.NET MAUI · XAML</span><b>Gestire l’attesa con un binding MAUI</b></summary>
+    <section><p>Il contenitore segue la proprietà Pronto.</p><p>Lo stesso modello governa WPF, WinUI e Avalonia.</p><div class="fonte"><a href="dotnet/Maui/Inventario.xaml">dotnet/Maui/Inventario.xaml · 4–7</a><button type="button">Copia</button></div>
+      <pre><code>x:Class=&quot;VistaMaui.Inventario&quot; x:DataType=&quot;m:Modello&quot;&gt;
+&lt;ScrollView&gt;
+  &lt;VerticalStackLayout Padding=&quot;20&quot; Spacing=&quot;8&quot; IsEnabled=&quot;{Binding Pronto}&quot;&gt;
+    &lt;Label Text=&quot;{Binding Totale}&quot; FontSize=&quot;26&quot; FontAttributes=&quot;Bold&quot; /&gt;</code></pre>
+    <a href="#maui.scorte-attesa">Collegamento alla scheda</a></section>
+  </details>
+<details id="maui.scorte-test" data-gruppo="test" data-db="maui" data-lingua="C#">
+    <summary><span>.NET MAUI · C#</span><b>Verificare un Entry MAUI in memoria</b></summary>
+    <section><p>Inizializza il dispatcher sincrono di prova e controlla entrambe le direzioni del binding.</p><p>L’app Windows usa il dispatcher della piattaforma.</p><div class="fonte"><a href="dotnet/MauiProva/Program.cs">dotnet/MauiProva/Program.cs · 19–25</a><button type="button">Copia</button></div>
+      <pre><code>DispatcherProvider.SetCurrent(new Immediato());
+var vista=new Inventario();
+await vista.VM.Verifica();
+var nome=vista.FindByName&lt;Entry&gt;(&quot;Nome&quot;);
+if(nome.Text!=&quot;Penna&quot;)throw new InvalidOperationException(&quot;Binding in lettura&quot;);
+nome.Text=&quot;Agenda&quot;;
+if(vista.VM.Nome!=&quot;Agenda&quot;)throw new InvalidOperationException(&quot;Binding in scrittura&quot;);</code></pre>
+    <a href="#maui.scorte-test">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-origine" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Creare il primo archivio SQLite della GUI</b></summary>
+    <section><p>Inizializza tabella e tre articoli nella stessa transazione.</p><p>Due finestre aperte insieme non devono duplicare il campione.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 16–27</a><button type="button">Copia</button></div>
+      <pre><code>def __init__(self, file):
+    self.file = Path(file)
+    self.file.parent.mkdir(parents=True, exist_ok=True)
+    with closing(self.apri()) as db, db:
+        db.execute(&quot;BEGIN IMMEDIATE&quot;)
+        if not db.execute(&quot;SELECT 1 FROM sqlite_schema WHERE name='scorte_gui'&quot;).fetchone():
+            db.execute(&quot;&quot;&quot;CREATE TABLE scorte_gui (
+                id INTEGER PRIMARY KEY, nome TEXT NOT NULL, pezzi INTEGER NOT NULL CHECK(pezzi&gt;=0),
+                centesimi INTEGER NOT NULL CHECK(centesimi&gt;=0), versione TEXT NOT NULL)&quot;&quot;&quot;)
+            db.executemany(&quot;INSERT INTO scorte_gui VALUES (?,?,?,?,?)&quot;,
+                           [(1,&quot;Quaderno&quot;,4,250,uuid4().hex),
+                            (2,&quot;Penna&quot;,2,120,uuid4().hex),(3,&quot;Gomma&quot;,0,80,uuid4().hex)])</code></pre>
+    <a href="#dbcodice.scorte-origine">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-lettura" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Aprire SQLite nel thread di lavoro</b></summary>
+    <section><p>Apri una connessione breve per operazione e restituisci dizionari indipendenti.</p><p>La vista non conserva un cursore né una connessione.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 29–36</a><button type="button">Copia</button></div>
+      <pre><code>def apri(self):
+    db = sqlite3.connect(self.file, timeout=3)
+    db.row_factory = sqlite3.Row
+    return db
+
+def elenco(self):
+    with closing(self.apri()) as db:
+        return [dict(r) for r in db.execute(&quot;SELECT * FROM scorte_gui ORDER BY id&quot;)]</code></pre>
+    <a href="#dbcodice.scorte-lettura">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-versione" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Evitare aggiornamenti persi con SQLite</b></summary>
+    <section><p>Controlla versione e codice nello stesso UPDATE parametrico.</p><p>Se nessuna riga corrisponde l’utente deve rileggere i dati.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 38–46</a><button type="button">Copia</button></div>
+      <pre><code>def salva(self, id, versione, dati):
+    nuovo = uuid4().hex
+    with closing(self.apri()) as db, db:
+        r = db.execute(&quot;&quot;&quot;UPDATE scorte_gui SET nome=?, pezzi=?, centesimi=?, versione=?
+                         WHERE id=? AND versione=?&quot;&quot;&quot;,
+                       (dati[&quot;nome&quot;], dati[&quot;pezzi&quot;], dati[&quot;centesimi&quot;], nuovo, id, versione))
+        if r.rowcount != 1:
+            raise Conflitto()
+    return dict(dati, id=id, versione=nuovo)</code></pre>
+    <a href="#dbcodice.scorte-versione">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-configura" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Configurare il collegamento al backend locale</b></summary>
+    <section><p>Usa la porta assegnata al laboratorio e una chiave temporanea.</p><p>La lunghezza minima verifica la configurazione, il server controlla il valore.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 49–54</a><button type="button">Copia</button></div>
+      <pre><code>class Remoto:
+    def __init__(self, porta, chiave):
+        if not 1 &lt;= porta &lt;= 65535 or len(chiave) &lt; 32:
+            raise ValueError(&quot;Configurazione HTTP assente&quot;)
+        self.porta = porta
+        self.chiave = chiave</code></pre>
+    <a href="#dbcodice.scorte-configura">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-invia" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Inviare If-Match e gestire HTTP 412</b></summary>
+    <section><p>Passa il token della lettura come versione fra virgolette.</p><p>Una versione superata conserva la bozza e richiede una scelta esplicita.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 56–66</a><button type="button">Copia</button></div>
+      <pre><code>def invia(self, metodo, percorso, corpo=None, versione=None):
+    headers = {&quot;X-Laboratorio&quot;: self.chiave, &quot;Content-Type&quot;: &quot;application/json&quot;}
+    if versione is not None:
+        headers[&quot;If-Match&quot;] = '&quot;' + versione + '&quot;'
+    with closing(http.client.HTTPConnection(&quot;127.0.0.1&quot;, self.porta, timeout=5)) as rete:
+        rete.request(metodo, percorso, json.dumps(corpo) if corpo else None, headers)
+        r = rete.getresponse()
+        if r.status == 412:
+            raise Conflitto()
+        if r.status != 200:
+            raise OSError(&quot;Risposta non valida&quot;)</code></pre>
+    <a href="#dbcodice.scorte-invia">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-pagine" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Leggere le pagine HTTP con un cursore</b></summary>
+    <section><p>Riparti dall’ultimo ID e controlla che ogni pagina avanzi.</p><p>Il limite di mille prodotti mantiene piccolo il messaggio trasferito alla vista.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 76–89</a><button type="button">Copia</button></div>
+      <pre><code>while len(righe) &lt;= 1000:
+    pagina = self.invia(&quot;GET&quot;, f&quot;/articoli?limite=100&amp;dopo={ultimo}&quot;)
+    if not isinstance(pagina,list) or len(pagina)&gt;100:
+        raise ValueError(&quot;Pagina non valida&quot;)
+    for r in pagina:
+        if type(r[&quot;id&quot;]) is not int or r[&quot;id&quot;] &lt;= ultimo:
+            raise ValueError(&quot;Elenco non ordinato&quot;)
+        ultimo = r[&quot;id&quot;]
+        righe.append(r)
+    if len(righe) &gt; 1000:
+        break
+    if len(pagina) &lt; 100:
+        return righe
+raise ValueError(&quot;Limite del laboratorio superato&quot;)</code></pre>
+    <a href="#dbcodice.scorte-pagine">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-provider" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Usare SQLite o una API dallo stesso editor</b></summary>
+    <section><p>Il comando --http rende disponibile la porta del backend alla sessione.</p><p>Senza questa opzione il programma di avvio seleziona il file SQLite.</p><div class="fonte"><a href="motore/archivio.py">motore/archivio.py · 91–99</a><button type="button">Copia</button></div>
+      <pre><code>    def salva(self, id, versione, dati):
+        return self.invia(&quot;PUT&quot;, f&quot;/articoli/{id}&quot;, dict(dati,id=id), versione)
+
+
+def archivio():
+    if &quot;ATLANTE_HTTP&quot; in os.environ:
+        return Remoto(int(os.environ[&quot;ATLANTE_HTTP&quot;]), os.getenv(&quot;ATLANTE_API_KEY&quot;,&quot;&quot;))
+    file = os.getenv(&quot;SCORTE_FILE&quot;, str(Path.home() / &quot;.atlante-scorte&quot; / &quot;inventario.sqlite&quot;))
+    return Locale(file)</code></pre>
+    <a href="#dbcodice.scorte-provider">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.scorte-conflitto" data-gruppo="motore" data-db="dbcodice" data-lingua="Python">
+    <summary><span>SQLite e backend HTTP · Python</span><b>Riprodurre un conflitto fra due finestre</b></summary>
+    <section><p>Prepara due bozze con la stessa versione e salva prima 8 poi 9.</p><p>Il secondo salvataggio fallisce e Rileggi mostra 8.</p><div class="fonte"><a href="prove/modello.py">prove/modello.py · 23–33</a><button type="button">Copia</button></div>
+      <pre><code># Due finestre partono dal medesimo token, come due utenti distinti.
+a = gestisci(db, {&quot;azione&quot;:&quot;avvio&quot;})
+b = dict(a)
+nuovo = gestisci(db, {&quot;azione&quot;:&quot;salva&quot;,&quot;stato&quot;:dict(a,pezzi=&quot;8&quot;)})
+rifiuto = gestisci(db, {&quot;azione&quot;:&quot;salva&quot;,&quot;stato&quot;:dict(b,pezzi=&quot;9&quot;)})
+assert nuovo[&quot;esito&quot;] == &quot;salvato&quot;
+assert rifiuto[&quot;esito&quot;] == &quot;conflitto&quot; and rifiuto[&quot;pezzi&quot;] == &quot;9&quot;
+corrente = gestisci(db, {&quot;azione&quot;:&quot;rileggi&quot;,&quot;stato&quot;:rifiuto})
+assert corrente[&quot;pezzi&quot;] == &quot;8&quot;
+assert gestisci(db, {&quot;azione&quot;:&quot;salva&quot;,&quot;stato&quot;:dict(corrente,pezzi=&quot;4&quot;)})[&quot;esito&quot;] == &quot;salvato&quot;
+print(&quot;Conflitto, recupero e ripristino OK&quot;)</code></pre>
+    <a href="#dbcodice.scorte-conflitto">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-accenti" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Cercare ignorando maiuscole e accenti</b></summary>
+    <section><p>Normalizza il filtro e i nomi per la ricerca.</p><p>Il nome salvato conserva il testo originale, quindi caffe ritrova Caffè.</p><div class="fonte"><a href="motore/dominio.py">motore/dominio.py · 11–13</a><button type="button">Copia</button></div>
+      <pre><code>def chiave(s):
+    testo = unicodedata.normalize(&quot;NFD&quot;, s.strip().casefold())
+    return &quot;&quot;.join(c for c in testo if not unicodedata.combining(c))</code></pre>
+    <a href="#py.scorte-accenti">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-valida" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Convalidare nome e quantità della bozza</b></summary>
+    <section><p>Rifiuta un nome di soli spazi e una quantità negativa.</p><p>L’errore identifica il campo da correggere.</p><div class="fonte"><a href="motore/dominio.py">motore/dominio.py · 22–28</a><button type="button">Copia</button></div>
+      <pre><code>def valida(campi):
+    nome = campi[&quot;nome&quot;].strip()
+    if not 1 &lt;= len(nome) &lt;= 80 or not nome.isprintable():
+        raise NonValido(&quot;nome&quot;, &quot;Indica un nome da 1 a 80 caratteri.&quot;)
+    n = campi[&quot;pezzi&quot;].strip()
+    if not re.fullmatch(r&quot;[0-9]{1,7}&quot;, n) or int(n) &gt; 1_000_000:
+        raise NonValido(&quot;pezzi&quot;, &quot;Inserisci una quantità intera tra 0 e 1.000.000.&quot;)</code></pre>
+    <a href="#py.scorte-valida">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-prezzo" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Trasformare euro in centesimi senza float</b></summary>
+    <section><p>Accetta il punto oppure la virgola e limita i decimali a due.</p><p>Confronta 1.50 e 1,001 per osservare conferma e rifiuto.</p><div class="fonte"><a href="motore/dominio.py">motore/dominio.py · 29–35</a><button type="button">Copia</button></div>
+      <pre><code>valore = campi[&quot;prezzo&quot;].strip()
+if not re.fullmatch(r&quot;[0-9]{1,7}([,.][0-9]{1,2})?&quot;, valore):
+    raise NonValido(&quot;prezzo&quot;, &quot;Prezzo non valido. Usa ad esempio 2,50.&quot;)
+centesimi = int(Decimal(valore.replace(&quot;,&quot;, &quot;.&quot;)) * 100)
+if centesimi &gt; 100_000_000:
+    raise NonValido(&quot;prezzo&quot;, &quot;Il prezzo supera il limite di un milione di euro.&quot;)
+return {&quot;nome&quot;: nome, &quot;pezzi&quot;: int(n), &quot;centesimi&quot;: centesimi}</code></pre>
+    <a href="#py.scorte-prezzo">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-totale" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Calcolare il totale delle righe visibili</b></summary>
+    <section><p>Mantieni la selezione se il prodotto supera il filtro.</p><p>Con PEN resta una sola riga e il valore iniziale scende a 2,40 euro.</p><div class="fonte"><a href="motore/dominio.py">motore/dominio.py · 44–51</a><button type="button">Copia</button></div>
+      <pre><code>def prepara(dati, filtro=&quot;&quot;, preferito=0):
+    visibili = [p for p in dati if chiave(filtro) in chiave(p[&quot;nome&quot;])]
+    attivo = next((p for p in visibili if p[&quot;id&quot;] == preferito), None)
+    if not attivo and visibili:
+        attivo = visibili[0]
+    righe = [{&quot;id&quot;: p[&quot;id&quot;], **scheda(p)} for p in visibili]
+    somma = sum(p[&quot;pezzi&quot;] * p[&quot;centesimi&quot;] for p in visibili)
+    origine = scheda(attivo)</code></pre>
+    <a href="#py.scorte-totale">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-ciclo" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Scorrere una lista in modo circolare</b></summary>
+    <section><p>Calcola la posizione sui soli codici visibili.</p><p>Indietro dal primo elemento porta all’ultimo e una lista vuota restituisce zero.</p><div class="fonte"><a href="motore/dominio.py">motore/dominio.py · 62–72</a><button type="button">Copia</button></div>
+      <pre><code>def destinazione(stato, azione, codice):
+    ids = [r[&quot;id&quot;] for r in stato[&quot;righe&quot;]]
+    if azione == &quot;seleziona&quot;:
+        if codice not in ids:
+            raise NonValido(&quot;filtro&quot;, &quot;L’articolo non è nella lista.&quot;)
+        return codice
+    if not ids:
+        return 0
+    posizione = ids.index(stato[&quot;id&quot;])
+    delta = 1 if azione == &quot;successivo&quot; else -1
+    return ids[(posizione + delta) % len(ids)]</code></pre>
+    <a href="#py.scorte-ciclo">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-bozza" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Proteggere la bozza durante la navigazione</b></summary>
+    <section><p>Confronta i tre campi con la copia originale prima di cambiare selezione.</p><p>Annulla ripristina anche il filtro applicato.</p><div class="fonte"><a href="motore/sessione.py">motore/sessione.py · 6–17</a><button type="button">Copia</button></div>
+      <pre><code>def gestisci(db, comando):
+    azione = comando[&quot;azione&quot;]
+    stato = comando.get(&quot;stato&quot;) or prepara([])
+    correnti = {k: stato[k] for k in (&quot;nome&quot;,&quot;pezzi&quot;,&quot;prezzo&quot;)}
+    id = stato[&quot;id&quot;]
+    sporco = correnti != stato[&quot;originale&quot;]
+    if azione == &quot;annulla&quot;:
+        return {**stato, **stato[&quot;originale&quot;], &quot;filtro&quot;: stato[&quot;applicato&quot;],
+                &quot;esito&quot;:&quot;annullato&quot;,&quot;campo&quot;:&quot;&quot;,&quot;messaggio&quot;:&quot;Bozza annullata.&quot;}
+    if sporco and azione not in (&quot;salva&quot;,&quot;rileggi&quot;):
+        return dict(stato, esito=&quot;bozza&quot;,campo=&quot;&quot;,
+                    messaggio=&quot;Prima salva o annulla le modifiche.&quot;)</code></pre>
+    <a href="#py.scorte-bozza">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-salva" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Distinguere salvataggio e rilettura</b></summary>
+    <section><p>Dopo una scrittura confermata aggiorna la lista e rimuovi il filtro se nasconde il prodotto.</p><p>Se la rilettura fallisce conserva il record confermato.</p><div class="fonte"><a href="motore/sessione.py">motore/sessione.py · 19–33</a><button type="button">Copia</button></div>
+      <pre><code>if azione == &quot;salva&quot;:
+    if not id:
+        raise NonValido(&quot;filtro&quot;,&quot;Seleziona un prodotto.&quot;)
+    dati = valida(correnti)
+    aggiornato = db.salva(id,stato[&quot;versione&quot;],dati)
+    # La PUT è confermata. Un errore di rilettura non deve far ripetere la scrittura.
+    try:
+        elenco = db.elenco()
+        nuovo = prepara(elenco,stato[&quot;applicato&quot;],id)
+        if nuovo[&quot;id&quot;] != id:
+            nuovo = prepara(elenco,&quot;&quot;,id)
+    except Exception:
+        nuovo = prepara([aggiornato],&quot;&quot;,id)
+        return dict(nuovo, esito=&quot;parziale&quot;,messaggio=&quot;Salvato. Rileggi per aggiornare la lista.&quot;)
+    return dict(nuovo, esito=&quot;salvato&quot;,messaggio=&quot;Modifiche salvate.&quot;)</code></pre>
+    <a href="#py.scorte-salva">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-rifiuto" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Tenere i valori errati a disposizione</b></summary>
+    <section><p>Restituisci lo stato precedente con un messaggio e il campo da correggere.</p><p>Un conflitto di versione richiede invece una nuova lettura.</p><div class="fonte"><a href="motore/sessione.py">motore/sessione.py · 43–47</a><button type="button">Copia</button></div>
+      <pre><code>except NonValido as errore:
+    return dict(stato, esito=&quot;invalido&quot;,campo=errore.campo,messaggio=str(errore))
+except Conflitto:
+    return dict(stato, esito=&quot;conflitto&quot;,campo=&quot;&quot;,
+                messaggio=&quot;Versione superata. Rileggi per scartare la bozza e vedere i nuovi dati.&quot;)</code></pre>
+    <a href="#py.scorte-rifiuto">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-lavoro" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Evitare il blocco della GUI in Python</b></summary>
+    <section><p>Copia i valori dalla finestra e passa il comando al thread di lavoro.</p><p>Il thread non accede ai controlli grafici.</p><div class="fonte"><a href="python/ponte.py">python/ponte.py · 31–39</a><button type="button">Copia</button></div>
+      <pre><code>def invia(self, azione, codice=0):
+    if self.attivo:
+        return
+    valori = {k:self.vista.leggi(k) for k in campi} if self.stato else {}
+    comando = dict(azione=azione,codice=codice,stato={**self.stato,**valori})
+    self.attivo = True
+    self.vista.attendi(True)
+    self.operazione = self.lavoro.submit(lambda: gestisci(archivio(),comando))
+    self.vista.dopo(self.controlla)</code></pre>
+    <a href="#py.scorte-lavoro">Collegamento alla scheda</a></section>
+  </details>
+<details id="py.scorte-risposta" data-gruppo="motore" data-db="py" data-lingua="Python">
+    <summary><span>Regole e sessione · Python</span><b>Aggiornare la GUI nel suo ciclo eventi</b></summary>
+    <section><p>Riprogramma il controllo se il risultato non è pronto.</p><p>Ripristina l’interazione prima di presentare dati o errori.</p><div class="fonte"><a href="python/ponte.py">python/ponte.py · 41–54</a><button type="button">Copia</button></div>
+      <pre><code>def controlla(self):
+    if not self.operazione.done():
+        self.vista.dopo(self.controlla)
+        return
+    self.attivo = False
+    self.vista.attendi(False)
+    try:
+        self.stato = self.operazione.result()
+    except Exception:
+        self.vista.scrivi(&quot;messaggio&quot;,&quot;Risposta mancante. Controlla il servizio e rileggi.&quot;)
+        if self.prova or self.foto:
+            self.vista.fine(1)
+        return
+    self.vista.mostra(self.stato)</code></pre>
+    <a href="#py.scorte-risposta">Collegamento alla scheda</a></section>
+  </details>
+<details id="cs.scorte-comando" data-gruppo="motore" data-db="cs" data-lingua="C#">
+    <summary><span>Modello condiviso .NET · C#</span><b>Associare un comando a ogni riga</b></summary>
+    <section><p>Isola il parametro del pulsante dalla funzione applicativa.</p><p>Il record Riga espone testo, ID e azione di apertura.</p><div class="fonte"><a href="dotnet/Comune/Modello.cs">dotnet/Comune/Modello.cs · 11–18</a><button type="button">Copia</button></div>
+      <pre><code>public sealed class Azione(Action&lt;string&gt; esegui) : ICommand
+{
+    public event EventHandler? CanExecuteChanged { add {} remove {} }
+    public bool CanExecute(object? parametro) =&gt; true;
+    public void Execute(object? parametro) =&gt; esegui((string)parametro!);
+}
+
+public sealed record Riga(int Id, string Testo, ICommand Apri);</code></pre>
+    <a href="#cs.scorte-comando">Collegamento alla scheda</a></section>
+  </details>
+<details id="cs.scorte-notifica" data-gruppo="motore" data-db="cs" data-lingua="C#">
+    <summary><span>Modello condiviso .NET · C#</span><b>Notificare solo i cambi di valore</b></summary>
+    <section><p>Confronta il testo prima di notificare la vista.</p><p>CallerMemberName ricava il nome della proprietà che ha chiamato il metodo.</p><div class="fonte"><a href="dotnet/Comune/Modello.cs">dotnet/Comune/Modello.cs · 22–34</a><button type="button">Copia</button></div>
+      <pre><code>private JsonObject? stato;
+private readonly Dictionary&lt;string,string&gt; valori = [];
+public event PropertyChangedEventHandler? PropertyChanged;
+private void Avvisa([CallerMemberName] string? k=null) =&gt;
+    PropertyChanged?.Invoke(this,new PropertyChangedEventArgs(k));
+
+private string Leggi([CallerMemberName] string k=&quot;&quot;) =&gt; valori.GetValueOrDefault(k,&quot;&quot;);
+private void Scrivi(string? testo,[CallerMemberName] string k=&quot;&quot;)
+{
+    if (Leggi(k)==testo) return;
+    valori[k]=testo??&quot;&quot;;
+    Avvisa(k);
+}</code></pre>
+    <a href="#cs.scorte-notifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="cs.scorte-processo" data-gruppo="motore" data-db="cs" data-lingua="C#">
+    <summary><span>Modello condiviso .NET · C#</span><b>Avviare il processo con canali UTF-8</b></summary>
+    <section><p>Disabilita la shell e separa gli argomenti.</p><p>L’input senza BOM è compatibile con lo scambio JSON del laboratorio.</p><div class="fonte"><a href="dotnet/Comune/Modello.cs">dotnet/Comune/Modello.cs · 50–59</a><button type="button">Copia</button></div>
+      <pre><code>var info = new ProcessStartInfo(Environment.GetEnvironmentVariable(&quot;SCORTE_PYTHON&quot;)??&quot;python&quot;)
+{
+    UseShellExecute=false, CreateNoWindow=true, RedirectStandardInput=true,
+    RedirectStandardOutput=true, StandardOutputEncoding=Encoding.UTF8,
+    StandardInputEncoding=new UTF8Encoding(false)
+};
+info.ArgumentList.Add(&quot;-B&quot;);
+info.ArgumentList.Add(&quot;motore/sessione.py&quot;);
+using var processo=Process.Start(info)??throw new InvalidOperationException();
+using var timer=new CancellationTokenSource(TimeSpan.FromSeconds(15));</code></pre>
+    <a href="#cs.scorte-processo">Collegamento alla scheda</a></section>
+  </details>
+<details id="cs.scorte-timeout" data-gruppo="motore" data-db="cs" data-lingua="C#">
+    <summary><span>Modello condiviso .NET · C#</span><b>Limitare l’attesa del processo in C#</b></summary>
+    <section><p>Leggi l’output mentre scrivi la richiesta e chiudi l’input.</p><p>Se scade il tempo termina solo il processo figlio.</p><div class="fonte"><a href="dotnet/Comune/Modello.cs">dotnet/Comune/Modello.cs · 62–69</a><button type="button">Copia</button></div>
+      <pre><code>    var risposta=processo.StandardOutput.ReadToEndAsync(timer.Token);
+    await processo.StandardInput.WriteAsync(comando.ToJsonString().AsMemory(),timer.Token);
+    processo.StandardInput.Close();
+    await processo.WaitForExitAsync(timer.Token);
+    if(processo.ExitCode!=0) throw new InvalidOperationException();
+    return JsonNode.Parse(await risposta)!.AsObject();
+}
+finally { if(!processo.HasExited) processo.Kill(); }</code></pre>
+    <a href="#cs.scorte-timeout">Collegamento alla scheda</a></section>
+  </details>
+<details id="cs.scorte-invia" data-gruppo="motore" data-db="cs" data-lingua="C#">
+    <summary><span>Modello condiviso .NET · C#</span><b>Inviare la bozza senza perdere lo stato</b></summary>
+    <section><p>Copia la bozza corrente e sostituisci lo stato solo se arriva la risposta.</p><p>Il blocco finally rende disponibili i comandi anche dopo un errore.</p><div class="fonte"><a href="dotnet/Comune/Modello.cs">dotnet/Comune/Modello.cs · 80–92</a><button type="button">Copia</button></div>
+      <pre><code>    var s=stato?.DeepClone();
+    if(s!=null)
+    {
+        s[&quot;nome&quot;]=Nome;
+        s[&quot;pezzi&quot;]=Pezzi;
+        s[&quot;prezzo&quot;]=Prezzo;
+        s[&quot;filtro&quot;]=Filtro;
+    }
+    var comando=new JsonObject {[&quot;azione&quot;]=op,[&quot;codice&quot;]=id,[&quot;stato&quot;]=s};
+    Applica(await Esegui(comando));
+}
+catch(Exception) { Messaggio=&quot;Risposta assente. Controlla Python e rileggi.&quot;; }
+finally { Pronto=true; Avvisa(nameof(Pronto)); }</code></pre>
+    <a href="#cs.scorte-invia">Collegamento alla scheda</a></section>
+  </details>
+<details id="cs.scorte-righe" data-gruppo="motore" data-db="cs" data-lingua="C#">
+    <summary><span>Modello condiviso .NET · C#</span><b>Ricostruire la selezione per ID in C#</b></summary>
+    <section><p>Crea una nuova lista con il segno sulla riga attiva.</p><p>Il comando di ogni riga cattura la sua chiave locale.</p><div class="fonte"><a href="dotnet/Comune/Modello.cs">dotnet/Comune/Modello.cs · 104–110</a><button type="button">Copia</button></div>
+      <pre><code>Righe=s[&quot;righe&quot;]!.AsArray().Select(p=&gt;{
+    int id=p![&quot;id&quot;]!.GetValue&lt;int&gt;();
+    var segno=id==s[&quot;id&quot;]!.GetValue&lt;int&gt;()?&quot;●  &quot;:&quot;    &quot;;
+    var testo=segno+p[&quot;nome&quot;]+&quot;    ·    &quot;+p[&quot;pezzi&quot;]+&quot; pz    ·    &quot;+p[&quot;prezzo&quot;]+&quot; EUR&quot;;
+    return new Riga(id,testo,new Azione(_=&gt;InCorso=Invia(&quot;seleziona&quot;,id)));
+}).ToList();
+Avvisa(nameof(Righe));</code></pre>
+    <a href="#cs.scorte-righe">Collegamento alla scheda</a></section>
+  </details>
+<details id="rust.scorte-riga" data-gruppo="motore" data-db="rust" data-lingua="Rust">
+    <summary><span>Ponte fra Rust e Python · Rust</span><b>Descrivere una riga di inventario con Serde</b></summary>
+    <section><p>Conserva i numeri visualizzati come testo e la chiave come intero.</p><p>Il metodo titolo aggiunge il segno di selezione a una sola riga.</p><div class="fonte"><a href="rust/modello/src/lib.rs">rust/modello/src/lib.rs · 8–20</a><button type="button">Copia</button></div>
+      <pre><code>#[derive(Clone,Debug,Serialize,Deserialize,Default)]
+pub struct Riga {
+    pub id:i32,
+    pub nome:String,
+    pub pezzi:String,
+    pub prezzo:String,
+}
+
+impl Riga {
+    pub fn titolo(&amp;self, attivo:i32)-&gt;String{
+        let segno=if attivo==self.id{&quot;●&quot;}else{&quot;  &quot;};
+        format!(&quot;{}  {}  ·  {} pz  ·  {} EUR&quot;,segno,self.nome,self.pezzi,self.prezzo)
+    }</code></pre>
+    <a href="#rust.scorte-riga">Collegamento alla scheda</a></section>
+  </details>
+<details id="rust.scorte-campo" data-gruppo="motore" data-db="rust" data-lingua="Rust">
+    <summary><span>Ponte fra Rust e Python · Rust</span><b>Restituire un riferimento al campo attivo</b></summary>
+    <section><p>Risolvi il nome interno in un riferimento mutabile.</p><p>I nomi ammessi provengono dall’elenco CAMPI del programma.</p><div class="fonte"><a href="rust/modello/src/lib.rs">rust/modello/src/lib.rs · 41–50</a><button type="button">Copia</button></div>
+      <pre><code>pub const CAMPI:[&amp;str;4]=[&quot;filtro&quot;,&quot;nome&quot;,&quot;pezzi&quot;,&quot;prezzo&quot;];
+impl Stato {
+    pub fn testo(&amp;mut self, nome:&amp;str)-&gt;&amp;mut String{
+        match nome{
+            &quot;filtro&quot;=&gt;&amp;mut self.filtro,&quot;nome&quot;=&gt;&amp;mut self.nome,
+            &quot;pezzi&quot;=&gt;&amp;mut self.pezzi,&quot;prezzo&quot;=&gt;&amp;mut self.prezzo,
+            _=&gt;panic!(&quot;Campo non previsto&quot;)
+        }
+    }
+}</code></pre>
+    <a href="#rust.scorte-campo">Collegamento alla scheda</a></section>
+  </details>
+<details id="rust.scorte-comando" data-gruppo="motore" data-db="rust" data-lingua="Rust">
+    <summary><span>Ponte fra Rust e Python · Rust</span><b>Creare un comando con stato facoltativo</b></summary>
+    <section><p>All’avvio la sessione crea il primo stato.</p><p>Per gli altri comandi conserva una copia della bozza con la sua versione.</p><div class="fonte"><a href="rust/modello/src/lib.rs">rust/modello/src/lib.rs · 59–62</a><button type="button">Copia</button></div>
+      <pre><code>impl Comando {
+    pub fn nuovo(azione:&amp;str,codice:i32,stato:&amp;Stato)-&gt;Self {
+        Self{azione:azione.into(),codice,stato:(azione!=&quot;avvio&quot;).then(||stato.clone())}
+    }</code></pre>
+    <a href="#rust.scorte-comando">Collegamento alla scheda</a></section>
+  </details>
+<details id="rust.scorte-json" data-gruppo="motore" data-db="rust" data-lingua="Rust">
+    <summary><span>Ponte fra Rust e Python · Rust</span><b>Comunicare con Python da Rust</b></summary>
+    <section><p>Scrivi il comando come JSON su un canale dedicato.</p><p>Il processo riceve l’input senza interpolazione in un comando di shell.</p><div class="fonte"><a href="rust/modello/src/lib.rs">rust/modello/src/lib.rs · 64–76</a><button type="button">Copia</button></div>
+      <pre><code>let mut cmd=Command::new(env::var(&quot;SCORTE_PYTHON&quot;).unwrap_or(&quot;python&quot;.to_owned()));
+#[cfg(windows)] {
+    use std::os::windows::process::CommandExt;
+    cmd.creation_flags(0x08000000);
+}
+let mut figlio=cmd.current_dir(radice()).args([&quot;-B&quot;,&quot;motore/sessione.py&quot;])
+    .stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::null())
+    .spawn().map_err(|_|&quot;Controlla il percorso di Python&quot;)?;
+let json=serde_json::to_vec(self).map_err(|_|&quot;Comando non valido&quot;)?;
+let scrittura=figlio.stdin.take().ok_or(&quot;Canale assente&quot;)?.write_all(&amp;json);
+let esito=figlio.wait_with_output().map_err(|_|&quot;Processo interrotto&quot;)?;
+if scrittura.is_err()||!esito.status.success(){return Err(&quot;Controlla Python e la cartella di avvio&quot;.into());}
+serde_json::from_slice(&amp;esito.stdout).map_err(|_|&quot;Risposta non valida&quot;.into())</code></pre>
+    <a href="#rust.scorte-json">Collegamento alla scheda</a></section>
+  </details></main><script>(function avvia(){
+  const campo=id=>document.getElementById(id)
+  const normalizza=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+  const el=[...document.querySelectorAll('details')].map(d=>({d,testo:normalizza(d.textContent+' '+d.id)}))
+  const form=document.querySelector('form')
+  function cerca(){
+    const termini=normalizza(campo('testo').value).split(/\s+/).filter(Boolean)
+    const richiesti=['gruppo','db','lingua'].map(k=>[k,campo(k).value])
+    let n=0
+    for(const {d,testo} of el){
+      d.hidden=!richiesti.every(([k,v])=>!v||d.dataset[k]===v)||!termini.every(k=>testo.includes(k))
+      if(!d.hidden)n++
+    }
+    campo('numero').textContent=n?n+(n===1?' scheda su ':' schede su ')+el.length:'Nessuna scheda. Prova a rimuovere un filtro.'
+  }
+  form.addEventListener('input',cerca)
+  form.addEventListener('submit',e=>e.preventDefault())
+  form.addEventListener('reset',()=>{setTimeout(cerca);campo('testo').focus()})
+  document.addEventListener('click',async e=>{
+    const b=e.target.closest('.fonte button')
+    if(!b)return
+    const pre=b.parentNode.nextElementSibling
+    try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copiato'}
+    catch{
+      const r=document.createRange()
+      r.selectNodeContents(pre)
+      const s=getSelection()
+      s.removeAllRanges()
+      s.addRange(r)
+      b.textContent='Premi Ctrl+C'
+    }
+    setTimeout(()=>b.textContent='Copia',1800)
+  })
+  function apri(){
+    const d=campo(location.hash.slice(1))
+    if(d?.tagName!=='DETAILS')return
+    if(d.hidden){form.reset();cerca()}
+    d.open=true
+    d.scrollIntoView()
+  }
+  window.addEventListener('hashchange',apri)
+  cerca()
+  apri()
+})()</script></body></html>

@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client"
+  output = "./generato"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Articolo {
+  id Int @id
+  nome String
+  pezzi Int
+  centesimi Int
+  versione String
+  repartoId Int @map("reparto_id")
+  reparto Reparto @relation(fields:[repartoId], references:[id])
+  @@map("articoli")
+}
+
+model Reparto {
+  id Int @id
+  nome String @unique
+  articoli Articolo[]
+  @@map("reparti")
+}

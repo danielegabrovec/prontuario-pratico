@@ -3725,5 +3725,165 @@
     "strumento": "TypeScript 7.0.2 + React 19.3.1",
     "adattatore": "tipi/4",
     "quando": "2026-12-05"
+  },
+  "ts.scorta-nome": {
+    "impronta": "41200a99a22a82bbd76b9de36de52b54ac11c6f4ad04f43b6623108a75115edc",
+    "stato": "eseguito",
+    "uscita": "Quaderno, Penna, Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-filtra": {
+    "impronta": "40d51135a8ca401109fb7d43992d3e8978c19a38294e682cf691a83ef1270aec",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-cerca": {
+    "impronta": "b9d92fd17f28f89eb2b2e7502d9a6b683e8618e7bbf2ead10d02c9cce44abcaf",
+    "stato": "eseguito",
+    "uscita": "assente",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-somma": {
+    "impronta": "c6f49a7220bb43abb482be3ffb5901e633dc93c05c492ff1ff37f81c2133d1dd",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-quale": {
+    "impronta": "11d2544efb87bb5923a2599d5780f5fedc7b0bfc3fc45ad2233d6cf206d97458",
+    "stato": "eseguito",
+    "uscita": "riordina",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-tutti": {
+    "impronta": "9502a6588bc1cade3a1e85f88bc5ca30dca750c5e423ddf1ff870dbc82e0b760",
+    "stato": "eseguito",
+    "uscita": "true",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-ordina": {
+    "impronta": "a69864384fee56827dba44cf221b361128456c65f17a1f1a5b246f8cc596006f",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-indice": {
+    "impronta": "86985ab06cc9b882850f1b1741f6c18c6d8faf8c630d96beb55df5a31155e8d5",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-insieme": {
+    "impronta": "70ff2e07cde558a62ecef1c13bc11701b69a24f92a9160ea3f413f21a7ae7afb",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-copia": {
+    "impronta": "b23507f4a9d4dc08257ebc103a8e768ac46be7f8ce6cb0db088910340b187a73",
+    "stato": "eseguito",
+    "uscita": "8",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-gruppi": {
+    "impronta": "63bd190622789120bbe39fbe83963617f4bcef32a5d4eca6024ef4602a2ec400",
+    "stato": "eseguito",
+    "uscita": "1",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-massimo": {
+    "impronta": "cf00f0fae25221d14aa94fb0ccc800af678278e38010539950a1cd0c692164f7",
+    "stato": "eseguito",
+    "uscita": "250",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-ultimo": {
+    "impronta": "5eac5e5f5f890d1cf3bd3a6595aeb5b1a4664e514685ed816735411529f0867f",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-pagina": {
+    "impronta": "3405c9e43321f84f46c06c6a44f91afab9965e234b4224bbf990f6bf9987ba4c",
+    "stato": "eseguito",
+    "uscita": "Penna, Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-tabella": {
+    "impronta": "9bd2c7493450c06b817c437c590b1c3e491c14c866e5ba3f31c0d3887ab6df27",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-unisci": {
+    "impronta": "9fb745472b7ba95867585d2cf4d12d52c8bb86b1ecc6d596cd87c679c422bed2",
+    "stato": "eseguito",
+    "uscita": "Quaderno / Penna / Gomma",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-promesse": {
+    "impronta": "157476c48ba2833026fe94198f561f9c27f86b4a2288c420e028fb9d53a5bab3",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-esiti": {
+    "impronta": "3641e5f0bdfcbf343498b3aa7144e6d71c82f0758a43082b08dafe862f46e2d6",
+    "stato": "eseguito",
+    "uscita": "Quaderno, errore",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-parametri": {
+    "impronta": "0b3531b405ff2e7441706eeac59c51d4e43a636bee186d089c371e76ec3ffe4c",
+    "stato": "eseguito",
+    "uscita": "q=penna+blu&minimo=2",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
+  },
+  "ts.scorta-centesimi": {
+    "impronta": "94e563f91ca6e26e74b944b41fbc40dcf0e3dd9b8d981f714cb433ca643f0ddd",
+    "stato": "eseguito",
+    "uscita": "1240",
+    "strumento": "Node v24.22.3 · React, Next.js, TypeScript ed Electron",
+    "adattatore": "laboratorioWeb/1-1e13697f5e2fb3e5",
+    "quando": "2026-12-25"
   }
 }

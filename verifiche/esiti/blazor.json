@@ -1,0 +1,371 @@
+{
+  "blazor.esempio": {
+    "impronta": "20339ec043dff247b75120dfa1e55b7acb633f25a9d8607268fd71c95ea26c00",
+    "stato": "eseguito",
+    "uscita": "Totale: 1",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.saluto": {
+    "impronta": "a848bb6266f3025c638eb97c28258c218aed68ba86055107eea6bb3c33772708",
+    "stato": "eseguito",
+    "uscita": "Ciao Ada Rossi\nCompleta i campi",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.testo": {
+    "impronta": "1c0e214c5e22a295517bfdbacbe79a58c8a85ea67a24c7efffc3945f7461e021",
+    "stato": "eseguito",
+    "uscita": "[Ada Maria]",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.lunghezza": {
+    "impronta": "27875e623dfa0cf0eb3b8849547dbb39cead47a8810c97bf23597f53ed6fb7a3",
+    "stato": "eseguito",
+    "uscita": "3\n0",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.multiriga": {
+    "impronta": "a745e7e53912919ba82a0a8b7d2377077b04f1c7cce186c80d6f40ab09c0aaca",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.limite": {
+    "impronta": "96691a13535cd815d35b4e58579f93818dbab86997fc37b822fde50cb32a63de",
+    "stato": "eseguito",
+    "uscita": "2\n0",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.spunta": {
+    "impronta": "0746980ba6ad85421c74ff9190fc9c297debfffb40b33588d8039f1e3162bc55",
+    "stato": "eseguito",
+    "uscita": "Inattivo\nAttivo",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.interruttore": {
+    "impronta": "eb315dbfade30f13293945bf2ece325572f07bffb313a273430b26efd987e4ce",
+    "stato": "eseguito",
+    "uscita": "Notifiche sì\nNotifiche no",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.menu": {
+    "impronta": "27bb92427bbb7d2275fb3b84b88c2a3b97773f92b5f9d3995fba0465bfa6345d",
+    "stato": "eseguito",
+    "uscita": "Scegli un formato\nCSV",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.cursore": {
+    "impronta": "876f3c9807097686bf6284f631f8564a3f534af9a8234f5dc11bf53161064ab2",
+    "stato": "eseguito",
+    "uscita": "75%\n25%",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.intero": {
+    "impronta": "e10354dc64252ee83940c6d1a6f13a88799f6d64573ebb10ea5d2793284b3620",
+    "stato": "eseguito",
+    "uscita": "Quantità: 12\nNon valida\nNon valida",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.decimale": {
+    "impronta": "ef43831914bda7d0b795962234bb54b96de4727071d132523e60f0e8c6ac39d7",
+    "stato": "eseguito",
+    "uscita": "12,50\nUsa la virgola",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.data": {
+    "impronta": "f2204b2ea0ea7d6d2342725cea8df3d8c66b0645a9edb4fb93649a5300daea29",
+    "stato": "eseguito",
+    "uscita": "2024-02-29\nData non valida",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.ora": {
+    "impronta": "2ebbf9f7c47a79617aa73bb93d650ab8526b95a2c4eab19af3f41361c2ab7324",
+    "stato": "eseguito",
+    "uscita": "570\nOra non valida",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.codice": {
+    "impronta": "3a3ce553d4ab5993e48c46acfbc7bae72d4e6701faa72ec4a8fd6d47dfd201c4",
+    "stato": "eseguito",
+    "uscita": "0042\nServono quattro cifre\nServono quattro cifre",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.normalizza": {
+    "impronta": "daa7a04f923f1e0d158d23e77ff4bd0a04b4be8f1eb5062896a2562b517b22a1",
+    "stato": "eseguito",
+    "uscita": "Ada Maria\nNome mancante",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.intervallo": {
+    "impronta": "a01001d5785f60ee535cc11c4b314bea53528e23daba73e8cee43883df1695c0",
+    "stato": "eseguito",
+    "uscita": "1\n5\n10",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.minimo": {
+    "impronta": "bcc56a054a32341cdd356d3166fecae1bce105f5d73d9968b050993f22be2343",
+    "stato": "eseguito",
+    "uscita": "Mancanti: 1\nValido\nMancanti: 3",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.lista-numeri": {
+    "impronta": "3c1d8e2594f98be1a37a37c6bb73aad39e4042503ffae792d3faa579b33b4aef",
+    "stato": "eseguito",
+    "uscita": "10\nErrore: x",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.duplicati": {
+    "impronta": "81677b32f933b549503d25fa78d0bbdd9e6848a18bd67f1710ea60d60e850111",
+    "stato": "eseguito",
+    "uscita": "Già presente\nDisponibile",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.filtro-live": {
+    "impronta": "033d3a5e8738bfb6b2ead5b52d073a30b74d537279672b8374b55ce852b8ab32",
+    "stato": "eseguito",
+    "uscita": "2\n0\n3",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.aggiungi": {
+    "impronta": "ea801ec9a856d5a62e10649973eec31cedb01be16da9dd7784907d9fec008d7d",
+    "stato": "eseguito",
+    "uscita": "1\n2",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.elimina": {
+    "impronta": "f58e5a5929aa149902265da52209decb9c0d4ed1fffa6a2d4c69bcf2fae01b71",
+    "stato": "eseguito",
+    "uscita": "Rimasti: 1\nRimasti: 0\nGià vuota",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.dipendenti": {
+    "impronta": "51c79fb65966c7734e585034fa61ac73ab86e97ebbbf8a559967153508e1cc61",
+    "stato": "eseguito",
+    "uscita": "Mela\nCarota",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.ordina": {
+    "impronta": "63b1400567a69a2f722ac72433c52ee9b3e3640e78d447b45d0b9ca08561b1ad",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo, Ugo\nUgo, Leo, Ada",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.pagine": {
+    "impronta": "ae7893279c372f6871305d84a59053a014417726350ab4330901f14ec4fb41df",
+    "stato": "eseguito",
+    "uscita": "Ada, Leo\nUgo\nAda, Leo",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.unici": {
+    "impronta": "7b492ff8daf02e4b5418057423fdde9c8214bf7f111a1e267711f2e2ccef4fe9",
+    "stato": "eseguito",
+    "uscita": "Nomi distinti: 2",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.gruppi": {
+    "impronta": "adca521353af30d051186e081ddea5936b5c92932de84001be7d61e6235df6db",
+    "stato": "eseguito",
+    "uscita": "A: 2, B: 1",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.totale": {
+    "impronta": "e57154a2b97c573fac40a73f258fee11e8521acd81eb2022d8f6e0bafbf06984",
+    "stato": "eseguito",
+    "uscita": "9,25",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.cerca-id": {
+    "impronta": "032a5e8297979de28d2fc3261dc003f280d7b1473ce0e38254b15e92d7c2ee82",
+    "stato": "eseguito",
+    "uscita": "Ada\nNon trovato",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.contatore": {
+    "impronta": "fe1a94bcc81eb50ace1581458c5fbb2a46ba235a8218d5cdff3f1b4429a33257",
+    "stato": "eseguito",
+    "uscita": "Totale: 1\nTotale: 2",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.blocca": {
+    "impronta": "fc2f180370d22b9f6b8174259ac529bdd2b76b410faa2628ada850de3a2a14c5",
+    "stato": "eseguito",
+    "uscita": "Registrato",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.visibilita": {
+    "impronta": "e4031bd567a0221569db10f92e1135958ad3cc174b15cd5f6637fe350f6acd12",
+    "stato": "eseguito",
+    "uscita": "Aperto\nChiuso",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.avanzamento": {
+    "impronta": "9a7c3cc764aedc0f4435ebcd070a230890f84a83aa3194c053a7cbced8c64aba",
+    "stato": "eseguito",
+    "uscita": "25%\n50%\n75%\n100%\n100%",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.svuota": {
+    "impronta": "9d5f901afc5bd0f7ce45af65abae3d4e1357dd72c608747573f0bd9712262ed1",
+    "stato": "eseguito",
+    "uscita": "0 False",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.griglia": {
+    "impronta": "da9575827f79d258ea4dff0486a152fcf411b24ec9a4aa3701021c40dd5d74b6",
+    "stato": "eseguito",
+    "uscita": "A-12",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.riga": {
+    "impronta": "8591fdd2cad181246f0cfa679dd6ab740af88ed88ea84021a0fc53d1a279c783",
+    "stato": "eseguito",
+    "uscita": "1\n0\n0",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.sola-lettura": {
+    "impronta": "b5a2eea22d738155d6ddb66dd6b9916e23e8b6e8bc08db005c93d83cd8dc1f93",
+    "stato": "eseguito",
+    "uscita": "X2",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.accessibile": {
+    "impronta": "cad8c5f6a09857b37fa1295a4d61a561b784b063ea0d26d213e4e7b9780353be",
+    "stato": "eseguito",
+    "uscita": "Aggiungi contatto",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.conferma": {
+    "impronta": "ee688b5e6321cb9edeb3823f6ebf907ffc572605a3173449c08674873be47bed",
+    "stato": "eseguito",
+    "uscita": "Conferma richiesta\nConfermato",
+    "strumento": "Blazor Server · .NET 11 · Chromium",
+    "adattatore": "interfacce/5afa6538cdbf",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-pagina": {
+    "impronta": "6ffebcd0283caf1ea92a9370bdcf5c6fce9652bd007b1de1cd2de4b8d8e9ccb2",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-filtro": {
+    "impronta": "f9044e7745545e24e2f72d5bb2dfaaceee27082e9bb90127709d113df4793b05",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-stato": {
+    "impronta": "9cbf31dbbf0bd29c36cc8ea677f36f5cd6be23650983bb4bf9cd7e51f266aa2a",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-lettura": {
+    "impronta": "2242d51ee8771fea97ed5b597616ae517c326068284a7704155bc5abe7e5e27f",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-annulla": {
+    "impronta": "aafafa155a1d335025c10d285f3f7bbfc211cca09f25d2c4bcd19ab8d804a166",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-tabella": {
+    "impronta": "673bfe61f77ac83c6007fb4b399ef0faef2dbf0846930d9fcac24e66442b31b6",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "blazor.net-totale": {
+    "impronta": "8a7920adf50698d10b198ec3a8d0e97cd643d06f15ad217b9f50e6e93cf60b78",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  }
+}

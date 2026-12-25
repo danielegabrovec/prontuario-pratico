@@ -1,0 +1,687 @@
+{
+  "django.servizi-connessione": {
+    "via": "confronto",
+    "db": "django",
+    "k": "connessione",
+    "file": "python/servizio_django.py",
+    "da": 8,
+    "a": 15
+  },
+  "django.servizi-modello": {
+    "via": "confronto",
+    "db": "django",
+    "k": "modello",
+    "file": "python/servizio_django.py",
+    "da": 22,
+    "a": 32,
+    "api": "django.db.models.Model"
+  },
+  "django.servizi-rotte": {
+    "via": "confronto",
+    "db": "django",
+    "k": "rotte",
+    "file": "python/servizio_django.py",
+    "da": 83,
+    "a": 84,
+    "api": "django.urls.path"
+  },
+  "django.servizi-accesso": {
+    "via": "confronto",
+    "db": "django",
+    "k": "accesso",
+    "file": "python/regole.py",
+    "da": 28,
+    "a": 31
+  },
+  "django.servizi-filtro": {
+    "via": "confronto",
+    "db": "django",
+    "k": "filtro",
+    "file": "python/servizio_django.py",
+    "da": 35,
+    "a": 36,
+    "api": "django.db.models.query.QuerySet.filter"
+  },
+  "django.servizi-lettura": {
+    "via": "confronto",
+    "db": "django",
+    "k": "lettura",
+    "file": "python/servizio_django.py",
+    "da": 39,
+    "a": 40,
+    "api": "django.db.models.query.QuerySet.first"
+  },
+  "django.servizi-creazione": {
+    "via": "confronto",
+    "db": "django",
+    "k": "creazione",
+    "file": "python/servizio_django.py",
+    "da": 43,
+    "a": 50,
+    "api": "django.db.models.query.QuerySet.create"
+  },
+  "django.servizi-modifica": {
+    "via": "confronto",
+    "db": "django",
+    "k": "modifica",
+    "file": "python/servizio_django.py",
+    "da": 53,
+    "a": 57,
+    "api": "django.db.models.query.QuerySet.update"
+  },
+  "django.servizi-elimina": {
+    "via": "confronto",
+    "db": "django",
+    "k": "elimina",
+    "file": "python/servizio_django.py",
+    "da": 60,
+    "a": 64,
+    "api": "django.db.models.query.QuerySet.delete"
+  },
+  "django.servizi-risposta": {
+    "via": "confronto",
+    "db": "django",
+    "k": "risposta",
+    "file": "python/servizio_django.py",
+    "da": 67,
+    "a": 80,
+    "api": "django.http.JsonResponse"
+  },
+  "flask.servizi-connessione": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "connessione",
+    "file": "python/servizio_flask.py",
+    "da": 9,
+    "a": 16,
+    "api": "flask.app.Flask"
+  },
+  "flask.servizi-modello": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "modello",
+    "file": "python/servizio_flask.py",
+    "da": 23,
+    "a": 32
+  },
+  "flask.servizi-rotte": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "rotte",
+    "file": "python/servizio_flask.py",
+    "da": 77,
+    "a": 82,
+    "api": "flask.sansio.scaffold.Scaffold.route"
+  },
+  "flask.servizi-accesso": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "accesso",
+    "file": "python/regole.py",
+    "da": 74,
+    "a": 84,
+    "api": "flask.wrappers.Request"
+  },
+  "flask.servizi-filtro": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "filtro",
+    "file": "python/servizio_flask.py",
+    "da": 35,
+    "a": 38
+  },
+  "flask.servizi-lettura": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "lettura",
+    "file": "python/servizio_flask.py",
+    "da": 41,
+    "a": 44
+  },
+  "flask.servizi-creazione": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "creazione",
+    "file": "python/servizio_flask.py",
+    "da": 47,
+    "a": 54
+  },
+  "flask.servizi-modifica": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "modifica",
+    "file": "python/servizio_flask.py",
+    "da": 57,
+    "a": 61
+  },
+  "flask.servizi-elimina": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "elimina",
+    "file": "python/servizio_flask.py",
+    "da": 64,
+    "a": 68
+  },
+  "flask.servizi-risposta": {
+    "via": "confronto",
+    "db": "flask",
+    "k": "risposta",
+    "file": "python/servizio_flask.py",
+    "da": 83,
+    "a": 90,
+    "api": "flask.json.jsonify"
+  },
+  "spring.servizi-connessione": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "connessione",
+    "file": "spring/src/main/java/it/prontuario/Inventario.java",
+    "da": 12,
+    "a": 24,
+    "api": "org.springframework.boot.SpringApplication.setDefaultProperties"
+  },
+  "spring.servizi-modello": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "modello",
+    "file": "spring/src/main/java/it/prontuario/Deposito.java",
+    "da": 9,
+    "a": 17,
+    "api": "org.springframework.jdbc.core.RowMapper"
+  },
+  "spring.servizi-rotte": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "rotte",
+    "file": "spring/src/main/java/it/prontuario/Risorsa.java",
+    "da": 8,
+    "a": 12,
+    "api": "org.springframework.web.bind.annotation.RequestMapping"
+  },
+  "spring.servizi-accesso": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "accesso",
+    "file": "spring/src/main/java/it/prontuario/Accesso.java",
+    "da": 17,
+    "a": 27,
+    "api": "org.springframework.web.filter.OncePerRequestFilter"
+  },
+  "spring.servizi-filtro": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "filtro",
+    "file": "spring/src/main/java/it/prontuario/Deposito.java",
+    "da": 19,
+    "a": 24,
+    "api": "org.springframework.jdbc.core.JdbcTemplate.queryForStream"
+  },
+  "spring.servizi-lettura": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "lettura",
+    "file": "spring/src/main/java/it/prontuario/Deposito.java",
+    "da": 26,
+    "a": 29,
+    "api": "org.springframework.jdbc.core.JdbcTemplate.query"
+  },
+  "spring.servizi-creazione": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "creazione",
+    "file": "spring/src/main/java/it/prontuario/Deposito.java",
+    "da": 31,
+    "a": 37,
+    "api": "org.springframework.jdbc.core.JdbcTemplate.update"
+  },
+  "spring.servizi-modifica": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "modifica",
+    "file": "spring/src/main/java/it/prontuario/Deposito.java",
+    "da": 39,
+    "a": 45,
+    "api": "org.springframework.jdbc.core.JdbcTemplate.update"
+  },
+  "spring.servizi-elimina": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "elimina",
+    "file": "spring/src/main/java/it/prontuario/Deposito.java",
+    "da": 47,
+    "a": 51,
+    "api": "org.springframework.jdbc.core.JdbcTemplate.update"
+  },
+  "spring.servizi-risposta": {
+    "via": "confronto",
+    "db": "spring",
+    "k": "risposta",
+    "file": "spring/src/main/java/it/prontuario/Risorsa.java",
+    "da": 14,
+    "a": 16,
+    "api": "org.springframework.http.ResponseEntity"
+  },
+  "laravel.servizi-connessione": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "connessione",
+    "file": "laravel/config/database.php",
+    "da": 2,
+    "a": 13
+  },
+  "laravel.servizi-modello": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "modello",
+    "file": "laravel/app/Articolo.php",
+    "da": 6,
+    "a": 18,
+    "api": "Illuminate\\Database\\Eloquent\\Model"
+  },
+  "laravel.servizi-rotte": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "rotte",
+    "file": "laravel/public/index.php",
+    "da": 16,
+    "a": 28,
+    "api": "Illuminate\\Routing\\Router::get"
+  },
+  "laravel.servizi-accesso": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "accesso",
+    "file": "laravel/app/Accesso.php",
+    "da": 9,
+    "a": 16
+  },
+  "laravel.servizi-filtro": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "filtro",
+    "file": "laravel/app/Risorsa.php",
+    "da": 15,
+    "a": 23,
+    "api": "Illuminate\\Database\\Eloquent\\Builder::cursor"
+  },
+  "laravel.servizi-lettura": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "lettura",
+    "file": "laravel/app/Risorsa.php",
+    "da": 25,
+    "a": 29,
+    "api": "Illuminate\\Database\\Eloquent\\Builder::findOrFail"
+  },
+  "laravel.servizi-creazione": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "creazione",
+    "file": "laravel/app/Risorsa.php",
+    "da": 31,
+    "a": 40,
+    "api": "Illuminate\\Database\\Eloquent\\Builder::create"
+  },
+  "laravel.servizi-modifica": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "modifica",
+    "file": "laravel/app/Risorsa.php",
+    "da": 42,
+    "a": 52,
+    "api": "Illuminate\\Database\\Eloquent\\Builder::update"
+  },
+  "laravel.servizi-elimina": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "elimina",
+    "file": "laravel/app/Risorsa.php",
+    "da": 54,
+    "a": 63,
+    "api": "Illuminate\\Database\\Eloquent\\Builder::delete"
+  },
+  "laravel.servizi-risposta": {
+    "via": "confronto",
+    "db": "laravel",
+    "k": "risposta",
+    "file": "laravel/app/Risorsa.php",
+    "da": 10,
+    "a": 13
+  },
+  "http.servizi-file": {
+    "via": "regole",
+    "db": "http",
+    "k": "file",
+    "file": "python/regole.py",
+    "da": 21,
+    "a": 25
+  },
+  "http.servizi-condizione": {
+    "via": "regole",
+    "db": "http",
+    "k": "condizione",
+    "file": "python/regole.py",
+    "da": 34,
+    "a": 40
+  },
+  "http.servizi-payload": {
+    "via": "regole",
+    "db": "http",
+    "k": "payload",
+    "file": "python/regole.py",
+    "da": 43,
+    "a": 56
+  },
+  "http.servizi-parametri": {
+    "via": "regole",
+    "db": "http",
+    "k": "parametri",
+    "file": "python/regole.py",
+    "da": 59,
+    "a": 71
+  },
+  "http.servizi-metodo": {
+    "via": "regole",
+    "db": "http",
+    "k": "metodo",
+    "file": "python/regole.py",
+    "da": 85,
+    "a": 99
+  },
+  "spring.servizi-filtri-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "filtri-java",
+    "file": "spring/src/main/java/it/prontuario/Filtro.java",
+    "da": 16,
+    "a": 24
+  },
+  "spring.servizi-chiave-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "chiave-java",
+    "file": "spring/src/main/java/it/prontuario/Filtro.java",
+    "da": 26,
+    "a": 38
+  },
+  "spring.servizi-distanza-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "distanza-java",
+    "file": "spring/src/main/java/it/prontuario/Filtro.java",
+    "da": 40,
+    "a": 52
+  },
+  "spring.servizi-dati-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "dati-java",
+    "file": "spring/src/main/java/it/prontuario/Articolo.java",
+    "da": 13,
+    "a": 23
+  },
+  "spring.servizi-versione-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "versione-java",
+    "file": "spring/src/main/java/it/prontuario/Articolo.java",
+    "da": 25,
+    "a": 29
+  },
+  "spring.servizi-put-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "put-java",
+    "file": "spring/src/main/java/it/prontuario/Risorsa.java",
+    "da": 36,
+    "a": 43
+  },
+  "spring.servizi-errore-java": {
+    "via": "regole",
+    "db": "spring",
+    "k": "errore-java",
+    "file": "spring/src/main/java/it/prontuario/Risorsa.java",
+    "da": 53,
+    "a": 56
+  },
+  "laravel.servizi-valida-php": {
+    "via": "regole",
+    "db": "laravel",
+    "k": "valida-php",
+    "file": "laravel/app/Regole.php",
+    "da": 9,
+    "a": 21
+  },
+  "laravel.servizi-token-php": {
+    "via": "regole",
+    "db": "laravel",
+    "k": "token-php",
+    "file": "laravel/app/Regole.php",
+    "da": 23,
+    "a": 29
+  },
+  "laravel.servizi-query-php": {
+    "via": "regole",
+    "db": "laravel",
+    "k": "query-php",
+    "file": "laravel/app/Regole.php",
+    "da": 31,
+    "a": 45
+  },
+  "laravel.servizi-normalizza-php": {
+    "via": "regole",
+    "db": "laravel",
+    "k": "normalizza-php",
+    "file": "laravel/app/Regole.php",
+    "da": 54,
+    "a": 64
+  },
+  "laravel.servizi-distanza-php": {
+    "via": "regole",
+    "db": "laravel",
+    "k": "distanza-php",
+    "file": "laravel/app/Regole.php",
+    "da": 66,
+    "a": 79
+  },
+  "js.servizi-fetch": {
+    "via": "browser",
+    "db": "js",
+    "k": "fetch",
+    "file": "web/app.js",
+    "da": 9,
+    "a": 18
+  },
+  "js.servizi-attesa": {
+    "via": "browser",
+    "db": "js",
+    "k": "attesa",
+    "file": "web/app.js",
+    "da": 24,
+    "a": 36
+  },
+  "js.servizi-bozza": {
+    "via": "browser",
+    "db": "js",
+    "k": "bozza",
+    "file": "web/app.js",
+    "da": 38,
+    "a": 49
+  },
+  "js.servizi-conferma": {
+    "via": "browser",
+    "db": "js",
+    "k": "conferma",
+    "file": "web/app.js",
+    "da": 51,
+    "a": 55
+  },
+  "js.servizi-tabella": {
+    "via": "browser",
+    "db": "js",
+    "k": "tabella",
+    "file": "web/app.js",
+    "da": 57,
+    "a": 69
+  },
+  "js.servizi-dettaglio": {
+    "via": "browser",
+    "db": "js",
+    "k": "dettaglio",
+    "file": "web/app.js",
+    "da": 75,
+    "a": 79
+  },
+  "js.servizi-cursore": {
+    "via": "browser",
+    "db": "js",
+    "k": "cursore",
+    "file": "web/app.js",
+    "da": 80,
+    "a": 87
+  },
+  "js.servizi-centesimi": {
+    "via": "browser",
+    "db": "js",
+    "k": "centesimi",
+    "file": "web/app.js",
+    "da": 94,
+    "a": 99
+  },
+  "js.servizi-aggiorna": {
+    "via": "browser",
+    "db": "js",
+    "k": "aggiorna",
+    "file": "web/app.js",
+    "da": 101,
+    "a": 107
+  },
+  "js.servizi-salva": {
+    "via": "browser",
+    "db": "js",
+    "k": "salva",
+    "file": "web/app.js",
+    "da": 108,
+    "a": 116
+  },
+  "js.servizi-elimina": {
+    "via": "browser",
+    "db": "js",
+    "k": "elimina",
+    "file": "web/app.js",
+    "da": 117,
+    "a": 124
+  },
+  "js.servizi-filtri": {
+    "via": "browser",
+    "db": "js",
+    "k": "filtri",
+    "file": "web/app.js",
+    "da": 125,
+    "a": 132
+  },
+  "node.servizi-archivio": {
+    "via": "ponte",
+    "db": "node",
+    "k": "archivio",
+    "file": "strumenti.mjs",
+    "da": 15,
+    "a": 17
+  },
+  "node.servizi-ambiente": {
+    "via": "ponte",
+    "db": "node",
+    "k": "ambiente",
+    "file": "strumenti.mjs",
+    "da": 28,
+    "a": 35
+  },
+  "node.servizi-processo": {
+    "via": "ponte",
+    "db": "node",
+    "k": "processo",
+    "file": "strumenti.mjs",
+    "da": 36,
+    "a": 44
+  },
+  "node.servizi-pronto": {
+    "via": "ponte",
+    "db": "node",
+    "k": "pronto",
+    "file": "strumenti.mjs",
+    "da": 55,
+    "a": 63
+  },
+  "node.servizi-origine": {
+    "via": "ponte",
+    "db": "node",
+    "k": "origine",
+    "file": "web/ponte.mjs",
+    "da": 15,
+    "a": 24
+  },
+  "node.servizi-dimensione": {
+    "via": "ponte",
+    "db": "node",
+    "k": "dimensione",
+    "file": "web/ponte.mjs",
+    "da": 25,
+    "a": 31
+  },
+  "node.servizi-inoltro": {
+    "via": "ponte",
+    "db": "node",
+    "k": "inoltro",
+    "file": "web/ponte.mjs",
+    "da": 32,
+    "a": 39
+  },
+  "http.servizi-contratto": {
+    "via": "prove",
+    "db": "http",
+    "k": "contratto",
+    "file": "prove.mjs",
+    "da": 17,
+    "a": 26
+  },
+  "http.servizi-rifiuto": {
+    "via": "prove",
+    "db": "http",
+    "k": "rifiuto",
+    "file": "prove.mjs",
+    "da": 27,
+    "a": 36
+  },
+  "http.servizi-chiave": {
+    "via": "prove",
+    "db": "http",
+    "k": "chiave",
+    "file": "prove.mjs",
+    "da": 37,
+    "a": 40
+  },
+  "http.servizi-desktop": {
+    "via": "prove",
+    "db": "http",
+    "k": "desktop",
+    "file": "prove.mjs",
+    "da": 42,
+    "a": 48
+  },
+  "http.servizi-conflitto": {
+    "via": "prove",
+    "db": "http",
+    "k": "conflitto",
+    "file": "prove.mjs",
+    "da": 53,
+    "a": 63
+  },
+  "http.servizi-chiusura": {
+    "via": "prove",
+    "db": "http",
+    "k": "chiusura",
+    "file": "prove.mjs",
+    "da": 64,
+    "a": 69
+  }
+}

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Scorte</class>
+ <widget class="QWidget" name="Scorte">
+  <property name="windowTitle"><string>Scorte · Atlante desktop</string></property>
+  <property name="styleSheet"><string>
+QWidget { background: #f1f5fa; color: #152f4a; font-size: 15px; }
+QLineEdit,QTableWidget { background: white; border: 1px solid #879bb2; padding: 8px; border-radius: 6px; }
+QPushButton { background: #194561; color: white; padding: 10px; border-radius: 6px; border: 2px solid transparent; }
+QPushButton#salva { background:#006655; }
+QPushButton#rileggi { background:#963045; }
+QPushButton:focus,QLineEdit:focus,QTableWidget:focus { border: 2px solid #c67010; }
+QPushButton:hover { background:#146488; }
+QPushButton:disabled { background:#758595; }
+QLabel#totale { font-size:24px; font-weight:bold; padding:10px; }
+QLabel#messaggio { padding:8px; color:#075345; }
+QTableWidget::item:selected { background:#d3eee7; color:#054637; }
+  </string></property>
+  <layout class="QVBoxLayout" name="radice">
+   <item><widget class="QLabel" name="totale"><property name="text"><string>Scorte</string></property></widget></item>
+   <item><layout class="QHBoxLayout" name="ricerca">
+    <item><widget class="QLineEdit" name="filtro">
+     <property name="accessibleName"><string>Cerca un prodotto</string></property>
+     <property name="placeholderText"><string>Cerca un prodotto</string></property>
+     <property name="maxLength"><number>80</number></property>
+    </widget></item>
+    <item><widget class="QPushButton" name="cerca">
+     <property name="text"><string>Cerca</string></property>
+    </widget></item>
+    <item><widget class="QPushButton" name="tutti">
+     <property name="text"><string>Tutti</string></property>
+    </widget></item>
+   </layout></item>
+   <item><widget class="QTableWidget" name="elenco">
+    <property name="accessibleName"><string>Prodotti</string></property>
+    <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+    <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+    <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+    <column><property name="text"><string>Prodotto</string></property></column>
+    <column><property name="text"><string>Pezzi</string></property></column>
+    <column><property name="text"><string>Prezzo €</string></property></column>
+   </widget></item>
+   <item><layout class="QHBoxLayout" name="navigazione">
+    <item><widget class="QPushButton" name="precedente">
+     <property name="text"><string>Precedente</string></property>
+    </widget></item>
+    <item><widget class="QPushButton" name="successivo">
+     <property name="text"><string>Successivo</string></property>
+    </widget></item>
+   </layout></item>
+   <item><widget class="QLabel" name="etichetta"><property name="text"><string>Articolo   /   Nome, pezzi e prezzo unitario</string></property></widget></item>
+   <item><layout class="QHBoxLayout" name="campi">
+    <item><widget class="QLineEdit" name="nome">
+     <property name="accessibleName"><string>Nome</string></property>
+     <property name="placeholderText"><string>Nome</string></property>
+     <property name="maxLength"><number>80</number></property>
+    </widget></item>
+    <item><widget class="QLineEdit" name="pezzi">
+     <property name="accessibleName"><string>Pezzi</string></property>
+     <property name="placeholderText"><string>Pezzi</string></property>
+     <property name="maxLength"><number>15</number></property>
+    </widget></item>
+    <item><widget class="QLineEdit" name="prezzo">
+     <property name="accessibleName"><string>Prezzo in euro</string></property>
+     <property name="placeholderText"><string>Prezzo in euro</string></property>
+     <property name="maxLength"><number>15</number></property>
+    </widget></item>
+   </layout></item>
+   <item><layout class="QHBoxLayout" name="azioni">
+    <item><widget class="QPushButton" name="annulla">
+     <property name="text"><string>Annulla</string></property>
+     <property name="shortcut"><string>Esc</string></property>
+    </widget></item>
+    <item><widget class="QPushButton" name="rileggi">
+     <property name="text"><string>Rileggi</string></property>
+    </widget></item>
+    <item><widget class="QPushButton" name="salva">
+     <property name="text"><string>Salva</string></property>
+     <property name="shortcut"><string>Ctrl+S</string></property>
+    </widget></item>
+   </layout></item>
+   <item><widget class="QLabel" name="messaggio">
+    <property name="wordWrap"><bool>true</bool></property>
+   </widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

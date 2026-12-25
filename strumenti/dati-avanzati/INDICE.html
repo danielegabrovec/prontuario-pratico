@@ -1,0 +1,2216 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Dati avanzati · Repository</title>
+  <style>
+  *{box-sizing:border-box}body{margin:0;color:#163552;background:#f2f6fa;font:16px/1.5 system-ui,sans-serif}
+  main,header>div{max-width:1080px;margin:auto;padding:22px clamp(14px,4vw,36px)}
+  header{color:white;background:#14395b;border-bottom:5px solid #148477}header p{margin:0;color:#cae7ff}
+  h1{margin:4px 0;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em}
+  nav,.fonte{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  nav a{color:white}a{color:#14509a;overflow-wrap:anywhere}
+  form{display:grid;grid-template-columns:2fr repeat(3,1fr) auto;align-items:end;gap:10px}
+  label{display:grid;gap:5px;min-width:0;font-weight:600;font-size:.92rem}
+  input,select,button{color:inherit;background:white;border:1px solid #7990a3;border-radius:7px;padding:9px;min-height:42px;width:100%;min-width:0;font:inherit}
+  button{cursor:pointer;background:#006456;color:white;border:0;width:auto;padding-inline:16px}
+  :focus-visible{outline:3px solid #cd6500;outline-offset:3px}
+  details{background:white;border:1px solid #cad7e4;border-radius:10px;margin-bottom:8px;overflow-wrap:anywhere}
+  summary{cursor:pointer;padding:14px}summary span{display:inline-block;width:245px;max-width:92%;color:#006456;font-size:.9rem}
+  details[open]{border-color:#087a70}details[open] summary{border-bottom:1px solid #cad7e4}
+  section{padding:0 20px 20px}pre{padding:16px;border-radius:8px;background:#102e48;color:#f5fbff;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+  .fonte{justify-content:space-between}.esito{background:#e5f6ef;color:#075044;border-left:4px solid #006456;padding:12px}
+  @media(max-width:840px){form{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}summary span{display:block;width:auto}}
+  @media(max-width:420px){form{grid-template-columns:1fr}}
+  </style></head>
+  <body><header><div><p>Prontuario Pratico · Daniele Gabrovec</p>
+  <h1>Dati avanzati</h1><nav><a href="LEGGIMI.md">Primo avvio</a><a href="AVVIO.md">Configurazioni</a>
+  <a href="ALGORITMI.md">Indice dei file</a></nav></div></header>
+  <main><form role="search">
+  <label>Cerca nel codice<input id="testo" type="search" placeholder="prefisso, rollback, SQLx…"></label>
+  <label>Sezione<select id="gruppo"><option value="">Tutte</option><option value="api">Backend</option><option value="orm">ORM e SQLx</option><option value="ricerca">Ricerca</option><option value="schema">Schema</option><option value="backup">Backup</option><option value="client">Client e driver</option><option value="contratto">Test HTTP</option></select></label>
+  <label>Database<select id="db"><option value="">Tutti</option><option value="sqlite">SQLite</option><option value="pg">PostgreSQL</option><option value="mysql">MySQL</option><option value="sqlserver">SQL Server</option><option value="mongo">MongoDB</option><option value="redis">Redis</option><option value="supabase">Supabase</option><option value="dbcodice">Multimotore</option></select></label>
+  <label>Linguaggio<select id="lingua"><option value="">Tutti</option><option value="C#">C#</option><option value="C++">C++</option><option value="Rust">Rust</option><option value="Python">Python</option><option value="SQL">SQL</option><option value="JavaScript">JavaScript</option><option value="TypeScript">TypeScript</option></select></label>
+  <button type="reset">Azzera</button></form>
+  <p id="numero" role="status"></p><p>Apri una scheda e copia il frammento. Per eseguirlo usa il file completo su un archivio di prova. I backend comuni sono sotto Multimotore.</p>
+  <details id="fastapi.crud-autorizza" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Proteggere le operazioni HTTP</b></summary>
+    <section><p>Invia la chiave temporanea in ogni richiesta.</p><p>La dipendenza globale legge X-Laboratorio come header. Non confondere la chiave temporanea con una sessione utente.</p><div class="fonte"><a href="python/api.py">python/api.py · 13–23</a><button type="button">Copia</button></div>
+      <pre><code>chiave = os.environ[&quot;ATLANTE_API_KEY&quot;]
+if len(chiave) &lt; 32:
+    raise ValueError(&quot;Chiave locale insufficiente&quot;)
+
+
+def autorizza(x_laboratorio: str = Header(default=&quot;&quot;)):
+    if not compare_digest(x_laboratorio.encode(), chiave.encode()):
+        raise HTTPException(401)
+
+
+app = FastAPI(dependencies=[Depends(autorizza)], docs_url=None, redoc_url=None, openapi_url=None)</code></pre>
+    <a href="#fastapi.crud-autorizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-valida" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Rifiutare i campi non ammessi</b></summary>
+    <section><p>Rifiuta un campo aggiunto dal chiamante e una quantità negativa.</p><p>Pydantic rifiuta i campi extra. Il validatore elimina gli spazi esterni e scarta i nomi vuoti.</p><div class="fonte"><a href="python/api.py">python/api.py · 27–40</a><button type="button">Copia</button></div>
+      <pre><code>class Articolo(BaseModel):
+    model_config = ConfigDict(strict=True, extra=&quot;forbid&quot;)
+    id: int = Field(gt=0, le=2147483647)
+    nome: str
+    pezzi: int = Field(ge=0, le=1000000)
+    centesimi: int = Field(ge=0, le=100000000)
+
+    @field_validator(&quot;nome&quot;)
+    @classmethod
+    def valida(cls, s):
+        s = s.strip()
+        if not s or len(s) &gt; 80 or not s.isprintable():
+            raise ValueError(&quot;Nome non valido&quot;)
+        return s</code></pre>
+    <a href="#fastapi.crud-valida">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-crea" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Creare un prodotto con versione</b></summary>
+    <section><p>Crea il prodotto 4 per 333 centesimi.</p><p>La rotta restituisce 201 al primo salvataggio. Il metodo esegui riconosce il duplicato e lo traduce in 409.</p><div class="fonte"><a href="python/api.py">python/api.py · 84–89</a><button type="button">Copia</button></div>
+      <pre><code>@app.post(&quot;/articoli&quot;)
+def crea(dati: Articolo):
+    p = {**dati.model_dump(), &quot;versione&quot;: uuid4().hex}
+    if not esegui(&quot;crea&quot;, p):
+        raise HTTPException(409)
+    return risposta(p, 201)</code></pre>
+    <a href="#fastapi.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-leggi" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Leggere la riga con il suo ETag</b></summary>
+    <section><p>Recupera la versione corrente prima della modifica.</p><p>next restituisce il primo elemento con quel codice. In un archivio grande passa il filtro al driver e indicizza il campo.</p><div class="fonte"><a href="python/api.py">python/api.py · 76–81</a><button type="button">Copia</button></div>
+      <pre><code>@app.get(&quot;/articoli/{id}&quot;)
+def leggi(id: Codice):
+    p = next((p for p in esegui(&quot;lista&quot;) if p[&quot;id&quot;] == id), None)
+    if not p:
+        raise HTTPException(404)
+    return risposta(p)</code></pre>
+    <a href="#fastapi.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-etag" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Restituire una versione al client</b></summary>
+    <section><p>Restituisci la versione fra virgolette nella risposta.</p><p>JSONResponse consente di specificare insieme stato e intestazione. Conserva le virgolette quando riusi la versione.</p><div class="fonte"><a href="python/api.py">python/api.py · 62–63</a><button type="button">Copia</button></div>
+      <pre><code>def risposta(p, stato=200):
+    return JSONResponse(p, status_code=stato, headers={&quot;ETag&quot;: '&quot;' + p[&quot;versione&quot;] + '&quot;'})</code></pre>
+    <a href="#fastapi.crud-etag">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-condizione" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Verificare la versione in ingresso</b></summary>
+    <section><p>Richiedi l’intestazione prima di aggiornare o eliminare.</p><p>L’intestazione assente produce 428. Un token presente con formato errato produce 400.</p><div class="fonte"><a href="python/api.py">python/api.py · 53–59</a><button type="button">Copia</button></div>
+      <pre><code>def condizione(h):
+    if not h:
+        raise HTTPException(428)
+    import re
+    if not re.fullmatch('&quot;[a-f0-9]{32}&quot;', h):
+        raise HTTPException(400)
+    return h[1:-1]</code></pre>
+    <a href="#fastapi.crud-condizione">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-modifica" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Aggiornare solo la versione letta</b></summary>
+    <section><p>Invia insieme il nuovo contenuto e la versione precedente.</p><p>FastAPI associa if_match all’header If-Match. Se la condizione non modifica righe risponde 412.</p><div class="fonte"><a href="python/api.py">python/api.py · 92–99</a><button type="button">Copia</button></div>
+      <pre><code>@app.put(&quot;/articoli/{id}&quot;)
+def modifica(id: Codice, dati: Articolo, if_match: str | None = Header(None)):
+    if dati.id != id:
+        raise HTTPException(400)
+    p = {**dati.model_dump(), &quot;versione&quot;: uuid4().hex}
+    if not esegui(&quot;modifica&quot;, p, condizione(if_match)):
+        raise HTTPException(412)
+    return risposta(p)</code></pre>
+    <a href="#fastapi.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-elimina" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Eliminare senza cancellare dati nuovi</b></summary>
+    <section><p>Confronta anche la versione prima di cancellare.</p><p>Il gestore passa al deposito solo codice e versione. Una risposta valida è 204 senza corpo.</p><div class="fonte"><a href="python/api.py">python/api.py · 102–106</a><button type="button">Copia</button></div>
+      <pre><code>@app.delete(&quot;/articoli/{id}&quot;)
+def elimina(id: Codice, if_match: str | None = Header(None)):
+    if not esegui(&quot;elimina&quot;, {&quot;id&quot;: id}, condizione(if_match)):
+        raise HTTPException(412)
+    return Response(status_code=204)</code></pre>
+    <a href="#fastapi.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-filtri" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Combinare filtri e paginazione</b></summary>
+    <section><p>Filtra per quantità e riprendi dal codice precedente.</p><p>Query e Literal definiscono limiti e modalità ammesse. Il confronto fra minimo e massimo richiede una verifica aggiuntiva.</p><div class="fonte"><a href="python/api.py">python/api.py · 66–73</a><button type="button">Copia</button></div>
+      <pre><code>@app.get(&quot;/articoli&quot;)
+def elenco(q: str = Query(&quot;&quot;, max_length=80),
+           modo: Literal[&quot;prefisso&quot;, &quot;contiene&quot;, &quot;simile&quot;, &quot;parole&quot;] = &quot;prefisso&quot;,
+           minimo: int = Query(0, ge=0), massimo: int = Query(1000000, le=1000000),
+           dopo: int = Query(0, ge=0, le=2147483647), limite: int = Query(20, ge=1, le=100)):
+    if minimo &gt; massimo:
+        raise HTTPException(422)
+    return filtra(esegui(&quot;lista&quot;), q, modo, minimo, massimo, dopo, limite)</code></pre>
+    <a href="#fastapi.crud-filtri">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-normalizza" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Cercare anche senza accenti</b></summary>
+    <section><p>Cerca CAFFE nel nome Caffè.</p><p>casefold gestisce anche casi che la semplice conversione in minuscolo non copre. Il campione confronta parole italiane.</p><div class="fonte"><a href="python/ricerche.py">python/ricerche.py · 6–8</a><button type="button">Copia</button></div>
+      <pre><code>def normalizza(testo):
+    s = unicodedata.normalize(&quot;NFD&quot;, testo.casefold())
+    return &quot;&quot;.join(c for c in s if not unicodedata.combining(c))</code></pre>
+    <a href="#fastapi.crud-normalizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-distanza" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Calcolare la distanza di Levenshtein</b></summary>
+    <section><p>Confronta pena con penna.</p><p>A ogni carattere aggiorna i costi per inserimento, cancellazione e sostituzione. Conserva solo la riga precedente.</p><div class="fonte"><a href="python/ricerche.py">python/ricerche.py · 11–18</a><button type="button">Copia</button></div>
+      <pre><code>def distanza(a, b):
+    precedente = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        nuova = [i]
+        for j, cb in enumerate(b, 1):
+            nuova.append(min(nuova[-1]+1, precedente[j]+1, precedente[j-1]+(ca != cb)))
+        precedente = nuova
+    return precedente[-1]</code></pre>
+    <a href="#fastapi.crud-distanza">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-cerca" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Selezionare la modalità di ricerca</b></summary>
+    <section><p>Scegli una ricerca per prefisso, sottostringa, parole o distanza massima uno.</p><p>Le parole intere usano split. Per la modalità simile l’intero nome deve trovarsi entro un solo errore.</p><div class="fonte"><a href="python/ricerche.py">python/ricerche.py · 24–38</a><button type="button">Copia</button></div>
+      <pre><code>for p in righe:
+    if p[&quot;id&quot;] &lt;= dopo or not minimo &lt;= p[&quot;pezzi&quot;] &lt;= massimo:
+        continue
+    nome = normalizza(p[&quot;nome&quot;])
+    if modo == &quot;prefisso&quot;:
+        valido = nome.startswith(termine)
+    elif modo == &quot;contiene&quot;:
+        valido = termine in nome
+    elif modo == &quot;simile&quot;:
+        valido = distanza(nome, termine) &lt;= 1
+    else:
+        valido = all(t in nome.split() for t in termine.split())
+    if valido:
+        risultati.append(p)
+return sorted(risultati, key=lambda p: p[&quot;id&quot;])[:limite]</code></pre>
+    <a href="#fastapi.crud-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-sql" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Legare i parametri della scrittura</b></summary>
+    <section><p>Proteggi ogni modifica con codice e versione nella stessa istruzione SQL.</p><p>Sostituisci solo i marcatori nelle istruzioni costanti. Il numero di righe aggiornate indica se la versione era valida.</p><div class="fonte"><a href="python/deposito.py">python/deposito.py · 22–32</a><button type="button">Copia</button></div>
+      <pre><code>if op == &quot;crea&quot;:
+    query = &quot;INSERT INTO articoli (&quot; + campi + &quot;) VALUES (?,?,?,?,?)&quot;
+    valori = tuple(p[k] for k in campi.split(&quot;,&quot;))
+elif op == &quot;modifica&quot;:
+    query = &quot;UPDATE articoli SET nome=?,pezzi=?,centesimi=?,versione=? WHERE id=? AND versione=?&quot;
+    valori = (p[&quot;nome&quot;], p[&quot;pezzi&quot;], p[&quot;centesimi&quot;], p[&quot;versione&quot;], p[&quot;id&quot;], attesa)
+else:
+    query = &quot;DELETE FROM articoli WHERE id=? AND versione=?&quot;
+    valori = (p[&quot;id&quot;], attesa)
+c.execute(query.replace(&quot;?&quot;, segno(motore)), valori)
+return c.rowcount == 1</code></pre>
+    <a href="#fastapi.crud-sql">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-mongo" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Sostituire un documento MongoDB</b></summary>
+    <section><p>Usa la versione nel filtro di sostituzione del singolo documento.</p><p>La proiezione esclude _id dalle risposte. Il codice resta presente nell’attributo id usato dal contratto.</p><div class="fonte"><a href="python/deposito.py">python/deposito.py · 44–57</a><button type="button">Copia</button></div>
+      <pre><code>def documenti(db, op, p, attesa):
+    c = db[os.environ[&quot;ATLANTE_DB&quot;]].articoli
+    if op == &quot;lista&quot;:
+        return list(c.find({}, {&quot;_id&quot;: 0}))
+    if op == &quot;crea&quot;:
+        try:
+            c.insert_one({&quot;_id&quot;: p[&quot;id&quot;], **p})
+            return True
+        except DuplicateKeyError:
+            return False
+    filtro = {&quot;_id&quot;: p[&quot;id&quot;], &quot;versione&quot;: attesa}
+    if op == &quot;modifica&quot;:
+        return c.replace_one(filtro, p).matched_count == 1
+    return c.delete_one(filtro).deleted_count == 1</code></pre>
+    <a href="#fastapi.crud-mongo">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-redis" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Confrontare e scrivere in Redis</b></summary>
+    <section><p>Crea il campo solo se assente e modifica con uno script Lua.</p><p>HSETNX impedisce di sostituire un campo già presente. Lo script confronta la versione incorporata nel JSON.</p><div class="fonte"><a href="python/deposito.py">python/deposito.py · 60–72</a><button type="button">Copia</button></div>
+      <pre><code>def cache(db, op, p, attesa):
+    if op == &quot;lista&quot;:
+        return [json.loads(r) for r in db.hvals(&quot;inventario:v2&quot;)]
+    if op == &quot;crea&quot;:
+        return bool(db.hsetnx(&quot;inventario:v2&quot;, str(p[&quot;id&quot;]), json.dumps(p)))
+    script = &quot;&quot;&quot;
+    local r = redis.call('HGET', KEYS[1], ARGV[1])
+    if not r or cjson.decode(r).versione ~= ARGV[2] then return 0 end
+    if ARGV[3]=='elimina' then return redis.call('HDEL',KEYS[1],ARGV[1]) end
+    redis.call('HSET',KEYS[1],ARGV[1],ARGV[4])
+    return 1
+    &quot;&quot;&quot;
+    return bool(db.eval(script, 1, &quot;inventario:v2&quot;, str(p[&quot;id&quot;]), attesa, op, json.dumps(p)))</code></pre>
+    <a href="#fastapi.crud-redis">Collegamento alla scheda</a></section>
+  </details>
+<details id="fastapi.crud-supabase" data-gruppo="api" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Scrivere con la Data API di Supabase</b></summary>
+    <section><p>Applica il filtro per ID e versione alla richiesta.</p><p>Il token del chiamante determina il proprietario leggibile. Una risposta senza righe non autorizza a concludere che la modifica sia riuscita.</p><div class="fonte"><a href="python/deposito.py">python/deposito.py · 75–87</a><button type="button">Copia</button></div>
+      <pre><code>def remoto(db, op, p, attesa):
+    if op == &quot;lista&quot;:
+        r = db.get(&quot;articoli&quot;, params={&quot;select&quot;: campi, &quot;order&quot;: &quot;id&quot;})
+        r.raise_for_status()
+        return r.json()
+    verbo = {&quot;crea&quot;: &quot;POST&quot;, &quot;modifica&quot;: &quot;PATCH&quot;, &quot;elimina&quot;: &quot;DELETE&quot;}[op]
+    filtro = {} if op == &quot;crea&quot; else {&quot;id&quot;: f&quot;eq.{p['id']}&quot;, &quot;versione&quot;: &quot;eq.&quot; + attesa}
+    r = db.request(verbo, &quot;articoli&quot;, params=filtro, headers={&quot;Prefer&quot;: &quot;return=representation&quot;},
+                   json=None if op == &quot;elimina&quot; else p)
+    if r.status_code == 409 and op == &quot;crea&quot;:
+        return False
+    r.raise_for_status()
+    return len(r.json()) == 1</code></pre>
+    <a href="#fastapi.crud-supabase">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-autorizza" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Proteggere le operazioni HTTP</b></summary>
+    <section><p>Invia la chiave temporanea in ogni richiesta.</p><p>Il confronto avviene solo fra buffer della stessa lunghezza. Ferma la richiesta prima di scegliere la rotta.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 35–44</a><button type="button">Copia</button></div>
+      <pre><code>const server=createServer({requestTimeout:10000},async (req,res)=&gt;{
+  res.setHeader('Cache-Control','no-store')
+  res.setHeader('Content-Type','application/json; charset=utf-8')
+  function invia(stato:number,dati?:Articolo|Articolo[]){
+    if(dati&amp;&amp;!Array.isArray(dati))res.setHeader('ETag','&quot;'+dati.versione+'&quot;')
+    res.writeHead(stato).end(JSON.stringify(dati))
+  }
+  try{
+    const chiave=Buffer.from(String(req.headers['x-laboratorio']??''))
+    if(chiave.length!==segreto.length||!timingSafeEqual(chiave,segreto))throw new Errore(401)</code></pre>
+    <a href="#node.crud-autorizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-valida" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Rifiutare i campi non ammessi</b></summary>
+    <section><p>Rifiuta un campo aggiunto dal chiamante e una quantità negativa.</p><p>Il tipo TypeScript non controlla il JSON ricevuto. Verifica le chiavi e usa Number.isInteger prima della scrittura.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 17–26</a><button type="button">Copia</button></div>
+      <pre><code>  let dati
+  try {dati=JSON.parse(Buffer.concat(parti).toString('utf8'))}
+  catch {throw new Errore(422)}
+  if(!dati||Object.keys(dati).sort().join()!=='centesimi,id,nome,pezzi')throw new Errore(422)
+  const {id,pezzi,centesimi}=dati
+  const nome=typeof dati.nome==='string'?dati.nome.trim():''
+  if(![id,pezzi,centesimi].every(Number.isInteger)||id&lt;1||id&gt;2147483647||pezzi&lt;0||pezzi&gt;1000000||
+    centesimi&lt;0||centesimi&gt;100000000||!nome||[...nome].length&gt;80||/\p{Cc}/u.test(nome))throw new Errore(422)
+  return {id,nome,pezzi,centesimi,versione:randomUUID().replaceAll('-','')}
+}</code></pre>
+    <a href="#node.crud-valida">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-crea" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Creare un prodotto con versione</b></summary>
+    <section><p>Crea il prodotto 4 per 333 centesimi.</p><p>La richiesta senza ID nel percorso va al ramo POST. Il driver decide se il vincolo di unicità è rispettato.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 55–58</a><button type="button">Copia</button></div>
+      <pre><code>if(!id &amp;&amp; req.method==='POST'){
+  const p=await corpo(req)
+  return await esegui('crea',p)?invia(201,p):invia(409)
+}</code></pre>
+    <a href="#node.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-leggi" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Leggere la riga con il suo ETag</b></summary>
+    <section><p>Recupera la versione corrente prima della modifica.</p><p>Il percorso decide se cercare un elemento o applicare i filtri alla lista. Per la richiesta singola restituisci 404 se il codice non esiste.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 49–54</a><button type="button">Copia</button></div>
+      <pre><code>if(req.method==='GET'){
+  const righe=await esegui('lista') as Articolo[]
+  if(!id)return invia(200,filtra(righe,url.searchParams))
+  const trovato=righe.find(p=&gt;p.id===id)
+  return trovato?invia(200,trovato):invia(404)
+}</code></pre>
+    <a href="#node.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-etag" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Restituire una versione al client</b></summary>
+    <section><p>Restituisci la versione fra virgolette nella risposta.</p><p>Il gestore allega ETag solo alle risposte con una singola riga. La versione della lista non è quella del singolo elemento.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 38–41</a><button type="button">Copia</button></div>
+      <pre><code>function invia(stato:number,dati?:Articolo|Articolo[]){
+  if(dati&amp;&amp;!Array.isArray(dati))res.setHeader('ETag','&quot;'+dati.versione+'&quot;')
+  res.writeHead(stato).end(JSON.stringify(dati))
+}</code></pre>
+    <a href="#node.crud-etag">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-condizione" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Verificare la versione in ingresso</b></summary>
+    <section><p>Richiedi l’intestazione prima di aggiornare o eliminare.</p><p>Valida il formato prima di rimuovere le virgolette. Non accettare una lista di valori se il contratto ne ammette uno solo.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 28–33</a><button type="button">Copia</button></div>
+      <pre><code>function versione(req:IncomingMessage){
+  const valore=req.headers['if-match']
+  if(!valore)throw new Errore(428)
+  if(!/^&quot;[a-f0-9]{32}&quot;$/.test(valore))throw new Errore(400)
+  return valore.slice(1,-1)
+}</code></pre>
+    <a href="#node.crud-condizione">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-modifica" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Aggiornare solo la versione letta</b></summary>
+    <section><p>Invia insieme il nuovo contenuto e la versione precedente.</p><p>Il corpo deve riportare lo stesso codice del percorso. Inoltra la versione letta dal client separatamente dal nuovo record.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 59–63</a><button type="button">Copia</button></div>
+      <pre><code>if(id &amp;&amp; req.method==='PUT'){
+  const p=await corpo(req)
+  if(id!==p.id)throw new Errore(400)
+  return await esegui('modifica',p,versione(req))?invia(200,p):invia(412)
+}</code></pre>
+    <a href="#node.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-elimina" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Eliminare senza cancellare dati nuovi</b></summary>
+    <section><p>Confronta anche la versione prima di cancellare.</p><p>La DELETE richiede un ID e la versione. Una riga già modificata da un’altra richiesta resta nell’archivio.</p><div class="fonte"><a href="node/api.ts">node/api.ts · 64–67</a><button type="button">Copia</button></div>
+      <pre><code>  if(id &amp;&amp; req.method==='DELETE')
+    return invia(await esegui('elimina',{id},versione(req))?204:412)
+  invia(405)
+}catch(e){invia(e instanceof Errore?e.stato:503)}</code></pre>
+    <a href="#node.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-filtri" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Combinare filtri e paginazione</b></summary>
+    <section><p>Filtra per quantità e riprendi dal codice precedente.</p><p>URLSearchParams restituisce stringhe. Verifica i caratteri prima della conversione per rifiutare quantità frazionarie.</p><div class="fonte"><a href="node/ricerca.ts">node/ricerca.ts · 22–32</a><button type="button">Copia</button></div>
+      <pre><code>export function filtra(righe:Articolo[],parametri:URLSearchParams) {
+  const numero=(k:string,base:number,max:number)=&gt;{
+    const testo=parametri.get(k)??String(base)
+    if(!/^\d+$/.test(testo)||Number(testo)&gt;max)throw new Errore(422)
+    return Number(testo)
+  }
+  const q=normalizza((parametri.get('q')??'').trim()), modo=parametri.get('modo')??'prefisso'
+  const minimo=numero('minimo',0,1000000), massimo=numero('massimo',1000000,1000000)
+  const dopo=numero('dopo',0,2147483647), limite=numero('limite',20,100)
+  if(minimo&gt;massimo||!limite||[...q].length&gt;80||
+    !['prefisso','contiene','simile','parole'].includes(modo))throw new Errore(422)</code></pre>
+    <a href="#node.crud-filtri">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-normalizza" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Cercare anche senza accenti</b></summary>
+    <section><p>Cerca CAFFE nel nome Caffè.</p><p>La proprietà Unicode M individua i segni combinanti. La ricerca normalizza una copia e conserva la grafia originale nei risultati.</p><div class="fonte"><a href="node/ricerca.ts">node/ricerca.ts · 7–9</a><button type="button">Copia</button></div>
+      <pre><code>function normalizza(s:string) {
+  return s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+}</code></pre>
+    <a href="#node.crud-normalizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-distanza" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Calcolare la distanza di Levenshtein</b></summary>
+    <section><p>Confronta pena con penna.</p><p>Array.from e for of iterano sui punti di codice. Il risultato è l’ultima cella della riga finale.</p><div class="fonte"><a href="node/ricerca.ts">node/ricerca.ts · 11–20</a><button type="button">Copia</button></div>
+      <pre><code>export function distanza(a:string,b:string) {
+  const y=Array.from(b)
+  let riga=Array.from({length:y.length+1},(_,i)=&gt;i)
+  for(const ca of a){
+    const nuova=[riga[0]+1]
+    y.forEach((cb,i)=&gt;nuova.push(Math.min(nuova[i]+1,riga[i+1]+1,riga[i]+Number(ca!==cb))))
+    riga=nuova
+  }
+  return riga[y.length]
+}</code></pre>
+    <a href="#node.crud-distanza">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-cerca" data-gruppo="api" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Selezionare la modalità di ricerca</b></summary>
+    <section><p>Scegli una ricerca per prefisso, sottostringa, parole o distanza massima uno.</p><p>Il filtro precede ordinamento e paginazione. Il cursore dopo indica l’ultimo ID della pagina precedente.</p><div class="fonte"><a href="node/ricerca.ts">node/ricerca.ts · 33–41</a><button type="button">Copia</button></div>
+      <pre><code>  return righe.filter(p=&gt;{
+    if(p.id&lt;=dopo||p.pezzi&lt;minimo||p.pezzi&gt;massimo)return false
+    const nome=normalizza(p.nome)
+    if(modo==='simile')return distanza(nome,q)&lt;=1
+    if(modo==='contiene')return nome.includes(q)
+    if(modo==='parole')return !q||q.split(/\s+/).every(t=&gt;nome.split(/\s+/).includes(t))
+    return nome.startsWith(q)
+  }).sort((a,b)=&gt;a.id-b.id).slice(0,limite)
+}</code></pre>
+    <a href="#node.crud-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-sql" data-gruppo="api" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Legare i parametri della scrittura</b></summary>
+    <section><p>Proteggi ogni modifica con codice e versione nella stessa istruzione SQL.</p><p>Restituisci testo e parametri separati. Il ramo PostgreSQL adatta i marcatori al formato numerato di pg.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 14–24</a><button type="button">Copia</button></div>
+      <pre><code>function comando(op,p,attesa) {
+  switch (op) {
+    case 'lista': return ['SELECT '+campi+' FROM articoli ORDER BY id',[]]
+    case 'crea': return ['INSERT INTO articoli ('+campi+') VALUES (?,?,?,?,?)',
+      [p.id,p.nome,p.pezzi,p.centesimi,p.versione]]
+    case 'modifica': return ['UPDATE articoli SET nome=?,pezzi=?,centesimi=?,versione=? WHERE id=? AND versione=?',
+      [p.nome,p.pezzi,p.centesimi,p.versione,p.id,attesa]]
+    case 'elimina': return ['DELETE FROM articoli WHERE id=? AND versione=?',[p.id,attesa]]
+    default: throw Error('Comando non previsto')
+  }
+}</code></pre>
+    <a href="#node.crud-sql">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-mongo" data-gruppo="api" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Sostituire un documento MongoDB</b></summary>
+    <section><p>Usa la versione nel filtro di sostituzione del singolo documento.</p><p>Il filtro unisce chiave e versione. Il blocco finally chiude il client anche quando il documento non corrisponde.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 61–71</a><button type="button">Copia</button></div>
+      <pre><code>async function documenti(op,p,attesa) {
+  const cli=new MongoClient('mongodb://'+host+':'+port,{serverSelectionTimeoutMS:5000})
+  try {
+    const c=cli.db(env.ATLANTE_DB).collection('articoli')
+    if(op==='lista')return await c.find({},{projection:{_id:0}}).toArray()
+    if(op==='crea')return (await c.insertOne({...p,_id:p.id})).acknowledged
+    const filtro={_id:p.id,versione:attesa}
+    if(op==='modifica')return (await c.replaceOne(filtro,p)).matchedCount===1
+    return (await c.deleteOne(filtro)).deletedCount===1
+  } finally {await cli.close()}
+}</code></pre>
+    <a href="#node.crud-mongo">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-redis" data-gruppo="api" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Confrontare e scrivere in Redis</b></summary>
+    <section><p>Crea il campo solo se assente e modifica con uno script Lua.</p><p>Passa il nome dell’hash come chiave Lua e i dati come argomenti distinti. Attendi la risposta prima di chiudere.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 75–88</a><button type="button">Copia</button></div>
+      <pre><code>  cli.on('error',()=&gt;console.error('Connessione Redis interrotta'))
+  await cli.connect()
+  const chiave='inventario:v2'
+  try {
+    if(op==='lista')return (await cli.hVals(chiave)).map(x=&gt;JSON.parse(x))
+    const id=String(p.id), json=JSON.stringify(p)
+    if(op==='crea')return Boolean(await cli.hSetNX(chiave,id,json))
+    const script=`local r=redis.call('HGET',KEYS[1],ARGV[1])
+      if not r or cjson.decode(r).versione~=ARGV[2] then return 0 end
+      if ARGV[3]=='elimina' then return redis.call('HDEL',KEYS[1],ARGV[1]) end
+      redis.call('HSET',KEYS[1],ARGV[1],ARGV[4]); return 1`
+    return await cli.eval(script,{keys:[chiave],arguments:[id,attesa,op,json]})===1
+  } finally {await cli.close()}
+}</code></pre>
+    <a href="#node.crud-redis">Collegamento alla scheda</a></section>
+  </details>
+<details id="node.crud-supabase" data-gruppo="api" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Scrivere con la Data API di Supabase</b></summary>
+    <section><p>Applica il filtro per ID e versione alla richiesta.</p><p>Le condizioni sulla versione e sul codice sono parametri della URL. Prefer richiede al server di restituire la riga.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 93–107</a><button type="button">Copia</button></div>
+      <pre><code>  if(op==='modifica'||op==='elimina'){
+    url.searchParams.set('id','eq.'+p.id)
+    url.searchParams.set('versione','eq.'+attesa)
+  }
+  const r=await fetch(url,{
+    method:{lista:'GET',crea:'POST',modifica:'PATCH',elimina:'DELETE'}[op],
+    headers:{Authorization:'Bearer '+env.ATLANTE_SESSIONE,Prefer:'return=representation','Content-Type':'application/json'},
+    body:op==='crea'||op==='modifica'?JSON.stringify(p):undefined,
+    redirect:'error',signal:AbortSignal.timeout(5000)
+  })
+  if(r.status===409&amp;&amp;op==='crea')return false
+  if(!r.ok)throw Error('Richiesta Data API rifiutata')
+  const righe=await r.json()
+  return op==='lista'?righe:righe.length===1
+}</code></pre>
+    <a href="#node.crud-supabase">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-autorizza" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Proteggere le operazioni HTTP</b></summary>
+    <section><p>Invia la chiave temporanea in ogni richiesta.</p><p>Il middleware precede gli endpoint e rifiuta la chiave errata. L’header di cache vale anche per le risposte di errore.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 18–25</a><button type="button">Copia</button></div>
+      <pre><code>app.Use(async (http,prossimo)=&gt;{
+    http.Response.Headers.CacheControl=&quot;no-store&quot;;
+    var token=Encoding.UTF8.GetBytes(http.Request.Headers[&quot;X-Laboratorio&quot;].ToString());
+    if(!CryptographicOperations.FixedTimeEquals(token,chiave)){http.Response.StatusCode=401;return;}
+    try {await prossimo();}
+    catch (JsonException){http.Response.StatusCode=422;}
+    catch (Exception) when (!http.Response.HasStarted){http.Response.StatusCode=503;}
+});</code></pre>
+    <a href="#aspnet.crud-autorizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-valida" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Rifiutare i campi non ammessi</b></summary>
+    <section><p>Rifiuta un campo aggiunto dal chiamante e una quantità negativa.</p><p>Il record di ingresso ha solo quattro proprietà. La deserializzazione rifiuta i campi sconosciuti e i parametri mancanti.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 64–78</a><button type="button">Copia</button></div>
+      <pre><code>[JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
+record Dati(int Id,string Nome,int Pezzi,int Centesimi)
+{
+    static readonly JsonSerializerOptions Formato = new()
+    {
+        PropertyNamingPolicy=JsonNamingPolicy.CamelCase,RespectRequiredConstructorParameters=true
+    };
+    public static async Task&lt;Articolo?&gt; Leggi(HttpRequest r)
+    {
+        var p=await JsonSerializer.DeserializeAsync&lt;Dati&gt;(r.Body,Formato);
+        if(p is null||p.Id&lt;1||p.Pezzi is &lt;0 or &gt;1000000||p.Centesimi is &lt;0 or &gt;100000000)return null;
+        var nome=p.Nome?.Trim()??&quot;&quot;;
+        if(nome.Length==0||nome.EnumerateRunes().Count()&gt;80||nome.Any(char.IsControl))return null;
+        return new(p.Id,nome,p.Pezzi,p.Centesimi,Guid.NewGuid().ToString(&quot;N&quot;));
+    }</code></pre>
+    <a href="#aspnet.crud-valida">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-crea" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Creare un prodotto con versione</b></summary>
+    <section><p>Crea il prodotto 4 per 333 centesimi.</p><p>La Minimal API distingue la validazione fallita dal duplicato. La risposta di creazione include la versione della nuova riga.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 42–46</a><button type="button">Copia</button></div>
+      <pre><code>app.MapPost(&quot;/articoli&quot;,async (HttpContext c)=&gt;{
+    var p=await Dati.Leggi(c.Request);
+    if(p is null)return Results.StatusCode(422);
+    return await Deposito.Scrivi(&quot;crea&quot;,p)?Risposta(c,p,201):Results.Conflict();
+});</code></pre>
+    <a href="#aspnet.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-leggi" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Leggere la riga con il suo ETag</b></summary>
+    <section><p>Recupera la versione corrente prima della modifica.</p><p>Il vincolo int seleziona la rotta per ID. SingleOrDefault evidenzia un’eventuale violazione di unicità.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 39–40</a><button type="button">Copia</button></div>
+      <pre><code>app.MapGet(&quot;/articoli/{id:int}&quot;,async (int id,HttpContext c)=&gt;
+    Risposta(c,(await Deposito.Lista()).SingleOrDefault(p=&gt;p.Id==id)));</code></pre>
+    <a href="#aspnet.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-etag" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Restituire una versione al client</b></summary>
+    <section><p>Restituisci la versione fra virgolette nella risposta.</p><p>Assegna il token alla proprietà Headers.ETag prima che il risultato venga serializzato.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 27–32</a><button type="button">Copia</button></div>
+      <pre><code>static IResult Risposta(HttpContext c,Articolo? p,int stato=200)
+{
+    if (p is null)return Results.NotFound();
+    c.Response.Headers.ETag=&quot;\&quot;&quot;+p.Versione+&quot;\&quot;&quot;;
+    return Results.Json(p,statusCode:stato);
+}</code></pre>
+    <a href="#aspnet.crud-etag">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-condizione" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Verificare la versione in ingresso</b></summary>
+    <section><p>Richiedi l’intestazione prima di aggiornare o eliminare.</p><p>PUT e DELETE riusano lo stesso controllo. Leggi IfMatch e conserva il valore atteso separato dal token nuovo.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 48–52</a><button type="button">Copia</button></div>
+      <pre><code>app.MapMethods(&quot;/articoli/{id:int}&quot;,[&quot;PUT&quot;,&quot;DELETE&quot;],async (HttpContext c,int id)=&gt;{
+    var h=c.Request.Headers.IfMatch.ToString();
+    if(h.Length==0)return Results.StatusCode(428);
+    if(!Regex.IsMatch(h,&quot;^\&quot;[a-f0-9]{32}\&quot;$&quot;))return Results.BadRequest();
+    var attesa=h[1..^1];</code></pre>
+    <a href="#aspnet.crud-condizione">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-modifica" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Aggiornare solo la versione letta</b></summary>
+    <section><p>Invia insieme il nuovo contenuto e la versione precedente.</p><p>Scrivi restituisce un valore booleano. Un aggiornamento superato non restituisce il contenuto proposto come se fosse stato accettato.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 55–59</a><button type="button">Copia</button></div>
+      <pre><code>    var p=await Dati.Leggi(c.Request);
+    if(p is null)return Results.StatusCode(422);
+    if(p.Id!=id)return Results.BadRequest();
+    return await Deposito.Scrivi(&quot;modifica&quot;,p,attesa)?Risposta(c,p):Results.StatusCode(412);
+});</code></pre>
+    <a href="#aspnet.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-elimina" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Eliminare senza cancellare dati nuovi</b></summary>
+    <section><p>Confronta anche la versione prima di cancellare.</p><p>Il ramo DELETE viene valutato prima di leggere il corpo. La cancellazione non richiede un nuovo oggetto prodotto.</p><div class="fonte"><a href="csharp/Program.cs">csharp/Program.cs · 48–54</a><button type="button">Copia</button></div>
+      <pre><code>app.MapMethods(&quot;/articoli/{id:int}&quot;,[&quot;PUT&quot;,&quot;DELETE&quot;],async (HttpContext c,int id)=&gt;{
+    var h=c.Request.Headers.IfMatch.ToString();
+    if(h.Length==0)return Results.StatusCode(428);
+    if(!Regex.IsMatch(h,&quot;^\&quot;[a-f0-9]{32}\&quot;$&quot;))return Results.BadRequest();
+    var attesa=h[1..^1];
+    if(c.Request.Method==&quot;DELETE&quot;)
+        return await Deposito.Scrivi(&quot;elimina&quot;,new(id,&quot;&quot;,0,0,&quot;&quot;),attesa)?Results.NoContent():Results.StatusCode(412);</code></pre>
+    <a href="#aspnet.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-filtri" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Combinare filtri e paginazione</b></summary>
+    <section><p>Filtra per quantità e riprendi dal codice precedente.</p><p>Leggi restituisce null per le opzioni non valide. L’endpoint traduce questo risultato in 422.</p><div class="fonte"><a href="csharp/Ricerca.cs">csharp/Ricerca.cs · 6–15</a><button type="button">Copia</button></div>
+      <pre><code>public static Ricerca? Leggi(IQueryCollection q)
+{
+    int Intero(string k,int valore) =&gt; !q.ContainsKey(k)?valore:int.TryParse(q[k],out int n)?n:-1;
+    string modo=q[&quot;modo&quot;].FirstOrDefault()??&quot;prefisso&quot;;
+    string termine=Normalizza(q[&quot;q&quot;].ToString().Trim());
+    int min=Intero(&quot;minimo&quot;,0),max=Intero(&quot;massimo&quot;,1000000),dopo=Intero(&quot;dopo&quot;,0),n=Intero(&quot;limite&quot;,20);
+    if(modo is not (&quot;prefisso&quot; or &quot;contiene&quot; or &quot;parole&quot; or &quot;simile&quot;)||
+       min&lt;0||max&lt;min||max&gt;1000000||dopo&lt;0||n is &lt;1 or &gt;100||termine.Length&gt;80)return null;
+    return new(termine,modo,min,max,dopo,n);
+}</code></pre>
+    <a href="#aspnet.crud-filtri">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-normalizza" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Cercare anche senza accenti</b></summary>
+    <section><p>Cerca CAFFE nel nome Caffè.</p><p>FormD separa le lettere dai segni. Il filtro conserva gli elementi diversi dalla categoria NonSpacingMark.</p><div class="fonte"><a href="csharp/Ricerca.cs">csharp/Ricerca.cs · 17–18</a><button type="button">Copia</button></div>
+      <pre><code>static string Normalizza(string s) =&gt; string.Concat(s.ToLowerInvariant().Normalize(NormalizationForm.FormD)
+    .Where(c=&gt;CharUnicodeInfo.GetUnicodeCategory(c)!=UnicodeCategory.NonSpacingMark));</code></pre>
+    <a href="#aspnet.crud-normalizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-distanza" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Calcolare la distanza di Levenshtein</b></summary>
+    <section><p>Confronta pena con penna.</p><p>EnumerateRunes evita di dividere le coppie surrogate UTF-16. Il costo di una corrispondenza esatta è zero.</p><div class="fonte"><a href="csharp/Ricerca.cs">csharp/Ricerca.cs · 20–34</a><button type="button">Copia</button></div>
+      <pre><code>static int Distanza(string a,string b)
+{
+    var x=a.EnumerateRunes().ToArray();
+    var y=b.EnumerateRunes().ToArray();
+    var riga=Enumerable.Range(0,y.Length+1).ToArray();
+    for(int i=1;i&lt;=x.Length;i++)
+    {
+        var nuova=new int[y.Length+1];
+        nuova[0]=i;
+        for(int j=1;j&lt;=y.Length;j++)
+            nuova[j]=Math.Min(Math.Min(nuova[j-1]+1,riga[j]+1),riga[j-1]+(x[i-1]==y[j-1]?0:1));
+        riga=nuova;
+    }
+    return riga[^1];
+}</code></pre>
+    <a href="#aspnet.crud-distanza">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-cerca" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Selezionare la modalità di ricerca</b></summary>
+    <section><p>Scegli una ricerca per prefisso, sottostringa, parole o distanza massima uno.</p><p>Lo switch distingue il prefisso dalla sottostringa. In modalità parole l’ordine dei termini è libero.</p><div class="fonte"><a href="csharp/Ricerca.cs">csharp/Ricerca.cs · 36–45</a><button type="button">Copia</button></div>
+      <pre><code>bool Corrisponde(string testo)
+{
+    var nome=Normalizza(testo);
+    return Modo switch {
+        &quot;prefisso&quot;=&gt;nome.StartsWith(Termine,StringComparison.Ordinal),
+        &quot;contiene&quot;=&gt;nome.Contains(Termine,StringComparison.Ordinal),
+        &quot;simile&quot;=&gt;Distanza(nome,Termine)&lt;=1,
+        _=&gt;Termine.Split(' ',StringSplitOptions.RemoveEmptyEntries).All(t=&gt;nome.Split(' ').Contains(t))
+    };
+}</code></pre>
+    <a href="#aspnet.crud-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-sql" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Legare i parametri della scrittura</b></summary>
+    <section><p>Proteggi ogni modifica con codice e versione nella stessa istruzione SQL.</p><p>Il comando dipende da una lista chiusa di operazioni. I valori vengono aggiunti dall’apposita funzione Lega.</p><div class="fonte"><a href="csharp/Deposito.cs">csharp/Deposito.cs · 64–75</a><button type="button">Copia</button></div>
+      <pre><code>static async Task&lt;bool&gt; ScriviSql(string motore, string op, Articolo p, string attesa)
+{
+    await using var db = Apri(motore);
+    await db.OpenAsync();
+    await using var cmd = db.CreateCommand();
+    cmd.CommandText = op switch
+    {
+        &quot;crea&quot; =&gt; &quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES(@id,@nome,@pezzi,@centesimi,@versione)&quot;,
+        &quot;modifica&quot; =&gt; &quot;UPDATE articoli SET nome=@nome,pezzi=@pezzi,centesimi=@centesimi,versione=@versione WHERE id=@id AND versione=@attesa&quot;,
+        &quot;elimina&quot; =&gt; &quot;DELETE FROM articoli WHERE id=@id AND versione=@attesa&quot;,
+        _ =&gt; throw new ArgumentException(nameof(op))
+    };</code></pre>
+    <a href="#aspnet.crud-sql">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-mongo" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Sostituire un documento MongoDB</b></summary>
+    <section><p>Usa la versione nel filtro di sostituzione del singolo documento.</p><p>Il driver restituisce MatchedCount per la sostituzione e DeletedCount per la cancellazione. Controlla il contatore adatto.</p><div class="fonte"><a href="csharp/Deposito.cs">csharp/Deposito.cs · 106–118</a><button type="button">Copia</button></div>
+      <pre><code>static async Task&lt;bool&gt; Mongo(string op, Articolo p, string attesa)
+{
+    var dati = new BsonDocument {{&quot;_id&quot;,p.Id},{&quot;id&quot;,p.Id},{&quot;nome&quot;,p.Nome},
+        {&quot;pezzi&quot;,p.Pezzi},{&quot;centesimi&quot;,p.Centesimi},{&quot;versione&quot;,p.Versione}};
+    if (op==&quot;crea&quot;)
+    {
+        try {await Raccolta.InsertOneAsync(dati);return true;}
+        catch (MongoWriteException e) when (e.WriteError.Category==ServerErrorCategory.DuplicateKey) {return false;}
+    }
+    var filtro = new BsonDocument {{&quot;_id&quot;,p.Id},{&quot;versione&quot;,attesa}};
+    return op==&quot;modifica&quot; ? (await Raccolta.ReplaceOneAsync(filtro,dati)).MatchedCount==1
+        : (await Raccolta.DeleteOneAsync(filtro)).DeletedCount==1;
+}</code></pre>
+    <a href="#aspnet.crud-mongo">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-redis" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Confrontare e scrivere in Redis</b></summary>
+    <section><p>Crea il campo solo se assente e modifica con uno script Lua.</p><p>L’istanza del multiplexer viene riutilizzata. Il risultato numerico dello script distingue successo e rifiuto.</p><div class="fonte"><a href="csharp/Deposito.cs">csharp/Deposito.cs · 125–137</a><button type="button">Copia</button></div>
+      <pre><code>static async Task&lt;bool&gt; Redis(string op, Articolo p, string attesa)
+{
+    var db = Rete.Value.GetDatabase();
+    var corpo = System.Text.Json.JsonSerializer.Serialize(p,Json);
+    if(op==&quot;crea&quot;)return await db.HashSetAsync(Chiave,p.Id,corpo,When.NotExists);
+    const string script = &quot;&quot;&quot;
+        local r=redis.call('HGET',KEYS[1],ARGV[1])
+        if not r or cjson.decode(r).versione~=ARGV[2] then return 0 end
+        if ARGV[3]=='elimina' then return redis.call('HDEL',KEYS[1],ARGV[1]) end
+        redis.call('HSET',KEYS[1],ARGV[1],ARGV[4]); return 1
+        &quot;&quot;&quot;;
+    return (long)await db.ScriptEvaluateAsync(script,[Chiave],[p.Id,attesa,op,corpo])==1;
+}</code></pre>
+    <a href="#aspnet.crud-redis">Collegamento alla scheda</a></section>
+  </details>
+<details id="aspnet.crud-supabase" data-gruppo="api" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Scrivere con la Data API di Supabase</b></summary>
+    <section><p>Applica il filtro per ID e versione alla richiesta.</p><p>La risposta 409 della creazione indica una chiave ripetuta. Per la modifica verifica il numero di righe restituite.</p><div class="fonte"><a href="csharp/Deposito.cs">csharp/Deposito.cs · 148–160</a><button type="button">Copia</button></div>
+      <pre><code>static async Task&lt;bool&gt; Remoto(string op,Articolo p,string attesa)
+{
+    string url = op==&quot;crea&quot; ? &quot;articoli&quot; : $&quot;articoli?id=eq.{p.Id}&amp;versione=eq.{attesa}&quot;;
+    using var r = op switch
+    {
+        &quot;crea&quot; =&gt; await Http.Value.PostAsJsonAsync(url,p),
+        &quot;modifica&quot; =&gt; await Http.Value.PatchAsJsonAsync(url,p),
+        _ =&gt; await Http.Value.DeleteAsync(url)
+    };
+    if (r.StatusCode==System.Net.HttpStatusCode.Conflict &amp;&amp; op==&quot;crea&quot;) return false;
+    r.EnsureSuccessStatusCode();
+    return (await r.Content.ReadFromJsonAsync&lt;Articolo[]&gt;())?.Length==1;
+}</code></pre>
+    <a href="#aspnet.crud-supabase">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-autorizza" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Proteggere le operazioni HTTP</b></summary>
+    <section><p>Invia la chiave temporanea in ogni richiesta.</p><p>Il middleware avvolge tutto il router. Qui la chiave serve soltanto per la prova su loopback.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 98–105</a><button type="button">Copia</button></div>
+      <pre><code>async fn autorizza(req:Request,next:Next)-&gt;Response{
+    let chiave=leggi(&quot;API_KEY&quot;).unwrap_or_default();
+    let mut r=if chiave.len()&gt;=32 &amp;&amp; req.headers().get(&quot;x-laboratorio&quot;).is_some_and(|h|h.as_bytes()==chiave.as_bytes()){
+        next.run(req).await
+    }else{Stato::UNAUTHORIZED.into_response()};
+    r.headers_mut().insert(header::CACHE_CONTROL,header::HeaderValue::from_static(&quot;no-store&quot;));
+    r
+}</code></pre>
+    <a href="#axum.crud-autorizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-valida" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Rifiutare i campi non ammessi</b></summary>
+    <section><p>Rifiuta un campo aggiunto dal chiamante e una quantità negativa.</p><p>La struttura Dati usa deny_unknown_fields. La conversione in Articolo aggiunge una versione generata dal server.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 16–30</a><button type="button">Copia</button></div>
+      <pre><code>#[derive(Default,Serialize,Deserialize,Clone)]
+struct Articolo {id:i32,nome:String,pezzi:i32,centesimi:i32,versione:String}
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct Dati {id:i32,nome:String,pezzi:i32,centesimi:i32}
+#[derive(PartialEq,Eq,Clone,Copy)]
+enum Op {Crea,Modifica,Elimina}
+
+fn valida(d:Dati)-&gt;Option&lt;Articolo&gt;{
+    let nome=d.nome.trim().to_owned();
+    if d.id&lt;1 || !(1..=80).contains(&amp;nome.chars().count()) || nome.chars().any(char::is_control)
+        || !(0..=1000000).contains(&amp;d.pezzi) || !(0..=100000000).contains(&amp;d.centesimi){return None;}
+    Some(Articolo{id:d.id,nome,pezzi:d.pezzi,centesimi:d.centesimi,
+        versione:uuid::Uuid::new_v4().simple().to_string()})
+}</code></pre>
+    <a href="#axum.crud-valida">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-crea" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Creare un prodotto con versione</b></summary>
+    <section><p>Crea il prodotto 4 per 333 centesimi.</p><p>Il gestore distingue l’errore JSON dal conflitto. Un errore di accesso al database viene riportato come indisponibilità del servizio.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 77–82</a><button type="button">Copia</button></div>
+      <pre><code>async fn crea(d:Result&lt;Json&lt;Dati&gt;,JsonRejection&gt;)-&gt;Result&lt;Response,Stato&gt;{
+    let p=valida(d.map_err(|_|Stato::UNPROCESSABLE_ENTITY)?.0).ok_or(Stato::UNPROCESSABLE_ENTITY)?;
+    let ok=scrivi(Op::Crea,p.clone(),String::new()).await.map_err(|_|Stato::SERVICE_UNAVAILABLE)?;
+    if !ok{return Err(Stato::CONFLICT);}
+    Ok(risposta(p,Stato::CREATED))
+}</code></pre>
+    <a href="#axum.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-leggi" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Leggere la riga con il suo ETag</b></summary>
+    <section><p>Recupera la versione corrente prima della modifica.</p><p>Il parametro Path arriva già convertito in un intero. find termina alla prima corrispondenza nella copia letta dal motore.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 71–75</a><button type="button">Copia</button></div>
+      <pre><code>async fn dettaglio(Path(id):Path&lt;i32&gt;)-&gt;Result&lt;Response,Stato&gt;{
+    let tutte=lista().await.map_err(|_|Stato::SERVICE_UNAVAILABLE)?;
+    let r=tutte.into_iter().find(|p|p.id==id).ok_or(Stato::NOT_FOUND)?;
+    Ok(risposta(r,Stato::OK))
+}</code></pre>
+    <a href="#axum.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-etag" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Restituire una versione al client</b></summary>
+    <section><p>Restituisci la versione fra virgolette nella risposta.</p><p>La tupla contiene stato, header e corpo JSON. L’etichetta viene ricavata prima di trasferire il prodotto alla risposta.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 60–62</a><button type="button">Copia</button></div>
+      <pre><code>fn risposta(p:Articolo,stato:Stato)-&gt;Response{
+    (stato,[(header::ETAG,format!(&quot;\&quot;{}\&quot;&quot;,p.versione))],Json(p)).into_response()
+}</code></pre>
+    <a href="#axum.crud-etag">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-condizione" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Verificare la versione in ingresso</b></summary>
+    <section><p>Richiedi l’intestazione prima di aggiornare o eliminare.</p><p>Controlla i delimitatori con strip_prefix e strip_suffix. La versione è opaca per il chiamante.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 52–58</a><button type="button">Copia</button></div>
+      <pre><code>fn versione(headers:&amp;HeaderMap)-&gt;Result&lt;String,Stato&gt;{
+    let h=headers.get(header::IF_MATCH).ok_or(Stato::PRECONDITION_REQUIRED)?
+        .to_str().map_err(|_|Stato::BAD_REQUEST)?;
+    let v=h.strip_prefix('&quot;').and_then(|s|s.strip_suffix('&quot;')).ok_or(Stato::BAD_REQUEST)?;
+    if v.len()!=32 || !v.chars().all(|c|c.is_ascii_hexdigit()&amp;&amp;!c.is_uppercase()){return Err(Stato::BAD_REQUEST);}
+    Ok(v.to_owned())
+}</code></pre>
+    <a href="#axum.crud-condizione">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-modifica" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Aggiornare solo la versione letta</b></summary>
+    <section><p>Invia insieme il nuovo contenuto e la versione precedente.</p><p>La versione viene controllata dal driver nella stessa operazione. In caso di conflitto restituisci PRECONDITION_FAILED e rileggi il record.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 84–90</a><button type="button">Copia</button></div>
+      <pre><code>async fn modifica(Path(id):Path&lt;i32&gt;,h:HeaderMap,d:Result&lt;Json&lt;Dati&gt;,JsonRejection&gt;)-&gt;Result&lt;Response,Stato&gt;{
+    let p=valida(d.map_err(|_|Stato::UNPROCESSABLE_ENTITY)?.0).ok_or(Stato::UNPROCESSABLE_ENTITY)?;
+    if p.id!=id{return Err(Stato::BAD_REQUEST);}
+    let ok=scrivi(Op::Modifica,p.clone(),versione(&amp;h)?).await.map_err(|_|Stato::SERVICE_UNAVAILABLE)?;
+    if !ok{return Err(Stato::PRECONDITION_FAILED);}
+    Ok(risposta(p,Stato::OK))
+}</code></pre>
+    <a href="#axum.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-elimina" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Eliminare senza cancellare dati nuovi</b></summary>
+    <section><p>Confronta anche la versione prima di cancellare.</p><p>La struttura temporanea contiene solo il codice utile al driver. Una versione superata restituisce 412.</p><div class="fonte"><a href="rust/src/main.rs">rust/src/main.rs · 92–96</a><button type="button">Copia</button></div>
+      <pre><code>async fn elimina(Path(id):Path&lt;i32&gt;,h:HeaderMap)-&gt;Result&lt;Stato,Stato&gt;{
+    let p=Articolo{id,..Default::default()};
+    let ok=scrivi(Op::Elimina,p,versione(&amp;h)?).await.map_err(|_|Stato::SERVICE_UNAVAILABLE)?;
+    Ok(if ok{Stato::NO_CONTENT}else{Stato::PRECONDITION_FAILED})
+}</code></pre>
+    <a href="#axum.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-filtri" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Combinare filtri e paginazione</b></summary>
+    <section><p>Filtra per quantità e riprendi dal codice precedente.</p><p>I valori opzionali ricevono i predefiniti nel dominio. Un limite fuori intervallo produce None.</p><div class="fonte"><a href="rust/src/ricerca.rs">rust/src/ricerca.rs · 28–35</a><button type="button">Copia</button></div>
+      <pre><code>pub fn filtra(mut righe:Vec&lt;Articolo&gt;,f:Filtro)-&gt;Option&lt;Vec&lt;Articolo&gt;&gt;{
+    let q=pulisci(&amp;f.q.unwrap_or_default());
+    let modo=f.modo.as_deref().unwrap_or(&quot;prefisso&quot;);
+    let (min,max)=(f.minimo.unwrap_or(0),f.massimo.unwrap_or(1000000));
+    let dopo=f.dopo.unwrap_or(0);
+    let limite=f.limite.unwrap_or(20);
+    if min&lt;0 || max&lt;min || max&gt;1000000 || dopo&lt;0 || q.chars().count()&gt;80 || !(1..=100).contains(&amp;limite)
+        || !matches!(modo,&quot;prefisso&quot;|&quot;contiene&quot;|&quot;simile&quot;|&quot;parole&quot;){return None;}</code></pre>
+    <a href="#axum.crud-filtri">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-normalizza" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Cercare anche senza accenti</b></summary>
+    <section><p>Cerca CAFFE nel nome Caffè.</p><p>La catena di iteratori costruisce una nuova stringa. La normalizzazione non modifica il nome memorizzato.</p><div class="fonte"><a href="rust/src/ricerca.rs">rust/src/ricerca.rs · 11–13</a><button type="button">Copia</button></div>
+      <pre><code>fn pulisci(s:&amp;str)-&gt;String{
+    s.trim().to_lowercase().nfd().filter(|c|!is_combining_mark(*c)).collect()
+}</code></pre>
+    <a href="#axum.crud-normalizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-distanza" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Calcolare la distanza di Levenshtein</b></summary>
+    <section><p>Confronta pena con penna.</p><p>Il vettore dei caratteri della seconda parola consente di accedere alla colonna corrente senza indicizzare la stringa per byte.</p><div class="fonte"><a href="rust/src/ricerca.rs">rust/src/ricerca.rs · 15–26</a><button type="button">Copia</button></div>
+      <pre><code>fn distanza(a:&amp;str,b:&amp;str)-&gt;usize{
+    let y:Vec&lt;char&gt;=b.chars().collect();
+    let mut riga:Vec&lt;usize&gt;=(0..=y.len()).collect();
+    for (i,c) in a.chars().enumerate(){
+        let mut nuova=vec![i+1];
+        for (j,d) in y.iter().enumerate(){
+            nuova.push((nuova[j]+1).min(riga[j+1]+1).min(riga[j]+usize::from(c!=*d)));
+        }
+        riga=nuova;
+    }
+    riga[y.len()]
+}</code></pre>
+    <a href="#axum.crud-distanza">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-cerca" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Selezionare la modalità di ricerca</b></summary>
+    <section><p>Scegli una ricerca per prefisso, sottostringa, parole o distanza massima uno.</p><p>retain esclude le righe non pertinenti prima del sort e del limite. Il risultato viene restituito in ordine di ID.</p><div class="fonte"><a href="rust/src/ricerca.rs">rust/src/ricerca.rs · 36–49</a><button type="button">Copia</button></div>
+      <pre><code>    righe.retain(|p|{
+        if p.id&lt;=dopo || !(min..=max).contains(&amp;p.pezzi){return false;}
+        let nome=pulisci(&amp;p.nome);
+        match modo{
+            &quot;simile&quot;=&gt;distanza(&amp;nome,&amp;q)&lt;=1,
+            &quot;contiene&quot;=&gt;nome.contains(&amp;q),
+            &quot;parole&quot;=&gt;q.split_whitespace().all(|t|nome.split_whitespace().any(|w|w==t)),
+            _=&gt;nome.starts_with(&amp;q)
+        }
+    });
+    righe.sort_by_key(|p|p.id);
+    righe.truncate(limite);
+    Some(righe)
+}</code></pre>
+    <a href="#axum.crud-cerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-sql" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Legare i parametri della scrittura</b></summary>
+    <section><p>Proteggi ogni modifica con codice e versione nella stessa istruzione SQL.</p><p>SQLx usa marcatori posizionali diversi fra MySQL e PostgreSQL. Mantieni lo stesso ordine quando colleghi i parametri.</p><div class="fonte"><a href="rust/src/sql.rs">rust/src/sql.rs · 35–49</a><button type="button">Copia</button></div>
+      <pre><code>Op::Crea =&gt; sqlx::query(if my {
+    &quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES(?,?,?,?,?)&quot;
+} else {
+    &quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES($1,$2,$3,$4,$5)&quot;
+}).bind(p.id).bind(&amp;p.nome).bind(p.pezzi).bind(p.centesimi).bind(&amp;p.versione),
+Op::Modifica =&gt; sqlx::query(if my {
+    &quot;UPDATE articoli SET nome=?,pezzi=?,centesimi=?,versione=? WHERE id=? AND versione=?&quot;
+} else {
+    &quot;UPDATE articoli SET nome=$1,pezzi=$2,centesimi=$3,versione=$4 WHERE id=$5 AND versione=$6&quot;
+}).bind(&amp;p.nome).bind(p.pezzi).bind(p.centesimi).bind(&amp;p.versione).bind(p.id).bind(v),
+Op::Elimina =&gt; sqlx::query(if my {
+    &quot;DELETE FROM articoli WHERE id=? AND versione=?&quot;
+} else {
+    &quot;DELETE FROM articoli WHERE id=$1 AND versione=$2&quot;
+}).bind(p.id).bind(v)</code></pre>
+    <a href="#axum.crud-sql">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-mongo" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Sostituire un documento MongoDB</b></summary>
+    <section><p>Usa la versione nel filtro di sostituzione del singolo documento.</p><p>Il client costruisce un filtro BSON. La scrittura condizionata riguarda un solo documento.</p><div class="fonte"><a href="rust/src/altri.rs">rust/src/altri.rs · 23–35</a><button type="button">Copia</button></div>
+      <pre><code>pub async fn modifica_mongo(op:Op,p:Articolo,v:String)-&gt;Ris&lt;bool&gt;{
+    let db=mongo().await?;
+    let dati=doc!{&quot;_id&quot;:p.id,&quot;id&quot;:p.id,&quot;nome&quot;:p.nome,&quot;pezzi&quot;:p.pezzi,&quot;centesimi&quot;:p.centesimi,&quot;versione&quot;:p.versione};
+    let filtro=doc!{&quot;_id&quot;:p.id,&quot;versione&quot;:v};
+    match op {
+        Op::Crea=&gt;match db.insert_one(dati).await {
+            Err(e) if e.to_string().contains(&quot;E11000&quot;)=&gt;Ok(false),
+            r=&gt;{r?;Ok(true)}
+        },
+        Op::Modifica=&gt;Ok(db.replace_one(filtro,dati).await?.matched_count==1),
+        Op::Elimina=&gt;Ok(db.delete_one(filtro).await?.deleted_count==1)
+    }
+}</code></pre>
+    <a href="#axum.crud-mongo">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-redis" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Confrontare e scrivere in Redis</b></summary>
+    <section><p>Crea il campo solo se assente e modifica con uno script Lua.</p><p>Lo script riceve l’ID come campo dell’hash. Il programma passa separatamente il comando di cancellazione.</p><div class="fonte"><a href="rust/src/altri.rs">rust/src/altri.rs · 51–63</a><button type="button">Copia</button></div>
+      <pre><code>pub fn modifica_redis(op:Op,p:Articolo,v:String)-&gt;Ris&lt;bool&gt;{
+    let mut db=cache()?;
+    let dati=serde_json::to_string(&amp;p)?;
+    if op==Op::Crea {return Ok(db.hset_nx(CHIAVE,p.id,dati)?);}
+    let script=redis::Script::new(r#&quot;
+        local r=redis.call('HGET',KEYS[1],ARGV[1])
+        if not r or cjson.decode(r).versione~=ARGV[2] then return 0 end
+        if ARGV[3]=='1' then return redis.call('HDEL',KEYS[1],ARGV[1]) end
+        redis.call('HSET',KEYS[1],ARGV[1],ARGV[4]); return 1
+    &quot;#);
+    let n:i32=script.key(CHIAVE).arg(p.id).arg(v).arg(i32::from(op==Op::Elimina)).arg(dati).invoke(&amp;mut db)?;
+    Ok(n==1)
+}</code></pre>
+    <a href="#axum.crud-redis">Collegamento alla scheda</a></section>
+  </details>
+<details id="axum.crud-supabase" data-gruppo="api" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Scrivere con la Data API di Supabase</b></summary>
+    <section><p>Applica il filtro per ID e versione alla richiesta.</p><p>Il costruttore della richiesta mantiene distinti i filtri e il corpo. La cancellazione non invia il prodotto come JSON.</p><div class="fonte"><a href="rust/src/altri.rs">rust/src/altri.rs · 71–83</a><button type="button">Copia</button></div>
+      <pre><code>    let mut crea=false;
+    let richiesta=if let Some((op,p,v))=modifica{
+        crea=op==Op::Crea;
+        let verbo=match op{Op::Crea=&gt;Method::POST,Op::Modifica=&gt;Method::PATCH,Op::Elimina=&gt;Method::DELETE};
+        let mut req=http.request(verbo,url).header(&quot;Prefer&quot;,&quot;return=representation&quot;);
+        if !crea {req=req.query(&amp;[(&quot;id&quot;,format!(&quot;eq.{}&quot;,p.id)),(&quot;versione&quot;,format!(&quot;eq.{v}&quot;))]);}
+        if op!=Op::Elimina {req=req.json(&amp;p);}
+        req
+    }else{http.get(url)};
+    let r=richiesta.bearer_auth(leggi(&quot;SESSIONE&quot;)?).send().await?;
+    if crea &amp;&amp; r.status().as_u16()==409{return Ok(vec![]);}
+    Ok(r.error_for_status()?.json().await?)
+}</code></pre>
+    <a href="#axum.crud-supabase">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlalchemy.crud-apri" data-gruppo="orm" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Configurare SQLAlchemy</b></summary>
+    <section><p>Imposta l’evento di apertura prima di creare una sessione.</p><p>Le chiavi esterne vanno abilitate su ogni connessione SQLite.</p><div class="fonte"><a href="orm/sqlalchemy_demo.py">orm/sqlalchemy_demo.py · 33–37</a><button type="button">Copia</button></div>
+      <pre><code>if not __debug__:
+    raise RuntimeError(&quot;Avvia il collaudo senza -O&quot;)
+db = create_engine(URL.create(&quot;sqlite&quot;, database=str(Path(file).resolve(strict=True))))
+event.listen(db, &quot;connect&quot;, lambda conn, _: conn.execute(&quot;PRAGMA foreign_keys=ON&quot;))
+prima, dopo = uuid4().hex, uuid4().hex</code></pre>
+    <a href="#sqlalchemy.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlalchemy.crud-crea" data-gruppo="orm" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Inserire un prodotto con SQLAlchemy</b></summary>
+    <section><p>Inserire con SQLAlchemy.</p><p>Usa il blocco begin per confermare al termine o annullare in caso di eccezione.</p><div class="fonte"><a href="orm/sqlalchemy_demo.py">orm/sqlalchemy_demo.py · 39–40</a><button type="button">Copia</button></div>
+      <pre><code>with Session(db) as s, s.begin():
+    s.add(Articolo(id=20, nome=&quot;Agenda&quot;, pezzi=1, centesimi=125, reparto_id=2, versione=prima))</code></pre>
+    <a href="#sqlalchemy.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlalchemy.crud-leggi" data-gruppo="orm" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Leggere un prodotto con SQLAlchemy</b></summary>
+    <section><p>Richiedi un solo risultato e segui la relazione verso il reparto Carta.</p><p>Controlla che la sessione sia ancora attiva.</p><div class="fonte"><a href="orm/sqlalchemy_demo.py">orm/sqlalchemy_demo.py · 41–44</a><button type="button">Copia</button></div>
+      <pre><code>with Session(db) as s, s.begin():
+    q = select(Articolo).where(Articolo.id == 20)
+    p = s.scalars(q).one()
+    assert p.nome == &quot;Agenda&quot; and p.reparto.nome == &quot;Carta&quot;</code></pre>
+    <a href="#sqlalchemy.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlalchemy.crud-modifica" data-gruppo="orm" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Aggiornare un prodotto con SQLAlchemy</b></summary>
+    <section><p>Associa la versione al filtro.</p><p>La seconda esecuzione con il vecchio valore non modifica righe.</p><div class="fonte"><a href="orm/sqlalchemy_demo.py">orm/sqlalchemy_demo.py · 45–47</a><button type="button">Copia</button></div>
+      <pre><code>comando = update(Articolo).where(Articolo.id == 20, Articolo.versione == prima)
+assert s.execute(comando.values(pezzi=3, versione=dopo)).rowcount == 1
+assert s.execute(comando.values(pezzi=8)).rowcount == 0</code></pre>
+    <a href="#sqlalchemy.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlalchemy.crud-annulla" data-gruppo="orm" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Eseguire il rollback con SQLAlchemy</b></summary>
+    <section><p>Annulla solo il salvataggio interno.</p><p>La transazione esterna rimane utilizzabile e legge tre pezzi.</p><div class="fonte"><a href="orm/sqlalchemy_demo.py">orm/sqlalchemy_demo.py · 48–53</a><button type="button">Copia</button></div>
+      <pre><code>with Session(db) as s:
+    with s.begin():
+        with s.begin_nested() as salva:
+            s.execute(update(Articolo).where(Articolo.id == 20).values(pezzi=99))
+            salva.rollback()
+        assert s.get(Articolo, 20).pezzi == 3</code></pre>
+    <a href="#sqlalchemy.crud-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlalchemy.crud-elimina" data-gruppo="orm" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Eliminare un prodotto con SQLAlchemy</b></summary>
+    <section><p>La DELETE include la versione corretta.</p><p>Una nuova sessione controlla l’assenza del prodotto.</p><div class="fonte"><a href="orm/sqlalchemy_demo.py">orm/sqlalchemy_demo.py · 54–60</a><button type="button">Copia</button></div>
+      <pre><code>            r = s.execute(delete(Articolo).where(Articolo.id == 20, Articolo.versione == dopo))
+            assert r.rowcount == 1
+    with Session(db) as s:
+        assert s.get(Articolo, 20) is None
+    print(&quot;SQLAlchemy OK&quot;)
+finally:
+    db.dispose()</code></pre>
+    <a href="#sqlalchemy.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="efcore.crud-apri" data-gruppo="orm" data-db="sqlite" data-lingua="C#">
+    <summary><span>SQLite · C#</span><b>Configurare EF Core</b></summary>
+    <section><p>Apri in lettura e scrittura senza creare file mancanti.</p><p>Il progetto usa la tabella già migrata.</p><div class="fonte"><a href="csharp/ProvaEf.cs">csharp/ProvaEf.cs · 6–14</a><button type="button">Copia</button></div>
+      <pre><code>protected override void OnConfiguring(DbContextOptionsBuilder opzioni)
+{
+    var config=new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder
+    {
+        DataSource=Environment.GetEnvironmentVariable(&quot;ATLANTE_FILE&quot;),
+        Mode=Microsoft.Data.Sqlite.SqliteOpenMode.ReadWrite, ForeignKeys=true, Pooling=false
+    };
+    opzioni.UseSqlite(config.ConnectionString);
+}</code></pre>
+    <a href="#efcore.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="efcore.crud-crea" data-gruppo="orm" data-db="sqlite" data-lingua="C#">
+    <summary><span>SQLite · C#</span><b>Inserire un prodotto con EF Core</b></summary>
+    <section><p>Due contesti distinti simulano due utenti.</p><p>Svuota le entità tracciate dopo il primo inserimento.</p><div class="fonte"><a href="csharp/ProvaEf.cs">csharp/ProvaEf.cs · 30–34</a><button type="button">Copia</button></div>
+      <pre><code>await using var a=new ArchivioEf();
+await using var b=new ArchivioEf();
+a.Articoli.Add(new(20,&quot;Agenda&quot;,1,125,Guid.NewGuid().ToString(&quot;N&quot;)));
+await a.SaveChangesAsync();
+a.ChangeTracker.Clear();</code></pre>
+    <a href="#efcore.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="efcore.crud-leggi" data-gruppo="orm" data-db="sqlite" data-lingua="C#">
+    <summary><span>SQLite · C#</span><b>Leggere un prodotto con EF Core</b></summary>
+    <section><p>Ogni contesto legge la stessa versione di partenza.</p><p>La seconda copia rimane invariata dopo il salvataggio della prima.</p><div class="fonte"><a href="csharp/ProvaEf.cs">csharp/ProvaEf.cs · 35–36</a><button type="button">Copia</button></div>
+      <pre><code>var prima=await a.Articoli.SingleAsync(p=&gt;p.Id==20);
+var vecchia=await b.Articoli.SingleAsync(p=&gt;p.Id==20);</code></pre>
+    <a href="#efcore.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="efcore.crud-modifica" data-gruppo="orm" data-db="sqlite" data-lingua="C#">
+    <summary><span>SQLite · C#</span><b>Aggiornare un prodotto con EF Core</b></summary>
+    <section><p>Il secondo salvataggio riceve una eccezione perché la versione tracciata è superata.</p><p>Pulisci il contesto prima della rilettura.</p><div class="fonte"><a href="csharp/ProvaEf.cs">csharp/ProvaEf.cs · 37–41</a><button type="button">Copia</button></div>
+      <pre><code>a.Entry(prima).CurrentValues.SetValues(new {Pezzi=3,Versione=Guid.NewGuid().ToString(&quot;N&quot;)});
+await a.SaveChangesAsync();
+b.Entry(vecchia).CurrentValues.SetValues(new {Pezzi=8,Versione=Guid.NewGuid().ToString(&quot;N&quot;)});
+try {await b.SaveChangesAsync();throw new InvalidOperationException(&quot;Conflitto non rilevato&quot;);}
+catch(DbUpdateConcurrencyException) {b.ChangeTracker.Clear();}</code></pre>
+    <a href="#efcore.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="efcore.crud-annulla" data-gruppo="orm" data-db="sqlite" data-lingua="C#">
+    <summary><span>SQLite · C#</span><b>Eseguire il rollback con EF Core</b></summary>
+    <section><p>La modifica a 99 viene annullata nella transazione.</p><p>La verifica senza tracking controlla il valore persistito.</p><div class="fonte"><a href="csharp/ProvaEf.cs">csharp/ProvaEf.cs · 42–48</a><button type="button">Copia</button></div>
+      <pre><code>await using(var tx=await a.Database.BeginTransactionAsync())
+{
+    await a.Articoli.Where(p=&gt;p.Id==20).ExecuteUpdateAsync(q=&gt;q.SetProperty(p=&gt;p.Pezzi,99));
+    await tx.RollbackAsync();
+}
+if((await b.Articoli.AsNoTracking().SingleAsync(p=&gt;p.Id==20)).Pezzi!=3)
+    throw new InvalidOperationException(&quot;Rollback fallito&quot;);</code></pre>
+    <a href="#efcore.crud-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="efcore.crud-elimina" data-gruppo="orm" data-db="sqlite" data-lingua="C#">
+    <summary><span>SQLite · C#</span><b>Eliminare un prodotto con EF Core</b></summary>
+    <section><p>Rimuovi l’entità con la versione corrente.</p><p>Verifica la cancellazione da un altro contesto.</p><div class="fonte"><a href="csharp/ProvaEf.cs">csharp/ProvaEf.cs · 49–52</a><button type="button">Copia</button></div>
+      <pre><code>a.Remove(prima);
+await a.SaveChangesAsync();
+if(await b.Articoli.AnyAsync(p=&gt;p.Id==20))throw new InvalidOperationException(&quot;Riga presente&quot;);
+Console.WriteLine(&quot;EF Core OK&quot;);</code></pre>
+    <a href="#efcore.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="prisma.crud-apri" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Configurare Prisma</b></summary>
+    <section><p>Genera il client dallo schema e passa l’adattatore SQLite.</p><p>Ogni esecuzione usa un file nuovo.</p><div class="fonte"><a href="orm/prisma.ts">orm/prisma.ts · 1–8</a><button type="button">Copia</button></div>
+      <pre><code>import {PrismaClient} from './prisma/generato/client.ts'
+import {PrismaBetterSqlite3} from '@prisma/adapter-better-sqlite3'
+import {randomUUID} from 'node:crypto'
+import assert from 'node:assert/strict'
+
+const adapter=new PrismaBetterSqlite3({url:'file:'+process.env.ATLANTE_FILE})
+const db=new PrismaClient({adapter})
+const prima=randomUUID().replaceAll('-',''),dopo=randomUUID().replaceAll('-','')</code></pre>
+    <a href="#prisma.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="prisma.crud-crea" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Inserire un prodotto con Prisma</b></summary>
+    <section><p>Il modello mappa repartoId sulla colonna reparto_id.</p><p>Il reparto 2 deve già esistere.</p><div class="fonte"><a href="orm/prisma.ts">orm/prisma.ts · 10–10</a><button type="button">Copia</button></div>
+      <pre><code>await db.articolo.create({data:{id:20,nome:'Agenda',pezzi:1,centesimi:125,repartoId:2,versione:prima}})</code></pre>
+    <a href="#prisma.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="prisma.crud-leggi" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Leggere un prodotto con Prisma</b></summary>
+    <section><p>Richiedi la relazione con il reparto nella stessa operazione.</p><p>Un codice mancante genera un errore.</p><div class="fonte"><a href="orm/prisma.ts">orm/prisma.ts · 11–12</a><button type="button">Copia</button></div>
+      <pre><code>const p=await db.articolo.findUniqueOrThrow({where:{id:20},include:{reparto:true}})
+assert.equal(p.reparto.nome,'Carta')</code></pre>
+    <a href="#prisma.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="prisma.crud-modifica" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Aggiornare un prodotto con Prisma</b></summary>
+    <section><p>Controlla count dopo la scrittura condizionata.</p><p>Anche aggiornando una sola riga puoi distinguere una versione obsoleta.</p><div class="fonte"><a href="orm/prisma.ts">orm/prisma.ts · 13–17</a><button type="button">Copia</button></div>
+      <pre><code>const aggiorna=()=&gt;db.articolo.updateMany({
+  where:{id:20,versione:prima},data:{pezzi:3,versione:dopo}
+})
+assert.equal((await aggiorna()).count,1)
+assert.equal((await aggiorna()).count,0)</code></pre>
+    <a href="#prisma.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="prisma.crud-annulla" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Eseguire il rollback con Prisma</b></summary>
+    <section><p>L’eccezione nel blocco asincrono provoca il rollback.</p><p>La lettura successiva deve trovare tre pezzi.</p><div class="fonte"><a href="orm/prisma.ts">orm/prisma.ts · 18–22</a><button type="button">Copia</button></div>
+      <pre><code>await assert.rejects(db.$transaction(async tx=&gt;{
+  await tx.articolo.update({where:{id:20},data:{pezzi:99}})
+  throw Error('annulla')
+}),/annulla/)
+assert.equal((await db.articolo.findUniqueOrThrow({where:{id:20}})).pezzi,3)</code></pre>
+    <a href="#prisma.crud-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="prisma.crud-elimina" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Eliminare un prodotto con Prisma</b></summary>
+    <section><p>Verifica il conteggio e poi l’assenza.</p><p>Rilascia il client anche dopo un errore.</p><div class="fonte"><a href="orm/prisma.ts">orm/prisma.ts · 23–26</a><button type="button">Copia</button></div>
+      <pre><code>  assert.equal((await db.articolo.deleteMany({where:{id:20,versione:dopo}})).count,1)
+  assert.equal(await db.articolo.findUnique({where:{id:20}}),null)
+  console.log('Prisma OK')
+}finally{await db.$disconnect()}</code></pre>
+    <a href="#prisma.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="drizzle.crud-apri" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Configurare Drizzle</b></summary>
+    <section><p>Descrivi colonne e nomi fisici in TypeScript.</p><p>La definizione tipizzata non crea lo schema sul disco.</p><div class="fonte"><a href="orm/drizzle.ts">orm/drizzle.ts · 8–16</a><button type="button">Copia</button></div>
+      <pre><code>const articoli=sqliteTable('articoli',{
+  id:integer('id').primaryKey(),nome:text('nome').notNull(),
+  pezzi:integer('pezzi').notNull(),centesimi:integer('centesimi').notNull(),
+  reparto:integer('reparto_id').notNull(),versione:text('versione').notNull()
+})
+const file=new Database(process.env.ATLANTE_FILE!,{fileMustExist:true})
+const db=drizzle(file)
+const token=()=&gt;randomUUID().replaceAll('-','')
+const prima=token(),dopo=token()</code></pre>
+    <a href="#drizzle.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="drizzle.crud-crea" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Inserire un prodotto con Drizzle</b></summary>
+    <section><p>Fornisci i valori richiesti dal modello e una versione nuova.</p><p>La relazione con il reparto usa il codice 2.</p><div class="fonte"><a href="orm/drizzle.ts">orm/drizzle.ts · 18–20</a><button type="button">Copia</button></div>
+      <pre><code>file.pragma('foreign_keys=ON')
+const chiave=eq(articoli.id,20)
+db.insert(articoli).values({id:20,nome:'Agenda',pezzi:1,centesimi:125,reparto:2,versione:prima}).run()</code></pre>
+    <a href="#drizzle.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="drizzle.crud-leggi" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Leggere un prodotto con Drizzle</b></summary>
+    <section><p>La funzione contiene una SELECT per codice.</p><p>Controlla il nome prima di eseguire la modifica.</p><div class="fonte"><a href="orm/drizzle.ts">orm/drizzle.ts · 21–22</a><button type="button">Copia</button></div>
+      <pre><code>const leggi=()=&gt;db.select().from(articoli).where(chiave).get()
+assert.equal(leggi()?.nome,'Agenda')</code></pre>
+    <a href="#drizzle.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="drizzle.crud-modifica" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Aggiornare un prodotto con Drizzle</b></summary>
+    <section><p>Combina codice e versione con and.</p><p>Il campo changes distingue il primo aggiornamento dal tentativo superato.</p><div class="fonte"><a href="orm/drizzle.ts">orm/drizzle.ts · 23–26</a><button type="button">Copia</button></div>
+      <pre><code>const aggiorna=(v:string)=&gt;db.update(articoli).set({pezzi:3,versione:dopo})
+  .where(and(chiave,eq(articoli.versione,v))).run()
+assert.equal(aggiorna(prima).changes,1)
+assert.equal(aggiorna(prima).changes,0)</code></pre>
+    <a href="#drizzle.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="drizzle.crud-annulla" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Eseguire il rollback con Drizzle</b></summary>
+    <section><p>Con il driver sincrono il callback rimane sincrono.</p><p>Interrompi il blocco e verifica il saldo.</p><div class="fonte"><a href="orm/drizzle.ts">orm/drizzle.ts · 27–31</a><button type="button">Copia</button></div>
+      <pre><code>assert.throws(()=&gt;db.transaction(tx=&gt;{
+  tx.update(articoli).set({pezzi:99}).where(chiave).run()
+  throw Error('annulla')
+}),/annulla/)
+assert.equal(leggi()?.pezzi,3)</code></pre>
+    <a href="#drizzle.crud-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="drizzle.crud-elimina" data-gruppo="orm" data-db="sqlite" data-lingua="TypeScript">
+    <summary><span>SQLite · TypeScript</span><b>Eliminare un prodotto con Drizzle</b></summary>
+    <section><p>Eliminare con Drizzle.</p><p>Elimina con la versione corrente e accertati che il risultato successivo sia undefined.</p><div class="fonte"><a href="orm/drizzle.ts">orm/drizzle.ts · 32–36</a><button type="button">Copia</button></div>
+      <pre><code>  const r=db.delete(articoli).where(and(chiave,eq(articoli.versione,dopo))).run()
+  assert.equal(r.changes,1)
+  assert.equal(leggi(),undefined)
+  console.log('Drizzle OK')
+} finally { file.close() }</code></pre>
+    <a href="#drizzle.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="diesel.crud-apri" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Configurare Diesel</b></summary>
+    <section><p>Apri la connessione e attiva le chiavi esterne.</p><p>I due token costanti rendono ripetibile la singola prova su dati isolati.</p><div class="fonte"><a href="orm/diesel/src/main.rs">orm/diesel/src/main.rs · 16–21</a><button type="button">Copia</button></div>
+      <pre><code>fn main() -&gt; Result&lt;(),Box&lt;dyn std::error::Error&gt;&gt; {
+    use articoli::dsl as a;
+    let db=&amp;mut SqliteConnection::establish(&amp;env::var(&quot;ATLANTE_FILE&quot;)?)?;
+    diesel::sql_query(&quot;PRAGMA foreign_keys=ON&quot;).execute(db)?;
+    let v1=&quot;11111111111111111111111111111111&quot;;
+    let v2=&quot;22222222222222222222222222222222&quot;;</code></pre>
+    <a href="#diesel.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="diesel.crud-crea" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Inserire un prodotto con Diesel</b></summary>
+    <section><p>La tupla di assegnazioni genera la INSERT.</p><p>La colonna del reparto usa il valore predefinito.</p><div class="fonte"><a href="orm/diesel/src/main.rs">orm/diesel/src/main.rs · 22–24</a><button type="button">Copia</button></div>
+      <pre><code>diesel::insert_into(a::articoli)
+    .values((a::id.eq(20),a::nome.eq(&quot;Agenda&quot;),a::pezzi.eq(1),a::centesimi.eq(125),a::versione.eq(v1)))
+    .execute(db)?;</code></pre>
+    <a href="#diesel.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="diesel.crud-leggi" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Leggere un prodotto con Diesel</b></summary>
+    <section><p>Seleziona solo il nome per il codice richiesto.</p><p>Il tipo String specifica il valore letto.</p><div class="fonte"><a href="orm/diesel/src/main.rs">orm/diesel/src/main.rs · 25–26</a><button type="button">Copia</button></div>
+      <pre><code>let nome:String=a::articoli.find(20).select(a::nome).first(db)?;
+assert_eq!(nome,&quot;Agenda&quot;);</code></pre>
+    <a href="#diesel.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="diesel.crud-modifica" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Aggiornare un prodotto con Diesel</b></summary>
+    <section><p>Aggiungi alla chiave un filtro di versione.</p><p>Il comando restituisce il numero di righe interessate.</p><div class="fonte"><a href="orm/diesel/src/main.rs">orm/diesel/src/main.rs · 27–30</a><button type="button">Copia</button></div>
+      <pre><code>let cambia=|db:&amp;mut SqliteConnection|diesel::update(a::articoli.find(20).filter(a::versione.eq(v1)))
+    .set((a::pezzi.eq(3),a::versione.eq(v2))).execute(db);
+assert_eq!(cambia(db)?,1);
+assert_eq!(cambia(db)?,0);</code></pre>
+    <a href="#diesel.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="diesel.crud-annulla" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Eseguire il rollback con Diesel</b></summary>
+    <section><p>Restituisci esplicitamente RollbackTransaction per annullare la modifica.</p><p>Il test richiede proprio questo esito.</p><div class="fonte"><a href="orm/diesel/src/main.rs">orm/diesel/src/main.rs · 32–37</a><button type="button">Copia</button></div>
+      <pre><code>let esito=db.transaction::&lt;(),Error,_&gt;(|conn|{
+    diesel::update(a::articoli.find(20)).set(a::pezzi.eq(99)).execute(conn)?;
+    Err(Error::RollbackTransaction)
+});
+assert!(matches!(esito,Err(Error::RollbackTransaction)));
+assert_eq!(a::articoli.find(20).select(a::pezzi).first::&lt;i32&gt;(db)?,3);</code></pre>
+    <a href="#diesel.crud-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="diesel.crud-elimina" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Eliminare un prodotto con Diesel</b></summary>
+    <section><p>Eliminare con Diesel.</p><p>Verifica che una sola riga sia stata rimossa e che la chiave non risulti più presente.</p><div class="fonte"><a href="orm/diesel/src/main.rs">orm/diesel/src/main.rs · 38–41</a><button type="button">Copia</button></div>
+      <pre><code>let r=diesel::delete(a::articoli.find(20).filter(a::versione.eq(v2))).execute(db)?;
+assert_eq!(r,1);
+assert_eq!(a::articoli.find(20).count().get_result::&lt;i64&gt;(db)?,0);
+println!(&quot;Diesel OK&quot;);</code></pre>
+    <a href="#diesel.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlx.crud-apri" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Configurare SQLx</b></summary>
+    <section><p>Scegli SQLite, PostgreSQL o MySQL con la configurazione del processo.</p><p>Per SQLite gestisci il percorso Windows separatamente.</p><div class="fonte"><a href="rust/src/sql.rs">rust/src/sql.rs · 4–18</a><button type="button">Copia</button></div>
+      <pre><code>pub async fn apri() -&gt; Ris&lt;AnyConnection&gt; {
+    let motore = leggi(&quot;MOTORE&quot;)?;
+    let url = if motore == &quot;sqlite&quot; {
+        let percorso=leggi(&quot;FILE&quot;)?.replace('\\',&quot;/&quot;).replace('%',&quot;%25&quot;).replace('#',&quot;%23&quot;).replace('?',&quot;%3F&quot;);
+        format!(&quot;sqlite:{percorso}?mode=rw&quot;)
+    } else {
+        let protocollo = if motore==&quot;pg&quot; {&quot;postgres&quot;} else {&quot;mysql&quot;};
+        let mut u = reqwest::Url::parse(&amp;format!(&quot;{}://127.0.0.1&quot;,protocollo))?;
+        u.set_port(Some(leggi(&quot;PORTA&quot;)?.parse()?)).map_err(|_|&quot;Porta non valida&quot;)?;
+        u.set_username(&amp;leggi(&quot;UTENTE&quot;)?).map_err(|_|&quot;Utente non valido&quot;)?;
+        if let Ok(p)=leggi(&quot;PASSWORD&quot;){u.set_password(Some(&amp;p)).map_err(|_|&quot;Password non valida&quot;)?;}
+        u.set_path(&amp;leggi(&quot;DB&quot;)?);
+        u.to_string()
+    };
+    Ok(AnyConnection::connect(&amp;url).await?)</code></pre>
+    <a href="#sqlx.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlx.crud-crea" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Inserire un prodotto con SQLx</b></summary>
+    <section><p>Seleziona i segnaposto compatibili con il driver e lega tutti i valori.</p><p>La query è una costante.</p><div class="fonte"><a href="rust/src/sql.rs">rust/src/sql.rs · 35–39</a><button type="button">Copia</button></div>
+      <pre><code>Op::Crea =&gt; sqlx::query(if my {
+    &quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES(?,?,?,?,?)&quot;
+} else {
+    &quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES($1,$2,$3,$4,$5)&quot;
+}).bind(p.id).bind(&amp;p.nome).bind(p.pezzi).bind(p.centesimi).bind(&amp;p.versione),</code></pre>
+    <a href="#sqlx.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlx.crud-leggi" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Leggere un prodotto con SQLx</b></summary>
+    <section><p>Leggi le righe come tuple tipizzate e costruisci i record del dominio.</p><p>Rilascia la connessione dopo la lettura.</p><div class="fonte"><a href="rust/src/sql.rs">rust/src/sql.rs · 21–29</a><button type="button">Copia</button></div>
+      <pre><code>pub async fn lista() -&gt; Ris&lt;Vec&lt;Articolo&gt;&gt; {
+    let mut db=apri().await?;
+    type Riga=(i32,String,i32,i32,String);
+    let righe=sqlx::query_as::&lt;_,Riga&gt;(&quot;SELECT id,nome,pezzi,centesimi,versione FROM articoli ORDER BY id&quot;)
+        .fetch_all(&amp;mut db).await?;
+    db.close().await?;
+    Ok(righe.into_iter().map(|(id,nome,pezzi,centesimi,versione)|
+        Articolo{id,nome,pezzi,centesimi,versione}).collect())
+}</code></pre>
+    <a href="#sqlx.crud-leggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlx.crud-modifica" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Aggiornare un prodotto con SQLx</b></summary>
+    <section><p>Il programma prova due aggiornamenti con lo stesso token.</p><p>Solo il primo deve modificare il saldo.</p><div class="fonte"><a href="rust/src/esercizio.rs">rust/src/esercizio.rs · 10–13</a><button type="button">Copia</button></div>
+      <pre><code>p.pezzi=3;
+p.versione=v2.clone();
+assert!(sql::scrivi(Op::Modifica,p.clone(),v1.clone()).await?);
+assert!(!sql::scrivi(Op::Modifica,p.clone(),v1).await?);</code></pre>
+    <a href="#sqlx.crud-modifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlx.crud-annulla" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Eseguire il rollback con SQLx</b></summary>
+    <section><p>Passa sempre la stessa transazione all’esecutore.</p><p>Dopo il rollback chiudi e rileggi con una connessione diversa.</p><div class="fonte"><a href="rust/src/esercizio.rs">rust/src/esercizio.rs · 15–21</a><button type="button">Copia</button></div>
+      <pre><code>let mut db=sql::apri().await?;
+let mut tx=db.begin().await?;
+let cmd=sqlx::query(&quot;UPDATE articoli SET pezzi=99 WHERE id=20&quot;);
+assert_eq!(cmd.execute(&amp;mut *tx).await?.rows_affected(),1);
+tx.rollback().await?;
+db.close().await?;
+assert!(sql::lista().await?.iter().any(|r|r.id==20&amp;&amp;r.pezzi==3));</code></pre>
+    <a href="#sqlx.crud-annulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlx.crud-elimina" data-gruppo="orm" data-db="sqlite" data-lingua="Rust">
+    <summary><span>SQLite · Rust</span><b>Eliminare un prodotto con SQLx</b></summary>
+    <section><p>L’esercizio elimina con la versione aggiornata.</p><p>Il controllo finale esclude la presenza del codice 20.</p><div class="fonte"><a href="rust/src/esercizio.rs">rust/src/esercizio.rs · 22–24</a><button type="button">Copia</button></div>
+      <pre><code>assert!(sql::scrivi(Op::Elimina,p,v2).await?);
+assert!(!sql::lista().await?.iter().any(|r|r.id==20));
+println!(&quot;SQLx OK&quot;);</code></pre>
+    <a href="#sqlx.crud-elimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-reparto" data-gruppo="schema" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Separare i reparti dai prodotti</b></summary>
+    <section><p>Assegna un codice stabile al reparto.</p><p>Il vincolo univoco conserva il nome una sola volta e impedisce due reparti uguali.</p><div class="fonte"><a href="schema/01-base.sql">schema/01-base.sql · 2–7</a><button type="button">Copia</button></div>
+      <pre><code>PRAGMA foreign_keys=ON;
+BEGIN IMMEDIATE;
+CREATE TABLE reparti(
+  id INTEGER PRIMARY KEY,
+  nome TEXT NOT NULL UNIQUE
+) STRICT;</code></pre>
+    <a href="#sqlite.crud-reparto">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-relazione" data-gruppo="schema" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Collegare gli articoli al reparto</b></summary>
+    <section><p>La riga conserva il codice del reparto.</p><p>Attiva le chiavi esterne su ogni connessione e verifica l’ordine di creazione delle tabelle.</p><div class="fonte"><a href="schema/01-base.sql">schema/01-base.sql · 8–14</a><button type="button">Copia</button></div>
+      <pre><code>CREATE TABLE articoli(
+  id INTEGER PRIMARY KEY CHECK(id BETWEEN 1 AND 2147483647),
+  nome TEXT NOT NULL CHECK(length(trim(nome)) BETWEEN 1 AND 80),
+  pezzi INTEGER NOT NULL CHECK(pezzi BETWEEN 0 AND 1000000),
+  centesimi INTEGER NOT NULL CHECK(centesimi BETWEEN 0 AND 100000000),
+  reparto_id INTEGER NOT NULL DEFAULT 1 REFERENCES reparti(id)
+) STRICT;</code></pre>
+    <a href="#sqlite.crud-relazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-campione" data-gruppo="schema" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Caricare i dati della versione iniziale</b></summary>
+    <section><p>Inserisci prima i reparti e poi i tre prodotti.</p><p>Il numero di versione appartiene allo schema e viene salvato nella transazione.</p><div class="fonte"><a href="schema/01-base.sql">schema/01-base.sql · 15–18</a><button type="button">Copia</button></div>
+      <pre><code>INSERT INTO reparti VALUES (1,'Varie'),(2,'Carta'),(3,'Scrittura');
+INSERT INTO articoli VALUES (1,'Quaderno',4,250,2),(2,'Penna',2,120,3),(3,'Gomma',0,80,3);
+PRAGMA user_version=1;
+COMMIT;</code></pre>
+    <a href="#sqlite.crud-campione">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-migrazione" data-gruppo="schema" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Aggiungere la versione senza perdere dati</b></summary>
+    <section><p>Aggiungi il token di revisione e valorizza tutte le righe già presenti.</p><p>Il programma genera un token nuovo anche per gli inserimenti successivi.</p><div class="fonte"><a href="schema/02-versioni.sql">schema/02-versioni.sql · 2–5</a><button type="button">Copia</button></div>
+      <pre><code>BEGIN IMMEDIATE;
+ALTER TABLE articoli ADD COLUMN versione TEXT NOT NULL DEFAULT '';
+UPDATE articoli SET versione=lower(hex(randomblob(16)));
+CREATE INDEX ix_articoli_reparto ON articoli(reparto_id,pezzi,id);</code></pre>
+    <a href="#sqlite.crud-migrazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-movimenti" data-gruppo="schema" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Impedire movimenti senza prodotto</b></summary>
+    <section><p>La relazione impedisce di cancellare un articolo con movimenti.</p><p>Il caso di cancellazione HTTP del laboratorio usa un prodotto appena creato senza movimenti.</p><div class="fonte"><a href="schema/02-versioni.sql">schema/02-versioni.sql · 6–12</a><button type="button">Copia</button></div>
+      <pre><code>CREATE TABLE movimenti(
+  id INTEGER PRIMARY KEY,
+  articolo_id INTEGER NOT NULL REFERENCES articoli(id) ON DELETE RESTRICT,
+  delta INTEGER NOT NULL CHECK(delta&lt;&gt;0),
+  causale TEXT NOT NULL
+) STRICT;
+CREATE INDEX ix_movimenti_articolo ON movimenti(articolo_id,id);</code></pre>
+    <a href="#sqlite.crud-movimenti">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-apri" data-gruppo="schema" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Aprire un file esistente in modo esplicito</b></summary>
+    <section><p>Un percorso errato deve produrre un errore.</p><p>La modalità rw impedisce la creazione involontaria di un archivio vuoto.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 11–15</a><button type="button">Copia</button></div>
+      <pre><code>def apri(file, modo=&quot;rw&quot;):
+    uri = Path(file).resolve().as_uri() + &quot;?mode=&quot; + modo
+    db = sqlite3.connect(uri, uri=True, timeout=5)
+    db.execute(&quot;PRAGMA foreign_keys=ON&quot;)
+    return db</code></pre>
+    <a href="#sqlite.crud-apri">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-ordine" data-gruppo="schema" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Applicare una migrazione una sola volta</b></summary>
+    <section><p>Leggi user_version e rifiuta versioni sconosciute.</p><p>Una seconda chiamata sullo schema aggiornato non esegue nuovamente ALTER TABLE.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 18–28</a><button type="button">Copia</button></div>
+      <pre><code>def migra(db):
+    versione = db.execute(&quot;PRAGMA user_version&quot;).fetchone()[0]
+    if versione == 2:
+        return
+    if versione != 1:
+        raise ValueError(&quot;Versione di partenza non supportata&quot;)
+    try:
+        db.executescript((BASE/&quot;schema/02-versioni.sql&quot;).read_text(encoding=&quot;utf8&quot;))
+    except sqlite3.Error:
+        db.rollback()
+        raise</code></pre>
+    <a href="#sqlite.crud-ordine">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-crea" data-gruppo="schema" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Creare un nuovo archivio con WAL</b></summary>
+    <section><p>Richiedi un nome libero e applica i due passaggi in ordine.</p><p>Il controllo finale comprende integrità, relazioni e indice testuale.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 31–37</a><button type="button">Copia</button></div>
+      <pre><code>def crea(file):
+    Path(file).touch(exist_ok=False)
+    with closing(apri(file)) as db:
+        db.execute(&quot;PRAGMA journal_mode=WAL&quot;)
+        db.executescript((BASE/&quot;schema/01-base.sql&quot;).read_text(encoding=&quot;utf8&quot;))
+        migra(db)
+        verifica(db)</code></pre>
+    <a href="#sqlite.crud-crea">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-scarico" data-gruppo="schema" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Registrare uscita e saldo insieme</b></summary>
+    <section><p>Sottrai solo quando la giacenza è sufficiente.</p><p>Scrivi il movimento nella stessa transazione e cambia la versione per invalidare eventuali letture precedenti.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 67–76</a><button type="button">Copia</button></div>
+      <pre><code>def scarica(db, codice, quantita):
+    if type(quantita) is not int or quantita &lt;= 0:
+        raise ValueError(&quot;Richiesta non valida&quot;)
+    with db:
+        cmd = db.execute(&quot;UPDATE articoli SET pezzi=pezzi-?,versione=lower(hex(randomblob(16))) &quot;
+                         &quot;WHERE id=? AND pezzi&gt;=?&quot;, (quantita, codice, quantita))
+        if cmd.rowcount != 1:
+            raise ValueError(&quot;Scorta insufficiente o articolo assente&quot;)
+        db.execute(&quot;INSERT INTO movimenti(articolo_id,delta,causale) VALUES(?,?,'uscita')&quot;,
+                   (codice, -quantita))</code></pre>
+    <a href="#sqlite.crud-scarico">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-fts" data-gruppo="ricerca" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Creare un indice FTS5 su dati esistenti</b></summary>
+    <section><p>Collega rowid al codice dell’articolo.</p><p>Il comando rebuild indicizza anche i prodotti inseriti prima della tabella virtuale.</p><div class="fonte"><a href="schema/02-versioni.sql">schema/02-versioni.sql · 13–15</a><button type="button">Copia</button></div>
+      <pre><code>CREATE VIRTUAL TABLE nomi_fts USING fts5(nome,content='articoli',content_rowid='id',
+  tokenize='unicode61 remove_diacritics 2');
+INSERT INTO nomi_fts(nomi_fts) VALUES('rebuild');</code></pre>
+    <a href="#sqlite.crud-fts">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-sincronizza" data-gruppo="ricerca" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Sincronizzare inserimenti e cancellazioni</b></summary>
+    <section><p>Mantieni l’indice testuale nella stessa transazione della riga.</p><p>Per la cancellazione FTS5 usa il nome precedente.</p><div class="fonte"><a href="schema/02-versioni.sql">schema/02-versioni.sql · 17–22</a><button type="button">Copia</button></div>
+      <pre><code>CREATE TRIGGER nomi_inseriti AFTER INSERT ON articoli BEGIN
+  INSERT INTO nomi_fts(rowid,nome) VALUES(new.id,new.nome);
+END;
+CREATE TRIGGER nomi_eliminati AFTER DELETE ON articoli BEGIN
+  INSERT INTO nomi_fts(nomi_fts,rowid,nome) VALUES('delete',old.id,old.nome);
+END;</code></pre>
+    <a href="#sqlite.crud-sincronizza">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-rinomina" data-gruppo="ricerca" data-db="sqlite" data-lingua="SQL">
+    <summary><span>SQLite · SQL</span><b>Aggiornare FTS5 dopo una rinomina</b></summary>
+    <section><p>Rimuovi i termini del vecchio nome e aggiungi quelli nuovi.</p><p>Il test rinomina Penna blu in Caffè nero e verifica entrambe le ricerche.</p><div class="fonte"><a href="schema/02-versioni.sql">schema/02-versioni.sql · 23–28</a><button type="button">Copia</button></div>
+      <pre><code>CREATE TRIGGER nomi_modificati AFTER UPDATE OF nome ON articoli BEGIN
+  INSERT INTO nomi_fts(nomi_fts,rowid,nome) VALUES('delete',old.id,old.nome);
+  INSERT INTO nomi_fts(rowid,nome) VALUES(new.id,new.nome);
+END;
+PRAGMA user_version=2;
+COMMIT;</code></pre>
+    <a href="#sqlite.crud-rinomina">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-bm25" data-gruppo="ricerca" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Ordinare per rilevanza con BM25</b></summary>
+    <section><p>Ricava termini letterali dal testo e combina i prefissi con AND.</p><p>In FTS5 un valore BM25 più basso si ordina prima. Usa il codice per le parità.</p><div class="fonte"><a href="python/ricerche.py">python/ricerche.py · 41–51</a><button type="button">Copia</button></div>
+      <pre><code>def testo_libero(db, testo, minimo=0, limite=20):
+    parole = re.findall(r&quot;[^\W_]+&quot;, testo[:100])
+    if not parole or not 1 &lt;= limite &lt;= 100:
+        raise ValueError(&quot;Indica parole e limite valido&quot;)
+    espressione = &quot; AND &quot;.join('&quot;' + p + '&quot;*' for p in parole)
+    return db.execute(&quot;&quot;&quot;
+        SELECT a.id, a.nome, bm25(nomi_fts) AS punteggio
+        FROM nomi_fts JOIN articoli a ON a.id=nomi_fts.rowid
+        WHERE nomi_fts MATCH ? AND a.pezzi&gt;=?
+        ORDER BY punteggio, a.id LIMIT ?
+    &quot;&quot;&quot;, (espressione, minimo, limite)).fetchall()</code></pre>
+    <a href="#sqlite.crud-bm25">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-dinamica" data-gruppo="ricerca" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Combinare filtri SQL dinamici</b></summary>
+    <section><p>Accetta l’ordinamento solo da una lista definita dal programma.</p><p>I valori passano tramite parametri e il cursore per codice è ammesso solo con ordinamento coerente.</p><div class="fonte"><a href="python/ricerche.py">python/ricerche.py · 54–66</a><button type="button">Copia</button></div>
+      <pre><code>def dinamica(db, reparto=None, minimo=None, dopo=0, limite=20, ordine=&quot;codice&quot;):
+    ordinamenti = {&quot;codice&quot;:&quot;id&quot;, &quot;prezzo&quot;:&quot;centesimi, id&quot;, &quot;nome&quot;:&quot;nome COLLATE NOCASE, id&quot;}
+    if ordine not in ordinamenti or not 1 &lt;= limite &lt;= 100 or dopo &lt; 0:
+        raise ValueError(&quot;Filtro non ammesso&quot;)
+    if dopo and ordine != &quot;codice&quot;:
+        raise ValueError(&quot;Il cursore numerico richiede ordinamento per codice&quot;)
+    condizioni, valori = [&quot;id &gt; ?&quot;], [dopo]
+    for colonna, dato in [(&quot;reparto_id = ?&quot;, reparto), (&quot;pezzi &gt;= ?&quot;, minimo)]:
+        if dato is not None:
+            condizioni.append(colonna)
+            valori.append(dato)
+    query = &quot;SELECT id,nome FROM articoli WHERE &quot; + &quot; AND &quot;.join(condizioni)
+    return db.execute(query+&quot; ORDER BY &quot;+ordinamenti[ordine]+&quot; LIMIT ?&quot;, [*valori, limite]).fetchall()</code></pre>
+    <a href="#sqlite.crud-dinamica">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-campioni" data-gruppo="ricerca" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Misurare la ricerca con il percentile 95</b></summary>
+    <section><p>Scarta cinque misure di riscaldamento e conserva le successive cinquanta.</p><p>Confronta gli identificativi a ogni esecuzione prima di confrontare i tempi.</p><div class="fonte"><a href="prove/misura.py">prove/misura.py · 14–24</a><button type="button">Copia</button></div>
+      <pre><code>def misura(leggi):
+    tempi=[]
+    for i in range(55):
+        inizio=perf_counter_ns()
+        ids=[r[0] for r in leggi()]
+        ms=(perf_counter_ns()-inizio)/1e6
+        if ids!=list(range(19000,19010)):
+            raise ValueError(&quot;I risultati non coincidono&quot;)
+        if i&gt;=5:
+            tempi.append(ms)
+    return {&quot;mediana&quot;:round(median(tempi),4),&quot;p95&quot;:round(sorted(tempi)[47],4)}</code></pre>
+    <a href="#sqlite.crud-campioni">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-confronto" data-gruppo="ricerca" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Confrontare LIKE, indice e ricerca FTS5</b></summary>
+    <section><p>Usa 20.000 nomi sintetici costituiti da una parola.</p><p>Su più parole il prefisso del campo e quello di un termine non sono equivalenti.</p><div class="fonte"><a href="prove/misura.py">prove/misura.py · 32–43</a><button type="button">Copia</button></div>
+      <pre><code>with db:
+    db.execute(&quot;DELETE FROM articoli&quot;)
+    db.executemany(&quot;INSERT INTO articoli VALUES (?,?,1,100,1,lower(hex(randomblob(16))))&quot;,
+                   [(i,f&quot;Merce{i:05}&quot;) for i in range(1,20001)])
+def prefisso():
+    return db.execute(&quot;SELECT id FROM articoli WHERE nome LIKE ? ORDER BY id&quot;,(&quot;Merce1900%&quot;,))
+senza=misura(prefisso)
+db.execute(&quot;CREATE INDEX ricerca_nome ON articoli(nome COLLATE NOCASE)&quot;)
+db.execute(&quot;ANALYZE&quot;)
+con=misura(prefisso)
+fts=misura(lambda:testo_libero(db,&quot;Merce1900&quot;))
+print(json.dumps({&quot;righe&quot;:20000,&quot;scansione&quot;:senza,&quot;indice&quot;:con,&quot;fts&quot;:fts}))</code></pre>
+    <a href="#sqlite.crud-confronto">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-verifica" data-gruppo="backup" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Controllare database, vincoli e indice</b></summary>
+    <section><p>Esegui i tre controlli su una connessione dedicata.</p><p>L’ultimo comando verifica la coerenza di FTS5 con la tabella originale.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 40–48</a><button type="button">Copia</button></div>
+      <pre><code>def verifica(db):
+    if db.execute(&quot;PRAGMA user_version&quot;).fetchone()[0] != 2:
+        raise ValueError(&quot;Versione inattesa&quot;)
+    if db.execute(&quot;PRAGMA integrity_check&quot;).fetchall() != [(&quot;ok&quot;,)]:
+        raise ValueError(&quot;Integrità non confermata&quot;)
+    if db.execute(&quot;PRAGMA foreign_key_check&quot;).fetchall():
+        raise ValueError(&quot;Relazioni non valide&quot;)
+    db.execute(&quot;INSERT INTO nomi_fts(nomi_fts,rank) VALUES('integrity-check',1)&quot;)
+    db.rollback()</code></pre>
+    <a href="#sqlite.crud-verifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-copia" data-gruppo="backup" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Copiare un database SQLite aperto</b></summary>
+    <section><p>Apri in sola lettura la sorgente e crea una destinazione nuova.</p><p>Mantieni la stessa istantanea durante la lettura di controllo e la copia.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 55–64</a><button type="button">Copia</button></div>
+      <pre><code>def copia(sorgente, destinazione):
+    with closing(apri(sorgente, &quot;ro&quot;)) as origine:
+        Path(destinazione).touch(exist_ok=False)
+        with closing(apri(destinazione)) as nuova:
+            origine.execute(&quot;BEGIN&quot;)
+            riferimento = foto(origine)
+            origine.backup(nuova, pages=64, sleep=0.05)
+            verifica(nuova)
+            if foto(nuova) != riferimento:
+                raise ValueError(&quot;La copia non coincide con la lettura iniziale&quot;)</code></pre>
+    <a href="#sqlite.crud-copia">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-ripristina" data-gruppo="backup" data-db="sqlite" data-lingua="Python">
+    <summary><span>SQLite · Python</span><b>Ripristinare in un nuovo file</b></summary>
+    <section><p>Indica sorgente e destinazione distinte.</p><p>La procedura non sostituisce un file già presente. Dopo il controllo apri la copia da un secondo processo.</p><div class="fonte"><a href="python/manutenzione.py">python/manutenzione.py · 79–93</a><button type="button">Copia</button></div>
+      <pre><code>if __name__ == &quot;__main__&quot;:
+    parser = ArgumentParser()
+    parser.add_argument(&quot;azione&quot;, choices=[&quot;crea&quot;, &quot;verifica&quot;, &quot;copia&quot;, &quot;ripristina&quot;, &quot;migra&quot;])
+    parser.add_argument(&quot;file&quot;, type=Path)
+    parser.add_argument(&quot;destinazione&quot;, type=Path, nargs=&quot;?&quot;)
+    args = parser.parse_args()
+    if args.azione == &quot;crea&quot;:
+        crea(args.file)
+    elif args.azione in (&quot;copia&quot;, &quot;ripristina&quot;):
+        if not args.destinazione:
+            parser.error(&quot;Indica un file di destinazione nuovo&quot;)
+        copia(args.file, args.destinazione)
+    else:
+        with closing(apri(args.file)) as conn:
+            if args.azione == &quot;migra&quot;:</code></pre>
+    <a href="#sqlite.crud-ripristina">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-esporta" data-gruppo="backup" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Esportare gli articoli dei sette motori</b></summary>
+    <section><p>Scrivi una copia logica dei campi comuni.</p><p>Reparti, movimenti, policy e versioni tecniche non sono inclusi.</p><div class="fonte"><a href="python/portabile.py">python/portabile.py · 14–21</a><button type="button">Copia</button></div>
+      <pre><code>def esporta(file):
+    from deposito import esegui
+    righe = sorted(esegui(&quot;lista&quot;), key=lambda p: p[&quot;id&quot;])
+    dati = [{k: p[k] for k in CAMPI} for p in righe]
+    convalida(dati)
+    with Path(file).open(&quot;x&quot;, encoding=&quot;utf8&quot;) as f:
+        json.dump({&quot;formato&quot;: 1, &quot;articoli&quot;: dati}, f, ensure_ascii=False, indent=2)
+    return dati</code></pre>
+    <a href="#sqlite.crud-esporta">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-convalida" data-gruppo="backup" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Rifiutare codici ripetuti nel backup</b></summary>
+    <section><p>Accetta solo la struttura e i tipi previsti.</p><p>Un codice doppio o una quantità negativa interrompe l’importazione prima di creare il file.</p><div class="fonte"><a href="python/portabile.py">python/portabile.py · 24–38</a><button type="button">Copia</button></div>
+      <pre><code>def convalida(righe):
+    if not isinstance(righe, list) or len(righe) &gt; 5000:
+        raise ValueError(&quot;Elenco non valido&quot;)
+    visti = set()
+    for p in righe:
+        if not isinstance(p, dict) or set(p) != set(CAMPI):
+            raise ValueError(&quot;Campi inattesi&quot;)
+        if not isinstance(p[&quot;nome&quot;], str) or not 1 &lt;= len(p[&quot;nome&quot;].strip()) &lt;= 80:
+            raise ValueError(&quot;Nome non valido&quot;)
+        for k, minimo, massimo in [(&quot;id&quot;,1,2147483647),(&quot;pezzi&quot;,0,1000000),(&quot;centesimi&quot;,0,100000000)]:
+            if type(p[k]) is not int or not minimo &lt;= p[k] &lt;= massimo:
+                raise ValueError(k)
+        if p[&quot;id&quot;] in visti:
+            raise ValueError(&quot;Codice duplicato&quot;)
+        visti.add(p[&quot;id&quot;])</code></pre>
+    <a href="#sqlite.crud-convalida">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-formato" data-gruppo="backup" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Verificare il formato prima di importare</b></summary>
+    <section><p>Controlla peso del file e versione del formato.</p><p>La versione dello scambio è indipendente dallo schema SQLite e dai token delle righe.</p><div class="fonte"><a href="python/portabile.py">python/portabile.py · 41–48</a><button type="button">Copia</button></div>
+      <pre><code>def importa(file, destinazione):
+    if Path(file).stat().st_size &gt; 8_000_000:
+        raise ValueError(&quot;File troppo grande&quot;)
+    dati = json.loads(Path(file).read_text(encoding=&quot;utf8&quot;))
+    if not isinstance(dati, dict) or type(dati.get(&quot;formato&quot;)) is not int or dati[&quot;formato&quot;] != 1:
+        raise ValueError(&quot;Versione sconosciuta&quot;)
+    righe = dati.get(&quot;articoli&quot;)
+    convalida(righe)</code></pre>
+    <a href="#sqlite.crud-formato">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-importa" data-gruppo="backup" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Ricaricare e confrontare ogni riga</b></summary>
+    <section><p>Crea una destinazione nuova, sostituisci solo il suo campione e genera versioni nuove.</p><p>Verifica le quattro colonne di ciascun articolo dopo la scrittura.</p><div class="fonte"><a href="python/portabile.py">python/portabile.py · 49–59</a><button type="button">Copia</button></div>
+      <pre><code>crea(destinazione)
+with closing(apri(destinazione)) as db:
+    with db:
+        db.execute(&quot;DELETE FROM articoli&quot;)
+        db.executemany(&quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES(?,?,?,?,?)&quot;,
+                       [(*(p[k] for k in CAMPI), uuid4().hex) for p in righe])
+    verifica(db)
+    lette = db.execute(&quot;SELECT id,nome,pezzi,centesimi FROM articoli ORDER BY id&quot;).fetchall()
+    if lette != sorted(tuple(p[k] for k in CAMPI) for p in righe):
+        raise ValueError(&quot;Il ripristino non coincide con la copia&quot;)
+return len(righe)</code></pre>
+    <a href="#sqlite.crud-importa">Collegamento alla scheda</a></section>
+  </details>
+<details id="sqlite.crud-atteso" data-gruppo="backup" data-db="dbcodice" data-lingua="Python">
+    <summary><span>Multimotore · Python</span><b>Controllare il valore dopo il recupero</b></summary>
+    <section><p>Prova lo scambio su una cartella temporanea.</p><p>Verifica tre articoli e il totale di 12,40 euro.</p><div class="fonte"><a href="python/portabile.py">python/portabile.py · 63–71</a><button type="button">Copia</button></div>
+      <pre><code>if sys.argv[1:] == [&quot;prova&quot;]:
+    with tempfile.TemporaryDirectory() as cartella:
+        file = Path(cartella)/&quot;prodotti.json&quot;
+        righe = esporta(file)
+        if importa(file, Path(cartella)/&quot;riletto.sqlite&quot;) != 3:
+            raise ValueError(&quot;Controllare il campione&quot;)
+        if sum(p[&quot;pezzi&quot;]*p[&quot;centesimi&quot;] for p in righe) != 1240:
+            raise ValueError(&quot;Totale inatteso&quot;)
+        print(&quot;Ripristino 1240 OK&quot;)</code></pre>
+    <a href="#sqlite.crud-atteso">Collegamento alla scheda</a></section>
+  </details>
+<details id="pg.crud-dump" data-gruppo="backup" data-db="pg" data-lingua="Python">
+    <summary><span>PostgreSQL · Python</span><b>Esportare e ripristinare con pg_dump</b></summary>
+    <section><p>Produci un archivio custom della tabella articoli.</p><p>createdb crea una destinazione separata e pg_restore interrompe l’importazione al primo errore.</p><div class="fonte"><a href="python/copie_server.py">python/copie_server.py · 23–30</a><button type="button">Copia</button></div>
+      <pre><code>def postgres(file, nuova):
+    opzioni = [&quot;-h&quot;,&quot;127.0.0.1&quot;,&quot;-p&quot;,env[&quot;ATLANTE_PORTA&quot;],&quot;-U&quot;,env[&quot;ATLANTE_UTENTE&quot;],&quot;-w&quot;]
+    accesso = {&quot;PGPASSWORD&quot;: env.get(&quot;ATLANTE_PASSWORD&quot;,&quot;&quot;)}
+    comando([&quot;pg_dump&quot;, *opzioni, &quot;-Fc&quot;,&quot;--no-owner&quot;,&quot;-t&quot;,&quot;public.articoli&quot;,&quot;-f&quot;,str(file),origine], accesso)
+    comando([&quot;createdb&quot;, *opzioni, nuova], accesso)
+    comando([&quot;pg_restore&quot;, *opzioni, &quot;--exit-on-error&quot;,&quot;--no-owner&quot;,&quot;--no-acl&quot;,
+             &quot;--single-transaction&quot;,&quot;-d&quot;,nuova,str(file)], accesso)
+    env[&quot;ATLANTE_DB&quot;] = nuova</code></pre>
+    <a href="#pg.crud-dump">Collegamento alla scheda</a></section>
+  </details>
+<details id="pg.crud-processo" data-gruppo="backup" data-db="pg" data-lingua="Python">
+    <summary><span>PostgreSQL · Python</span><b>Avviare i programmi senza shell</b></summary>
+    <section><p>Passa il comando come elenco di argomenti e controlla il codice di uscita.</p><p>Il test locale usa una connessione effimera e non conserva credenziali nel dump.</p><div class="fonte"><a href="python/copie_server.py">python/copie_server.py · 16–20</a><button type="button">Copia</button></div>
+      <pre><code>def comando(args, variabili, contenuto=None):
+    ambiente = {k: v for k,v in os.environ.items()
+                if k.upper() in (&quot;PATH&quot;,&quot;SYSTEMROOT&quot;,&quot;TEMP&quot;,&quot;TMP&quot;,&quot;WINDIR&quot;)}
+    subprocess.run(args, input=contenuto, env={**ambiente,**variabili},
+                   check=True, timeout=60, capture_output=True)</code></pre>
+    <a href="#pg.crud-processo">Collegamento alla scheda</a></section>
+  </details>
+<details id="pg.crud-verifica" data-gruppo="backup" data-db="pg" data-lingua="Python">
+    <summary><span>PostgreSQL · Python</span><b>Confrontare i dati dopo pg_restore</b></summary>
+    <section><p>Ordina le righe per identificativo e confronta anche la versione.</p><p>In presenza di scritture concorrenti serve una strategia coerente per il riferimento.</p><div class="fonte"><a href="python/copie_server.py">python/copie_server.py · 73–83</a><button type="button">Copia</button></div>
+      <pre><code>args.cartella.mkdir(exist_ok=False)
+prima = righe(&quot;articoli&quot;)
+if motore == &quot;pg&quot;:
+    postgres(args.cartella/&quot;articoli.dump&quot;,args.destinazione)
+    risultato = righe(&quot;articoli&quot;)
+else:
+    mysql(args.cartella/&quot;articoli.sql&quot;,args.destinazione)
+    risultato = righe(&quot;articoli&quot;)
+if prima != risultato:
+    raise ValueError(&quot;Ripristino diverso dalla sorgente&quot;)
+print(&quot;Copia verificata&quot;,len(risultato))</code></pre>
+    <a href="#pg.crud-verifica">Collegamento alla scheda</a></section>
+  </details>
+<details id="mysql.crud-accesso" data-gruppo="backup" data-db="mysql" data-lingua="Python">
+    <summary><span>MySQL · Python</span><b>Passare i parametri a mysqldump</b></summary>
+    <section><p>Il client di prova usa un file temporaneo per la password.</p><p>In un ambiente condiviso limita i permessi della cartella e usa la gestione credenziali del servizio.</p><div class="fonte"><a href="python/copie_server.py">python/copie_server.py · 33–44</a><button type="button">Copia</button></div>
+      <pre><code>def mysql(file, nuova):
+    # Il client legge la password da un file temporaneo, mai dalla riga di comando.
+    import tempfile
+    password = env[&quot;ATLANTE_PASSWORD&quot;]
+    if any(c in password for c in &quot;\r\n&quot;):
+        raise ValueError(&quot;Credenziale non valida per il file di configurazione&quot;)
+    with tempfile.TemporaryDirectory() as cartella:
+        config = Path(cartella)/&quot;client.cnf&quot;
+        sicura = password.replace(&quot;\\&quot;,&quot;\\\\&quot;).replace('&quot;','\\&quot;')
+        config.write_text('[client]\npassword=&quot;'+sicura+'&quot;\n', encoding=&quot;utf8&quot;)
+        opzioni = [&quot;--defaults-file=&quot;+str(config),&quot;-h127.0.0.1&quot;,&quot;-P&quot;+env[&quot;ATLANTE_PORTA&quot;],
+                   &quot;-u&quot;+env[&quot;ATLANTE_UTENTE&quot;],&quot;--default-character-set=utf8mb4&quot;]</code></pre>
+    <a href="#mysql.crud-accesso">Collegamento alla scheda</a></section>
+  </details>
+<details id="mysql.crud-dump" data-gruppo="backup" data-db="mysql" data-lingua="Python">
+    <summary><span>MySQL · Python</span><b>Ripristinare una tabella con mysqldump</b></summary>
+    <section><p>Crea il dump della tabella InnoDB senza istruzioni DROP.</p><p>Importa in un altro database vuoto e controlla l’uscita del client.</p><div class="fonte"><a href="python/copie_server.py">python/copie_server.py · 45–50</a><button type="button">Copia</button></div>
+      <pre><code>comando([&quot;mysqldump&quot;, *opzioni, &quot;--single-transaction&quot;,&quot;--no-tablespaces&quot;,
+         &quot;--skip-triggers&quot;,&quot;--skip-add-drop-table&quot;,&quot;--set-gtid-purged=OFF&quot;,
+         &quot;--result-file=&quot;+str(file),origine,&quot;articoli&quot;], {})
+# Importa il dump originale in un database di prova predisposto e vuoto.
+comando([&quot;mysql&quot;, *opzioni,nuova], {}, file.read_bytes())
+env[&quot;ATLANTE_DB&quot;] = nuova</code></pre>
+    <a href="#mysql.crud-dump">Collegamento alla scheda</a></section>
+  </details>
+<details id="mysql.crud-destinazione" data-gruppo="backup" data-db="mysql" data-lingua="Python">
+    <summary><span>MySQL · Python</span><b>Evitare il ripristino su un archivio usato</b></summary>
+    <section><p>Limita i nomi delle destinazioni e verifica l’assenza di tabelle.</p><p>La connessione alla sorgente viene ripristinata prima dell’esportazione.</p><div class="fonte"><a href="python/copie_server.py">python/copie_server.py · 64–72</a><button type="button">Copia</button></div>
+      <pre><code>if not re.fullmatch(&quot;lab_[a-z0-9_]{1,30}&quot;, args.destinazione) or motore not in (&quot;pg&quot;,&quot;mysql&quot;):
+    raise ValueError(&quot;Usa pg o mysql e una destinazione nuova lab_...&quot;)
+if motore == &quot;mysql&quot;:
+    env[&quot;ATLANTE_DB&quot;] = args.destinazione
+    with connessione(motore) as db, closing(db.cursor()) as c:
+        c.execute(&quot;SHOW TABLES&quot;)
+        if c.fetchall():
+            raise ValueError(&quot;Scegli una destinazione vuota&quot;)
+    env[&quot;ATLANTE_DB&quot;] = origine</code></pre>
+    <a href="#mysql.crud-destinazione">Collegamento alla scheda</a></section>
+  </details>
+<details id="supabase.crud-ruoli" data-gruppo="schema" data-db="supabase" data-lingua="SQL">
+    <summary><span>Supabase · SQL</span><b>Separare ruolo di accesso e ruolo dati</b></summary>
+    <section><p>Il processo PostgREST dispone di un ruolo di accesso dedicato.</p><p>Il ruolo applicativo si attiva con la sessione sintetica del test.</p><div class="fonte"><a href="schema/postgrest.sql">schema/postgrest.sql · 2–7</a><button type="button">Copia</button></div>
+      <pre><code>begin;
+create role utente_atlante nologin;
+create role accesso_atlante login noinherit;
+grant utente_atlante to accesso_atlante;
+create schema magazzino;
+grant usage on schema magazzino to utente_atlante;</code></pre>
+    <a href="#supabase.crud-ruoli">Collegamento alla scheda</a></section>
+  </details>
+<details id="supabase.crud-proprietario" data-gruppo="schema" data-db="supabase" data-lingua="SQL">
+    <summary><span>Supabase · SQL</span><b>Distinguere codici uguali tra utenti</b></summary>
+    <section><p>Combina codice e proprietario nella chiave.</p><p>Il proprietario predefinito proviene dal soggetto del token verificato dalla Data API.</p><div class="fonte"><a href="schema/postgrest.sql">schema/postgrest.sql · 9–17</a><button type="button">Copia</button></div>
+      <pre><code>create table magazzino.articoli(
+  proprietario uuid not null default ((current_setting('request.jwt.claims',true)::jsonb-&gt;&gt;'sub')::uuid),
+  id integer not null check(id&gt;0),
+  nome varchar(80) not null,
+  pezzi integer not null check(pezzi between 0 and 1000000),
+  centesimi integer not null check(centesimi between 0 and 100000000),
+  versione varchar(32) not null,
+  primary key(proprietario,id)
+);</code></pre>
+    <a href="#supabase.crud-proprietario">Collegamento alla scheda</a></section>
+  </details>
+<details id="supabase.crud-policy" data-gruppo="schema" data-db="supabase" data-lingua="SQL">
+    <summary><span>Supabase · SQL</span><b>Applicare RLS anche agli aggiornamenti</b></summary>
+    <section><p>La regola filtra le righe e limita il proprietario dopo la scrittura.</p><p>Il collaudo usa due identità sintetiche e controlla anche il rifiuto della chiamata anonima.</p><div class="fonte"><a href="schema/postgrest.sql">schema/postgrest.sql · 19–25</a><button type="button">Copia</button></div>
+      <pre><code>alter table magazzino.articoli enable row level security;
+revoke all on magazzino.articoli from public;
+grant select,insert,update,delete on magazzino.articoli to utente_atlante;
+create policy solo_proprietario on magazzino.articoli
+for all to utente_atlante
+using (proprietario=(select (current_setting('request.jwt.claims',true)::jsonb-&gt;&gt;'sub')::uuid))
+with check (proprietario=(select (current_setting('request.jwt.claims',true)::jsonb-&gt;&gt;'sub')::uuid));</code></pre>
+    <a href="#supabase.crud-policy">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-jscrea" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Creare e rileggere da JavaScript</b></summary>
+    <section><p>Apri il file di prova e usa i segnaposto della INSERT.</p><p>Il controllo successivo legge il nome per ID.</p><div class="fonte"><a href="orm/javascript.mjs">orm/javascript.mjs · 5–13</a><button type="button">Copia</button></div>
+      <pre><code>const db=new DatabaseSync(process.env.ATLANTE_FILE)
+const token=()=&gt;randomUUID().replaceAll('-','')
+try {
+  db.exec('PRAGMA foreign_keys=ON')
+  const prima=token(),dopo=token()
+  const crea=db.prepare('INSERT INTO articoli(id,nome,pezzi,centesimi,reparto_id,versione) VALUES(?,?,?,?,?,?)')
+  crea.run(20,'Agenda',1,125,2,prima)
+  const leggi=db.prepare('SELECT * FROM articoli WHERE id=?')
+  assert.equal(leggi.get(20).nome,'Agenda')</code></pre>
+    <a href="#dbcodice.crud-jscrea">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-jscambia" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Gestire una versione superata da Node</b></summary>
+    <section><p>La prima modifica restituisce uno.</p><p>Ripetendo il comando con la stessa versione il conteggio scende a zero.</p><div class="fonte"><a href="orm/javascript.mjs">orm/javascript.mjs · 14–16</a><button type="button">Copia</button></div>
+      <pre><code>const cambia=db.prepare('UPDATE articoli SET pezzi=?,versione=? WHERE id=? AND versione=?')
+assert.equal(cambia.run(3,dopo,20,prima).changes,1)
+assert.equal(cambia.run(8,token(),20,prima).changes,0)</code></pre>
+    <a href="#dbcodice.crud-jscambia">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-jsannulla" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Annullare il lotto dopo un duplicato</b></summary>
+    <section><p>Provoca un conflitto nella seconda istruzione.</p><p>Verifica che il primo aggiornamento sia annullato e che il prodotto conservi tre pezzi.</p><div class="fonte"><a href="orm/javascript.mjs">orm/javascript.mjs · 18–28</a><button type="button">Copia</button></div>
+      <pre><code>db.exec('BEGIN IMMEDIATE')
+try {
+  cambia.run(99,token(),20,dopo)
+  crea.run(20,'Duplicato',1,100,1,token())
+  db.exec('COMMIT')
+  assert.fail('Duplicato non respinto')
+}catch(e){
+  if(db.isTransaction)db.exec('ROLLBACK')
+  assert.equal(e.errcode,1555)
+}
+assert.equal(leggi.get(20).pezzi,3)</code></pre>
+    <a href="#dbcodice.crud-jsannulla">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-jselimina" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Eliminare e chiudere il file SQLite</b></summary>
+    <section><p>Eliminare e chiudere il file SQLite.</p><p>Elimina la versione aggiornata, verifica la lettura senza risultato e chiudi il file nel blocco finally.</p><div class="fonte"><a href="orm/javascript.mjs">orm/javascript.mjs · 29–33</a><button type="button">Copia</button></div>
+      <pre><code>  const elimina=db.prepare('DELETE FROM articoli WHERE id=? AND versione=?')
+  assert.equal(elimina.run(20,dopo).changes,1)
+  assert.equal(leggi.get(20),undefined)
+  console.log('JavaScript OK')
+} finally { db.close() }</code></pre>
+    <a href="#dbcodice.crud-jselimina">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-tsleggi" data-gruppo="client" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Leggere un record tipizzato in TypeScript</b></summary>
+    <section><p>Adatta il risultato del driver a un oggetto semplice.</p><p>Il test confronta tutti i campi della riga appena creata.</p><div class="fonte"><a href="node/crud.ts">node/crud.ts · 6–14</a><button type="button">Copia</button></div>
+      <pre><code>const token=()=&gt;randomUUID().replaceAll('-','')
+const p:Articolo={id:20,nome:'Agenda',pezzi:1,centesimi:125,versione:token()}
+async function leggi(){
+  const righe=await esegui('lista') as Articolo[]
+  const riga=righe.find(r=&gt;r.id===p.id)
+  return riga?{...riga}:undefined
+}
+assert.equal(await esegui('crea',p),true)
+assert.deepEqual(await leggi(),p)</code></pre>
+    <a href="#dbcodice.crud-tsleggi">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-tsscrivi" data-gruppo="client" data-db="dbcodice" data-lingua="TypeScript">
+    <summary><span>Multimotore · TypeScript</span><b>Verificare scritture TypeScript su sette motori</b></summary>
+    <section><p>Il client riusa gli adattatori JavaScript del backend Node.</p><p>La seconda modifica con il token scaduto deve restituire false.</p><div class="fonte"><a href="node/crud.ts">node/crud.ts · 15–20</a><button type="button">Copia</button></div>
+      <pre><code>const nuovo:Articolo={...p,pezzi:3,versione:token()}
+assert.equal(await esegui('modifica',nuovo,p.versione),true)
+assert.equal(await esegui('modifica',nuovo,p.versione),false)
+assert.deepEqual(await leggi(),nuovo)
+assert.equal(await esegui('elimina',nuovo,nuovo.versione),true)
+assert.equal(await leggi(),undefined)</code></pre>
+    <a href="#dbcodice.crud-tsscrivi">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-qtparametri" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Associare parametri in Qt SQL</b></summary>
+    <section><p>Prepara il comando e associa i valori nello stesso ordine dei segnaposto.</p><p>Verifica errori e numero di righe interessate.</p><div class="fonte"><a href="cpp/archivio.cpp">cpp/archivio.cpp · 9–15</a><button type="button">Copia</button></div>
+      <pre><code>static int scrivi(QSqlDatabase&amp; db,const QString&amp; sql,const QVariantList&amp; valori) {
+    QSqlQuery q(db);
+    controlla(q.prepare(sql));
+    for(const auto&amp; v:valori)q.addBindValue(v);
+    controlla(q.exec());
+    return q.numRowsAffected();
+}</code></pre>
+    <a href="#dbcodice.crud-qtparametri">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-qtcrea" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Creare e modificare con Qt SQL</b></summary>
+    <section><p>Il client C++ genera due token diversi.</p><p>La seconda modifica basata sulla vecchia versione deve lasciare la riga invariata.</p><div class="fonte"><a href="cpp/archivio.cpp">cpp/archivio.cpp · 25–34</a><button type="button">Copia</button></div>
+      <pre><code>void prova(QSqlDatabase&amp; db) {
+    const auto v1=QUuid::createUuid().toRfc4122().toHex();
+    const auto v2=QUuid::createUuid().toRfc4122().toHex();
+    const auto prima=QString::fromLatin1(v1),dopo=QString::fromLatin1(v2);
+    controlla(scrivi(db,&quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES(?,?,?,?,?)&quot;,
+                      {20,&quot;Agenda&quot;,1,125,prima})==1);
+    controlla(saldo(db,20)==1);
+    const QString query=&quot;UPDATE articoli SET pezzi=?,versione=? WHERE id=? AND versione=?&quot;;
+    controlla(scrivi(db,query,{3,dopo,20,prima})==1);
+    controlla(scrivi(db,query,{8,dopo,20,prima})==0);</code></pre>
+    <a href="#dbcodice.crud-qtcrea">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-qtrollback" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Annullare una modifica con Qt SQL</b></summary>
+    <section><p>Cambia il saldo dentro la transazione, annulla e rileggi.</p><p>Il test usa SQLite, PostgreSQL, MySQL e SQL Server.</p><div class="fonte"><a href="cpp/archivio.cpp">cpp/archivio.cpp · 36–47</a><button type="button">Copia</button></div>
+      <pre><code>controlla(db.transaction());
+try {
+    controlla(scrivi(db,query,{99,prima,20,dopo})==1);
+    controlla(saldo(db,20)==99);
+} catch (...) {
+    db.rollback();
+    throw;
+}
+controlla(db.rollback());
+controlla(saldo(db,20)==3);
+controlla(scrivi(db,&quot;DELETE FROM articoli WHERE id=? AND versione=?&quot;,{20,dopo})==1);
+controlla(saldo(db,20)==-1);</code></pre>
+    <a href="#dbcodice.crud-qtrollback">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-qtclient" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Inviare la versione con Qt Network</b></summary>
+    <section><p>Invia la chiave temporanea e la versione sul client da terminale.</p><p>In una finestra usa invece il segnale finished senza un ciclo di attesa annidato.</p><div class="fonte"><a href="cpp/http.cpp">cpp/http.cpp · 10–24</a><button type="button">Copia</button></div>
+      <pre><code>static Esito invia(QNetworkAccessManager&amp; rete,QByteArray verbo,QString path,int atteso,
+                   QJsonObject corpo={},QByteArray versione={}) {
+    const auto porta=qEnvironmentVariable(&quot;ATLANTE_HTTP&quot;).toUShort();
+    QNetworkRequest r(QUrl(QString(&quot;http://127.0.0.1:%1/articoli&quot;).arg(porta)+path));
+    r.setAttribute(QNetworkRequest::RedirectPolicyAttribute,QNetworkRequest::ManualRedirectPolicy);
+    r.setRawHeader(&quot;X-Laboratorio&quot;,qgetenv(&quot;ATLANTE_API_KEY&quot;));
+    if(!versione.isEmpty())r.setRawHeader(&quot;If-Match&quot;,versione);
+    r.setHeader(QNetworkRequest::ContentTypeHeader,&quot;application/json&quot;);
+    r.setTransferTimeout(5000);
+    QEventLoop attesa;
+    const auto dati=corpo.isEmpty()?QByteArray{}:QJsonDocument(corpo).toJson();
+    auto* reply=rete.sendCustomRequest(r,verbo,dati);
+    QObject::connect(reply,&amp;QNetworkReply::finished,&amp;attesa,&amp;QEventLoop::quit);
+    QTimer::singleShot(10000,&amp;attesa,&amp;QEventLoop::quit);
+    attesa.exec();</code></pre>
+    <a href="#dbcodice.crud-qtclient">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-qthttp" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Provare il CRUD da C++ tramite HTTP</b></summary>
+    <section><p>Il client contatta FastAPI sui sette motori.</p><p>Prima di eliminare verifica che il token precedente sia rifiutato.</p><div class="fonte"><a href="cpp/http.cpp">cpp/http.cpp · 67–79</a><button type="button">Copia</button></div>
+      <pre><code>void provaHttp(){
+    QNetworkAccessManager rete;
+    QJsonObject p{{&quot;id&quot;,20},{&quot;nome&quot;,&quot;Agenda&quot;},{&quot;pezzi&quot;,1},{&quot;centesimi&quot;,125}};
+    const auto creato=invia(rete,&quot;POST&quot;,&quot;&quot;,201,p);
+    const auto iniziale=invia(rete,&quot;GET&quot;,&quot;/20&quot;,200);
+    if(iniziale.versione!=creato.versione||iniziale.dati[&quot;nome&quot;]!=&quot;Agenda&quot;)
+        throw std::runtime_error(&quot;Lettura diversa&quot;);
+    p[&quot;pezzi&quot;]=3;
+    const auto aggiornato=invia(rete,&quot;PUT&quot;,&quot;/20&quot;,200,p,creato.versione);
+    invia(rete,&quot;DELETE&quot;,&quot;/20&quot;,412,{},creato.versione);
+    invia(rete,&quot;DELETE&quot;,&quot;/20&quot;,204,{},aggiornato.versione);
+    invia(rete,&quot;GET&quot;,&quot;/20&quot;,404);
+}</code></pre>
+    <a href="#dbcodice.crud-qthttp">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-qtsupa" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Aggiornare dalla Data API con C++</b></summary>
+    <section><p>Aggiungi ID e versione alla query.</p><p>Controlla che la cancellazione superata non restituisca righe e che quella corrente rimuova il record.</p><div class="fonte"><a href="cpp/http.cpp">cpp/http.cpp · 52–65</a><button type="button">Copia</button></div>
+      <pre><code>void provaDataApi(){
+    QNetworkAccessManager rete;
+    const QString v1=QString(32,'1'),v2=QString(32,'2');
+    const QString filtro=&quot;?id=eq.20&amp;versione=eq.&quot;;
+    QJsonObject p{{&quot;id&quot;,20},{&quot;nome&quot;,&quot;Agenda&quot;},{&quot;pezzi&quot;,1},{&quot;centesimi&quot;,125},{&quot;versione&quot;,v1}};
+    const auto creato=dati(rete,&quot;POST&quot;,&quot;&quot;,p);
+    if(creato.size()!=1||dati(rete,&quot;GET&quot;,&quot;?id=eq.20&quot;).first().toObject()[&quot;nome&quot;]!=&quot;Agenda&quot;)
+        throw std::runtime_error(&quot;Creazione non verificata&quot;);
+    const auto modifica=dati(rete,&quot;PATCH&quot;,filtro+v1,{{&quot;pezzi&quot;,3},{&quot;versione&quot;,v2}});
+    if(modifica.first().toObject()[&quot;pezzi&quot;].toInt()!=3||!dati(rete,&quot;DELETE&quot;,filtro+v1).isEmpty())
+        throw std::runtime_error(&quot;Controllo della versione fallito&quot;);
+    if(dati(rete,&quot;DELETE&quot;,filtro+v2).size()!=1||!dati(rete,&quot;GET&quot;,&quot;?id=eq.20&quot;).isEmpty())
+        throw std::runtime_error(&quot;Eliminazione non verificata&quot;);
+}</code></pre>
+    <a href="#dbcodice.crud-qtsupa">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-cppredis" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Aggiornare un hash Redis con hiredis</b></summary>
+    <section><p>Crea una chiave assente, leggila e confronta il token nello script Lua.</p><p>Le due versioni costanti appartengono solo alla prova isolata.</p><div class="fonte"><a href="cpp/documenti.cpp">cpp/documenti.cpp · 33–47</a><button type="button">Copia</button></div>
+      <pre><code>const char* nuovo=R&quot;({&quot;id&quot;:20,&quot;nome&quot;:&quot;Agenda&quot;,&quot;pezzi&quot;:1,&quot;centesimi&quot;:125,&quot;versione&quot;:&quot;11111111111111111111111111111111&quot;})&quot;;
+verifica(invia(&quot;HSETNX inventario:v2 20 %s&quot;,nuovo)-&gt;integer==1);
+auto r=invia(&quot;HGET inventario:v2 20&quot;);
+verifica(r-&gt;type==REDIS_REPLY_STRING &amp;&amp; std::string(r-&gt;str,r-&gt;len)==nuovo);
+const char* script=R&quot;(
+  local p=cjson.decode(redis.call('HGET',KEYS[1],ARGV[1]))
+  if p.versione~=ARGV[2] then return 0 end
+  if ARGV[3]=='elimina' then return redis.call('HDEL',KEYS[1],ARGV[1]) end
+  p.pezzi=3; p.versione=ARGV[3]
+  redis.call('HSET',KEYS[1],ARGV[1],cjson.encode(p)); return 1
+)&quot;;
+verifica(invia(&quot;EVAL %s 1 inventario:v2 20 %s %s&quot;,script,prima,dopo)-&gt;integer==1);
+verifica(invia(&quot;EVAL %s 1 inventario:v2 20 %s elimina&quot;,script,prima)-&gt;integer==0);
+verifica(invia(&quot;EVAL %s 1 inventario:v2 20 %s elimina&quot;,script,dopo)-&gt;integer==1);
+verifica(invia(&quot;HEXISTS inventario:v2 20&quot;)-&gt;integer==0);</code></pre>
+    <a href="#dbcodice.crud-cppredis">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-cppmongo" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Creare e trovare un documento BSON</b></summary>
+    <section><p>Creare e trovare un documento BSON.</p><p>Inserisci il prodotto con identificativo numerico e controlla che il filtro sulla versione identifichi un documento.</p><div class="fonte"><a href="cpp/documenti.cpp">cpp/documenti.cpp · 72–84</a><button type="button">Copia</button></div>
+      <pre><code>Documento nuovo,vecchio,attuale,aggiornamento,campi;
+BSON_APPEND_INT32(&amp;nuovo.b,&quot;_id&quot;,20);
+BSON_APPEND_INT32(&amp;nuovo.b,&quot;id&quot;,20);
+BSON_APPEND_UTF8(&amp;nuovo.b,&quot;nome&quot;,&quot;Agenda&quot;);
+BSON_APPEND_INT32(&amp;nuovo.b,&quot;pezzi&quot;,1);
+BSON_APPEND_INT32(&amp;nuovo.b,&quot;centesimi&quot;,125);
+BSON_APPEND_UTF8(&amp;nuovo.b,&quot;versione&quot;,prima);
+bson_error_t err{};
+verifica(mongoc_collection_insert_one(c.get(),&amp;nuovo.b,nullptr,nullptr,&amp;err));
+
+BSON_APPEND_INT32(&amp;vecchio.b,&quot;_id&quot;,20);
+BSON_APPEND_UTF8(&amp;vecchio.b,&quot;versione&quot;,prima);
+verifica(mongoc_collection_count_documents(c.get(),&amp;vecchio.b,nullptr,nullptr,nullptr,&amp;err)==1);</code></pre>
+    <a href="#dbcodice.crud-cppmongo">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-cppmongocambia" data-gruppo="client" data-db="dbcodice" data-lingua="C++">
+    <summary><span>Multimotore · C++</span><b>Aggiornare il documento e verificare il conteggio</b></summary>
+    <section><p>Leggi i contatori del driver MongoDB.</p><p>La cancellazione con la versione iniziale deve lasciare invariato il documento aggiornato.</p><div class="fonte"><a href="cpp/documenti.cpp">cpp/documenti.cpp · 85–98</a><button type="button">Copia</button></div>
+      <pre><code>BSON_APPEND_INT32(&amp;campi.b,&quot;pezzi&quot;,3);
+BSON_APPEND_UTF8(&amp;campi.b,&quot;versione&quot;,dopo);
+BSON_APPEND_DOCUMENT(&amp;aggiornamento.b,&quot;$set&quot;,&amp;campi.b);
+bson_t risposta;
+verifica(mongoc_collection_update_one(c.get(),&amp;vecchio.b,&amp;aggiornamento.b,nullptr,&amp;risposta,&amp;err));
+verifica(conteggio(&amp;risposta,&quot;modifiedCount&quot;)==1);
+bson_destroy(&amp;risposta);
+
+verifica(mongoc_collection_delete_one(c.get(),&amp;vecchio.b,nullptr,&amp;risposta,&amp;err));
+verifica(conteggio(&amp;risposta,&quot;deletedCount&quot;)==0);
+bson_destroy(&amp;risposta);
+BSON_APPEND_INT32(&amp;attuale.b,&quot;_id&quot;,20);
+BSON_APPEND_UTF8(&amp;attuale.b,&quot;versione&quot;,dopo);
+verifica(mongoc_collection_delete_one(c.get(),&amp;attuale.b,nullptr,&amp;risposta,&amp;err));</code></pre>
+    <a href="#dbcodice.crud-cppmongocambia">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-client" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Preparare il client del contratto HTTP</b></summary>
+    <section><p>Contatta esclusivamente il server locale e limita il tempo di attesa.</p><p>Le risposte devono impedire il riuso da una cache.</p><div class="fonte"><a href="prove/contratto.mjs">prove/contratto.mjs · 3–15</a><button type="button">Copia</button></div>
+      <pre><code>export function client(base,chiave,riscontri){
+  if(!/^http:\/\/127\.0\.0\.1:\d+$/.test(base))throw Error('Solo loopback')
+  return async (metodo,percorso,stato,body,etag,accesso=true)=&gt;{
+    const headers={}
+    if(accesso)headers['X-Laboratorio']=chiave
+    if(body)headers['Content-Type']='application/json'
+    if(etag)headers['If-Match']=etag
+    const r=await fetch(base+percorso,{method:metodo,headers,body:JSON.stringify(body),
+      redirect:'error',signal:AbortSignal.timeout(15000)})
+    const testo=await r.text()
+    assert.equal(r.headers.get('cache-control'),'no-store',percorso)
+    if(stato)assert.equal(r.status,stato,metodo+' '+percorso+' atteso '+stato+' ricevuto '+r.status)
+    const p=r.ok&amp;&amp;testo?JSON.parse(testo):null</code></pre>
+    <a href="#dbcodice.crud-client">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-dati" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Provare input errati e duplicati</b></summary>
+    <section><p>Prima dell’inserimento prova la richiesta senza chiave e due corpi non validi.</p><p>Verifica che il duplicato non abbia cambiato la versione.</p><div class="fonte"><a href="prove/contratto.mjs">prove/contratto.mjs · 37–46</a><button type="button">Copia</button></div>
+      <pre><code>await api('GET',elenco,401,undefined,undefined,false)
+await api('GET',path,404)
+await cerca('',[1,2,3])
+const p={id:4,nome:&quot;Caffè 50%_d'oro&quot;,pezzi:4,centesimi:333}
+await api('POST',elenco,422,{...p,pezzi:-1})
+await api('POST',elenco,422,{...p,ignoto:1})
+const nuovo=await api('POST',elenco,201,p)
+assert.equal(nuovo.p.nome,p.nome)
+await api('POST',elenco,409,p)
+assert.equal((await api('GET',path,200)).etag,nuovo.etag)</code></pre>
+    <a href="#dbcodice.crud-dati">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-ricerca" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Provare accenti, simboli e paginazione</b></summary>
+    <section><p>Controlla la sequenza precisa dei codici.</p><p>Prova anche modalità inesistenti, limiti e intervalli non validi.</p><div class="fonte"><a href="prove/contratto.mjs">prove/contratto.mjs · 47–56</a><button type="button">Copia</button></div>
+      <pre><code>await cerca('q=CAFFE',[4])
+await cerca('q=50%25_&amp;modo=contiene',[4])
+await cerca('q=pena&amp;modo=simile',[2])
+await cerca('q=penna&amp;modo=parole',[2])
+await cerca('minimo=2&amp;massimo=4&amp;dopo=1&amp;limite=1',[2])
+await cerca('minimo=2&amp;massimo=4&amp;dopo=2&amp;limite=1',[4])
+await cerca('minimo=5',[])
+await api('GET',elenco+'?minimo=4&amp;massimo=2',422)
+await api('GET',elenco+'?modo=ignoto',422)
+await api('GET',elenco+'?limite=101',422)</code></pre>
+    <a href="#dbcodice.crud-ricerca">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-gara" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Simulare due modifiche dalla stessa versione</b></summary>
+    <section><p>Invia in parallelo due richieste con lo stesso ETag.</p><p>Richiedi un successo e un conflitto, quindi rileggi il record vincente.</p><div class="fonte"><a href="prove/contratto.mjs">prove/contratto.mjs · 57–64</a><button type="button">Copia</button></div>
+      <pre><code>await api('PUT',path,428,p)
+await api('PUT',path,400,p,'senza-virgolette')
+const aggiorna=n=&gt;api('PUT',path,0,{...p,pezzi:n},nuovo.etag)
+const esiti=await Promise.all([aggiorna(8),aggiorna(9)])
+assert.deepEqual(esiti.map(x=&gt;x.stato).sort(),[200,412])
+const valido=esiti.find(x=&gt;x.stato===200)
+assert.notEqual(valido.etag,nuovo.etag)
+assert.deepEqual((await api('GET',path,200)).p,valido.p)</code></pre>
+    <a href="#dbcodice.crud-gara">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-riuso" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Evitare il riuso di una versione eliminata</b></summary>
+    <section><p>Cancella, ricrea lo stesso codice e prova a inviare il vecchio token.</p><p>Deve essere rifiutato anche se il numero del prodotto è identico.</p><div class="fonte"><a href="prove/contratto.mjs">prove/contratto.mjs · 65–71</a><button type="button">Copia</button></div>
+      <pre><code>await api('DELETE',path,412,undefined,nuovo.etag)
+await api('DELETE',path,204,undefined,valido.etag)
+await api('GET',path,404)
+const secondo=await api('POST',elenco,201,p)
+await api('PUT',path,412,p,valido.etag)
+await api('DELETE',path,204,undefined,secondo.etag)
+await cerca('',[1,2,3])</code></pre>
+    <a href="#dbcodice.crud-riuso">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-interoperabile" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Verificare le modifiche fra quattro backend</b></summary>
+    <section><p>FastAPI crea la riga.</p><p>Node e ASP.NET Core competono per aggiornarla e Axum controlla la versione risultante prima di eliminare.</p><div class="fonte"><a href="prove/avvio.mjs">prove/avvio.mjs · 49–59</a><button type="button">Copia</button></div>
+      <pre><code>if(attivi.length===4){
+  const v={id:7,nome:'Penna blu',pezzi:5,centesimi:180}
+  const r=await attivi[0].api('POST','/articoli',201,v)
+  const cambia=s=&gt;s.api('PUT','/articoli/7',0,{...v,pezzi:s.nome==='cs'?7:9},r.etag)
+  const scritti=await Promise.all(attivi.slice(1,3).map(cambia))
+  assert.deepEqual(scritti.map(x=&gt;x.stato).sort(),[200,412])
+  const attuale=await attivi[3].api('GET','/articoli/7',200)
+  assert.equal(attuale.etag,scritti.find(x=&gt;x.stato===200).etag)
+  await attivi[3].api('DELETE','/articoli/7',204,undefined,attuale.etag)
+  await attivi[0].api('GET','/articoli/7',404)
+  esiti.incrocate=6</code></pre>
+    <a href="#dbcodice.crud-interoperabile">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-percorso" data-gruppo="contratto" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Seguire un esempio completo da terminale</b></summary>
+    <section><p>Ripeti la sequenza con un file SQLite temporaneo e il server Node.</p><p>La stampa evidenzia quali richieste cambiano i dati.</p><div class="fonte"><a href="prove/percorso.mjs">prove/percorso.mjs · 24–37</a><button type="button">Copia</button></div>
+      <pre><code>const ordine={id:7,nome:'Penna blu',pezzi:4,centesimi:125}
+const a=await api('POST','/articoli',201,ordine)
+console.log('Creato',a.p.nome,'·',a.p.pezzi,'pezzi')
+const b=await api('GET','/articoli/7',200)
+const modifica={...ordine,pezzi:3}
+const c=await api('PUT','/articoli/7',200,modifica,b.etag)
+console.log('Modificato',c.p.pezzi,'pezzi')
+const obsoleto=await api('PUT','/articoli/7',412,ordine,a.etag)
+console.log('Versione precedente rifiutata',obsoleto.stato)
+const filtro=await api('GET','/articoli?q=pena&amp;modo=simile',200)
+console.log('Ricerca simile',filtro.p.map(p=&gt;p.nome).join(', '))
+await api('DELETE','/articoli/7',204,undefined,c.etag)
+await api('GET','/articoli/7',404)
+console.log('Cancellazione verificata')</code></pre>
+    <a href="#dbcodice.crud-percorso">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-pg" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Passare da segnaposto generici a PostgreSQL</b></summary>
+    <section><p>Numerare i marcatori è sicuro qui perché le query sono costanti prive di punti interrogativi letterali.</p><p>Non applicare questa sostituzione a SQL libero.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 35–43</a><button type="button">Copia</button></div>
+      <pre><code>if (motore === 'pg') {
+  const db = new pg.Client({...config,connectionTimeoutMillis:5000})
+  await db.connect()
+  try {
+    let n=0
+    const r = await db.query(query.replace(/\?/g,()=&gt;'$'+(++n)),valori)
+    return op==='lista' ? r.rows : r.rowCount===1
+  } finally { await db.end() }
+}</code></pre>
+    <a href="#dbcodice.crud-pg">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-mysql" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Controllare le righe modificate in MySQL</b></summary>
+    <section><p>Usa la funzione execute con valori separati e verifica affectedRows.</p><p>Ogni aggiornamento riuscito cambia anche la versione.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 44–50</a><button type="button">Copia</button></div>
+      <pre><code>if (motore === 'mysql') {
+  const db = await mysql.createConnection({...config,connectTimeout:5000})
+  try {
+    const [r] = await db.execute(query,valori)
+    return op==='lista' ? r : r.affectedRows===1
+  } finally { await db.end() }
+}</code></pre>
+    <a href="#dbcodice.crud-mysql">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-sqlserver" data-gruppo="client" data-db="dbcodice" data-lingua="JavaScript">
+    <summary><span>Multimotore · JavaScript</span><b>Leggere il conteggio SQL Server da Node</b></summary>
+    <section><p>Ottieni il conteggio subito dopo l’istruzione nello stesso batch.</p><p>Il campione usa LocalDB e autenticazione integrata.</p><div class="fonte"><a href="node/deposito.js">node/deposito.js · 51–59</a><button type="button">Copia</button></div>
+      <pre><code>  if (motore!=='sqlserver'|| !/^\w+$/.test(env.ATLANTE_ISTANZA??'')) throw Error('Motore non previsto')
+  const dsn='Driver={ODBC Driver 17 for SQL Server};Server=(localdb)\\'+env.ATLANTE_ISTANZA+';Database=tempdb;Trusted_Connection=yes;'
+  const db = await odbc.promises.open(dsn)
+  try {
+    const testo=op==='lista'?query:'SET NOCOUNT ON; '+query+'; SELECT @@ROWCOUNT AS n'
+    const r=await db.promises.query(testo,valori)
+    return op==='lista'?r.first:r.first[0].n===1
+  } finally { await db.promises.close() }
+}</code></pre>
+    <a href="#dbcodice.crud-sqlserver">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-rustriga" data-gruppo="client" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Leggere testo Unicode tramite ODBC in Rust</b></summary>
+    <section><p>Recupera il nome nella codifica estesa del driver.</p><p>La versione contiene solo caratteri ASCII.</p><div class="fonte"><a href="rust/src/odbc.rs">rust/src/odbc.rs · 16–28</a><button type="button">Copia</button></div>
+      <pre><code>while let Some(mut r)=c.next_row()? {
+    let mut p=Articolo::default();
+    r.get_data(1,&amp;mut p.id)?;
+    let mut nome=Vec::new();
+    r.get_wide_text(2,&amp;mut nome)?;
+    p.nome=String::from_utf16(&amp;nome)?;
+    r.get_data(3,&amp;mut p.pezzi)?;
+    r.get_data(4,&amp;mut p.centesimi)?;
+    let mut v=Vec::new();
+    r.get_text(5,&amp;mut v)?;
+    p.versione=String::from_utf8(v)?;
+    righe.push(p);
+}</code></pre>
+    <a href="#dbcodice.crud-rustriga">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-rustcomando" data-gruppo="client" data-db="dbcodice" data-lingua="Rust">
+    <summary><span>Multimotore · Rust</span><b>Legare valori ODBC in Rust</b></summary>
+    <section><p>Legare valori ODBC in Rust.</p><p>Associa i parametri come tupla e libera il risultato prima di leggere il numero di righe interessate.</p><div class="fonte"><a href="rust/src/odbc.rs">rust/src/odbc.rs · 33–47</a><button type="button">Copia</button></div>
+      <pre><code>let env=Environment::new()?;
+let db=env.connect_with_connection_string(&amp;dsn()?,ConnectionOptions::default())?;
+let mut stmt=db.preallocate()?;
+let risultato=match op {
+    Op::Crea=&gt;stmt.execute(&quot;INSERT INTO articoli(id,nome,pezzi,centesimi,versione) VALUES(?,?,?,?,?)&quot;,
+        (&amp;p.id,&amp;p.nome.into_parameter(),&amp;p.pezzi,&amp;p.centesimi,&amp;p.versione.into_parameter())),
+    Op::Modifica=&gt;stmt.execute(&quot;UPDATE articoli SET nome=?,pezzi=?,centesimi=?,versione=? WHERE id=? AND versione=?&quot;,
+        (&amp;p.nome.into_parameter(),&amp;p.pezzi,&amp;p.centesimi,&amp;p.versione.into_parameter(),&amp;p.id,&amp;v.into_parameter())),
+    Op::Elimina=&gt;stmt.execute(&quot;DELETE FROM articoli WHERE id=? AND versione=?&quot;,(&amp;p.id,&amp;v.into_parameter()))
+}.map(drop);
+if let Err(e)=risultato {
+    if op==Op::Crea &amp;&amp; e.to_string().contains(&quot;23000&quot;){return Ok(false);}
+    return Err(e.into())
+}
+Ok(stmt.row_count()?==Some(1))</code></pre>
+    <a href="#dbcodice.crud-rustcomando">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-csparametri" data-gruppo="client" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Creare i parametri con DbCommand</b></summary>
+    <section><p>Il provider produce il proprio oggetto parametro.</p><p>Associa al comando soltanto i valori previsti per quella operazione.</p><div class="fonte"><a href="csharp/Deposito.cs">csharp/Deposito.cs · 76–90</a><button type="button">Copia</button></div>
+      <pre><code>void Lega(string nome, object dato)
+{
+    var parametro = cmd.CreateParameter();
+    parametro.ParameterName = &quot;@&quot;+nome;
+    parametro.Value = dato;
+    cmd.Parameters.Add(parametro);
+}
+Lega(&quot;id&quot;,p.Id);
+if (op!=&quot;crea&quot;) Lega(&quot;attesa&quot;,attesa);
+if (op!=&quot;elimina&quot;)
+{
+    Lega(&quot;nome&quot;,p.Nome);
+    Lega(&quot;pezzi&quot;,p.Pezzi);
+    Lega(&quot;centesimi&quot;,p.Centesimi);
+    Lega(&quot;versione&quot;,p.Versione);</code></pre>
+    <a href="#dbcodice.crud-csparametri">Collegamento alla scheda</a></section>
+  </details>
+<details id="dbcodice.crud-cschiusura" data-gruppo="client" data-db="dbcodice" data-lingua="C#">
+    <summary><span>Multimotore · C#</span><b>Chiudere le risorse condivise con ASP.NET</b></summary>
+    <section><p>Rilascia client HTTP, Redis e MongoDB allo spegnimento del processo.</p><p>Verifica prima che siano stati creati.</p><div class="fonte"><a href="csharp/Deposito.cs">csharp/Deposito.cs · 187–192</a><button type="button">Copia</button></div>
+      <pre><code>public static void Chiudi()
+{
+    if (Rete.IsValueCreated) Rete.Value.Dispose();
+    if (Http.IsValueCreated) Http.Value.Dispose();
+    if (Client.IsValueCreated) Client.Value.Dispose();
+}</code></pre>
+    <a href="#dbcodice.crud-cschiusura">Collegamento alla scheda</a></section>
+  </details></main><script>(function avvia(){
+  const campo=id=>document.getElementById(id)
+  const normalizza=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+  const el=[...document.querySelectorAll('details')].map(d=>({d,testo:normalizza(d.textContent+' '+d.id)}))
+  const form=document.querySelector('form')
+  function cerca(){
+    const termini=normalizza(campo('testo').value).split(/\s+/).filter(Boolean)
+    const richiesti=['gruppo','db','lingua'].map(k=>[k,campo(k).value])
+    let n=0
+    for(const {d,testo} of el){
+      d.hidden=!richiesti.every(([k,v])=>!v||d.dataset[k]===v)||!termini.every(k=>testo.includes(k))
+      if(!d.hidden)n++
+    }
+    campo('numero').textContent=n?n+(n===1?' scheda su ':' schede su ')+el.length:'Nessuna scheda. Prova a rimuovere un filtro.'
+  }
+  form.addEventListener('input',cerca)
+  form.addEventListener('submit',e=>e.preventDefault())
+  form.addEventListener('reset',()=>{setTimeout(cerca);campo('testo').focus()})
+  document.addEventListener('click',async e=>{
+    const b=e.target.closest('.fonte button')
+    if(!b)return
+    const pre=b.parentNode.nextElementSibling
+    try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copiato'}
+    catch{
+      const r=document.createRange()
+      r.selectNodeContents(pre)
+      const s=getSelection()
+      s.removeAllRanges()
+      s.addRange(r)
+      b.textContent='Premi Ctrl+C'
+    }
+    setTimeout(()=>b.textContent='Copia',1800)
+  })
+  function apri(){
+    const d=campo(location.hash.slice(1))
+    if(d?.tagName!=='DETAILS')return
+    if(d.hidden){form.reset();cerca()}
+    d.open=true
+    d.scrollIntoView()
+  }
+  window.addEventListener('hashchange',apri)
+  cerca()
+  apri()
+})()</script></body></html>

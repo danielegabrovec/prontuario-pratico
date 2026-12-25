@@ -921,5 +921,47 @@
     "strumento": "JSON.parse (Node 24.22.3)",
     "adattatore": "dati/1",
     "quando": "2026-12-05"
+  },
+  "cmake.banco-standard": {
+    "impronta": "77df792e3057d2ea4a1fb4e9232b2513eadba9f732ad5c888be82fb37afc604f",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cmake.banco-libreria": {
+    "impronta": "04e605c8b4e7ad0cf067c15c791b5727c15f5a16fc4fcbc74e6b906c0e34fdb2",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cmake.banco-uic": {
+    "impronta": "f0e8f9053d339064c1a032d369a9ee33d03a5986858f62edfa68e07b32bd9945",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cmake.banco-risorse": {
+    "impronta": "8bb7dbfbd94266da2ce52a9603aa8056e00cacd004e2f86ea5439226b0b89d9f",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cmake.banco-test": {
+    "impronta": "c4c358c170fe1c7f7f857b9dd001db64d10adf7a39530d91a9933dadf5add2fa",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
+  },
+  "cmake.banco-installa": {
+    "impronta": "9109de92bd27da6e20b5ec9d6c6aba45cd6a3153a7776792874dc19ae473db24",
+    "stato": "compilato",
+    "strumento": "C++20 · CMake e Qt 6 · controlli offscreen",
+    "adattatore": "bancoQt/1-cccaddeeaae18ffa",
+    "quando": "2026-12-25"
   }
 }

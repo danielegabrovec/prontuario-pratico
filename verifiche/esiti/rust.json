@@ -3556,5 +3556,353 @@
     "strumento": "Rust 1.100.0 (cargo)",
     "adattatore": "rust/3",
     "quando": "2026-12-05"
+  },
+  "rust.mag-primo": {
+    "impronta": "b69309949645c569e4cab19b3d43dc50dc3b3a75a0d2ba60576592475d1c9001",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-rinomina": {
+    "impronta": "1d037b029f4c4218bcb5c614ec19e7ff9a3e997404672a9612e2940cd39914a8",
+    "stato": "eseguito",
+    "uscita": "Quaderno XL",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-copia": {
+    "impronta": "933382a0d088756e122af738657d2179ea6ed4d37f3b61a32aa2b2520285fe4a",
+    "stato": "eseguito",
+    "uscita": "Quaderno / Campione",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-estrae": {
+    "impronta": "1218261efa1a770101bbc0561853b624916030517ac1359865fe9e240df24ed9",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-sostituisci": {
+    "impronta": "0e07046108e26135816090f6deb72709305821c4f73316127b7b0d8e1c7fba4e",
+    "stato": "eseguito",
+    "uscita": "Prima: Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-scambio": {
+    "impronta": "c6718f9c5d20074cc1ea6e8542197cd4d6cd6a8c917b961559a83575043ca66a",
+    "stato": "eseguito",
+    "uscita": "Penna, Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-separa": {
+    "impronta": "0473d28c9824b73dca031024426d8581fe26aee50ce9cb0338edb14135693012",
+    "stato": "eseguito",
+    "uscita": "3 e 3",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-durata": {
+    "impronta": "348b7c3b49bc111225523e9ea954615a92ae6cb0ac33e545922bdb0da8fead97",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-trova": {
+    "impronta": "7b1c9f8e8fcf03c8295df5b5e681aea2b8608f7c6469c23fa2cd47ffce86cc5a",
+    "stato": "eseguito",
+    "uscita": "Penna · 2",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-manca": {
+    "impronta": "3468def49bc0d2ee8c7fc5a4a7dc6a47dc57970b51985877727b42a65a49073e",
+    "stato": "eseguito",
+    "uscita": "Codice assente",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-numero": {
+    "impronta": "ce8f40a6292a680bc78c3a1d536f6659060d2bd77a9961471d93f15ee125330e",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-propaga": {
+    "impronta": "daf1c896349927e6c497524fd811ad94178b8abaacfdd938924c131ee727cb3c",
+    "stato": "eseguito",
+    "uscita": "4 pezzi",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-valida": {
+    "impronta": "6b60d053884fc23345a41e29fb2223dc85d8f6eb697b594c10c5916328a0ee89",
+    "stato": "eseguito",
+    "uscita": "Quantità non valida",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-prezzo": {
+    "impronta": "dc5791487461ad890d4dfac096f0d8630a42e3bf8674a076087b38c7b259a8ff",
+    "stato": "eseguito",
+    "uscita": "206 centesimi",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-seleziona": {
+    "impronta": "cae7f3d1a7eb6bf1ab070685c35628b49f35c273a13126d958a9a1dc244a8f81",
+    "stato": "eseguito",
+    "uscita": "Riga assente",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-verifica": {
+    "impronta": "6fe081dc271a867c9baa08e95fa607dab7404e645c2927f98a9c1d077afef6a2",
+    "stato": "eseguito",
+    "uscita": "3 validi",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-disponibili": {
+    "impronta": "13d8b872108a75211ca70afcf38ec59dd081a7b46fca35ca0cdd902a8605f315",
+    "stato": "eseguito",
+    "uscita": "Quaderno, Penna",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-esauriti": {
+    "impronta": "57fedc6f1103553bcdfb0506efcccd09b5928338869ecc814fecde225461ccdc",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-quantita": {
+    "impronta": "82d97e33760e2115f589fb389fefc0d466370fb6e3ff6c8f3baf3497ca7063c8",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-valore": {
+    "impronta": "b0a3ee4d70f93805c0ae32cf96bfa9207fe42858d38795f92df3606f3a782ca4",
+    "stato": "eseguito",
+    "uscita": "12,40 EUR",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-ordine": {
+    "impronta": "41c06dcc0423ee6665ced088f973f3720ff52f3ad83173e140e8f1346e3112f4",
+    "stato": "eseguito",
+    "uscita": "Gomma, Penna, Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-massimo": {
+    "impronta": "66032422256b28f76fb7ef4fe6426affd2a0eb91fce6559f2f42c00bfe757c1f",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-pagine": {
+    "impronta": "1377c19c6035d64cce80ce43eb3c4622328c84f7ed1a897b9160916fa9c337d3",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-gruppi": {
+    "impronta": "0a5c3ebd0d2fa2316b57849ff6c6be11574991760fa241e3b4fcd0c268d475aa",
+    "stato": "eseguito",
+    "uscita": "2 disponibili, 1 esauriti",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-generico": {
+    "impronta": "1718268aa721d32c5c6e487188b5a3a25a2edd330f45a212ce4fb7cf7bfafe89",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-trait": {
+    "impronta": "0a74344bb436e7fe6b34617dd314b6152b6913330bdd27b8fbaad8b425244ab4",
+    "stato": "eseguito",
+    "uscita": "1 · Quaderno",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-vincolo": {
+    "impronta": "5e6c3163f3dd0186d11683f557481e10a726d1dae94d5cdab96ad1db097fc37f",
+    "stato": "eseguito",
+    "uscita": "[3]",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-chiusura": {
+    "impronta": "a3021c112bfa7b165101f495cd1bef8cd30582c04b05eef1ddbfc9f66ebda333",
+    "stato": "eseguito",
+    "uscita": "2",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-funzione": {
+    "impronta": "5d11f08ffdcb5bfc660aa59ae07e8d1c9050a6fcfa4b338dd72f6324791c4f4d",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-enum": {
+    "impronta": "c9b4d149d283fdfbd9c62efc90acc073fa639cef775cdd166fbc22dc61b92d94",
+    "stato": "eseguito",
+    "uscita": "Esaurito",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-mappa": {
+    "impronta": "9d1b79815773d92e06cbb50135b4e83a6e525eb30213f666d11aea14cd8cc2d3",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-insieme": {
+    "impronta": "aa181b59e69ec423267bb5ecf52f69a91c9536f30a42f807b1914f8adab3689e",
+    "stato": "eseguito",
+    "uscita": "Codici unici",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-carico": {
+    "impronta": "e279e1c83692bd14fd70177e674b2a4ea8b8650f16f39b2dab1a64ab7c53cb79",
+    "stato": "eseguito",
+    "uscita": "5",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-scarico": {
+    "impronta": "5e37aa878f49d38f911d72a9023e6bc120ae25db9dc20f18257b05506f184d72",
+    "stato": "eseguito",
+    "uscita": "Rimasti: 1",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-nuovo": {
+    "impronta": "a98a89d7cf8675b4e6a2c7d7c9d0bd5e8db3bee4cf60dfdf38f16bc28f64ee98",
+    "stato": "eseguito",
+    "uscita": "Aggiunto: 4",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-elimina": {
+    "impronta": "44160eb1875a1bc065cb09e5bc0920e38c637d32a70e97a6a11b6ba3b16a94fe",
+    "stato": "eseguito",
+    "uscita": "Rimossi: 1",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-sconto": {
+    "impronta": "ca6f8b5307af41044908c168d152189dbb5a02bf7964955e1b9d7855bf95b2f6",
+    "stato": "eseguito",
+    "uscita": "2,25 EUR",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-inverti": {
+    "impronta": "26bf60371b3d2ca7ada97527d57e8e4f347a6f4f84278777ae826f1f2ad469a9",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-rotazione": {
+    "impronta": "8bd1e43df9dc00e09f80670021a56ac2d6b4f4ce20c5abe2c642779bca6d8537",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.mag-svuota": {
+    "impronta": "e09b8c19a79331e160cf4bd19c91dda6c6a514fe32bce05047116296805b6566",
+    "stato": "eseguito",
+    "uscita": "0 righe",
+    "strumento": "Cargo · test del magazzino Rust",
+    "adattatore": "magazzino/1-1ca664e2f11768f7",
+    "quando": "2026-12-25"
+  },
+  "rust.scorte-riga": {
+    "impronta": "512f1cb8e5bffce755716aadf9c747d8f0ee55b4036c8cf431c815069f8704d9",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "rust.scorte-campo": {
+    "impronta": "8e8d1fab34202cd04295f52a4c4f0a272356002e3943d9cbf6452e4b609893c3",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "rust.scorte-comando": {
+    "impronta": "85bddd924f995fe4f16414009f5886d57f86f3a5b8d36e73672cada188e26116",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "rust.scorte-json": {
+    "impronta": "97f8033f558daf8b9f41a205bdd802d172ef87eadcbfaadfda3b5bc5371e731d",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

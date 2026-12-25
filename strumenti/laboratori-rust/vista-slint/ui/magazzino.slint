@@ -1,0 +1,69 @@
+import { Button, VerticalBox, HorizontalBox, ScrollView } from "std-widgets.slint";
+
+export component Magazzino inherits Window {
+    title: "Prontuario · Rust e Slint";
+    preferred-width: 780px;
+    preferred-height: 670px;
+    min-width: 540px;
+    min-height: 550px;
+    background: #f1f6fc;
+    in property <string> posizione;
+    in property <string> gruppo;
+    in property <string> titolo;
+    in property <string> descrizione;
+    in property <string> origine;
+    in property <string> righe;
+    in property <string> esito;
+    in property <int> clic;
+    callback azione(int);
+
+    VerticalLayout {
+        Rectangle {
+            height: 58px;
+            background: #153765;
+            HorizontalLayout {
+                padding: 18px;
+                Text { text: "Prontuario  /  Rust  /  Slint"; color: #fff; }
+                Text { text: root.posizione; color: #fff; horizontal-alignment: right; }
+            }
+        }
+        VerticalBox {
+            padding: 22px;
+            spacing: 12px;
+            Text { text: root.gruppo; color: #1559ad; }
+            Text { text: root.titolo; font-size: 22px; font-weight: 700; wrap: word-wrap; color: #172f4a; }
+            Text { text: root.descrizione; wrap: word-wrap; color: #172f4a; }
+            Rectangle {
+                border-radius: 10px;
+                background: #fff;
+                VerticalBox {
+                    padding: 14px;
+                    Text { text: root.origine; color: #116c68; }
+                    Text { text: root.righe; color: #172f4a; wrap: word-wrap; }
+                }
+            }
+            Rectangle {
+                border-radius: 10px;
+                background: #d8f2eb;
+                VerticalBox {
+                    padding: 14px;
+                    Text { text: "Risultato · " + root.clic + " esecuzioni"; color: #0b554a; }
+                    ScrollView {
+                        Text { text: root.esito; font-size: 18px; color: #0b554a; wrap: word-wrap; }
+                    }
+                }
+            }
+            HorizontalBox {
+                Button { text: "Indietro"; clicked => { root.azione(0); } }
+                Button { text: "Avanti"; clicked => { root.azione(1); } }
+                Button { text: "Esegui"; primary: true; clicked => { root.azione(2); } }
+                Button { text: "Ripristina"; clicked => { root.azione(3); } }
+            }
+            Text {
+                text: "Le modifiche restano nella copia locale. Cambiando esercizio riparti dai dati iniziali.";
+                wrap: word-wrap;
+                color: #52667c;
+            }
+        }
+    }
+}

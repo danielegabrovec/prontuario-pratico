@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Scorte · Atlante desktop</title>
+  <link rel="stylesheet" href="stile.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header><div><small id="tecnologia">Atlante desktop</small><h1>Scorte</h1></div>
+    <strong id="totale" aria-live="polite"></strong>
+  </header>
+  <fieldset id="comandi" disabled>
+    <legend>Gestione delle scorte</legend>
+    <form id="ricerca" role="search">
+      <label>Nome prodotto<input id="filtro" type="search" maxlength="80" placeholder="Cerca per nome"></label>
+      <button type="submit">Cerca</button>
+      <button type="button" data-op="tutti">Tutti</button>
+    </form>
+    <div class="pannelli">
+      <section>
+        <h2>Prodotti</h2>
+        <table>
+          <thead><tr><th>Nome</th><th>Pezzi</th><th>Prezzo €</th></tr></thead>
+          <tbody id="elenco"></tbody>
+        </table>
+        <div class="azioni">
+          <button type="button" data-op="precedente">Precedente</button>
+          <button type="button" data-op="successivo">Successivo</button>
+        </div>
+      </section>
+      <form id="editor">
+        <h2>Modifica articolo</h2>
+        <label>Nome<input id="nome" maxlength="80"></label>
+        <label>Pezzi<input id="pezzi" inputmode="numeric" maxlength="15"></label>
+        <label>Prezzo unitario in euro<input id="prezzo" inputmode="decimal" maxlength="15"></label>
+        <div class="azioni">
+          <button type="button" data-op="annulla">Annulla</button>
+          <button type="submit">Salva</button>
+        </div>
+        <button type="button" data-op="rileggi">Rileggi e scarta la bozza</button>
+      </form>
+    </div>
+  </fieldset>
+  <p id="messaggio" role="status">Apertura…</p>
+</main>
+</body></html>

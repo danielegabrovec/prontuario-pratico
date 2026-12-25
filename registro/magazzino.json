@@ -1,0 +1,778 @@
+{
+  "rust.mag-primo": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 5,
+    "a": 8,
+    "api": "std::vec::Vec::first",
+    "caso": "primo"
+  },
+  "rust.mag-rinomina": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 11,
+    "a": 17,
+    "api": "std::vec::Vec::first_mut",
+    "caso": "rinomina"
+  },
+  "rust.mag-copia": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 20,
+    "a": 25,
+    "api": "std::clone::Clone::clone",
+    "caso": "copia"
+  },
+  "rust.mag-estrae": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 28,
+    "a": 33,
+    "api": "std::vec::Vec::pop",
+    "caso": "estrae"
+  },
+  "rust.mag-sostituisci": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 36,
+    "a": 40,
+    "api": "std::mem::replace",
+    "caso": "sostituisci"
+  },
+  "rust.mag-scambio": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 43,
+    "a": 49,
+    "api": "std::vec::Vec::swap",
+    "caso": "scambio"
+  },
+  "rust.mag-separa": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 52,
+    "a": 62,
+    "api": "std::vec::Vec::split_at_mut",
+    "caso": "separa"
+  },
+  "rust.mag-durata": {
+    "file": "nucleo/src/esercizi/prestito.rs",
+    "da": 65,
+    "a": 70,
+    "api": "std::option::Option",
+    "caso": "durata"
+  },
+  "rust.mag-trova": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 5,
+    "a": 11,
+    "api": "std::option::Option::map",
+    "caso": "trova"
+  },
+  "rust.mag-manca": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 14,
+    "a": 20,
+    "api": "std::option::Option::ok_or",
+    "caso": "manca"
+  },
+  "rust.mag-numero": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 23,
+    "a": 28,
+    "api": "std::primitive::str::parse",
+    "caso": "numero"
+  },
+  "rust.mag-propaga": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 31,
+    "a": 38,
+    "api": "std::result::Result::map_err",
+    "caso": "propaga"
+  },
+  "rust.mag-valida": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 41,
+    "a": 48,
+    "api": "std::result::Result",
+    "caso": "valida"
+  },
+  "rust.mag-prezzo": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 51,
+    "a": 55,
+    "api": "std::primitive::i128::checked_div",
+    "caso": "prezzo"
+  },
+  "rust.mag-seleziona": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 58,
+    "a": 60,
+    "api": "std::vec::Vec::get",
+    "caso": "seleziona"
+  },
+  "rust.mag-verifica": {
+    "file": "nucleo/src/esercizi/errori.rs",
+    "da": 63,
+    "a": 69,
+    "api": "std::iter::Iterator::collect",
+    "caso": "verifica"
+  },
+  "rust.mag-disponibili": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 5,
+    "a": 8,
+    "api": "std::iter::Iterator::filter",
+    "caso": "disponibili"
+  },
+  "rust.mag-esauriti": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 11,
+    "a": 13,
+    "api": "std::iter::Iterator::find",
+    "caso": "esauriti"
+  },
+  "rust.mag-quantita": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 16,
+    "a": 19,
+    "api": "std::iter::Iterator::sum",
+    "caso": "quantita"
+  },
+  "rust.mag-valore": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 22,
+    "a": 25,
+    "api": "std::iter::Iterator::map",
+    "caso": "valore"
+  },
+  "rust.mag-ordine": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 28,
+    "a": 31,
+    "api": "std::vec::Vec::sort_by",
+    "caso": "ordine"
+  },
+  "rust.mag-massimo": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 34,
+    "a": 36,
+    "api": "std::iter::Iterator::max_by_key",
+    "caso": "massimo"
+  },
+  "rust.mag-pagine": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 39,
+    "a": 42,
+    "api": "std::iter::Iterator::skip",
+    "caso": "pagine"
+  },
+  "rust.mag-gruppi": {
+    "file": "nucleo/src/esercizi/iteratori.rs",
+    "da": 45,
+    "a": 48,
+    "api": "std::iter::Iterator::partition",
+    "caso": "gruppi"
+  },
+  "rust.mag-generico": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 5,
+    "a": 10,
+    "api": "std::option::Option",
+    "caso": "generico"
+  },
+  "rust.mag-trait": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 13,
+    "a": 23,
+    "api": "std::fmt::Display",
+    "caso": "trait"
+  },
+  "rust.mag-vincolo": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 26,
+    "a": 31,
+    "api": "std::fmt::Display",
+    "caso": "vincolo"
+  },
+  "rust.mag-chiusura": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 34,
+    "a": 38,
+    "api": "std::ops::Fn",
+    "caso": "chiusura"
+  },
+  "rust.mag-funzione": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 41,
+    "a": 46,
+    "api": "std::ops::Fn",
+    "caso": "funzione"
+  },
+  "rust.mag-enum": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 50,
+    "a": 64,
+    "api": "std::option::Option",
+    "caso": "enum"
+  },
+  "rust.mag-mappa": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 68,
+    "a": 72,
+    "api": "std::collections::hash_map::HashMap",
+    "caso": "mappa"
+  },
+  "rust.mag-insieme": {
+    "file": "nucleo/src/esercizi/tipi.rs",
+    "da": 75,
+    "a": 80,
+    "api": "std::collections::hash_set::HashSet",
+    "caso": "insieme"
+  },
+  "rust.mag-carico": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 5,
+    "a": 11,
+    "api": "std::vec::Vec::first_mut",
+    "caso": "carico"
+  },
+  "rust.mag-scarico": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 14,
+    "a": 21,
+    "api": "std::vec::Vec::first_mut",
+    "caso": "scarico"
+  },
+  "rust.mag-nuovo": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 24,
+    "a": 32,
+    "api": "std::vec::Vec::push",
+    "caso": "nuovo"
+  },
+  "rust.mag-elimina": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 35,
+    "a": 39,
+    "api": "std::vec::Vec::retain",
+    "caso": "elimina"
+  },
+  "rust.mag-sconto": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 42,
+    "a": 46,
+    "api": "std::primitive::i128",
+    "caso": "sconto"
+  },
+  "rust.mag-inverti": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 49,
+    "a": 52,
+    "api": "std::vec::Vec::reverse",
+    "caso": "inverti"
+  },
+  "rust.mag-rotazione": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 55,
+    "a": 61,
+    "api": "std::vec::Vec::rotate_left",
+    "caso": "rotazione"
+  },
+  "rust.mag-svuota": {
+    "file": "nucleo/src/esercizi/stato.rs",
+    "da": 64,
+    "a": 67,
+    "api": "std::vec::Vec::clear",
+    "caso": "svuota"
+  },
+  "gpui.mag-avvio": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 107,
+    "a": 109,
+    "api": "gpui_platform::application",
+    "caso": "primo"
+  },
+  "slint.mag-avvio": {
+    "file": "vista-slint/src/main.rs",
+    "da": 36,
+    "a": 42,
+    "api": "slint::ComponentHandle::run",
+    "caso": "primo"
+  },
+  "gpui.mag-dimensioni": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 116,
+    "a": 121,
+    "api": "gpui::WindowOptions",
+    "caso": "ordine"
+  },
+  "slint.mag-dimensioni": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 3,
+    "a": 9,
+    "api": "slint::Window",
+    "caso": "ordine"
+  },
+  "gpui.mag-stato": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 5,
+    "a": 7,
+    "api": "gpui::Entity",
+    "caso": "scambio"
+  },
+  "slint.mag-stato": {
+    "file": "vista-slint/src/main.rs",
+    "da": 17,
+    "a": 21,
+    "api": "slint::ComponentHandle",
+    "caso": "scambio"
+  },
+  "gpui.mag-modello": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 38,
+    "a": 41,
+    "api": "gpui::Render",
+    "caso": "durata"
+  },
+  "slint.mag-modello": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 10,
+    "a": 18,
+    "api": "slint::ComponentHandle",
+    "caso": "durata"
+  },
+  "gpui.mag-colonna": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 96,
+    "a": 103,
+    "api": "gpui::Styled",
+    "caso": "disponibili"
+  },
+  "slint.mag-colonna": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 30,
+    "a": 35,
+    "api": "slint::Window",
+    "caso": "disponibili"
+  },
+  "gpui.mag-testata": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 42,
+    "a": 51,
+    "api": "gpui::div",
+    "caso": "pagine"
+  },
+  "slint.mag-testata": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 21,
+    "a": 29,
+    "api": "slint::SharedString",
+    "caso": "pagine"
+  },
+  "gpui.mag-tipografia": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 87,
+    "a": 89,
+    "api": "gpui::Styled",
+    "caso": "vincolo"
+  },
+  "slint.mag-tipografia": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 33,
+    "a": 35,
+    "api": "slint::SharedString",
+    "caso": "vincolo"
+  },
+  "gpui.mag-righe": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 52,
+    "a": 60,
+    "api": "gpui::div",
+    "caso": "nuovo"
+  },
+  "slint.mag-righe": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 36,
+    "a": 44,
+    "api": "slint::SharedString",
+    "caso": "nuovo"
+  },
+  "gpui.mag-esito": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 61,
+    "a": 70,
+    "api": "gpui::Render",
+    "caso": "valore"
+  },
+  "slint.mag-esito": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 45,
+    "a": 55,
+    "api": "slint::SharedString",
+    "caso": "valore"
+  },
+  "gpui.mag-riga": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 71,
+    "a": 78,
+    "api": "gpui::Styled",
+    "caso": "inverti"
+  },
+  "slint.mag-riga": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 56,
+    "a": 61,
+    "api": "slint::Window",
+    "caso": "inverti"
+  },
+  "gpui.mag-pulsante": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 22,
+    "a": 34,
+    "api": "gpui::Interactivity::on_click",
+    "caso": "carico"
+  },
+  "slint.mag-pulsante": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 59,
+    "a": 59,
+    "api": "slint::ComponentHandle",
+    "caso": "carico"
+  },
+  "gpui.mag-eventi": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 33,
+    "a": 34,
+    "api": "gpui::Context::listener",
+    "caso": "scarico"
+  },
+  "slint.mag-eventi": {
+    "file": "vista-slint/src/main.rs",
+    "da": 21,
+    "a": 28,
+    "api": "slint::ComponentHandle",
+    "caso": "scarico"
+  },
+  "gpui.mag-aggiorna": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 10,
+    "a": 13,
+    "api": "gpui::Context::notify",
+    "caso": "rinomina"
+  },
+  "slint.mag-aggiorna": {
+    "file": "vista-slint/src/main.rs",
+    "da": 29,
+    "a": 33,
+    "api": "slint::Weak::upgrade",
+    "caso": "rinomina"
+  },
+  "gpui.mag-dati": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 122,
+    "a": 123,
+    "api": "gpui::App::open_window",
+    "caso": "quantita"
+  },
+  "slint.mag-dati": {
+    "file": "vista-slint/src/main.rs",
+    "da": 6,
+    "a": 15,
+    "api": "slint::SharedString",
+    "caso": "quantita"
+  },
+  "gpui.mag-chiusura": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 110,
+    "a": 115,
+    "api": "gpui::App",
+    "caso": "copia"
+  },
+  "slint.mag-chiusura": {
+    "file": "vista-slint/src/main.rs",
+    "da": 17,
+    "a": 20,
+    "api": "slint::ComponentHandle::as_weak",
+    "caso": "copia"
+  },
+  "gpui.mag-scorri": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 79,
+    "a": 86,
+    "api": "gpui::InteractiveElement",
+    "caso": "gruppi"
+  },
+  "slint.mag-scorri": {
+    "file": "vista-slint/ui/magazzino.slint",
+    "da": 51,
+    "a": 53,
+    "api": "slint::Window",
+    "caso": "gruppi"
+  },
+  "gpui.mag-ambiente": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 133,
+    "a": 136,
+    "api": "TestAppContext",
+    "caso": "primo"
+  },
+  "slint.mag-ambiente": {
+    "file": "vista-slint/src/main.rs",
+    "da": 48,
+    "a": 53,
+    "api": "slint::ComponentHandle::show",
+    "caso": "primo"
+  },
+  "gpui.mag-clic": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 137,
+    "a": 141,
+    "api": "VisualTestContext",
+    "caso": "scambio"
+  },
+  "slint.mag-clic": {
+    "file": "vista-slint/src/main.rs",
+    "da": 54,
+    "a": 59,
+    "api": "slint::ComponentHandle",
+    "caso": "scambio"
+  },
+  "gpui.mag-verifica": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 142,
+    "a": 150,
+    "api": "gpui::Entity",
+    "caso": "elimina"
+  },
+  "slint.mag-verifica": {
+    "file": "vista-slint/src/main.rs",
+    "da": 60,
+    "a": 67,
+    "api": "slint::ComponentHandle",
+    "caso": "elimina"
+  },
+  "gpui.mag-ritorno": {
+    "file": "vista-gpui/src/main.rs",
+    "da": 153,
+    "a": 155,
+    "api": "VisualTestContext",
+    "caso": "svuota"
+  },
+  "slint.mag-ritorno": {
+    "file": "vista-slint/src/main.rs",
+    "da": 68,
+    "a": 70,
+    "api": "slint::ComponentHandle",
+    "caso": "svuota"
+  },
+  "axum.mag-rotte": {
+    "file": "servizio/src/lib.rs",
+    "da": 137,
+    "a": 148,
+    "api": "axum::Router"
+  },
+  "axum.mag-query": {
+    "file": "servizio/src/lib.rs",
+    "da": 40,
+    "a": 45,
+    "api": "axum::extract::Query"
+  },
+  "axum.mag-lista": {
+    "file": "servizio/src/lib.rs",
+    "da": 47,
+    "a": 55,
+    "api": "axum::extract::State"
+  },
+  "axum.mag-cerca": {
+    "file": "servizio/src/lib.rs",
+    "da": 57,
+    "a": 59,
+    "api": "axum::extract::Path"
+  },
+  "axum.mag-crea": {
+    "file": "servizio/src/lib.rs",
+    "da": 61,
+    "a": 65,
+    "api": "axum::Json"
+  },
+  "axum.mag-modifica": {
+    "file": "servizio/src/lib.rs",
+    "da": 67,
+    "a": 80,
+    "api": "axum::extract::Path"
+  },
+  "axum.mag-elimina": {
+    "file": "servizio/src/lib.rs",
+    "da": 82,
+    "a": 84,
+    "api": "axum::extract::Path"
+  },
+  "axum.mag-lotto": {
+    "file": "servizio/src/lib.rs",
+    "da": 109,
+    "a": 119,
+    "api": "axum::Json"
+  },
+  "axum.mag-riepilogo": {
+    "file": "servizio/src/lib.rs",
+    "da": 121,
+    "a": 126,
+    "api": "axum::Json"
+  },
+  "axum.mag-conflitto": {
+    "file": "servizio/src/lib.rs",
+    "da": 24,
+    "a": 32,
+    "api": "axum::Router"
+  },
+  "axum.mag-middleware": {
+    "file": "servizio/src/lib.rs",
+    "da": 128,
+    "a": 135,
+    "api": "axum::middleware::from_fn"
+  },
+  "axum.mag-test": {
+    "file": "servizio/tests/contratto.rs",
+    "da": 11,
+    "a": 23,
+    "api": "axum::Router"
+  },
+  "tokio.mag-porta": {
+    "file": "servizio/src/main.rs",
+    "da": 5,
+    "a": 18,
+    "api": "tokio::net::TcpListener::bind"
+  },
+  "tokio.mag-prelievi": {
+    "file": "servizio/tests/contratto.rs",
+    "da": 57,
+    "a": 68,
+    "api": "tokio::join"
+  },
+  "dbcodice.mag-connessione": {
+    "file": "servizio/src/archivio.rs",
+    "da": 11,
+    "a": 15,
+    "api": "sqlx::any::AnyPoolOptions"
+  },
+  "dbcodice.mag-tabella": {
+    "file": "servizio/src/archivio.rs",
+    "da": 16,
+    "a": 25,
+    "api": "sqlx::query"
+  },
+  "dbcodice.mag-riga": {
+    "file": "servizio/src/archivio.rs",
+    "da": 5,
+    "a": 9,
+    "api": "sqlx::query_as"
+  },
+  "dbcodice.mag-lettura": {
+    "file": "servizio/src/archivio.rs",
+    "da": 29,
+    "a": 35,
+    "api": "sqlx::query_as"
+  },
+  "dbcodice.mag-facoltativo": {
+    "file": "servizio/src/archivio.rs",
+    "da": 37,
+    "a": 44,
+    "api": "sqlx::query::QueryAs::fetch_optional"
+  },
+  "dbcodice.mag-inserisci": {
+    "file": "servizio/src/archivio.rs",
+    "da": 46,
+    "a": 55,
+    "api": "sqlx::query::Query::bind"
+  },
+  "dbcodice.mag-modifica": {
+    "file": "servizio/src/archivio.rs",
+    "da": 57,
+    "a": 66,
+    "api": "sqlx::query::Query::bind"
+  },
+  "dbcodice.mag-elimina": {
+    "file": "servizio/src/archivio.rs",
+    "da": 68,
+    "a": 71,
+    "api": "sqlx::query::Query::bind"
+  },
+  "dbcodice.mag-scorta": {
+    "file": "servizio/src/archivio.rs",
+    "da": 73,
+    "a": 84,
+    "api": "sqlx::query::QueryAs::fetch_optional"
+  },
+  "dbcodice.mag-transazione": {
+    "file": "servizio/src/archivio.rs",
+    "da": 86,
+    "a": 98,
+    "api": "sqlx::Transaction::commit"
+  },
+  "tokio.mag-sposta": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 8,
+    "a": 15,
+    "api": "tokio::task::spawn"
+  },
+  "tokio.mag-coda": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 18,
+    "a": 32,
+    "api": "tokio::sync::mpsc::channel"
+  },
+  "tokio.mag-risposta": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 34,
+    "a": 44,
+    "api": "tokio::sync::oneshot::channel"
+  },
+  "tokio.mag-ultimo": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 46,
+    "a": 55,
+    "api": "tokio::sync::watch::channel"
+  },
+  "tokio.mag-scadenza": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 57,
+    "a": 63,
+    "api": "tokio::time::timeout"
+  },
+  "tokio.mag-paralleli": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 65,
+    "a": 77,
+    "api": "tokio::task::JoinSet"
+  },
+  "tokio.mag-condiviso": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 79,
+    "a": 89,
+    "api": "tokio::sync::Mutex"
+  },
+  "tokio.mag-annulla": {
+    "file": "servizio/tests/asincrono.rs",
+    "da": 91,
+    "a": 98,
+    "api": "tokio::task::JoinHandle::abort"
+  },
+  "axum.mag-client": {
+    "file": "nucleo/src/client.rs",
+    "da": 5,
+    "a": 17,
+    "api": "axum::Json"
+  },
+  "axum.mag-prelievo": {
+    "file": "servizio/src/lib.rs",
+    "da": 97,
+    "a": 106,
+    "api": "axum::extract::Path"
+  },
+  "axum.mag-rifiuto": {
+    "file": "servizio/src/lib.rs",
+    "da": 17,
+    "a": 23,
+    "api": "axum::Json"
+  },
+  "axum.mag-prova-lotto": {
+    "file": "servizio/tests/contratto.rs",
+    "da": 43,
+    "a": 55,
+    "api": "axum::Router"
+  }
+}

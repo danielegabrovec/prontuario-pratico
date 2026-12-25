@@ -1,0 +1,20 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:m="clr-namespace:Magazzino;assembly=Modello"
+    x:DataType="m:Catalogo" x:Class="VistaMaui.Inventario">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+            <Label Text="Magazzino" FontSize="26" FontAttributes="Bold" />
+            <Entry Placeholder="Nome prodotto" Text="{Binding Filtro, Mode=TwoWay}" />
+            <HorizontalStackLayout Spacing="8">
+                <CheckBox IsChecked="{Binding Disponibili}" SemanticProperties.Description="Solo disponibili" />
+                <Label Text="Solo disponibili" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+            <Button Text="Aggiorna" Command="{Binding Aggiorna}" />
+            <Button Text="Azzera" Command="{Binding Azzera}" />
+            <Label Text="{Binding Stato}" />
+            <Label Text="{Binding Totale}" FontAttributes="Bold" FontSize="20" />
+            <Label Text="{Binding Righe}" FontSize="17" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

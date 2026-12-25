@@ -3425,5 +3425,409 @@
     "strumento": ".NET SDK 10.0.404",
     "adattatore": "csharp/3",
     "quando": "2026-12-05"
+  },
+  "cs.net-record": {
+    "impronta": "2fc34689dac7f7d09b4fe4707dcc196891ec4ac383cb7bacd8c429cff2a87a91",
+    "stato": "eseguito",
+    "uscita": "4 e 1",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-destruttura": {
+    "impronta": "33086fd601ed1d53005687bba5655a6670ecf3372352ba5bac3f800441760f3f",
+    "stato": "eseguito",
+    "uscita": "Penna 2",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-tupla": {
+    "impronta": "3e01fb69ea714ced7020d24b5b4bd77ad7656a592e43f4fcb7017c88c68a4ed3",
+    "stato": "eseguito",
+    "uscita": "3/6",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-pattern": {
+    "impronta": "876e9f5c6da1766c6b148e1c2ab2f0be04ae3f6db2315676ad04ce18ad22bad2",
+    "stato": "eseguito",
+    "uscita": "ordina",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-opzione": {
+    "impronta": "7c3de8039768e4b33941af990ce1a530e96b63bd3a055c5446ee45cc91c07006",
+    "stato": "eseguito",
+    "uscita": "assente",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-lista": {
+    "impronta": "7065209e2846885ca0c85310e132721212b971dd8e9d943e2f9f0762c729fc33",
+    "stato": "eseguito",
+    "uscita": "Agenda",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-dizionario": {
+    "impronta": "eceedd4f9735c33a2fc9570db55cc29c1b1866a290b257488b5cdd383678433d",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-insieme": {
+    "impronta": "3ec7cf66d47f3fc1a872c2bfa24743dc0b85a003b4aea3329934538d82fa6152",
+    "stato": "eseguito",
+    "uscita": "duplicato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-where": {
+    "impronta": "00a9a129bee083a217aa9a44b8818e8ebca65d44b49ed77a6c5153478c288aa7",
+    "stato": "eseguito",
+    "uscita": "Quaderno, Penna",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-select": {
+    "impronta": "8ac92c3720c7505ddc71dac0e71c4e94d9f9c23712bba271198fa1ae409d867e",
+    "stato": "eseguito",
+    "uscita": "1000",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-gruppi": {
+    "impronta": "87d4d626fc6b490541b9f91e5a6bd7239db9e1f4203601321a707d988aad8b8f",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-join": {
+    "impronta": "17edbfadf546a041948d8b1736882310dee92e215c4b673e8e0dd33846474c16",
+    "stato": "eseguito",
+    "uscita": "Penna B3",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-ordina": {
+    "impronta": "e337a33e6e31263e339b5a0920659805835d6dc704a8cacf422337d06e8f9244",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-aggregato": {
+    "impronta": "d7536ecda820a29e2ebb22dfa85ef2293b64ced1a73a7daada99fd747e4bc760",
+    "stato": "eseguito",
+    "uscita": "1240",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-pagina": {
+    "impronta": "2358635a76ea65b6b4ecc1b7dc5c8c8918d753870bd97c9d76c50b2b8b2c6ae8",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-ritardo": {
+    "impronta": "50cd0f4857b331673923ba313597d82d874aeb005949a744d91199e185300f6a",
+    "stato": "eseguito",
+    "uscita": "0 e 2",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-generica": {
+    "impronta": "174326aa243975ae5d00df5ecb09de3143d54c8482f5567e47a949d4840da8c2",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-vincolo": {
+    "impronta": "252c732865ff8f31290b27eb86fe702a379944b972ae8f49bb965b05ee260746",
+    "stato": "eseguito",
+    "uscita": "4",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-funzione": {
+    "impronta": "93baed5652bfe2fe2bd66c8f923fb5f7ba8a43ed95271e333c30cf6412afb256",
+    "stato": "eseguito",
+    "uscita": "1240",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-azione": {
+    "impronta": "3cd6376d24811f018718ab8c5b4a679dbda061f6386e1b30a4accaf6d0f7049a",
+    "stato": "eseguito",
+    "uscita": "Quaderno 4",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-predicato": {
+    "impronta": "48712f5ada649c992860c03b83c14ebcff65879b8666df550bc1f8e075ada3f9",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-evento": {
+    "impronta": "6241c12c344b6fe54f8e2a650fa3371d6d3218b353d3a92c3992e14815369502",
+    "stato": "eseguito",
+    "uscita": "Filtro, Righe, Totale",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-rimuovi": {
+    "impronta": "4c49f02e4062a1a789a7315ea6d742aed586e6a36534daadedaa62812324ff68",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-comando": {
+    "impronta": "c903c37b2df7b95569b35780dd1e17e7079756d6996742b2430fec22bf07d761",
+    "stato": "eseguito",
+    "uscita": "pulito",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-attendi": {
+    "impronta": "5ae2fe2a657517dfedff9e6727b13ad68993545d1c960971482d4c0f22ef13a1",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-tutti": {
+    "impronta": "fbf155a21e5daa0f44aeb50950d6ce345442c1d492ac015e25bd2138a9feb502",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-cancella": {
+    "impronta": "cc3e45203b8b6542505bd522effd347a07e0fe7515671647035e010f53d14349",
+    "stato": "eseguito",
+    "uscita": "annullato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-semaforo": {
+    "impronta": "7d264a793c784ea1e74d6c2fa6c73a6e0ff03ab6a07fd9458dd2eff08559c2c8",
+    "stato": "eseguito",
+    "uscita": "0",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-atomico": {
+    "impronta": "7cf1bfa7d1e6c983912dcf3b492fae5867e962201695bebf033bc99bc4b759dd",
+    "stato": "eseguito",
+    "uscita": "6",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-flusso": {
+    "impronta": "16abadb9345e4cbbd3f1fe2130a77e534154c2f35439db7776b48076c6098af9",
+    "stato": "eseguito",
+    "uscita": "Gomma",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-errore": {
+    "impronta": "5aeaa23f7e4b8e5fecfa3bb4a4545f2f6776e3e9229199f0f9bd061f2b4f6000",
+    "stato": "eseguito",
+    "uscita": "assente",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-canale": {
+    "impronta": "da2022917f9351fda011f337bb7835f83e1d35de8b9b76be0478e30513fac826",
+    "stato": "eseguito",
+    "uscita": "Quaderno",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-normalizza": {
+    "impronta": "457a9c374e69b5e5c2e8fbc7386fda1f3c97ff3dc814f2c30c3103f629396454",
+    "stato": "eseguito",
+    "uscita": "Agenda",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-valida": {
+    "impronta": "016d7d85c25f3309e7f3d429838e0322008a9403850e49886617b594054ea938",
+    "stato": "eseguito",
+    "uscita": "Quantità non valida",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-totale": {
+    "impronta": "3bde7c25f778a209bf6953a3cdd4d57a5383364ea0afb0f369dab0c5f92c9dc6",
+    "stato": "eseguito",
+    "uscita": "12,40 EUR",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-json": {
+    "impronta": "be14b1c12c3c5e3c5431f0ef0d6ea3e36e06d240e127618d05c50796ed810ec3",
+    "stato": "eseguito",
+    "uscita": "{\"pezzi\":3}",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-deserializza": {
+    "impronta": "dc8451f6403a2be99c65fd690f39cff2f07a5b7ee7f78b7f560d1a06811cd9fb",
+    "stato": "eseguito",
+    "uscita": "Penna",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-memoria": {
+    "impronta": "268185d2619f257673d3aae6df51e57fd0f32a8266658fcc9fb19ad712a91e69",
+    "stato": "eseguito",
+    "uscita": "3",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-limite": {
+    "impronta": "420669b03f42561eb73501b29660f926f33c800779c3fbbdd59e879b919ab9f7",
+    "stato": "eseguito",
+    "uscita": "100000000000000",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-vuoto": {
+    "impronta": "2b61496bb70c9c20d5ae86acfa384f0753e186c0f648c1de1dfb58ab77d08c27",
+    "stato": "eseguito",
+    "uscita": "0,00 EUR",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-http": {
+    "impronta": "14ed9f4f46676bc282b940a31a1a0c961cbe824ad1193ef399277ae087d986c6",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-notifica": {
+    "impronta": "bf6f4f969c02b7d2a3c11dfaaeeb02646537ec7458b81d680c2178965dd2e858",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-filtra": {
+    "impronta": "b8c5cbcff67fa8314853e9612dfbb33f2b567924874c2e55ae0514f51b201981",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-scarica": {
+    "impronta": "543fb78ee8d20510453596016bf4ffce998a74f169be167a475579845324332a",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-errore-client": {
+    "impronta": "b87dc91fee448ef5fa97563f28e7094c92a9bdde28bffd377d7dd24f9e98cf53",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.net-azione-client": {
+    "impronta": "51a3ef55da40d5181a2420d990091a0577d4f6153324015307613accb2a2d1d4",
+    "stato": "compilato",
+    "strumento": "Magazzino · .NET 10 e 11 · Python e Node",
+    "adattatore": "laboratorioNet/1-0020f1588eeafde7",
+    "quando": "2026-12-25"
+  },
+  "cs.scorte-comando": {
+    "impronta": "c41b1c8700d7531ba37927fed3367c7faa38a798b8a89751136b9a15e7abd293",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "cs.scorte-notifica": {
+    "impronta": "16101c35729c5d58e71a6c5b0c577e8bb7e2f41c6ade72b42a01f5942fcf9f21",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "cs.scorte-processo": {
+    "impronta": "0764e29a7e29f95539e0343a8beb0c676643ee58471a4ab7dae6198368e17796",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "cs.scorte-timeout": {
+    "impronta": "109bda5baa89baa0d0787582fc3781146c8c0a3a3320b82a17b8d5adc10ee57a",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "cs.scorte-invia": {
+    "impronta": "ffd3a2e7b1a344c1d8012c33ef49131048267f35b5305d4941f29180f8f9c256",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
+  },
+  "cs.scorte-righe": {
+    "impronta": "81e59a183ca5a4830c2242a667cd875667ca7c6eb0e01a1494c83d11f1910025",
+    "stato": "eseguito",
+    "strumento": "Scorte · viste, comandi e modello su archivi temporanei",
+    "adattatore": "scorte/1-400ca5310481f942e16f",
+    "quando": "2026-12-25"
   }
 }

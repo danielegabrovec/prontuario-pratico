@@ -1,0 +1,710 @@
+{
+  "cpp.banco-copia": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 29,
+    "a": 34,
+    "caso": "copia"
+  },
+  "cpp.banco-alias": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 35,
+    "a": 40,
+    "caso": "alias"
+  },
+  "cpp.banco-costante": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 41,
+    "a": 45,
+    "caso": "costante"
+  },
+  "cpp.banco-puntatore": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 46,
+    "a": 50,
+    "caso": "puntatore"
+  },
+  "cpp.banco-vista": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 51,
+    "a": 55,
+    "caso": "vista"
+  },
+  "cpp.banco-esclusivo": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 56,
+    "a": 60,
+    "caso": "esclusivo"
+  },
+  "cpp.banco-condiviso": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 61,
+    "a": 66,
+    "caso": "condiviso"
+  },
+  "cpp.banco-debole": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 67,
+    "a": 72,
+    "caso": "debole"
+  },
+  "cpp.banco-vettore": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 75,
+    "a": 80,
+    "caso": "vettore"
+  },
+  "cpp.banco-array": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 81,
+    "a": 84,
+    "caso": "array"
+  },
+  "cpp.banco-mappa": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 85,
+    "a": 89,
+    "caso": "mappa"
+  },
+  "cpp.banco-hash": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 90,
+    "a": 94,
+    "caso": "hash"
+  },
+  "cpp.banco-insieme": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 95,
+    "a": 98,
+    "caso": "insieme"
+  },
+  "cpp.banco-coda": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 99,
+    "a": 105,
+    "caso": "coda"
+  },
+  "cpp.banco-pila": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 106,
+    "a": 112,
+    "caso": "pila"
+  },
+  "cpp.banco-deque": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 113,
+    "a": 117,
+    "caso": "deque"
+  },
+  "cpp.banco-ordina": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 120,
+    "a": 124,
+    "caso": "ordina"
+  },
+  "cpp.banco-trova": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 125,
+    "a": 129,
+    "caso": "trova"
+  },
+  "cpp.banco-conta": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 130,
+    "a": 135,
+    "caso": "conta"
+  },
+  "cpp.banco-filtra": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 136,
+    "a": 140,
+    "caso": "filtra"
+  },
+  "cpp.banco-trasforma": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 141,
+    "a": 145,
+    "caso": "trasforma"
+  },
+  "cpp.banco-rimuovi": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 146,
+    "a": 150,
+    "caso": "rimuovi"
+  },
+  "cpp.banco-somma": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 151,
+    "a": 156,
+    "caso": "somma"
+  },
+  "cpp.banco-massimo": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 157,
+    "a": 161,
+    "caso": "massimo"
+  },
+  "cpp.banco-classe": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 164,
+    "a": 174,
+    "caso": "classe"
+  },
+  "cpp.banco-costruttore": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 175,
+    "a": 181,
+    "caso": "costruttore"
+  },
+  "cpp.banco-raii": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 182,
+    "a": 192,
+    "caso": "raii"
+  },
+  "cpp.banco-virtuale": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 193,
+    "a": 204,
+    "caso": "virtuale"
+  },
+  "cpp.banco-generica": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 205,
+    "a": 208,
+    "caso": "generica"
+  },
+  "cpp.banco-opzione": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 209,
+    "a": 212,
+    "caso": "opzione"
+  },
+  "cpp.banco-variante": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 213,
+    "a": 217,
+    "caso": "variante"
+  },
+  "cpp.banco-scomponi": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 218,
+    "a": 222,
+    "caso": "scomponi"
+  },
+  "cpp.banco-thread": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 225,
+    "a": 229,
+    "caso": "thread"
+  },
+  "cpp.banco-mutex": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 230,
+    "a": 236,
+    "caso": "mutex"
+  },
+  "cpp.banco-atomico": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 237,
+    "a": 242,
+    "caso": "atomico"
+  },
+  "cpp.banco-futuro": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 243,
+    "a": 246,
+    "caso": "futuro"
+  },
+  "cpp.banco-promessa": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 247,
+    "a": 252,
+    "caso": "promessa"
+  },
+  "cpp.banco-arresto": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 253,
+    "a": 258,
+    "caso": "arresto"
+  },
+  "cpp.banco-singola": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 259,
+    "a": 265,
+    "caso": "singola"
+  },
+  "cpp.banco-attesa": {
+    "file": "nucleo/esercizi.cpp",
+    "da": 266,
+    "a": 273,
+    "caso": "attesa"
+  },
+  "qt.banco-avvio": {
+    "file": "app/widgets.cpp",
+    "da": 4,
+    "a": 7,
+    "api": "QWidget"
+  },
+  "qt.banco-filtro": {
+    "file": "app/widgets.cpp",
+    "da": 8,
+    "a": 13,
+    "api": "QObject.connect"
+  },
+  "qt.banco-apertura": {
+    "file": "app/banco.cpp",
+    "da": 74,
+    "a": 80,
+    "api": "QObject.setProperty"
+  },
+  "qt.banco-esauriti": {
+    "file": "app/banco.cpp",
+    "da": 65,
+    "a": 73,
+    "api": "QString.contains"
+  },
+  "qt.banco-ordine": {
+    "file": "app/banco.cpp",
+    "da": 21,
+    "a": 31,
+    "api": "QListWidget.addItems"
+  },
+  "qt.banco-nuovo": {
+    "file": "app/banco.cpp",
+    "da": 117,
+    "a": 124
+  },
+  "qt.banco-modifica": {
+    "file": "app/banco.cpp",
+    "da": 108,
+    "a": 116,
+    "api": "QString.compare"
+  },
+  "qt.banco-preleva": {
+    "file": "app/banco.cpp",
+    "da": 97,
+    "a": 105
+  },
+  "qt.banco-elimina": {
+    "file": "app/banco.cpp",
+    "da": 84,
+    "a": 96
+  },
+  "qt.banco-ripristina": {
+    "file": "app/banco.cpp",
+    "da": 56,
+    "a": 60
+  },
+  "qt.banco-tutti": {
+    "file": "app/banco.cpp",
+    "da": 37,
+    "a": 42,
+    "api": "QObject.setProperty"
+  },
+  "qt.banco-vuoto": {
+    "file": "prove/interfaccia.cpp",
+    "da": 19,
+    "a": 29,
+    "api": "QTest.mouseClick"
+  },
+  "qml.banco-avvio": {
+    "file": "app/main.cpp",
+    "da": 17,
+    "a": 27,
+    "api": "QtQuick.Controls.ApplicationWindow"
+  },
+  "qml.banco-filtro": {
+    "file": "viste/Magazzino.qml",
+    "da": 24,
+    "a": 27,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-apertura": {
+    "file": "viste/Magazzino.qml",
+    "da": 56,
+    "a": 67,
+    "api": "QtQuick.Controls.TextField"
+  },
+  "qml.banco-esauriti": {
+    "file": "viste/Magazzino.qml",
+    "da": 32,
+    "a": 35,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-ordine": {
+    "file": "viste/Magazzino.qml",
+    "da": 45,
+    "a": 54,
+    "api": "QtQuick.ListView"
+  },
+  "qml.banco-nuovo": {
+    "file": "viste/Magazzino.qml",
+    "da": 70,
+    "a": 73,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-modifica": {
+    "file": "viste/Magazzino.qml",
+    "da": 74,
+    "a": 77,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-preleva": {
+    "file": "viste/Magazzino.qml",
+    "da": 78,
+    "a": 81,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-elimina": {
+    "file": "viste/Magazzino.qml",
+    "da": 82,
+    "a": 85,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-ripristina": {
+    "file": "viste/Magazzino.qml",
+    "da": 86,
+    "a": 89,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-tutti": {
+    "file": "viste/Magazzino.qml",
+    "da": 40,
+    "a": 43,
+    "api": "QtQuick.Controls.Button"
+  },
+  "qml.banco-vuoto": {
+    "file": "viste/Magazzino.qml",
+    "da": 18,
+    "a": 21,
+    "api": "QtQuick.Controls.TextField"
+  },
+  "pyside.banco-avvio": {
+    "file": "python/magazzino.py",
+    "da": 23,
+    "a": 28,
+    "api": "QtUiTools.QUiLoader.load"
+  },
+  "pyside.banco-filtro": {
+    "file": "python/magazzino.py",
+    "da": 58,
+    "a": 61,
+    "api": "QtCore.QObject.objectName"
+  },
+  "pyside.banco-apertura": {
+    "file": "python/banco.py",
+    "da": 86,
+    "a": 92,
+    "api": "QtWidgets.QLineEdit.setText"
+  },
+  "pyside.banco-esauriti": {
+    "file": "python/banco.py",
+    "da": 77,
+    "a": 85,
+    "api": "QtWidgets.QLineEdit.text"
+  },
+  "pyside.banco-ordine": {
+    "file": "python/banco.py",
+    "da": 53,
+    "a": 59,
+    "api": "QtWidgets.QListWidget.addItem"
+  },
+  "pyside.banco-nuovo": {
+    "file": "python/banco.py",
+    "da": 129,
+    "a": 136
+  },
+  "pyside.banco-modifica": {
+    "file": "python/banco.py",
+    "da": 121,
+    "a": 128,
+    "api": "QtWidgets.QLineEdit.text"
+  },
+  "pyside.banco-preleva": {
+    "file": "python/banco.py",
+    "da": 108,
+    "a": 117,
+    "api": "QtWidgets.QLineEdit.text"
+  },
+  "pyside.banco-elimina": {
+    "file": "python/banco.py",
+    "da": 96,
+    "a": 107
+  },
+  "pyside.banco-ripristina": {
+    "file": "python/banco.py",
+    "da": 67,
+    "a": 72
+  },
+  "pyside.banco-tutti": {
+    "file": "python/banco.py",
+    "da": 46,
+    "a": 51,
+    "api": "QtWidgets.QLineEdit.clear"
+  },
+  "pyside.banco-vuoto": {
+    "file": "python/magazzino.py",
+    "da": 36,
+    "a": 44,
+    "api": "QtWidgets.QAbstractButton.click"
+  },
+  "pyqt.banco-avvio": {
+    "file": "python/magazzino.py",
+    "da": 16,
+    "a": 21
+  },
+  "pyqt.banco-filtro": {
+    "file": "python/magazzino.py",
+    "da": 58,
+    "a": 61,
+    "api": "QtCore.QObject.objectName"
+  },
+  "pyqt.banco-apertura": {
+    "file": "python/banco.py",
+    "da": 86,
+    "a": 92,
+    "api": "QtWidgets.QLineEdit.setText"
+  },
+  "pyqt.banco-esauriti": {
+    "file": "python/banco.py",
+    "da": 77,
+    "a": 85,
+    "api": "QtWidgets.QLineEdit.text"
+  },
+  "pyqt.banco-ordine": {
+    "file": "python/banco.py",
+    "da": 53,
+    "a": 59,
+    "api": "QtWidgets.QListWidget.addItem"
+  },
+  "pyqt.banco-nuovo": {
+    "file": "python/banco.py",
+    "da": 129,
+    "a": 136
+  },
+  "pyqt.banco-modifica": {
+    "file": "python/banco.py",
+    "da": 121,
+    "a": 128,
+    "api": "QtWidgets.QLineEdit.text"
+  },
+  "pyqt.banco-preleva": {
+    "file": "python/banco.py",
+    "da": 108,
+    "a": 117,
+    "api": "QtWidgets.QLineEdit.text"
+  },
+  "pyqt.banco-elimina": {
+    "file": "python/banco.py",
+    "da": 96,
+    "a": 107
+  },
+  "pyqt.banco-ripristina": {
+    "file": "python/banco.py",
+    "da": 67,
+    "a": 72
+  },
+  "pyqt.banco-tutti": {
+    "file": "python/banco.py",
+    "da": 46,
+    "a": 51,
+    "api": "QtWidgets.QLineEdit.clear"
+  },
+  "pyqt.banco-vuoto": {
+    "file": "python/magazzino.py",
+    "da": 36,
+    "a": 44,
+    "api": "QtWidgets.QAbstractButton.click"
+  },
+  "qt.banco-griglia": {
+    "file": "viste/Magazzino.ui",
+    "da": 18,
+    "a": 26,
+    "api": "QGridLayout"
+  },
+  "qt.banco-stile": {
+    "file": "viste/Magazzino.ui",
+    "da": 7,
+    "a": 16,
+    "api": "QWidget.styleSheet"
+  },
+  "qt.banco-oggetto": {
+    "file": "app/banco.cpp",
+    "da": 9,
+    "a": 19,
+    "api": "QObject.findChild"
+  },
+  "qt.banco-slot": {
+    "file": "app/banco.hpp",
+    "da": 21,
+    "a": 27,
+    "api": "QObject"
+  },
+  "qt.banco-immagine": {
+    "file": "app/main.cpp",
+    "da": 31,
+    "a": 38,
+    "api": "QQuickWindow.grabWindow"
+  },
+  "qt.banco-assert": {
+    "file": "prove/interfaccia.cpp",
+    "da": 30,
+    "a": 43,
+    "api": "QListWidget.count"
+  },
+  "qt.banco-driver": {
+    "file": "prove/servizi.cpp",
+    "da": 45,
+    "a": 48,
+    "api": "QSqlDatabase.drivers"
+  },
+  "qt.banco-connessione": {
+    "file": "servizi/archivio.cpp",
+    "da": 14,
+    "a": 17,
+    "api": "QSqlDatabase.addDatabase"
+  },
+  "qt.banco-chiudi": {
+    "file": "servizi/archivio.cpp",
+    "da": 18,
+    "a": 23,
+    "api": "QSqlDatabase.removeDatabase"
+  },
+  "qt.banco-sqlite": {
+    "file": "prove/servizi.cpp",
+    "da": 49,
+    "a": 52,
+    "api": "QTemporaryDir"
+  },
+  "qt.banco-sqlserver": {
+    "file": "servizi/archivio.cpp",
+    "da": 28,
+    "a": 32,
+    "api": "QSqlDatabase.setDatabaseName"
+  },
+  "qt.banco-postgres": {
+    "file": "servizi/archivio.cpp",
+    "da": 34,
+    "a": 40,
+    "api": "QSqlDatabase.setHostName"
+  },
+  "qt.banco-schema": {
+    "file": "servizi/archivio.cpp",
+    "da": 41,
+    "a": 46,
+    "api": "QSqlDatabase.tables"
+  },
+  "qt.banco-parametri": {
+    "file": "servizi/archivio.cpp",
+    "da": 49,
+    "a": 56,
+    "api": "QSqlQuery.addBindValue"
+  },
+  "qt.banco-insert": {
+    "file": "servizi/archivio.cpp",
+    "da": 58,
+    "a": 62,
+    "api": "QSqlQuery.prepare"
+  },
+  "qt.banco-update": {
+    "file": "servizi/archivio.cpp",
+    "da": 64,
+    "a": 69,
+    "api": "QSqlQuery.numRowsAffected"
+  },
+  "qt.banco-delete": {
+    "file": "servizi/archivio.cpp",
+    "da": 71,
+    "a": 77,
+    "api": "QSqlQuery.exec"
+  },
+  "qt.banco-select": {
+    "file": "servizi/archivio.cpp",
+    "da": 79,
+    "a": 91,
+    "api": "QSqlQuery.next"
+  },
+  "qt.banco-rollback": {
+    "file": "servizi/archivio.cpp",
+    "da": 93,
+    "a": 102,
+    "api": "QSqlDatabase.transaction"
+  },
+  "qt.banco-atomico": {
+    "file": "servizi/archivio.cpp",
+    "da": 104,
+    "a": 113,
+    "api": "QSqlQuery.numRowsAffected"
+  },
+  "qt.banco-riapri": {
+    "file": "prove/servizi.cpp",
+    "da": 26,
+    "a": 38
+  },
+  "qt.banco-get": {
+    "file": "servizi/rete.cpp",
+    "da": 35,
+    "a": 41,
+    "api": "QNetworkAccessManager.get"
+  },
+  "qt.banco-limite": {
+    "file": "servizi/rete.cpp",
+    "da": 42,
+    "a": 44,
+    "api": "QIODevice.readyRead"
+  },
+  "qt.banco-stato": {
+    "file": "servizi/rete.cpp",
+    "da": 45,
+    "a": 51,
+    "api": "QNetworkReply.finished"
+  },
+  "qt.banco-json": {
+    "file": "servizi/rete.cpp",
+    "da": 11,
+    "a": 20,
+    "api": "QJsonDocument.fromJson"
+  },
+  "qt.banco-valida": {
+    "file": "servizi/rete.cpp",
+    "da": 21,
+    "a": 32,
+    "api": "QJsonValue.toInteger"
+  },
+  "qt.banco-client": {
+    "file": "app/main.cpp",
+    "da": 40,
+    "a": 51,
+    "api": "QNetworkAccessManager"
+  },
+  "cmake.banco-standard": {
+    "file": "CMakeLists.txt",
+    "da": 1,
+    "a": 8
+  },
+  "cmake.banco-libreria": {
+    "file": "CMakeLists.txt",
+    "da": 9,
+    "a": 13
+  },
+  "cmake.banco-uic": {
+    "file": "CMakeLists.txt",
+    "da": 15,
+    "a": 20
+  },
+  "cmake.banco-risorse": {
+    "file": "CMakeLists.txt",
+    "da": 22,
+    "a": 26
+  },
+  "cmake.banco-test": {
+    "file": "CMakeLists.txt",
+    "da": 28,
+    "a": 33
+  },
+  "cmake.banco-installa": {
+    "file": "CMakeLists.txt",
+    "da": 35,
+    "a": 38
+  }
+}
